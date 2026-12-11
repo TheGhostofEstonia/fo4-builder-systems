@@ -1,0 +1,190 @@
+{
+  "schema": 3,
+  "revision": "creature-authoring-v3",
+  "updated_utc": "2026-11-18T13:49:04.727910+00:00",
+  "product": "Fallout 4 creature authoring",
+  "entry_points": {
+    "blender": "3D View sidebar > Fallout > Creature authoring > Open Creature Studio",
+    "creation_kit": "CK WORLD TOOLS > Creature Studio...",
+    "desktop": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\Launch Creature Studio.cmd"
+  },
+  "capabilities": [
+    "Independent ground-creature skeletons, native behavior graphs with combat/equipment lifecycle and consistent motion-state ownership, animations, ragdolls and Race/Actor/skin/body-part records.",
+    "Guided Start, Animations, Physics, AI, Review and Advanced tabs, preserving native CK editing.",
+    "Animation roles for idle, walk, run, turns, multiple attacks and optional death clips; explicit native attack events and hit times.",
+    "Editable capsule/joint drafts generated from the exported skeleton, with independent Havok and CK body-part mapping and a native Root body part targeting the animation root.",
+    "Native timid, defensive and hostile AI starting profiles, merged stat editing, and typed record searches for attachments.",
+    "Native CK animation-data staging, dependency/coverage checks, owned reversible publication and shared-index preservation.",
+    "Saved-copy Blender exports, checked build identities, stable ownership and asset-only updates preserving CK edits."
+  ],
+  "boundaries": [
+    "The new role-based graph contract covers ground creatures. Flight, swimming, furniture, weapons and advanced reaction graphs require more native graph work.",
+    "Generated physics is an editable draft. The native backend supports capsule bodies with ragdoll or limited-hinge constraints.",
+    "Native CK record defaults still come from a compatible untemplated Actor/Race and single-addon skin. New anatomy does not reuse its indexed behavior skeleton.",
+    "Telemetry establishes only the observed events and movement in the linked fixture; it does not verify every pose or navigation environment.",
+    "Install leaves plugin activation and load order unchanged."
+  ],
+  "guides": {
+    "STUDIO_GUIDE.md": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\STUDIO_GUIDE.md",
+      "sha256": "1c2c4fbb6f38fac7644c85779062b81f2a62451b3d6f4b912d88b8a00b4b47dd",
+      "bytes": 24576
+    },
+    "PRODUCTION_TOOLS.md": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\PRODUCTION_TOOLS.md",
+      "sha256": "cbdf80a738b22293c87c88782de5e479a041a4ce7fff7f9e2fe7fd6c3817340a",
+      "bytes": 23618
+    },
+    "NATIVE_RIGS.md": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\NATIVE_RIGS.md",
+      "sha256": "0b7749acf2b4384e018836a06b697b8161c0e3dccf6f7291dc7c9d340b767327",
+      "bytes": 11687
+    }
+  },
+  "example": {
+    "project": {
+      "path": "C:\\Users\\taavi\\source\\fo4-roadmap-work\\creature-authoring-v3\\FullCreature\\FullCreature.creature.json",
+      "sha256": "c147d20abef1637c6668234ca16247a5700fcf9a60572af946a66597ea6c0398",
+      "bytes": 4671
+    },
+    "blend": {
+      "path": "C:\\Users\\taavi\\source\\fo4-roadmap-work\\creature-authoring-v3\\FullCreature\\FullCreature.blend",
+      "sha256": "088ad8401924b88c95b88e5c0e48c42502a9f8d5b027c8f68672fac51bc607be",
+      "bytes": 2421502
+    },
+    "asset_verification": {
+      "path": "C:\\Users\\taavi\\source\\fo4-roadmap-work\\creature-authoring-v3\\FullCreature\\full-creature-asset-verification.json",
+      "sha256": "82cfbedcde79f3bf7387a2985ee40f62a8fa19ffef0fecc562745bf755832ba3",
+      "bytes": 6352
+    },
+    "build": {
+      "path": "C:\\Users\\taavi\\source\\fo4-roadmap-work\\creature-authoring-v3\\FullCreature\\build\\builds\\20261118-153717-125d648a\\creature-build.json",
+      "sha256": "81f216ab4ac5fd9b09483986202112116415ef1500c5bc59c28fea60b899fcfd",
+      "bytes": 100797
+    },
+    "metadata": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FAPCreatureMetadata\\FullCreature-61e4afff\\metadata.json",
+      "sha256": "b01567a8fef39383008add4b90369d90c96b15c0d46779a9de678df9b347ac62",
+      "bytes": 99852
+    },
+    "runtime": {
+      "path": "C:\\Users\\taavi\\source\\fo4-roadmap-work\\creature-authoring-v3\\full-restage-20261118-153716\\runtime-proof.json",
+      "sha256": "8736159addadbf063ff13748ca56178c3ac89aab914805ae0184de3444e6c4f7",
+      "bytes": 153021
+    },
+    "visual": {
+      "path": "C:\\Users\\taavi\\source\\fo4-roadmap-work\\creature-authoring-v3\\full-restage-20261118-153716\\visual-proof.json",
+      "sha256": "54a539f62cd796c6db0f6a50f21795614ef2045aaff9077576180b09306b6784",
+      "bytes": 1086
+    }
+  },
+  "verification": {
+    "regressions": {
+      "path": "C:\\Users\\taavi\\source\\fo4-roadmap-work\\creature-authoring-v3\\regression-proof.json",
+      "sha256": "f82c55752f69154fdaa931bf0415621cfc3b894eb658c9bcfd6e1e0558d33622",
+      "bytes": 21323
+    },
+    "ui": {
+      "path": "C:\\Users\\taavi\\source\\fo4-roadmap-work\\creature-authoring-v3\\creature-ui-proof.json",
+      "sha256": "ab8328d7ed8e6f7d08707a7aa02e744e507327414d7457934bc3322dd77df905",
+      "bytes": 3537
+    },
+    "desktop_ui": {
+      "path": "C:\\Users\\taavi\\source\\fo4-roadmap-work\\creature-authoring-v3\\ui-desktop-proof.json",
+      "sha256": "abaeeb24b9c1421e91e13383a162d909edec6f97dbeb5f66852359ea601298e2",
+      "bytes": 767
+    },
+    "addon": {
+      "path": "C:\\Users\\taavi\\source\\fo4-roadmap-work\\creature-authoring-v3\\addon-installation.json",
+      "sha256": "dce948a743023a585a8ff1ead4a4e837fac9f20cdb318c81e1affdb0630c3cb7",
+      "bytes": 1429
+    },
+    "runtime_observed": {
+      "identity": true,
+      "native_pursuit": true,
+      "bite": true,
+      "hit_frame": true,
+      "weapon_swing": true,
+      "attack_stop": true,
+      "player_health_loss": true,
+      "model_3d_loaded": true
+    },
+    "native_runtime_complete": true,
+    "runtime_complete": false,
+    "visual_pose_verification_complete": false,
+    "visible_full_model_verified": true,
+    "visible_pursuit_verified": true,
+    "visible_attack_poses_verified": false,
+    "visual_limitation": "The user confirmed other systems function but did not notice leg movement. No complete visible-pose, ragdoll or player-blocking claim is made.",
+    "visual_ragdoll_verified": false,
+    "rat_runtime_files_preserved": 163,
+    "protected_files_preserved": {
+      "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\000UPTSH.esp": "20eb2439824dc36e51b7188b6b2b0c8244d40f74050dde7d293afc86f0b772b4",
+      "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\000UPTMAIN.esp": "8e09bbc76a11f021e929fe98a6eb520ac94a0e64861f753b97942d1fe3bdd187",
+      "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\000SafeHaven.esp": "dff8363e6902fcfd3dd2a6019693ac47468f93e6ad925333a51289cabc86d816",
+      "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\rat-lab-delivery.json": "9b65b4b98ff5c46a4b2867db8e9b242e34f5e296651997e59c4bf32285993a80"
+    }
+  },
+  "sources": {
+    "creature_project.py": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\creature_project.py",
+      "sha256": "0f822e0c60649c2e95be2f0390194760ae3f7cfd2133a3d90228b505704a01d5",
+      "bytes": 33109
+    },
+    "creature_registration.py": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\creature_registration.py",
+      "sha256": "7b9781d31b27d224366e6f0cef058a19523671cebe1a297f2e91c4b4f8b010c1",
+      "bytes": 47640
+    },
+    "creature_authoring.py": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\creature_authoring.py",
+      "sha256": "13d223c2209624077d0ee12db7035b8a1ed5d7f8a9fb65687b954a2786293a0b",
+      "bytes": 7170
+    },
+    "creature_behavior.py": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\creature_behavior.py",
+      "sha256": "947d662e9875191834a152754f7eb509ac89df21248d14fd488fa519994f9420",
+      "bytes": 19548
+    },
+    "behavior_xml.py": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\behavior_xml.py",
+      "sha256": "1c2cdfa3add7c0ee8924657fd1fbc31358ace2f7b71191246b887709158a3ddb",
+      "bytes": 30865
+    },
+    "native_rig.py": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\native_rig.py",
+      "sha256": "cc95a3737b054d14f8ff0b90c35c2f3be0583697b81680c2bffddf1f4dfc96c4",
+      "bytes": 53248
+    },
+    "creature_bodyparts.py": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\creature_bodyparts.py",
+      "sha256": "1c08a4ccddb1362a6c56d457c4ee81866bc8ad1b2f8685825a68d7cb5e56fb28",
+      "bytes": 11003
+    },
+    "creature_metadata.py": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\creature_metadata.py",
+      "sha256": "8538d5eca0c2f27ac7e23e24c2b81cd40922d9b6e9719075e219cf17c3e88f9c",
+      "bytes": 38239
+    },
+    "creature_studio.py": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\creature_studio.py",
+      "sha256": "bc6761e0acd963bbd4585a700704fbef66af9c39c7ae755fa3e3261e355dea99",
+      "bytes": 76286
+    },
+    "launch_rat_lab.py": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\launch_rat_lab.py",
+      "sha256": "9119a5bcbd3c3e92752c5fc110ca971f0777ab281e20e008a839c534cdc83049",
+      "bytes": 4496
+    },
+    "blender_addon/fap_animation_studio/__init__.py": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\blender_addon\\fap_animation_studio\\__init__.py",
+      "sha256": "c51b27d284e5b53cf3cfcee9f18a9da366ebc0781706f211b60f5008bc4ca45d",
+      "bytes": 29852
+    }
+  },
+  "previous_delivery": {
+    "path": "C:\\Users\\taavi\\source\\fo4-roadmap-work\\creature-authoring-v3\\backups\\creature-authoring-delivery.json",
+    "sha256": "27bbbc1f7dfd4b8936dcf6481cd12acc2252b28243697eb64a3613383957880a",
+    "bytes": 54230
+  }
+}

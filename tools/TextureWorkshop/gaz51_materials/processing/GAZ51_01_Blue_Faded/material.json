@@ -1,0 +1,80 @@
+{
+  "id": "1",
+  "slug": "GAZ51_01_Blue_Faded",
+  "family": "coated_metal",
+  "roughness_base": 0.67,
+  "relief_amplitude_m": 0.00012,
+  "physical_tile_size_m": 0.5,
+  "use": "Cab, hood, fenders: faded blue enamel",
+  "subject": "Continuous medium cornflower blue enamel, #417fab, soft chalking, fine scratches, tiny sparse gray primer chips, mostly intact blue.",
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "delivered_dimensions": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "prompt": "Use case: photorealistic-natural. Asset: single seamless square 2048x2048 basecolor texture for painting a vintage GAZ-51 truck, matching reference description. Continuous mid-century medium cornflower blue enamel painted metal, faded by decades outdoors, subtle patchy chalking and very fine scratches, tiny sparse gray primer chips, mostly intact blue coating. Approximate sRGB paint #417fab. Front-on orthographic surface scan, fills entire image, even flat diffuse lighting, no directional shadows, no reflections or highlights. No truck, hardware, bolts, seams, panel edges, text, watermarks or collage. Physically plausible fine grain, no dramatic grunge, seamlessly repeating all four edges. Color map only.",
+  "map_method": {
+    "method": "Material-aware artistic estimates, not measured PBR or photogrammetry.",
+    "normal_convention": "DirectX tangent normals: X right, Y down; BC5 RG with positive reconstructed Z.",
+    "height_range_m": [
+      -2.5877045572997304e-06,
+      1.0963582326439791e-06
+    ],
+    "normal_min_z": 0.9999889135360718,
+    "roughness_range": [
+      0.6700000166893005,
+      0.6700000166893005
+    ],
+    "specular_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ]
+  },
+  "runtime_files": [
+    {
+      "file": "gaz51_01_blue_faded_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "91dc46edde22aff40bb26b4340fe4ab29be35ed4c7797510177a9b95ded0e5f4"
+    },
+    {
+      "file": "gaz51_01_blue_faded_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "a4e3b252cd4b3b77d765c7f22ead72e6a692520593eb8d50578d224ab7234edf"
+    },
+    {
+      "file": "gaz51_01_blue_faded_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "567c43a18fb1a619af5cc0cf35cd585d78cdf62e32a5e6c97e989ef3cd9fc672"
+    }
+  ]
+}

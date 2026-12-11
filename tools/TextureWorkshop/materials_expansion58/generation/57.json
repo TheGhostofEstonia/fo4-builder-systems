@@ -1,0 +1,12 @@
+{
+  "id": "57",
+  "prompt": "Use case: photorealistic-natural. One original 2048x2048 square game-material BASE COLOR scan of VERDIGRIS COPPER. Continuous aged copper sheet with naturally irregular mottled turquoise and muted green carbonate patina, reddish-brown exposed copper islands and darker brown oxide boundary zones, fine scratches and scattered tiny corrosion pits. Physically plausible real-life chemistry appearance, rich dense microdetail, grounded retrofuturistic industrial wasteland inspired by Fallout 1. Full-frame planar orthographic scan, seamless edges, even flat neutral diffuse illumination. Absolutely no baked specular reflections or bright metallic glints, no directional shadow, lighting gradient, perspective, seams, objects, border, text or collage. Patina is powdery and variable, exposed copper has subtle warm color.",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1fe4d-add4-74c3-8f7f-4fd52cd4e7c2\\exec-f0a1f455-29d1-4673-baf5-8ff4daae0dad.png",
+  "engine": "built-in image_gen",
+  "review": "Inspected distinct green patina and exposed warm copper islands with fine scratches; flat continuous sheet.",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "saved_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials_expansion58\\artwork\\57.png"
+}

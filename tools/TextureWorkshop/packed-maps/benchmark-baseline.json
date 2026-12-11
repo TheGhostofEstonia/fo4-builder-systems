@@ -1,0 +1,213 @@
+{
+  "size": 4096,
+  "stages": [
+    {
+      "stage": "scan folder",
+      "seconds": 0.005,
+      "error": null,
+      "top": [
+        "List reduced from 138 to 5 due to restriction <'texture_workshop'>",
+        "1    0.000    0.000    0.005    0.005 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\library.py:44(discover)",
+        "5    0.000    0.000    0.003    0.001 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\library.py:18(classify)",
+        "6    0.000    0.000    0.000    0.000 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\library.py:52(<genexpr>)",
+        "4    0.000    0.000    0.000    0.000 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\library.py:64(<genexpr>)",
+        "5    0.000    0.000    0.000    0.000 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\library.py:52(<lambda>)"
+      ]
+    },
+    {
+      "stage": "load 4K texture set",
+      "seconds": 0.352,
+      "error": null,
+      "top": [
+        "List reduced from 55 to 4 due to restriction <'texture_workshop'>",
+        "1    0.000    0.000    0.352    0.352 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\core.py:68(load_maps)",
+        "4    0.009    0.002    0.351    0.088 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\core.py:31(read_image)",
+        "8    0.340    0.043    0.340    0.043 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\core.py:23(image_size)",
+        "4    0.000    0.000    0.001    0.000 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\image_io.py:18(readable_path)"
+      ]
+    },
+    {
+      "stage": "reload cached texture set",
+      "seconds": 0.001,
+      "error": null,
+      "top": [
+        "List reduced from 50 to 3 due to restriction <'texture_workshop'>",
+        "1    0.000    0.000    0.001    0.001 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\core.py:68(load_maps)",
+        "4    0.000    0.000    0.001    0.000 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\core.py:31(read_image)",
+        "4    0.000    0.000    0.000    0.000 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\core.py:23(image_size)"
+      ]
+    },
+    {
+      "stage": "build PBR material",
+      "seconds": 0.006,
+      "error": null,
+      "top": [
+        "List reduced from 14 to 7 due to restriction <'texture_workshop'>",
+        "1    0.003    0.003    0.006    0.006 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\core.py:250(pbr_material)",
+        "1    0.001    0.001    0.003    0.003 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\core.py:211(pbr_nodes)",
+        "24    0.002    0.000    0.002    0.000 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\core.py:156(make_node)",
+        "1    0.000    0.000    0.002    0.002 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\core.py:178(directx_normal)",
+        "13    0.001    0.000    0.001    0.000 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\core.py:180(math)",
+        "1    0.000    0.000    0.000    0.000 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\core.py:199(channel_sockets)",
+        "1    0.000    0.000    0.000    0.000 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\core.py:201(<lambda>)"
+      ]
+    },
+    {
+      "stage": "coverage AUTO on opaque 4K",
+      "seconds": 13.443,
+      "error": "ValueError: This image has no detected transparency. Choose Dark pixels or Light pixels for coverage, or supply an Opacity file.",
+      "top": [
+        "List reduced from 11 to 3 due to restriction <'texture_workshop'>",
+        "1    0.000    0.000   13.443   13.443 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\core.py:93(coverage_mode)",
+        "259   13.441    0.052   13.442    0.052 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\core.py:103(<genexpr>)",
+        "1    0.000    0.000    0.000    0.000 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\core.py:23(image_size)"
+      ]
+    },
+    {
+      "stage": "coverage AUTO on alpha 4K",
+      "seconds": 0.053,
+      "error": null,
+      "top": [
+        "List reduced from 11 to 3 due to restriction <'texture_workshop'>",
+        "1    0.000    0.000    0.053    0.053 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\core.py:93(coverage_mode)",
+        "2    0.052    0.026    0.052    0.026 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\core.py:103(<genexpr>)",
+        "1    0.000    0.000    0.000    0.000 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\core.py:23(image_size)"
+      ]
+    },
+    {
+      "stage": "stencil DARK from 4K",
+      "seconds": 0.362,
+      "error": null,
+      "top": [
+        "List reduced from 42 to 5 due to restriction <'texture_workshop'>",
+        "1    0.129    0.129    0.360    0.360 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\core.py:107(make_stencil)",
+        "2    0.095    0.048    0.095    0.048 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\core.py:87(resize)",
+        "2    0.000    0.000    0.085    0.042 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\core.py:81(pixels)",
+        "4    0.000    0.000    0.000    0.000 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\core.py:23(image_size)",
+        "1    0.000    0.000    0.000    0.000 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\core.py:93(coverage_mode)"
+      ]
+    },
+    {
+      "stage": "stencil ALPHA from 4K",
+      "seconds": 0.218,
+      "error": null,
+      "top": [
+        "List reduced from 35 to 5 due to restriction <'texture_workshop'>",
+        "1    0.102    0.102    0.216    0.216 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\core.py:107(make_stencil)",
+        "1    0.050    0.050    0.050    0.050 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\core.py:87(resize)",
+        "1    0.000    0.000    0.042    0.042 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\core.py:81(pixels)",
+        "1    0.000    0.000    0.000    0.000 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\core.py:93(coverage_mode)",
+        "3    0.000    0.000    0.000    0.000 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\core.py:23(image_size)"
+      ]
+    },
+    {
+      "stage": "prepare paint UV (25k faces)",
+      "seconds": 0.516,
+      "error": null,
+      "top": [
+        "List reduced from 395 to 8 due to restriction <'texture_workshop'>",
+        "1    0.000    0.000    0.516    0.516 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\paint_uv.py:228(prepare_for_paint)",
+        "1    0.000    0.000    0.516    0.516 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\paint_uv.py:134(prepare)",
+        "1    0.229    0.229    0.492    0.492 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\paint_uv.py:39(layout)",
+        "1    0.173    0.173    0.237    0.237 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\uv_audit.py:8(measure)",
+        "1    0.001    0.001    0.013    0.013 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\paint_uv.py:17(signature)",
+        "1    0.000    0.000    0.008    0.008 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\paint_uv.py:29(uv_hash)",
+        "1    0.000    0.000    0.000    0.000 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\mask_memory.py:368(restore_object)"
+      ]
+    },
+    {
+      "stage": "paint layer 2K canvas",
+      "seconds": 0.147,
+      "error": null,
+      "top": [
+        "List reduced from 121 to 36 due to restriction <'texture_workshop'>",
+        "1    0.000    0.000    0.147    0.147 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\material_paint.py:197(prepare)",
+        "1    0.096    0.096    0.126    0.126 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\material_paint.py:222(add_layer)",
+        "1    0.005    0.005    0.029    0.029 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\material_paint.py:39(surface_group)",
+        "1    0.000    0.000    0.019    0.019 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\paint_uv.py:228(prepare_for_paint)",
+        "1    0.000    0.000    0.019    0.019 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\paint_uv.py:134(prepare)",
+        "1    0.004    0.004    0.018    0.018 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\surface_detail.py:7(build)",
+        "1    0.000    0.000    0.012    0.012 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\paint_uv.py:17(signature)"
+      ]
+    },
+    {
+      "stage": "update painted layer",
+      "seconds": 0.049,
+      "error": null,
+      "top": [
+        "List reduced from 123 to 37 due to restriction <'texture_workshop'>",
+        "1    0.000    0.000    0.049    0.049 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\material_paint.py:197(prepare)",
+        "1    0.001    0.001    0.029    0.029 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\material_paint.py:157(replace_surface)",
+        "1    0.004    0.004    0.028    0.028 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\material_paint.py:39(surface_group)",
+        "1    0.000    0.000    0.019    0.019 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\paint_uv.py:228(prepare_for_paint)",
+        "1    0.000    0.000    0.019    0.019 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\paint_uv.py:134(prepare)",
+        "1    0.004    0.004    0.018    0.018 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\surface_detail.py:7(build)",
+        "1    0.000    0.000    0.011    0.011 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\paint_uv.py:17(signature)"
+      ]
+    },
+    {
+      "stage": "optimise masks",
+      "seconds": 2.68,
+      "error": null,
+      "top": [
+        "List reduced from 134 to 29 due to restriction <'texture_workshop'>",
+        "1    0.002    0.002    2.680    2.680 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\mask_memory.py:421(optimize)",
+        "1    0.004    0.004    2.087    2.087 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\mask_memory.py:141(seen)",
+        "1    0.000    0.000    2.081    2.081 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\mask_memory.py:125(slot_map)",
+        "1    1.139    1.139    2.080    2.080 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\mask_memory.py:70(_slot_map)",
+        "1    0.145    0.145    0.463    0.463 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\mask_memory.py:236(plan)",
+        "4    0.144    0.036    0.145    0.036 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\mask_memory.py:197(bilinear_up)",
+        "1    0.001    0.001    0.107    0.107 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\mask_memory.py:305(apply)"
+      ]
+    },
+    {
+      "stage": "UV audit",
+      "seconds": 0.21,
+      "error": null,
+      "top": [
+        "List reduced from 95 to 1 due to restriction <'texture_workshop'>",
+        "1    0.155    0.155    0.210    0.210 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\uv_audit.py:8(measure)"
+      ]
+    },
+    {
+      "stage": "vertex blend overlay",
+      "seconds": 0.03,
+      "error": null,
+      "top": [
+        "List reduced from 29 to 14 due to restriction <'texture_workshop'>",
+        "1    0.001    0.001    0.030    0.030 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\blending.py:38(build)",
+        "1    0.026    0.026    0.026    0.026 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\blending.py:25(mask_setup)",
+        "20    0.001    0.000    0.001    0.000 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\core.py:156(make_node)",
+        "19    0.000    0.000    0.001    0.000 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\blending.py:62(node)",
+        "1    0.000    0.000    0.001    0.001 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\core.py:161(mask_transition)",
+        "6    0.001    0.000    0.001    0.000 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\core.py:163(math)",
+        "1    0.000    0.000    0.000    0.000 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\blending.py:179(update_controls)"
+      ]
+    },
+    {
+      "stage": "pack workshop images",
+      "seconds": 0.0,
+      "error": null,
+      "top": [
+        "List reduced from 4 to 1 due to restriction <'texture_workshop'>",
+        "1    0.000    0.000    0.000    0.000 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\core.py:414(pack_workshop_images)"
+      ]
+    },
+    {
+      "stage": "pack workshop images again",
+      "seconds": 0.0,
+      "error": null,
+      "top": [
+        "List reduced from 4 to 1 due to restriction <'texture_workshop'>",
+        "1    0.000    0.000    0.000    0.000 D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\core.py:414(pack_workshop_images)"
+      ]
+    }
+  ],
+  "version": [
+    2,
+    14,
+    0
+  ],
+  "module": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\baseline-2.14.0\\texture_workshop\\__init__.py",
+  "total_seconds": 18.072
+}

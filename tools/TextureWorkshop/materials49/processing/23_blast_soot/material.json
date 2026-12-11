@@ -1,0 +1,141 @@
+{
+  "id": "23",
+  "stencil_file": "23_blast_soot.png",
+  "stencil_name": "Blast soot fan",
+  "material_key": "blast_soot",
+  "material_name": "Blast Blackened Concrete",
+  "substrate": "carbon soot over concrete",
+  "palette": [
+    "#858170",
+    "#3A3B33",
+    "#B1A68C"
+  ],
+  "description": "A soft irregular radial blast-soot fan over warm gray concrete, denser carbon at origin with broken wispy tapering edges; fine ash speckles and exposed substrate.",
+  "resolution": [
+    2048,
+    2048
+  ],
+  "texture_span_m": 1.5,
+  "suggested_relief_range_m": 0.0002,
+  "source_stencil_relief_m": 0,
+  "orientation": "Free rotation; build up coverage gradually",
+  "surface_mode": "opaque",
+  "alpha_mode": "OPAQUE",
+  "alpha_threshold": 0,
+  "two_sided": false,
+  "tiling_intent": "localized motif on full surface; no seamless claim",
+  "roughness_base": 0.95,
+  "roughness_range": [
+    0.78,
+    0.99
+  ],
+  "specular_base": 0.025,
+  "specular_range": [
+    0.015,
+    0.04
+  ],
+  "emittance_multiplier": 0,
+  "maps": {
+    "basecolor": {
+      "encoding": "sRGB RGB; add linear alpha for cutout",
+      "dds": "BC7_UNORM_SRGB",
+      "runtime_slot": "diffuse"
+    },
+    "normal_dx": {
+      "encoding": "linear tangent-space DirectX; +Y down",
+      "dds": "BC5_UNORM",
+      "runtime_slot": "normal"
+    },
+    "smoothspec": {
+      "encoding": "linear R=scalar specular; G=1-roughness; B unused",
+      "dds": "BC5_UNORM",
+      "runtime_slot": "smoothspec"
+    },
+    "height": {
+      "encoding": "linear normalized grayscale, preferably 16-bit PNG",
+      "role": "authoring only; not assigned to generic runtime displacement"
+    },
+    "roughness": {
+      "encoding": "linear grayscale PNG",
+      "role": "authoring; converted into smoothspec G"
+    },
+    "specular": {
+      "encoding": "linear grayscale PNG",
+      "role": "authoring; packed into smoothspec R"
+    }
+  },
+  "map_design_notes": "Separate material regions where possible. Height follows physical relief, never image brightness alone. Normal uses relief and physical span; tune subtly. Specular/roughness follow substrate and weathering, not just global grayscale. All numeric settings are artistic starting points, not measured BRDF values. Carbon changes color and roughness; negligible soot height. Preserve low concrete relief under the stain.",
+  "image_prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. A soft irregular radial blast-soot fan over warm gray concrete, denser carbon at origin with broken wispy tapering edges; fine ash speckles and exposed substrate. Palette: #858170,#3A3B33,#B1A68C. Opaque full-coverage material; no transparent background. The distinctive damage or graphic is readable within the material, with ordinary matching substrate reaching image edges. ",
+  "slug": "23_blast_soot",
+  "opacity_mode": "OPAQUE",
+  "prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. A soft irregular radial blast-soot fan over warm gray concrete, denser carbon at origin with broken wispy tapering edges; fine ash speckles and exposed substrate. Palette: #858170,#3A3B33,#B1A68C. Opaque full-coverage material; no transparent background. The distinctive damage or graphic is readable within the material, with ordinary matching substrate reaching image edges. ",
+  "base_roughness": 0.95,
+  "base_specular": 0.025,
+  "relief_amplitude_m": 0.0002,
+  "physical_tile_size_m": 1.5,
+  "family": "mineral",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Stain pigment remains nearly flat; only substrate pores and thin residue contribute.",
+    "height_min_m": -2.0549539840430953e-05,
+    "height_max_m": 2.2050327970646322e-05,
+    "slope_scale": 1.0,
+    "normal_min_z": 0.9999011754989624,
+    "roughness_range": [
+      0.9449999928474426,
+      0.9900000095367432
+    ],
+    "specular_range": [
+      0.125,
+      0.125
+    ],
+    "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+    "alpha_coverage_at_128": 1.0,
+    "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+  },
+  "runtime_files": [
+    {
+      "file": "23_blast_soot_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "7f851b9d8ea9893884837d98422d6de013cf72b015387821b22598337b73fade"
+    },
+    {
+      "file": "23_blast_soot_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "b97eac7e1ce64bdcc6338f9be205738a9b866968ac8a92c9678ecd48d096b65e"
+    },
+    {
+      "file": "23_blast_soot_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "e3b10e04eda61bdf5b50f7dd11764b70711d546a6f828f13551e340110bfda04"
+    }
+  ],
+  "source_sha256": "4e85ec4fd98162e03b35496c520251b2b3ec91736689e50a42c257303d6d0ced"
+}

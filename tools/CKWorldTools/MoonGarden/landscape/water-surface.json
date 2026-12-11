@@ -1,0 +1,36 @@
+{
+  "nativeWater": "MoonGardenStreamWater (0802) / Water1024 activators (0803)",
+  "reference": "0B83",
+  "channels": [
+    {
+      "channel": "West",
+      "triangles": 5288
+    },
+    {
+      "channel": "East",
+      "triangles": 5731
+    },
+    {
+      "channel": "South",
+      "triangles": 1712
+    },
+    {
+      "channel": "Fork",
+      "triangles": 2584
+    }
+  ],
+  "surfaceVerticesPerPass": 8465,
+  "trianglesPerPass": 15315,
+  "passes": [
+    {
+      "shape": "River current mirror",
+      "periodMetres": 8.0,
+      "speedMetresPerSecond": 0.37
+    },
+    {
+      "shape": "River current glints",
+      "periodMetres": 5.0,
+      "speedMetresPerSecond": 0.27
+    }
+  ]
+}

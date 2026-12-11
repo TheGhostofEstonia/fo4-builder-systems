@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "cell": "0x800~CKWRoomAuthoringDemo.esp",
+  "sha256": "259bc8ca9e1f0f9f6849b15bda5ca7ef823488f67823855efc07f0460d13004a",
+  "before_sha256": null,
+  "dependencies": {
+    "C:\\Users\\taavi\\source\\fo4-roadmap-work\\uniform-probe.json": "a08dd0061d9bbea2685a9e5ec88ed50546544f5d554aedd6825baa923c380d51",
+    "C:\\Users\\taavi\\source\\fo4-roadmap-work\\UniformProbe.blend": "077ba08d2bad81ebb0f1003bec6e96a7bbed717c7a5d74ca9eb3384cc76d1829"
+  },
+  "game": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4",
+  "scope": "One uniform ambient probe per interior CELL. Not a spatial or reflection probe."
+}

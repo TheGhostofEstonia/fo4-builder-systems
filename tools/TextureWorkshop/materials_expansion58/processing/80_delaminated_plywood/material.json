@@ -1,0 +1,82 @@
+{
+  "id": "80",
+  "proposal_id": 81,
+  "slug": "80_delaminated_plywood",
+  "material_key": "delaminated_plywood",
+  "material_name": "Delaminated Plywood",
+  "family": "wood",
+  "roughness_base": 0.88,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 0.75,
+  "relief_amplitude_m": 0.009,
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Locally estimated fibers, checks and weave relief; dark stains are suppressed by local rather than absolute brightness.",
+    "relief_range_m": 0.009,
+    "roughness_range": [
+      0.871999979019165,
+      0.9649999737739563
+    ],
+    "specular_strength_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+  },
+  "runtime_files": [
+    {
+      "file": "80_delaminated_plywood_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "be97ebc24f332568c80fb699010772cdb7e1ecd2d887dd018947a4f052f3184c"
+    },
+    {
+      "file": "80_delaminated_plywood_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "9c8234559a67310a839c2abf57819754ee1f9c8c7e2c596abd126666bc0f0be1"
+    },
+    {
+      "file": "80_delaminated_plywood_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "550e28cc14e27c4206f63d256309bbaccf05be6c5d24a3b3161b4f90bda859bc"
+    }
+  ],
+  "source_sha256": "1ca148ee473b8ce2425a3f06ca0e493fcbcc923e6d40247830844988328b00d9",
+  "prompt": "Use case: photorealistic-natural. Asset: square 2048x2048 seamless game-material BASE COLOR texture. Delaminated old plywood face, gray-tan weathered wood grain, irregular peeled and lifted strips of thin veneer revealing alternating crossgrain layers below, dark old adhesive seams, water stains, fine splinters and tiny chips. Hyperrealistic abandoned industrial mid-century material inspired by Fallout 1 earthy retrofuturism. Dense continuous flat sheet fills whole image; no lumber stack, objects, perspective or background. Orthographic directly facing material scan, perfectly even neutral diffuse color illumination, minimal relief shading, no cast shadows or specular highlights. Keep neighboring veneer areas coherent and physically believable. Tileable opposite edges, no text, marks, border or watermark."
+}

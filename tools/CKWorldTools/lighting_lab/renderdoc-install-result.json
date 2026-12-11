@@ -1,0 +1,427 @@
+{
+  "receipt": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\install-history\\20261114-150015-75235a7f\\receipt.json",
+  "label": "Community Shaders RenderDoc runtime",
+  "state": "installed",
+  "files": [
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\d3dcompiler_47.dll",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "21df5696011156fe64f2dff47c8ed5e90817021f91f70b6d9707fd58cd1b0b81"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\dbghelp.dll",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "1387a9f99c2f4342dea0d68208081f936b10a0049d28478c896b808c5c13d057"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\libcrypto-1_1-x64.dll",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "882c7b39886f2a73c6e4a7751e3ee7983cfebe15766c2c34a27e9255307cdf5e"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\libffi-7.dll",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "f60dd9f2fcbd495674dfc1555effb710eb081fc7d4cae5fa58c438ab50405081"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\libssl-1_1-x64.dll",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "a7178a07e81c3cf6a8a9b1f54bfb8fa273bafd6e0fcf2956a5bdb40a26ee412c"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\LICENSE.md",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "ba3b05b7f5bfdb4b4917bf8ea3aa9c4ea4c20ff6522de9109a6cc982c5c35730"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\plugins\\amd\\ags\\amd_ags_x64.dll",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "298b40fb70c142cc61135a125ff6c2a2e474526b9a7045102666a9434e84f459"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\plugins\\amd\\counters\\GPUPerfAPICounters-x64.dll",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "dc500ea35d7a96f5075782baf82d6b2f1bff92eb2133062a77aa4ffb7a651348"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\plugins\\amd\\counters\\GPUPerfAPIDX11-x64.dll",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "bb2951378b1c5c57266ad04e632d624793d644e33da3d4fa6ac35cf3e103f2e8"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\plugins\\amd\\counters\\GPUPerfAPIDX12-x64.dll",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "71fa3f450e9bbd8952b735ca9009434c030c49da82f015fe475ca914871803a1"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\plugins\\amd\\counters\\GPUPerfAPIGL-x64.dll",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "09ebf7ec6bcd7edd403c1cf63018894eada639fbbe1ba77ace3bd73237a0db7b"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\plugins\\amd\\counters\\GPUPerfAPIVK-x64.dll",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "f5122e0873bf385d72c4ffd37c0d3f9a0de96de5bc4ac6e0d54e442f6f93a5f9"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\plugins\\amd\\isa\\amdspv.exe",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "f523201596a679300e3ff6283ac97c81a476dba12418be901bae2299254b21ef"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\plugins\\amd\\isa\\spvgen.dll",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "28ce785c159ee3c5649a01037999d01dfe0f3e329e8f5187114ab70d34ec22f6"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\plugins\\amd\\isa\\VirtualContext.exe",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "ce3364fbc56ac3177b5d6c48d50aebbf41547f425f5343163c208d95f41df17e"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\plugins\\amd\\rgp\\DevDriverAPI-x64.dll",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "84701011f2e71631949c9f5bf1c128851212baffd69bde0b81ad4f03019e5a48"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\plugins\\android\\adb.exe",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "8fa1ca4026a82938f8b1bcab36ee20cb3eca0c82d701bc15f311959e3943d7de"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\plugins\\android\\AdbWinApi.dll",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "d60103a5e99bc9888f786ee916f5d6e45493c3247972cb053833803de7e95cf9"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\plugins\\android\\AdbWinUsbApi.dll",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "25207c506d29c4e8dceb61b4bd50e8669ba26012988a43fbf26a890b1e60fc97"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\plugins\\android\\org.renderdoc.renderdoccmd.arm32.apk",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "60a6f15d3f92784a6e129d927ea870d66cb6b62ddc4248ea79b2ac11cb4cf819"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\plugins\\android\\org.renderdoc.renderdoccmd.arm64.apk",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "7796706b5daeeff1c0413972e8a9106b2192fa99b892c71b632decf218db00a4"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\plugins\\d3d12\\dxcompiler.dll",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "0689e2fee0a1c9df8662a59680469f24e2a3ad7ce6bbbcc9284f7a83172bfc59"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\plugins\\spirv\\glslangValidator.exe",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "c56a94c99f5bceea0224e09ea49d46dfd73ae9402efa98079bb386e15e793184"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\plugins\\spirv\\spirv-as.exe",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "e661ecdfebecb7a6a9f0f1a7f394969725d48f847a94a9baf5e04f4168195eee"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\plugins\\spirv\\spirv-cross.exe",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "50065b29dcd25ca0315ef9ae7b081f2e7f7570d51393bba686e59a30bd6d77d2"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\plugins\\spirv\\spirv-dis.exe",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "af991e8c51836b0d418b61ce88c86bbdb0acbe687d96de9601d3a271f06d34a4"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\pyexpat.pyd",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "61b98957c88fbb876db4f3fab763ab853199ab69ac998da33ec7d8d36c9de929"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\PySide2\\pyside2.dll",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "336d31a46a88c179defe4026d127ef2061091805e2d1becc1784f475043fb910"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\PySide2\\QtCore.pyd",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "c9da5384d0a19cccaee3167b37f79c55121fd2c54f279d74e3c7ac6f85675974"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\PySide2\\QtGui.pyd",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "88b23693e643ade4dff8adc117d00f36dc6c1b108f32130c266d80c52754a883"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\PySide2\\QtWidgets.pyd",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "b5efc0f2a9dfa135729edb9235ae941b081eac21d09d186e6964737611ce71c2"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\PySide2\\__init__.py",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "771c3bc5c9fadd01a7746428214b03693ccd933203d351f86c0058769612c66f"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\python38.dll",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "ac13a2adde640f155d33a17811325fbbd93b9a40736f6e584b9dbd7d6e1e0974"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\python38.zip",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "2866851f349b8da691971431052f1bebe8ba5ba3fe052877edc9d800f3aef459"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\qrenderdoc.exe",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "787e3c60c4777ae46cd6c9847be49599ba5c083c554d102502b080c03d5c2f14"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\Qt5Core.dll",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "8d2ff4ce9096ddccc4f4cd62c2e41fc854cfd1b0d6e8d296645a7f5fd4ae565a"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\Qt5Gui.dll",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "5e7d2d41b8b92a880e83b8cc0ca173f5da61218604186196787ee1600956be1e"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\Qt5Network.dll",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "4ef341ae9302e793878020f0740b09b0f31cb380408a697f75c69fdbd20fc7a1"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\Qt5Svg.dll",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "7348cfc6444438b8845fb3f59381227325d40ca2187d463e82fc7b8e93e38db5"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\Qt5Widgets.dll",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "3788c669d4b645e5a576de9fc77fca776bf516d43c89143dc2ca28291ba14358"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\qtplugins\\imageformats\\qsvg.dll",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "b3498f0a10ac4cb42cf7213db4944a34594ff36c78c50a0f249c9085d1b1ff39"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\qtplugins\\platforms\\qwindows.dll",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "3333ba244c97264e3bd19db5953efa80a6e47aaced9d337ac3287ec718162b85"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\renderdoc.chm",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "44f3b91d7eae77ace952a515c73acabf04a619f90f52a2f9f50fba76b5fbaf4b"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\renderdoc.dll",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "a81e3f5fda89039886f34ed6d34b6718a399cb230204d43011d90687c4da4726"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\renderdoc.json",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "cb338b5ee5fd86670cb1b7fc782ae0ecebfab7a82e9502e2eedc7d5127f58226"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\renderdoccmd.exe",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "25ea19261594486fc5ece4322b4e923df36842f059854a4279a01db2bc1734ad"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\renderdocshim64.dll",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "28843a789abd94fc5730689a46793b53766778410c9017f7c0285d3f8729f6f5"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\renderdocui.exe",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "d4ca32e507d89b9bbad2386e2f093cdd6fe7ea1f886ed85ea327a9cb0b51a3f6"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\renderdoc_app.h",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "b7005e7dc34c3635046868bbd76d81b9b055aede0f56daa0bd39fedee0639ffb"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\select.pyd",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "8324573d3b98e9b7d94c33825194dfef25083ca6d53197f53935a72bc8d45b0e"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\shiboken2\\shiboken2.pyd",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "ac4411fe9ee2e386f23ed6ae72d2aec57b0eed7a6348b5e589e0af3531ef646c"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\shiboken2\\__init__.py",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "c1c15466b256bfdc3065d2322def7e992e2242e3166aed2ce3ccad4b527f3b13"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\shiboken2.dll",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "37669e0a526f93aec4e142721777d0b2cfdd79a5a98ac66adac8f07986587866"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\symsrv.dll",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "1d91eab8b40e70c7db6d53d3b15d50bf0784f113307307395302333003b63d98"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\symsrv.yes",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "36a9e7f1c95b82ffb99743e0c5c4ce95d83c9a430aac59f84ef3cbfab6145068"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\unicodedata.pyd",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "c56c51702212d0eb9b61fe6621d026c74215f3fe914001938442675c5f9b31cb"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\x86\\d3dcompiler_47.dll",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "4a62063a3c7efcf0faa3800a93fcd26728ef753d3b83bc919c12cebfb582f0f0"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\x86\\dbghelp.dll",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "000c4ae5e00a1d4de991a9decf9ecbac59ed5582f5972f05b48bc1a1fe57338a"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\x86\\renderdoc.dll",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "54a75e46160f2abc4d20d734078893942bffc0f5d1472faddd728f173864bf40"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\x86\\renderdoc.json",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "cb338b5ee5fd86670cb1b7fc782ae0ecebfab7a82e9502e2eedc7d5127f58226"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\x86\\renderdoccmd.exe",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "deee3b5fd8a0c7891f4d1339c13361992dd494bd6a9189f6e72723a86e5547ea"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\x86\\renderdocshim32.dll",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "5ec38a11a89ce477b92cbdc43e890ad9718e462bc3254ae6d2ea897e30fba80b"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\x86\\symsrv.dll",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "3471912432c03a678aaa2b8b87ccaab671b4600e3a01273d093eb1f0f3b3079e"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\x86\\symsrv.yes",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\_ctypes.pyd",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "8a00291f82cb6990fd6553de1a2761da3d91f15f27ad3ededeba600aace7800e"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\_hashlib.pyd",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "64165c23dece8074f894d3fac385d11c850cc806458337344da698c5e91a5cc4"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\_queue.pyd",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "ce891aac67fa3d5b7880be3c772018ad8ee8eb79669a661ba575161c8b99461a"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\_socket.pyd",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "60f33adecce112666f8b49781e9dfd8c75bcc9aa74a8191e32cbca6610cc60f3"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Tools\\RenderDoc_1.47_64\\_ssl.pyd",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "789568a775ca0faad42acc9d32f5c001c6e349bc10279a49eb98a93c4a8f476d"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\F4SE\\Plugins\\FO4CommunityShaders\\FO4CommunityShaders.toml",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\install-history\\20261114-150015-75235a7f\\69.before",
+      "before_sha256": "eb8f63fd2c8acfa1757f786cb4b9aa191d013d4b302733157b904b620cf65638",
+      "after_sha256": "e7d037431d63a273abb4a76931f982f6a61321cc40ce5da6933333c5c8aeca11"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "phase": "after",
+  "object": "Cube",
+  "faces": 12,
+  "scale": [
+    0.30000001192092896,
+    1.3499999046325684,
+    0.030000030994415283
+  ],
+  "modifiers": [
+    [
+      "Bevel",
+      "BEVEL"
+    ]
+  ],
+  "success": true,
+  "export_faces": 176,
+  "export_triangles": 176,
+  "uv": {
+    "object": "TW export | Cube",
+    "uv": "TW Game UV",
+    "resolution": [
+      2048,
+      2048
+    ],
+    "scope": "Base mesh; world transform included; modifiers not evaluated",
+    "triangles": 176,
+    "density_area_weighted": 1340.1870201349632,
+    "density_min": 1338.0387977918558,
+    "density_median": 1340.3730206611801,
+    "density_max": 1340.5729291657233,
+    "distortion_max": 1.0035659830538064,
+    "degenerate_faces": [],
+    "outside_0_1_faces": [],
+    "distortion_over_2_faces": [],
+    "mirrored_triangles": 0,
+    "overlap_checked": false,
+    "flagged_geometry": []
+  },
+  "source_unchanged": true,
+  "audits": [
+    {
+      "object": "TW UV preparation",
+      "uv": "TW Paint UV",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "scope": "Base mesh; world transform included; modifiers not evaluated",
+      "triangles": 176,
+      "density_area_weighted": 1749.2461427585883,
+      "density_min": 1746.444565270196,
+      "density_median": 1749.4857877373292,
+      "density_max": 1749.6406286279198,
+      "distortion_max": 1.0035565993191524,
+      "degenerate_faces": [],
+      "outside_0_1_faces": [],
+      "distortion_over_2_faces": [],
+      "mirrored_triangles": 0,
+      "overlap_checked": false,
+      "flagged_geometry": []
+    },
+    {
+      "object": "TW export | Cube",
+      "uv": "TW Game UV",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "scope": "Base mesh; world transform included; modifiers not evaluated",
+      "triangles": 176,
+      "density_area_weighted": 1340.1870201349632,
+      "density_min": 1338.0387977918558,
+      "density_median": 1340.3730206611801,
+      "density_max": 1340.5729291657233,
+      "distortion_max": 1.0035659830538064,
+      "degenerate_faces": [],
+      "outside_0_1_faces": [],
+      "distortion_over_2_faces": [],
+      "mirrored_triangles": 0,
+      "overlap_checked": false,
+      "flagged_geometry": []
+    }
+  ],
+  "temporary_data_cleaned": true
+}

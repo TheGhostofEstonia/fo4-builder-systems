@@ -1,0 +1,47 @@
+{
+  "instance": "169968-01DD84969C13256F",
+  "interrupted": {
+    "Copper": 0,
+    "Lead": 0,
+    "Aluminum": 0
+  },
+  "first-break": {
+    "Copper": 1,
+    "Lead": 0,
+    "Aluminum": 0
+  },
+  "lead-depleted": {
+    "Copper": 1,
+    "Lead": 4,
+    "Aluminum": 0
+  },
+  "save": "Save1_00000000S_UPTAssetTest_000000_20261205085805_1_2",
+  "copper-depleted-after-save": {
+    "Copper": 4,
+    "Lead": 4,
+    "Aluminum": 0
+  },
+  "loaded-unequipped": {
+    "Copper": 1,
+    "Lead": 4,
+    "Aluminum": 0
+  },
+  "exhausted-recut": {
+    "Copper": 1,
+    "Lead": 4,
+    "Aluminum": 0
+  },
+  "partial-recut": {
+    "Copper": 2,
+    "Lead": 4,
+    "Aluminum": 0
+  },
+  "rockPixelDifferences": {
+    "savedVsReloaded": {
+      "copper": 0.453,
+      "lead": 0.351,
+      "aluminum": 0.238
+    },
+    "savedVsFurtherMining": 10.978
+  }
+}

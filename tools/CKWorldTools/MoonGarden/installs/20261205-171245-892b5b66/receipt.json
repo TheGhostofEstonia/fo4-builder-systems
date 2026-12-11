@@ -1,0 +1,24 @@
+{
+  "label": "Moon Garden",
+  "state": "installed",
+  "files": [
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\MoonGarden\\MoonReflection.dds",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-171245-892b5b66\\0.before",
+      "before_sha256": "a7c0d541f73f895908d838f1e77106a067b65acafda784519d8b8cec7e352822",
+      "after_sha256": "cd0e643b4ce4e783decf372efcbb40acb5719c58d464680acd955186620b5c04"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\MoonGarden\\StreamMirror.dds",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-171245-892b5b66\\1.before",
+      "before_sha256": "b89d3ca93ed8163ddc41ce7a193d2dc1381d640c11a19124885963f7f04e7ed1",
+      "after_sha256": "1b36d7a8b37671d0373d1fca284e180c2b5906dfc294dcc2a87e0511145994f1"
+    },
+    {
+      "path": "C:\\Users\\taavi\\AppData\\Local\\Fallout4\\loadorder.txt",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-171245-892b5b66\\2.before",
+      "before_sha256": "4519bac25c1a1f9eab6dcfbfc572b89f217635568b726c8d965c8c606aa6d15e",
+      "after_sha256": "55589465a7bba61520deca3bad8bfc9f1b8b1707fb514253ccb650426c914d5c"
+    }
+  ]
+}

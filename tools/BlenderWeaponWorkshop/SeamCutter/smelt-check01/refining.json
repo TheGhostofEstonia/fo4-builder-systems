@@ -1,0 +1,53 @@
+{
+  "instance": "187372-01DD84A02A1C9B22",
+  "inventoryAfterCraft": {
+    "aluminum": {
+      "raw": {
+        "Copper": 1,
+        "Lead": 1,
+        "Aluminum": 0
+      },
+      "refined": {
+        "Copper": 0,
+        "Lead": 0,
+        "Aluminum": 1
+      }
+    },
+    "copper": {
+      "raw": {
+        "Copper": 0,
+        "Lead": 1,
+        "Aluminum": 0
+      },
+      "refined": {
+        "Copper": 1,
+        "Lead": 0,
+        "Aluminum": 1
+      }
+    },
+    "lead": {
+      "raw": {
+        "Copper": 0,
+        "Lead": 0,
+        "Aluminum": 0
+      },
+      "refined": {
+        "Copper": 1,
+        "Lead": 1,
+        "Aluminum": 1
+      }
+    },
+    "no-ore": {
+      "raw": {
+        "Copper": 0,
+        "Lead": 0,
+        "Aluminum": 0
+      },
+      "refined": {
+        "Copper": 1,
+        "Lead": 1,
+        "Aluminum": 1
+      }
+    }
+  }
+}

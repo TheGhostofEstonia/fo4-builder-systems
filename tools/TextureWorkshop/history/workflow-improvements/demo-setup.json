@@ -1,0 +1,11 @@
+{
+  "object": "Cube",
+  "mask": "TW | Cube Concrete - workflow check mask",
+  "maps": [
+    "E:\\000EXTRACT\\SM_Concrete_07\\Materials\\Concrete_07\\MT00183-Rough_Concrete\\T_MT00183_basecolor.dds",
+    "E:\\000EXTRACT\\SM_Concrete_07\\Materials\\Concrete_07\\MT00183-Rough_Concrete\\T_MT00183_roughness.dds",
+    "E:\\000EXTRACT\\SM_Concrete_07\\Materials\\Concrete_07\\MT00183-Rough_Concrete\\T_MT00183_normal.dds",
+    "E:\\000EXTRACT\\SM_Concrete_07\\Materials\\Concrete_07\\MT00183-Rough_Concrete\\T_MT00183_height.dds"
+  ],
+  "paint_before": 0.0
+}

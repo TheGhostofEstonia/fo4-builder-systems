@@ -1,0 +1,168 @@
+{
+  "kind": "gust",
+  "contactClock": 4.57684,
+  "camera": [
+    561,
+    -436,
+    -76,
+    209,
+    59
+  ],
+  "startUptimeMs": 85284953,
+  "expectedImpactUptimeMs": 85287087.32,
+  "frames": [
+    {
+      "file": "Petal-meets-water-00.jpg",
+      "targetAge": -0.8,
+      "stamp": 85286296,
+      "nativeTime": 3.75666,
+      "nativeRadius": 0.0,
+      "nativeAlpha": 0.0,
+      "telemetryUptimeMs": 85286265
+    },
+    {
+      "file": "Petal-meets-water-01.jpg",
+      "targetAge": -0.4,
+      "stamp": 85286703,
+      "nativeTime": 4.1841,
+      "nativeRadius": 0.0,
+      "nativeAlpha": 0.0,
+      "telemetryUptimeMs": 85286703
+    },
+    {
+      "file": "Petal-meets-water-02.jpg",
+      "targetAge": -0.14,
+      "stamp": 85286953,
+      "nativeTime": 4.42325,
+      "nativeRadius": 0.0,
+      "nativeAlpha": 0.0,
+      "telemetryUptimeMs": 85286937
+    },
+    {
+      "file": "Petal-meets-water-03.jpg",
+      "targetAge": 0.02,
+      "stamp": 85287109,
+      "nativeTime": 4.42325,
+      "nativeRadius": 0.0,
+      "nativeAlpha": 0.0,
+      "telemetryUptimeMs": 85286937
+    },
+    {
+      "file": "Petal-meets-water-04.jpg",
+      "targetAge": 0.15,
+      "stamp": 85287250,
+      "nativeTime": 4.66302,
+      "nativeRadius": 2.3706,
+      "nativeAlpha": 0.920535,
+      "telemetryUptimeMs": 85287171
+    },
+    {
+      "file": "Petal-meets-water-05.jpg",
+      "targetAge": 0.28,
+      "stamp": 85287375,
+      "nativeTime": 4.66302,
+      "nativeRadius": 2.3706,
+      "nativeAlpha": 0.920535,
+      "telemetryUptimeMs": 85287171
+    },
+    {
+      "file": "Petal-meets-water-06.jpg",
+      "targetAge": 0.41,
+      "stamp": 85287500,
+      "nativeTime": 4.87607,
+      "nativeRadius": 5.28806,
+      "nativeAlpha": 0.827534,
+      "telemetryUptimeMs": 85287390
+    },
+    {
+      "file": "Petal-meets-water-07.jpg",
+      "targetAge": 0.56,
+      "stamp": 85287656,
+      "nativeTime": 5.08906,
+      "nativeRadius": 7.71063,
+      "nativeAlpha": 0.663838,
+      "telemetryUptimeMs": 85287609
+    },
+    {
+      "file": "Petal-meets-water-08.jpg",
+      "targetAge": 0.72,
+      "stamp": 85287812,
+      "nativeTime": 5.08906,
+      "nativeRadius": 7.71063,
+      "nativeAlpha": 0.663838,
+      "telemetryUptimeMs": 85287609
+    },
+    {
+      "file": "Petal-meets-water-09.jpg",
+      "targetAge": 0.9,
+      "stamp": 85288000,
+      "nativeTime": 5.31572,
+      "nativeRadius": 9.74607,
+      "nativeAlpha": 0.451646,
+      "telemetryUptimeMs": 85287828
+    },
+    {
+      "file": "Petal-meets-water-10.jpg",
+      "targetAge": 1.08,
+      "stamp": 85288171,
+      "nativeTime": 5.52952,
+      "nativeRadius": 11.1531,
+      "nativeAlpha": 0.253157,
+      "telemetryUptimeMs": 85288046
+    },
+    {
+      "file": "Petal-meets-water-11.jpg",
+      "targetAge": 1.26,
+      "stamp": 85288359,
+      "nativeTime": 5.73671,
+      "nativeRadius": 12.0416,
+      "nativeAlpha": 0.0967988,
+      "telemetryUptimeMs": 85288250
+    },
+    {
+      "file": "Petal-meets-water-12.jpg",
+      "targetAge": 1.43,
+      "stamp": 85288531,
+      "nativeTime": 5.96983,
+      "nativeRadius": 12.4823,
+      "nativeAlpha": 0.00420011,
+      "telemetryUptimeMs": 85288484
+    },
+    {
+      "file": "Petal-meets-water-13.jpg",
+      "targetAge": 1.68,
+      "stamp": 85288781,
+      "nativeTime": 6.1708,
+      "nativeRadius": 0.0,
+      "nativeAlpha": 0.0,
+      "telemetryUptimeMs": 85288687
+    },
+    {
+      "file": "Petal-meets-water-14.jpg",
+      "targetAge": 1.98,
+      "stamp": 85289078,
+      "nativeTime": 6.40858,
+      "nativeRadius": 0.0,
+      "nativeAlpha": 0.0,
+      "telemetryUptimeMs": 85288921
+    },
+    {
+      "file": "Petal-meets-water-15.jpg",
+      "targetAge": 2.52,
+      "stamp": 85289609,
+      "nativeTime": 7.03675,
+      "nativeRadius": 0.0,
+      "nativeAlpha": 0.0,
+      "telemetryUptimeMs": 85289546
+    },
+    {
+      "file": "Petal-meets-water-16.jpg",
+      "targetAge": 3.8,
+      "stamp": 85290890,
+      "nativeTime": 8.36805,
+      "nativeRadius": 0.0,
+      "nativeAlpha": 0.0,
+      "telemetryUptimeMs": 85290890
+    }
+  ]
+}

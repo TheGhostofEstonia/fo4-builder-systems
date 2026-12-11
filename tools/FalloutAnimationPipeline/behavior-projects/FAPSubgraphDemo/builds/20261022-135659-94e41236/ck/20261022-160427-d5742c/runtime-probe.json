@@ -1,0 +1,28 @@
+{
+  "metadata": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\behavior-projects\\FAPSubgraphDemo\\builds\\20261022-135659-94e41236\\ck\\20261022-160427-d5742c\\metadata.json",
+  "session": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\test-sessions\\20261022-160531-2fe2ce2c\\session.json",
+  "profile_restored": true,
+  "exit_code": 3765269347,
+  "stopped_at_limit_or_requested": false,
+  "entered_states": [],
+  "missing_states": [
+    "Idle",
+    "Wave",
+    "Dance"
+  ],
+  "state_transitions_verified": false,
+  "gameplay_verified": false,
+  "clip_playback_observed": [],
+  "all_clips_observed": false,
+  "events": [
+    "FAPBehaviorProbe[FAPSubgraphDemo]: register FAP_Entered_Idle = True",
+    "FAPBehaviorProbe[FAPSubgraphDemo]: register FAP_Clip_Idle = True",
+    "FAPBehaviorProbe[FAPSubgraphDemo]: register FAP_Entered_Wave = True",
+    "FAPBehaviorProbe[FAPSubgraphDemo]: register FAP_Clip_Wave = True",
+    "FAPBehaviorProbe[FAPSubgraphDemo]: register FAP_Entered_Dance = True",
+    "FAPBehaviorProbe[FAPSubgraphDemo]: register FAP_Clip_Dance = True",
+    "FAPBehaviorProbe[FAPSubgraphDemo]: REQUEST FAP_Idle",
+    "FAPBehaviorProbe[FAPSubgraphDemo]: ROUTE subgraph"
+  ],
+  "note": "State-entry notifications verify graph activation, not rendered pose quality, collision or production AI behavior."
+}

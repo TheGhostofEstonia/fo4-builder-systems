@@ -1,0 +1,224 @@
+{
+  "kind": "delivery",
+  "ok": true,
+  "bundle": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\QuestGraphExamples\\NativePatterns\\build-delivery-v1",
+  "compiled_scripts": 3,
+  "native_messages": 0,
+  "verify": {
+    "ok": true,
+    "plugin": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\QuestGraphExamples\\NativePatterns\\build-delivery-v1\\CKWTPatternDelivery.esp",
+    "differences": [],
+    "native_records_preserved": true,
+    "gameplay_verified": false,
+    "actual": {
+      "schema": 1,
+      "plugin": "CKWTPatternDelivery.esp",
+      "masters": [
+        "Fallout4.esm"
+      ],
+      "form_id": 16779264,
+      "quest": {
+        "editor_id": "CKWTPatternDelivery",
+        "title": "Native Delivery Example",
+        "priority": 80,
+        "type": 7,
+        "start_game_enabled": false,
+        "run_once": true
+      },
+      "stages": [
+        {
+          "index": 10,
+          "log": "Collect three Stimpaks.",
+          "start": true,
+          "complete": false,
+          "fail": false
+        },
+        {
+          "index": 20,
+          "log": "Deliver three Stimpaks to the courier.",
+          "start": false,
+          "complete": false,
+          "fail": false
+        },
+        {
+          "index": 100,
+          "log": "Medicine delivered.",
+          "start": false,
+          "complete": true,
+          "fail": false
+        }
+      ],
+      "objectives": [
+        {
+          "index": 10,
+          "text": "Collect three Stimpaks",
+          "targets": []
+        },
+        {
+          "index": 20,
+          "text": "Give three Stimpaks to the courier",
+          "targets": [
+            1
+          ]
+        }
+      ],
+      "aliases": [
+        {
+          "id": 0,
+          "name": "Player",
+          "fill": {
+            "kind": "reference",
+            "form": 20
+          },
+          "optional": false
+        },
+        {
+          "id": 1,
+          "name": "CKWTPDeliveryCourier",
+          "fill": {
+            "kind": "reference",
+            "form": 16779281
+          },
+          "optional": false,
+          "allow_dead": true
+        }
+      ],
+      "fragment_script": {
+        "name": "CKWT_CKWTPatternDelive_f3e01ca3_Q",
+        "properties": [],
+        "fragments": [
+          {
+            "stage": 10,
+            "index": 0,
+            "name": "Fragment_Stage_0010_Item_00"
+          },
+          {
+            "stage": 20,
+            "index": 0,
+            "name": "Fragment_Stage_0020_Item_00"
+          },
+          {
+            "stage": 100,
+            "index": 0,
+            "name": "Fragment_Stage_0100_Item_00"
+          }
+        ]
+      },
+      "alias_scripts": {
+        "0": [
+          {
+            "name": "CKWT_CKWTPatternDelive_f3e01ca3_Ie523",
+            "properties": []
+          }
+        ],
+        "1": [
+          {
+            "name": "CKWT_CKWTPatternDelive_f3e01ca3_D0407",
+            "properties": []
+          }
+        ]
+      },
+      "native": {
+        "quest_flags": 256,
+        "stage_flags": {
+          "10": 2,
+          "20": 0,
+          "100": 0
+        },
+        "objective_flags": {
+          "10": 0,
+          "20": 0
+        },
+        "target_flags": [
+          {
+            "objective": 20,
+            "alias": 1,
+            "flags": 0,
+            "keyword": 0
+          }
+        ],
+        "alias_flags": {
+          "0": 0,
+          "1": 16
+        },
+        "extra_subrecords": [],
+        "other_records": [
+          "NPC_",
+          "WRLD",
+          "CELL",
+          "ACHR"
+        ],
+        "base_scripts": [],
+        "delay_time": 0.0,
+        "next_alias_id": 2
+      },
+      "companion_records": [
+        {
+          "signature": "ACHR",
+          "form": 16779281,
+          "flags": 1024,
+          "payload_sha256": "336ed79bfdb435161e0dd4664ff80a73fa24a0ce227094a1de4c2a6f97375be4",
+          "groups": [
+            [
+              "57524c44",
+              0
+            ],
+            [
+              "3c000000",
+              1
+            ],
+            [
+              "a28a0100",
+              6
+            ],
+            [
+              "a28a0100",
+              8
+            ]
+          ]
+        },
+        {
+          "signature": "CELL",
+          "form": 101026,
+          "flags": 1024,
+          "payload_sha256": "68122f89f1fb6cfecc052b58c6431cf4f22ef000ec0dd8bd49f2669191fb58c7",
+          "groups": [
+            [
+              "57524c44",
+              0
+            ],
+            [
+              "3c000000",
+              1
+            ]
+          ]
+        },
+        {
+          "signature": "NPC_",
+          "form": 16779280,
+          "flags": 0,
+          "payload_sha256": "c5129bdb3d57ce8a359dcc8345e8be97223951331141ddce9c6a54c13ef6f9e1",
+          "groups": [
+            [
+              "4e50435f",
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "WRLD",
+          "form": 60,
+          "flags": 16384,
+          "payload_sha256": "e606d916a272fd5428ec08068bd18abd639c7b6234103d8178ee938a6f5667a6",
+          "groups": [
+            [
+              "57524c44",
+              0
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "elapsed_seconds": 14.692
+}

@@ -1,0 +1,21 @@
+{
+  "subject": "Cherry",
+  "source": "Hydra GetNodeWorldTransform in the running Fallout 4 scene",
+  "samplesByNode": {
+    "Trunk_Wood": 67,
+    "Bough02": 67,
+    "Spray02": 67,
+    "Spray02_Blossoms": 67
+  },
+  "blossomVertex": 712,
+  "tipTravelUnits": 0.0,
+  "trunkTravelUnits": 0.0,
+  "positionMeasurement": "world XYZ",
+  "worldRotationRowRange": {
+    "Trunk_Wood": 0.0,
+    "Bough02": 0.0,
+    "Spray02": 0.0,
+    "Spray02_Blossoms": 0.0
+  },
+  "passed": false
+}

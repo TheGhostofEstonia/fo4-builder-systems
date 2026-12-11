@@ -1,0 +1,82 @@
+{
+  "id": "95",
+  "proposal_id": 135,
+  "slug": "95_adhesive_label_ghosts",
+  "material_key": "adhesive_label_ghosts",
+  "material_name": "Adhesive Label Ghosts",
+  "family": "stain",
+  "roughness_base": 0.62,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 0.6,
+  "relief_amplitude_m": 0.0001,
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Pigment remains almost flat; only thin residue and substrate microtexture affect normals.",
+    "relief_range_m": 0.0001,
+    "roughness_range": [
+      0.47635042667388916,
+      0.7249999642372131
+    ],
+    "specular_strength_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+  },
+  "runtime_files": [
+    {
+      "file": "95_adhesive_label_ghosts_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "a46d2d3c1574bb4c758f9312c4e90c489da71e8053281cbebc0d72ae65c5fec2"
+    },
+    {
+      "file": "95_adhesive_label_ghosts_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "6c3f36163b376b118c94e59218a2d29a89998457378b2d65b29aed0747e4996a"
+    },
+    {
+      "file": "95_adhesive_label_ghosts_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "9d565f48100d78896652d0fe73f94aa5951da6042aa061eb37cf1e27a4df0518"
+    }
+  ],
+  "source_sha256": "dfc32f7d128d56ce6d8b75de8dc3f79a240909cf6ef2af6815d16c90287fe9cc",
+  "prompt": "Use case: photorealistic-natural. Original square 2048x2048 game-material BASE COLOR texture: ADHESIVE LABEL GHOSTS on worn muted sage-gray industrial enamel. Several uneven small rectangular outlines from labels removed decades ago, thin translucent yellowed glue films collecting brown grime around edges, patches of slightly cleaner unfaded enamel inside, sparse torn paper flecks and fine scratches. No actual intact labels, writing or symbols. Hyperrealistic late-industrial retrofuturistic decay inspired by Fallout 1. Front orthographic continuous planar material fills image, perfect even neutral diffuse illumination without perspective, directional light, cast shadows, highlights, ambient occlusion or vignette. Seamless edges; varied understated label remnants distributed naturally across surface, no border or frame."
+}

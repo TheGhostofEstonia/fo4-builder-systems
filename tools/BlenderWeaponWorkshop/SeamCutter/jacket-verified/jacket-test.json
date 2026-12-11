@@ -1,0 +1,21 @@
+{
+  "cell": "UPTAssetTest",
+  "session": "208584-01DD84A74622BE62",
+  "recipe": {
+    "ingotsBefore": 1,
+    "ingotsAfter": 0
+  },
+  "stock": {
+    "startHeat": 0.0,
+    "heatPerSecond": 16.0,
+    "lockHeat": 100,
+    "beamSecondsToLock": 6.24192
+  },
+  "bronze": {
+    "startHeat": 0.0,
+    "heatPerSecond": 10.0,
+    "lockHeat": 100,
+    "beamSecondsToLock": 9.99091
+  },
+  "durationRatio": 1.6006148749102838
+}

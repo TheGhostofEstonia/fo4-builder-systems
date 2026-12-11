@@ -1,0 +1,12 @@
+{
+  "label": "M-7 Seam Cutter",
+  "state": "installed",
+  "files": [
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\F4SE\\Plugins\\M7SeamCutter.dll",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\SeamCutter\\installs\\20261205-102752-c44507e5\\0.before",
+      "before_sha256": "a218bd9640b57838e5dedb72a1ce06ef69d56b0a5c17913bf49e0b8098f550bd",
+      "after_sha256": "9ca9a4886aea7c87bf22f913baf09e5ccf5e0badd314f47e35eabf7d940d8496"
+    }
+  ]
+}

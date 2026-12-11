@@ -1,0 +1,87 @@
+DEFAULT: We have lost some logs! reinjecting... lost: 1
+DEFAULT: We have lost some logs! reinjecting... lost: 2
+MASTERFILE:				===========================================================
+MASTERFILE:				GameSetting 'fEnduranceCrippledAPReduction' in file 'Fallout4.esm' is not recognized by the current EXE.
+EDITOR:			KYWD '' (00054BA4)	Editor ID 'WorkshopPowerConnection' for KYWD (00054BA4) is not unique, previous object (000002D0) is type AVIF. Editor ID will be set to 'WorkshopPowerConnectionDUPLICATE000'.
+SYSTEM:			SCEN '010SurvivorSceneReward' (0001C245)	Scene Form ID: (0001C245), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN '010SurvivorSceneReward' (0001C245)	Scene Form ID: (0001C245), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN '010SurvivorSceneReward' (0001C245)	Scene Form ID: (0001C245), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN '010SurvivorSceneReward' (0001C245)	Scene Form ID: (0001C245), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN '010SurvivorSceneReward' (0001C245)	Scene Form ID: (0001C245), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN '011SurvivorLobbyScene2' (0005DFB0)	Scene Form ID: (0005DFB0), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN 'MS09CabotHouseIntroUninvited' (000495D9)	Scene Form ID: (000495D9), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN 'MS09CabotHouseIntroMain' (0004A192)	Scene Form ID: (0004A192), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN 'MS09Mission2MagnoliaScene' (000518D1)	Scene Form ID: (000518D1), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN 'MS09Mission2MagnoliaHamScene' (000518D2)	Scene Form ID: (000518D2), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN 'MS09Mission2MagnoliaAnswer' (00076375)	Scene Form ID: (00076375), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN 'MS09Mission3ParsonsExterior01' (00076377)	Scene Form ID: (00076377), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN 'MS09ParsonsBossRoomFreeLorenzoChoice' (001A8C4C)	Scene Form ID: (001A8C4C), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN 'MS13IntroScene' (00039A36)	Scene Form ID: (00039A36), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN 'MS13IntroFightScene' (001CC898)	Scene Form ID: (001CC898), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN 'DN154_Arlen_020_Intro01' (00031AB1)	Scene Form ID: (00031AB1), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN 'DN154_Arlen_020_Intro01' (00031AB1)	Scene Form ID: (00031AB1), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN 'DN154_Arlen_080_Return' (00031AB2)	Scene Form ID: (00031AB2), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN 'DN154_Arlen_215_AtomatoysCleared' (000BFB3A)	Scene Form ID: (000BFB3A), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN 'DN154_Arlen_020_Intro02' (000ED3CB)	Scene Form ID: (000ED3CB), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN 'DN154_Arlen_020_Intro03' (000ED3CC)	Scene Form ID: (000ED3CC), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN 'DN154_Arlen_020_Intro04' (000ED3CD)	Scene Form ID: (000ED3CD), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN 'DN154_Arlen_020_Precomplete' (000ED402)	Scene Form ID: (000ED402), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN 'DN154_Arlen_210_RecognizeArlen' (00118B05)	Scene Form ID: (00118B05), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN 'DN154_Arlen_200_LeadIn' (001196CF)	Scene Form ID: (001196CF), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN 'BoS201_06_MaxsonStage130' (000486F3)	Scene Form ID: (000486F3), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN 'GoodneighborIntroScene02A' (0003358B)	Scene Form ID: (0003358B), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN 'Min01PrestonIntroCallSturges' (0019E462)	Scene Form ID: (0019E462), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN 'DN053_Virgil_Stage20_Return' (000AECBE)	Scene Form ID: (000AECBE), HoldPackageNextScene set to on load: true
+MASTERFILE:				DefaultObject 'WorkshopForceNewList_DO' in file 'Fallout4.esm' is not recognized by the current EXE.
+MASTERFILE:				DefaultObject 'MapMarkerPotentialVassal_DO' in file 'Fallout4.esm' is not recognized by the current EXE.
+MASTERFILE:			DFOB 'WorkshopForceNewList_DO' (0024A043)	Could not find valid form (0024A042) in init for default object 'WorkshopForceNewList_DO' (0024A043)
+MASTERFILE:			DFOB 'MapMarkerPotentialVassal_DO' (00249FDB)	Could not find valid form (00249FD9) in init for default object 'MapMarkerPotentialVassal_DO' (00249FDB)
+FORMS:			RACE 'HumanRace' (00013746)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint32.dds' on race 'HumanRace' (00013746)
+FORMS:			RACE 'HumanRace' (00013746)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint31.dds' on race 'HumanRace' (00013746)
+FORMS:			RACE 'HumanRace' (00013746)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint30.dds' on race 'HumanRace' (00013746)
+FORMS:			RACE 'HumanRace' (00013746)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint29.dds' on race 'HumanRace' (00013746)
+FORMS:			RACE 'HumanRace' (00013746)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint28.dds' on race 'HumanRace' (00013746)
+FORMS:			RACE 'HumanRace' (00013746)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint27.dds' on race 'HumanRace' (00013746)
+FORMS:			RACE 'HumanRace' (00013746)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint26.dds' on race 'HumanRace' (00013746)
+FORMS:			RACE 'HumanRace' (00013746)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint25.dds' on race 'HumanRace' (00013746)
+FORMS:			RACE 'HumanRace' (00013746)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint24.dds' on race 'HumanRace' (00013746)
+FORMS:			RACE 'HumanRace' (00013746)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint23.dds' on race 'HumanRace' (00013746)
+FORMS:			RACE 'HumanRace' (00013746)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint22.dds' on race 'HumanRace' (00013746)
+FORMS:			RACE 'HumanRace' (00013746)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint21.dds' on race 'HumanRace' (00013746)
+FORMS:			RACE 'HumanRace' (00013746)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint32.dds' on race 'HumanRace' (00013746)
+FORMS:			RACE 'HumanRace' (00013746)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint31.dds' on race 'HumanRace' (00013746)
+FORMS:			RACE 'HumanRace' (00013746)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint30.dds' on race 'HumanRace' (00013746)
+FORMS:			RACE 'HumanRace' (00013746)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint29.dds' on race 'HumanRace' (00013746)
+FORMS:			RACE 'HumanRace' (00013746)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint28.dds' on race 'HumanRace' (00013746)
+FORMS:			RACE 'HumanRace' (00013746)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint27.dds' on race 'HumanRace' (00013746)
+FORMS:			RACE 'HumanRace' (00013746)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint26.dds' on race 'HumanRace' (00013746)
+FORMS:			RACE 'HumanRace' (00013746)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint25.dds' on race 'HumanRace' (00013746)
+FORMS:			RACE 'HumanRace' (00013746)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint24.dds' on race 'HumanRace' (00013746)
+FORMS:			RACE 'HumanRace' (00013746)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint23.dds' on race 'HumanRace' (00013746)
+FORMS:			RACE 'HumanRace' (00013746)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint22.dds' on race 'HumanRace' (00013746)
+FORMS:			RACE 'HumanRace' (00013746)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint21.dds' on race 'HumanRace' (00013746)
+FORMS:			RACE 'FAPLinkedSubgraphRace' (02000800)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint32.dds' on race 'FAPLinkedSubgraphRace' (02000800)
+FORMS:			RACE 'FAPLinkedSubgraphRace' (02000800)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint31.dds' on race 'FAPLinkedSubgraphRace' (02000800)
+FORMS:			RACE 'FAPLinkedSubgraphRace' (02000800)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint30.dds' on race 'FAPLinkedSubgraphRace' (02000800)
+FORMS:			RACE 'FAPLinkedSubgraphRace' (02000800)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint29.dds' on race 'FAPLinkedSubgraphRace' (02000800)
+FORMS:			RACE 'FAPLinkedSubgraphRace' (02000800)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint28.dds' on race 'FAPLinkedSubgraphRace' (02000800)
+FORMS:			RACE 'FAPLinkedSubgraphRace' (02000800)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint27.dds' on race 'FAPLinkedSubgraphRace' (02000800)
+FORMS:			RACE 'FAPLinkedSubgraphRace' (02000800)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint26.dds' on race 'FAPLinkedSubgraphRace' (02000800)
+FORMS:			RACE 'FAPLinkedSubgraphRace' (02000800)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint25.dds' on race 'FAPLinkedSubgraphRace' (02000800)
+FORMS:			RACE 'FAPLinkedSubgraphRace' (02000800)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint24.dds' on race 'FAPLinkedSubgraphRace' (02000800)
+FORMS:			RACE 'FAPLinkedSubgraphRace' (02000800)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint23.dds' on race 'FAPLinkedSubgraphRace' (02000800)
+FORMS:			RACE 'FAPLinkedSubgraphRace' (02000800)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint22.dds' on race 'FAPLinkedSubgraphRace' (02000800)
+FORMS:			RACE 'FAPLinkedSubgraphRace' (02000800)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint21.dds' on race 'FAPLinkedSubgraphRace' (02000800)
+FORMS:			RACE 'FAPLinkedSubgraphRace' (02000800)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint32.dds' on race 'FAPLinkedSubgraphRace' (02000800)
+FORMS:			RACE 'FAPLinkedSubgraphRace' (02000800)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint31.dds' on race 'FAPLinkedSubgraphRace' (02000800)
+FORMS:			RACE 'FAPLinkedSubgraphRace' (02000800)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint30.dds' on race 'FAPLinkedSubgraphRace' (02000800)
+FORMS:			RACE 'FAPLinkedSubgraphRace' (02000800)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint29.dds' on race 'FAPLinkedSubgraphRace' (02000800)
+FORMS:			RACE 'FAPLinkedSubgraphRace' (02000800)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint28.dds' on race 'FAPLinkedSubgraphRace' (02000800)
+FORMS:			RACE 'FAPLinkedSubgraphRace' (02000800)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint27.dds' on race 'FAPLinkedSubgraphRace' (02000800)
+FORMS:			RACE 'FAPLinkedSubgraphRace' (02000800)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint26.dds' on race 'FAPLinkedSubgraphRace' (02000800)
+FORMS:			RACE 'FAPLinkedSubgraphRace' (02000800)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint25.dds' on race 'FAPLinkedSubgraphRace' (02000800)
+FORMS:			RACE 'FAPLinkedSubgraphRace' (02000800)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint24.dds' on race 'FAPLinkedSubgraphRace' (02000800)
+FORMS:			RACE 'FAPLinkedSubgraphRace' (02000800)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint23.dds' on race 'FAPLinkedSubgraphRace' (02000800)
+FORMS:			RACE 'FAPLinkedSubgraphRace' (02000800)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint22.dds' on race 'FAPLinkedSubgraphRace' (02000800)
+FORMS:			RACE 'FAPLinkedSubgraphRace' (02000800)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint21.dds' on race 'FAPLinkedSubgraphRace' (02000800)
+ANIMATION:			RACE 'FAPLinkedSubgraphRace' (02000800)	Could not load stance data for base graph 'Actors\FAPLinkedSubgraph\Behaviors\FAPLinkedSubgraphCore.hkx' (6025882633984302444) on race 'FAPLinkedSubgraphRace' (02000800)

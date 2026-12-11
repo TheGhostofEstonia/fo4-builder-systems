@@ -1,0 +1,108 @@
+{
+  "label": "Moon Garden",
+  "state": "installed",
+  "files": [
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\RiverPetals\\East01.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-173147-0e848301\\0.before",
+      "before_sha256": "68cf729f75940ff1db901ff3daab98bf6fed2ea2f6fb2492b12432096c0bf495",
+      "after_sha256": "0919f9394032eebe4b0685d0382ba0d2dfb3c6dd19f5c2c464d738e5d5c143bb"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\RiverPetals\\East02.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-173147-0e848301\\1.before",
+      "before_sha256": "ec890867e4d9cfafea82775ccd224929c1d2bd16dc802cd626eecc0b63a1d97a",
+      "after_sha256": "df3aa2a83b127502eddece2ee70b1d3c6c7d89ce0757b2f275349939397c3533"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\RiverPetals\\East03.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-173147-0e848301\\2.before",
+      "before_sha256": "db7f348a76e078dca838e3cd79f5a2af946fa622b17db65e58fa56a51478e49a",
+      "after_sha256": "3a80c1544178c979adc58c6f615aba89aaba0c3b5a61eadcba10e172e3702d39"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\RiverPetals\\East04.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-173147-0e848301\\3.before",
+      "before_sha256": "a16dfcca5f3183ba1f2744ca6544e6de5a1c36680f764972f9f42daa723658b4",
+      "after_sha256": "431e4b3a21b4ff05ab3db6f06168aa32685e25051e976cc74f9051178f78b557"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\RiverPetals\\East05.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-173147-0e848301\\4.before",
+      "before_sha256": "191b4551e90fb16cc7f37110e269b47be454eee24a92b20597cf6ab29e9cd4b2",
+      "after_sha256": "ea849690d2890bf7437ab1a5bbcea5f55303cbee038811a11b91921cef6ec76e"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\RiverPetals\\East06.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-173147-0e848301\\5.before",
+      "before_sha256": "e72827fbce4cfb28c94c3d59260d40e00aac1cbafbec73fd13bc2b7f3c3a1f3a",
+      "after_sha256": "a89829dba2a947c027e6f0c6946989f4e9452a2061e6dcca30e307080ad79c3e"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\RiverPetals\\Fork01.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-173147-0e848301\\6.before",
+      "before_sha256": "1a1eb0dcc42752271694bb78361b4222c3292c239bb8f883faa7c626c42aaa81",
+      "after_sha256": "870ee8c3f60051143d90142ae87c4c55a163861511f19891f52a0177182d99bc"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\RiverPetals\\Fork02.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-173147-0e848301\\7.before",
+      "before_sha256": "69a86685d87d33b7f6b639a89b15b42eae9b02d5bd4139b8d80c0908ab318c69",
+      "after_sha256": "ab903d0f53203036fcb73826d190417dc5428f00f8dced990c4e6922b9be63d4"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\RiverPetals\\South01.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-173147-0e848301\\8.before",
+      "before_sha256": "d2056ab0fbf23cd49ca1ad00c739afefc5c514aa155638ce2ba254fccdd94fc2",
+      "after_sha256": "9cb5d82c77172c6964148c23d13efe99ed7558a89af8cbf509061d9efa1ddab5"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\RiverPetals\\South02.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-173147-0e848301\\9.before",
+      "before_sha256": "28b9c0719c2a910ea5634e4a18f3d841372c897d06a5e6a8447882d34af84eb7",
+      "after_sha256": "bfe7e16f9227fc972c7e1919df37f9bd57fa82db56722946edda040e82054f0d"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\RiverPetals\\West01.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-173147-0e848301\\10.before",
+      "before_sha256": "bb335039cda905eee846d1d7d039e41a7d1eb2972b1b6fbf26ce871ebf0f49cd",
+      "after_sha256": "d5977f8cad00b9e175d5cfd1014e50df96e711645c2149fadc409cf5614e8db6"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\RiverPetals\\West02.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-173147-0e848301\\11.before",
+      "before_sha256": "ac1eac019a17ca7340d8cdd9f50803c706ec33e9704bdb2f8afc64751f50e7fc",
+      "after_sha256": "83cc5a74708517fc69c942e05fe788cd61f096582a0534960e71d72106d70eff"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\RiverPetals\\West03.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-173147-0e848301\\12.before",
+      "before_sha256": "f9e38c40919ab3b367bca6148c5d8273587ab10627fd2ed2b2611c74d596db89",
+      "after_sha256": "5a60f27d1e68d4689f6382db72533e8fe5dfad82c2f684f702e6375508c59a64"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\RiverPetals\\West04.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-173147-0e848301\\13.before",
+      "before_sha256": "a1ff8fb67817df8f3e8ce16f3a3bbe3297143ffd33a7fc5eaa23c8af681bfc2e",
+      "after_sha256": "a5a50a36bcfefcf12dfe6ad175ac2a4903e983b30d9937a92b7c1404b02da7a5"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\RiverPetals\\West05.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-173147-0e848301\\14.before",
+      "before_sha256": "a2c9f876c71145218ff18229cfbad32845eca244ed466167b915459730789d62",
+      "after_sha256": "6bac3fcff0f80e011bee8c9a04b972b025a2fcdf2b80b4ddd5ee45d962cfec40"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\RiverPetals\\West06.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-173147-0e848301\\15.before",
+      "before_sha256": "0c1d9a0eaa1282c5af2b177d1c104eb9c44da38ca239f8ad901126a6a917df8a",
+      "after_sha256": "2388dd4091a76a869f7a69a1c76949ccf05873626ba1d3bbc9b407480c079b50"
+    },
+    {
+      "path": "C:\\Users\\taavi\\AppData\\Local\\Fallout4\\loadorder.txt",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-173147-0e848301\\16.before",
+      "before_sha256": "4519bac25c1a1f9eab6dcfbfc572b89f217635568b726c8d965c8c606aa6d15e",
+      "after_sha256": "55589465a7bba61520deca3bad8bfc9f1b8b1707fb514253ccb650426c914d5c"
+    }
+  ]
+}

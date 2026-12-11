@@ -1,0 +1,18 @@
+{
+  "label": "Moon Garden",
+  "state": "installed",
+  "files": [
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\F4SE\\Plugins\\MoonGardenRuntime.dll",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-183729-d8a2dfa2\\0.before",
+      "before_sha256": "adeb7c77ae030784672dd3099154647dc85176f1d5a6201ce56df3899de84039",
+      "after_sha256": "5a8fbcaab9302dee0c6529afdcd9e494cf91ecb7e53362ce21c23bbe1276685b"
+    },
+    {
+      "path": "C:\\Users\\taavi\\AppData\\Local\\Fallout4\\loadorder.txt",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-183729-d8a2dfa2\\1.before",
+      "before_sha256": "4519bac25c1a1f9eab6dcfbfc572b89f217635568b726c8d965c8c606aa6d15e",
+      "after_sha256": "55589465a7bba61520deca3bad8bfc9f1b8b1707fb514253ccb650426c914d5c"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "version": "2.10.2",
+  "failed_snapshot_completed": true,
+  "source_images_byte_exact": {
+    "count": 18,
+    "byte_exact": true,
+    "evidence": "verification.log"
+  },
+  "dds": [],
+  "job_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\bake-memory\\Tools\\TextureWorkshop\\bake-jobs\\20261120-152936-jf9oalij",
+  "live_edits_preserved": true,
+  "isolated_install_passed": true,
+  "bundle": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\bake-memory\\Corrected2K_v001"
+}

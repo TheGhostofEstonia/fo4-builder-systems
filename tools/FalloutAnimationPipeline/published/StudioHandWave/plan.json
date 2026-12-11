@@ -1,0 +1,27 @@
+{
+  "identifier": "StudioHandWave",
+  "plugin": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\published\\StudioHandWave\\FAP_StudioHandWave.esp",
+  "plugin_sha256": "900cb0bb63cfb7252ee9c5b92a97bad71b5b43d40475faacaea450d088c6eca9",
+  "script_sha256": "38049827839c96cab12963c52fc1dfc19f93f588eef41138ab8fab9da1d8da89",
+  "source_script_sha256": "677c4f020cac501df22f49a74ba0e555c0dd261c66cc708a5b75e6500d931d9f",
+  "masters": [
+    "Fallout4.esm",
+    "FAPAnimationLab.esp"
+  ],
+  "source_plugin": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\FAPAnimationLab.esp",
+  "source_sha256": "97e9fed14b5932d395031b42cd46b2f581edb8d69aee5b2b3a4ece8607ed42d9",
+  "npc": "01000801",
+  "npc_editor_id": "FAPLabActor",
+  "idle": "StudioHandWaveIdle",
+  "idle_form": "02000800",
+  "animation": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\exports\\StudioHandWave.hkx",
+  "animation_sha256": "1cd9eccb55711056f98663d70085c82bceae3786403582a16ab8e33b028b8e70",
+  "animation_path": "Actors\\Character\\Animations\\FAPPublished\\StudioHandWave.hkx",
+  "duration": 4.0,
+  "repeat_seconds": 5.0,
+  "repeat": true,
+  "destination": null,
+  "scope": "NPC base override affects every instance of this base; unrelated scripts and AI packages are retained",
+  "root_motion_behavior": "Extracted data can be published and probed; behavior graph support is not generated",
+  "runtime_verified": false
+}

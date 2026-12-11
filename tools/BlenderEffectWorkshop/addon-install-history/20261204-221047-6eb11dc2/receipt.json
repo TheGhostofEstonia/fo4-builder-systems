@@ -1,0 +1,30 @@
+{
+  "label": "Install Fallout 4 Effect Workshop",
+  "state": "installed",
+  "files": [
+    {
+      "path": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\fo4_effect_workshop\\atlas.py",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "af0074d53208bdc5cf174e7388807c8824df40f75fd4c7ef88c0dbe028563a05"
+    },
+    {
+      "path": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\fo4_effect_workshop\\native.py",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "8e71a69444bbec1f53e1325fec47c1d0af0f308a26e3997cdd897f2a3746189d"
+    },
+    {
+      "path": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\fo4_effect_workshop\\publish.py",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "37ac91bba4bf2ab933ea7f4ca4a9508b92b9c27eccaa541b42aec2cd417e6bae"
+    },
+    {
+      "path": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\fo4_effect_workshop\\__init__.py",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "eb9c13ae204b10b6ce36de5213e079577f5f505df4c563288d0f8a657bbdc8f5"
+    }
+  ]
+}

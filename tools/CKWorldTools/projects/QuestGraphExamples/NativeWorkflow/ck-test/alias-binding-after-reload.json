@@ -1,0 +1,12 @@
+{
+  "quest": "CKWTNativeWorkflow",
+  "alias_id": 0,
+  "name": "Player",
+  "reference": "Ref: 'PlayerRef' (00000014) to NPC_ 'Player' (00000007)",
+  "scripts": [
+    [
+      "CKWT_CKWTNativeWorkflo_c7decd68_A0"
+    ]
+  ],
+  "after_ck_save_and_reload": true
+}

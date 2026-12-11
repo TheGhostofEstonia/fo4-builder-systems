@@ -1,0 +1,33 @@
+{
+ "label": "ab8-cap60-r1",
+ "changes": [
+  "Data/MCM/Settings/Upscaling.ini:Presentation:iOutputFPSLimit=60"
+ ],
+ "runs": [
+  {
+   "run": 1,
+   "cell": "sanctuaryext",
+   "launched": "22:07:42",
+   "data_ready_s": 30.9,
+   "command_at_s": 40.0,
+   "coc_to_ingame_s": 6.7,
+   "ce_lines": [
+    "#1 startup: 27.12 s, 0 frames shown, 0 skipped, 0.00 s inside Present, fast task wait on, texture inflate 1 MB in 0.00 s (0 MB by workers), LZ4 archive data 0 MB in 0.00 s, read 1827 MB (0 MB read ahead), string cache off, absent-string filter 1578522 walks skipped (24661 checked, 0 wrong), block lookups 7234004 hinted / 16926 walked (114823 checked, 0 wrong), lines 1339925 from buffer / 3225 by byte, link checks 53432 indexed / 0 walked, form list removals 1115 (48894788 entries compared), shader cache 9 hits / 0 compiled, INI reads 7251 cached / 0 by Windows, 7251 file checks, passes off",
+    "#2 loading_screen: 5.98 s, 23 frames shown, 0 skipped, 0.02 s inside Present, fast task wait on, texture inflate 985 MB in 0.43 s (717 MB by workers), LZ4 archive data 48 MB in 0.02 s, read 1773 MB (778 MB read ahead), string cache off, absent-string filter 17599 walks skipped (274 checked, 0 wrong), block lookups 1636811 hinted / 28234 walked (25981 checked, 0 wrong), lines 0 from buffer / 64 by byte, link checks 161 indexed / 0 walked, form list removals 562 (3789566 entries compared), shader cache 0 hits / 0 compiled, INI reads 0 cached / 0 by Windows, 0 file checks, passes off",
+    "#2 after load: 342 frames in 10.0 s, longest frame 923 ms, shader cache 14 hits / 0 compiled"
+   ],
+   "loading_screen_s": 5.98,
+   "read_mb": 1773,
+   "ce_startup_s": 27.12,
+   "after_longest_frame_ms": 923,
+   "dialogs": [
+    {
+     "title": "F4SE Plugin Loader (0.7.9)",
+     "text": "A mod you have installed contains a DLL plugin that has failed to load correctly. If a new version of Fallout was just released, the plugin needs to be updated. Please check the mod's webpage for updates. This is not a problem with F4SE.\n\nHHS.dll: disabled, incompatible with current version of the game\n\nContinuing to load may result in lost save data or other undesired behavior.\nExit game? (yes highly suggested)",
+     "answered": "No"
+    }
+   ],
+   "missing_saves": []
+  }
+ ]
+}

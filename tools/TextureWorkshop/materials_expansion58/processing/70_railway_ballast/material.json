@@ -1,0 +1,82 @@
+{
+  "id": "70",
+  "proposal_id": 52,
+  "slug": "70_railway_ballast",
+  "material_key": "railway_ballast",
+  "material_name": "Railway Ballast",
+  "family": "ground",
+  "roughness_base": 0.94,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 1.2,
+  "relief_amplitude_m": 0.024,
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Local stone/aggregate crowns above narrow recesses; color hue does not determine height.",
+    "relief_range_m": 0.024,
+    "roughness_range": [
+      0.9319999814033508,
+      0.9900000095367432
+    ],
+    "specular_strength_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+  },
+  "runtime_files": [
+    {
+      "file": "70_railway_ballast_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "5aabb60f0b543d97f44b36b1a082c0cf29cb3c78810aa11dc897203d1228e212"
+    },
+    {
+      "file": "70_railway_ballast_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "a8aa8235cbbea29982470462772bb27b8473222f813ff6a630c3c4f5bfb75356"
+    },
+    {
+      "file": "70_railway_ballast_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "8c3e637396f69fb0824704599e0b4b1f1913803f400a30a274c2a08417650907"
+    }
+  ],
+  "source_sha256": "639a314569bb63ddec764bc71900f243a856c28cf7078de34019ad16f71cf8c0",
+  "prompt": "Use case: photorealistic-natural. Asset type: seamless game material BASE COLOR texture, square 2048x2048. Subject: old railway ballast, tightly packed angular crushed basalt and granite aggregate, varied 3-6 cm fractured stones, charcoal gray, dirty granite beige, oxidized iron flecks, soot and sandy fines between stones with only tiny sparse dried weed fragments. A ground material filling the whole square, no rails or sleepers. Hyperrealistic real material microstructure, grounded muted industrial retrofuturism inspired by Fallout 1, original not copied. Orthographic straight-down planar scan, even flat neutral diffuse illumination for albedo, no directional light, shadows, baked ambient occlusion, specular highlights, perspective, borders, labels or objects. Believable nonuniform weathering. Opposite edges should tile seamlessly."
+}

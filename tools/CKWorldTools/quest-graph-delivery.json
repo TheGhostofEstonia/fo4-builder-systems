@@ -1,0 +1,293 @@
+{
+  "schema": 1,
+  "updated_utc": "2026-11-17T20:41:34.739486+00:00",
+  "installed": true,
+  "product": "CK World Tools visual quest workspace",
+  "implementation": "Native C++20 / Win32 / GDI; installed Bethesda compiler preflight; CK owns actual records",
+  "launcher": {
+    "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\CKWorldTools.exe",
+    "sha256": "451eb7ada57a56de8c345fca18903b0fc6b8cbac34617f068ce9658ba95bd6be"
+  },
+  "bridge": {
+    "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\CKPEPlugins\\CKWorldTools.dll",
+    "sha256": "de5590ccddcb172bd0616abeef8c4b05cf88c6a284b79b8be93b2439799207fb"
+  },
+  "open_workflow": [
+    "Launch CKWorldTools.exe",
+    "Open a named native quest",
+    "Quest Workbench...",
+    "Open visual graph"
+  ],
+  "guide": {
+    "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\QUEST_WORKBENCH.md",
+    "sha256": "585151091611873de562a2eb8bd3495176ff15d5bb9283c56fff886f8f77ab32"
+  },
+  "example": {
+    "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\QuestGraphExamples\\StationJourney.ckquest",
+    "sha256": "82e48b9709f0b6c666502d6470116e3951799000f448f6764766a701b1860d34"
+  },
+  "preview": {
+    "path": "C:\\Users\\taavi\\source\\fo4-roadmap-work\\quest-authoring-v4\\quest-graph-preview.png",
+    "sha256": "a72035845c00abaefd9269bc884de9da344f9a8501e957ef5e06af587ad63a88"
+  },
+  "implemented": [
+    "Eight graph node types and four link kinds",
+    "Nine explicit action types and conditional fragments",
+    "Native stage/objective page import",
+    "Reference cards, typed Data drops and named target selectors",
+    "Subgraph copy/paste with fresh IDs and target remapping",
+    "Reusable selection blocks and station journey template",
+    "Undo/redo, search, notes, pan/zoom, multiple selection and keyboard commands",
+    "Validation navigation and complete issue messages",
+    "Generated source/property preview and guarded native stage-fragment insertion",
+    "Bounded UTF-8 workspace persistence and recovery",
+    "Stable native quest ownership and recovery when logical windows close",
+    "Source-mapped asynchronous Bethesda Papyrus preflight with timeout/cancel and isolated retained evidence",
+    "Typed generated-property dependency manifest and case-insensitive property type conflict detection",
+    "Immutable offline quest walkthrough with manual branches, native boundaries and bounded trace",
+    "Verified current native stage/objective page comparison and fresh-snapshot missing-row import",
+    "Saved-versus-current change impact review with bounded affected-fragment analysis",
+    "Deterministic dependency layout with cycle handling and selected scope",
+    "Typed graph renumbering and conservative token-aware property/alias renaming",
+    "Cancellable bounded branch coverage analysis with manual witnesses and objective conflict review",
+    "Three-way workspace merge with explicit field, identity, deletion and execution-order conflicts"
+  ],
+  "native_workflow": [
+    "Create actual stages, objectives, aliases, scenes and responses in existing CK editors",
+    "Configure native advanced conditions, fill methods, voice settings and script properties",
+    "Use CK Compile, Apply/OK and Save after reviewing inserted fragments"
+  ],
+  "proofs": {
+    "build": {
+      "path": "C:\\Users\\taavi\\source\\fo4-roadmap-work\\creature-authoring-v1\\native-build-proof.json",
+      "sha256": "0842b6711a85b8128c29fd0a95d26ab419025fc68ad8d1ad74154bd5ce2cc9b4"
+    },
+    "native_log": {
+      "path": "C:\\Users\\taavi\\source\\fo4-roadmap-work\\creature-authoring-v1\\native-build.log",
+      "sha256": "386135430f8eadebca06a8226d10acdc6dff7bfec04ae866d04b19cba82ba31e"
+    },
+    "installed": {
+      "path": "C:\\Users\\taavi\\source\\fo4-roadmap-work\\creature-authoring-v1\\installed-verification.json",
+      "sha256": "287c91da75fd45df7ffe685e3c4174f672f4d5f17409c49980d8ee04f7bb0dc9"
+    },
+    "ui_integration": {
+      "path": "C:\\Users\\taavi\\source\\fo4-roadmap-work\\quest-authoring-v4\\ui-integration-proof.json",
+      "sha256": "a768c3f869d7c6c9816ba1ca98dcdd656b9c56515b65511f00f2ba5067f044ec"
+    },
+    "changes": {
+      "path": "C:\\Users\\taavi\\source\\fo4-roadmap-work\\quest-authoring-v4\\changes-proof.json",
+      "sha256": "6123149651fa93d0996176b46e65bb0b55758e853448b31f16f6fdd24b6da42b"
+    },
+    "editing": {
+      "path": "C:\\Users\\taavi\\source\\fo4-roadmap-work\\quest-authoring-v4\\editing-proof.json",
+      "sha256": "1f3200c09fd2ed7a51bcbe9bf4378985d0e992dc7b183e130c1ec9ce6bacb9d0"
+    },
+    "coverage": {
+      "path": "C:\\Users\\taavi\\source\\fo4-roadmap-work\\quest-authoring-v4\\coverage-proof.json",
+      "sha256": "c718c2f51750f8d7062f52fe1651907df01786764f5b6afb87f71176143e87b1"
+    }
+  },
+  "verification": {
+    "full_native_build_and_regressions": true,
+    "source_identity_stable": true,
+    "ui_owned_window_tests": true,
+    "model_checks": 256,
+    "native_card_checks": 164,
+    "native_binding_checks": 485,
+    "workbench_checks": 1385,
+    "reconciliation_model_checks": 29,
+    "preflight_offline_checks": 53,
+    "preflight_installed_compiler_checks": 99,
+    "walkthrough_engine_checks": 616,
+    "walkthrough_ui_checks": 52,
+    "ui_standard_run_checks": 206,
+    "ui_preview_run_checks": 245,
+    "actual_generated_fragment_compilations": 10,
+    "visual_preview_inspected": true,
+    "live_ck_authoring_tested": false,
+    "live_ck_save_reopen_tested": false,
+    "gameplay_tested": false,
+    "all_five_tools_integrated": true,
+    "mutating_tools_one_undo_step_verified": true,
+    "stale_preview_refusal_verified": true,
+    "post_refactor_bethesda_compilation": true,
+    "max_graph_analysis_measured": true,
+    "changes_model_checks": 61,
+    "changes_ui_checks": 137,
+    "editing_engine_checks": 33017,
+    "editing_ui_checks": 73,
+    "prior_compiler_integration_evidence": 166
+  },
+  "rollback_receipt": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\install-history\\20261117-214847-15bccd3a\\receipt.json",
+  "research": [
+    {
+      "source": "Installed Bethesda Quest.psc, Scene.psc, ReferenceAlias.psc and TopicInfo.psc",
+      "files": [
+        {
+          "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Scripts\\Source\\Base\\Quest.psc",
+          "sha256": "6414f8468913bd6897995fe9f0d0ff2b3c9dda13ad05caa57a05464af93ba777"
+        },
+        {
+          "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Scripts\\Source\\Base\\Scene.psc",
+          "sha256": "f449d1ca7495e2ad3a6d8096fc727cb97a5f29560aa497c50e1f4a2859f0fbd1"
+        },
+        {
+          "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Scripts\\Source\\Base\\ReferenceAlias.psc",
+          "sha256": "e003ee218e29857ef36d9095b06243474a6f957247879df6d36daae6728f8bb5"
+        },
+        {
+          "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Scripts\\Source\\Base\\TopicInfo.psc",
+          "sha256": "9dd2ac73d0951266c1e28d065eae40f6dba1848db560321657c4b9f24c209644"
+        }
+      ]
+    },
+    {
+      "source": "Existing exact-build native dialog/record ownership research",
+      "path": "C:\\Users\\taavi\\source\\fo4-roadmap-work\\quest-authoring"
+    },
+    {
+      "source": "xEdit FO4 record definitions",
+      "url": "https://github.com/TES5Edit/TES5Edit/blob/dev-4.1.6/Core/wbDefinitionsFO4.pas"
+    },
+    {
+      "source": "Microsoft Win32 owned-window destruction order",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-destroywindow"
+    }
+  ],
+  "revision": "quest-authoring-v4+creature-entry-v1",
+  "ideas_review": [
+    {
+      "idea": "Papyrus preflight and dependency auditing",
+      "status": "implemented"
+    },
+    {
+      "idea": "Offline quest flow walkthrough",
+      "status": "implemented"
+    },
+    {
+      "idea": "Native stage/objective reconciliation",
+      "status": "implemented"
+    },
+    {
+      "idea": "Saved-versus-current change impact review",
+      "status": "implemented"
+    },
+    {
+      "idea": "Dependency-aware graph layout and navigation",
+      "status": "implemented"
+    },
+    {
+      "idea": "Safe graph refactoring",
+      "status": "implemented"
+    },
+    {
+      "idea": "Bounded branch coverage analysis",
+      "status": "implemented"
+    },
+    {
+      "idea": "Three-way workspace merge",
+      "status": "implemented"
+    }
+  ],
+  "advanced_controls": [
+    "Preview / insert stage fragment... > Papyrus preflight",
+    "Walkthrough...",
+    "Compare CK page...",
+    "Tools... > Review changes and affected fragments...",
+    "Tools... > Arrange graph dependencies...",
+    "Tools... > Rename / renumber graph bindings...",
+    "Tools... > Analyze branch coverage...",
+    "Tools... > Merge another workspace (three-way)..."
+  ],
+  "previews": [
+    {
+      "path": "C:\\Users\\taavi\\source\\fo4-roadmap-work\\quest-authoring-v4\\quest-graph-preview.png",
+      "sha256": "a72035845c00abaefd9269bc884de9da344f9a8501e957ef5e06af587ad63a88"
+    },
+    {
+      "path": "C:\\Users\\taavi\\source\\fo4-roadmap-work\\quest-authoring-v4\\quest-impact-preview.png",
+      "sha256": "34e2901cd7863e800a8c0adc4bdf926dbb1672a18cd974aaf5eab280b0caf2d8"
+    },
+    {
+      "path": "C:\\Users\\taavi\\source\\fo4-roadmap-work\\quest-authoring-v4\\quest-layout-preview.png",
+      "sha256": "7aa679877e6a385652586284d2cd6d42b68884b3a2e51182d4f2a4cf2f61af47"
+    },
+    {
+      "path": "C:\\Users\\taavi\\source\\fo4-roadmap-work\\quest-authoring-v4\\quest-refactor-preview.png",
+      "sha256": "adbe12d2ea9331b432fb133807381758d6ece87707eeb706e0b4c1b9cd53f0d4"
+    },
+    {
+      "path": "C:\\Users\\taavi\\source\\fo4-roadmap-work\\quest-authoring-v4\\quest-coverage-preview.png",
+      "sha256": "4df891ea4bc2d47674ab2b9de74da19e11d5e9c114156e764e57008ca3ecae3b"
+    },
+    {
+      "path": "C:\\Users\\taavi\\source\\fo4-roadmap-work\\quest-authoring-v4\\quest-merge-preview.png",
+      "sha256": "37b191b63db56da6ed20a5ca56502232eae8fec52a8f54e33af2b3776ede9e1b"
+    }
+  ],
+  "boundaries": [
+    "Compiler preflight checks an isolated Quest wrapper, not native property assignments or gameplay.",
+    "Walkthrough records requested effects and manual choices, not Papyrus VM or native event simulation.",
+    "Native comparison establishes presence by quest/page/index, not stable record identity or renumbering.",
+    "Native CK Compile, Apply/OK and Save remain explicit. No game records were modified.",
+    "Tools edit authoring workspaces only; native CK records and external scripts remain explicit authoring work.",
+    "Refactoring preserves foreign/shadowed/ambiguous source uses for manual review.",
+    "Merge requires an explicitly chosen common ancestor and shared stable-ID lineage.",
+    "Coverage assumes manual Boolean choices and reports limits/unknowns; it does not prove gameplay reachability."
+  ],
+  "added_in_this_revision": [
+    "Saved-versus-current change impact review with bounded affected-fragment analysis",
+    "Deterministic dependency layout with cycle handling and selected scope",
+    "Typed graph renumbering and conservative token-aware property/alias renaming",
+    "Cancellable bounded branch coverage analysis with manual witnesses and objective conflict review",
+    "Three-way workspace merge with explicit field, identity, deletion and execution-order conflicts"
+  ],
+  "prior_revision_evidence": {
+    "build": {
+      "path": "C:\\Users\\taavi\\source\\fo4-roadmap-work\\quest-authoring-v3\\native-build-proof.json",
+      "sha256": "70c56bf9e2820aec1967926c6fee1e86117a4600236693856ed13f67c2fcda5a"
+    },
+    "native_log": {
+      "path": "C:\\Users\\taavi\\source\\fo4-roadmap-work\\quest-authoring-v3\\native-build.log",
+      "sha256": "b30faf9e289037b8fd6d933d9c39584a5109c54fb9a247d96c26c37a0d31c931"
+    },
+    "installed": {
+      "path": "C:\\Users\\taavi\\source\\fo4-roadmap-work\\quest-authoring-v3\\installed-verification.json",
+      "sha256": "697f1229a2a17cdc9aca01e9140e58efef88a52eace4a59b9ab99060d2283a82"
+    },
+    "papyrus": {
+      "path": "C:\\Users\\taavi\\source\\fo4-roadmap-work\\quest-authoring-v3\\papyrus-proof.json",
+      "sha256": "e0ed87e4a53c485a8b4e70ca651948edd2912f1ecfc49e12ed3be75e5579d675"
+    },
+    "preflight": {
+      "path": "C:\\Users\\taavi\\source\\fo4-roadmap-work\\quest-authoring-v3\\preflight-proof.json",
+      "sha256": "04a4c8102352555e52bcc1be032c97e9786dae64b104cfffe41ed610e14ac65f"
+    },
+    "walkthrough": {
+      "path": "C:\\Users\\taavi\\source\\fo4-roadmap-work\\quest-authoring-v3\\walkthrough-proof.json",
+      "sha256": "e031dd75c39c9a9ef3522cfa9fc117250da749d9f9c04bd3ee33a7c6f32a4036"
+    },
+    "ui_integration": {
+      "path": "C:\\Users\\taavi\\source\\fo4-roadmap-work\\quest-authoring-v3\\ui-integration-proof.json",
+      "sha256": "97eabdf3c4fd93943acffc344c4e82c70d5b79fd73ae705b66d824c410a9774f"
+    }
+  },
+  "prior_bridge_evidence": {
+    "build": {
+      "path": "C:\\Users\\taavi\\source\\fo4-roadmap-work\\quest-authoring-v4\\native-build-proof.json",
+      "sha256": "b4458d296583fc5a71efb21f8eac52a86fd8e128e48e0a549be95a5873d1815a"
+    },
+    "native_log": {
+      "path": "C:\\Users\\taavi\\source\\fo4-roadmap-work\\quest-authoring-v4\\native-build.log",
+      "sha256": "5121ddc225122894801cb96082820399787b8621cde325d3f7105a02665852d7"
+    },
+    "installed": {
+      "path": "C:\\Users\\taavi\\source\\fo4-roadmap-work\\quest-authoring-v4\\installed-verification.json",
+      "sha256": "d11e31f62bc0aa191859ede346bed9868ae0ffe853e50fcb96b72fe0a447886d"
+    }
+  },
+  "creature_authoring": {
+    "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\creature-authoring-delivery.json",
+    "sha256": "8728925254c095d387ba1ed135203dd493cc742f9e0ae0ce425b77a9cb651b4d"
+  }
+}

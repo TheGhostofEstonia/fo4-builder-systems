@@ -1,0 +1,82 @@
+{
+  "id": "66",
+  "proposal_id": 36,
+  "slug": "66_brazed_copper_fittings",
+  "material_key": "brazed_copper_fittings",
+  "material_name": "Brazed Copper Fittings",
+  "family": "metal",
+  "roughness_base": 0.46,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 0.6,
+  "relief_amplitude_m": 0.008,
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Conductive exposed regions use stronger specular; patina, rust and protective coatings are rougher dielectric layers.",
+    "relief_range_m": 0.008,
+    "roughness_range": [
+      0.28519999980926514,
+      0.6649999618530273
+    ],
+    "specular_strength_range": [
+      0.20000000298023224,
+      0.8500000238418579
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+  },
+  "runtime_files": [
+    {
+      "file": "66_brazed_copper_fittings_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "136121dedd09d39823ac8e279845a480a0aa8bb28a13e54311fb4b769c90cede"
+    },
+    {
+      "file": "66_brazed_copper_fittings_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "868950697a7b5829e4c7504024abd15fea75470de59fdbd439dda63400f276d1"
+    },
+    {
+      "file": "66_brazed_copper_fittings_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "2476d3630df05930c9ac0182ec19320e275b12518db2bef8e46e05debb2fcafe"
+    }
+  ],
+  "source_sha256": "d957863f63e44ce9f7aaec033ab7eb7d677a4c1f8e16634f7bed412ea4b5a41f",
+  "prompt": "Use case: photorealistic-natural. Original hyperrealistic square 2048x2048 game-material BASE COLOR trim texture of BRAZED COPPER FITTINGS, shown as a flattened unwrapped copper surface. Warm brown copper with several parallel narrow continuous horizontal golden brass brazing seams, gently irregular hand-brazed bead edges, dark heat tint around joints, sparse pale flux residue, fine tool scratches and subtle oxide patina. The copper surface fills every pixel, no separate pipes, no isolated objects or background. Practical texture intended to wrap pipe collars and repair plates. Industrial retrofuturistic decay inspired by Fallout 1, muted reddish-brown, ochre and dark gray palette. Flat orthographic neutral diffuse scan, no bright baked glints, environment reflection, directional shadows, perspective, labels, logos, borders or collage. Horizontal seams repeat continuously across both side edges."
+}

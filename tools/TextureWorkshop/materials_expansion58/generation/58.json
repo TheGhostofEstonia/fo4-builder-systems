@@ -1,0 +1,12 @@
+{
+  "id": "58",
+  "prompt": "Use case: photorealistic-natural. Original hyperrealistic square 2048x2048 game-material BASE COLOR texture: TARNISHED BRASS. Continuous flat brass surface filling image, subdued golden ochre alloy interrupted by uneven dark brown oxidation, old fingerprints and smudges, fine handled abrasion and smoother recently rubbed contact patches, delicate machining lines. Aged retrofuturistic control-panel brass inspired by Fallout 1 and real old machinery. Orthographic material scan, uniform flat neutral diffuse illumination; show material color only, no baked glossy shine, no bright white or yellow glints, environment reflection, directional shadows or lighting gradient. Seamlessly repeatable texture; no buttons, labels, holes, border, text, logos, perspective or collage.",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1fe4d-add4-74c3-8f7f-4fd52cd4e7c2\\exec-e8638002-f529-49f0-af0a-20cbf416693a.png",
+  "engine": "built-in image_gen",
+  "review": "Inspected ochre brass, dark tarnish and old fingerprints; fine machining lines. No baked reflective environment.",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "saved_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials_expansion58\\artwork\\58.png"
+}

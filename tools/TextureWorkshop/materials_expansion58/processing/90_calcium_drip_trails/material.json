@@ -1,0 +1,82 @@
+{
+  "id": "90",
+  "proposal_id": 124,
+  "slug": "90_calcium_drip_trails",
+  "material_key": "calcium_drip_trails",
+  "material_name": "Calcium Drip Trails",
+  "family": "stain",
+  "roughness_base": 0.92,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 0.8,
+  "relief_amplitude_m": 0.0006,
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Pigment remains almost flat; only thin residue and substrate microtexture affect normals.",
+    "relief_range_m": 0.0006,
+    "roughness_range": [
+      0.8299999833106995,
+      0.9699999690055847
+    ],
+    "specular_strength_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+  },
+  "runtime_files": [
+    {
+      "file": "90_calcium_drip_trails_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "30b891415cf90c84d31922cb930d67b60ac51b5e8bb718be0f172b67a84a6213"
+    },
+    {
+      "file": "90_calcium_drip_trails_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "c96ad2af1e275630888697784e8858d61486b021d197b7e5ac7322a7d845c655"
+    },
+    {
+      "file": "90_calcium_drip_trails_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "bab3e04b1384ed6b93ab41dde7a8ec0fd70b963d93df513059c1e799d49fc3aa"
+    }
+  ],
+  "source_sha256": "6cbcd430b0dbc1741fa08a1ae19494e00e3f7c794724d421ff324b428e2cb871",
+  "prompt": "Use case: photorealistic-natural. Create original square 2048x2048 game-material base-color scan of CALCIUM DRIP TRAILS on aged charcoal-gray bunker concrete. Pale ivory chalky mineral runoff runs vertically in irregular branching thin streaks, crusty small deposits and faint wet tide boundaries. Restrained concrete pores and dusty aggregate beneath. Hyperrealistic Fallout 1-inspired grounded industrial retrofuturism, believable postapocalyptic age. Flat orthographic straight-on continuous surface fills whole frame under perfectly uniform neutral diffuse lighting. Seamless horizontally and vertically in overall coverage. Only material color, no perspective, cast shadows, baked AO, specular highlights, vignette, borders, text, logos, UI or distinct objects. Mineral film is thin residue, not huge stalactites."
+}

@@ -1,0 +1,69 @@
+{
+  "created": "2026-11-14T15:02:14+0200",
+  "tests": {
+    "ckworldtools_passed": 40,
+    "mesh_paint_delivery_passed_with_game_closed": 2,
+    "repeat_while_game_running": "publisher correctly refused",
+    "lighting_lab_targeted_passed": 18
+  },
+  "fixture": {
+    "installed": true,
+    "assets_resolved": 37,
+    "findings": [],
+    "in_game_appearance_verified": true,
+    "fixes": [
+      "Ceiling height derived from source wall bounds; lights placed below ceiling.",
+      "NIF material links use native backslashes; all five materials observed binding correctly."
+    ],
+    "native_ck_preview_verified": false
+  },
+  "renderer": {
+    "community_shaders": "0.5.1",
+    "dear_modding_ui": "0.2.2",
+    "enabled": [
+      "Skylighting",
+      "LightLimitFix",
+      "ScreenSpaceShadows",
+      "PerformanceOverlay",
+      "CSEditor"
+    ],
+    "lighting_features_active_in_log": true,
+    "shader_prewarm": "2738 compiled, 0 failed, 58.4 seconds",
+    "renderdoc_runtime": "Loaded and active in the first restarted game; disabled for normal timing comparisons, runtime remains installed.",
+    "renderdoc_install_receipt": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\install-history\\20261114-150015-75235a7f\\receipt.json",
+    "paired_gameplay_comparison_verified": true,
+    "warm_restart": "2635 cache hits, zero compilations, zero failures, 0.3 seconds",
+    "comparison_scope": "One matched 30-second warm pair in the controlled interior; not a vanilla or whole-world benchmark.",
+    "baseline_manifest": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\lighting_lab\\runs\\capture-20261114-154933-ef871d\\manifest.json",
+    "lighting_manifest": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\lighting_lab\\runs\\capture-20261114-154618-162956\\manifest.json",
+    "median_present_interval_ms": {
+      "lighting_disabled": 6.9592,
+      "lighting_enabled": 6.94465
+    }
+  },
+  "blockers": [],
+  "paths": {
+    "report": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\lighting_lab\\runs\\audit-verified-room\\report.html",
+    "startup_logs": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\lighting_lab\\runs\\startup-evidence",
+    "live_results": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\lighting_lab\\LIVE_RESULTS.md",
+    "comparison": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\lighting_lab\\runs\\live-validation\\comparison.json"
+  },
+  "ui": {
+    "lighting_lab_window_observed": true,
+    "game_control_resumed": true,
+    "capture_controls_refreshed_and_observed": true
+  },
+  "updated": "2026-11-14T15:56:46+0200",
+  "restoration": {
+    "baseline-config-transaction.json": "rolled-back",
+    "startup-command-transaction.json": "rolled-back",
+    "rolling_saves_checked": 8,
+    "rolling_saves_changed": 0,
+    "active_lighting": [
+      "Skylighting",
+      "LightLimitFix",
+      "ScreenSpaceShadows"
+    ],
+    "temporary_startup_removed": true
+  }
+}

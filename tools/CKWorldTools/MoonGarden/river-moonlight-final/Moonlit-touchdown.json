@@ -1,0 +1,168 @@
+{
+  "kind": "gust",
+  "contactClock": 4.57684,
+  "camera": [
+    561,
+    -436,
+    -76,
+    209,
+    59
+  ],
+  "startUptimeMs": 85551765,
+  "expectedImpactUptimeMs": 85553780.96,
+  "frames": [
+    {
+      "file": "Moonlit-touchdown-00.jpg",
+      "targetAge": -0.8,
+      "stamp": 85552984,
+      "nativeTime": 3.68219,
+      "nativeRadius": 0.0,
+      "nativeAlpha": 0.0,
+      "telemetryUptimeMs": 85552890
+    },
+    {
+      "file": "Moonlit-touchdown-01.jpg",
+      "targetAge": -0.4,
+      "stamp": 85553390,
+      "nativeTime": 4.13588,
+      "nativeRadius": 0.0,
+      "nativeAlpha": 0.0,
+      "telemetryUptimeMs": 85553343
+    },
+    {
+      "file": "Moonlit-touchdown-02.jpg",
+      "targetAge": -0.14,
+      "stamp": 85553656,
+      "nativeTime": 4.35105,
+      "nativeRadius": 0.0,
+      "nativeAlpha": 0.0,
+      "telemetryUptimeMs": 85553562
+    },
+    {
+      "file": "Moonlit-touchdown-03.jpg",
+      "targetAge": 0.02,
+      "stamp": 85553812,
+      "nativeTime": 4.59198,
+      "nativeRadius": 1.28787,
+      "nativeAlpha": 0.410809,
+      "telemetryUptimeMs": 85553796
+    },
+    {
+      "file": "Moonlit-touchdown-04.jpg",
+      "targetAge": 0.15,
+      "stamp": 85553937,
+      "nativeTime": 4.59198,
+      "nativeRadius": 1.28787,
+      "nativeAlpha": 0.410809,
+      "telemetryUptimeMs": 85553796
+    },
+    {
+      "file": "Moonlit-touchdown-05.jpg",
+      "targetAge": 0.28,
+      "stamp": 85554062,
+      "nativeTime": 4.80394,
+      "nativeRadius": 4.35565,
+      "nativeAlpha": 0.868711,
+      "telemetryUptimeMs": 85554015
+    },
+    {
+      "file": "Moonlit-touchdown-06.jpg",
+      "targetAge": 0.41,
+      "stamp": 85554203,
+      "nativeTime": 4.80394,
+      "nativeRadius": 4.35565,
+      "nativeAlpha": 0.868711,
+      "telemetryUptimeMs": 85554015
+    },
+    {
+      "file": "Moonlit-touchdown-07.jpg",
+      "targetAge": 0.56,
+      "stamp": 85554343,
+      "nativeTime": 5.02931,
+      "nativeRadius": 7.0809,
+      "nativeAlpha": 0.714849,
+      "telemetryUptimeMs": 85554234
+    },
+    {
+      "file": "Moonlit-touchdown-08.jpg",
+      "targetAge": 0.72,
+      "stamp": 85554515,
+      "nativeTime": 5.24074,
+      "nativeRadius": 9.13466,
+      "nativeAlpha": 0.523647,
+      "telemetryUptimeMs": 85554453
+    },
+    {
+      "file": "Moonlit-touchdown-09.jpg",
+      "targetAge": 0.9,
+      "stamp": 85554687,
+      "nativeTime": 5.24074,
+      "nativeRadius": 9.13466,
+      "nativeAlpha": 0.523647,
+      "telemetryUptimeMs": 85554453
+    },
+    {
+      "file": "Moonlit-touchdown-10.jpg",
+      "targetAge": 1.08,
+      "stamp": 85554875,
+      "nativeTime": 5.4816,
+      "nativeRadius": 10.881,
+      "nativeAlpha": 0.295602,
+      "telemetryUptimeMs": 85554687
+    },
+    {
+      "file": "Moonlit-touchdown-11.jpg",
+      "targetAge": 1.26,
+      "stamp": 85555046,
+      "nativeTime": 5.72269,
+      "nativeRadius": 11.9962,
+      "nativeAlpha": 0.105594,
+      "telemetryUptimeMs": 85554937
+    },
+    {
+      "file": "Moonlit-touchdown-12.jpg",
+      "targetAge": 1.43,
+      "stamp": 85555218,
+      "nativeTime": 5.95184,
+      "nativeRadius": 12.4694,
+      "nativeAlpha": 0.00720681,
+      "telemetryUptimeMs": 85555156
+    },
+    {
+      "file": "Moonlit-touchdown-13.jpg",
+      "targetAge": 1.68,
+      "stamp": 85555468,
+      "nativeTime": 6.19294,
+      "nativeRadius": 0.0,
+      "nativeAlpha": 0.0,
+      "telemetryUptimeMs": 85555406
+    },
+    {
+      "file": "Moonlit-touchdown-14.jpg",
+      "targetAge": 1.98,
+      "stamp": 85555765,
+      "nativeTime": 6.4041,
+      "nativeRadius": 0.0,
+      "nativeAlpha": 0.0,
+      "telemetryUptimeMs": 85555609
+    },
+    {
+      "file": "Moonlit-touchdown-15.jpg",
+      "targetAge": 2.52,
+      "stamp": 85556312,
+      "nativeTime": 7.07151,
+      "nativeRadius": 0.0,
+      "nativeAlpha": 0.0,
+      "telemetryUptimeMs": 85556281
+    },
+    {
+      "file": "Moonlit-touchdown-16.jpg",
+      "targetAge": 3.8,
+      "stamp": 85557593,
+      "nativeTime": 8.19168,
+      "nativeRadius": 0.0,
+      "nativeAlpha": 0.0,
+      "telemetryUptimeMs": 85557406
+    }
+  ]
+}

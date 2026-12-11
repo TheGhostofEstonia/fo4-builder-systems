@@ -1,0 +1,41 @@
+[ Processing All Configurations... ]
+    
+    ========== Started: Wed Oct 21 17:39:31 2026, Configuration: Default ==========
+    
+    [ Transform Scene Filter ]
+        [ Transform Scene ]
+            Processed all nodes in the scene.
+    [ Align Scene To Node Filter ]
+        Successfully aligned node: Root
+    [ Create Skeletons Filter ]
+        [0xabba89d9] Warning : Bone Root has no bind pose. All bones in the skeleton will use their first keyframe as their bind pose.
+        [0xabba44f4] Warning : Skeleton "Root" has multiple roots.
+        [0xabba44f4] Warning :   Extra root found in bone : "COM"
+        [0xabba44f4] Warning :   Extra root found in bone : "Camera"
+        [0xabba44f4] Warning :   Extra root found in bone : "Camera Control"
+        [0xabba44f4] Warning :   Extra root found in bone : "AnimObjectA"
+        [0xabba44f4] Warning :   Extra root found in bone : "AnimObjectB"
+        [0xabba44f4] Warning :   Extra root found in bone : "CamTarget"
+        Root Node Name:Root
+        Num Bones: 94
+    [ Create Animations Filter ]
+        [0xabba876f] Warning : Couldn't open file: '␀' in CreateAnimation Filter
+        [ Animation ]
+            Length: 10.375000
+            Frames: 249
+            Annotation: absent
+    [ Spline Compression Filter ]
+        [ Compression ]
+            Number of blocks: 1
+            Size of largest block (PlayStation(R)3 SPU): 14816 bytes.
+            Original Size: 1123576 bytes. Compressed Size: 14804 bytes.
+            Compression Ratio: 75.896782:1.
+    [ Prune Types Filter ]
+        Removing hkxScene ("Scene Data")
+        Removing 1 skeletons.
+        Removing 0 mesh attachments.
+        Removing 0 skins.
+    [ Write to Platform Filter ]
+        Wrote layout for [AMD64 MSVC] to file [D:\SteamLibrary\steamapps\common\Fallout 4\Tools\FalloutAnimationPipeline\research\hct\animated95\vanilla95.hkx].
+    
+    ========== Finished in 00:00:00, 0 Errors, 9 Warnings ==========

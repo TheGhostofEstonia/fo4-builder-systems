@@ -1,0 +1,312 @@
+[
+  {
+    "file": "Tools\\FalloutAnimationPipeline\\object-projects\\carry-study-20261111\\build\\AnimatedObject.nif",
+    "node": "FAPObjectMotion",
+    "collision_flags": 128,
+    "body_id": 0,
+    "root_bsx": 3,
+    "shape_count": 1,
+    "body_count": 1,
+    "bodies": [
+      {
+        "filter": "0x2",
+        "layer": 2,
+        "dynamic": true,
+        "motion_cinfo": "ffff0100000000000000803ff0ff7f5ff0ff7f5f0000000000000000000000000000000000000000000000000000000000000000000000001904003e0000000000000000000000002dbdbb33ffff7f3f0000000000000000000000000000000000000000000000000000000000000000",
+        "fields": [
+          "is_dynamic",
+          "motion_id",
+          "material_id",
+          "collision_filter_info",
+          "quality_id",
+          "mass",
+          "density",
+          "inertia",
+          "body_props_raw",
+          "material_raw",
+          "motion_cinfo_raw",
+          "motion_props_raw",
+          "friction",
+          "restitution",
+          "gravity_factor",
+          "max_linear_velocity",
+          "max_angular_velocity",
+          "linear_damping",
+          "angular_damping"
+        ]
+      }
+    ],
+    "shape_geometry": [
+      {
+        "fields": [
+          "shape_type",
+          "name",
+          "transform",
+          "verts",
+          "faces",
+          "convex_radius",
+          "children",
+          "sphere_radius",
+          "physics",
+          "body_index"
+        ],
+        "faces": 12,
+        "vertices": 8
+      }
+    ]
+  },
+  {
+    "file": "Tools\\FalloutAnimationPipeline\\research\\carrying-collision-20261111\\PowerLiftMiniCart01.nif",
+    "node": "Cart01",
+    "collision_flags": 128,
+    "body_id": 0,
+    "root_bsx": 43,
+    "shape_count": 2,
+    "body_count": 2,
+    "bodies": [
+      {
+        "filter": "0x2",
+        "layer": 2,
+        "dynamic": true,
+        "motion_cinfo": "ffff0100000000000000803ff0ff7f5ff0ff7f5f00000000000000000000000000000000000000000000000000000000ca151b359e902f3f36ef20400000000000000000000000002dbdbb33ffff7f3f0000000000000000000000000000000000000000000000000000000000000000",
+        "fields": [
+          "is_dynamic",
+          "motion_id",
+          "material_id",
+          "collision_filter_info",
+          "quality_id",
+          "mass",
+          "density",
+          "inertia",
+          "body_props_raw",
+          "material_raw",
+          "motion_cinfo_raw",
+          "motion_props_raw",
+          "friction",
+          "restitution",
+          "gravity_factor",
+          "max_linear_velocity",
+          "max_angular_velocity",
+          "linear_damping",
+          "angular_damping"
+        ]
+      },
+      {
+        "filter": "0x1",
+        "layer": 1,
+        "dynamic": false,
+        "motion_cinfo": "",
+        "fields": [
+          "is_dynamic",
+          "motion_id",
+          "material_id",
+          "collision_filter_info",
+          "quality_id",
+          "mass",
+          "density",
+          "inertia",
+          "body_props_raw",
+          "material_raw",
+          "motion_cinfo_raw",
+          "motion_props_raw",
+          "friction",
+          "restitution",
+          "gravity_factor",
+          "max_linear_velocity",
+          "max_angular_velocity",
+          "linear_damping",
+          "angular_damping"
+        ]
+      }
+    ],
+    "shape_geometry": [
+      {
+        "fields": [
+          "shape_type",
+          "name",
+          "transform",
+          "verts",
+          "faces",
+          "convex_radius",
+          "children",
+          "sphere_radius",
+          "physics",
+          "body_index"
+        ],
+        "faces": 328,
+        "vertices": 262
+      },
+      {
+        "fields": [
+          "shape_type",
+          "name",
+          "transform",
+          "verts",
+          "faces",
+          "convex_radius",
+          "children",
+          "sphere_radius",
+          "physics",
+          "body_index"
+        ],
+        "faces": 80,
+        "vertices": 48
+      }
+    ]
+  },
+  {
+    "file": "Tools\\FalloutAnimationPipeline\\research\\carrying-collision-20261111\\PowerLiftMiniCart01.nif",
+    "node": "Gantry01",
+    "collision_flags": 128,
+    "body_id": 1,
+    "root_bsx": 43,
+    "shape_count": 2,
+    "body_count": 2,
+    "bodies": [
+      {
+        "filter": "0x2",
+        "layer": 2,
+        "dynamic": true,
+        "motion_cinfo": "ffff0100000000000000803ff0ff7f5ff0ff7f5f00000000000000000000000000000000000000000000000000000000ca151b359e902f3f36ef20400000000000000000000000002dbdbb33ffff7f3f0000000000000000000000000000000000000000000000000000000000000000",
+        "fields": [
+          "is_dynamic",
+          "motion_id",
+          "material_id",
+          "collision_filter_info",
+          "quality_id",
+          "mass",
+          "density",
+          "inertia",
+          "body_props_raw",
+          "material_raw",
+          "motion_cinfo_raw",
+          "motion_props_raw",
+          "friction",
+          "restitution",
+          "gravity_factor",
+          "max_linear_velocity",
+          "max_angular_velocity",
+          "linear_damping",
+          "angular_damping"
+        ]
+      },
+      {
+        "filter": "0x1",
+        "layer": 1,
+        "dynamic": false,
+        "motion_cinfo": "",
+        "fields": [
+          "is_dynamic",
+          "motion_id",
+          "material_id",
+          "collision_filter_info",
+          "quality_id",
+          "mass",
+          "density",
+          "inertia",
+          "body_props_raw",
+          "material_raw",
+          "motion_cinfo_raw",
+          "motion_props_raw",
+          "friction",
+          "restitution",
+          "gravity_factor",
+          "max_linear_velocity",
+          "max_angular_velocity",
+          "linear_damping",
+          "angular_damping"
+        ]
+      }
+    ],
+    "shape_geometry": [
+      {
+        "fields": [
+          "shape_type",
+          "name",
+          "transform",
+          "verts",
+          "faces",
+          "convex_radius",
+          "children",
+          "sphere_radius",
+          "physics",
+          "body_index"
+        ],
+        "faces": 328,
+        "vertices": 262
+      },
+      {
+        "fields": [
+          "shape_type",
+          "name",
+          "transform",
+          "verts",
+          "faces",
+          "convex_radius",
+          "children",
+          "sphere_radius",
+          "physics",
+          "body_index"
+        ],
+        "faces": 80,
+        "vertices": 48
+      }
+    ]
+  },
+  {
+    "file": "Tools\\FAPTrainDemo\\assets\\TrainCar.nif",
+    "node": "TrainRoot",
+    "collision_flags": 0,
+    "body_id": 0,
+    "root_bsx": 3,
+    "shape_count": 1,
+    "body_count": 1,
+    "bodies": [
+      {
+        "filter": "0x2",
+        "layer": 2,
+        "dynamic": false,
+        "motion_cinfo": "",
+        "fields": [
+          "is_dynamic",
+          "motion_id",
+          "material_id",
+          "collision_filter_info",
+          "quality_id",
+          "mass",
+          "density",
+          "inertia",
+          "body_props_raw",
+          "material_raw",
+          "motion_cinfo_raw",
+          "motion_props_raw",
+          "friction",
+          "restitution",
+          "gravity_factor",
+          "max_linear_velocity",
+          "max_angular_velocity",
+          "linear_damping",
+          "angular_damping"
+        ]
+      }
+    ],
+    "shape_geometry": [
+      {
+        "fields": [
+          "shape_type",
+          "name",
+          "transform",
+          "verts",
+          "faces",
+          "convex_radius",
+          "children",
+          "sphere_radius",
+          "physics",
+          "body_index"
+        ],
+        "faces": 96,
+        "vertices": 48
+      }
+    ]
+  }
+]

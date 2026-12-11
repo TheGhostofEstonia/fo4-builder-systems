@@ -1,0 +1,94 @@
+[
+  {
+    "path": "C:\\Users\\taavi\\Downloads\\Blender Animation Rig Human-82537-2-8-0-1774480906\\skeleton Human 3rdP for Havok Viewer.hkx",
+    "size": 9680,
+    "sha256": "ffd2a5d68c47cf998e505bae2af117ccf641fb7107182f0f28ebcedc65f60d96",
+    "version": "hk_2014.1.0-r1",
+    "pointer_size": 8,
+    "name": "Root",
+    "bones": 95,
+    "poses": 95,
+    "parents": 95,
+    "roots": [
+      [
+        0,
+        "Root"
+      ]
+    ],
+    "float_slots": [],
+    "first_bones": [
+      "Root",
+      "COM",
+      "Pelvis",
+      "LLeg_Thigh",
+      "LLeg_Calf",
+      "LLeg_Foot",
+      "RLeg_Thigh",
+      "RLeg_Calf",
+      "RLeg_Foot",
+      "SPINE1",
+      "SPINE2",
+      "Chest",
+      "Neck",
+      "HEAD",
+      "LArm_Collarbone",
+      "LArm_UpperArm",
+      "LArm_ForeArm1",
+      "LArm_ForeArm2",
+      "LArm_ForeArm3",
+      "LArm_Hand"
+    ]
+  },
+  {
+    "path": "C:\\Users\\taavi\\Downloads\\Blender Animation Rig Human-82537-2-8-0-1774480906\\skeleton Human 1stP for Havok Viewer.hkx",
+    "size": 9584,
+    "sha256": "055c39238e5d9a6a57d56f62d5a3da65ba74a0d366339620401bd899eaa5f63d",
+    "version": "hk_2014.1.0-r1",
+    "pointer_size": 8,
+    "name": "Root",
+    "bones": 94,
+    "poses": 94,
+    "parents": 94,
+    "roots": [
+      [
+        0,
+        "Root"
+      ]
+    ],
+    "float_slots": [],
+    "first_bones": [
+      "Root",
+      "COM",
+      "Pelvis",
+      "LLeg_Thigh",
+      "LLeg_Calf",
+      "LLeg_Foot",
+      "RLeg_Thigh",
+      "RLeg_Calf",
+      "RLeg_Foot",
+      "SPINE1",
+      "SPINE2",
+      "Chest",
+      "Neck",
+      "HEAD",
+      "LArm_Collarbone",
+      "LArm_UpperArm",
+      "LArm_ForeArm1",
+      "LArm_ForeArm2",
+      "LArm_ForeArm3",
+      "LArm_Hand"
+    ]
+  },
+  {
+    "path": "C:\\Users\\taavi\\Downloads\\Blender Animation Rig Human-82537-2-8-0-1774480906\\assets\\skeletons\\H3.hkx",
+    "error": "error('unpack_from requires a buffer of at least 26162 bytes for unpacking 2 bytes at offset 26160 (actual buffer size is 26160)')"
+  },
+  {
+    "path": "C:\\Users\\taavi\\Downloads\\Blender Animation Rig Human-82537-2-8-0-1774480906\\assets\\skeletons\\H1.hkx",
+    "error": "error('unpack_from requires a buffer of at least 8754 bytes for unpacking 2 bytes at offset 8752 (actual buffer size is 8752)')"
+  },
+  {
+    "path": "C:\\Users\\taavi\\Downloads\\Blender Animation Rig Human-82537-2-8-0-1774480906\\assets\\skeletons\\ImpSkelH3.hkx",
+    "error": "error('unpack_from requires a buffer of at least 26162 bytes for unpacking 2 bytes at offset 26160 (actual buffer size is 26160)')"
+  }
+]

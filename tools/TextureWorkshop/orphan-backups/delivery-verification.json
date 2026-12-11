@@ -1,0 +1,54 @@
+{
+  "version": "2.13.2",
+  "archive": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\orphan-backups\\texture_workshop-2.13.2.zip",
+  "packaged_files": 135,
+  "changed_files": [
+    "MASK_MEMORY_GUIDE.txt",
+    "USER_GUIDE.txt",
+    "__init__.py",
+    "mask_memory.py"
+  ],
+  "orphan_backup_tests": "14/14",
+  "mask_memory_regression": "19/19",
+  "scene_cleanup": {
+    "files_scanned": 279,
+    "cleaned": [
+      {
+        "file": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\HowitzerTruck\\Before_Howitzer_Weathering.blend",
+        "orphan_backups": 19,
+        "mb": [
+          63.47,
+          54.21
+        ]
+      },
+      {
+        "file": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\HowitzerTruck\\Truck_HowitzerTruck_Weathered.blend",
+        "orphan_backups": 19,
+        "mb": [
+          283.31,
+          273.74
+        ]
+      },
+      {
+        "file": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\HowitzerTruck\\FalloutExport\\Truck_HowitzerTruck_ExportSnapshot.blend",
+        "orphan_backups": 21,
+        "mb": [
+          283.2,
+          257.16
+        ]
+      },
+      {
+        "file": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\TroopTruck\\Before_Troop_Weathering.blend",
+        "orphan_backups": 28,
+        "mb": [
+          182.45,
+          169.36
+        ]
+      }
+    ],
+    "left_untouched_with_error": [
+      "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\LoggingTrailer\\FalloutExport\\Log_Master_Editable.blend"
+    ]
+  },
+  "backup": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\orphan-backups\\original-2.13.1"
+}

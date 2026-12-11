@@ -1,0 +1,13 @@
+{
+  "ck_cli_exit": 0,
+  "cell": "FAPAnimationLab",
+  "visibility_merged": true,
+  "fields": [
+    "VISI",
+    "XPRI"
+  ],
+  "plugin_sha256": "6aeff47543c6e51394ef604f7bc7341df0541467d4dd43d7577903b116c7d0eb",
+  "visibility_file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Vis\\FAPAnimationLab.esp\\00000800.uvd",
+  "visibility_sha256": "a62c42121437a8e6b479290bada0cf53c001a832c8be37b0b8f685546486e3f0",
+  "game_playback_tested": false
+}

@@ -1,0 +1,23 @@
+{
+  "asset": "Corrected2K",
+  "uv": "TW Game UV",
+  "scope": "Evaluated active mesh, all its material slots and visible shader layers",
+  "textures": {
+    "diffuse": "000UPT/Corrected2K/Corrected2K_d.dds",
+    "normal": "000UPT/Corrected2K/Corrected2K_n.dds",
+    "smoothspec": "000UPT/Corrected2K/Corrected2K_s.dds"
+  },
+  "bgsm": "Data/Materials/000UPT/Corrected2K.bgsm",
+  "mesh_object": "Corrected2K | Baked export",
+  "metal_policy": "SPECULAR",
+  "glow_normalization": 1,
+  "emittance_multiplier": 1.0,
+  "alpha_mode": "OPAQUE",
+  "alpha_threshold": 128,
+  "resolution": 2048,
+  "notes": [
+    "FBX and baked_mesh.blend use one common UV. Export that mesh through your Fallout NIF exporter.",
+    "Principled-to-Fallout reflectance is an authoring approximation; inspect in game.",
+    "Glow intensities are baked relatively, then normalized with one BGSM multiplier."
+  ]
+}

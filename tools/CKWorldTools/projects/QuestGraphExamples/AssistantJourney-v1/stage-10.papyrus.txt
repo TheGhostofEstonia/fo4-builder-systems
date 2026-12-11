@@ -1,0 +1,7 @@
+; Quest-context fragment for CKWTAssistantJourney. Review and compile in CK.
+; Requires ObjectReference Property InformantRef Auto
+; Requires ReferenceAlias Property Alias_Informant Auto ; CK-generated quest alias
+; Requires Scene Property BriefingScene Auto
+Alias_Informant.ForceRefTo(InformantRef)
+BriefingScene.Start()
+SetObjectiveDisplayed(10, true)

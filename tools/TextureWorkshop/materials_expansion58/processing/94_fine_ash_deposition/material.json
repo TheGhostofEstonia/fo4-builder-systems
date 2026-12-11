@@ -1,0 +1,82 @@
+{
+  "id": "94",
+  "proposal_id": 131,
+  "slug": "94_fine_ash_deposition",
+  "material_key": "fine_ash_deposition",
+  "material_name": "Fine Ash Deposition",
+  "family": "stain",
+  "roughness_base": 0.94,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 0.65,
+  "relief_amplitude_m": 0.0004,
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Pigment remains almost flat; only thin residue and substrate microtexture affect normals.",
+    "relief_range_m": 0.0004,
+    "roughness_range": [
+      0.75,
+      0.9800000190734863
+    ],
+    "specular_strength_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+  },
+  "runtime_files": [
+    {
+      "file": "94_fine_ash_deposition_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "51847770aca696e2532e931c683419d7e61924066733883dfdaf3de1af93067d"
+    },
+    {
+      "file": "94_fine_ash_deposition_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "8fed24e5abf773046ec3d80dcc07a6fd488a8c6b7614e5d5327a6e29ad2fbca0"
+    },
+    {
+      "file": "94_fine_ash_deposition_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "d5ad668c3ef75f5291058731668deab56f6edf47c5a3fc6be44aa7f4a4f9f938"
+    }
+  ],
+  "source_sha256": "8ba9d2cb6a1556c52263c41934c7a55d2c4f2dad8b57e5ff76116092a8e95e13",
+  "prompt": "Use case: photorealistic-natural. Square 2048x2048 original tileable game-material BASE COLOR texture: FINE ASH DEPOSITION over old charcoal-gray industrial steel. Soft dusty pale gray powder accumulated unevenly, very fine soot grains, a few darker rubbed interruptions revealing scratched metal, delicate charcoal fragments no larger than sand grains. Quiet muted postapocalyptic retrofuturism inspired by Fallout 1, hyperrealistic actual material microstructure. Entire frame flat continuous surface viewed front orthographic, neutral perfectly uniform diffuse lighting. No glowing embers, fire, smoke, piles, raised rocks, objects, perspective, shadow, AO shading, reflection, highlights, vignette, text or border. Natural nonrepetitive fine ash distribution, seamlessly continuing beyond all edges."
+}

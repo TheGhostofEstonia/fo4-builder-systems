@@ -1,0 +1,55 @@
+{
+  "id": "FAPSubgraphDemo",
+  "project": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\examples\\behavior-subgraph.json",
+  "project_sha256": "5265de41c20b3194be0b66526cfe0dcd21424769e0b6a95e36fb3da55d3aa71b",
+  "input_fingerprint": "68eb40f3f0c2e4923ec05ab73febadb1310d883ab13e22e8d2ffba9eb510b1b0",
+  "state": "needs-review",
+  "summary": "Artifacts are prepared; unresolved checks keep publication blocked. See the highlighted steps.",
+  "steps": {
+    "Convert sources": {
+      "state": "complete",
+      "seconds": 0.04,
+      "detail": "0 FBX clip(s); HKXs validated during build"
+    },
+    "Build graph": {
+      "state": "complete",
+      "seconds": 2.61,
+      "detail": "New x64 bundle, semantic readback passed"
+    },
+    "Stage test actor": {
+      "state": "complete",
+      "seconds": 3.17,
+      "detail": "Separate test Race/NPC and compiled script"
+    },
+    "Generate CK metadata": {
+      "state": "needs review",
+      "seconds": 64.09,
+      "detail": "1 clips processed"
+    }
+  },
+  "artifacts": {
+    "Project": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\examples\\behavior-subgraph.json",
+    "Report JSON": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\behavior-projects\\FAPSubgraphDemo\\runs\\20261022-174210-1bc4f718\\report.json",
+    "Build receipt": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\behavior-projects\\FAPSubgraphDemo\\builds\\20261022-174210-43212ddc\\build.json",
+    "Test plan": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\behavior-projects\\FAPSubgraphDemo\\builds\\20261022-174210-43212ddc\\registration\\20261022-174215-94b70f\\plan.json",
+    "CK metadata": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\behavior-projects\\FAPSubgraphDemo\\builds\\20261022-174210-43212ddc\\ck\\20261022-174216-d592d5\\metadata.json"
+  },
+  "gameplay_verified": false,
+  "report": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\behavior-projects\\FAPSubgraphDemo\\runs\\20261022-174210-1bc4f718\\report.json",
+  "converted": [],
+  "metadata_coverage": {
+    "found_clips": [
+      "Wave"
+    ],
+    "missing_clips": [
+      "Idle",
+      "Dance"
+    ],
+    "missing_events": [
+      "FAP_Idle",
+      "FAP_Dance"
+    ],
+    "complete": false,
+    "note": "Exit code and a file list do not prove every state was processed. Gameplay and visual quality need separate checks."
+  }
+}

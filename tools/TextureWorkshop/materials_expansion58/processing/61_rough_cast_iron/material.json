@@ -1,0 +1,82 @@
+{
+  "id": "61",
+  "proposal_id": 26,
+  "slug": "61_rough_cast_iron",
+  "material_key": "rough_cast_iron",
+  "material_name": "Rough Cast Iron",
+  "family": "metal",
+  "roughness_base": 0.73,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 0.6,
+  "relief_amplitude_m": 0.0012,
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Conductive exposed regions use stronger specular; patina, rust and protective coatings are rougher dielectric layers.",
+    "relief_range_m": 0.0012,
+    "roughness_range": [
+      0.45260000228881836,
+      0.8937113285064697
+    ],
+    "specular_strength_range": [
+      0.246738463640213,
+      0.8500000238418579
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+  },
+  "runtime_files": [
+    {
+      "file": "61_rough_cast_iron_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "e7315c75cc461c58830f8e7dde5c7f80ca96f3f7a7edac34e90a2acf6b57c67f"
+    },
+    {
+      "file": "61_rough_cast_iron_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "ed061f8fcb0c2b8bbab19f516c28aa4fabd06adcd97853eea6b1aa4d1d151c92"
+    },
+    {
+      "file": "61_rough_cast_iron_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "97a90b5e991a283762328bc6f4d8da36b97fbdc0695de5c5b492451cc5f1ac19"
+    }
+  ],
+  "source_sha256": "8237dfa8cbd1f0771ace7495644691b60a32fbf480c6d95f24386cab10013092",
+  "prompt": "Use case: photorealistic-natural. Original hyperrealistic 2048x2048 square game-material BASE COLOR scan of ROUGH CAST IRON. Continuous near-charcoal dark iron casting with fine irregular sand-cast foundry grain, shallow tiny pores, restrained brown-black oxide mottling, rubbed dark gray contact patches and one very faint narrow casting parting trace. Heavy old mid-century industrial machinery surface, retrofuturistic wasteland mood inspired by Fallout 1 without scene lighting. Orthographic edge-to-edge surface scan, seamless edges, even flat neutral diffuse illumination. No extreme orange rust, metallic glare, white highlights, reflected scenery, large cracks, bolts, objects, borders, text, perspective or collage. Rich readable microtexture despite dark material."
+}

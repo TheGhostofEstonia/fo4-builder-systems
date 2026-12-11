@@ -1,0 +1,176 @@
+{
+  "schema": 1,
+  "name": "Reset completed escort and earn exactly one new-run reward",
+  "quest": "CKWTPatternEscort",
+  "requires_capabilities": [
+    "experience"
+  ],
+  "requires": [
+    {
+      "path": "/stage",
+      "equals": 100
+    },
+    {
+      "path": "/completed",
+      "equals": true
+    }
+  ],
+  "steps": [
+    {
+      "label": "Capture completed first run",
+      "capture": "before_reset"
+    },
+    {
+      "label": "Reset this disposable quest",
+      "action": {
+        "kind": "reset_quest"
+      }
+    },
+    {
+      "label": "Native quest state cleared without changing player rewards",
+      "wait": [
+        {
+          "path": "/stage",
+          "equals": 0
+        },
+        {
+          "path": "/stopped",
+          "equals": true
+        },
+        {
+          "path": "/completed",
+          "equals": false
+        },
+        {
+          "path": "/stages/10",
+          "equals": false
+        },
+        {
+          "path": "/stages/100",
+          "equals": false
+        },
+        {
+          "path": "/stages/200",
+          "equals": false
+        },
+        {
+          "path": "/objectives/10/completed",
+          "equals": false
+        },
+        {
+          "path": "/objectives/10/displayed",
+          "equals": false
+        },
+        {
+          "path": "/aliases/1/filled",
+          "equals": false
+        },
+        {
+          "path": "/player/caps",
+          "capture": "before_reset",
+          "equals": 0
+        },
+        {
+          "path": "/player/experience",
+          "capture": "before_reset",
+          "equals": 0
+        }
+      ],
+      "timeout": 15
+    },
+    {
+      "label": "Reevaluate the owned traveler",
+      "action": {
+        "kind": "evaluate_alias",
+        "alias": 1
+      }
+    },
+    {
+      "label": "Reward baseline for the new run",
+      "capture": "before"
+    },
+    {
+      "label": "Start a second run without game restart",
+      "action": {
+        "kind": "set_stage",
+        "stage": 10
+      }
+    },
+    {
+      "label": "Escort arrives without forced success",
+      "wait": [
+        {
+          "path": "/stage",
+          "equals": 100
+        },
+        {
+          "path": "/completed",
+          "equals": true
+        },
+        {
+          "path": "/player/caps",
+          "capture": "before",
+          "equals": 50
+        },
+        {
+          "path": "/player/experience",
+          "capture": "before",
+          "min": 1
+        },
+        {
+          "path": "/stages/200",
+          "equals": false
+        },
+        {
+          "path": "/objectives/10/completed",
+          "equals": true
+        },
+        {
+          "path": "/objectives/10/failed",
+          "equals": false
+        },
+        {
+          "path": "/aliases/1/dead",
+          "equals": false
+        }
+      ],
+      "timeout": 60
+    },
+    {
+      "label": "Capture completed escort reward",
+      "capture": "after_reward"
+    },
+    {
+      "label": "Completion holds without repeated caps or XP",
+      "hold": [
+        {
+          "path": "/stage",
+          "equals": 100
+        },
+        {
+          "path": "/completed",
+          "equals": true
+        },
+        {
+          "path": "/stages/200",
+          "equals": false
+        },
+        {
+          "path": "/objectives/10/completed",
+          "equals": true
+        },
+        {
+          "path": "/player/caps",
+          "capture": "after_reward",
+          "equals": 0
+        },
+        {
+          "path": "/player/experience",
+          "capture": "after_reward",
+          "equals": 0
+        }
+      ],
+      "duration": 3
+    }
+  ]
+}

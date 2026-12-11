@@ -1,0 +1,166 @@
+POST-APOCALYPTIC STENCILS - 30 NEW MASKS, IDS20-49
+
+Original1024x1024 grayscale coverage masks. Black protects; white paints.
+Use selected stencil keeps current brush settings. Use recommended stroke
+selects an anchored stamp. Directional patterns should be aligned deliberately.
+Markings work best with Paint relief at zero and suitable paint PBR material.
+Oil, soot and damp are primarily colour/roughness effects; avoid deep bump.
+Holes, fences, cables and roots here are surface suggestions: create geometry
+when silhouette, actual openings or close camera shots require it.
+Masks are isolated patches; adjoining stamps are not guaranteed seamless.
+Suggested metres assume a correctly scaled object; relief uses Blender units.
+
+You may use, modify and redistribute these original masks and their generator
+for personal or commercial projects without attribution.
+Regenerate with Blender bundled python.exe generate_expansion.py; NumPy only.
+Keep geometry_fields.py beside the generator. No source photographs are used.
+
+20 Bullet impact [Damage]
+Radial cracks and fine chips spread from one compact impact crater.
+Footprint: 0.08-0.35 m | Relief suggestion: -0.004 m
+Free rotation; build up coverage gradually
+
+21 Pellet impact cluster [Damage]
+A tight irregular group of small rounded pits with short radial checks.
+Footprint: 0.15-0.5 m | Relief suggestion: -0.002 m
+Free rotation; build up coverage gradually
+
+22 Shrapnel gouges [Damage]
+Aligned tapered gouges terminate in small angular entry chips.
+Footprint: 0.2-0.8 m | Relief suggestion: -0.003 m
+Align with the surface direction; disable random rotation
+
+23 Blast soot fan [Weathering]
+A dense central deposit thins into radial streaks and dispersed soot.
+Footprint: 0.4-2 m | Relief suggestion: 0 m
+Free rotation; build up coverage gradually
+
+24 Fire scorch tongues [Weathering]
+Upward tapering tongues follow convection rather than isotropic spots.
+Footprint: 0.5-2 m | Relief suggestion: 0 m
+Align with the surface direction; disable random rotation
+
+25 Rust runoff drips [Weathering]
+Gravity-fed stains start at corrosion sites and narrow into individual drips.
+Footprint: 0.2-1 m | Relief suggestion: 0 m
+Align with the surface direction; disable random rotation
+
+26 Rain washed streaks [Weathering]
+Many fine near-vertical runnels vary in length and density.
+Footprint: 0.5-2 m | Relief suggestion: 0 m
+Align with the surface direction; disable random rotation
+
+27 Oil leak and pool [Weathering]
+Narrow leaks join a broad irregular pool at the lower part of the stamp.
+Footprint: 0.15-0.8 m | Relief suggestion: 0 m
+Align with the surface direction; disable random rotation
+
+28 Damp tide lines [Weathering]
+Successive uneven horizontal deposit fronts mark changing water levels.
+Footprint: 0.3-1.5 m | Relief suggestion: 0 m
+Align with the surface direction; disable random rotation
+
+29 Salt efflorescence [Weathering]
+Fine branching crystal deposits grow in local clusters with granular satellites.
+Footprint: 0.1-0.6 m | Relief suggestion: 0.0002 m
+Free rotation; build up coverage gradually
+
+30 Flaked corrosion scales [Materials]
+Overlapping angular oxide scales vary in size and expose patchy losses.
+Footprint: 0.1-0.5 m | Relief suggestion: -0.0006 m
+Free rotation; build up coverage gradually
+
+31 Torn sheet metal [Damage]
+Elongated ragged tears produce narrow trailing slits and folded-looking edges.
+Footprint: 0.15-0.8 m | Relief suggestion: -0.002 m
+Align with the surface direction; disable random rotation
+
+32 Welded repair outline [Repairs]
+An irregular stitched rectangular seam outlines a salvage repair plate.
+Footprint: 0.3-1 m | Relief suggestion: 0.001 m
+Align with the surface direction; disable random rotation
+
+33 Rivet fastening grid [Patterns]
+Regular spaced domed fasteners form reusable rows for industrial panels.
+Footprint: 0.25-1 m | Relief suggestion: 0.001 m
+Align with the surface direction; disable random rotation
+
+34 Weld bead and spatter [Repairs]
+Overlapping short beads form a travelling weld seam with nearby spatter.
+Footprint: 0.1-0.5 m | Relief suggestion: 0.0008 m
+Align with the surface direction; disable random rotation
+
+35 Diamond wire mesh [Patterns]
+Crossing diagonal strands form open diamond fencing or mesh.
+Footprint: 0.2-1 m | Relief suggestion: 0.0005 m
+Align with the surface direction; disable random rotation
+
+36 Frayed cable bundle [Materials]
+Parallel cable jackets separate into fine diverging strands at broken ends.
+Footprint: 0.1-0.6 m | Relief suggestion: 0.0008 m
+Align with the surface direction; disable random rotation
+
+37 Sheet metal corrugation [Patterns]
+Even rounded parallel ridges create a repeatable industrial panel pattern.
+Footprint: 0.3-1.5 m | Relief suggestion: 0.002 m
+Align with the surface direction; disable random rotation
+
+38 Windblown sand ripples [Environment]
+Undulating near-parallel ridges show a shared wind direction.
+Footprint: 0.3-1.5 m | Relief suggestion: 0.001 m
+Align with the surface direction; disable random rotation
+
+39 Tire tread impression [Patterns]
+Repeated opposed lugs form a chevron wheel track with granular breakup.
+Footprint: 0.25-0.8 m | Relief suggestion: -0.0015 m
+Align with the surface direction; disable random rotation
+
+40 Worn boot tread [Patterns]
+A separated forefoot and heel carry interrupted worn sole blocks.
+Footprint: 0.22-0.34 m | Relief suggestion: -0.0008 m
+Align with the surface direction; disable random rotation
+
+41 Worn hazard stripes [Markings]
+Parallel diagonal bands retain clear spacing with fine coating variation.
+Footprint: 0.3-1.5 m | Relief suggestion: 0 m
+Align with the surface direction; disable random rotation
+
+42 Biohazard warning [Markings]
+Three outward-open lobes surround a central ring as a generic warning stencil.
+Footprint: 0.15-0.6 m | Relief suggestion: 0 m
+Align with the surface direction; disable random rotation
+
+43 Radiation trefoil [Markings]
+Three equal angular sectors surround a separated central disc.
+Footprint: 0.15-0.6 m | Relief suggestion: 0 m
+Align with the surface direction; disable random rotation
+
+44 Salvage wayfinding arrows [Markings]
+Bold bridged directional arrows form clear reusable painted wayfinding marks.
+Footprint: 0.2-1 m | Relief suggestion: 0 m
+Align with the surface direction; disable random rotation
+
+45 Scavenger tally marks [Markings]
+Two hand-drawn groups of four strokes and crossing fifth strokes.
+Footprint: 0.1-0.5 m | Relief suggestion: 0 m
+Align with the surface direction; disable random rotation
+
+46 Diamond plate tread [Patterns]
+Alternating diagonal raised bars form a durable industrial walking surface.
+Footprint: 0.15-0.6 m | Relief suggestion: 0.0007 m
+Align with the surface direction; disable random rotation
+
+47 Crossed repair tape [Repairs]
+Broad crossed strips with uneven edges and subtle creases suggest field repair.
+Footprint: 0.15-0.7 m | Relief suggestion: 0.0002 m
+Align with the surface direction; disable random rotation
+
+48 Cracked hex pavers [Patterns]
+Hexagonal paving joints are interrupted by a few branching structural cracks.
+Footprint: 0.6-2 m | Relief suggestion: -0.002 m
+Align with the surface direction; disable random rotation
+
+49 Root intrusion network [Environment]
+Thicker winding roots split into tapered secondary and tertiary branches.
+Footprint: 0.2-1 m | Relief suggestion: 0.001 m
+Align with the surface direction; disable random rotation

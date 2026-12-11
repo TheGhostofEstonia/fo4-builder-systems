@@ -1,0 +1,82 @@
+{
+  "id": "53",
+  "proposal_id": 5,
+  "slug": "53_porous_cinder_block",
+  "material_key": "porous_cinder_block",
+  "material_name": "Porous Cinder Block",
+  "family": "mineral",
+  "roughness_base": 0.94,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 0.9,
+  "relief_amplitude_m": 0.009,
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Pale mortar joints sit below dark porous cinder-block faces; block pores retain fine relief.",
+    "relief_range_m": 0.009,
+    "roughness_range": [
+      0.9319999814033508,
+      0.9900000095367432
+    ],
+    "specular_strength_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+  },
+  "runtime_files": [
+    {
+      "file": "53_porous_cinder_block_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "5c3ca5fc1c9ec5ca90ab573897c5ad3abfd7ce26a63c0fd7c1f030131599ac31"
+    },
+    {
+      "file": "53_porous_cinder_block_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "dbcd1e112ece20cb3ec4c9e24db7890f16ff916b611a9b0f4fc74cfcc1e1d115"
+    },
+    {
+      "file": "53_porous_cinder_block_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "3b96dee91790b66becbd031a38aad380fcb763f3fd56bd8f19e0f285c1a6e49a"
+    }
+  ],
+  "source_sha256": "1a87712717dfac1ea9a39dc6d87c5b68ec574f5c134500e3ab0be0f78aa1f39b",
+  "prompt": "Use case: photorealistic-natural. Generate one square 2048x2048 original game-material BASE COLOR texture of POROUS CINDER BLOCK masonry. Front orthographic planar scan, edge-to-edge staggered bond blocks, coarse charcoal and muted gray aggregate with many tiny irregular air pores; narrow recessed dusty light gray mortar joints; decades of subtle grime and chipped block corners. Industrial retrofuturistic wasteland realism inspired by Fallout 1, physically convincing cement and cinders. Seamlessly repeatable bond at all edges. Uniform flat neutral diffuse illumination, color-only material scan with minimal geometric shading, no directional cast shadows or specular reflections, no perspective, environment, borders, captions, text, logos or collage."
+}

@@ -1,0 +1,12 @@
+{
+  "label": "Bake each animated sprite frame",
+  "state": "installed",
+  "files": [
+    {
+      "path": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\fo4_effect_workshop\\atlas.py",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderEffectWorkshop\\addon-install-history\\20261204-223532-1c39d915\\0.before",
+      "before_sha256": "af0074d53208bdc5cf174e7388807c8824df40f75fd4c7ef88c0dbe028563a05",
+      "after_sha256": "215e6113d7c87bf9bf46f84a832aa2a838d1bf2ce433e2677bca8e14df83e897"
+    }
+  ]
+}

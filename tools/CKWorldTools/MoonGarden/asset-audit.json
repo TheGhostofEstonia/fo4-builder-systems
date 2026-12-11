@@ -1,0 +1,487 @@
+{
+  "moon": {
+    "installed_cubemap_equal_to_stage": true,
+    "maximum_luminance_face": {
+      "face": "+Y",
+      "luminance": 0.6314,
+      "azimuth": 1.17,
+      "elevation": 12.18
+    },
+    "panorama": {
+      "azimuth": 1.19,
+      "elevation": 12.17
+    },
+    "method": "Peak of a local Gaussian-weighted luminance disk in decompressed installed DDS views, north = +Y and zenith = +Z.",
+    "cube_face_peaks": [
+      {
+        "face": "+X",
+        "luminance": 0.0838,
+        "azimuth": 128.03,
+        "elevation": 7.67
+      },
+      {
+        "face": "-X",
+        "luminance": 0.0804,
+        "azimuth": -47.24,
+        "elevation": -22.33
+      },
+      {
+        "face": "+Y",
+        "luminance": 0.6314,
+        "azimuth": 1.17,
+        "elevation": 12.18
+      },
+      {
+        "face": "-Y",
+        "luminance": 0.0681,
+        "azimuth": 166.23,
+        "elevation": -24.61
+      },
+      {
+        "face": "+Z",
+        "luminance": 0.0396,
+        "azimuth": 44.25,
+        "elevation": 36.18
+      },
+      {
+        "face": "-Z",
+        "luminance": 0.0157,
+        "azimuth": 45.0,
+        "elevation": -35.29
+      }
+    ],
+    "all_face_orientation": {
+      "color_space": "BC7_SRGB dome decoded to linear light before interpolation; BC3_UNORM water remains linear",
+      "sampled_world_directions": 41334,
+      "panorama_vs_native_cube_correlation": 0.98493,
+      "native_vs_shader_opposite_vector_cube_correlation": 0.99947,
+      "mean_abs_normalized_rgb_difference": 0.00526,
+      "normalized_opposite_vector_mean_error": 0.00025,
+      "panorama_moon_to_water_moon_degrees": 0.022
+    }
+  },
+  "stage": {
+    "plugin_model_and_cubemap_paths": [
+      [
+        "MoonGardenPilgrimWalk",
+        "moongarden/pilgrimwalk.nif"
+      ],
+      [
+        "MoonGardenPathLantern",
+        "moongarden/pathlantern.nif"
+      ],
+      [
+        "MoonGardenStreamStone",
+        "moongarden/streamstone.nif"
+      ],
+      [
+        "MoonGardenGardenBank00",
+        "moongarden/gardenbank00.nif"
+      ],
+      [
+        "MoonGardenGardenBank01",
+        "moongarden/gardenbank01.nif"
+      ],
+      [
+        "MoonGardenGardenBank02",
+        "moongarden/gardenbank02.nif"
+      ],
+      [
+        "MoonGardenGardenBank03",
+        "moongarden/gardenbank03.nif"
+      ],
+      [
+        "MoonGardenGardenBank10",
+        "moongarden/gardenbank10.nif"
+      ],
+      [
+        "MoonGardenGardenBank11",
+        "moongarden/gardenbank11.nif"
+      ],
+      [
+        "MoonGardenGardenBank12",
+        "moongarden/gardenbank12.nif"
+      ],
+      [
+        "MoonGardenGardenBank13",
+        "moongarden/gardenbank13.nif"
+      ],
+      [
+        "MoonGardenGardenBank20",
+        "moongarden/gardenbank20.nif"
+      ],
+      [
+        "MoonGardenGardenBank21",
+        "moongarden/gardenbank21.nif"
+      ],
+      [
+        "MoonGardenGardenBank22",
+        "moongarden/gardenbank22.nif"
+      ],
+      [
+        "MoonGardenGardenBank23",
+        "moongarden/gardenbank23.nif"
+      ],
+      [
+        "MoonGardenGardenBank30",
+        "moongarden/gardenbank30.nif"
+      ],
+      [
+        "MoonGardenGardenBank31",
+        "moongarden/gardenbank31.nif"
+      ],
+      [
+        "MoonGardenGardenBank32",
+        "moongarden/gardenbank32.nif"
+      ],
+      [
+        "MoonGardenGardenBank33",
+        "moongarden/gardenbank33.nif"
+      ],
+      [
+        "MoonGardenSky",
+        "moongarden/nightsky.nif"
+      ],
+      [
+        "MoonGardenFont",
+        "moongarden/shrine/font.nif"
+      ],
+      [
+        "MoonGardenFountainWater",
+        "moongarden/shrine/fountainwater.nif"
+      ],
+      [
+        "MoonGardenMinute",
+        "moongarden/shrine/minute.nif"
+      ],
+      [
+        "MoonGardenHour",
+        "moongarden/shrine/hour.nif"
+      ],
+      [
+        "MoonGardenSanctuary",
+        "moongarden/shrine/sanctuary.nif"
+      ],
+      [
+        "MoonGardenCherry",
+        "moongarden/floweringcherry.nif"
+      ],
+      [
+        "MoonGardenFireflies",
+        "moongarden/fireflies.nif"
+      ],
+      [
+        "MoonGardenStreamReflection",
+        "moongarden/streamreflection.nif"
+      ],
+      [
+        "MoonGardenStreamSurface",
+        "water/water1024.nif"
+      ],
+      [
+        "MoonGarden",
+        "textures/moongarden/moonreflection.dds"
+      ]
+    ],
+    "meshes": [
+      {
+        "model": "meshes/moongarden/fireflies.nif",
+        "triangles": 480,
+        "dependencies": [
+          "textures/moongarden/lampyrid.dds"
+        ]
+      },
+      {
+        "model": "meshes/moongarden/floweringcherry.nif",
+        "triangles": 41136,
+        "dependencies": [
+          "materials/moongarden/cherrybark.bgsm",
+          "materials/moongarden/cherrycrown.bgsm",
+          "textures/moongarden/cherrybark_d.dds",
+          "textures/moongarden/cherrybark_n.dds",
+          "textures/moongarden/cherrybark_s.dds",
+          "textures/moongarden/cherrycrown_d.dds",
+          "textures/moongarden/cherrycrown_n.dds",
+          "textures/moongarden/cherrycrown_s.dds"
+        ]
+      },
+      {
+        "model": "meshes/moongarden/gardenbank00.nif",
+        "triangles": 2592,
+        "dependencies": [
+          "materials/landscape/ground/marshmuddygrass01.bgsm"
+        ]
+      },
+      {
+        "model": "meshes/moongarden/gardenbank01.nif",
+        "triangles": 2592,
+        "dependencies": [
+          "materials/landscape/ground/marshmuddygrass01.bgsm"
+        ]
+      },
+      {
+        "model": "meshes/moongarden/gardenbank02.nif",
+        "triangles": 2592,
+        "dependencies": [
+          "materials/landscape/ground/marshmuddygrass01.bgsm"
+        ]
+      },
+      {
+        "model": "meshes/moongarden/gardenbank03.nif",
+        "triangles": 2592,
+        "dependencies": [
+          "materials/landscape/ground/marshmuddygrass01.bgsm"
+        ]
+      },
+      {
+        "model": "meshes/moongarden/gardenbank10.nif",
+        "triangles": 2592,
+        "dependencies": [
+          "materials/landscape/ground/marshmuddygrass01.bgsm",
+          "materials/landscape/ground/riverbedrocks02wet.bgsm"
+        ]
+      },
+      {
+        "model": "meshes/moongarden/gardenbank11.nif",
+        "triangles": 2592,
+        "dependencies": [
+          "materials/landscape/ground/marshmuddygrass01.bgsm",
+          "materials/landscape/ground/riverbedrocks02wet.bgsm"
+        ]
+      },
+      {
+        "model": "meshes/moongarden/gardenbank12.nif",
+        "triangles": 2592,
+        "dependencies": [
+          "materials/landscape/ground/marshmuddygrass01.bgsm",
+          "materials/landscape/ground/riverbedrocks02wet.bgsm"
+        ]
+      },
+      {
+        "model": "meshes/moongarden/gardenbank13.nif",
+        "triangles": 2592,
+        "dependencies": [
+          "materials/landscape/ground/marshmuddygrass01.bgsm",
+          "materials/landscape/ground/riverbedrocks02wet.bgsm"
+        ]
+      },
+      {
+        "model": "meshes/moongarden/gardenbank20.nif",
+        "triangles": 2592,
+        "dependencies": [
+          "materials/landscape/ground/marshmuddygrass01.bgsm",
+          "materials/landscape/ground/riverbedrocks02wet.bgsm"
+        ]
+      },
+      {
+        "model": "meshes/moongarden/gardenbank21.nif",
+        "triangles": 2592,
+        "dependencies": [
+          "materials/landscape/ground/marshmuddygrass01.bgsm",
+          "materials/landscape/ground/riverbedrocks02wet.bgsm"
+        ]
+      },
+      {
+        "model": "meshes/moongarden/gardenbank22.nif",
+        "triangles": 2592,
+        "dependencies": [
+          "materials/landscape/ground/marshmuddygrass01.bgsm",
+          "materials/landscape/ground/riverbedrocks02wet.bgsm"
+        ]
+      },
+      {
+        "model": "meshes/moongarden/gardenbank23.nif",
+        "triangles": 2592,
+        "dependencies": [
+          "materials/landscape/ground/marshmuddygrass01.bgsm",
+          "materials/landscape/ground/riverbedrocks02wet.bgsm"
+        ]
+      },
+      {
+        "model": "meshes/moongarden/gardenbank30.nif",
+        "triangles": 2592,
+        "dependencies": [
+          "materials/landscape/ground/marshmuddygrass01.bgsm"
+        ]
+      },
+      {
+        "model": "meshes/moongarden/gardenbank31.nif",
+        "triangles": 2592,
+        "dependencies": [
+          "materials/landscape/ground/marshmuddygrass01.bgsm"
+        ]
+      },
+      {
+        "model": "meshes/moongarden/gardenbank32.nif",
+        "triangles": 2592,
+        "dependencies": [
+          "materials/landscape/ground/marshmuddygrass01.bgsm"
+        ]
+      },
+      {
+        "model": "meshes/moongarden/gardenbank33.nif",
+        "triangles": 2592,
+        "dependencies": [
+          "materials/landscape/ground/marshmuddygrass01.bgsm"
+        ]
+      },
+      {
+        "model": "meshes/moongarden/nightsky.nif",
+        "triangles": 9216,
+        "dependencies": [
+          "textures/moongarden/lunarsilk.dds"
+        ]
+      },
+      {
+        "model": "meshes/moongarden/pathlantern.nif",
+        "triangles": 928,
+        "dependencies": [
+          "materials/landscape/ground/coastrockmoss.bgsm",
+          "materials/moongarden/agedbronze.bgsm",
+          "materials/moongarden/blackenediron.bgsm",
+          "materials/moongarden/lanternwashi.bgsm"
+        ]
+      },
+      {
+        "model": "meshes/moongarden/pilgrimwalk.nif",
+        "triangles": 1444,
+        "dependencies": [
+          "materials/architecture/buildings/concretepaintedwhite01.bgsm",
+          "materials/moongarden/rivercobble.bgsm"
+        ]
+      },
+      {
+        "model": "meshes/moongarden/shrine/font.nif",
+        "triangles": 96785,
+        "dependencies": [
+          "materials/moongarden/shrine/basalt.bgsm",
+          "materials/moongarden/shrine/bronze.bgsm",
+          "materials/moongarden/shrine/crystal.bgsm",
+          "materials/moongarden/shrine/foliage.bgsm",
+          "materials/moongarden/shrine/fur.bgsm",
+          "materials/moongarden/shrine/garnet.bgsm",
+          "materials/moongarden/shrine/gold.bgsm",
+          "materials/moongarden/shrine/granite.bgsm",
+          "materials/moongarden/shrine/onyx.bgsm",
+          "materials/moongarden/shrine/velour.bgsm"
+        ]
+      },
+      {
+        "model": "meshes/moongarden/shrine/fountainwater.nif",
+        "triangles": 10252,
+        "dependencies": [
+          "materials/moongarden/shrine/water.bgsm"
+        ]
+      },
+      {
+        "model": "meshes/moongarden/shrine/hour.nif",
+        "triangles": 640,
+        "dependencies": [
+          "materials/moongarden/shrine/bronze.bgsm",
+          "materials/moongarden/shrine/gold.bgsm"
+        ]
+      },
+      {
+        "model": "meshes/moongarden/shrine/minute.nif",
+        "triangles": 640,
+        "dependencies": [
+          "materials/moongarden/shrine/bronze.bgsm",
+          "materials/moongarden/shrine/gold.bgsm"
+        ]
+      },
+      {
+        "model": "meshes/moongarden/shrine/sanctuary.nif",
+        "triangles": 17836,
+        "dependencies": [
+          "materials/moongarden/shrine/basalt.bgsm",
+          "materials/moongarden/shrine/bronze.bgsm",
+          "materials/moongarden/shrine/gold.bgsm",
+          "materials/moongarden/shrine/granite.bgsm"
+        ]
+      },
+      {
+        "model": "meshes/moongarden/streamreflection.nif",
+        "triangles": 512,
+        "dependencies": [
+          "textures/moongarden/mirrorbase.dds",
+          "textures/moongarden/mirrormask.dds",
+          "textures/moongarden/streammirror.dds",
+          "textures/moongarden/waterripple.dds"
+        ]
+      },
+      {
+        "model": "meshes/moongarden/streamstone.nif",
+        "triangles": 84,
+        "dependencies": [
+          "materials/landscape/ground/coastrockmoss.bgsm"
+        ]
+      }
+    ],
+    "verified_dds_headers": 58,
+    "staged_files": 105,
+    "resolved_internal_paths": 103,
+    "resolved_base_paths": {
+      "materials/landscape/ground/marshmuddygrass01.bgsm": "Fallout4 - Materials.ba2",
+      "materials/landscape/ground/riverbedrocks02wet.bgsm": "Fallout4 - Materials.ba2",
+      "materials/landscape/ground/coastrockmoss.bgsm": "Fallout4 - Materials.ba2",
+      "materials/architecture/buildings/concretepaintedwhite01.bgsm": "Fallout4 - Materials.ba2",
+      "materials/template/defaulttemplate_wet.bgsm": "Fallout4 - Materials.ba2",
+      "materials/template/leaftemplate_wet.bgsm": "Fallout4 - Materials.ba2",
+      "meshes/water/water1024.nif": "Fallout4 - Meshes.ba2",
+      "textures/architecture/buildings/concretepaintedwhite01_d.dds": "Fallout4 - Textures3.ba2",
+      "textures/architecture/buildings/concretepaintedwhite01_n.dds": "Fallout4 - Textures3.ba2",
+      "textures/architecture/buildings/concretepaintedwhite01_s.dds": "Fallout4 - Textures3.ba2",
+      "textures/landscape/ground/coastrockmoss_d.dds": "Fallout4 - Textures3.ba2",
+      "textures/landscape/ground/coastrockmoss_n.dds": "Fallout4 - Textures3.ba2",
+      "textures/landscape/ground/coastrockmoss_s.dds": "Fallout4 - Textures3.ba2",
+      "materials/template/grasstemplate_wet.bgsm": "Fallout4 - Materials.ba2",
+      "textures/landscape/ground/marshmuddygrass01_d.dds": "Fallout4 - Textures1.ba2",
+      "textures/landscape/ground/marshmuddygrass01_n.dds": "Fallout4 - Textures1.ba2",
+      "textures/landscape/ground/marshmuddygrass01_s.dds": "Fallout4 - Textures1.ba2",
+      "textures/landscape/ground/riverbedrocks02wet_d.dds": "Fallout4 - Textures1.ba2",
+      "textures/landscape/ground/riverbedrocks02wet_n.dds": "Fallout4 - Textures1.ba2",
+      "textures/landscape/ground/riverbedrocks02wet_s.dds": "Fallout4 - Textures1.ba2"
+    },
+    "unresolved_paths": {},
+    "missing_local_install": [],
+    "changed_local_install": []
+  },
+  "tree": {
+    "shapes": {
+      "CherryBark": {
+        "triangles": 24816,
+        "material": "Materials\\MoonGarden\\CherryBark.bgsm",
+        "alpha_test": false
+      },
+      "FloweringCherry_Foliage": {
+        "triangles": 16320,
+        "material": "Materials\\MoonGarden\\CherryCrown.bgsm",
+        "alpha_test": true
+      }
+    },
+    "collision": true,
+    "card_count": 4080,
+    "height_metres": 7.9,
+    "texture_size": [
+      2048,
+      1024
+    ],
+    "mesh_bounds_units": [
+      [
+        -317.3,
+        -314.27,
+        -18.79
+      ],
+      [
+        295.22,
+        320.85,
+        553.0
+      ]
+    ],
+    "independently_reimported_collision_triangles": 1372
+  },
+  "reference_water_records": "Fallout4.esm and three DLC masters use the data-prefixed XWEM string on WRLD. The base master contains zero CELL overrides. Cell recognition and visible native reflection are separate runtime tests.",
+  "stage_dependency_integrity_passed": true,
+  "installed_parity_passed": true,
+  "asset_integrity_passed": true
+}

@@ -1,0 +1,80 @@
+{
+  "id": "25",
+  "slug": "GAZ51_25_Military_Red_Oxide_Primer",
+  "family": "coating",
+  "roughness_base": 0.9,
+  "relief_amplitude_m": 0.00015,
+  "physical_tile_size_m": 0.5,
+  "use": "Primer exposed beneath green paint",
+  "subject": "Matte dark terracotta red oxide anticorrosion primer #844e3d, subtle faded dusty patches and fine scuffs, thin dry industrial coating, mostly intact, uniform fine grain, not flaky orange rust.",
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "delivered_dimensions": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "prompt": "Use case: photorealistic-natural. Asset: one seamless square 2048x2048 BASE COLOR texture for painting an old military GAZ-51 truck. Matte dark terracotta red oxide anticorrosion primer #844e3d, subtle faded dusty patches and fine scuffs, thin dry industrial coating, mostly intact, uniform fine grain, not flaky orange rust. Straight-on orthographic close surface scan filling every edge, even flat neutral diffuse illumination. No directional shadows, reflections or baked highlights. No perspective, truck shape, hardware, bolts, panel seams, text, markings, watermarks, borders or collage. Physically plausible fine surface detail with restrained wear. Seamlessly repeatable edges. Color map only.",
+  "map_method": {
+    "method": "Material-aware artistic estimates, not measured PBR or photogrammetry.",
+    "normal_convention": "DirectX tangent normals: X right, Y down; BC5 RG with positive reconstructed Z.",
+    "height_range_m": [
+      -5.000451437808806e-06,
+      2.648333747856668e-06
+    ],
+    "normal_min_z": 0.9999707937240601,
+    "roughness_range": [
+      0.8999999761581421,
+      0.8999999761581421
+    ],
+    "specular_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ]
+  },
+  "runtime_files": [
+    {
+      "file": "gaz51_25_military_red_oxide_primer_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "3c7c41d70c0575deb023b8f30cee39f9366dbb6d1130b7d39fd0617eb6aa98e0"
+    },
+    {
+      "file": "gaz51_25_military_red_oxide_primer_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "e6e35da86c0b0fd73bfe05bea7d54b488ed9021ae93c867bb04d2536c6cd7a46"
+    },
+    {
+      "file": "gaz51_25_military_red_oxide_primer_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "1c4ed681bdc6742a47bfac9f3c20a33fde9d2a716d658f14cfa790fd447cadd5"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "instance": "280588-01DD84C6A8C80290",
+  "scene": {
+    "cell": {
+      "editorId": null,
+      "formId": 117442560,
+      "formIdHex": "0x07000800",
+      "formType": "CELL",
+      "interior": true,
+      "name": "Garden of the Moon"
+    },
+    "currentScene": null,
+    "daysPassed": 1.4583333730697632,
+    "gameHour": 11.0,
+    "location": null,
+    "playerLoaded": true,
+    "position": {
+      "x": 0.0,
+      "y": -2800.0,
+      "z": 0.0
+    },
+    "sceneActionActive": false,
+    "weather": null,
+    "worldspace": null
+  }
+}

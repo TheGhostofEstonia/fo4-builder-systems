@@ -1,0 +1,53 @@
+{
+  "Spruce": {
+    "nativeTipApproxImageXY": [
+      962.8,
+      275.1
+    ],
+    "expectedDeltaPixels": [
+      10.92,
+      0.45
+    ],
+    "coherentMatches": 0,
+    "independentMovingPatches": 0,
+    "medianObservedDeltaPixels": null,
+    "bestMatchXYDeltaAndCorrelation": null
+  },
+  "Flower": {
+    "nativeTipApproxImageXY": [
+      924.7,
+      569.3
+    ],
+    "expectedDeltaPixels": [
+      68.43,
+      4.82
+    ],
+    "coherentMatches": 46,
+    "independentMovingPatches": 64,
+    "medianObservedDeltaPixels": [
+      58.5,
+      8.0
+    ],
+    "bestMatchXYDeltaAndCorrelation": [
+      949,
+      544,
+      61,
+      -12,
+      0.9882705807685852
+    ]
+  },
+  "Grass": {
+    "nativeTipApproxImageXY": [
+      982.3,
+      665.2
+    ],
+    "expectedDeltaPixels": [
+      103.9,
+      15.27
+    ],
+    "coherentMatches": 0,
+    "independentMovingPatches": 4,
+    "medianObservedDeltaPixels": null,
+    "bestMatchXYDeltaAndCorrelation": null
+  }
+}

@@ -1,0 +1,14 @@
+13:50:41.577 found Fallout4.exe pid 78276
+13:51:05.286 attached
+13:51:05.347 first-chance C++ exception at KERNELBASE.dll+C569A  RaiseException+0x8A
+13:51:05.350 first-chance C++ exception at KERNELBASE.dll+C569A  RaiseException+0x8A
+13:51:05.368 first-chance C++ exception at KERNELBASE.dll+C569A  RaiseException+0x8A
+13:51:05.373 first-chance C++ exception at KERNELBASE.dll+C569A  RaiseException+0x8A
+13:51:05.377 first-chance C++ exception at KERNELBASE.dll+C569A  RaiseException+0x8A
+13:51:05.388 first-chance C++ exception at KERNELBASE.dll+C569A  RaiseException+0x8A
+13:51:05.392 first-chance C++ exception at KERNELBASE.dll+C569A  RaiseException+0x8A
+13:51:05.398 first-chance C++ exception at KERNELBASE.dll+C569A  RaiseException+0x8A
+13:52:13.710 first-chance C0000005 at Fallout4.exe+10F4B87 (report 1)
+13:52:14.813 SECOND-CHANCE C0000005 at Fallout4.exe+10F4B87; minidump Tools\CKWorldTools\projects\QuestGraphExamples\NativeWorkflow\crash-20261201\reproduce\crash_20261201_135213.dmp (ok type 1165)
+13:52:14.914 process exited, code C0000005
+13:52:14.914 exception counts: C0000005=1, E06D7363=8

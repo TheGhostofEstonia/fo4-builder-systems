@@ -1,0 +1,577 @@
+[
+  {
+    "RelativePath": "apply_live.py",
+    "Length": 1946,
+    "SHA256": "46C9B55BF6D30D4191265544DC1B27D594381AFF7245E3D942460EA8FBD6CD32"
+  },
+  {
+    "RelativePath": "asset-verification.json",
+    "Length": 4803,
+    "SHA256": "D94CFF0AC47545D001BBE9794FDA606BF4011C34803BF4E687BDA781DAD7D473"
+  },
+  {
+    "RelativePath": "contact-sheet.png",
+    "Length": 368390,
+    "SHA256": "DE50DD8AF7817CF2B013846FD30344114369696721F3B59BFB71445B94E72609"
+  },
+  {
+    "RelativePath": "create_contact_sheet.ps1",
+    "Length": 1875,
+    "SHA256": "1C888BC71EEC70D9D66DA008A77024D53D35331FA78C83D2DBFB0F2A4DE17ABF"
+  },
+  {
+    "RelativePath": "delivery-verification.json",
+    "Length": 1371,
+    "SHA256": "93EE3810A932F2FE24A184EE8CE9395D6FAEEA8AD61EF9A8FA1A739D5138640A"
+  },
+  {
+    "RelativePath": "finish_live.py",
+    "Length": 1377,
+    "SHA256": "5029D8A637210114BD61087186BB33F3DE5DAE54E6E42EB4EBF42651B7653B68"
+  },
+  {
+    "RelativePath": "generate_stencils.py",
+    "Length": 23252,
+    "SHA256": "A36530042F8FD7D3FB0676DD0B04CCD03102955A285321010D248BA8A1053CC1"
+  },
+  {
+    "RelativePath": "live-applied.json",
+    "Length": 227,
+    "SHA256": "04BC8D16760EF44A31BD0E25EE942E8C107A2D3488294E4D27EFCB0F4C5ABA67"
+  },
+  {
+    "RelativePath": "live-before.blend",
+    "Length": 762580546,
+    "SHA256": "91B0316EF4732149DA84207C2E4C5453B62483DBB90F73F539C625F760D98CFA"
+  },
+  {
+    "RelativePath": "live-stamp-verification.json",
+    "Length": 450,
+    "SHA256": "7C577E8CFD4E30574551BB639234D0A7522431BBF2A7E6453A49F86DB122E1F8"
+  },
+  {
+    "RelativePath": "manifest.json",
+    "Length": 21554,
+    "SHA256": "4F61502E3071DDC7A587EA8AE216733505F32B6B4CABBDAA26E720B3C6437003"
+  },
+  {
+    "RelativePath": "material-stencils-19.zip",
+    "Length": 1343972,
+    "SHA256": "47C457E17C23CC8BFA4A07B8912BBBDA1DDFB0FB75AF4EA9F041C5FF4FEF3725"
+  },
+  {
+    "RelativePath": "ownership-fixture.png",
+    "Length": 274,
+    "SHA256": "AAD6D5F000A6658FB286025F71C1E49E5348A0C59883E2413C33D199DD0D63A3"
+  },
+  {
+    "RelativePath": "ownership-verification.json",
+    "Length": 319,
+    "SHA256": "F1049350262304CB1C5CD15FD748915C84EA9AF0436D14B3A3F186FBD93C7798"
+  },
+  {
+    "RelativePath": "ownership-verification.log",
+    "Length": 397,
+    "SHA256": "DBEB646913C8F7A79391204C2FC8B082693F709FE3926F787D8D626E1252C042"
+  },
+  {
+    "RelativePath": "package_delivery.py",
+    "Length": 1781,
+    "SHA256": "70A447CE9BD424086A2D324AC57883E8EB4A2E0B03925456716B033674DBFF69"
+  },
+  {
+    "RelativePath": "pbr-regression.log",
+    "Length": 4020,
+    "SHA256": "6B925277D39449F69F7E74BBFCEA9BDE7C0744FD85B081C63E64D05FC18322E0"
+  },
+  {
+    "RelativePath": "relief-old-22-baseline.png",
+    "Length": 30854,
+    "SHA256": "4F2C0B4E1367DDCC82AEFA0A1F3DDBE4FA0F7BE019E29D995E6266DB17FF882D"
+  },
+  {
+    "RelativePath": "relief-painted-neutral.png",
+    "Length": 17364,
+    "SHA256": "2AF4D1648AA824EF76CAC932D9228D9BD70BE01C6977EB047464B2E18B420461"
+  },
+  {
+    "RelativePath": "relief-raised.png",
+    "Length": 17495,
+    "SHA256": "E1EF7C3706946957A9874820F84621372695A64A8B19310785858A805FB2A47E"
+  },
+  {
+    "RelativePath": "relief-recessed.png",
+    "Length": 17361,
+    "SHA256": "36F001BDA7460FE79DA1047E58D833952C55394D3A6CA87932B77F360C87D74E"
+  },
+  {
+    "RelativePath": "relief-reopened.png",
+    "Length": 17496,
+    "SHA256": "8F53F138ADE3791D47A71241E47F19C7DBBDC54E3C0F420C7884C0501F977278"
+  },
+  {
+    "RelativePath": "relief-source-colour.png",
+    "Length": 377,
+    "SHA256": "05A13EE4C75300C87107001285DD2C459010E74A0BB55354A9D6998A472C3B2F"
+  },
+  {
+    "RelativePath": "relief-source-height.png",
+    "Length": 4142,
+    "SHA256": "E954E788B4EA469EBF35A46C68A26FEF4E52E950CB6944F4639B40E15D9D60CC"
+  },
+  {
+    "RelativePath": "relief-source-normal.png",
+    "Length": 381,
+    "SHA256": "4724098925524517B392C38345FB77DE7EE6710D6FF8AE330C70C1833A70BD3F"
+  },
+  {
+    "RelativePath": "relief-source-roughness.png",
+    "Length": 378,
+    "SHA256": "58398D261A36D0D422C1308FB4B82A7AC89F9309CF8C4EC8102BE0EDE3F969FB"
+  },
+  {
+    "RelativePath": "relief-unpainted-relief.png",
+    "Length": 16434,
+    "SHA256": "3399DB9030B41CA4F13A117DDE699637E47E198EC4746211475613FE3C6B9BF8"
+  },
+  {
+    "RelativePath": "relief-unpainted-zero.png",
+    "Length": 16434,
+    "SHA256": "BF352B46A39ACE57A1E27E06D5FE4676C4A878DFD2E983CF3C0DF5E53BB4B882"
+  },
+  {
+    "RelativePath": "relief-updated-retains-depth.png",
+    "Length": 17495,
+    "SHA256": "0ED0C8D79863C1AEC287B62422EA4377F38944484A053F0EBA9DE5F29163CACF"
+  },
+  {
+    "RelativePath": "relief-upgraded-neutral.png",
+    "Length": 30854,
+    "SHA256": "51D0A52DC8F0FFE1792411DE49F448F03A13D42FD0DCA5903E4C919BD3B37B6A"
+  },
+  {
+    "RelativePath": "relief-verification.json",
+    "Length": 623,
+    "SHA256": "9E9FD2EC6D5C491EA6529C3FC186F254713EB436D8FD8D227EC74C6EF4CD9176"
+  },
+  {
+    "RelativePath": "relief-verification.log",
+    "Length": 3433,
+    "SHA256": "1621858688EB9806B299E3C5E627A623C142F2FF937E47F5756031DA26A06599"
+  },
+  {
+    "RelativePath": "relief-without-height-strength.png",
+    "Length": 17513,
+    "SHA256": "D3349B7B315C0CA9BC8B968067D158F3FD3EA5A9AC99BC6938ACBC8988103916"
+  },
+  {
+    "RelativePath": "relief-without-normal-strength.png",
+    "Length": 16786,
+    "SHA256": "F5CDD4886070B55F0928F4BD8E5D7084403B3E1A09106A29428CFEE28E2C9D0C"
+  },
+  {
+    "RelativePath": "RESEARCH.txt",
+    "Length": 3815,
+    "SHA256": "DE4DD808F25CF3FEE50442D68C97B39EF0A46EF6171A8AC0A2187A3257310FDD"
+  },
+  {
+    "RelativePath": "STENCIL_GUIDE.txt",
+    "Length": 7620,
+    "SHA256": "33ABC17E055F1B39533D716FAFAC9F848244CF20FBD8CF5B60AB02E31381D238"
+  },
+  {
+    "RelativePath": "stencil-verification.json",
+    "Length": 2987,
+    "SHA256": "BA56AA0E1B8571813510E52775A85AA6AD514AA63EF5A4FB63013330CE5343FB"
+  },
+  {
+    "RelativePath": "stencil-verification.log",
+    "Length": 7811,
+    "SHA256": "8C7A619644416BA2D70C852E0979767ABCCF9CAF70BCD5F405FE35242D815C45"
+  },
+  {
+    "RelativePath": "Texture Workshop 2.3 Stencils.blend",
+    "Length": 762984106,
+    "SHA256": "399B578BC1C199266AA4EA3F0150AABD2D8E8EB3D447EDEFCCC33E7DE2F58351"
+  },
+  {
+    "RelativePath": "Texture Workshop 2.3 Stencils.blend1",
+    "Length": 762970381,
+    "SHA256": "BD09F894CA5DD9EB682812709B3A1D5FF7CBB33600EB2F3D5F37462A44C8A6E2"
+  },
+  {
+    "RelativePath": "texture_workshop-2.3.0.zip",
+    "Length": 9141324,
+    "SHA256": "45360E4BB449F7D22C8C75BF9CC74AFC1BF2FC9F7871079D3B6F3171C81AF948"
+  },
+  {
+    "RelativePath": "Untitled.blend",
+    "Length": 104611,
+    "SHA256": "EC3ECA47E1BDAC466B663BAB8C07ADE09CA0010DFCBD4E8674C4A768A27ED0FE"
+  },
+  {
+    "RelativePath": "verified-signed-relief.blend",
+    "Length": 768550342,
+    "SHA256": "C647D99A0B129312ADFAB7423DBCBDCA51562CDE9B995BC733BCA08217ADC80C"
+  },
+  {
+    "RelativePath": "verified-signed-relief.blend1",
+    "Length": 768550307,
+    "SHA256": "77595B601CE0AA54D46E801850B4FD9F65B531828F87BE31180CC7E22FF841FD"
+  },
+  {
+    "RelativePath": "verified-stencils.blend",
+    "Length": 763567927,
+    "SHA256": "751D3C4626E113809160198EBE936B8E5F73DC72E079F67FC9DDEB88A41455DA"
+  },
+  {
+    "RelativePath": "verify_assets.py",
+    "Length": 2077,
+    "SHA256": "79EFFCA6894DCF621D2D32C031BCAD0406C02214C9E65D31767F3518C96424E0"
+  },
+  {
+    "RelativePath": "verify_ownership.py",
+    "Length": 4580,
+    "SHA256": "1AAF46F2D5095498B7D3037B0B7F3CF263E3A47671F699A139FBCB600178E30D"
+  },
+  {
+    "RelativePath": "verify_relief.py",
+    "Length": 7878,
+    "SHA256": "7B910B382E656578249104315DD99F5B06231AB0564015B94274379100E54B15"
+  },
+  {
+    "RelativePath": "verify_stencils.py",
+    "Length": 3909,
+    "SHA256": "AF1E7A3D375236BE95176A70FC2B57B2C9F2FC6E369A8B1BE5252020FFE21614"
+  },
+  {
+    "RelativePath": "addon-before\\__init__.py",
+    "Length": 552,
+    "SHA256": "68AA63A8643D96D9236244F79F0358C9BD2149EC184CCB033E7717D6FA08746E"
+  },
+  {
+    "RelativePath": "addon-before\\ATLAS_GUIDE.txt",
+    "Length": 7647,
+    "SHA256": "C6300F2483DC323329482AE9DF33C45380CC9D4F44BB070C27010766FAD8A270"
+  },
+  {
+    "RelativePath": "addon-before\\atlas_ui.py",
+    "Length": 21438,
+    "SHA256": "2D8D922CDD9B8B25EB0542AFF354048445958315F09025CE250074D2F08E8D86"
+  },
+  {
+    "RelativePath": "addon-before\\atlas.py",
+    "Length": 18233,
+    "SHA256": "7FFA3F55E247BC5194C87AF08263C1C674EB119053FD2F2C150CCE8F3336673F"
+  },
+  {
+    "RelativePath": "addon-before\\attributes.py",
+    "Length": 4466,
+    "SHA256": "08A85882A1834139F5872B469DAAC26BF03FFE174CEC4C0A4B418F69A52C1E88"
+  },
+  {
+    "RelativePath": "addon-before\\blending.py",
+    "Length": 9433,
+    "SHA256": "7A04FB990BB195051783D17C1D582D6D8EAA89FF8588C5C92EBA442222EAF386"
+  },
+  {
+    "RelativePath": "addon-before\\core.py",
+    "Length": 20105,
+    "SHA256": "11893DA7CCACBAF6EB0D4084D5FCABA0A5D82C1FDAD1E572961C79AE39A4983F"
+  },
+  {
+    "RelativePath": "addon-before\\image_io.py",
+    "Length": 2608,
+    "SHA256": "000AEDCF8F6A11304FF0EE9D7E8A443FDC730E96506E094D7BD5F5214CFA8112"
+  },
+  {
+    "RelativePath": "addon-before\\library.py",
+    "Length": 2458,
+    "SHA256": "EBDE98AB0B5A0818F360A27939F2E5CA88D05CFEE9CBAC85565EF796252CB331"
+  },
+  {
+    "RelativePath": "addon-before\\material_paint.py",
+    "Length": 13909,
+    "SHA256": "E2D167F4B2EF200917EA14BCE4945444F66F9B23DEE23027BCEC89FE8562BD3F"
+  },
+  {
+    "RelativePath": "addon-before\\ui.py",
+    "Length": 27497,
+    "SHA256": "682C3D228A52713F611029E2EA07B325F368DEEDE668CC44C88EBA036C879E72"
+  },
+  {
+    "RelativePath": "addon-before\\USER_GUIDE.txt",
+    "Length": 10461,
+    "SHA256": "C5F0DDA38CCF7300B0E7CCA6B4784C22DD91799F4533DAA23B4AA3A5C534D1FB"
+  },
+  {
+    "RelativePath": "addon-before\\assets\\cracks\\cracks_basecolor.png",
+    "Length": 541802,
+    "SHA256": "F062821423FF546EE1889DBE2DCD53A8EC204297F02EBFCA3A33F43660835326"
+  },
+  {
+    "RelativePath": "addon-before\\assets\\cracks\\cracks_height.png",
+    "Length": 39248,
+    "SHA256": "7F95055693EF36237D44FAD56AE90B035D81D6D4A52194402439E9B69BBCE291"
+  },
+  {
+    "RelativePath": "addon-before\\assets\\cracks\\cracks_normalgl.png",
+    "Length": 62537,
+    "SHA256": "A71B7B1483A75FD5D7B3A98AE0A3DCBAD6E26475AFCB90912A33950390611ED1"
+  },
+  {
+    "RelativePath": "addon-before\\assets\\cracks\\cracks_opacity.png",
+    "Length": 40234,
+    "SHA256": "8E06F5F375886BFD374FBD5A1E5078E071A788FFEE4FDB678D7F70A6658FA503"
+  },
+  {
+    "RelativePath": "addon-before\\assets\\cracks\\cracks_roughness.png",
+    "Length": 258313,
+    "SHA256": "3AF5F7E29C6AFBBC974ECF908494BA52743C94C919FEA25B300AC18CE9CF8307"
+  },
+  {
+    "RelativePath": "addon-before\\assets\\custom\\custom_basecolor.png",
+    "Length": 159849,
+    "SHA256": "C384634C89EFD7CB76FCE499B5C436C7F720DBF6E62654BE95552F5CDA5F3C9E"
+  },
+  {
+    "RelativePath": "addon-before\\assets\\custom\\custom_height.png",
+    "Length": 591190,
+    "SHA256": "582D540BDD22EAC949899EDC8F7D9A1C092F6155E6B4F609C65F547E60E6C198"
+  },
+  {
+    "RelativePath": "addon-before\\assets\\custom\\custom_normalgl.png",
+    "Length": 1376083,
+    "SHA256": "3E62891FE7E42FE406F5BAE32D48FEAE7F82628F6CE223860AE6DB8FF478073E"
+  },
+  {
+    "RelativePath": "addon-before\\assets\\custom\\custom_opacity.png",
+    "Length": 12040,
+    "SHA256": "4409223D4BF7C7ECC886221BFF078DA62698884181134C7D6D4D8671452D551B"
+  },
+  {
+    "RelativePath": "addon-before\\assets\\custom\\custom_roughness.png",
+    "Length": 258313,
+    "SHA256": "3AF5F7E29C6AFBBC974ECF908494BA52743C94C919FEA25B300AC18CE9CF8307"
+  },
+  {
+    "RelativePath": "addon-before\\assets\\moss\\moss_basecolor.png",
+    "Length": 647695,
+    "SHA256": "1B860290D5CE43B07471C135140E3A2E9E6A2E46E381B7AE4B975117EAD0EB67"
+  },
+  {
+    "RelativePath": "addon-before\\assets\\moss\\moss_height.png",
+    "Length": 381205,
+    "SHA256": "B148E3342F95AEAAF85D591218D2A159887CF9433D2116CD699753F2984DE829"
+  },
+  {
+    "RelativePath": "addon-before\\assets\\moss\\moss_normalgl.png",
+    "Length": 866359,
+    "SHA256": "77B59DE6DBDF9B8D48C7FE287DDE5A6C58A120FCFC616AA88E4C32DDA6743665"
+  },
+  {
+    "RelativePath": "addon-before\\assets\\moss\\moss_opacity.png",
+    "Length": 262957,
+    "SHA256": "78A4CE1C9D774FBE37830CA6F6C0719B24D54E052BB6F2D577BE72E77A83C255"
+  },
+  {
+    "RelativePath": "addon-before\\assets\\moss\\moss_roughness.png",
+    "Length": 258313,
+    "SHA256": "3AF5F7E29C6AFBBC974ECF908494BA52743C94C919FEA25B300AC18CE9CF8307"
+  },
+  {
+    "RelativePath": "addon-before\\assets\\roots\\roots_basecolor.png",
+    "Length": 479602,
+    "SHA256": "46F2829CE64D88BF39174AA9AF4A218DF44877BA7F582CD5CA2A27038F9997B6"
+  },
+  {
+    "RelativePath": "addon-before\\assets\\roots\\roots_height.png",
+    "Length": 145234,
+    "SHA256": "7766ED802C38F55035A32F295D48F218B9EF16BF80F8D74081738893CA884DED"
+  },
+  {
+    "RelativePath": "addon-before\\assets\\roots\\roots_normalgl.png",
+    "Length": 295331,
+    "SHA256": "593B5E1AC346B09A1B053B20DF5F8D8A03E7CBA9EADCF72D27CDF70A9C920F5A"
+  },
+  {
+    "RelativePath": "addon-before\\assets\\roots\\roots_opacity.png",
+    "Length": 75403,
+    "SHA256": "786F16EC3772F21DB3F4493A0783BFE6FE485406759190C2223DBDDB9606CCA3"
+  },
+  {
+    "RelativePath": "addon-before\\assets\\roots\\roots_roughness.png",
+    "Length": 258313,
+    "SHA256": "3AF5F7E29C6AFBBC974ECF908494BA52743C94C919FEA25B300AC18CE9CF8307"
+  },
+  {
+    "RelativePath": "addon-before\\assets\\vines\\vines_basecolor.png",
+    "Length": 475275,
+    "SHA256": "B3D337DD5D451572F376549A62B621F90B5F112D6E0D871FE35DFCD71647A315"
+  },
+  {
+    "RelativePath": "addon-before\\assets\\vines\\vines_height.png",
+    "Length": 139387,
+    "SHA256": "DD7497C0B641C0C85F3CF5564D14E253844C8B0412DB564F2F62CB1C40D21836"
+  },
+  {
+    "RelativePath": "addon-before\\assets\\vines\\vines_normalgl.png",
+    "Length": 228299,
+    "SHA256": "6D84B0B6C068493B755AD14715311B664D36603CA93BC88A0BCB3E39E929A09E"
+  },
+  {
+    "RelativePath": "addon-before\\assets\\vines\\vines_opacity.png",
+    "Length": 77765,
+    "SHA256": "C0F943238A8DC1EB42368983AF6F9A09600AE2CC0B88D68B38319CA9F28554E6"
+  },
+  {
+    "RelativePath": "addon-before\\assets\\vines\\vines_roughness.png",
+    "Length": 258313,
+    "SHA256": "3AF5F7E29C6AFBBC974ECF908494BA52743C94C919FEA25B300AC18CE9CF8307"
+  },
+  {
+    "RelativePath": "addon-before\\__pycache__\\__init__.cpython-313.pyc",
+    "Length": 1102,
+    "SHA256": "F87BE2BFB3875729E0873F90E71F6CD05D15F99582CD2B1C5D086C2C6703D042"
+  },
+  {
+    "RelativePath": "addon-before\\__pycache__\\atlas_ui.cpython-313.pyc",
+    "Length": 35294,
+    "SHA256": "A5DB5D23902B467CEA7AD8CB16C41972CE687803C55DDE3D74A92E5FE556BAE7"
+  },
+  {
+    "RelativePath": "addon-before\\__pycache__\\atlas.cpython-313.pyc",
+    "Length": 36605,
+    "SHA256": "0A6D0C20583BD92AB5D9BAA44464740CC9ABDBEDB14E4056A963DF0CA1940CB6"
+  },
+  {
+    "RelativePath": "addon-before\\__pycache__\\attributes.cpython-313.pyc",
+    "Length": 7611,
+    "SHA256": "439712412005B3D8FEA80D37DE10D32FC52A58E16C8DD3112FE78CC240247276"
+  },
+  {
+    "RelativePath": "addon-before\\__pycache__\\blending.cpython-313.pyc",
+    "Length": 16092,
+    "SHA256": "6A362AA2311C235659EFEDAEF084026DD34F661CE67404B4BDD43D81D138EE60"
+  },
+  {
+    "RelativePath": "addon-before\\__pycache__\\core.cpython-313.pyc",
+    "Length": 37596,
+    "SHA256": "1B7C0EBFA75FC17F12CEE6DEC4C08E2AB0214B6CD3D8FCA55202B703687EF57B"
+  },
+  {
+    "RelativePath": "addon-before\\__pycache__\\image_io.cpython-313.pyc",
+    "Length": 4551,
+    "SHA256": "31587D0A2836BAE80E80F681C107CEB3D2C7974DBCB996964828FB83B83F8807"
+  },
+  {
+    "RelativePath": "addon-before\\__pycache__\\library.cpython-313.pyc",
+    "Length": 4326,
+    "SHA256": "FE834F852CC207C37A648190734CBFF34F6B9EF722F9E1BA2168E9AE1C6AA04A"
+  },
+  {
+    "RelativePath": "addon-before\\__pycache__\\material_paint.cpython-313.pyc",
+    "Length": 22226,
+    "SHA256": "9AA0090C5C03AD8748F31E637E3BF2AF0E563209FB965906B13F4E46B3C01F42"
+  },
+  {
+    "RelativePath": "addon-before\\__pycache__\\ui.cpython-313.pyc",
+    "Length": 49306,
+    "SHA256": "1C18281C7F79F4DB45CA92866E9361811161EEC00F1CCBCF37E136F7D595D67B"
+  },
+  {
+    "RelativePath": "stencils\\01_concrete_spall.png",
+    "Length": 28026,
+    "SHA256": "C0349CA76EDE72AD50684BBFC63DB8260E660F9EB238CDF95E9DBBF602112C68"
+  },
+  {
+    "RelativePath": "stencils\\02_asphalt_fissures.png",
+    "Length": 17455,
+    "SHA256": "14E81A781E07B9D290642EB8F4F8BF929C9691C823BF8B20DE3101E44597C158"
+  },
+  {
+    "RelativePath": "stencils\\03_plaster_peeling.png",
+    "Length": 25043,
+    "SHA256": "467C8F3A2594E53C82D885E03E5D88ABD78FE3482452F7B921F137EFCEB43147"
+  },
+  {
+    "RelativePath": "stencils\\04_brick_mortar.png",
+    "Length": 30453,
+    "SHA256": "C9BAD1F4FF26F577D337BCB3E3071F0DD90B120BF631546033EB238A29DBBE10"
+  },
+  {
+    "RelativePath": "stencils\\05_stone_chips.png",
+    "Length": 42409,
+    "SHA256": "030B5F04BDC3A06124C8740213F06DF061E9D066E58BD286F19EFCAA1D20FE27"
+  },
+  {
+    "RelativePath": "stencils\\06_limestone_pits.png",
+    "Length": 35378,
+    "SHA256": "CDE0245F1E94704F74B75083D5D2369A46C9CD07C6BED5FACB804D3FA0C9DD0A"
+  },
+  {
+    "RelativePath": "stencils\\07_slate_lamina.png",
+    "Length": 29272,
+    "SHA256": "D30E40FCA8B8B02B279A372F8A2BFECED75A3C15FEF49483A2E3225B6F64001B"
+  },
+  {
+    "RelativePath": "stencils\\08_wood_splits.png",
+    "Length": 52500,
+    "SHA256": "F3DB469C892AF49207185F7407F2F3D30CDCAC3E36FFFAFDBFF803EBB914DB31"
+  },
+  {
+    "RelativePath": "stencils\\09_endgrain_checks.png",
+    "Length": 41733,
+    "SHA256": "6B7227F53665B08323E6E9557FA748BA41BAF3AC81461780F38C4441C76044E1"
+  },
+  {
+    "RelativePath": "stencils\\10_rust_pitting.png",
+    "Length": 45698,
+    "SHA256": "299928006ACEDD138D95E1D31E9E6A5DB08586F6DCFCBFEC2652C2473867122C"
+  },
+  {
+    "RelativePath": "stencils\\11_metal_scratches.png",
+    "Length": 56027,
+    "SHA256": "4B579C32231E92A456C55209BFDE097E11E7663646CD623B61B14B34A3C8553E"
+  },
+  {
+    "RelativePath": "stencils\\12_hammered_dents.png",
+    "Length": 194871,
+    "SHA256": "D9AD721EC24958514737D5A84486C491568D253AFD68EC1BBA2F0A8976141F58"
+  },
+  {
+    "RelativePath": "stencils\\13_chipped_paint.png",
+    "Length": 38435,
+    "SHA256": "F0841C1E1206667041D0BEC3946234D9E02AE9EBBDE54EE158422DB3B94A8A75"
+  },
+  {
+    "RelativePath": "stencils\\14_ceramic_crazing.png",
+    "Length": 65281,
+    "SHA256": "7E991F79DA90C95F1B27BBC4276A6C07181A8A12D170EC2ED85A73013EE1D895"
+  },
+  {
+    "RelativePath": "stencils\\15_rubber_cracks.png",
+    "Length": 49001,
+    "SHA256": "2AE42AFC20D81D11E49973A366535BEAF8AC72169708C3682436DFA8C8333531"
+  },
+  {
+    "RelativePath": "stencils\\16_leather_creases.png",
+    "Length": 81723,
+    "SHA256": "90D281CAE178E02ED10CCE7567FD9FB21C0209913A2169029147ABBF6E71B954"
+  },
+  {
+    "RelativePath": "stencils\\17_fabric_fray.png",
+    "Length": 50135,
+    "SHA256": "06D6BA63C771213A5BF65044D8F699F1E70381428D0578B61CEEE124A2C4FE64"
+  },
+  {
+    "RelativePath": "stencils\\18_soil_clods.png",
+    "Length": 46784,
+    "SHA256": "4E73BAB5D893085C788409733BEF3A15FB1A3949169F3F0922CD14D27E6574D9"
+  },
+  {
+    "RelativePath": "stencils\\19_moss_colonies.png",
+    "Length": 62694,
+    "SHA256": "FC90557060F37D35879794D7B6DCD227E75C290CE68376500C2D0534724F7D8E"
+  }
+]

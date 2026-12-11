@@ -1,0 +1,281 @@
+{
+  "installed_at_utc": "2026-10-24T22:18:25.147597+00:00",
+  "data_root": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data",
+  "plugin": "RTK_RailwayTrackTest.esp",
+  "cell": "RTKTrackTest01",
+  "activated_in_game_load_order": false,
+  "files": [
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\RTK_RailwayTrackTest.esp",
+      "bytes": 1496,
+      "sha256": "00c320a41841c3719d344976996683c60bad95987e34cdc140a0fa97457723f3",
+      "new_file": true
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\RailwayTrackKit\\ballast_darkmineral_d.DDS",
+      "bytes": 1398276,
+      "sha256": "fb3f70275c8fa0faac2e29292ec87b55d50441ef58505c95dcd733ad7c0f662e",
+      "new_file": true
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\RailwayTrackKit\\ballast_darkmineral_n.DDS",
+      "bytes": 1398276,
+      "sha256": "40a2e66ff458a8d47a1f3fc20b2019d864a12989190db68fe0462f5e003963d2",
+      "new_file": true
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\RailwayTrackKit\\ballast_darkmineral_s.DDS",
+      "bytes": 1398276,
+      "sha256": "dfe285830580d9b37b32c3cdff2d3e9061883c17ab9e1e2f35487a85ac7e6102",
+      "new_file": true
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\RailwayTrackKit\\ballast_greymineral_d.DDS",
+      "bytes": 1398276,
+      "sha256": "9ddf02f4cff8ae8a9cca984e12a53cc82ff3e55b67a3f944c2aad6bd974e0730",
+      "new_file": true
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\RailwayTrackKit\\ballast_greymineral_n.DDS",
+      "bytes": 1398276,
+      "sha256": "40a2e66ff458a8d47a1f3fc20b2019d864a12989190db68fe0462f5e003963d2",
+      "new_file": true
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\RailwayTrackKit\\ballast_greymineral_s.DDS",
+      "bytes": 1398276,
+      "sha256": "dfe285830580d9b37b32c3cdff2d3e9061883c17ab9e1e2f35487a85ac7e6102",
+      "new_file": true
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\RailwayTrackKit\\ballast_lightmineral_d.DDS",
+      "bytes": 1398276,
+      "sha256": "0e0c83ba60114c88bb367b32fc6180c5d9948bb8562632c50f82a74d25464ad7",
+      "new_file": true
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\RailwayTrackKit\\ballast_lightmineral_n.DDS",
+      "bytes": 1398276,
+      "sha256": "40a2e66ff458a8d47a1f3fc20b2019d864a12989190db68fe0462f5e003963d2",
+      "new_file": true
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\RailwayTrackKit\\ballast_lightmineral_s.DDS",
+      "bytes": 1398276,
+      "sha256": "dfe285830580d9b37b32c3cdff2d3e9061883c17ab9e1e2f35487a85ac7e6102",
+      "new_file": true
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\RailwayTrackKit\\ballast_warmmineral_d.DDS",
+      "bytes": 1398276,
+      "sha256": "80fd4bbc03fbbbd6c5d24505fe84fce1cbb9c681a281df5079a028056c719b10",
+      "new_file": true
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\RailwayTrackKit\\ballast_warmmineral_n.DDS",
+      "bytes": 1398276,
+      "sha256": "40a2e66ff458a8d47a1f3fc20b2019d864a12989190db68fe0462f5e003963d2",
+      "new_file": true
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\RailwayTrackKit\\ballast_warmmineral_s.DDS",
+      "bytes": 1398276,
+      "sha256": "dfe285830580d9b37b32c3cdff2d3e9061883c17ab9e1e2f35487a85ac7e6102",
+      "new_file": true
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\RailwayTrackKit\\castmark_concrete_d.DDS",
+      "bytes": 1398276,
+      "sha256": "3b2a257e9a535c9fc03290a1415538ce9157bee1466ea0d26d48e9bea3f8f476",
+      "new_file": true
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\RailwayTrackKit\\castmark_concrete_n.DDS",
+      "bytes": 1398276,
+      "sha256": "e9aa8bf26b97fd80a8618a18127df66271f06fc4e65f3fc8eabe72cb3d1ba2b0",
+      "new_file": true
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\RailwayTrackKit\\castmark_concrete_s.DDS",
+      "bytes": 1398276,
+      "sha256": "210e1679588841eb61678df02e642218653e515197890d209abe076c8d3e52a2",
+      "new_file": true
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\RailwayTrackKit\\guide_polymer_d.DDS",
+      "bytes": 1398276,
+      "sha256": "c9e0bdc54e0116c6acccd6634d14eaacb5dad941a98456584bd6468469cd0a9d",
+      "new_file": true
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\RailwayTrackKit\\guide_polymer_n.DDS",
+      "bytes": 1398276,
+      "sha256": "bb199cae7d533cae4cb894cb1a5ad42c3b3118cb7205f95a14ca697179813741",
+      "new_file": true
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\RailwayTrackKit\\guide_polymer_s.DDS",
+      "bytes": 1398276,
+      "sha256": "03065aeec1d9008d20ee21f50608eb387cb64d36d644c2f48fc9fb4d183b75e5",
+      "new_file": true
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\RailwayTrackKit\\pad_elastomer_d.DDS",
+      "bytes": 1398276,
+      "sha256": "a3abf5a0324cf739131935939f74d392f6fcbac1c5e6c2871a4011645e46ed7b",
+      "new_file": true
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\RailwayTrackKit\\pad_elastomer_n.DDS",
+      "bytes": 1398276,
+      "sha256": "164c128e55e76d7c93a7f58e1f74c3eb1c97675f54dc23b432412e8b5f1925f8",
+      "new_file": true
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\RailwayTrackKit\\pad_elastomer_s.DDS",
+      "bytes": 1398276,
+      "sha256": "8c4638258501ba01dbeb902c884ab982389a391daf05420c48b6d98f3ff752bd",
+      "new_file": true
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\RailwayTrackKit\\rail_trafficpolished_d.DDS",
+      "bytes": 1398276,
+      "sha256": "d74bbda129d87fab864a769cbb46ceb71cecdc77a6fdce6ba91c5ed109a8e30f",
+      "new_file": true
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\RailwayTrackKit\\rail_trafficpolished_n.DDS",
+      "bytes": 1398276,
+      "sha256": "2f470eaf36f3106abe9384bbbd41f91d7f68e60f9b11c7ad8ae432ad0dffcbd1",
+      "new_file": true
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\RailwayTrackKit\\rail_trafficpolished_s.DDS",
+      "bytes": 1398276,
+      "sha256": "bb2f0bd2b38e60c53dd9fdad03ffba8d6cbe9039da53d717e9097f553d380651",
+      "new_file": true
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\RailwayTrackKit\\rail_weboxide_d.DDS",
+      "bytes": 1398276,
+      "sha256": "bb9f150e0d5a1ef8a488f453a747f734e136c40a18d57c3c0b24bd5a4297d0e7",
+      "new_file": true
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\RailwayTrackKit\\rail_weboxide_n.DDS",
+      "bytes": 1398276,
+      "sha256": "bb84c0cf88dbef36eb1b080c70799927cd2eecd7f4d21fd050c7b5452e46989a",
+      "new_file": true
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\RailwayTrackKit\\rail_weboxide_s.DDS",
+      "bytes": 1398276,
+      "sha256": "af560a11954dc18ccc04fa388610b07cd1c28149c3cb8a4f82c9ba7c9e17ecb5",
+      "new_file": true
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\RailwayTrackKit\\sleeper_weatheredconcrete_d.DDS",
+      "bytes": 1398276,
+      "sha256": "08d15686055b9789e24667f9feae9a7efaf51bb8a5902255c7b5d651b10e6212",
+      "new_file": true
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\RailwayTrackKit\\sleeper_weatheredconcrete_n.DDS",
+      "bytes": 1398276,
+      "sha256": "e9aa8bf26b97fd80a8618a18127df66271f06fc4e65f3fc8eabe72cb3d1ba2b0",
+      "new_file": true
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\RailwayTrackKit\\sleeper_weatheredconcrete_s.DDS",
+      "bytes": 1398276,
+      "sha256": "210e1679588841eb61678df02e642218653e515197890d209abe076c8d3e52a2",
+      "new_file": true
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\Static\\RailwayTrackKit\\RTK_TestFloor.nif",
+      "bytes": 3366,
+      "sha256": "ab54fab9ca9a5b7fd8b93dc988bbc48261047091d9daee763b1c08546541007c",
+      "new_file": true
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\Static\\RailwayTrackKit\\SM_Track_01_StandardStraight_12m.nif",
+      "bytes": 96030254,
+      "sha256": "f733654dcd813a9f8f8ff936d44d8a6f242b1d332f3f7e7670e1742400181a89",
+      "new_file": true
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Materials\\RailwayTrackKit\\M_Ballast_DarkMineral.bgsm",
+      "bytes": 359,
+      "sha256": "bef31d2f2e559e56112ab2e655f3898ec63d4d6fe67f72f2ee1322fd535c380d",
+      "new_file": true
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Materials\\RailwayTrackKit\\M_Ballast_GreyMineral.bgsm",
+      "bytes": 359,
+      "sha256": "00dc65c0e6ce6661b294609dfd2bfe755afd2e0fb6b90ba189859dc41f5208d3",
+      "new_file": true
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Materials\\RailwayTrackKit\\M_Ballast_LightMineral.bgsm",
+      "bytes": 362,
+      "sha256": "e05ad2e1fb23ab1b1d60bf41049329fe560ba506a33e4c522a7926b07ff00de4",
+      "new_file": true
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Materials\\RailwayTrackKit\\M_Ballast_WarmMineral.bgsm",
+      "bytes": 359,
+      "sha256": "ed0cd3b88f57c33d430838c97f76beded2ddfab75e83bcb2666b3f228e8fd2df",
+      "new_file": true
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Materials\\RailwayTrackKit\\M_CastMark_Concrete.bgsm",
+      "bytes": 353,
+      "sha256": "9e384a908d8c4f414ae7db719f1dbcd1da5489bb6664f76ad9deccef8c122b2d",
+      "new_file": true
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Materials\\RailwayTrackKit\\M_Clamp_OxidisedSpringSteel.bgsm",
+      "bytes": 341,
+      "sha256": "8165956501fa07c060e033e7d7b1b668812febc6249f10f5f3a8cc89c08476f0",
+      "new_file": true
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Materials\\RailwayTrackKit\\M_Guide_Polymer.bgsm",
+      "bytes": 341,
+      "sha256": "11ae77639931ebff45dbeb2643016f629f6851e84d1712d6d7328f6391f3ac5d",
+      "new_file": true
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Materials\\RailwayTrackKit\\M_Pad_Elastomer.bgsm",
+      "bytes": 341,
+      "sha256": "b1b2fdf526c9870c1d230966c67224e764cea476f23fa8965a2350ea3a9fbcdf",
+      "new_file": true
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Materials\\RailwayTrackKit\\M_Rail_TrafficPolished.bgsm",
+      "bytes": 362,
+      "sha256": "3a9f44be3b5f5394f9079163bf11c7b35465b079fba25a10e830dd5c498cef79",
+      "new_file": true
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Materials\\RailwayTrackKit\\M_Rail_WebOxide.bgsm",
+      "bytes": 341,
+      "sha256": "8165956501fa07c060e033e7d7b1b668812febc6249f10f5f3a8cc89c08476f0",
+      "new_file": true
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Materials\\RailwayTrackKit\\M_Screw_OxidisedSteel.bgsm",
+      "bytes": 341,
+      "sha256": "8165956501fa07c060e033e7d7b1b668812febc6249f10f5f3a8cc89c08476f0",
+      "new_file": true
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Materials\\RailwayTrackKit\\M_Sleeper_WeatheredConcrete.bgsm",
+      "bytes": 377,
+      "sha256": "2ab4058b00f52b001e99a41177b6c17436a413f1725532b99eaefe56d857dcea",
+      "new_file": true
+    }
+  ],
+  "material_repair_report": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\RailwayTrackKitIntegration\\material-repair-report.json",
+  "own_emittance_fix_report": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\RailwayTrackKitIntegration\\own-emittance-fix-report.json"
+}

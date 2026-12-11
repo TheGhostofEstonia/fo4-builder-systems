@@ -1,0 +1,58 @@
+{
+  "blender": "5.2.4 LTS",
+  "checks": [
+    "source A_red",
+    "source B_blue",
+    "1 slots initial paint 0",
+    "1 slots initial paint 1",
+    "1 slots initial B above A",
+    "1 slots promote A operator",
+    "1 slots A promoted in every slot",
+    "1 slots mask bytes controls UV and source images preserved",
+    "1 slots promoted canvas is A",
+    "1 slots paint with promotion disabled",
+    "1 slots disabled setting preserves order",
+    "1 slots row Paint",
+    "1 slots row Paint preserves order",
+    "1 slots row Erase",
+    "1 slots row Erase preserves order",
+    "1 slots library Erase",
+    "1 slots library Erase preserves order",
+    "1 slots update material",
+    "1 slots update preserves order",
+    "1 slots all activation controls preserve data",
+    "2 slots initial paint 0",
+    "2 slots initial paint 1",
+    "2 slots initial B above A",
+    "2 slots promote A operator",
+    "2 slots A promoted in every slot",
+    "2 slots mask bytes controls UV and source images preserved",
+    "2 slots promoted canvas is A",
+    "2 slots paint with promotion disabled",
+    "2 slots disabled setting preserves order",
+    "2 slots row Paint",
+    "2 slots row Paint preserves order",
+    "2 slots row Erase",
+    "2 slots row Erase preserves order",
+    "2 slots library Erase",
+    "2 slots library Erase preserves order",
+    "2 slots update material",
+    "2 slots update preserves order",
+    "2 slots all activation controls preserve data",
+    "custom second-slot branch rejected",
+    "all slot orders unchanged on strict validation failure",
+    "all mask data and controls unchanged on validation failure"
+  ],
+  "scenarios": [
+    {
+      "slots": 1,
+      "status": "passed"
+    },
+    {
+      "slots": 2,
+      "status": "passed"
+    }
+  ],
+  "passed": true,
+  "check_count": 41
+}

@@ -1,0 +1,38 @@
+[
+ {
+  "file": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\HowitzerTruck\\Before_Howitzer_Weathering.blend",
+  "before_mb": 63.47,
+  "status": "cleaned",
+  "externalised": 0,
+  "purged": 0,
+  "orphan_backups": 19,
+  "after_mb": 54.21
+ },
+ {
+  "file": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\HowitzerTruck\\Truck_HowitzerTruck_Weathered.blend",
+  "before_mb": 283.31,
+  "status": "cleaned",
+  "externalised": 0,
+  "purged": 0,
+  "orphan_backups": 19,
+  "after_mb": 273.74
+ },
+ {
+  "file": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\HowitzerTruck\\FalloutExport\\Truck_HowitzerTruck_ExportSnapshot.blend",
+  "before_mb": 283.2,
+  "status": "cleaned",
+  "externalised": 0,
+  "purged": 9,
+  "orphan_backups": 21,
+  "after_mb": 257.16
+ },
+ {
+  "file": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\TroopTruck\\Before_Troop_Weathering.blend",
+  "before_mb": 182.45,
+  "status": "cleaned",
+  "externalised": 0,
+  "purged": 0,
+  "orphan_backups": 28,
+  "after_mb": 169.36
+ }
+]

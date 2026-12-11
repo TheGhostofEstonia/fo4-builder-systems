@@ -1,0 +1,33 @@
+{
+ "label": "ab8-cap60_lean-r2",
+ "changes": [
+  "Data/MCM/Settings/Upscaling.ini:Presentation:iOutputFPSLimit=60",
+  "off=Data/F4SE/Plugins/HHS.dll",
+  "off=Data/F4SE/Plugins/AcousticOcclusionRD.dll",
+  "off=Data/F4SE/Plugins/FullBodyFirstPerson.dll",
+  "off=Data/F4SE/Plugins/NMN_DeformableTerrain.dll",
+  "off=Data/F4SE/Plugins/FO4CloudShadows.dll",
+  "off=Data/F4SE/Plugins/cbp.dll"
+ ],
+ "runs": [
+  {
+   "run": 1,
+   "cell": "sanctuaryext",
+   "launched": "22:14:27",
+   "data_ready_s": 25.55,
+   "command_at_s": 34.65,
+   "coc_to_ingame_s": 6.18,
+   "ce_lines": [
+    "#1 startup: 24.47 s, 0 frames shown, 0 skipped, 0.00 s inside Present, fast task wait on, texture inflate 1 MB in 0.00 s (0 MB by workers), LZ4 archive data 0 MB in 0.00 s, read 1827 MB (0 MB read ahead), string cache off, absent-string filter 1578792 walks skipped (24664 checked, 0 wrong), block lookups 7234008 hinted / 16922 walked (114823 checked, 0 wrong), lines 1339925 from buffer / 3225 by byte, link checks 53432 indexed / 0 walked, form list removals 1115 (48894788 entries compared), shader cache 5 hits / 0 compiled, INI reads 7251 cached / 0 by Windows, 7251 file checks, passes off",
+    "#2 loading_screen: 5.45 s, 21 frames shown, 0 skipped, 0.02 s inside Present, fast task wait on, texture inflate 952 MB in 0.39 s (851 MB by workers), LZ4 archive data 48 MB in 0.01 s, read 1764 MB (756 MB read ahead), string cache off, absent-string filter 17260 walks skipped (270 checked, 0 wrong), block lookups 1577353 hinted / 27956 walked (25037 checked, 0 wrong), lines 0 from buffer / 64 by byte, link checks 161 indexed / 0 walked, form list removals 563 (3796309 entries compared), shader cache 0 hits / 0 compiled, INI reads 0 cached / 0 by Windows, 0 file checks, passes off",
+    "#2 after load: 433 frames in 10.0 s, longest frame 914 ms, shader cache 9 hits / 0 compiled"
+   ],
+   "loading_screen_s": 5.45,
+   "read_mb": 1764,
+   "ce_startup_s": 24.47,
+   "after_longest_frame_ms": 914,
+   "dialogs": [],
+   "missing_saves": []
+  }
+ ]
+}

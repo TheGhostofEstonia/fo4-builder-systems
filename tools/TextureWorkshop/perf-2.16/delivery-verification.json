@@ -1,0 +1,194 @@
+{
+  "version": "2.16.0",
+  "archive": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\perf-2.16\\texture_workshop-2.16.0.zip",
+  "packaged_files": 188,
+  "changed_files": [
+    "USER_GUIDE.txt",
+    "__init__.py",
+    "bake.py",
+    "mask_memory.py"
+  ],
+  "backup": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\perf-2.16\\original-2.15.1\\texture_workshop",
+  "collision_writer_unchanged": {
+    "installed": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\io_scene_nifly\\pyn\\bhk_autopack.py",
+    "sha256": "d6debc31828d7e0fb3cc33fb10efd55f48351dd1a03cc7191a7e381fe168e2e8"
+  },
+  "suites": {
+    "map-controls_test_map_controls": {
+      "passed": 32,
+      "failed": 0,
+      "exit": 0
+    },
+    "map-controls_smoke_ui": {
+      "passed": 7,
+      "failed": 0,
+      "exit": 0
+    },
+    "collision-export-upgrade_test_collision_helper": {
+      "passed": 1,
+      "failed": 0,
+      "exit": 0
+    },
+    "perf-2.15_check_nif_identical": {
+      "passed": 17,
+      "failed": 0,
+      "exit": 0
+    },
+    "perf-2.15_check_misc_identical": {
+      "passed": 18,
+      "failed": 0,
+      "exit": 0
+    },
+    "perf-2.15_check_packer_identical": {
+      "passed": 17,
+      "failed": 0,
+      "exit": 0
+    },
+    "perf-2.16_check_export_identical": {
+      "passed": 4,
+      "failed": 0,
+      "exit": 0
+    },
+    "perf-2.16_check_mask_identical": {
+      "passed": 6,
+      "failed": 0,
+      "exit": 0
+    },
+    "packed-maps_test_packed_maps": {
+      "passed": 25,
+      "total": 25,
+      "exit": 0
+    },
+    "packed-maps_regression_mask_memory": {
+      "passed": 19,
+      "total": 19,
+      "exit": 0
+    },
+    "packed-maps_check_slot_map": {
+      "identical": true,
+      "exit": 0
+    },
+    "collision-export-upgrade_test_collision_integration": {
+      "ok": true,
+      "exit": 0
+    }
+  },
+  "export_stack_seconds_2_15_1_vs_2_16_0": [
+    [
+      2.97,
+      2.59
+    ],
+    [
+      3.76,
+      3.59
+    ],
+    [
+      3.13,
+      2.94
+    ],
+    [
+      3.15,
+      2.93
+    ]
+  ],
+  "mask_optimise_stats": [
+    "{'images': 5, 'before_mb': 20.0, 'after_mb': 2.2578125, 'flat': 2, 'unseen': 0, 'detail': 3, 'kept': 0, 'bypassed': 1, 'shared': 0} "
+  ],
+  "interactive_benchmark_seconds_2_15_1_vs_2_16_0": {
+    "note": "same session, back to back; 2.15.1 loaded from original-2.15.1",
+    "total": [
+      18.379,
+      16.88
+    ],
+    "panel_draws_ms": [
+      2.317,
+      2.316
+    ],
+    "stages": {
+      "scan 224 images": [
+        0.0595,
+        0.0588
+      ],
+      "load library previews": [
+        0.0005,
+        0.0005
+      ],
+      "paint layer 1 (2K canvas)": [
+        0.3177,
+        0.3156
+      ],
+      "paint layer 2 (2K canvas)": [
+        0.1667,
+        0.1693
+      ],
+      "paint layer 3 (2K canvas)": [
+        0.1657,
+        0.1696
+      ],
+      "paint layer 4 (2K canvas)": [
+        0.1678,
+        0.1676
+      ],
+      "paint layer 5 (2K canvas)": [
+        0.1678,
+        0.1676
+      ],
+      "paint layer 6 (2K canvas)": [
+        0.1772,
+        0.1773
+      ],
+      "paint layer 7 (2K canvas)": [
+        0.1721,
+        0.1706
+      ],
+      "paint layer 8 (2K canvas)": [
+        0.1783,
+        0.1695
+      ],
+      "layers.stack (8 layers)": [
+        0.0005,
+        0.0005
+      ],
+      "layers.stack strict": [
+        0.0005,
+        0.0005
+      ],
+      "active_parts": [
+        0.0001,
+        0.0001
+      ],
+      "nodes_for": [
+        0.0001,
+        0.0001
+      ],
+      "map_controls.status": [
+        0.0021,
+        0.002
+      ],
+      "set layer opacity": [
+        0.0001,
+        0.0001
+      ],
+      "toggle layer visibility": [
+        0.0014,
+        0.0015
+      ],
+      "move layer": [
+        0.0039,
+        0.0049
+      ],
+      "optimise masks (8 layers)": [
+        1.5222,
+        0.7412
+      ],
+      "export stack 1K (low only)": [
+        6.6616,
+        6.3077
+      ],
+      "export stack 1K high-to-low (250k faces)": [
+        8.4385,
+        8.0837
+      ]
+    }
+  }
+}

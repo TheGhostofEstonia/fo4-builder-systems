@@ -1,0 +1,50 @@
+[
+  {
+    "face": 0,
+    "slot": 0,
+    "result": [
+      "FINISHED"
+    ],
+    "paint": 0.9966277480125427
+  },
+  {
+    "face": 1,
+    "slot": 1,
+    "result": [
+      "FINISHED"
+    ],
+    "paint": 0.9987640380859375
+  },
+  {
+    "face": 2,
+    "slot": 0,
+    "result": [
+      "FINISHED"
+    ],
+    "paint": 0.9950103163719177
+  },
+  {
+    "face": 3,
+    "slot": 1,
+    "result": [
+      "FINISHED"
+    ],
+    "paint": 0.99847412109375
+  },
+  {
+    "face": 4,
+    "slot": 0,
+    "result": [
+      "FINISHED"
+    ],
+    "paint": 0.9960631728172302
+  },
+  {
+    "face": 5,
+    "slot": 1,
+    "result": [
+      "FINISHED"
+    ],
+    "paint": 0.9975737929344177
+  }
+]

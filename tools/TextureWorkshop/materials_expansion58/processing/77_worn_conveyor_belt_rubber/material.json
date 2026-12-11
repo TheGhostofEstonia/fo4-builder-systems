@@ -1,0 +1,82 @@
+{
+  "id": "77",
+  "proposal_id": 71,
+  "slug": "77_worn_conveyor_belt_rubber",
+  "material_key": "worn_conveyor_belt_rubber",
+  "material_name": "Worn Conveyor-belt Rubber",
+  "family": "rubber",
+  "roughness_base": 0.82,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 0.6,
+  "relief_amplitude_m": 0.001,
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Locally estimated fibers, checks and weave relief; dark stains are suppressed by local rather than absolute brightness.",
+    "relief_range_m": 0.001,
+    "roughness_range": [
+      0.8119999766349792,
+      0.9049999713897705
+    ],
+    "specular_strength_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+  },
+  "runtime_files": [
+    {
+      "file": "77_worn_conveyor_belt_rubber_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "5d206c61285fe6b4aa6b10d52d37b1acdd623da981164399f8dd1192d925e678"
+    },
+    {
+      "file": "77_worn_conveyor_belt_rubber_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "1ebee8c14ea002b3575ffae2e296cb38316e8f77af78ba31a407e9ee21be3ceb"
+    },
+    {
+      "file": "77_worn_conveyor_belt_rubber_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "4a431f3e42e63792f48f99dc51d9edf20b000988455cfbbf461996362e9fe6c5"
+    }
+  ],
+  "source_sha256": "c6eb7f0c8f8604fcfea4c3dab316b3cccb922a94dc082169cbde40bd9be139fe",
+  "prompt": "Use case: photorealistic-natural. Asset: original square 2048x2048 seamless game-material BASE COLOR texture. Subject: flat worn conveyor-belt rubber surface, muted dark charcoal industrial rubber, fine dense longitudinal abrasion from top to bottom, patches rubbed smoother and gray, shallow cuts, tiny localized tan fabric reinforcement peeking through scuffs, ingrained mineral dust and dry age cracking. Hyperrealistic rugged mid-century industrial retrofuturism inspired by Fallout 1. Full square continuous rubber surface, no conveyor machinery, no belt edges or product photograph. Orthographic flat material scan with evenly neutral diffuse color illumination, no shadows, reflective highlights, perspective, border or text. Physically plausible subtle microstructure, seamless opposite edges."
+}

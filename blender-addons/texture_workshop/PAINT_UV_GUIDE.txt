@@ -1,0 +1,44 @@
+TEXTURE WORKSHOP 2.10 - ALL-FACE PAINT AND PHYSICAL UVs
+
+Paint selected material / Paint existing layer now prepares a dedicated physical
+paint UV map. Both the PBR texture set and its coverage/detail masks use it.
+Object scale, including parent scale and shear, is included in the unwrap.
+Geometry, object transforms, and original base-material UV maps are retained.
+New Apply PBR material and newly generated game UVs use the same unwrap helper.
+
+Normal Falloff, backface culling, brush front-face filters and face-selection
+masking are disabled when Workshop paint is activated. Hidden base-mesh faces
+are revealed. Rotate toward the face you want to paint: a surface exactly
+edge-on still has no screen area for a brush stroke.
+
+Every used material slot receives a layer over its own existing base material.
+Blender routes strokes to an independent active mask in each material slot.
+Layer controls and reordering remain per material slot. Paint through surfaces
+is optional; enabling it also paints occluded faces. It defaults to off.
+
+Existing coverage and detail masks are baked into the new UV map before changes
+are committed. Old mesh/material/image datablocks are kept, and the repair
+operator supports Undo. Mask transfer involves resampling: subpixel details
+can soften. UV island changes intentionally correct texture proportions and
+may alter pattern orientation and repetition. Original library files are not
+rewritten. Existing base materials keep their original mapping.
+
+Repair paint UVs / all faces explicitly rebuilds the layout. Paint and Erase
+activation automatically recheck base geometry, nonuniform scale and UV edits.
+No background handler changes UVs during a brush stroke. After mesh edits,
+click Paint again. The last measured directional stretch is shown in the panel.
+
+Packing splits surfaces at small angular differences to trade more seams for
+less distortion. Planar faces should measure approximately 1x. A 2% tolerance
+allows numeric error and small projection differences. Warped n-gons exceeding
+that bound are rejected with a triangulation instruction; zero-area faces
+cannot hold paint and must be repaired. Very small faces need enough image
+resolution to hold pixels. Subdivision/deformation modifiers can still stretch
+the displayed surface relative to the base mesh; apply or bake the final
+deformation before preparing UVs when that happens. Eight occupied UV slots
+need an unused slot freed before mask transfer. These conditions are reported
+instead of silently destroying paint or claiming that every mesh can flatten
+without seams or distortion.
+
+Fallout game destinations remain Data/Textures/000UPT and Data/Meshes/000UPT,
+with the corresponding BGSM files under Data/Materials/000UPT.

@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "runtime": "1.11.240",
+  "f4se": "0.7.9",
+  "plugin": "CKWTQuestRuntime.esp",
+  "files": {
+    "Scripts/Source/User/CKWT_RuntimeAPI.psc": {
+      "source": "Scripts/Source/User/CKWT_RuntimeAPI.psc",
+      "sha256": "7e98398b8280de2941d043082c6f55bf00c186eaa679ec9488e1de5f13bc0bed"
+    },
+    "Scripts/CKWT_RuntimeAPI.pex": {
+      "source": "Scripts/CKWT_RuntimeAPI.pex",
+      "sha256": "1891ac35f896b6c0927281bf2ecf6ee466cc11b2de61b2fcb895ab00c78f3b68"
+    },
+    "Scripts/Source/User/CKWT_RuntimeService.psc": {
+      "source": "Scripts/Source/User/CKWT_RuntimeService.psc",
+      "sha256": "cc4a62d662d56903b7cf1e7b6558e1266bf79c37282ead3b53fe28c3c7a39f61"
+    },
+    "Scripts/CKWT_RuntimeService.pex": {
+      "source": "Scripts/CKWT_RuntimeService.pex",
+      "sha256": "89c1367f3b4ae6f230dd097e5d6ea83a2274f63d4e574a47266950448293f56e"
+    },
+    "CKWTQuestRuntime.esp": {
+      "source": "CKWTQuestRuntime.esp",
+      "sha256": "f1b237d704f63ccf42a7d58ac25e2e5f63b159396174dfd857941ee4364581ee"
+    },
+    "F4SE/Plugins/CKWTQuestRuntime.dll": {
+      "source": "F4SE/Plugins/CKWTQuestRuntime.dll",
+      "sha256": "83c5db77b47e9eec874735775ef2b2efd261e79909bc10e44ca1094b65a0598b"
+    }
+  },
+  "gameplay_verified": false
+}

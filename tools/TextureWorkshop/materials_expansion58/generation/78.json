@@ -1,0 +1,12 @@
+{
+  "id": "78",
+  "prompt": "Use case: photorealistic-natural. Asset: original 2048x2048 seamless game-material BASE COLOR texture for wrapping a cylinder. Subject: spiral-reinforced hydraulic hose material UNWRAPPED FLAT, fullframe continuous charcoal rubber surface crossed by shallow regularly spaced diagonal reinforcement ribs at 35 degrees, dusty worn rib crowns, thin oxidized steel spiral strands exposed in several rubbed areas, tiny rubber fissures and oily dark stains. This is a planar unwrapped hose skin, NOT a photograph of a hose, NOT multiple cylinders, no cylinder edges, no background. Grounded realistic aged retrofuturistic industrial style inspired by Fallout 1. Orthographic material scan, all-over microstructure, flat even neutral diffuse illumination without highlights, directional shadows or perspective; no text, logos or borders. Both edges tile continuously.",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1fe4d-dd85-79e0-8c07-8d55d483f507\\exec-24ad30fc-4c9d-4d1e-a8db-75c4fb024c0f.png",
+  "engine": "built-in image_gen",
+  "review": "Visually inspected for material identity and fullframe unwrapped surface composition. Some generated ridge shading remains.",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "saved_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials_expansion58\\artwork\\78.png"
+}

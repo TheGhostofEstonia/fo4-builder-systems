@@ -1,0 +1,23 @@
+{
+  "id": "48",
+  "slug": "48_broken_pavers",
+  "prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Large utilitarian hexagonal concrete pavers in faded gray-buff tones, some cracked corners, narrow dark sand-filled joints, exposed aggregate and small weathered chips. Palette: #9E997E,#777D6B,#BAB197. Opaque full-coverage material; no transparent background. Arrange surface features to repeat naturally at all image boundaries; no central focal object. ",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1f9a8-66ad-75c0-8519-1fdcc17837bc\\exec-f4cf9f4d-d969-4e35-a43f-c7131c36f96c.png",
+  "saved_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials49\\artwork\\48.png",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "engine": "built-in image_gen.imagegen",
+  "native_artwork_unchanged": true,
+  "mode": "RGB",
+  "alpha_range": null,
+  "transparent_background_requested": false,
+  "review": "Accepted: contiguous hex paver field, varied mineral aggregate and fractured corners, restrained flat surface color.",
+  "delivery_resolution": [
+    2048,
+    2048
+  ],
+  "resampling_required": true,
+  "sha256": "cfa9825083dcaf6c84806d5fac37a536a864d2a30d71711dbce98ded491a16eb"
+}

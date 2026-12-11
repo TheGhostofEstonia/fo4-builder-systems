@@ -1,0 +1,22 @@
+{
+  "status": "Draft art directions awaiting catalog and root resolution policy; no images generated",
+  "shared_constraints": "Single square unlit PBR base-color texture. Hyperrealistic real-world surface detail and restrained, desaturated Fallout 1-inspired retrofuturistic industrial color language. Orthographic perpendicular view, full frame material, neutral uniform diffuse illumination, no cast shadows, no ambient-occlusion shading, no specular reflections, no vignette, no lens effects, no render sphere, no border, no labels or text. Seamlessly tileable where the material calls for it.",
+  "directions": {
+    "02": "Old asphalt with a dominant irregular fissure branching into thin cracks, loose angular aggregate on the fracture shoulders, soot-grey bitumen, faded mineral flecks and dusty ochre contamination. Realistic road surface without lane markings or objects.",
+    "03": "Institutional plaster with broad irregular peeling patches, restrained faded sage-green paint over aged ivory lime plaster, fine hairline fractures, chalky dusty substrate and small curled coating edges. Old bunker wall finish, not a whole room.",
+    "04": "Weathered brick masonry in staggered running bond, muted iron-red and soot-brown fired bricks, buff-grey mortar beds and head joints, cracks propagating from mortar into chipped brick edges, fine mineral grain.",
+    "05": "Cold grey granular stone with subtle green mineral tones, varied angular mineral fragments, elongated brittle chips, intersecting small fracture boundaries and exposed crystalline grain. Realistic worn industrial stone cladding.",
+    "06": "Weathered limestone with pale warm-grey and muted cream coloration, clustered fine pores, larger irregular dissolved cavities, chalky mineral powder and restrained aged ochre staining.",
+    "07": "Dark blue-charcoal slate with desaturated violet-grey strata, closely spaced subparallel cleavage, thin stepped lamina splits, sparse transverse fractures, realistic fine geological grain.",
+    "08": "Old dry timber face with silver-grey weathered fibres, muted umber grain, long tapered splits and narrow branching checks aligned with the grain, small worn pores and restrained embedded dust.",
+    "09": "A close sawn endgrain timber surface filling the square, unequal concentric annual growth rings, irregular radial drying checks crossing the rings, faded brown and grey lignin, fine exposed fibre ends.",
+    "10": "Pitted corroded steel with merged irregular clusters of fine pits, dark gunmetal islands, burnt-umber and muted red iron oxides, dusty orange-brown corrosion granules. Convincing old industrial steel, restrained rather than uniformly orange.",
+    "11": "Worn brushed gunmetal with fine parallel machining scores, sparse deeper cross scratches, desaturated cold grey metal, grime gathered in grooves and subtle pigment variation without white highlight bands.",
+    "12": "Battered hand-repaired industrial metal with overlapping shallow hammer-strike dents of a consistent small tool size, irregular rounded facets, dull grey steel with warm oxide discoloration and sparse old green-grey coating traces.",
+    "13": "Chipped retrofuturistic industrial enamel: muted oxidized teal coating over an older ochre primer and dark worn steel. Jagged paint islands, tiny satellite coating losses, fine scuffs and dirt embedded at flake boundaries.",
+    "14": "Aged warm-ivory ceramic glaze with an interconnected polygonal network of very fine crazing, finer secondary cracks, faint beige discoloration within cracks, sparse worn glaze flaws, restrained institutional enamel finish.",
+    "15": "Aged dark rubber surface with brown-charcoal coloration, repeated fine directional stress checking linked by short transverse cracks, fine powdery oxidation and restrained dusty wear, convincing flexible industrial rubber.",
+    "16": "Worn dark umber leather with russet pigment loss, unequal elongated cellular grain and shallow creases, broader flexible folds, tiny pores and realistic rubbed areas, an old vehicle or bunker seat material.",
+    "17": "Dusty olive-drab heavy woven canvas, crisp alternating cotton warp and weft, uneven aged fibre pigment, broken fuzzy threads extending along thread directions, restrained frayed patches and dark embedded workshop dirt. Cloth surface fills frame."
+  }
+}

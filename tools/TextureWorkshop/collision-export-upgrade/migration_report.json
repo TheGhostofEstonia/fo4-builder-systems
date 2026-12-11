@@ -1,0 +1,66 @@
+{
+  "ok": true,
+  "nif": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\000UPT\\001\\001.nif",
+  "sha256": "3386cacd38fe7cbaaa21e05066b4b9a82ec1c9b214aecd7df2ccb836466c8f19",
+  "previous_nif_sha256": "164793314f0a6a7a95280e0a5381cacbb77b0859aa49b833b0c3271adf663d35",
+  "bundle": "E:\\000BACKUP\\001_v003",
+  "maps_and_bgsm_unchanged": {
+    "Materials\\000UPT\\001.bgsm": "21b25b23008cffdeb65a5b974bdad1b731092926a64de2f82587689ff5ec6139",
+    "Textures\\000UPT\\001\\001_d.dds": "cac65432f5d4a4ff64f723db6f603161be31ed8c61f8cc2480664b299f4dce2c",
+    "Textures\\000UPT\\001\\001_n.dds": "7b1562c1fe3067f2c53d4e9089d1800a8a4038f9705bfa512f0c3303f15a3f83",
+    "Textures\\000UPT\\001\\001_s.dds": "f1239a25c6a6710a18941607030c2b67153771e567345caa82ff4955e8409217"
+  },
+  "verification": {
+    "writer": "PyNifly",
+    "module": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\io_scene_nifly\\pyn\\pynifly.py",
+    "file": "001.nif",
+    "game": "FO4",
+    "root": "BSFadeNode",
+    "shapes": 1,
+    "vertices": 88,
+    "triangles": 84,
+    "material": "materials\\000UPT\\001.bgsm",
+    "textures": {
+      "diffuse": "textures\\000UPT\\001\\001_d.dds",
+      "normal": "textures\\000UPT\\001\\001_n.dds",
+      "smoothspec": "textures\\000UPT\\001\\001_s.dds"
+    },
+    "coordinate_policy": "World transform baked; native Blender/PyNifly units and orientation",
+    "max_readback_error": {
+      "position": 0.0,
+      "uv": 0.00023861229419708252,
+      "normal": 0.003921627998352051
+    },
+    "verified": true,
+    "collision": {
+      "enabled": true,
+      "type": "hknpCompressedMeshShape",
+      "layer": "STATIC",
+      "layer_id": 1,
+      "body_id": 0,
+      "dynamic": false,
+      "source_vertices": 48,
+      "triangles": 84,
+      "skipped_degenerate_or_duplicate_triangles": 0,
+      "bounds": [
+        [
+          -4.999999429602176,
+          -4.9999999510776245,
+          -0.05000000309591996
+        ],
+        [
+          4.9999994143245745,
+          4.99999993529077,
+          0.05000000358130208
+        ]
+      ],
+      "havok_scale": 69.99125,
+      "max_vertex_error": 0.0030532777309417725,
+      "sections": 1,
+      "verified": true,
+      "geometry": "Evaluated export triangles; concavity and mesh openings retained",
+      "runtime_verified": false
+    },
+    "scope": "Static render geometry and matching static triangle collision; no rig or animation"
+  }
+}

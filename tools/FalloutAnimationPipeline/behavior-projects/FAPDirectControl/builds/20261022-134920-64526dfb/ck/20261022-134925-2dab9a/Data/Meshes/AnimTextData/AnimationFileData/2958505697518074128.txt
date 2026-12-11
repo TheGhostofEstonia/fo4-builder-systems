@@ -1,0 +1,7 @@
+3
+1
+2958505697518074128
+3
+Actors\FAPDirectControl\Animations\Idle.hkx
+Actors\FAPDirectControl\Animations\Wave.hkx
+Actors\FAPDirectControl\Animations\Dance.hkx

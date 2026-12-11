@@ -1,0 +1,11 @@
+﻿loading Exitsave0_00000000S_Commonwealth_000000_20261127191358_1_2.fos; 14 files of character 00000000 backed up
+  Enter sent (try 0) at 23:24:52.178
+  Enter sent (try 1) at 23:24:55.735
+  game window is not in front (try 2); no key sent
+  game window is not in front (try 3); no key sent
+  game window is not in front (try 4); no key sent
+  game window is not in front (try 5); no key sent
+  no load screen logged
+lm1  data ready after 28.2 s
+  #1 startup: 24.67 s, 0 frames shown, 0 skipped, 0.00 s inside Present, fast task wait on, texture inflate 1 MB in 0.00 s (0 MB by workers), LZ4 archive data 0 MB in 0.00 s, read 1817 MB (0 MB read ahead), string cache off, absent-string filter 1545693 walks skipped (24148 checked, 0 wrong), lines 1337354 from buffer / 3214 by by
+marks: launch 23:24:19.552 ready 23:24:47.709 loaded 23:25:08.244

@@ -1,0 +1,40 @@
+{
+  "count": 2,
+  "countExact": true,
+  "inventoryAvailable": true,
+  "items": [
+    {
+      "count": 1,
+      "editorId": "UPTW_Meridian64",
+      "equipped": false,
+      "formId": 167774208,
+      "formIdHex": "0x0A000800",
+      "formType": "WEAP",
+      "name": "Meridian 64",
+      "stackCount": 1,
+      "value": 128,
+      "weight": 2.0999999046325684
+    },
+    {
+      "count": 48,
+      "editorId": "M64AuroraAmmo",
+      "equipped": false,
+      "formId": 167774209,
+      "formIdHex": "0x0A000801",
+      "formType": "AMMO",
+      "name": "Aurora No. 64 Cartridge",
+      "stackCount": 1,
+      "value": 2,
+      "weight": 0.02500000037252903
+    }
+  ],
+  "owner": {
+    "editorId": "M64DemonstratorRef",
+    "formId": 184551425,
+    "formIdHex": "0x0B000801",
+    "formType": "REFR",
+    "name": null
+  },
+  "returned": 2,
+  "truncated": false
+}

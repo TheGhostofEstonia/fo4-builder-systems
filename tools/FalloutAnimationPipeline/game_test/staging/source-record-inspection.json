@@ -1,0 +1,1063 @@
+[
+  {
+    "signature": "LIGH",
+    "form_id": "000517B0",
+    "editor_id": "DefaultLightWhite01NS",
+    "subrecords": [
+      {
+        "signature": "EDID",
+        "hex": "44656661756c744c69676874576869746530314e5300"
+      },
+      {
+        "signature": "OBND",
+        "hex": "f7fff6ffeeff09000a000c00"
+      },
+      {
+        "signature": "DATA",
+        "hex": "ffffffff00010000ffffff00010000000000803f0000b442f1f4e6400000803f0000000000000000000000000000803f000000400000000000000000"
+      },
+      {
+        "signature": "FNAM",
+        "hex": "0000803f"
+      }
+    ]
+  },
+  {
+    "signature": "STAT",
+    "form_id": "0004A5C1",
+    "editor_id": "VltRmResWallFree01",
+    "subrecords": [
+      {
+        "signature": "EDID",
+        "hex": "566c74526d52657357616c6c46726565303100"
+      },
+      {
+        "signature": "OBND",
+        "hex": "80ff6000000080006800e000"
+      },
+      {
+        "signature": "MODL",
+        "hex": "496e746572696f72735c5661756c745c534d526f6f6d5265736964656e63655c566c74526d52657357616c6c4672656530312e6e696600"
+      },
+      {
+        "signature": "MODT",
+        "hex": "040000000400000000000000020000000100000063ad81f0646473004c361b49bac18793646473004c361b49a4285273646473004c361b490f2c2a00646473001cdb88c5c21ac8806267736d31ef8beb"
+      },
+      {
+        "signature": "DNAM",
+        "hex": "0000b442000000000000803f0000803f"
+      }
+    ]
+  },
+  {
+    "signature": "STAT",
+    "form_id": "000491C5",
+    "editor_id": "VltFloorBig01",
+    "subrecords": [
+      {
+        "signature": "EDID",
+        "hex": "566c74466c6f6f72426967303100"
+      },
+      {
+        "signature": "OBND",
+        "hex": "00ff00ff0000000100010000"
+      },
+      {
+        "signature": "MODL",
+        "hex": "496e746572696f72735c5661756c745c466c6f6f72735c566c74466c6f6f7242696730312e6e696600"
+      },
+      {
+        "signature": "MODT",
+        "hex": "04000000030000000000000001000000010000002acefb44646473004c361b49f3a2fd27646473004c361b49ed4b28c7646473004c361b497f7289c66267736d31ef8beb"
+      },
+      {
+        "signature": "DNAM",
+        "hex": "0000b442000000000000803f0000803f"
+      }
+    ]
+  },
+  {
+    "signature": "STAT",
+    "form_id": "00000032",
+    "editor_id": "COCMarkerHeading",
+    "subrecords": [
+      {
+        "signature": "EDID",
+        "hex": "434f434d61726b657248656164696e6700"
+      },
+      {
+        "signature": "OBND",
+        "hex": "e3ffe4ff00001d003c008500"
+      },
+      {
+        "signature": "MODL",
+        "hex": "4d61726b6572434f4348656164696e672e6e696600"
+      },
+      {
+        "signature": "DNAM",
+        "hex": "0000b44200000000"
+      }
+    ]
+  },
+  {
+    "signature": "NPC_",
+    "form_id": "001BF0AE",
+    "editor_id": "EncMinutemenFaceM01",
+    "subrecords": [
+      {
+        "signature": "EDID",
+        "hex": "456e634d696e7574656d656e466163654d303100"
+      },
+      {
+        "signature": "OBND",
+        "hex": "000000000000000000000000"
+      },
+      {
+        "signature": "ACBS",
+        "hex": "1008000000000200000000002300000000000000"
+      },
+      {
+        "signature": "SNAM",
+        "hex": "de35000000"
+      },
+      {
+        "signature": "SNAM",
+        "hex": "26f10200ff"
+      },
+      {
+        "signature": "SNAM",
+        "hex": "05e0020000"
+      },
+      {
+        "signature": "SNAM",
+        "hex": "08860c0000"
+      },
+      {
+        "signature": "SNAM",
+        "hex": "f337030000"
+      },
+      {
+        "signature": "SNAM",
+        "hex": "56250600ff"
+      },
+      {
+        "signature": "SNAM",
+        "hex": "55250600ff"
+      },
+      {
+        "signature": "VTCK",
+        "hex": "23330200"
+      },
+      {
+        "signature": "RNAM",
+        "hex": "46370100"
+      },
+      {
+        "signature": "PRPS",
+        "hex": "da0200000000c842d502000000004842d402000000007042c802000000000000c702000000000000c602000000000000c502000000000000c402000000000000c302000000000000c2020000000000003e7212000000803f"
+      },
+      {
+        "signature": "COCT",
+        "hex": "02000000"
+      },
+      {
+        "signature": "CNTO",
+        "hex": "2a33020001000000"
+      },
+      {
+        "signature": "CNTO",
+        "hex": "012b030001000000"
+      },
+      {
+        "signature": "AIDT",
+        "hex": "00023203000100be000000000000000000000000007f0000"
+      },
+      {
+        "signature": "PKID",
+        "hex": "31330200"
+      },
+      {
+        "signature": "KSIZ",
+        "hex": "01000000"
+      },
+      {
+        "signature": "KWDA",
+        "hex": "b85c1b00"
+      },
+      {
+        "signature": "CNAM",
+        "hex": "6b320100"
+      },
+      {
+        "signature": "FULL",
+        "hex": "3b0d0300"
+      },
+      {
+        "signature": "DATA",
+        "hex": ""
+      },
+      {
+        "signature": "DNAM",
+        "hex": "6e00320000000100"
+      },
+      {
+        "signature": "PNAM",
+        "hex": "9e5a1300"
+      },
+      {
+        "signature": "PNAM",
+        "hex": "00381400"
+      },
+      {
+        "signature": "PNAM",
+        "hex": "ff371400"
+      },
+      {
+        "signature": "PNAM",
+        "hex": "13ac1200"
+      },
+      {
+        "signature": "PNAM",
+        "hex": "af230400"
+      },
+      {
+        "signature": "PNAM",
+        "hex": "a7440800"
+      },
+      {
+        "signature": "PNAM",
+        "hex": "bdcc1100"
+      },
+      {
+        "signature": "PNAM",
+        "hex": "35f70100"
+      },
+      {
+        "signature": "PNAM",
+        "hex": "31160500"
+      },
+      {
+        "signature": "PNAM",
+        "hex": "bbee0100"
+      },
+      {
+        "signature": "HCLF",
+        "hex": "5eee1900"
+      },
+      {
+        "signature": "NAM5",
+        "hex": "ff00"
+      },
+      {
+        "signature": "NAM6",
+        "hex": "0000803f"
+      },
+      {
+        "signature": "NAM4",
+        "hex": "0000803f"
+      },
+      {
+        "signature": "MWGT",
+        "hex": "0b95a23ecc0e0e3fba9a023e"
+      },
+      {
+        "signature": "NAM8",
+        "hex": "01000000"
+      },
+      {
+        "signature": "DOFT",
+        "hex": "4d180200"
+      },
+      {
+        "signature": "FTST",
+        "hex": "21b50300"
+      },
+      {
+        "signature": "QNAM",
+        "hex": "e9e7673fd5d3533fcdcb4b3f0000803f"
+      },
+      {
+        "signature": "MSDK",
+        "hex": "d834ef36d635ef367834ef36d535ef36d435ef36e534ef36af34ef360f36ef36be34ef36"
+      },
+      {
+        "signature": "MSDV",
+        "hex": "85eb113f41c45bbecdccccbdec51383ecdcc4c3d0000803f8fc2753f0000803f7b146e3f"
+      },
+      {
+        "signature": "TETI",
+        "hex": "0200ce04"
+      },
+      {
+        "signature": "TEND",
+        "hex": "00"
+      },
+      {
+        "signature": "TETI",
+        "hex": "0200ab04"
+      },
+      {
+        "signature": "TEND",
+        "hex": "64"
+      },
+      {
+        "signature": "TETI",
+        "hex": "01008404"
+      },
+      {
+        "signature": "TEND",
+        "hex": "64e7d3cb008704"
+      },
+      {
+        "signature": "TETI",
+        "hex": "02009e04"
+      },
+      {
+        "signature": "TEND",
+        "hex": "1d"
+      },
+      {
+        "signature": "TETI",
+        "hex": "02009f04"
+      },
+      {
+        "signature": "TEND",
+        "hex": "18"
+      },
+      {
+        "signature": "TETI",
+        "hex": "0200e804"
+      },
+      {
+        "signature": "TEND",
+        "hex": "4b"
+      },
+      {
+        "signature": "TETI",
+        "hex": "01001606"
+      },
+      {
+        "signature": "TEND",
+        "hex": "34744362007a06"
+      },
+      {
+        "signature": "TETI",
+        "hex": "0200eb04"
+      },
+      {
+        "signature": "TEND",
+        "hex": "2d"
+      },
+      {
+        "signature": "TETI",
+        "hex": "02006105"
+      },
+      {
+        "signature": "TEND",
+        "hex": "21"
+      },
+      {
+        "signature": "TETI",
+        "hex": "0200e904"
+      },
+      {
+        "signature": "TEND",
+        "hex": "0b"
+      },
+      {
+        "signature": "TETI",
+        "hex": "02001a06"
+      },
+      {
+        "signature": "TEND",
+        "hex": "18"
+      },
+      {
+        "signature": "TETI",
+        "hex": "0200d004"
+      },
+      {
+        "signature": "TEND",
+        "hex": "09"
+      },
+      {
+        "signature": "MRSV",
+        "hex": "00000000295c0f3ed7a3f03e000080bed7a3f0be"
+      },
+      {
+        "signature": "FMRI",
+        "hex": "00000000"
+      },
+      {
+        "signature": "FMRS",
+        "hex": "d1f64a3c8fc2753dae4761beae47613e0000000000000000000000000000000000000000"
+      },
+      {
+        "signature": "FMRI",
+        "hex": "c534ef36"
+      },
+      {
+        "signature": "FMRS",
+        "hex": "295c0f3ecdcccc3d5c8fc2be00000000000000005c8f423e000000000000000000000000"
+      },
+      {
+        "signature": "FMRI",
+        "hex": "0a000000"
+      },
+      {
+        "signature": "FMRS",
+        "hex": "3d0a173fa470bdbe8fc2753d0000000000000000000000007b14ae3e0000000000000000"
+      },
+      {
+        "signature": "FMRI",
+        "hex": "01000000"
+      },
+      {
+        "signature": "FMRS",
+        "hex": "8fc2753eae47613ec3f5a83e000000000000000000000000000000000000000000000000"
+      },
+      {
+        "signature": "FMRI",
+        "hex": "3e000000"
+      },
+      {
+        "signature": "FMRS",
+        "hex": "3d0a573e7b142e3e0ad7a33d000000000000000000000000000000000000000000000000"
+      },
+      {
+        "signature": "FMRI",
+        "hex": "c434ef36"
+      },
+      {
+        "signature": "FMRS",
+        "hex": "50a3c1bb0ad7a33e295c8fbd0000000000000000000000000dd7233c0000000000000000"
+      },
+      {
+        "signature": "FMRI",
+        "hex": "ba34ef36"
+      },
+      {
+        "signature": "FMRS",
+        "hex": "1f856b3ee17a543f666666bf000000000000000000000000000000000000000000000000"
+      },
+      {
+        "signature": "FMRI",
+        "hex": "c734ef36"
+      },
+      {
+        "signature": "FMRS",
+        "hex": "00000000ae47213f8fc2753e0000000000000000000000008fc2753d0000000000000000"
+      },
+      {
+        "signature": "FMRI",
+        "hex": "09000000"
+      },
+      {
+        "signature": "FMRS",
+        "hex": "cdcc4cbd14aec73ecdcc4cbe000000000000000000000000295c8fbe0000000000000000"
+      },
+      {
+        "signature": "FMRI",
+        "hex": "02000000"
+      },
+      {
+        "signature": "FMRS",
+        "hex": "7b14ae3e3333b3bec3f5a83e000000000000000000000000000000000000000000000000"
+      },
+      {
+        "signature": "FMRI",
+        "hex": "c634ef36"
+      },
+      {
+        "signature": "FMRS",
+        "hex": "000000000ad723bdec51b8bd000000000000000000000000b81e853e0000000000000000"
+      },
+      {
+        "signature": "FMRI",
+        "hex": "bb34ef36"
+      },
+      {
+        "signature": "FMRS",
+        "hex": "6666e6bea4703d3f9a9999be000000000000000000000000000000000000000000000000"
+      },
+      {
+        "signature": "FMRI",
+        "hex": "03000000"
+      },
+      {
+        "signature": "FMRS",
+        "hex": "14ae07bf8fc2753e0ad7233c000000000000000000000000cdcccc3d0000000000000000"
+      },
+      {
+        "signature": "FMRI",
+        "hex": "08000000"
+      },
+      {
+        "signature": "FMRS",
+        "hex": "7b14ae3e3d0a173f0000000000000000000000000000000085eb51bf0000000000000000"
+      },
+      {
+        "signature": "FMRI",
+        "hex": "c034ef36"
+      },
+      {
+        "signature": "FMRS",
+        "hex": "000000007b142ebe1f856b3e000000000000000000000000000000000000000000000000"
+      },
+      {
+        "signature": "FMRI",
+        "hex": "bd34ef36"
+      },
+      {
+        "signature": "FMRS",
+        "hex": "21e780be0ad7233d295c8fbd0000000000000000000000000ad7233e0000000000000000"
+      },
+      {
+        "signature": "FMRI",
+        "hex": "05000000"
+      },
+      {
+        "signature": "FMRS",
+        "hex": "000000008fc2753d5c8f02bf00000000cdcccc3d00000000ae47e1bd0000000000000000"
+      },
+      {
+        "signature": "FMRI",
+        "hex": "c334ef36"
+      },
+      {
+        "signature": "FMRS",
+        "hex": "cdcc4cbeec51b8beb81e85be000080bf000000000000000085eb11bf0000000000000000"
+      },
+      {
+        "signature": "FMRI",
+        "hex": "bc34ef36"
+      },
+      {
+        "signature": "FMRS",
+        "hex": "000000000000803f000080bf000000000000000000000000000000000000000000000000"
+      },
+      {
+        "signature": "FMRI",
+        "hex": "c134ef36"
+      },
+      {
+        "signature": "FMRS",
+        "hex": "8fc2753da470bd3eec51b8be000000000000000000000000000040bf0000000000000000"
+      },
+      {
+        "signature": "FMRI",
+        "hex": "19000000"
+      },
+      {
+        "signature": "FMRS",
+        "hex": "00000000fe4c75bfcdcccc3d000000000000000000000000333333bf0000000000000000"
+      },
+      {
+        "signature": "FMRI",
+        "hex": "04000000"
+      },
+      {
+        "signature": "FMRS",
+        "hex": "00000000000000007b142ebe000000000000000000000000000080bf0000000000000000"
+      },
+      {
+        "signature": "FMRI",
+        "hex": "c234ef36"
+      },
+      {
+        "signature": "FMRS",
+        "hex": "00000000713d8a3eec51b83d000000000000000000000000f6281cbf0000000000000000"
+      },
+      {
+        "signature": "FMRI",
+        "hex": "07000000"
+      },
+      {
+        "signature": "FMRS",
+        "hex": "0000803f8cbaaa3e0000003f000000000000000000000000000000000000000000000000"
+      },
+      {
+        "signature": "FMRI",
+        "hex": "bf34ef36"
+      },
+      {
+        "signature": "FMRS",
+        "hex": "ae47e13d0ad7a3bccecc4cbe00000000000000006666663fcdcc4c3d0000000000000000"
+      },
+      {
+        "signature": "FMRI",
+        "hex": "1a000000"
+      },
+      {
+        "signature": "FMRS",
+        "hex": "9263733e0ad7a3bc00000000000000000000000000000000000000000000000000000000"
+      },
+      {
+        "signature": "FMRI",
+        "hex": "06000000"
+      },
+      {
+        "signature": "FMRS",
+        "hex": "0000803fb81e453f3d0a17bf000000000000000000000000000000000000000000000000"
+      },
+      {
+        "signature": "FMRI",
+        "hex": "3f000000"
+      },
+      {
+        "signature": "FMRS",
+        "hex": "00000000b81e853e85eb113f000000000000000000000000000000000000000000000000"
+      },
+      {
+        "signature": "FMRI",
+        "hex": "1b000000"
+      },
+      {
+        "signature": "FMRS",
+        "hex": "6666e63ee17a94be0000803e000000000000000000000000000000000000000000000000"
+      },
+      {
+        "signature": "FMRI",
+        "hex": "be34ef36"
+      },
+      {
+        "signature": "FMRS",
+        "hex": "00000000000000008fc2f5bd000000000000000000000000000000000000000000000000"
+      }
+    ]
+  },
+  {
+    "signature": "NPC_",
+    "form_id": "001BF0AB",
+    "editor_id": "EncMinutemenFaceF01",
+    "subrecords": [
+      {
+        "signature": "EDID",
+        "hex": "456e634d696e7574656d656e4661636546303100"
+      },
+      {
+        "signature": "OBND",
+        "hex": "000000000000000000000000"
+      },
+      {
+        "signature": "ACBS",
+        "hex": "1108000000000200000000002300000000000000"
+      },
+      {
+        "signature": "SNAM",
+        "hex": "de35000000"
+      },
+      {
+        "signature": "SNAM",
+        "hex": "26f10200ff"
+      },
+      {
+        "signature": "SNAM",
+        "hex": "05e0020000"
+      },
+      {
+        "signature": "SNAM",
+        "hex": "08860c0000"
+      },
+      {
+        "signature": "SNAM",
+        "hex": "f337030000"
+      },
+      {
+        "signature": "SNAM",
+        "hex": "56250600ff"
+      },
+      {
+        "signature": "SNAM",
+        "hex": "55250600ff"
+      },
+      {
+        "signature": "VTCK",
+        "hex": "24330200"
+      },
+      {
+        "signature": "RNAM",
+        "hex": "46370100"
+      },
+      {
+        "signature": "PRPS",
+        "hex": "da0200000000c842d502000000004842d402000000007042c802000000000000c702000000000000c602000000000000c502000000000000c402000000000000c302000000000000c2020000000000003e7212000000803f"
+      },
+      {
+        "signature": "COCT",
+        "hex": "02000000"
+      },
+      {
+        "signature": "CNTO",
+        "hex": "2a33020001000000"
+      },
+      {
+        "signature": "CNTO",
+        "hex": "012b030001000000"
+      },
+      {
+        "signature": "AIDT",
+        "hex": "0002320300010000000000000000000000000000000a17bf"
+      },
+      {
+        "signature": "PKID",
+        "hex": "31330200"
+      },
+      {
+        "signature": "KSIZ",
+        "hex": "01000000"
+      },
+      {
+        "signature": "KWDA",
+        "hex": "b85c1b00"
+      },
+      {
+        "signature": "CNAM",
+        "hex": "a9d01c00"
+      },
+      {
+        "signature": "FULL",
+        "hex": "d60b0300"
+      },
+      {
+        "signature": "DATA",
+        "hex": ""
+      },
+      {
+        "signature": "DNAM",
+        "hex": "6900320000000100"
+      },
+      {
+        "signature": "PNAM",
+        "hex": "8c671e00"
+      },
+      {
+        "signature": "PNAM",
+        "hex": "8a671e00"
+      },
+      {
+        "signature": "PNAM",
+        "hex": "8b671e00"
+      },
+      {
+        "signature": "PNAM",
+        "hex": "e9d00400"
+      },
+      {
+        "signature": "PNAM",
+        "hex": "4efb0c00"
+      },
+      {
+        "signature": "PNAM",
+        "hex": "ebd00400"
+      },
+      {
+        "signature": "PNAM",
+        "hex": "22ec1400"
+      },
+      {
+        "signature": "PNAM",
+        "hex": "9e150f00"
+      },
+      {
+        "signature": "PNAM",
+        "hex": "ecd00400"
+      },
+      {
+        "signature": "PNAM",
+        "hex": "3ffb0c00"
+      },
+      {
+        "signature": "HCLF",
+        "hex": "65ee1900"
+      },
+      {
+        "signature": "NAM5",
+        "hex": "ff00"
+      },
+      {
+        "signature": "NAM6",
+        "hex": "0000803f"
+      },
+      {
+        "signature": "NAM4",
+        "hex": "0000803f"
+      },
+      {
+        "signature": "MWGT",
+        "hex": "ded72d3feebb253e98e4223e"
+      },
+      {
+        "signature": "NAM8",
+        "hex": "01000000"
+      },
+      {
+        "signature": "DOFT",
+        "hex": "4d180200"
+      },
+      {
+        "signature": "QNAM",
+        "hex": "9f9e1e3f9998183f9796163f0000803f"
+      },
+      {
+        "signature": "MSDK",
+        "hex": "dc35ef36d735ef36d935ef365836ef361c35ef36d835ef36da35ef360136ef364735ef365236ef36"
+      },
+      {
+        "signature": "MSDV",
+        "hex": "1f856b3f14aec7be85ebd1be0000803f85ebd13e3d0a57bf333333bf0000803f0000803f0000803f"
+      },
+      {
+        "signature": "TETI",
+        "hex": "01002805"
+      },
+      {
+        "signature": "TEND",
+        "hex": "06ba5c9e003305"
+      },
+      {
+        "signature": "TETI",
+        "hex": "0100e206"
+      },
+      {
+        "signature": "TEND",
+        "hex": "64000000002007"
+      },
+      {
+        "signature": "TETI",
+        "hex": "01001e05"
+      },
+      {
+        "signature": "TEND",
+        "hex": "64000000002007"
+      },
+      {
+        "signature": "TETI",
+        "hex": "01009004"
+      },
+      {
+        "signature": "TEND",
+        "hex": "649e9896008d04"
+      },
+      {
+        "signature": "MRSV",
+        "hex": "8fc2f5bd000000000000000014aec73e295c8f3e"
+      },
+      {
+        "signature": "FMRI",
+        "hex": "af860100"
+      },
+      {
+        "signature": "FMRS",
+        "hex": "0000000000000000295c8fbe000000000000000000000000000000000000000000000000"
+      },
+      {
+        "signature": "FMRI",
+        "hex": "b9860100"
+      },
+      {
+        "signature": "FMRS",
+        "hex": "00000000c3f5a8beec51b83e000000000000000000000000000000000000000000000000"
+      },
+      {
+        "signature": "FMRI",
+        "hex": "a5860100"
+      },
+      {
+        "signature": "FMRS",
+        "hex": "0000000000000000000080bf000000000000000000000000000000000000000000000000"
+      },
+      {
+        "signature": "FMRI",
+        "hex": "ae860100"
+      },
+      {
+        "signature": "FMRS",
+        "hex": "00000000000000001f856b3e000000000000000000000000b81e053e0000000000000000"
+      },
+      {
+        "signature": "FMRI",
+        "hex": "b8860100"
+      },
+      {
+        "signature": "FMRS",
+        "hex": "0000000048e17a3f0000803f000000000000000000000000295c0f3e0000000000000000"
+      },
+      {
+        "signature": "FMRI",
+        "hex": "b3860100"
+      },
+      {
+        "signature": "FMRS",
+        "hex": "00000000000000007b142ebf000080bf00000000000000008fc2f5bd0000000000000000"
+      },
+      {
+        "signature": "FMRI",
+        "hex": "bb860100"
+      },
+      {
+        "signature": "FMRS",
+        "hex": "000000000000803f0ad723bf000000000000000000000000000000000000000000000000"
+      },
+      {
+        "signature": "FMRI",
+        "hex": "b0860100"
+      },
+      {
+        "signature": "FMRS",
+        "hex": "85ebd13e00000000b81e053e00000000000000000000803fec51b8bd0000000000000000"
+      },
+      {
+        "signature": "FMRI",
+        "hex": "ad860100"
+      },
+      {
+        "signature": "FMRS",
+        "hex": "000000000000803f000080bf000000000000000000000000000000000000000000000000"
+      },
+      {
+        "signature": "FMRI",
+        "hex": "b1860100"
+      },
+      {
+        "signature": "FMRS",
+        "hex": "000000000000803f7b146ebfa4703dbf00000000000000000000803f0000000000000000"
+      },
+      {
+        "signature": "FMRI",
+        "hex": "ac860100"
+      },
+      {
+        "signature": "FMRS",
+        "hex": "00000000f6285cbf00000000000000000000000000000000000000000000000000000000"
+      },
+      {
+        "signature": "FMRI",
+        "hex": "b7860100"
+      },
+      {
+        "signature": "FMRS",
+        "hex": "0000000000000000000000000000000000000000000000008fc2753e0000000000000000"
+      },
+      {
+        "signature": "FMRI",
+        "hex": "aa860100"
+      },
+      {
+        "signature": "FMRS",
+        "hex": "000080bf0000803f000080bf000000000000000000000000000000000000000000000000"
+      },
+      {
+        "signature": "FMRI",
+        "hex": "a1860100"
+      },
+      {
+        "signature": "FMRS",
+        "hex": "3333733f000080bf0ad7a3be000000000000000000000000000000000000000000000000"
+      },
+      {
+        "signature": "FMRI",
+        "hex": "b6860100"
+      },
+      {
+        "signature": "FMRS",
+        "hex": "000000003333333f000080bf000000000000000000000000a470bd3e0000000000000000"
+      },
+      {
+        "signature": "FMRI",
+        "hex": "a0860100"
+      },
+      {
+        "signature": "FMRS",
+        "hex": "000000008fc2f53cb81e45bf000000000000000000000000000000000000000000000000"
+      },
+      {
+        "signature": "FMRI",
+        "hex": "ab860100"
+      },
+      {
+        "signature": "FMRS",
+        "hex": "000000005c8f02bf8fc2f5be000000000000000000000000cdcc4c3d0000000000000000"
+      },
+      {
+        "signature": "FMRI",
+        "hex": "a3860100"
+      },
+      {
+        "signature": "FMRS",
+        "hex": "0000003f48e1fa3e713d8a3e0000000000000000000000003333b33e0000000000000000"
+      },
+      {
+        "signature": "FMRI",
+        "hex": "a8860100"
+      },
+      {
+        "signature": "FMRS",
+        "hex": "0000000000000000000080bf000000000000000000000000000000000000000000000000"
+      },
+      {
+        "signature": "FMRI",
+        "hex": "b5860100"
+      },
+      {
+        "signature": "FMRS",
+        "hex": "00000000000080be3d0a573e00000000000000003d0a573e000000000000000000000000"
+      },
+      {
+        "signature": "FMRI",
+        "hex": "a9860100"
+      },
+      {
+        "signature": "FMRS",
+        "hex": "000000000000000085eb51bf0000000000000000000000000000803f0000000000000000"
+      },
+      {
+        "signature": "FMRI",
+        "hex": "b4860100"
+      },
+      {
+        "signature": "FMRS",
+        "hex": "0000000052b89e3eec51b83d000000000000000000000000000000000000000000000000"
+      }
+    ]
+  },
+  {
+    "signature": "CELL",
+    "form_id": "0001F7A9",
+    "editor_id": "QASmoke",
+    "subrecords": [
+      {
+        "signature": "EDID",
+        "hex": "5141536d6f6b6500"
+      },
+      {
+        "signature": "FULL",
+        "hex": "99670200"
+      },
+      {
+        "signature": "DATA",
+        "hex": "0100"
+      },
+      {
+        "signature": "XCLL",
+        "hex": "282417003f4749004b6361000000000000803b45000000000000000000000000000000003333333f2c24180023241500282517002822170013110a003c362300000000000000803f635f4b003333333fff07000000000000e00400000000000000401c464b636100635f4b000000803f0000803f0000803f0000803f0000803f0000000000401c46"
+      },
+      {
+        "signature": "LTMP",
+        "hex": "e2000300"
+      },
+      {
+        "signature": "XCLW",
+        "hex": "00000000"
+      },
+      {
+        "signature": "XPRI",
+        "hex": "ac7d1e00c77d1e00a87d1e00a37d1e00a57d1e00cb7d1e00aa7d1e00ca7d1e00b07d1e00"
+      },
+      {
+        "signature": "XCIM",
+        "hex": "c4160000"
+      }
+    ]
+  }
+]

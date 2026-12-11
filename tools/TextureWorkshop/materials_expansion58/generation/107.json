@@ -1,0 +1,23 @@
+{
+  "id": "107",
+  "slug": "107_weathered_hemp_rope",
+  "prompt": "Use case: photorealistic-natural. Original hyperrealistic BASE COLOR game material for weathered HEMP ROPE, presented as a flattened repeating rope-surface trim rather than a photographed isolated rope. Entire square2048x2048 is filled edge-to-edge by closely packed continuous twisted hemp strands running vertically with natural diagonal helical fiber courses, warm desaturated tan, dusty gray-brown dirt in fine creases, scattered frayed fibers, slight irregular worn smoothing and dark water stains. No knots, rope ends, separate objects, floor/background, large gaps or blank space. Convincing handmade plant fiber microstructure; grounded postapocalyptic Fallout1-inspired real-world industrial material, not fantasy. Orthographic flat front material scan, neutral even diffuse color illumination, no highlights, directional shadows, perspective, borders, text, logos or collage; repeatable both axes for cylindrical UV wrapping.",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1f070-051a-7ac3-911f-6f7ade05ca87\\exec-c8cc27b2-9df6-46ac-a69b-6a1a133a7495.png",
+  "saved_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials_expansion58\\artwork\\107.png",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "engine": "built-in image_gen.imagegen",
+  "native_artwork_unchanged": true,
+  "mode": "RGB",
+  "alpha_range": null,
+  "transparent_background_requested": false,
+  "review": "Visually inspected for material identity, texture composition and major generation errors.",
+  "delivery_resolution": [
+    2048,
+    2048
+  ],
+  "resampling_required": true,
+  "sha256": "28ecedfd1bb3778b4ba714f6a91f5d87fec810edc3fcb928605f0ef666f7c378"
+}

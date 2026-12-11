@@ -1,0 +1,51 @@
+{
+  "source": "Fallout4.esm",
+  "xedit_schema": "research/wbDefinitionsFO4.pas:8114",
+  "sample": {
+    "form_id": "000AB2D0",
+    "editor_id": "Inst305ModulatorMessage",
+    "record_flags": 0,
+    "subrecords": [
+      {
+        "signature": "EDID",
+        "bytes": 24
+      },
+      {
+        "signature": "DESC",
+        "bytes": 4
+      },
+      {
+        "signature": "FULL",
+        "bytes": 4
+      },
+      {
+        "signature": "INAM",
+        "bytes": 4
+      },
+      {
+        "signature": "DNAM",
+        "bytes": 4
+      },
+      {
+        "signature": "ITXT",
+        "bytes": 4
+      },
+      {
+        "signature": "ITXT",
+        "bytes": 4
+      },
+      {
+        "signature": "CTDA",
+        "bytes": 32
+      }
+    ],
+    "get_stage_conditions": [
+      {
+        "flags": 0,
+        "value": 50.0,
+        "function": 58,
+        "quest": "000A274B"
+      }
+    ]
+  }
+}

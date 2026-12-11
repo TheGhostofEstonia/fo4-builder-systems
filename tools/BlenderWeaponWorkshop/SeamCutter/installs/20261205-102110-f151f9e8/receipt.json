@@ -1,0 +1,42 @@
+{
+  "label": "M-7 Seam Cutter",
+  "state": "installed",
+  "files": [
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Scripts\\M7Optics.pex",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\SeamCutter\\installs\\20261205-102110-f151f9e8\\0.before",
+      "before_sha256": "27991e051fb1e13fd115ae10a46f04fc0fc2a3fa9bd9c7188a16831d1f4457fd",
+      "after_sha256": "7269d9e3d1f44e4c9493de6b4569367d89a6aa914ef39b16947761bbbcb9dcd7"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\M7SeamCutter\\CuttingArc_d.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "e69ab8a216e59848b5fe20e2e119924173440092841efedd1116df05e85c9d38"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\weapons\\M7SeamCutter\\Cutter.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\SeamCutter\\installs\\20261205-102110-f151f9e8\\2.before",
+      "before_sha256": "04328e7856e5e16ee6518c6a0e906e1c61162e11b7af34d50f1924dbecb3e45c",
+      "after_sha256": "950a5973b27fd3e5e4b78614dfe44803fcdc54987eea92674d3bf96729e2c591"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\weapons\\M7SeamCutter\\Stream.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\SeamCutter\\installs\\20261205-102110-f151f9e8\\3.before",
+      "before_sha256": "ae8a53013d3700b891a752b05816de45146de61a24117b6c8a56562aa38afbdf",
+      "after_sha256": "dff0d58f65404bc700a3ec6fa48386f87ee6204162c5de6f24b9946aa3619d6e"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\F4SE\\Plugins\\M7SeamCutter.dll",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\SeamCutter\\installs\\20261205-102110-f151f9e8\\4.before",
+      "before_sha256": "fad7355540591f2ee11d9ba6fcbcf585190edbd10a9a2c910506d4629d1a0bda",
+      "after_sha256": "0568290e7c1f767e8238c917a353f50e02efd112229889385b4c156003e94418"
+    },
+    {
+      "path": "C:\\Users\\taavi\\AppData\\Local\\Fallout4\\loadorder.txt",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\SeamCutter\\installs\\20261205-102110-f151f9e8\\5.before",
+      "before_sha256": "77a4ac2ebcad9375b080d0493594dc1b6a293658e181b19b73ef76e7d4087a48",
+      "after_sha256": "3fb9c1dc3184469b48bc0edb7410f2127fe5bd97cb4dc1ccc918f9f3e10d9db5"
+    }
+  ]
+}

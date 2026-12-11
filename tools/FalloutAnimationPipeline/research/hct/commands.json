@@ -1,0 +1,28 @@
+[
+  {
+    "command": [
+      "C:\\Users\\taavi\\Downloads\\Fallout4_Blender_Animation_Kit_v1.7.1\\FBXImporter.exe",
+      "--noTakes=1",
+      "--output=D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\research\\hct\\vanilla95",
+      "C:\\Users\\taavi\\Downloads\\Fallout4_AnimationKit_v1-0-5-16694-1-0-5\\FBX\\VanillaAnimations\\WPNUnequip_32.fbx"
+    ],
+    "returncode": 0,
+    "stdout": "Modeller: FBX\r\nBones: 95\r\n'-noTakes' option set, only exporting first animation.\r\nConverting nodes for [HavokAnimation]...\r\nOutput path: D:/SteamLibrary/steamapps/common/Fallout 4/Tools/FalloutAnimationPipeline/research/hct\r\n-------------------------------------------------------------------------------\r\nSaved tag file: vanilla95.hkt\r\nNumber of frames: 0\r\nScene length: 0.00\r\nRoot node name: HavokAnimation\r\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "C:\\Program Files\\Havok\\HavokContentTools\\hctStandAloneFilterManager.exe",
+      "--settings=D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\research\\hct\\vanilla95.hko",
+      "--asset=D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\research\\hct",
+      "--output=D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\research\\hct",
+      "--interactive=0",
+      "--standard=1",
+      "--logfile=D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\research\\hct\\filter.log",
+      "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\research\\hct\\vanilla95.hkt"
+    ],
+    "returncode": 1,
+    "stdout": "[ Processing All Configurations... ]\r\n    \r\n    ========== Started: Wed Oct 21 17:38:02 2026, Configuration: Default ==========\r\n    \r\n    [ Transform Scene Filter ]\r\n        [ Transform Scene ]\r\n            Processed all nodes in the scene.\r\n    [ Align Scene To Node Filter ]\r\n        Successfully aligned node: Root\r\n    [ Create Skeletons Filter ]\r\n        [0xabba89d9] Warning : Bone Root has no bind pose. All bones in the skeleton will use their first keyframe as their bind pose.\r\n        Root Node Name:Root\r\n        Num Bones: 92\r\n    [ Create Animations Filter ]\r\n        [0xabba876f] Warning : Couldn't open file: '\u2400' in CreateAnimation Filter\r\n        [0xabba99cd] Warning : Neither bone (transform) data nor float data specified was present.\r\n        [0xabba5233] Warning : No animations created by this filter\r\n    [ Spline Compression Filter ]\r\n        [0xabba7f11] Warning : There are no animations to compress by this filter\r\n        [0xabba7f11] Warning : Did you add the CreateAnimation filter before this SplineCompression filter?\r\n    [ Prune Types Filter ]\r\n        Removing hkxScene (\"Scene Data\")\r\n        Removing 1 skeletons.\r\n        Removing 0 mesh attachments.\r\n        Removing 0 skins.\r\n    [ Write to Platform Filter ]\r\n        Wrote layout for [AMD64 MSVC] to file [D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\research\\hct\\vanilla95.hkx].\r\n    \r\n    ========== Finished in 00:00:00, 0 Errors, 6 Warnings ==========\r\n",
+    "stderr": ""
+  }
+]

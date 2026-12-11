@@ -1,0 +1,18 @@
+{
+  "source_url": "https://github.com/microsoft/DirectXTex/releases/download/may2026/texconv.exe",
+  "release_url": "https://github.com/microsoft/DirectXTex/releases/tag/may2026",
+  "release_tag": "may2026",
+  "release_published_at": "2026-05-08T21:01:12Z",
+  "sha256": "dcfdec10244e02cf5037fba089c55fb7e1326b1c8181742d77d15fa5cb5eef06",
+  "github_asset_digest_verified": true,
+  "size_bytes": 966480,
+  "pe_machine": "AMD64 (0x8664)",
+  "file_version": "2026.5.8.1",
+  "product_version": "2026.5.8.1",
+  "authenticode_status": "Valid",
+  "signer": "CN=Microsoft 3rd Party Application Component, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+  "retrieved_utc": "2026-11-20T16:18:17.2347015Z",
+  "runtime_version_verified": "2026.5.8.1",
+  "supports_keep_coverage": true,
+  "usage_verified": "--keep-coverage <ref>: Preserve alpha coverage in mips for alpha test ref"
+}

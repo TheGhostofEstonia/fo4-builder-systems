@@ -1,0 +1,12 @@
+{
+  "raw": {
+    "Copper": 0,
+    "Lead": 0,
+    "Aluminum": 0
+  },
+  "refined": {
+    "Copper": 1,
+    "Lead": 1,
+    "Aluminum": 1
+  }
+}

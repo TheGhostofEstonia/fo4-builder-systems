@@ -1,0 +1,33 @@
+; Paste into Blocks... > Build quest from outline.
+; This is an authoring plan. Create and bind the actual records in CK.
+alias Informant Station informant
+stage 10 Meet the informant
+  force Informant InformantRef
+  start scene BriefingScene Station briefing
+  show 10 Recover the signal codes
+stage 20 Resolve the signal-room route
+  complete 10
+  if GetStageDone(11)
+    show 20 Take the maintenance tunnel
+  elseif GetStageDone(12)
+    show 30 Convince the station guard to open the gates
+  else
+    show 40 Restore power to the signal room
+  endif
+  next 30
+  next 90
+stage 30 Reach the departure platform
+  complete all
+  show 50 Escort the informant to the departure platform
+stage 40 Board the train
+  complete 50
+  start scene DepartureScene Train departure
+stage 50 Reach the next station
+  complete quest
+  end
+stage 90 The informant is lost
+  fail all
+  stop quest
+  end
+; Native events set route stages 11 and 12; create/import those native stages.
+; The final stage and failure stage require their own native event triggers.

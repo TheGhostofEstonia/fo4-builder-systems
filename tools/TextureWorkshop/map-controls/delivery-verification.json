@@ -1,0 +1,27 @@
+{
+  "version": "2.15.0",
+  "archive": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\map-controls\\texture_workshop-2.15.0.zip",
+  "packaged_files": 188,
+  "changed_files": [
+    "MAP_CONTROLS.md",
+    "USER_GUIDE.txt",
+    "__init__.py",
+    "bake.py",
+    "fo4_export.py",
+    "map_controls.py"
+  ],
+  "map_control_tests": {
+    "passed": 32,
+    "total": 32
+  },
+  "packed_map_tests": {
+    "passed": 25,
+    "total": 25
+  },
+  "mask_memory_regression": {
+    "passed": 19,
+    "total": 19
+  },
+  "documentation": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\map-controls\\MAP_CONTROLS.md",
+  "backup": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\map-controls\\original-2.14.0\\texture_workshop"
+}

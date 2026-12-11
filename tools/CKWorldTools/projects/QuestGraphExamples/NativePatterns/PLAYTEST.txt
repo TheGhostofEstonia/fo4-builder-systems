@@ -1,0 +1,109 @@
+NATIVE PATTERN EXAMPLES: MANUAL GAMEPLAY ACCEPTANCE
+
+Compiler/unit/native readback success does not mark these checks complete.
+Use a fresh session or save from BEFORE the chosen quest started. Install/enable
+only the specific example under test; the examples use the same Sanctuary area.
+Defense enemies are ordinary hostile actors even before their quest starts and
+can kill delivery/escort/conversation actors if multiple examples are enabled.
+Never reset/delete user saves to repeat a completed Run Once quest.
+Installed runtime v10 can explicitly reset only the registered quest in a disposable
+session. This does not restore inventory, caps/XP, actor life or positions. Full
+saved script-guard reset requires rebuilt OnReset/OnAliasReset handlers; installed
+older examples and Elise v4 lack them. Escort v7 reset cleared stage/objectives
+and aliases; its Run Once already-run restriction remains and blocks restart.
+Replay requires a repeatable quest; repeatable replay has not been live tested.
+
+Each example has a distinct plugin/quest name:
+  CKWTPatternDelivery.esp     CKWTPatternDelivery
+  CKWTPatternEscort.esp       CKWTPatternEscort
+  CKWTPatternDefense.esp      CKWTPatternDefense
+  CKWTPatternConversation.esp CKWTPatternConversation
+
+Common setup after publication/enabling, with game freshly started:
+  coc SanctuaryExt
+  setstage QUEST_EDITOR_ID 10
+Close console so scripts run. Inspect `getstage QUEST_EDITOR_ID` and
+`sqv QUEST_EDITOR_ID` for stage and aliases; alias references use the runtime
+load prefix, not the plugin's file-relative 01 prefix. Do not set success stages
+during a functional case. Record fresh-session name, actions, observed stages,
+caps/XP changes, save/load behavior and result separately for every case.
+
+DELIVERY
+  Gather three normal Stimpaks; optional test setup: player.additem 23736 3.
+  At stage 10 with fewer than three, remain 10. On acquiring the third -> 20.
+  When starting with at least three, stage 10 should immediately reach 20.
+  Activate the Courier near the Sanctuary center marker -> 100. Exactly three
+  Stimpaks transfer, reward is 50 caps and 25 base XP (game modifiers apply).
+  Activate again: no repeated transfer/reward.
+  Separate fresh case: at stage 20 drop/use enough Stimpaks to fall below three;
+  activation must stay 20 and show the missing-items message. Reacquire then
+  activate: one successful delivery. Save/load at 10 and 20 in separate cases.
+
+ESCORT
+  The original Traveler starts 384 units west of the Sanctuary center marker;
+  later live placement revisions are separate fixtures. Stage 10 enables the
+  alias's native Travel package. Protect the actor until within 128 units;
+  expect stage 100 and one reward, never a teleport.
+  The script polls arrival every 0.5 seconds with matching worldspaces and,
+  for interiors, the same parent cell. Speed 0 means native walk, an intermediate
+  value means jog, and 1 means run. Record the selected blueprint/build.
+  Separate fresh death case: kill the Traveler while stage 10 is active -> 200,
+  failed objective and no success reward. Pre-killed actor -> 200 on start.
+  Save/load while walking: the walk/timeout should not restart its duration.
+  For deterministic timeout coverage build a NEW variant with a very short
+  timeout and distant connected destination, using fresh plugin/source IDs;
+  expect 200, normal AI restored, and no late success from a queued arrival poll.
+  A disconnected route should eventually time out. Combat uses normal native
+  package interruption rules; if movement resumes, arrival still must precede
+  the original timeout. The pattern never teleports the Traveler.
+  Check no background walk remains after failure or quest shutdown.
+  This acceptance needs actual navmesh/AI observation; a compiler cannot prove it.
+
+DEFENSE
+  The original fixture uses 15 seconds; blueprint-defense-live-v3.json uses 30.
+  Stage 10 starts the selected native timer and orders two dedicated attackers
+  against the Defender. Keep the Defender alive; expect 100 after the duration,
+  with 50 caps and 25 base XP once. Killing attackers early does not end early.
+  Separate fresh case: kill the Defender during the interval -> 200 promptly.
+  Wait beyond the selected duration: must remain failed and pay nothing.
+  Pre-killed Defender -> 200 at start. Pre-killed attackers are skipped.
+  Save/load partway: original timer should resume, not restart a full duration.
+  Repeat near-boundary death and timer cases; once failure is observed, a queued
+  timer must never turn it into success. Check paused menus with native timers.
+
+CONVERSATION
+  Activate Mara at stage 10. Native menu: Medical supplies -> 20, Defenses -> 30.
+  A second native menu immediately offers help or postponement.
+    Medicine/help -> 100; Medicine/postpone -> 110.
+    Defense/help -> 120; Defense/postpone -> 130.
+  Test each route in a fresh session. Only the chosen stages should be set.
+  Re-activate after completion: no menu or repeated rewards.
+  Confirm rapid repeated activation cannot stack multiple copies of the menu.
+  These are text choice menus, not the Fallout 4 dialogue wheel or custom audio.
+
+ELISE REGRESSION (existing CKWTNativeWorkflow.esp)
+  Do not overwrite its current revision to test examples. Its v4 source/build
+  history remains under NativeWorkflow. Repeat both existing Sanctuary startup
+  paths and the kill/return/reward test from that project's playtest documents.
+
+RECORDED OBSERVATIONS (2026-12-01; scope is limited to the named cases)
+  Evidence index: test-output/quest-system-20261201-final/quest-system-delivery.json
+  Delivery-v2 passed transfer/reward/repeat checks. Defense-loaded-v9 passed the
+  30-second live case with both attackers dead before completion, living Defender,
+  50 caps, positive XP and no repeated reward during its observation window.
+  Conversation medical/help (100) and defense/help (120) were observed. The
+  intended defense/postpone selection instead chose help; 130 remains unverified.
+  Escort-live-v3 and escort-isolated-v4 failed at 200 with no success reward.
+  Native Travel PACK v5/v6 also failed at 200 without reward. The native audit
+  identified old-format Any-month FF in a version-131 record, rejected before
+  stage conditions. Corrected v7 PASSED arrival/objective/reward/repeat checks:
+  generated Travel package current, distance 140.76 -> 74.89, 50 caps/25.75 XP.
+  Its separate native reset cleared state, but restart errored on the Run Once
+  quest. These results do not complete replay, death, save/load or route checks.
+
+FINAL CLEANUP
+  The disposable game is closed. Delivery/Conversation/Escort are disabled;
+  added Defense entries were removed from both lists. Runtime v10 and Elise
+  remain enabled. Unrelated list bytes/order were preserved, and logging/trace
+  returned to 0 in both INIs. Cleanup receipt and matching post-hashes are linked
+  from the final evidence index. Re-enable only the intended fixture for new tests.

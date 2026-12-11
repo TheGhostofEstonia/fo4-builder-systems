@@ -1,0 +1,129 @@
+[
+  {
+    "writer": "PyNifly",
+    "module": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\io_scene_nifly\\pyn\\pynifly.py",
+    "file": "OPAQUE.nif",
+    "game": "FO4",
+    "root": "BSFadeNode",
+    "shapes": 1,
+    "vertices": 24,
+    "triangles": 12,
+    "material": "materials\\000UPT\\test.bgsm",
+    "textures": {
+      "diffuse": "textures\\000UPT\\test\\test_d.dds",
+      "normal": "textures\\000UPT\\test\\test_n.dds",
+      "smoothspec": "textures\\000UPT\\test\\test_s.dds"
+    },
+    "coordinate_policy": "World transform baked; native Blender/PyNifly units and orientation",
+    "max_readback_error": {
+      "position": 0.0,
+      "uv": 0.0,
+      "normal": 0.0034839510917663574
+    },
+    "verified": true,
+    "collision": false,
+    "scope": "Static render geometry; no collision, rig or animation"
+  },
+  {
+    "writer": "PyNifly",
+    "module": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\io_scene_nifly\\pyn\\pynifly.py",
+    "file": "CLIP.nif",
+    "game": "FO4",
+    "root": "BSFadeNode",
+    "shapes": 1,
+    "vertices": 24,
+    "triangles": 12,
+    "material": "materials\\000UPT\\test.bgsm",
+    "textures": {
+      "diffuse": "textures\\000UPT\\test\\test_d.dds",
+      "normal": "textures\\000UPT\\test\\test_n.dds",
+      "smoothspec": "textures\\000UPT\\test\\test_s.dds"
+    },
+    "coordinate_policy": "World transform baked; native Blender/PyNifly units and orientation",
+    "max_readback_error": {
+      "position": 0.0,
+      "uv": 0.0,
+      "normal": 0.0034839510917663574
+    },
+    "verified": true,
+    "collision": false,
+    "scope": "Static render geometry; no collision, rig or animation"
+  },
+  {
+    "writer": "PyNifly",
+    "module": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\io_scene_nifly\\pyn\\pynifly.py",
+    "file": "BLEND.nif",
+    "game": "FO4",
+    "root": "BSFadeNode",
+    "shapes": 1,
+    "vertices": 24,
+    "triangles": 12,
+    "material": "materials\\000UPT\\test.bgsm",
+    "textures": {
+      "diffuse": "textures\\000UPT\\test\\test_d.dds",
+      "normal": "textures\\000UPT\\test\\test_n.dds",
+      "smoothspec": "textures\\000UPT\\test\\test_s.dds",
+      "glow": "textures\\000UPT\\test\\test_g.dds"
+    },
+    "coordinate_policy": "World transform baked; native Blender/PyNifly units and orientation",
+    "max_readback_error": {
+      "position": 0.0,
+      "uv": 0.0,
+      "normal": 0.0034839510917663574
+    },
+    "verified": true,
+    "collision": false,
+    "scope": "Static render geometry; no collision, rig or animation"
+  },
+  {
+    "writer": "PyNifly",
+    "module": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\io_scene_nifly\\pyn\\pynifly.py",
+    "file": "split.nif",
+    "game": "FO4",
+    "root": "BSFadeNode",
+    "shapes": 2,
+    "vertices": 65538,
+    "triangles": 21846,
+    "material": "materials\\000UPT\\test.bgsm",
+    "textures": {
+      "diffuse": "textures\\000UPT\\test\\test_d.dds",
+      "normal": "textures\\000UPT\\test\\test_n.dds",
+      "smoothspec": "textures\\000UPT\\test\\test_s.dds",
+      "glow": "textures\\000UPT\\test\\test_g.dds"
+    },
+    "coordinate_policy": "World transform baked; native Blender/PyNifly units and orientation",
+    "max_readback_error": {
+      "position": 0.0,
+      "uv": 0.0,
+      "normal": 0.003921627998352051
+    },
+    "verified": true,
+    "collision": false,
+    "scope": "Static render geometry; no collision, rig or animation"
+  },
+  {
+    "writer": "PyNifly",
+    "module": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\io_scene_nifly\\pyn\\pynifly.py",
+    "file": "existing001.nif",
+    "game": "FO4",
+    "root": "BSFadeNode",
+    "shapes": 1,
+    "vertices": 88,
+    "triangles": 84,
+    "material": "materials\\000UPT\\001.bgsm",
+    "textures": {
+      "diffuse": "textures\\000UPT\\001\\001_d.dds",
+      "normal": "textures\\000UPT\\001\\001_n.dds",
+      "smoothspec": "textures\\000UPT\\001\\001_s.dds"
+    },
+    "coordinate_policy": "World transform baked; native Blender/PyNifly units and orientation",
+    "max_readback_error": {
+      "position": 0.0,
+      "uv": 0.00023861229419708252,
+      "normal": 0.003921627998352051
+    },
+    "verified": true,
+    "collision": false,
+    "scope": "Static render geometry; no collision, rig or animation"
+  }
+]

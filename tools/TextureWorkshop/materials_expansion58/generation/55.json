@@ -1,0 +1,12 @@
+{
+  "id": "55",
+  "prompt": "Use case: photorealistic-natural. Create one original hyperrealistic 2048x2048 square material BASE COLOR texture of RUPTURED GYPSUM WALLBOARD. Continuous full-frame planar surface: dusty off-white gypsum broken into shallow jagged islands under torn tan-gray paper facing; curled fibrous paper edges, chalky fractured cores, tiny gypsum granules, old damp tide stains and faded traces of cream interior paint. Opaque damaged wall material, not a hole through wall. Grounded retrofuturistic Fallout 1-inspired abandoned building realism, muted beige gray ivory palette. Straight-on orthographic neutral diffuse scan, minimal baked form shading, no directional shadows, perspective, dark ambient scene, borders, text, logos or collage. Edge-to-edge repeatable distribution.",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1fe4d-add4-74c3-8f7f-4fd52cd4e7c2\\exec-e7a9ca16-914b-4a48-b42e-fc12162d5caf.png",
+  "engine": "built-in image_gen",
+  "review": "Inspected layered paper/gypsum distinction and chalky fragments; curled-edge local baked shading remains.",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "saved_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials_expansion58\\artwork\\55.png"
+}

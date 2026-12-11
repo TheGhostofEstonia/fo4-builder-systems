@@ -1,0 +1,82 @@
+{
+  "id": "55",
+  "proposal_id": 18,
+  "slug": "55_ruptured_gypsum_wallboard",
+  "material_key": "ruptured_gypsum_wallboard",
+  "material_name": "Ruptured Gypsum Wallboard",
+  "family": "paper",
+  "roughness_base": 0.91,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 0.65,
+  "relief_amplitude_m": 0.006,
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Locally estimated fibers, checks and weave relief; dark stains are suppressed by local rather than absolute brightness.",
+    "relief_range_m": 0.006,
+    "roughness_range": [
+      0.9020000100135803,
+      0.9900000095367432
+    ],
+    "specular_strength_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+  },
+  "runtime_files": [
+    {
+      "file": "55_ruptured_gypsum_wallboard_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "e9309198672b4c5295e0330ed081d2aa3d053211cba03110425e451f13126263"
+    },
+    {
+      "file": "55_ruptured_gypsum_wallboard_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "40a68e3a1046828eae5e474dc135c77f8ae53dabb8c60edb3cf85bd7a6274387"
+    },
+    {
+      "file": "55_ruptured_gypsum_wallboard_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "cb770013eaa8a5a2fada9e056c156bf557d1366ae2e977246ff072ec9d208f6e"
+    }
+  ],
+  "source_sha256": "b5a90bd8d78aa885824c84a3229b95d5ec5eb2be252d07920fe9d8a74a7fa878",
+  "prompt": "Use case: photorealistic-natural. Create one original hyperrealistic 2048x2048 square material BASE COLOR texture of RUPTURED GYPSUM WALLBOARD. Continuous full-frame planar surface: dusty off-white gypsum broken into shallow jagged islands under torn tan-gray paper facing; curled fibrous paper edges, chalky fractured cores, tiny gypsum granules, old damp tide stains and faded traces of cream interior paint. Opaque damaged wall material, not a hole through wall. Grounded retrofuturistic Fallout 1-inspired abandoned building realism, muted beige gray ivory palette. Straight-on orthographic neutral diffuse scan, minimal baked form shading, no directional shadows, perspective, dark ambient scene, borders, text, logos or collage. Edge-to-edge repeatable distribution."
+}

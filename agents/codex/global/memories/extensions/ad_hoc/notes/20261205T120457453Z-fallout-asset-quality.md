@@ -1,0 +1,1 @@
+For Fallout 4 and Blender assets, the user expects consistent production quality. Make deliberate use of the installed texture painting, visual FX and detailed animation workflows. Inspect the authored result visually and in-game when relevant, and refine weak spots before delivery.

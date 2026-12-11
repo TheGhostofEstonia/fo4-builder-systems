@@ -1,0 +1,28 @@
+{
+  "count": 1,
+  "countExact": true,
+  "inventoryAvailable": true,
+  "items": [
+    {
+      "count": 1,
+      "editorId": "UPTW_M7SeamCutter",
+      "equipped": false,
+      "formId": 167774208,
+      "formIdHex": "0x0A000800",
+      "formType": "WEAP",
+      "name": "M-7 Seam Cutter",
+      "stackCount": 1,
+      "value": 285,
+      "weight": 8.5
+    }
+  ],
+  "owner": {
+    "editorId": "M7ToolChestRef",
+    "formId": 184551425,
+    "formIdHex": "0x0B000801",
+    "formType": "REFR",
+    "name": null
+  },
+  "returned": 1,
+  "truncated": false
+}

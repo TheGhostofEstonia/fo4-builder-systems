@@ -1,0 +1,12 @@
+{
+  "id": "81",
+  "prompt": "Use case: photorealistic-natural. Asset: original square 2048x2048 seamless game-material BASE COLOR texture. Subject: charred oak timber surface, cooled black-brown wood with blocky alligator charcoal checks and fine longitudinal grain, patches of dark chocolate partially burnt oak visible between carbonized islands, sparse dusty ash caught in shallow fissures. No fire, embers, smoke or glow. Realistic post-apocalyptic grounded Fallout 1 inspired material, weathered and believable, no fantasy. Fullframe flat continuous wood skin scanned orthographically, evenly distributed microdetail, no objects or plank edges. Completely even neutral diffuse albedo illumination with minimal shadow and no specular highlights, no perspective, text, border or watermark. Opposite edges tile.",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1fe4d-dd85-79e0-8c07-8d55d483f507\\exec-081c003b-ff0c-40b4-bf55-9ea7913f70e3.png",
+  "engine": "built-in image_gen",
+  "review": "Visually inspected for material identity, physically plausible weathering and fullframe surface composition. Some generated relief shading remains.",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "saved_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials_expansion58\\artwork\\81.png"
+}

@@ -1,0 +1,202 @@
+{
+  "quest": "CKWTNativeWorkflow",
+  "title": "Quest: CKWTNativeWorkflow",
+  "pages": [
+    "Quest Data",
+    "Quest Stages",
+    "Quest Objectives",
+    "Quest Aliases",
+    "Player Dialogue",
+    "Command Dialogue",
+    "Scenes",
+    "Scene Collections",
+    "Combat",
+    "Favors",
+    "Detection",
+    "Service",
+    "Misc",
+    "Scripts"
+  ],
+  "selected_page": "Quest Objectives",
+  "controls": [
+    {
+      "id": 4000,
+      "class": "SysListView32",
+      "text": "",
+      "rows": []
+    },
+    {
+      "id": 4008,
+      "class": "Button",
+      "text": "<<",
+      "checked": 0
+    },
+    {
+      "id": 4009,
+      "class": "Button",
+      "text": ">>",
+      "checked": 0
+    },
+    {
+      "id": 4007,
+      "class": "Button",
+      "text": "New",
+      "checked": 0
+    },
+    {
+      "id": 2,
+      "class": "Button",
+      "text": "Cancel",
+      "checked": 0
+    },
+    {
+      "id": 1,
+      "class": "Button",
+      "text": "OK",
+      "checked": 0
+    },
+    {
+      "id": 1477,
+      "class": "Button",
+      "text": "Apply",
+      "checked": 0
+    },
+    {
+      "id": 6024,
+      "class": "ComboBox",
+      "text": " Default"
+    },
+    {
+      "id": 6053,
+      "class": "Static",
+      "text": "Layout"
+    },
+    {
+      "id": 6025,
+      "class": "Button",
+      "text": "...",
+      "checked": 0
+    },
+    {
+      "id": 2262,
+      "class": "SysListView32",
+      "text": "",
+      "rows": [
+        [
+          "Player",
+          " ",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": 2159,
+      "class": "Static",
+      "text": "Conditions"
+    },
+    {
+      "id": -1,
+      "class": "Button",
+      "text": "Quest Target Data",
+      "checked": 0
+    },
+    {
+      "id": -1,
+      "class": "Static",
+      "text": "Target Alias"
+    },
+    {
+      "id": 1069,
+      "class": "ComboBox",
+      "text": " NONE "
+    },
+    {
+      "id": 2365,
+      "class": "Button",
+      "text": "Compass Markers Ignore Locks",
+      "checked": 0
+    },
+    {
+      "id": 2263,
+      "class": "SysListView32",
+      "text": "",
+      "rows": [
+        [
+          "10",
+          "",
+          "Yes"
+        ],
+        [
+          "20",
+          "",
+          "Yes"
+        ]
+      ]
+    },
+    {
+      "id": -1,
+      "class": "Button",
+      "text": "Quest Objective Data",
+      "checked": 0
+    },
+    {
+      "id": -1,
+      "class": "Static",
+      "text": "Display Text"
+    },
+    {
+      "id": 2592,
+      "class": "Edit",
+      "text": "Travel to another location"
+    },
+    {
+      "id": 2463,
+      "class": "Edit",
+      "text": "10"
+    },
+    {
+      "id": -1,
+      "class": "Static",
+      "text": "Index"
+    },
+    {
+      "id": 4005,
+      "class": "Button",
+      "text": "ORed With Previous",
+      "checked": 0
+    },
+    {
+      "id": -1,
+      "class": "Static",
+      "text": "Keyword"
+    },
+    {
+      "id": 3667,
+      "class": "ComboBox",
+      "text": " NONE "
+    },
+    {
+      "id": 2366,
+      "class": "Button",
+      "text": "Hostile",
+      "checked": 0
+    },
+    {
+      "id": 4006,
+      "class": "Button",
+      "text": "No Stats Tracking",
+      "checked": 0
+    },
+    {
+      "id": 2367,
+      "class": "Button",
+      "text": "Use Straight Line Pathing",
+      "checked": 0
+    },
+    {
+      "id": 1777,
+      "class": "SysTabControl32",
+      "text": ""
+    }
+  ]
+}

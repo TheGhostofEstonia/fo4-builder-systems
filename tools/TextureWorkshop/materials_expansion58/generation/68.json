@@ -1,0 +1,23 @@
+{
+  "id": "68",
+  "slug": "68_peeling_factory_epoxy_floor",
+  "prompt": "Use case: photorealistic-natural. Asset type: original game-material BASE COLOR texture. Create a hyperrealistic worn factory floor: faded desaturated sage-green epoxy resin peeling in irregular thin curled-edged patches from warm grey fine-aggregate concrete; grime, shallow drag scuffs and slightly yellowed exposed primer. Grounded industrial retrofuturism inspired by Fallout 1 and real abandoned factories, without copying assets. Square 2048x2048, perfectly straight-on orthographic surface scan filling all edges, seamlessly repeatable natural distribution. Diffuse color under very even neutral light. No perspective, objects, strong cast shadows, glossy highlights, vignette, text, logos, borders or collage. Rich realistic microtexture, restrained uneven age; coating remains recognizable over about half the area.",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1f070-051a-7ac3-911f-6f7ade05ca87\\exec-8d5a52e6-603c-491d-b195-7f0434857680.png",
+  "saved_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials_expansion58\\artwork\\68.png",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "engine": "built-in image_gen.imagegen",
+  "native_artwork_unchanged": true,
+  "mode": "RGB",
+  "alpha_range": null,
+  "transparent_background_requested": false,
+  "review": "Visually inspected for material identity, texture composition and major generation errors.",
+  "delivery_resolution": [
+    2048,
+    2048
+  ],
+  "resampling_required": true,
+  "sha256": "2f8e22d9f66092f1f996634cd901975b9336c05482fa62df6e2049178cdcf147"
+}

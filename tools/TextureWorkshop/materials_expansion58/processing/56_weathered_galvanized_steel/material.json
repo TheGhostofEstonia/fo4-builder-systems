@@ -1,0 +1,82 @@
+{
+  "id": "56",
+  "proposal_id": 21,
+  "slug": "56_weathered_galvanized_steel",
+  "material_key": "weathered_galvanized_steel",
+  "material_name": "Weathered Galvanized Steel",
+  "family": "metal",
+  "roughness_base": 0.48,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 0.6,
+  "relief_amplitude_m": 0.0003,
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Conductive exposed regions use stronger specular; patina, rust and protective coatings are rougher dielectric layers.",
+    "relief_range_m": 0.0003,
+    "roughness_range": [
+      0.31674617528915405,
+      0.7415457963943481
+    ],
+    "specular_strength_range": [
+      0.25302523374557495,
+      0.7995991706848145
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+  },
+  "runtime_files": [
+    {
+      "file": "56_weathered_galvanized_steel_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "8f43131a1bd7b448a5133621f566f2ec1da4435420a6b0d3d84d206183cdeb52"
+    },
+    {
+      "file": "56_weathered_galvanized_steel_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "b526c01dab843a5995c521f132694c064e12d308b3337de44c79ca19152411d9"
+    },
+    {
+      "file": "56_weathered_galvanized_steel_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "565af8c88590e7ac2d28bc743e704a4e9b6c1a0a324871559db045d469d45e11"
+    }
+  ],
+  "source_sha256": "4ca42b2b9216e8b5734d9f2c2aa0b6a9ee83df7dbcf2642910dd4d00532cf066",
+  "prompt": "Use case: photorealistic-natural. Original hyperrealistic game-material BASE COLOR texture of WEATHERED GALVANIZED STEEL, 2048x2048 square. A continuous flat sheet of silvery-gray zinc-coated steel with recognizable irregular zinc spangle crystallites, powdery matte white zinc oxidation in patchy islands, fine scuffs and occasional tiny dark exposed steel pinpoints. Grounded aged industrial retrofuturism inspired by Fallout 1, restrained cool gray palette and dusty beige traces. Orthographic scan, surface fills every edge, seamlessly repeating material, exceptionally fine real-life microdetail. Flat neutral diffuse illumination only: no reflected environment, chrome shine, strong highlights, directional shadows, lighting gradient, perspective, seams, objects, border, text or collage."
+}

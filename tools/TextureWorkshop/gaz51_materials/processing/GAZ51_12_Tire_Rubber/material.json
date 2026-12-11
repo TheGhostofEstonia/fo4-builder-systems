@@ -1,0 +1,80 @@
+{
+  "id": "12",
+  "slug": "GAZ51_12_Tire_Rubber",
+  "family": "rubber",
+  "roughness_base": 0.88,
+  "relief_amplitude_m": 0.00045,
+  "physical_tile_size_m": 0.35,
+  "use": "Tire sidewalls and already modeled tread",
+  "subject": "Aged near-black truck tire rubber, matte charcoal with subtle gray dust embedded in very fine irregular hairline dry-rot crazing, fine rubber grain. Uniform continuous rubber sheet; no raised tread, no lettering or logos.",
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "delivered_dimensions": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "prompt": "Use case: photorealistic-natural. Asset: one seamless square 2048x2048 basecolor texture for painting a vintage GAZ truck. Aged near-black truck tire rubber, matte charcoal with subtle gray dust embedded in very fine irregular hairline dry-rot crazing, fine rubber grain. Uniform continuous rubber sheet; no raised tread, no lettering or logos. Straight-on orthographic close surface scan, fills every edge, even flat neutral diffuse illumination, no directional shadows, no reflections or baked highlights, no perspective. No objects, truck shape, hardware, bolts, text, watermarks, borders or collage. Physically plausible detailed surface. Seamlessly repeatable edges. Color map only.",
+  "map_method": {
+    "method": "Material-aware artistic estimates, not measured PBR or photogrammetry.",
+    "normal_convention": "DirectX tangent normals: X right, Y down; BC5 RG with positive reconstructed Z.",
+    "height_range_m": [
+      -7.043271034490317e-05,
+      4.79115351481596e-06
+    ],
+    "normal_min_z": 0.9918015599250793,
+    "roughness_range": [
+      0.8799999952316284,
+      0.9176800847053528
+    ],
+    "specular_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ]
+  },
+  "runtime_files": [
+    {
+      "file": "gaz51_12_tire_rubber_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "d6327b436960543696191b87719a3a2f33f672f45217bc44d0c16a6543f81026"
+    },
+    {
+      "file": "gaz51_12_tire_rubber_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "3d46599a5485754dee3ad9d490306897ceeaed9c6b8acfd4be75772f6afeba01"
+    },
+    {
+      "file": "gaz51_12_tire_rubber_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "2c0aff994f304cea3d114a2d3f4a8de03acbae96fe4d9b93da9260e07d10015a"
+    }
+  ]
+}

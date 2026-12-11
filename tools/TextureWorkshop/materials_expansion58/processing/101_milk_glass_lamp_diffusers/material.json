@@ -1,0 +1,82 @@
+{
+  "id": "101",
+  "proposal_id": 173,
+  "slug": "101_milk_glass_lamp_diffusers",
+  "material_key": "milk_glass_lamp_diffusers",
+  "material_name": "Milk-glass Lamp Diffusers",
+  "family": "glass",
+  "roughness_base": 0.3,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 0.65,
+  "relief_amplitude_m": 0.0006,
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Shallow glass imperfections; authoring opacity models transmission without claiming physical refraction. Lead cames stay opaque.",
+    "relief_range_m": 0.0006,
+    "roughness_range": [
+      0.28531792759895325,
+      0.42608386278152466
+    ],
+    "specular_strength_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+  },
+  "runtime_files": [
+    {
+      "file": "101_milk_glass_lamp_diffusers_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "ffdf2f0c6b5a511d0d1ef87602d15153793d58c70887c55405ee18d9635f0dd7"
+    },
+    {
+      "file": "101_milk_glass_lamp_diffusers_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "e45635e34ec7b7e7e0ff74fde66cbbe3ef3a21d35fca993a84bf353ea474cc83"
+    },
+    {
+      "file": "101_milk_glass_lamp_diffusers_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "d81008ec499deb227adbfb742eb6a58f68bcbb08887711b0a350962ffe19c936"
+    }
+  ],
+  "source_sha256": "a67b68dbdb072ab7c6267d4b21f7437598e4fc89b6387e276b8819b7b799c8a6",
+  "prompt": "Use case: photorealistic-natural. Original square 2048x2048 seamless game-material BASE COLOR texture of old MILK-GLASS LAMP DIFFUSER material, flat unwrapped continuous glass. Warm cloudy ivory white opal glass, very subtle uneven milky density and tiny entrapped bubbles, faint manufacturing flow lines, small shallow age scratches and a few subdued beige grime specks. Hyperrealistic classic industrial retrofuturism inspired by Fallout 1, restrained weathering. Full-frame material scan, perfectly front orthographic, neutral flat even illumination. No lamp shape, bulb, fixture, panel border, ridges, objects, text, logos, perspective, cast shadows, light hotspot, vignette, bloom, reflection or baked specular highlight. No light source illuminating it; describe physical cloudy glass color only. Very gentle variation, predominantly pale opaque opalescent glass."
+}

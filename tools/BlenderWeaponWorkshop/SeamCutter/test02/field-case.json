@@ -1,0 +1,40 @@
+{
+  "count": 2,
+  "countExact": true,
+  "inventoryAvailable": true,
+  "items": [
+    {
+      "count": 1,
+      "editorId": "UPTW_M7SeamCutter",
+      "equipped": false,
+      "formId": 134219776,
+      "formIdHex": "0x08000800",
+      "formType": "WEAP",
+      "name": "M-7 Seam Cutter",
+      "stackCount": 1,
+      "value": 285,
+      "weight": 8.5
+    },
+    {
+      "count": 150,
+      "editorId": "AmmoFusionCell",
+      "equipped": false,
+      "formId": 792727,
+      "formIdHex": "0x000C1897",
+      "formType": "AMMO",
+      "name": "Fusion Cell",
+      "stackCount": 1,
+      "value": 3,
+      "weight": 0.028999999165534973
+    }
+  ],
+  "owner": {
+    "editorId": "M7ToolChestRef",
+    "formId": 150996993,
+    "formIdHex": "0x09000801",
+    "formType": "REFR",
+    "name": null
+  },
+  "returned": 2,
+  "truncated": false
+}

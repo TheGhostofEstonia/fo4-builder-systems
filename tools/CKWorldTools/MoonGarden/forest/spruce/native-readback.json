@@ -1,0 +1,36 @@
+[
+  {
+    "live_boughs": 114,
+    "dead_boughs": 7,
+    "sprays": 6835,
+    "cones": 15,
+    "native_triangles": 61905,
+    "native_trunk_collision": true,
+    "id": "NorwaySpruceA",
+    "bounds": [
+      -339,
+      -281,
+      -47,
+      297,
+      297,
+      1044
+    ]
+  },
+  {
+    "live_boughs": 83,
+    "dead_boughs": 8,
+    "sprays": 4392,
+    "cones": 10,
+    "native_triangles": 37360,
+    "native_trunk_collision": true,
+    "id": "NorwaySpruceB",
+    "bounds": [
+      -215,
+      -210,
+      -15,
+      212,
+      240,
+      855
+    ]
+  }
+]

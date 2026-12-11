@@ -1,0 +1,60 @@
+{
+  "label": "Meridian 64",
+  "state": "installed",
+  "files": [
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\AlloyPool.DDS",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\Meridian64\\installs\\20261205-151436-41a9ec0a\\0.before",
+      "before_sha256": "f069ff51bdd0899bc7554ef74386eaade48ca4c84fda762b47608bbef0d0543a",
+      "after_sha256": "18434221066fb58070224c93b10de0e538e2a01c53717b145d94502efeeaacff"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\AlloyScar.DDS",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\Meridian64\\installs\\20261205-151436-41a9ec0a\\1.before",
+      "before_sha256": "41db1974ce81fd70cae962e2d4a022db4f43768bb7c4f92da06c832e4f3583cf",
+      "after_sha256": "080d0afa984079594b2ac3ffd18d6fcfa6a8f5a57337035d9f962605e4f843b0"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\weapons\\Meridian64\\ContactConcrete.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\Meridian64\\installs\\20261205-151436-41a9ec0a\\2.before",
+      "before_sha256": "98a50140f374ee6c461ac48b99697ebedbf12f300dbcde2f31ce267cefa6bbf9",
+      "after_sha256": "c0e91291f5e5158d19d009f7ebeef0a8c0c271fb58fd2ec50c78df9bde511b97"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\weapons\\Meridian64\\ContactFlesh.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\Meridian64\\installs\\20261205-151436-41a9ec0a\\3.before",
+      "before_sha256": "c68a5613ecaa1245b15400c97fd464325fd087105e2278cce38fee7a6f5264e1",
+      "after_sha256": "91b61fe97e4956a0f77d3c5974c328db184cbfcd46cb0b76ec00c69cd0e7c611"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\weapons\\Meridian64\\ContactMetal.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\Meridian64\\installs\\20261205-151436-41a9ec0a\\4.before",
+      "before_sha256": "a0fcce7bb4563abd81e393711e3c5b1f0ddd6ff7fceef7e3f6c40509ff8e9941",
+      "after_sha256": "f53f580e10fc0fa184bd983b72ca38ba9a189d2cc8a7c35b0b38f7c2966f083d"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\weapons\\Meridian64\\ParticlesConcrete.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\Meridian64\\installs\\20261205-151436-41a9ec0a\\5.before",
+      "before_sha256": "d82e791399f447b04e0ad4a60608ab190cb0a12413f848fbdfe4de25481eb71c",
+      "after_sha256": "539c7d33c276c1817fd36e6008062d032eb648a83f5cd0edcffebab9b44367f9"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\weapons\\Meridian64\\ParticlesFlesh.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\Meridian64\\installs\\20261205-151436-41a9ec0a\\6.before",
+      "before_sha256": "4bc1674e4a3163812d1b48b9dec386beef5129035052c34f0b9905fa1377ede4",
+      "after_sha256": "6b8b248cb2e44824264b8218b21f5f2c28f8390c95e01850801fcf09b065af11"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\weapons\\Meridian64\\ParticlesMetal.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\Meridian64\\installs\\20261205-151436-41a9ec0a\\7.before",
+      "before_sha256": "f2d85ba89f8839c518b0b92ed0de0fb70c014b253716fa9a60099484ca890f5d",
+      "after_sha256": "e707bb4c6fc11c731f0e04b6e1803c025b869b3777af8af2b28743c128c1ac76"
+    },
+    {
+      "path": "C:\\Users\\taavi\\AppData\\Local\\Fallout4\\loadorder.txt",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\Meridian64\\installs\\20261205-151436-41a9ec0a\\8.before",
+      "before_sha256": "c227da8b5ef2cdfbf237520a73e4350b07259816bf36269bc1f47dd2a446ce3b",
+      "after_sha256": "6f1890bf1c9979c757e3031553307d2a61d35a33885e8f341d42e8fb2109dc4c"
+    }
+  ]
+}

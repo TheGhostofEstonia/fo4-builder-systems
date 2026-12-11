@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "archive": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\object-projects\\driven-demo-20261111-bounds\\package\\mod.zip",
+  "archive_sha256": "9b60ee49637da9d8472b565765cabaee18807eedfd6836a10ee50deca340d511",
+  "files": [
+    {
+      "relative": "FAPDriven_DrivenDemo.esp",
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\object-projects\\driven-demo-20261111-bounds\\Data\\FAPDriven_DrivenDemo.esp",
+      "sha256": "4fa12d4e5912020fe0c1773bf2cc9852d2541e348f7f7b13e64a16326c7f10f2"
+    },
+    {
+      "relative": "Scripts/FAPDriverLever_DrivenDemo.pex",
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\object-projects\\driven-demo-20261111-bounds\\Data\\Scripts\\FAPDriverLever_DrivenDemo.pex",
+      "sha256": "b9c8d8d8769b626b317da13470ae8b07b497041b8c41aa4863676dcef4ef2a84"
+    },
+    {
+      "relative": "Scripts/FAPDriver_DrivenDemo.pex",
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\object-projects\\driven-demo-20261111-bounds\\Data\\Scripts\\FAPDriver_DrivenDemo.pex",
+      "sha256": "bc5735c24782434b0064e5cb64eacae8a74a2705e46329355ddd53fa02380752"
+    },
+    {
+      "relative": "Scripts/FAPExperimentStart_DrivenDemo.pex",
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\object-projects\\driven-demo-20261111-bounds\\Data\\Scripts\\FAPExperimentStart_DrivenDemo.pex",
+      "sha256": "9c9c97255b6a7c7249b90b0dc42d067c5a9ec9bea69a4bfbbf02a5c482fb3fab"
+    },
+    {
+      "relative": "Scripts/Source/User/FAPDriverLever_DrivenDemo.psc",
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\object-projects\\driven-demo-20261111-bounds\\Data\\Scripts\\Source\\User\\FAPDriverLever_DrivenDemo.psc",
+      "sha256": "fe3237dfadb7e4d2fef72462c06673617f408173b4a731bc50ccfa5f3bfc271c"
+    },
+    {
+      "relative": "Scripts/Source/User/FAPDriver_DrivenDemo.psc",
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\object-projects\\driven-demo-20261111-bounds\\Data\\Scripts\\Source\\User\\FAPDriver_DrivenDemo.psc",
+      "sha256": "4ef81c16a55ec25172789fdaedc5460cb35110ba39921f3636226a1300c760f4"
+    },
+    {
+      "relative": "Scripts/Source/User/FAPExperimentStart_DrivenDemo.psc",
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\object-projects\\driven-demo-20261111-bounds\\Data\\Scripts\\Source\\User\\FAPExperimentStart_DrivenDemo.psc",
+      "sha256": "fc2a96b4d9a7b88a9dba2e0c07b27e659831b172dd40ce9c355ae7052792521e"
+    },
+    {
+      "relative": "Meshes/FAPDriven/DrivenDemo/Control.nif",
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\object-projects\\driven-demo-20261111-bounds\\Data\\Meshes\\FAPDriven\\DrivenDemo\\Control.nif",
+      "sha256": "ac1d0d9df1c37ade3e70ccf1d8fc17245d81665f4812e556bcbc2f672cbb7392"
+    },
+    {
+      "relative": "Meshes/FAPDriven/DrivenDemo/Train.nif",
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\object-projects\\driven-demo-20261111-bounds\\Data\\Meshes\\FAPDriven\\DrivenDemo\\Train.nif",
+      "sha256": "6c120e63ec25ddf3c3cdfdb5158119f9da629d21b89766eb5a38ed2f8f478b2a"
+    }
+  ],
+  "external_dependencies": [
+    "Fallout4.esm",
+    "FAPAnimationLab.esp"
+  ],
+  "dependency_scan": "Binary string scan plus ESP masters/models; not exhaustive semantic resolution",
+  "gameplay_verified": false
+}

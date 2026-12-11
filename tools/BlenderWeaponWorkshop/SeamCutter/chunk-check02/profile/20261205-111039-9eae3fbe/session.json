@@ -1,0 +1,56 @@
+{
+  "state": "restored",
+  "pid": null,
+  "cell": "UPTAssetTest",
+  "files": [
+    {
+      "path": "C:\\Users\\taavi\\Documents\\My Games\\Fallout4\\Fallout4.ini",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\SeamCutter\\chunk-check02\\profile\\20261205-111039-9eae3fbe\\0.before",
+      "before_sha256": "3905daf4e9d4f8beef1017715d5e24b20c8ab1c24a1a16301f4876d9a9922d9d"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Documents\\My Games\\Fallout4\\Fallout4Custom.ini",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\SeamCutter\\chunk-check02\\profile\\20261205-111039-9eae3fbe\\1.before",
+      "before_sha256": "115ca01b30416186c4d5d4df635ce56f8dd5eda63031c95151e89ba8c7ec25cf"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Documents\\My Games\\Fallout4\\Fallout4Prefs.ini",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\SeamCutter\\chunk-check02\\profile\\20261205-111039-9eae3fbe\\2.before",
+      "before_sha256": "60f2502ebbef70471dc356493880b7160850ed8ba5381b22631bbe14c19929c0"
+    },
+    {
+      "path": "C:\\Users\\taavi\\AppData\\Local\\Fallout4\\Plugins.txt",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\SeamCutter\\chunk-check02\\profile\\20261205-111039-9eae3fbe\\3.before",
+      "before_sha256": "3aa5f3d533ed0381a587cf34f89f27b754b6b1d85eeca150ecac9bddbb76e028"
+    },
+    {
+      "path": "C:\\Users\\taavi\\AppData\\Local\\Fallout4\\loadorder.txt",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\SeamCutter\\chunk-check02\\profile\\20261205-111039-9eae3fbe\\4.before",
+      "before_sha256": "77a4ac2ebcad9375b080d0493594dc1b6a293658e181b19b73ef76e7d4087a48"
+    }
+  ],
+  "started": 1796461839.8369024,
+  "journal": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\SeamCutter\\chunk-check02\\profile\\20261205-111039-9eae3fbe\\session.json",
+  "runtime_verified": false,
+  "preflight": {
+    "game": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4",
+    "executable_exists": true,
+    "game_version": "1.11.240.0",
+    "running_game_pids": [],
+    "f4se_loader_installed": true,
+    "version_named_address_library_files": [
+      "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\F4SE\\Plugins\\version-1-11-240-0.bin"
+    ],
+    "test_launch": "Fallout4.exe directly; F4SE loader is not invoked",
+    "note": "Version-file inventory is diagnostic, not proof of mod compatibility. The test profile uses only explicitly selected plugins and their masters."
+  },
+  "plugin_selection": "ini-test-files",
+  "plugins": [
+    "Fallout4.esm",
+    "000UPT_AssetTest.esp",
+    "UPTW_M7SeamCutter.esp",
+    "UPTW_M7SeamCutter_Hall.esp"
+  ],
+  "settings": "C:\\Users\\taavi\\Documents\\My Games\\Fallout4",
+  "restored_at": 1796462003.8904436
+}

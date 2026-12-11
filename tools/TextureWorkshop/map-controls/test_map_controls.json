@@ -1,0 +1,162 @@
+[
+  {
+    "test": "addon version 2.15+",
+    "pass": true,
+    "detail": "(2, 16, 0)"
+  },
+  {
+    "test": "baseline bake reads the maps",
+    "pass": true,
+    "detail": "{'color': array([0.5       , 0.39999977, 0.19999988], dtype=float32), 'roughness': array([0.39999977, 0.39999977, 0.39999977], dtype=float32), 'specular': array([0.39999977, 0.39999977, 0.39999977], dtype=float32), 'alpha': array([1., 1., 1.], dtype=float32), 'glow': array([0.09999994, 0.19999988, 0.29999998], dtype=float32), 'normal': array([0.6500095 , 0.40000972, 0.9663782 ], dtype=float32)}"
+  },
+  {
+    "test": "enabling wires every surface",
+    "pass": true,
+    "detail": "(1, 1)"
+  },
+  {
+    "test": "all channels off pass through exactly",
+    "pass": true,
+    "detail": "{'color': 0.0, 'roughness': 0.0, 'specular': 0.0, 'alpha': 0.0, 'glow': 0.0, 'normal': 0.0}"
+  },
+  {
+    "test": "enabled at neutral values changes nothing",
+    "pass": true,
+    "detail": "{'color': 0.0, 'roughness': 0.0, 'specular': 0.0, 'alpha': 0.0, 'glow': 0.0, 'normal': 0.0}"
+  },
+  {
+    "test": "diffuse tint multiplies colour",
+    "pass": true,
+    "detail": "[0.25       0.09999994 0.19999988]"
+  },
+  {
+    "test": "diffuse tint leaves other maps alone",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "test": "specular control 0,0 -> spec 0.000 smooth 0.000",
+    "pass": true,
+    "detail": "(array([0., 0., 0.], dtype=float32), array([0., 0., 0.], dtype=float32))"
+  },
+  {
+    "test": "specular control 255,255 -> spec 1.000 smooth 1.000",
+    "pass": true,
+    "detail": "(array([1., 1., 1.], dtype=float32), array([1., 1., 1.], dtype=float32))"
+  },
+  {
+    "test": "specular control 64,192 -> spec 0.200 smooth 0.802",
+    "pass": true,
+    "detail": "(array([0.19999988, 0.19999988, 0.19999988], dtype=float32), array([0.8015747, 0.8015747, 0.8015747], dtype=float32))"
+  },
+  {
+    "test": "metalness reflectance follows the specular control",
+    "pass": true,
+    "detail": "(array([0., 0., 0.], dtype=float32), array([0.04000004, 0.04000004, 0.04000004], dtype=float32))"
+  },
+  {
+    "test": "normal scale 0 flattens the bumps",
+    "pass": true,
+    "detail": "[0.50000966 0.50000966 1.0000105 ]"
+  },
+  {
+    "test": "normal red scales only X",
+    "pass": true,
+    "detail": "(np.float32(0.15000951), np.float32(-0.09999028), np.float32(0.26547122), np.float32(-0.088823766))"
+  },
+  {
+    "test": "glow colour adds emission",
+    "pass": true,
+    "detail": "[2.0999994  1.1999999  0.29999998]"
+  },
+  {
+    "test": "replace discards existing glow",
+    "pass": true,
+    "detail": "[2. 1. 0.]"
+  },
+  {
+    "test": "bypassed controls are detected",
+    "pass": true,
+    "detail": "(1, 0)"
+  },
+  {
+    "test": "export applies controls last",
+    "pass": true,
+    "detail": "[1. 1. 1.]"
+  },
+  {
+    "test": "export did not edit the authoring material",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "test": "refresh leaves one controls node, last in line",
+    "pass": true,
+    "detail": "1"
+  },
+  {
+    "test": "values are per object on a shared material",
+    "pass": true,
+    "detail": "(array([0.        , 0.39999977, 0.        ], dtype=float32), array([0.5       , 0.39999977, 0.19999988], dtype=float32))"
+  },
+  {
+    "test": "controls reach a Principled inside a group",
+    "pass": true,
+    "detail": "((1, 1), array([0.09999994, 0.19999988, 0.39999977], dtype=float32))"
+  },
+  {
+    "test": "preset control materials created",
+    "pass": true,
+    "detail": "12"
+  },
+  {
+    "test": "presets are not duplicated",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "test": "editing a control material updates its swatch",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "test": "control materials are not wired as targets",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "test": "apply copies values to objects",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "test": "controls persist through save and reload",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "test": "export _d carries the tint",
+    "pass": true,
+    "detail": "(array([0.5372549 , 0.4862747 , 0.34901983], dtype=float32), array([0.53709873, 0.4845292 , 0.34919021]))"
+  },
+  {
+    "test": "export _n is flattened",
+    "pass": true,
+    "detail": "[0.5019608 0.5019608 1.       ]"
+  },
+  {
+    "test": "export _s red 255 / green 0",
+    "pass": true,
+    "detail": "[1. 0. 0.]"
+  },
+  {
+    "test": "export _g is the replacement colour",
+    "pass": true,
+    "detail": "[0. 0. 1.]"
+  },
+  {
+    "test": "export wrote DDS for all four maps",
+    "pass": true,
+    "detail": ""
+  }
+]

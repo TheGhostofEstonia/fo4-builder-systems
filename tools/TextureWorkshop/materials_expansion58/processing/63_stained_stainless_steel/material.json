@@ -1,0 +1,82 @@
+{
+  "id": "63",
+  "proposal_id": 29,
+  "slug": "63_stained_stainless_steel",
+  "material_key": "stained_stainless_steel",
+  "material_name": "Stained Stainless Steel",
+  "family": "metal",
+  "roughness_base": 0.32,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 0.6,
+  "relief_amplitude_m": 0.00015,
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Conductive exposed regions use stronger specular; patina, rust and protective coatings are rougher dielectric layers.",
+    "relief_range_m": 0.00015,
+    "roughness_range": [
+      0.19839999079704285,
+      0.3421183228492737
+    ],
+    "specular_strength_range": [
+      0.4590202271938324,
+      0.8500000238418579
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+  },
+  "runtime_files": [
+    {
+      "file": "63_stained_stainless_steel_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "7a5e5dcc9ce1fdb829ccd03f3920fd2295d10e95e5ce76fc3bfee28c3cb9852c"
+    },
+    {
+      "file": "63_stained_stainless_steel_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "d61fb96d81024766cb28a1077f7924aaa21798791a3d981177beb10eaa9b7d04"
+    },
+    {
+      "file": "63_stained_stainless_steel_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "14494cae20b4a1e90cf0ec5542f718dbaa69c14e7d177ace8470d265657463d4"
+    }
+  ],
+  "source_sha256": "fbf6987fb84a05f9189074e821d8e600de4f8c8cbb0815311c3d2be091c888d3",
+  "prompt": "Use case: photorealistic-natural. Create original hyperrealistic 2048x2048 square game-material BASE COLOR scan of STAINED STAINLESS STEEL. Full-frame continuous dull gray brushed stainless steel, fine horizontal parallel scuffs intersected by sparse random scratches, irregular dried water droplet rings, faint gray-brown handling residue and mottled dull patches. Mid-century industrial retrofuturistic worn laboratory surface inspired by Fallout 1, real-life subtle weathering. Orthographic, evenly neutral diffuse lit color scan, seamlessly repeatable edge-to-edge. No baked reflected environment, bright specular patches, mirror shine, directional shadows, overall gradient, perspective, seams, objects, text, logo, border or collage."
+}

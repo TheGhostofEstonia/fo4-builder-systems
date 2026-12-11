@@ -1,0 +1,37 @@
+TEXTURE WORKSHOP 2.11.1 - RESPONSIVE FALLOUT BAKING
+
+Bake + export Fallout NIF + DDS and Bake high to low run in a separate
+Blender process. Preparing a snapshot briefly uses the main session, then
+Blender stays available for editing while the snapshot is baked. Painting
+resolution and export resolution remain independent.
+
+The Fallout 4 export panel displays the current channel or export stage and
+elapsed time. Cancel current bake (or Escape) stops the worker and its child
+converter. Only one job runs at a time. The worker writes a completed versioned
+bundle; the main session installs it with the existing rollback transaction.
+Cancelled/failed jobs never install partial game textures or meshes.
+
+Each job retains its source.blend snapshot, job.json, progress.json, worker.log
+and result.json under Fallout 4/Tools/TextureWorkshop/bake-jobs on the game drive.
+Earlier jobs remain in Blender's datafiles/texture_workshop/bake-jobs folder.
+These files support recovery and diagnosis. They may be removed when their
+backups are no longer needed. A worker crash is reported in the main session.
+
+Snapshots pack live paint before starting. Edits made after the snapshot are
+preserved in the main session and are included in the next bake, not the job
+already running. The exporter reuses one temporary float image and omits the
+unused standalone metallic channel. Metallic-to-reflectance conversion still
+works in the specular bake. Existing channel values are unchanged.
+
+The worker extracts packed image bytes into its own job folder and uses Blender
+5.2's native on-demand texture cache. This avoids keeping packed 8K image data
+and full decoded copies in memory together. Source texture files, paint masks,
+resolution and the saved snapshot are preserved. The first bake spends extra
+time preparing the texture cache. Jobs check available staging disk space first.
+Out-of-memory worker failures are identified explicitly in the error message.
+
+Game textures, materials and meshes still install under the matching 000UPT
+folders in Fallout 4 Data. Source snapshots and logs are authoring/recovery
+files, not game exports. The worker also writes and verifies the final Fallout NIF
+and static triangle collision before the bundle is installed. FBX and Blend
+copies stay in the backup bundle. A collision failure cannot publish a partial mesh.

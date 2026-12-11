@@ -1,0 +1,80 @@
+{
+  "id": "7",
+  "slug": "GAZ51_07_Heavy_Rust",
+  "family": "metal",
+  "roughness_base": 0.94,
+  "relief_amplitude_m": 0.0012,
+  "physical_tile_size_m": 0.5,
+  "use": "Chassis, brackets and severe body corrosion",
+  "subject": "Dense aged ferrous corrosion, deep umber and brown-red rust with scattered ochre flakes and fine granular pitting, layered irregular oxide crust, no paint remains, dark muted natural palette.",
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "delivered_dimensions": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "prompt": "Use case: photorealistic-natural. Asset: one seamless square 2048x2048 basecolor texture for painting a vintage GAZ truck. Dense aged ferrous corrosion, deep umber and brown-red rust with scattered ochre flakes and fine granular pitting, layered irregular oxide crust, no paint remains, dark muted natural palette. Straight-on orthographic close surface scan, fills every edge, even flat neutral diffuse illumination, no directional shadows, no reflections or baked highlights, no perspective. No objects, truck shape, hardware, bolts, text, watermarks, borders or collage. Physically plausible detailed surface. Seamlessly repeatable edges. Color map only.",
+  "map_method": {
+    "method": "Material-aware artistic estimates, not measured PBR or photogrammetry.",
+    "normal_convention": "DirectX tangent normals: X right, Y down; BC5 RG with positive reconstructed Z.",
+    "height_range_m": [
+      -0.0006468964274972677,
+      0.00013088966079521924
+    ],
+    "normal_min_z": 0.7696874737739563,
+    "roughness_range": [
+      0.9399999976158142,
+      0.9399999976158142
+    ],
+    "specular_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ]
+  },
+  "runtime_files": [
+    {
+      "file": "gaz51_07_heavy_rust_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "cd36a07eb6f90abaa96758d36dd843f67d1cf757cc4b90b7c668bd4768972b83"
+    },
+    {
+      "file": "gaz51_07_heavy_rust_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "e18cd953f27f4077dbd718c10640477b108cd07bb8300545f34c01a388a00ba6"
+    },
+    {
+      "file": "gaz51_07_heavy_rust_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "595fae910270b4b99ff5f9053cf66650c0722035f8b0c1e19fc3765d31e3ca11"
+    }
+  ]
+}

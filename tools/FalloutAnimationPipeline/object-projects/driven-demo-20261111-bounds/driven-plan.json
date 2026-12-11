@@ -1,0 +1,233 @@
+{
+  "version": 1,
+  "project": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\object-projects\\carry-study-20261111\\carry.project.json",
+  "project_sha256": "3bf65a93b9609fdca396e4f6a223bdbff73f4bf2aefc3f3c4761a0b572347495",
+  "source_plugin": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\FAPAnimationLab.esp",
+  "source_sha256": "97e9fed14b5932d395031b42cd46b2f581edb8d69aee5b2b3a4ece8607ed42d9",
+  "cell": "FAPtraintest",
+  "plugin": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\object-projects\\driven-demo-20261111-bounds\\Data\\FAPDriven_DrivenDemo.esp",
+  "package": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\object-projects\\driven-demo-20261111-bounds\\package\\package.json",
+  "model_sha256": "6c120e63ec25ddf3c3cdfdb5158119f9da629d21b89766eb5a38ed2f8f478b2a",
+  "driver": "FAPDriver_DrivenDemo",
+  "lever": "FAPDriverLever_DrivenDemo",
+  "car_reference": "02000801",
+  "markers": [
+    {
+      "reference": "0200080A",
+      "position": [
+        12000.0,
+        -20000.0,
+        0.0
+      ],
+      "at_m": 0,
+      "station": true
+    },
+    {
+      "reference": "0200080B",
+      "position": [
+        12000.0,
+        -19860.0,
+        0.0
+      ],
+      "at_m": 2.0,
+      "station": false
+    },
+    {
+      "reference": "0200080C",
+      "position": [
+        12000.0,
+        -19720.0,
+        0.0
+      ],
+      "at_m": 4.0,
+      "station": false
+    },
+    {
+      "reference": "0200080D",
+      "position": [
+        12000.0,
+        -19580.0,
+        0.0
+      ],
+      "at_m": 6.0,
+      "station": false
+    },
+    {
+      "reference": "0200080E",
+      "position": [
+        12000.0,
+        -19440.0,
+        0.0
+      ],
+      "at_m": 8.0,
+      "station": false
+    },
+    {
+      "reference": "0200080F",
+      "position": [
+        12000.0,
+        -19300.0,
+        0.0
+      ],
+      "at_m": 10.0,
+      "station": false
+    },
+    {
+      "reference": "02000810",
+      "position": [
+        12000.0,
+        -19160.0,
+        0.0
+      ],
+      "at_m": 12.0,
+      "station": false
+    },
+    {
+      "reference": "02000811",
+      "position": [
+        12000.0,
+        -19020.0,
+        0.0
+      ],
+      "at_m": 14.0,
+      "station": false
+    },
+    {
+      "reference": "02000812",
+      "position": [
+        12000.0,
+        -18880.0,
+        0.0
+      ],
+      "at_m": 16.0,
+      "station": false
+    },
+    {
+      "reference": "02000813",
+      "position": [
+        12000.0,
+        -18740.0,
+        0.0
+      ],
+      "at_m": 18.0,
+      "station": false
+    },
+    {
+      "reference": "02000814",
+      "position": [
+        12000.0,
+        -18600.0,
+        0.0
+      ],
+      "at_m": 20.0,
+      "station": false
+    },
+    {
+      "reference": "02000815",
+      "position": [
+        12000.0,
+        -18460.0,
+        0.0
+      ],
+      "at_m": 22.0,
+      "station": false
+    },
+    {
+      "reference": "02000816",
+      "position": [
+        12000.0,
+        -18320.0,
+        0.0
+      ],
+      "at_m": 24.0,
+      "station": false
+    },
+    {
+      "reference": "02000817",
+      "position": [
+        12000.0,
+        -18180.0,
+        0.0
+      ],
+      "at_m": 26.0,
+      "station": false
+    },
+    {
+      "reference": "02000818",
+      "position": [
+        12000.0,
+        -18040.0,
+        0.0
+      ],
+      "at_m": 28.0,
+      "station": false
+    },
+    {
+      "reference": "02000819",
+      "position": [
+        12000.0,
+        -17900.0,
+        0.0
+      ],
+      "at_m": 30.0,
+      "station": true
+    }
+  ],
+  "controls": [
+    {
+      "command": "Power",
+      "reference": "02000806",
+      "position": [
+        11790.0,
+        -20210.0,
+        0.0
+      ]
+    },
+    {
+      "command": "Coast",
+      "reference": "02000807",
+      "position": [
+        11790.0,
+        -20070.0,
+        0.0
+      ]
+    },
+    {
+      "command": "Brake",
+      "reference": "02000808",
+      "position": [
+        11790.0,
+        -19930.0,
+        0.0
+      ]
+    },
+    {
+      "command": "NextStop",
+      "reference": "02000809",
+      "position": [
+        11790.0,
+        -19790.0,
+        0.0
+      ]
+    }
+  ],
+  "experimental": true,
+  "unoccupied_test_only": true,
+  "runtime_verified": false,
+  "boarding_bound": false,
+  "startup_quest": true,
+  "stand": [
+    11680.0,
+    -20300.0,
+    100.0
+  ],
+  "instructions": [
+    "Install through asset_package; launch through test_session with this plugin and its masters.",
+    "Experimental package is an unoccupied train test. Stand beside the four controls, not inside the car.",
+    "Power raises power one notch up to three; Coast selects zero; Brake selects -1; NextStop requests the next station.",
+    "Marker references are bound to RouteMarkers. The script uses their positions and the compiled route arc coordinates.",
+    "The car stops at the route end. The wheel sequences are quantized to slow/medium/fast.",
+    "With signal windows, SetScheduleEpoch(days) must be called by a synchronized timetable controller; otherwise signals fail closed.",
+    "No passengers are added. A model-specific carrying and seated-transport experiment is still required."
+  ]
+}

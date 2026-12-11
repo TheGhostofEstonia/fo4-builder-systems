@@ -1,0 +1,200 @@
+{
+  "binary": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\CreationKit.exe",
+  "sha256": "222fd0aad949e76721d85c922ae508ada6816ba2f3e1fc11647c7239c24c2e13",
+  "rva": "0xd6caa0",
+  "file_offset": "0xd6c0a0",
+  "instructions": [
+    {
+      "address": "0x140d6caa0",
+      "bytes": "f30f5935c4232202",
+      "mnemonic": "mulss",
+      "operands": "xmm6, dword ptr [rip + 0x22223c4]"
+    },
+    {
+      "address": "0x140d6caa8",
+      "bytes": "418bcf",
+      "mnemonic": "mov",
+      "operands": "ecx, r15d"
+    },
+    {
+      "address": "0x140d6caab",
+      "bytes": "4889b42420010000",
+      "mnemonic": "mov",
+      "operands": "qword ptr [rsp + 0x120], rsi"
+    },
+    {
+      "address": "0x140d6cab3",
+      "bytes": "4c89a42428010000",
+      "mnemonic": "mov",
+      "operands": "qword ptr [rsp + 0x128], r12"
+    },
+    {
+      "address": "0x140d6cabb",
+      "bytes": "41bc01000000",
+      "mnemonic": "mov",
+      "operands": "r12d, 1"
+    },
+    {
+      "address": "0x140d6cac1",
+      "bytes": "0f29bc24d0000000",
+      "mnemonic": "movaps",
+      "operands": "xmmword ptr [rsp + 0xd0], xmm7"
+    },
+    {
+      "address": "0x140d6cac9",
+      "bytes": "f30f2cc6",
+      "mnemonic": "cvttss2si",
+      "operands": "eax, xmm6"
+    },
+    {
+      "address": "0x140d6cacd",
+      "bytes": "660f6ec0",
+      "mnemonic": "movd",
+      "operands": "xmm0, eax"
+    },
+    {
+      "address": "0x140d6cad1",
+      "bytes": "0f5bc0",
+      "mnemonic": "cvtdq2ps",
+      "operands": "xmm0, xmm0"
+    },
+    {
+      "address": "0x140d6cad4",
+      "bytes": "f30f5cf0",
+      "mnemonic": "subss",
+      "operands": "xmm6, xmm0"
+    },
+    {
+      "address": "0x140d6cad8",
+      "bytes": "0f2f35bd6c2202",
+      "mnemonic": "comiss",
+      "operands": "xmm6, dword ptr [rip + 0x2226cbd]"
+    },
+    {
+      "address": "0x140d6cadf",
+      "bytes": "0f93c1",
+      "mnemonic": "setae",
+      "operands": "cl"
+    },
+    {
+      "address": "0x140d6cae2",
+      "bytes": "6603c8",
+      "mnemonic": "add",
+      "operands": "cx, ax"
+    },
+    {
+      "address": "0x140d6cae5",
+      "bytes": "b8e8030000",
+      "mnemonic": "mov",
+      "operands": "eax, 0x3e8"
+    },
+    {
+      "address": "0x140d6caea",
+      "bytes": "663bc8",
+      "mnemonic": "cmp",
+      "operands": "cx, ax"
+    },
+    {
+      "address": "0x140d6caed",
+      "bytes": "7605",
+      "mnemonic": "jbe",
+      "operands": "0x140d6caf4"
+    },
+    {
+      "address": "0x140d6caef",
+      "bytes": "0fb7c8",
+      "mnemonic": "movzx",
+      "operands": "ecx, ax"
+    },
+    {
+      "address": "0x140d6caf2",
+      "bytes": "eb0a",
+      "mnemonic": "jmp",
+      "operands": "0x140d6cafe"
+    },
+    {
+      "address": "0x140d6caf4",
+      "bytes": "66413bcc",
+      "mnemonic": "cmp",
+      "operands": "cx, r12w"
+    },
+    {
+      "address": "0x140d6caf8",
+      "bytes": "7304",
+      "mnemonic": "jae",
+      "operands": "0x140d6cafe"
+    },
+    {
+      "address": "0x140d6cafa",
+      "bytes": "410fb7cc",
+      "mnemonic": "movzx",
+      "operands": "ecx, r12w"
+    },
+    {
+      "address": "0x140d6cafe",
+      "bytes": "66898b18010000",
+      "mnemonic": "mov",
+      "operands": "word ptr [rbx + 0x118], cx"
+    },
+    {
+      "address": "0x140d6cb05",
+      "bytes": "488bcb",
+      "mnemonic": "mov",
+      "operands": "rcx, rbx"
+    },
+    {
+      "address": "0x140d6cb08",
+      "bytes": "e871e32fff",
+      "mnemonic": "call",
+      "operands": "0x14006ae7e"
+    },
+    {
+      "address": "0x140d6cb0d",
+      "bytes": "488b03",
+      "mnemonic": "mov",
+      "operands": "rax, qword ptr [rbx]"
+    },
+    {
+      "address": "0x140d6cb10",
+      "bytes": "488bcb",
+      "mnemonic": "mov",
+      "operands": "rcx, rbx"
+    },
+    {
+      "address": "0x140d6cb13",
+      "bytes": "0f28f8",
+      "mnemonic": "movaps",
+      "operands": "xmm7, xmm0"
+    },
+    {
+      "address": "0x140d6cb16",
+      "bytes": "ff9058050000",
+      "mnemonic": "call",
+      "operands": "qword ptr [rax + 0x558]"
+    },
+    {
+      "address": "0x140d6cb1c",
+      "bytes": "488bf0",
+      "mnemonic": "mov",
+      "operands": "rsi, rax"
+    },
+    {
+      "address": "0x140d6cb1f",
+      "bytes": "4885c0",
+      "mnemonic": "test",
+      "operands": "rax, rax"
+    },
+    {
+      "address": "0x140d6cb22",
+      "bytes": "0f84f1010000",
+      "mnemonic": "je",
+      "operands": "0x140d6cd19"
+    },
+    {
+      "address": "0x140d6cb28",
+      "bytes": "f30f1035f0f52102",
+      "mnemonic": "movss",
+      "operands": "xmm6, dword ptr [rip + 0x221f5f0]"
+    }
+  ]
+}

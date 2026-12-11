@@ -1,0 +1,12 @@
+{
+  "id": "73",
+  "prompt": "Use case: photorealistic-natural. Asset: square 2048x2048 seamless game-material BASE COLOR texture. Subject: overlapping rows of neglected terracotta clay roof tiles, warm desaturated burnt sienna, old brown-red glaze worn to pale porous ceramic at chipped edges, small broken corners and hairline cracks, chalk and dirty moss remnants in joints. Hyperrealistic grounded material ageing, Fallout 1 inspired earthy retrofuturistic industrial architecture, original design. Surface fills fullframe, straight-on orthographic planar scan; regular staggered tile rows continuing through opposite edges. Flat even diffuse neutral illumination for albedo, no directional lighting, shadows, strong highlights, perspective, roof scene, background, text or border.",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1fe4d-dd85-79e0-8c07-8d55d483f507\\exec-039d5a6d-f7d9-4123-86e0-a62666c75bb6.png",
+  "engine": "built-in image_gen",
+  "review": "Visually inspected full resolution. Chipped terracotta tile rows, no unrelated objects. Some generated overlap and crevice shading remains; not a measured scan.",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "saved_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials_expansion58\\artwork\\73.png"
+}

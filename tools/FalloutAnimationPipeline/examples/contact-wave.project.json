@@ -1,0 +1,11 @@
+{
+  "source": "HandWave.fbx",
+  "output": "../test-output/contact-demo/HandWave.hkx",
+  "profile": "human_third",
+  "motion": "in_place",
+  "retarget": true,
+  "overwrite": true,
+  "loop": true,
+  "preview": true,
+  "corrections": "contact-corrections.json"
+}

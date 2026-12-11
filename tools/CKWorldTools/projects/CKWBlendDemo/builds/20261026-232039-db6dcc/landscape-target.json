@@ -1,0 +1,19 @@
+{
+  "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\CKWHeightDemo.esp",
+  "source_sha256": "74251f6e8a5206d4c8d33797b710bee61408998227f11d40b9d14d2d97681e08",
+  "world": "CKWHeightDemo",
+  "center_game_units": [
+    2048.0,
+    2048.0
+  ],
+  "size_game_units": [
+    2240.0,
+    2240.0
+  ],
+  "height_range_game_units": [
+    -372.0,
+    -52.0
+  ],
+  "image": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWBlendDemo\\builds\\20261026-232039-db6dcc\\landscape-target.png",
+  "row_origin": "lower_left"
+}

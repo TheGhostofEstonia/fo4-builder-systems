@@ -1,0 +1,721 @@
+{
+  "blender": "5.2.4 LTS",
+  "scenarios": [
+    {
+      "slot_count": 1,
+      "steps": [
+        {
+          "requested_item": "A_red",
+          "operator_result": [
+            "FINISHED"
+          ],
+          "immediate": {
+            "paint_mode": "IMAGE",
+            "object_mode": "TEXTURE_PAINT",
+            "canvas": "TW | Probe_1_slots A_red mask",
+            "canvas_matches": true,
+            "brush": {
+              "name": "TW | Paint material",
+              "color": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "secondary_color": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "strength": 1.0,
+              "blend": "MIX",
+              "image_brush_type": "DRAW",
+              "use_alpha": false
+            },
+            "slots": [
+              {
+                "slot": 0,
+                "material": "Probe_base_1_0.001",
+                "target_mask": "TW | Probe_1_slots A_red mask",
+                "active_node": "TW | A_red mask",
+                "active_node_matches": true,
+                "paint_active_slot": 0,
+                "paint_slot_images": [],
+                "active_slot_image_matches": false,
+                "stack_top_first": [
+                  "A_red"
+                ],
+                "mask_range": [
+                  0.0,
+                  0.0
+                ]
+              }
+            ]
+          },
+          "after_depsgraph_update": {
+            "paint_mode": "IMAGE",
+            "object_mode": "TEXTURE_PAINT",
+            "canvas": "TW | Probe_1_slots A_red mask",
+            "canvas_matches": true,
+            "brush": {
+              "name": "TW | Paint material",
+              "color": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "secondary_color": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "strength": 1.0,
+              "blend": "MIX",
+              "image_brush_type": "DRAW",
+              "use_alpha": false
+            },
+            "slots": [
+              {
+                "slot": 0,
+                "material": "Probe_base_1_0.001",
+                "target_mask": "TW | Probe_1_slots A_red mask",
+                "active_node": "TW | A_red mask",
+                "active_node_matches": true,
+                "paint_active_slot": 0,
+                "paint_slot_images": [],
+                "active_slot_image_matches": false,
+                "stack_top_first": [
+                  "A_red"
+                ],
+                "mask_range": [
+                  0.0,
+                  0.0
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "requested_item": "B_blue",
+          "operator_result": [
+            "FINISHED"
+          ],
+          "immediate": {
+            "paint_mode": "IMAGE",
+            "object_mode": "TEXTURE_PAINT",
+            "canvas": "TW | Probe_1_slots B_blue mask",
+            "canvas_matches": true,
+            "brush": {
+              "name": "TW | Paint material",
+              "color": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "secondary_color": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "strength": 1.0,
+              "blend": "MIX",
+              "image_brush_type": "DRAW",
+              "use_alpha": false
+            },
+            "slots": [
+              {
+                "slot": 0,
+                "material": "Probe_base_1_0.001",
+                "target_mask": "TW | Probe_1_slots B_blue mask",
+                "active_node": "TW | B_blue mask",
+                "active_node_matches": true,
+                "paint_active_slot": 0,
+                "paint_slot_images": [],
+                "active_slot_image_matches": false,
+                "stack_top_first": [
+                  "B_blue",
+                  "A_red"
+                ],
+                "mask_range": [
+                  0.0,
+                  0.0
+                ]
+              }
+            ]
+          },
+          "after_depsgraph_update": {
+            "paint_mode": "IMAGE",
+            "object_mode": "TEXTURE_PAINT",
+            "canvas": "TW | Probe_1_slots B_blue mask",
+            "canvas_matches": true,
+            "brush": {
+              "name": "TW | Paint material",
+              "color": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "secondary_color": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "strength": 1.0,
+              "blend": "MIX",
+              "image_brush_type": "DRAW",
+              "use_alpha": false
+            },
+            "slots": [
+              {
+                "slot": 0,
+                "material": "Probe_base_1_0.001",
+                "target_mask": "TW | Probe_1_slots B_blue mask",
+                "active_node": "TW | B_blue mask",
+                "active_node_matches": true,
+                "paint_active_slot": 0,
+                "paint_slot_images": [],
+                "active_slot_image_matches": false,
+                "stack_top_first": [
+                  "B_blue",
+                  "A_red"
+                ],
+                "mask_range": [
+                  0.0,
+                  0.0
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "requested_item": "A_red",
+          "operator_result": [
+            "FINISHED"
+          ],
+          "immediate": {
+            "paint_mode": "IMAGE",
+            "object_mode": "TEXTURE_PAINT",
+            "canvas": "TW | Probe_1_slots A_red mask",
+            "canvas_matches": true,
+            "brush": {
+              "name": "TW | Paint material",
+              "color": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "secondary_color": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "strength": 1.0,
+              "blend": "MIX",
+              "image_brush_type": "DRAW",
+              "use_alpha": false
+            },
+            "slots": [
+              {
+                "slot": 0,
+                "material": "Probe_base_1_0.001",
+                "target_mask": "TW | Probe_1_slots A_red mask",
+                "active_node": "TW | A_red mask",
+                "active_node_matches": true,
+                "paint_active_slot": 0,
+                "paint_slot_images": [],
+                "active_slot_image_matches": false,
+                "stack_top_first": [
+                  "B_blue",
+                  "A_red"
+                ],
+                "mask_range": [
+                  1.0,
+                  1.0
+                ]
+              }
+            ]
+          },
+          "after_depsgraph_update": {
+            "paint_mode": "IMAGE",
+            "object_mode": "TEXTURE_PAINT",
+            "canvas": "TW | Probe_1_slots A_red mask",
+            "canvas_matches": true,
+            "brush": {
+              "name": "TW | Paint material",
+              "color": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "secondary_color": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "strength": 1.0,
+              "blend": "MIX",
+              "image_brush_type": "DRAW",
+              "use_alpha": false
+            },
+            "slots": [
+              {
+                "slot": 0,
+                "material": "Probe_base_1_0.001",
+                "target_mask": "TW | Probe_1_slots A_red mask",
+                "active_node": "TW | A_red mask",
+                "active_node_matches": true,
+                "paint_active_slot": 0,
+                "paint_slot_images": [],
+                "active_slot_image_matches": false,
+                "stack_top_first": [
+                  "B_blue",
+                  "A_red"
+                ],
+                "mask_range": [
+                  1.0,
+                  1.0
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slot_count": 2,
+      "steps": [
+        {
+          "requested_item": "A_red",
+          "operator_result": [
+            "FINISHED"
+          ],
+          "immediate": {
+            "paint_mode": "MATERIAL",
+            "object_mode": "TEXTURE_PAINT",
+            "canvas": "TW | Probe_2_slots A_red mask",
+            "canvas_matches": true,
+            "brush": {
+              "name": "TW | Paint material",
+              "color": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "secondary_color": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "strength": 1.0,
+              "blend": "MIX",
+              "image_brush_type": "DRAW",
+              "use_alpha": false
+            },
+            "slots": [
+              {
+                "slot": 0,
+                "material": "Probe_base_2_0.001",
+                "target_mask": "TW | Probe_2_slots A_red mask",
+                "active_node": "TW | A_red mask",
+                "active_node_matches": true,
+                "paint_active_slot": 1,
+                "paint_slot_images": [
+                  "TW | A_red.png",
+                  "TW | Probe_2_slots A_red mask"
+                ],
+                "active_slot_image_matches": true,
+                "stack_top_first": [
+                  "A_red"
+                ],
+                "mask_range": [
+                  0.0,
+                  0.0
+                ]
+              },
+              {
+                "slot": 1,
+                "material": "Probe_base_2_1.001",
+                "target_mask": "TW | Probe_2_slots A_red mask.001",
+                "active_node": "TW | A_red mask",
+                "active_node_matches": true,
+                "paint_active_slot": 1,
+                "paint_slot_images": [
+                  "TW | A_red.png",
+                  "TW | Probe_2_slots A_red mask.001"
+                ],
+                "active_slot_image_matches": true,
+                "stack_top_first": [
+                  "A_red"
+                ],
+                "mask_range": [
+                  0.0,
+                  0.0
+                ]
+              }
+            ]
+          },
+          "after_depsgraph_update": {
+            "paint_mode": "MATERIAL",
+            "object_mode": "TEXTURE_PAINT",
+            "canvas": "TW | Probe_2_slots A_red mask",
+            "canvas_matches": true,
+            "brush": {
+              "name": "TW | Paint material",
+              "color": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "secondary_color": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "strength": 1.0,
+              "blend": "MIX",
+              "image_brush_type": "DRAW",
+              "use_alpha": false
+            },
+            "slots": [
+              {
+                "slot": 0,
+                "material": "Probe_base_2_0.001",
+                "target_mask": "TW | Probe_2_slots A_red mask",
+                "active_node": "TW | A_red mask",
+                "active_node_matches": true,
+                "paint_active_slot": 1,
+                "paint_slot_images": [
+                  "TW | A_red.png",
+                  "TW | Probe_2_slots A_red mask"
+                ],
+                "active_slot_image_matches": true,
+                "stack_top_first": [
+                  "A_red"
+                ],
+                "mask_range": [
+                  0.0,
+                  0.0
+                ]
+              },
+              {
+                "slot": 1,
+                "material": "Probe_base_2_1.001",
+                "target_mask": "TW | Probe_2_slots A_red mask.001",
+                "active_node": "TW | A_red mask",
+                "active_node_matches": true,
+                "paint_active_slot": 1,
+                "paint_slot_images": [
+                  "TW | A_red.png",
+                  "TW | Probe_2_slots A_red mask.001"
+                ],
+                "active_slot_image_matches": true,
+                "stack_top_first": [
+                  "A_red"
+                ],
+                "mask_range": [
+                  0.0,
+                  0.0
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "requested_item": "B_blue",
+          "operator_result": [
+            "FINISHED"
+          ],
+          "immediate": {
+            "paint_mode": "MATERIAL",
+            "object_mode": "TEXTURE_PAINT",
+            "canvas": "TW | Probe_2_slots B_blue mask",
+            "canvas_matches": true,
+            "brush": {
+              "name": "TW | Paint material",
+              "color": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "secondary_color": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "strength": 1.0,
+              "blend": "MIX",
+              "image_brush_type": "DRAW",
+              "use_alpha": false
+            },
+            "slots": [
+              {
+                "slot": 0,
+                "material": "Probe_base_2_0.001",
+                "target_mask": "TW | Probe_2_slots B_blue mask",
+                "active_node": "TW | B_blue mask",
+                "active_node_matches": true,
+                "paint_active_slot": 3,
+                "paint_slot_images": [
+                  "TW | A_red.png",
+                  "TW | Probe_2_slots A_red mask",
+                  "TW | B_blue.png",
+                  "TW | Probe_2_slots B_blue mask"
+                ],
+                "active_slot_image_matches": true,
+                "stack_top_first": [
+                  "B_blue",
+                  "A_red"
+                ],
+                "mask_range": [
+                  0.0,
+                  0.0
+                ]
+              },
+              {
+                "slot": 1,
+                "material": "Probe_base_2_1.001",
+                "target_mask": "TW | Probe_2_slots B_blue mask.001",
+                "active_node": "TW | B_blue mask",
+                "active_node_matches": true,
+                "paint_active_slot": 3,
+                "paint_slot_images": [
+                  "TW | A_red.png",
+                  "TW | Probe_2_slots A_red mask.001",
+                  "TW | B_blue.png",
+                  "TW | Probe_2_slots B_blue mask.001"
+                ],
+                "active_slot_image_matches": true,
+                "stack_top_first": [
+                  "B_blue",
+                  "A_red"
+                ],
+                "mask_range": [
+                  0.0,
+                  0.0
+                ]
+              }
+            ]
+          },
+          "after_depsgraph_update": {
+            "paint_mode": "MATERIAL",
+            "object_mode": "TEXTURE_PAINT",
+            "canvas": "TW | Probe_2_slots B_blue mask",
+            "canvas_matches": true,
+            "brush": {
+              "name": "TW | Paint material",
+              "color": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "secondary_color": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "strength": 1.0,
+              "blend": "MIX",
+              "image_brush_type": "DRAW",
+              "use_alpha": false
+            },
+            "slots": [
+              {
+                "slot": 0,
+                "material": "Probe_base_2_0.001",
+                "target_mask": "TW | Probe_2_slots B_blue mask",
+                "active_node": "TW | B_blue mask",
+                "active_node_matches": true,
+                "paint_active_slot": 3,
+                "paint_slot_images": [
+                  "TW | A_red.png",
+                  "TW | Probe_2_slots A_red mask",
+                  "TW | B_blue.png",
+                  "TW | Probe_2_slots B_blue mask"
+                ],
+                "active_slot_image_matches": true,
+                "stack_top_first": [
+                  "B_blue",
+                  "A_red"
+                ],
+                "mask_range": [
+                  0.0,
+                  0.0
+                ]
+              },
+              {
+                "slot": 1,
+                "material": "Probe_base_2_1.001",
+                "target_mask": "TW | Probe_2_slots B_blue mask.001",
+                "active_node": "TW | B_blue mask",
+                "active_node_matches": true,
+                "paint_active_slot": 3,
+                "paint_slot_images": [
+                  "TW | A_red.png",
+                  "TW | Probe_2_slots A_red mask.001",
+                  "TW | B_blue.png",
+                  "TW | Probe_2_slots B_blue mask.001"
+                ],
+                "active_slot_image_matches": true,
+                "stack_top_first": [
+                  "B_blue",
+                  "A_red"
+                ],
+                "mask_range": [
+                  0.0,
+                  0.0
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "requested_item": "A_red",
+          "operator_result": [
+            "FINISHED"
+          ],
+          "immediate": {
+            "paint_mode": "MATERIAL",
+            "object_mode": "TEXTURE_PAINT",
+            "canvas": "TW | Probe_2_slots A_red mask",
+            "canvas_matches": true,
+            "brush": {
+              "name": "TW | Paint material",
+              "color": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "secondary_color": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "strength": 1.0,
+              "blend": "MIX",
+              "image_brush_type": "DRAW",
+              "use_alpha": false
+            },
+            "slots": [
+              {
+                "slot": 0,
+                "material": "Probe_base_2_0.001",
+                "target_mask": "TW | Probe_2_slots A_red mask",
+                "active_node": "TW | A_red mask",
+                "active_node_matches": true,
+                "paint_active_slot": 1,
+                "paint_slot_images": [
+                  "TW | A_red.png",
+                  "TW | Probe_2_slots A_red mask",
+                  "TW | B_blue.png",
+                  "TW | Probe_2_slots B_blue mask"
+                ],
+                "active_slot_image_matches": true,
+                "stack_top_first": [
+                  "B_blue",
+                  "A_red"
+                ],
+                "mask_range": [
+                  1.0,
+                  1.0
+                ]
+              },
+              {
+                "slot": 1,
+                "material": "Probe_base_2_1.001",
+                "target_mask": "TW | Probe_2_slots A_red mask.001",
+                "active_node": "TW | A_red mask",
+                "active_node_matches": true,
+                "paint_active_slot": 1,
+                "paint_slot_images": [
+                  "TW | A_red.png",
+                  "TW | Probe_2_slots A_red mask.001",
+                  "TW | B_blue.png",
+                  "TW | Probe_2_slots B_blue mask.001"
+                ],
+                "active_slot_image_matches": true,
+                "stack_top_first": [
+                  "B_blue",
+                  "A_red"
+                ],
+                "mask_range": [
+                  1.0,
+                  1.0
+                ]
+              }
+            ]
+          },
+          "after_depsgraph_update": {
+            "paint_mode": "MATERIAL",
+            "object_mode": "TEXTURE_PAINT",
+            "canvas": "TW | Probe_2_slots A_red mask",
+            "canvas_matches": true,
+            "brush": {
+              "name": "TW | Paint material",
+              "color": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "secondary_color": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "strength": 1.0,
+              "blend": "MIX",
+              "image_brush_type": "DRAW",
+              "use_alpha": false
+            },
+            "slots": [
+              {
+                "slot": 0,
+                "material": "Probe_base_2_0.001",
+                "target_mask": "TW | Probe_2_slots A_red mask",
+                "active_node": "TW | A_red mask",
+                "active_node_matches": true,
+                "paint_active_slot": 1,
+                "paint_slot_images": [
+                  "TW | A_red.png",
+                  "TW | Probe_2_slots A_red mask",
+                  "TW | B_blue.png",
+                  "TW | Probe_2_slots B_blue mask"
+                ],
+                "active_slot_image_matches": true,
+                "stack_top_first": [
+                  "B_blue",
+                  "A_red"
+                ],
+                "mask_range": [
+                  1.0,
+                  1.0
+                ]
+              },
+              {
+                "slot": 1,
+                "material": "Probe_base_2_1.001",
+                "target_mask": "TW | Probe_2_slots A_red mask.001",
+                "active_node": "TW | A_red mask",
+                "active_node_matches": true,
+                "paint_active_slot": 1,
+                "paint_slot_images": [
+                  "TW | A_red.png",
+                  "TW | Probe_2_slots A_red mask.001",
+                  "TW | B_blue.png",
+                  "TW | Probe_2_slots B_blue mask.001"
+                ],
+                "active_slot_image_matches": true,
+                "stack_top_first": [
+                  "B_blue",
+                  "A_red"
+                ],
+                "mask_range": [
+                  1.0,
+                  1.0
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

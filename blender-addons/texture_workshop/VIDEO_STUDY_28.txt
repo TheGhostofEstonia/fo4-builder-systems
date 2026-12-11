@@ -1,0 +1,59 @@
+FIVE LONG TECHNICAL VIDEO STUDY - 20 NOVEMBER 2026
+
+Method: verified each video's title and duration on its YouTube page, exported
+its available auto-generated transcript, then read the technical passages below.
+Inspected a video frame around the procedural pore demonstration. This was
+targeted transcript/chapter study, not a claim of watching every frame of all
+five recordings in real time. Original tutorials use older Blender versions;
+implementations were adapted and verified in Blender 5.2.4.
+
+1. CGMatter - PRO-CEDURAL | FULL COURSE | Blender Nodes - 1:47:57
+https://www.youtube.com/watch?v=BqijDcTdfZ8
+Studied 6:36-20:00 coordinate construction; 1:07:39-1:15:06 distortion.
+Technique: manipulate the input coordinates, center a noise offset before
+scaling it, and expose a few meaningful controls. Implemented centered domain
+distortion, directional stretching, rotation, seed and pattern frequency.
+The pattern construction is new addon code, not a copied course node group.
+
+2. Blender Studio / Julien Kaspar - Snow - Stylized Character Shading Live #2
+2:22:15 - https://www.youtube.com/watch?v=kN5aq1qXUCE
+Studied 1:03:05-1:03:45 procedural textures via painted masks and
+1:22:24-1:27:07 shared coordinates, bump distance and channel inspection.
+Implemented a separate painted detail mask and signed micro relief. Preserved
+the existing height distance/strength controls and exported-channel viewer.
+All procedural effects remain inside the layer's existing painted coverage.
+
+3. Blender Studio / Julien Kaspar - Snow - Stylized Character Shading Live #4
+2:22:38 - https://www.youtube.com/watch?v=rKVeLjxZzTc
+Studied 1:23:01-1:26:04 mapped seam pattern control and
+1:57:38-2:10:19 localized wash/colour variation while retaining base texture.
+Implemented independently masked colour wash and variation, a directional
+pattern and a Wash preset. Retained the underlying image maps and their UVs.
+This does not implement automatic seam-following stitching geometry.
+
+4. Josh - Blender Bros - Become a BOSS at UV Unwrapping (Tutorial)
+1:55:28 - https://www.youtube.com/watch?v=HDURGTLNu2Q
+Studied 1:30:15-1:38:30 island scaling, density across texture sets and resolution
+tradeoffs; 1:48:12-1:48:32 overlap-related bake artifacts.
+Implemented read-only world-space texel density and directional distortion
+diagnostics. Report collapsed/out-of-bounds UVs. Preserve current UV layouts
+and existing unique-UV export option. Overlap detection is explicitly not claimed.
+
+5. Blender Studio / Julien Kaspar - Snow - Stylized Character Shading Live #6
+2:15:39 - https://www.youtube.com/watch?v=D7kuKx7BV1A
+Studied 57:53-1:06:17 pore scale/variation and
+1:18:08-1:33:12 roughness-specific detail and hand-painted regional control.
+Implemented a pore pattern with roughness-only defaults, independent roughness
+offset/variation and an optional micro-relief amount. No forced bump or colour
+change. Reused complete-stack bake to carry roughness into Fallout SmoothSpec G.
+
+Integration decisions
+- Extend the existing painted-layer group and mask ownership helpers.
+- Preserve source mapping and original mask pixels; a new mask owns new paint.
+- Existing controls already cover glow, channel inspection and full-stack bake.
+- Keep zero amounts neutral; no automatic scene-wide material changes.
+- UV inspection diagnoses quality without repacking a painted mesh.
+
+Proof is in verification.json and verify.log: actual Cycles bakes, v5-to-v6
+neutral migration, independent channel/mask effects, shared-data isolation,
+analytic UV cases and a complete DDS/BGSM/FBX export. Gameplay not tested.

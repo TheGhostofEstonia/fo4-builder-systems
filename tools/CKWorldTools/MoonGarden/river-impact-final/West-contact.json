@@ -1,0 +1,168 @@
+{
+  "kind": "current",
+  "contactClock": 2.83521,
+  "camera": [
+    -814.0,
+    -1734.0,
+    -79.0,
+    208.0,
+    81.0
+  ],
+  "startUptimeMs": 84751296,
+  "expectedImpactUptimeMs": 84753441.991,
+  "frames": [
+    {
+      "file": "West-contact-00.jpg",
+      "targetAge": -0.8,
+      "stamp": 84752656,
+      "nativeTime": 1.99695,
+      "nativeRadius": 0.0001,
+      "nativeAlpha": 0.0,
+      "telemetryUptimeMs": 84752593
+    },
+    {
+      "file": "West-contact-01.jpg",
+      "targetAge": -0.4,
+      "stamp": 84753046,
+      "nativeTime": 2.23725,
+      "nativeRadius": 0.0001,
+      "nativeAlpha": 0.0,
+      "telemetryUptimeMs": 84752843
+    },
+    {
+      "file": "West-contact-02.jpg",
+      "targetAge": -0.14,
+      "stamp": 84753312,
+      "nativeTime": 2.68055,
+      "nativeRadius": 0.0001,
+      "nativeAlpha": 0.0,
+      "telemetryUptimeMs": 84753281
+    },
+    {
+      "file": "West-contact-03.jpg",
+      "targetAge": 0.02,
+      "stamp": 84753468,
+      "nativeTime": 2.68055,
+      "nativeRadius": 0.0001,
+      "nativeAlpha": 0.0,
+      "telemetryUptimeMs": 84753281
+    },
+    {
+      "file": "West-contact-04.jpg",
+      "targetAge": 0.15,
+      "stamp": 84753593,
+      "nativeTime": 2.88114,
+      "nativeRadius": 1.76396,
+      "nativeAlpha": 0.790454,
+      "telemetryUptimeMs": 84753484
+    },
+    {
+      "file": "West-contact-05.jpg",
+      "targetAge": 0.28,
+      "stamp": 84753734,
+      "nativeTime": 3.09314,
+      "nativeRadius": 4.76125,
+      "nativeAlpha": 0.852186,
+      "telemetryUptimeMs": 84753703
+    },
+    {
+      "file": "West-contact-06.jpg",
+      "targetAge": 0.41,
+      "stamp": 84753859,
+      "nativeTime": 3.09314,
+      "nativeRadius": 4.76125,
+      "nativeAlpha": 0.852186,
+      "telemetryUptimeMs": 84753703
+    },
+    {
+      "file": "West-contact-07.jpg",
+      "targetAge": 0.56,
+      "stamp": 84754015,
+      "nativeTime": 3.33578,
+      "nativeRadius": 7.59098,
+      "nativeAlpha": 0.67402,
+      "telemetryUptimeMs": 84753937
+    },
+    {
+      "file": "West-contact-08.jpg",
+      "targetAge": 0.72,
+      "stamp": 84754171,
+      "nativeTime": 3.54969,
+      "nativeRadius": 9.55385,
+      "nativeAlpha": 0.475117,
+      "telemetryUptimeMs": 84754156
+    },
+    {
+      "file": "West-contact-09.jpg",
+      "targetAge": 0.9,
+      "stamp": 84754343,
+      "nativeTime": 3.54969,
+      "nativeRadius": 9.55385,
+      "nativeAlpha": 0.475117,
+      "telemetryUptimeMs": 84754156
+    },
+    {
+      "file": "West-contact-10.jpg",
+      "targetAge": 1.08,
+      "stamp": 84754531,
+      "nativeTime": 3.78922,
+      "nativeRadius": 11.1603,
+      "nativeAlpha": 0.251999,
+      "telemetryUptimeMs": 84754390
+    },
+    {
+      "file": "West-contact-11.jpg",
+      "targetAge": 1.26,
+      "stamp": 84754703,
+      "nativeTime": 4.02828,
+      "nativeRadius": 12.1405,
+      "nativeAlpha": 0.0772479,
+      "telemetryUptimeMs": 84754625
+    },
+    {
+      "file": "West-contact-12.jpg",
+      "targetAge": 1.43,
+      "stamp": 84754875,
+      "nativeTime": 4.02828,
+      "nativeRadius": 12.1405,
+      "nativeAlpha": 0.0772479,
+      "telemetryUptimeMs": 84754625
+    },
+    {
+      "file": "West-contact-13.jpg",
+      "targetAge": 1.68,
+      "stamp": 84755125,
+      "nativeTime": 4.5117,
+      "nativeRadius": 0.0001,
+      "nativeAlpha": 0.0,
+      "telemetryUptimeMs": 84755109
+    },
+    {
+      "file": "West-contact-14.jpg",
+      "targetAge": 1.98,
+      "stamp": 84755437,
+      "nativeTime": 4.72311,
+      "nativeRadius": 0.0001,
+      "nativeAlpha": 0.0,
+      "telemetryUptimeMs": 84755328
+    },
+    {
+      "file": "West-contact-15.jpg",
+      "targetAge": 2.52,
+      "stamp": 84755968,
+      "nativeTime": 5.15634,
+      "nativeRadius": 0.0001,
+      "nativeAlpha": 0.0,
+      "telemetryUptimeMs": 84755765
+    },
+    {
+      "file": "West-contact-16.jpg",
+      "targetAge": 3.8,
+      "stamp": 84757250,
+      "nativeTime": 6.49231,
+      "nativeRadius": 0.0001,
+      "nativeAlpha": 0.0,
+      "telemetryUptimeMs": 84757093
+    }
+  ]
+}

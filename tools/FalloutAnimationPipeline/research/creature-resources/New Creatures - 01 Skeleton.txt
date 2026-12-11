@@ -1,0 +1,1047 @@
+=== PAGE 1 ===
+ 
+ 
+Fallout 4 Tutorial 
+New Creatures from Scratch 
+Using 3ds MAX and Havok Animation Tool 
+ 
+Part 1/3 
+ 
+By IceStormNG 
+Commission by Velvet Goat 
+ 
+ 
+  
+
+
+=== PAGE 2 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 1: Skeleton, Ragdolls, Dismemberment and Sub-Segment Damage. 
+ 
+2 
+ 
+ 
+Table Of Contents 
+ 
+Overview & Requirements .......................................................................................................................3 
+Overview: Skeleton.nif and Skeleton.hkx .................................................................................................4 
+Step 0: Preparation ...................................................................................................................................5 
+Step 1: Creating Skeleton ........................................................................................................................  6 
+Step 2: Bounding Box ..............................................................................................................................  8 
+Step 3: Skin Creature Mesh .....................................................................................................................  9 
+Step 4: Segment Data ............................................................................................................................ 10 
+Step 5.1: SubSegment Data (Optional) .................................................................................................. 11 
+Step 5.2: Meat Caps (Optional) ............................................................................................................. 12 
+Step 6: Ragdolls ..................................................................................................................................... 13 
+Step 7: Character Controller and Character Bumper ............................................................................ 20 
+Step 8: Ragdoll Constraints ................................................................................................................... 22 
+Step 9: Export ........................................................................................................................................ 24 
+Possible Problems and their Solution .................................................................................................... 29 
+ 
+  
+
+=== PAGE 3 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 1: Skeleton, Ragdolls, Dismemberment and Sub-Segment Damage. 
+ 
+3 
+ 
+ 
+Overview 
+This tutorial will guide you through the process of creating a new creature for Fallout 4. This is the 
+first of three parts and aims on creating skeletons, ragdolls, bone weighting the creature mesh, 
+adding subsegment data and dismemberment support. 
+This tutorial series will require you to have basic knowledge about using 3ds MAX 2013, HCT and the 
+BGS Exporter. It also expects you to know what skeletons are, how bone weighting works, what 
+ragdolls are used for and how to use bones and skin in 3ds MAX. 
+ 
+ 
+ 
+ 
+ 
+Requirements 
+The following software is required to follow this part of the tutorial. 
+ 
+• 3ds MAX 2013 x64 (must be installed to its default location or BGS Exporter will not work) 
+• Havok Content Tools 2014.1-r1 x64 
+• Creation Kit 
+• BGS Exporter Plugin for 3ds MAX (comes with CK) 
+• Elrich (comes with CK) 
+• Optionally: NifSkope for inspecting the exported NIFs 
+ 
+  
+
+=== PAGE 4 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 1: Skeleton, Ragdolls, Dismemberment and Sub-Segment Damage. 
+ 
+4 
+ 
+ 
+Overview: Skeleton.nif and Skeleton.hkx 
+The game uses two skeleton files. The Skeleton.nif and Skeleton.hkx. 
+Your main skeleton is the Skeleton.nif. It contains all nodes, optional attach data, ragdolls, Bounding 
+Box, BoneLOD and other data. Your mesh is skinned against this. 
+The Skeleton.hkx is used for Havok based animations and behaviors. The Skeleton.hkx is a subset of 
+your Skeleton.nif. Nodes are mapped by their name and hierarchy. Therefore, it’s important to note 
+that you should never have two bones or nodes with the same name as it will confuse the Havok 
+Node mapper. There are few exceptions, but in general: Use unique names for your bones. 
+Every node that is in the Skeleton.nif, but not in Skeleton.hkx cannot be animated through Havok 
+animations. If a bone is not needed to be animated and only serves as helper for offsets or smoother 
+bend radius, you don’t need it in the Skeleton.hkx. This reduces complexity when animating and 
+creating the behavior. 
+One thing to note: Changing the skeleton later in your workflow can be challenging. So, think about 
+your skeleton layout and which nodes to animate before starting with animations. You might have to 
+re-do every animation if you change the skeleton layout or your animations will either not map at all 
+or cause weird glitches. 
+ 
+  
+
+=== PAGE 5 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 1: Skeleton, Ragdolls, Dismemberment and Sub-Segment Damage. 
+ 
+5 
+ 
+ 
+Step 0: Preparation 
+Before you start creating the skeleton, make sure your creature mesh is imported into 3ds MAX and 
+scaled to the desired size. You should also setup materials and textures for the mesh. 
+Also place your character in such a way, that the origin is at 0,0,0. For a walking character, the 
+character should be standing in the middle on the x/y plane. Floating, swimming-only, flying-only or 
+floating (floating and flying is not the same) creatures can be in the middle of the x/y plane instead. 
+Something like a vertibird should be “standing” on top of the x/y plane. This is used for the landed 
+state.  
+ 
+Also make sure, that your mesh is oriented correctly. Fallout 4 expects the regular 3ds Max 
+orientation. This means y+ is forward, z+ is up and x+ is right. If not, rotate your mesh to match this 
+orientation. 
+When this is all done, continue to step 1 to begin creating the Skeleton. 
+ 
+In this tutorial, I will use my Combat Drone as an example. 
+ 
+  
+
+=== PAGE 6 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 1: Skeleton, Ragdolls, Dismemberment and Sub-Segment Damage. 
+ 
+6 
+ 
+ 
+Step 1: Creating Skeleton 
+ 
+To create the skeleton, start with 3 nodes that are important.  
+The Skeleton base node, the Root bone, and the COM (Center of Mass) bone. Every skeleton should 
+have those. 
+For the Skeleton Base, use a dummy object, and place it at 0,0,0 name it Skeleton. For the Root and 
+COM node, use a bone object. The Root should be at 0,0,0 with rotation 0,0,0 and the COM should 
+be at the center of mass of your character.  
+Make sure Root is a child node of Skeleton and COM a child of Root.  
+After that, add additional nodes as you need.  
+ 
+For the Combat Drone, the complete skeleton looks like this: 
+As you can see, there are also 
+bones on parts that are not 
+animated. The reason is VATS 
+targeting and subsegment 
+damage.  
+VATS needs a bone as a “target”. 
+This is where your character will 
+be shooting at. So, it should not 
+be at the edge as it will cause 
+you to not hit the target. 
+ 
+If your creature can use firearms or any other type of 
+weapon that fires projectiles, you need some special 
+bones in your skeleton. 
+First, the WEAPON bone. This is the bone where your 
+gun will be attached. For creatures with integrated 
+weapons, like the drone, this is just a dummy as the weapon is included in the creature already.  
+If your character should be able to switch weapons (like humans, synths and supermutants can do), 
+this is the node where the weapon will be attached to by default. If your character should be able to 
+use multiple weapons (dual wield) you can use other nodes for that. For example: L_Weapon and 
+R_Weapon. Or Weap1, Weap2, Weap3, and so on. Do it like it fits your character.  
+The default is WEAPON, but you can use any other bone name. Just remember it, because in Part 3, 
+the Creation Kit integration, you will have to specify it. 
+ 
+
+
+=== PAGE 7 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 1: Skeleton, Ragdolls, Dismemberment and Sub-Segment Damage. 
+ 
+7 
+ 
+ 
+If you need detachable weapons, make sure that all animated bones for the weapon (like for the bolt 
+or magazine) are subnodes of the WEAPON (or however you named it) bone. If you have an 
+integrated weapon, make sure there is no sub bone in the WEAPON bone. 
+ 
+The other important node is the ProjectileNode. This is the node where projectiles originate from 
+when firing the weapon. This node should be a sub bone of the WEAPON bone in case of switchable 
+weapons. For an integrated weapon, it can be anywhere in your skeleton and you should not put it 
+under the weapon bone. 
+The ProjectileNode is also the only bone that can be in the skeleton multiple times. This is needed 
+for dual wielding. As every weapon needs its own source node for spawning projectiles. Make sure 
+that the ProjectileNode is a sub bone of the respective weapon bone. This allows the game to know 
+exactly which ProjectileNode is for which weapon. 
+ 
+Melee weapons need a weapon bone for attaching the weapon, but don’t need a ProjectileNode. 
+Also “unarmed weapons” (fists, claws, etc.) need a node that is designated as weapon bone. 
+ 
+  
+
+=== PAGE 8 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 1: Skeleton, Ragdolls, Dismemberment and Sub-Segment Damage. 
+ 
+8 
+ 
+ 
+Step 2: Bounding Box 
+A bounding box is a box that tells the game the rough outer dimensions of your creature. This is 
+mainly used for pathing. 
+The BoundingBox should enclose the whole creatures if possible. But: For large creatures it is a 
+better idea to only enclose the legs in terms of width. The reason is, that this significantly improves 
+pathing. The game will use the BoundingBox to check whether an NPC can path to a certain point. 
+And the Navmesh has all sorts of holes in it to accommodate for obstacles. You can have a look at the 
+supermutants or even Liberty Prime. Bethesda shrunk the BoundingBox to improve pathing, while on 
+the HumanRace, the bounding box encloses the whole body. 
+ 
+To create a bounding box, simply use a Box in MAX and size it 
+accordingly. Then, change its pivot to (0,0,0), reset XForm and 
+collapse the stack. Name this Box BoundingBox. This is important! 
+Then, parent the BoundingBox to Skeleton.  
+ 
+ 
+ 
+Tip: For better visibility in MAX, set the 
+display properties of the BoundingBox to 
+Display as Box. This will only show the 
+outline of it, like it’s supposed to be, and 
+you can still see all objects inside the box. 
+ 
+ 
+ 
+ 
+ 
+  
+
+
+=== PAGE 9 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 1: Skeleton, Ragdolls, Dismemberment and Sub-Segment Damage. 
+ 
+9 
+ 
+ 
+Step 3: Skin Creature Mesh 
+The next step is to apply the Skin modifier to your creature mesh and weight it to the skeleton. 
+I recommend using the envelopes, when possible, but this is fully up to you. Use whatever procedure 
+fits best for your model and workflow. 
+This tutorial will not cover the skinning process as this is a regular 3ds MAX workflow and not game 
+specific. Just make sure to only skin to bones below the Root bone (COM and onwards). 
+  
+
+=== PAGE 10 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 1: Skeleton, Ragdolls, Dismemberment and Sub-Segment Damage. 
+ 
+10 
+ 
+ 
+Step 4: Segment Data 
+Segments are there to tell the game about the different body parts. They’re 
+mainly used to the different, individually targetable body parts in VATS. 
+This step is required. If you don’t want individual parts to be targetable in 
+VATS, you can just set everything to a single segment. But you need segment 
+data. 
+To do this, add an Edit Mesh and then a BS Part Selection modifier onto the 
+stack above the Skin Modifier. 
+Use the Edit Mesh modifier to select polygons or elements of the mesh, then 
+switch to the BS Part Selection modifier, enter the part index number in the 
+text field where it says Part on the bottom and click Add Selection. 
+The first Part index to use is 1. Then just use different indices for different 
+body parts. If your mesh is split into multiple objects, do the same procedure 
+for all objects. All indices count together for your whole creature. This means 
+that if you have two meshes and both contain parts for your creature’s head, 
+you have to give those parts the same segment index (here we use 1 as an 
+example. See further down). 
+To make it easier later, create a little text document where you note down, 
+which index is for which part. For example. 
+1 Head 
+2 Torso 
+3 Left Arm 
+4 Right Arm 
+5 Left Leg 
+6 Right Leg 
+You will need this in Part 3, where you integrate all of this in Creation Kit. 
+ 
+It’s important that you don’t leave a single polygon of your mesh without 
+segment data. Otherwise, 3ds Max and CK will complain, and certain parts 
+won’t work or it might even crash the game. 
+ 
+Note: If you also have the Community NIF Plugin installed, make sure to use 
+the right modifiers. The BS Sub Index Modifier is not from the BGS Exporter 
+but from the community plugin. Not only will it not export correctly, it’s also 
+notorious for crashing 3ds MAX. 
+ 
+  
+
+
+=== PAGE 11 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 1: Skeleton, Ragdolls, Dismemberment and Sub-Segment Damage. 
+ 
+11 
+ 
+ 
+Step 5.1: Sub Segment Data (Optional) 
+Sub Segments are there to further separate your segments into smaller 
+parts. This is mostly used for a feature called SubSegment Damage. It’s 
+used for robots or other non-organic creatures (vertibirds, turrets, …). For 
+organic creatures, meat cap dismemberment is used instead. See step 5.2 
+for this. 
+SubSegment damage means, that certain parts of your mesh get removed, 
+when that limb, this part belongs to, gets damaged to a certain degree. Up 
+to the point where a limb is fully removed (destroyed). 
+ 
+Example: 
+Imagine you create a new robot. The robot has arms with some armor 
+plates. You want the armor plates for pop off when the arm has less than 
+50% limb health.  
+This is something you can do with subsegments. In this case, you would 
+assign the armor plates to the SubSegment with index 52.  
+Why 52? Well, the SubSegment index defines the amount health left when 
+this part is removed. 0 is invalid. 1 means: Never removed. 2 means: 
+Removed at 0% health (useful for dismemberment/limb explosion).  
+102 would mean: Removed at 100% or lower health (which makes no 
+sense here but is used for Meat Caps. See next step for info about that). 
+So, the SubSegment index is always Health Threshold + 2. 
+ 
+If you want to enable subsegment damage for a certain mesh, check the 
+SubSegment Box on both the top and the bottom part of the modifier 
+rollouts. SubSegments can be enabled for only some parts of your 
+creature. For example, you might not want the torso to dismember or 
+degrade. Then don’t enabled it on the torso mesh if it is a separate object. 
+Then do the same procedure as above for defining the Segments: Use the 
+underlying Edit Mesh modifier to select polygons and then use the BS Part 
+Selection modifier to assign them the Segment and SubSegment. 
+The functions Generate SubSegments and Generate All SubSegments try 
+to auto generate subsegments. They won’t work well though and should 
+be avoided. The Gen Human SubSegments works fine when targeting the 
+Human Skeleton. This is barely relevant when creating custom creatures 
+with their own skeleton. Keep in mind that this button tends to crash 3ds 
+MAX if your skeleton is not equal to the Human skeleton expected by the 
+game.  
+
+
+=== PAGE 12 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 1: Skeleton, Ragdolls, Dismemberment and Sub-Segment Damage. 
+ 
+12 
+ 
+ 
+Step 5.2: Meat Caps (Optional) 
+Meat Caps are used when you implement dismemberment of organic creatures. These are used to fill 
+the holes when a body part is dismembered and to show gore (flesh, blood, bones, …). 
+Meat Caps are regular meshes and skinned against the skeleton 
+just like the body itself is. Meat Caps are part of the body mesh. 
+Don’t get distracted by the fact that both CK and NifSkope show 
+them normally. When everything is set up correctly in CK, they’re 
+hidden in-game until a body part is dismembered.  
+Meat Caps are set to the same Segment as the body part which 
+they should cap when dismembered. So, if the Head mesh is 
+Segment Index 1 then the Meat Caps that close the body where 
+the head was dismembered are also of Segment Index 1. 
+The name of these meshes is not important. But it’s good practice 
+to call them something like “MeatCaps” or “BodyCap” (if they cap 
+the body). This makes editing the SubSegment Data in Creation Kit easier.  
+The SubSegment of these caps is 102 (Beth sometimes also used 100). This makes sure that those 
+parts get “removed” as soon as the body is loaded. So, they don’t show up on a creature while the 
+body part is still attached. 
+Keep in mind that you need separate 
+(often animated) meshes for the gore 
+parts when the body part explodes or 
+gets dismembered. You can look at 
+the vanilla creatures for files that 
+have Replace in their name. They’re 
+usually in the creature’s actor folder. 
+These files are not skinned and use 
+dynamic Havok physics (like regular props) and the limb explosion to make body parts fly around. 
+Meat Cap based dismemberment and SubSegment Damage are mutually exclusive. You have to pick 
+one. Usually, you use SubSegment Damage for robots or other machine-like creatures and meat cap 
+based dismemberment for organic creatures. 
+Dismember limbs do not use subsegment data. The game will cut off the whole segment when the 
+limb gets dismembered. 
+There is (theoretically) another way for dismemberment, but silly Bethesda forgot to pack a file with 
+the NIF Exporter. This file Is supposed to contain body part configuration and cut offset data. Without 
+these, dismemberment will not work when using non-meat-capped dismemberment, which is usually 
+used for limbs like arms or legs, while meat cap dismemberment is used for the head. You can still use 
+meat cap dismemberment for every limb, it’s just more work as you have to add the meat caps for 
+every limb that can be dismembered. 
+The integration in Creation Kit of this is covered in Part 3.  
+
+
+=== PAGE 13 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 1: Skeleton, Ragdolls, Dismemberment and Sub-Segment Damage. 
+ 
+13 
+ 
+ 
+Step 6: Ragdolls 
+Ragdolls are needed for two purposes. 1) they define the collision shape which is needed for hit 
+detection. 2) they’re needed to constrain and drive the body when the character dies, so it looks and 
+behaves like a dead corpse. 
+For this, you will create a ragdoll skeleton.  
+This is the ragdoll skeleton of the Drone: 
+ 
+There are a few things you keep in mind: 
+1) The ragdoll skeleton should be as simple as possible. Collision is computational demanding. 
+Try to use shapes in the following order: 
+1. Sphere (only useful in certain cases) 
+2. Capsule (ideal for most organic creatures, should be your go-to shape) 
+3. Box (looks simple, but is more demanding than capsule) 
+4. Convex Hull (ideal for irregular shapes, like this drone) 
+5. Mesh (should be avoided at all cost) 
+2) Your ragdolls don’t need one shape per bone. Although your ragdolls are linked to the 
+skeleton bones, you can freely define your ragdolls as it fits. 
+3) Add constraints to limit movement of the ragdolls. This does not limit your animations. 
+Constraints are only applied when you power the ragdolls (e.g., your creature dies). 
+You can only use 2 types of constraints. Havok Rag Doll Constraint and Havok Hinge 
+Constraint. The Hinge Constraint must be limited. The exporter will warn you when you 
+don’t follow those rules as it would otherwise export an incomplete and therefore non-
+working ragdoll. 
+4) You need separate ragdolls for different body parts (segments). As you can see on the 
+picture, the batteries (the small green capsules on the rear) are separated. This is because 
+the batteries are a separate body part. If you don’t do this, hits won’t register correctly, and 
+body parts might not be hittable at all.  
+
+
+=== PAGE 14 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 1: Skeleton, Ragdolls, Dismemberment and Sub-Segment Damage. 
+ 
+14 
+ 
+ 
+1) Create Ragdoll Shapes 
+At first, you should create the ragdoll shapes. For typical organic creatures you can use lots of 
+capsules (Havok Taper Capsules). For irregular shaped creatures, you can use the Havok Convex Hull 
+Utility to create convex hulls. 
+The ragdolls should be slightly larger than the actual mesh. It’s also not a problem if they’re slightly 
+too coarse. 
+ 
+For shapes like these turret legs, you should create 
+separate shapes. If you create one large convex 
+hull, you will hit the turret if you shoot between 
+the legs.  
+ 
+ 
+ 
+On the other hand, you shouldn’t cut holes for every 
+opening. Like these spacings in the frame of the drone’s 
+rotor wings. It would a) quite inefficient because of 
+unnecessary collision computation and b) also think about 
+gameplay and the player’s ability to hit the creature. 
+ 
+ 
+ 
+ 
+ 
+If you create a shape which 
+consists out of multiple 
+shapes (a so called 
+Compound Shape or 
+Compound Rigid Body), 
+create all objects, then define 
+one of those as root, and the others as children. It doesn’t matter which of those is root and which is 
+a child as they’re treated as a single body in the end. In this case, every battery has a single taper 
+capsule as shape, resulting in 4 capsules. Don’t worry about the fact that one is named completely 
+different for now. This will be explained later. 
+ 
+ 
+ 
+
+
+=== PAGE 15 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 1: Skeleton, Ragdolls, Dismemberment and Sub-Segment Damage. 
+ 
+15 
+ 
+ 
+2) Link Ragdolls to bones 
+To create a proper ragdoll and to tell the skeleton 
+which bones are controlled by which ragdoll, you need 
+to link them. For this, use the Havok Rag Doll Toolbox.  
+ 
+ 
+ 
+ 
+ 
+ 
+Now, select one of the bones in 3ds MAX that should be 
+controlled by a ragdoll. The order in which you link them 
+doesn’t matter. 
+The relevant tools for linking are the ones in the red rectangle. 
+The one in the top left lets you create a new capsule and link it 
+directly to the selected bone. If you use mostly capsules, you 
+might skip the previous step and instead create them this way. 
+The button on the right of it does the same but lets you create 
+a box instead of a capsule. 
+These capsules or boxes are automatically sized to enclose the 
+bone, but you can freely edit them later. 
+ 
+If you created your shapes already, use the Custom button 
+below it. This will open a Scene Explorer and lets you pick an 
+object. Pick the shape that represents the ragdoll for this 
+bone. 
+The object will now be renamed to “Ragdoll_[Bone Name]001” 
+and its pivot is synced with the bone. It will also add a Havok 
+Rigid Body and a Havok Shape Modifier onto the stack of the 
+ragdoll object. 
+ 
+ 
+ 
+  
+
+
+=== PAGE 16 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 1: Skeleton, Ragdolls, Dismemberment and Sub-Segment Damage. 
+ 
+16 
+ 
+ 
+4) Set Shape and Rigid Body Properties 
+The Rigid Body Modifier shows the bone 
+that it is linked to on the bottom of the 
+rollout. 
+First, select the Shape Modifier and set the 
+Shape Type on the Properites Rollout. 
+Sometimes, MAX will automatically detect 
+the best shape, sometiemes not. So, it’s 
+best to always check and set what you 
+intended. 
+Then, go back to the Rigid Body Modifier. 
+Set the Mass. This is important. If you set 
+the mass to 0, it will be considered a static 
+mesh and is not moveable. This might be 
+desireable for parts of an immobile 
+creature like the stand of a turret (Turrets 
+are also “creatures”), but not for a creature 
+that can move. The mass also defines 
+whether an object is carriable (z-keyed) in-
+game or whether you get the message “this 
+object is too heavy to be moved”. The mass 
+is in kilograms. You don’t necissarily need to go by real world 
+measurements. The game has also some weird mass values set 
+everywhere (like shell casings that weight 180kg, or the exploding cars 
+that weight only 49kg and randomly fly around). 
+You might also want to override the Center of Mass (C.O.M) and the 
+Inertia Tensor. This is not necessary but has an effect on how your 
+creature behaves when in fully ragdolled. You can always change this 
+later and re-export the skeleton if you’re not happy with the result without breaking anything. 
+ 
+For a compound rigid body, only the root object contains the Rigid Body modifer. The child objects 
+only contain the Shape modifer, but no Rigid Body modifer. 
+ 
+ 
+ 
+  
+
+
+=== PAGE 17 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 1: Skeleton, Ragdolls, Dismemberment and Sub-Segment Damage. 
+ 
+17 
+ 
+ 
+5) Set Collision Info 
+Now, it’s important to set the correct collision data to the rigid 
+body. For that use CollisionGroup. By default, it will not be there, 
+but you can find it under More. Make sure, your ragdoll object(s) is 
+select.  
+The Object Type is always Biped for any type of creature. The 
+Material should be one of the Actor prefixed ones. The Material 
+defines the sound when the object gets hit or collides. Select the 
+one that is the most appropriate for your type of creature. For the 
+drone in this case, ActorMetal is a good pick.  
+You can, theoretically, use any other material as well. I haven’t seen 
+any issues with that yet, but I would still consider it “bad practice”. 
+The Object Type defines the collision layer. The game has a set of 
+layers that define which layer collides with which. You shouldn’t 
+use anything else than Biped for any creature ragdoll collision. 
+ 
+Set the right properties for your creature and click on Apply To 
+Selected. You can apply this to multiple objects at once.  
+ 
+ 
+ 
+  
+
+
+=== PAGE 18 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 1: Skeleton, Ragdolls, Dismemberment and Sub-Segment Damage. 
+ 
+18 
+ 
+ 
+6) Reset XForm and collapse stack 
+It’s important to reset XForm and Collapse the stack of all ragdoll 
+objects. Otherwise, they won’t export, and the export will fail with an 
+error. 
+To make sure that resetting XForm doesn’t mess up your object’s 
+position, unparent them all and make sure you have a flat hierarchy for 
+all Ragdoll objects. Bones, and other objects like dummies are not 
+affected and need no change. 
+Now, select all ragdoll objects, use Reset XForm. 
+Keep all ragdoll objects selected and use the Collapse function. Make 
+sure to select Modifier Stack Result in the collapse rollout and click 
+Collapse Selected. 
+ 
+Hint: Havok modifiers are never collapsed and always stay on the stack. 
+ 
+Don’t try to re-create the old hierarchy yet, you will have to re-arrange 
+them in the next step anyways. 
+ 
+  
+
+
+=== PAGE 19 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 1: Skeleton, Ragdolls, Dismemberment and Sub-Segment Damage. 
+ 
+19 
+ 
+ 
+7) Interleave Ragdolls with Skeleton 
+ 
+For the exporter to properly export ragdoll data, the ragdoll meshes need to be interleaved with the 
+skeleton. This means that you parent every ragdoll object to the bone they’re linked to. 
+So, for example, the Ragdoll_Body object should be a child of the Body Bone. Do this for all ragdoll 
+bones. 
+If you have compound rigid bodies, the hierarchy of the 
+compound body itself is unchanged.  
+ 
+Example from the Drone project. 
+Shell is the bone for the top shell of the drone. It has a compound 
+rigid body attached with Ragdoll_Shell being the root, and 
+Ragdoll_Shell1 and Ragdoll_Shell2 being the children. 
+ 
+ 
+Another example: The Ragdolls of the arm are 
+interleaved with the skeleton. Everything prefixed with 
+Ragdoll_ is a ragdoll mesh, everything else is a bone. 
+As you can see, FL_Rotor and FL_Arm2 have no 
+separate ragdoll as it wasn’t needed for this purpose. 
+ 
+ 
+ 
+ 
+ 
+Tip: Create layers in 3ds MAX and put the 
+ragdolls, the bones and the actual character 
+meshes on separate layers. This allows you to 
+easily hide and unhide these with a single click. 
+This will make working with them a lot easier.  
+ 
+  
+
+
+=== PAGE 20 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 1: Skeleton, Ragdolls, Dismemberment and Sub-Segment Damage. 
+ 
+20 
+ 
+ 
+Step 7: Character Controller and Character Bumper 
+The Character Controller is a proxy mesh used for 
+the game to control your creature. The character 
+controller is used to move your character in the 
+world. It’s often a very simple mesh like a big capsule 
+that encloses your character or a compound mesh 
+out of a few simple shapes that very roughly define 
+the outer dimensions of your creature.  
+To create a character controller, simply create one or 
+a few capsules or boxes and set them up as a rigid 
+body. Make sure the origin is 0/0/0. If not, change 
+pivot and reset XForm and collapse afterwards. 
+ 
+Apply Havok Shape and Havok Rigid Body modifiers as you did with the 
+Ragdoll Bones.  
+ 
+For collision group, set the material to the same as for your ragdolls. For 
+Object Type, select Character Controller and make sure that Phantom 
+and Shape Phantom are checked. 
+Make sure the object is named CharacterController. If you have a 
+compound rigid body, the root object must be named 
+CharacterController, the children don’t matter. The correct naming is 
+very important. 
+ 
+ 
+ 
+Make sure the Character 
+Controller is a direct 
+child of the Skeleton 
+dummy object. 
+ 
+ 
+ 
+ 
+ 
+  
+
+
+=== PAGE 21 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 1: Skeleton, Ragdolls, Dismemberment and Sub-Segment Damage. 
+ 
+21 
+ 
+ 
+The Character Bumper is an additional collision object. Its intention is to make sure the creature 
+keeps a certain distance from the world and other collidables. It’s purely optional and not required. 
+But depending on your creature, you might want to create one. 
+ 
+For the drone, I put a large box around the drone to make sure it keeps a certain distance from 
+objects around it.  
+ 
+The Character Bumper is created the same 
+way as the Character Controller and has the 
+same Collision Group data. It’s also a direct 
+child of the Skeleton dummy object. 
+The only difference is that the Character 
+Bumper is named, well, CharacterBumper. 
+ 
+ 
+ 
+ 
+This is the ragdoll setup of the human skeleton 
+in FO4 from Bethesda. You can see it if you 
+preview the Skeleton.nif in Creation kit and hit 
+F4. This will show collision and ragdoll meshes. 
+The large cylinder in front of the human, is the 
+Character Bumper. This will make sure, that 
+NPCs (and the player) keep a certain distance 
+from other NPCs and walls or other objects. It’s 
+also accommodating for holding a weapon and 
+giving enough room for hand and arm 
+movement without clipping into the other NPC 
+or objects. 
+ 
+You can also see, how the ragdolls are purely 
+made from a lot of capsules and spheres. You 
+can also look at other skeletons of the game if 
+you want to see how Bethesda did it for certain 
+creatures. 
+  
+
+
+=== PAGE 22 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 1: Skeleton, Ragdolls, Dismemberment and Sub-Segment Damage. 
+ 
+22 
+ 
+ 
+Step 8: Ragdoll Constraints 
+Now it’s time to constrain the ragdoll. Remember that you can only use Ragdoll Constraints and 
+Limited Hinge Constraints. All other Havok Constraints cannot be used for powered ragdolls and will 
+break your ragdoll. 
+You will need n-1 constraints, where n is the number of ragdoll meshes. For a compound rigid body, 
+only the root object is constrained. 
+The first ragdoll in your hierarchy, usually the body or COM ragdoll, has no constraint. Every 
+following ragdoll mesh must be constrained to one of its parent ragdoll shapes. 
+ 
+To do this, select the ragdoll mesh you want to constrain. As an example, I will use the turret under 
+the drone. The turret should be able to rotate freely when the  drone is fully ragdolled. 
+ 
+To do this, add a Havok Hinge Constraint onto the stack of the ragdoll mesh to constrain. Here, it’s 
+Ragdoll_Turret. You will now see this icon. This defines the constraint space. You can now select the 
+subselection of the modifier Parent Space and Child Space, to move and rotate the Constraint space. 
+Moving is rarely needed, but rotating is. Make sure that Limited is selected in the properties rollout. 
+ 
+You should also make sure that object is constrained to the Parent 
+Rigid Body. Then use the button below that to select the parent body 
+in the viewport. The parent rigid body must be a parent in the scene 
+graph hierarchy. 
+ 
+ 
+ 
+
+
+=== PAGE 23 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 1: Skeleton, Ragdolls, Dismemberment and Sub-Segment Damage. 
+ 
+23 
+ 
+ 
+You can also limit the angle it can rotate at max. Here 
+it’s not needed, but on the lower hinge, I limited the 
+up and down movement of the turret when ragdolled. 
+ 
+The green latch on the green arrow indicates the 0 
+position of the constraint. As you can see, the turret 
+can go a little bit up (-45° from °) and can pitch 
+downwards until it’s pointing to the complete other 
+side (180° from 0). 
+ 
+Ragdoll Constraints are a bit more complex, but they also allow more movement. They’re usually 
+good for most bones of an organic creature, but they’re also usable for a robot. 
+ 
+In this case, I used a ragdoll constraint to for the arms so they can slightly move around when the 
+drone is dead.  
+Like with the hinge constraint, you can preview the movement by looking at the cone and the 
+rotation wheel on the constraint origin. Set the values to your needs. 
+ 
+You can always update the constraints later and re-export the skeleton. Neither the behavior, nor the 
+animations are dependent on the values you set here. If you, however, add more ragdoll rigid bodies, 
+you might have to adjust the behavior. 
+  
+
+
+=== PAGE 24 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 1: Skeleton, Ragdolls, Dismemberment and Sub-Segment Damage. 
+ 
+24 
+ 
+ 
+Step 9: Export 
+And that’s it already. Now you will need to export your skeleton and ragdolls. You will have to export 
+4 files. 2 for the game itself and 2 for HAT. 
+ 
+Let’s export the game file first. This will be your 
+Skeleton.nif. To do that, select your Skeleton dummy 
+object. Make sure that all skeleton parts are visible as the 
+BGS Exporter skips hidden objects. 
+With the skeleton dummy selected, go to the max menu, 
+Export -> Export Selected. 
+Make sure the file is named Skeleton.nif and that 
+Gamebryo is selected as format. If you also have the 
+Community NIF exporter installed, make sure to select this 
+one as shown below. Otherwise, it will use the Community 
+exporter which cannot export skeletons properly (actually, 
+it cannot export anything properly.) 
+ 
+In the Export dialog, select 
+PE Skeleton as export 
+script. Then click on OK. 
+If no error message 
+popped up, your file was 
+exported successfully and 
+you’re good to go. If not, 
+you will have to correct 
+what the exporter 
+complains about and try it 
+again. 
+ 
+Run the file through Elrich 
+afterwards. Elrich comes 
+with the Creation Kit. 
+Every file exported from 
+MAX must run through it 
+to be useable by the 
+game. 
+
+
+=== PAGE 25 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 1: Skeleton, Ragdolls, Dismemberment and Sub-Segment Damage. 
+ 
+25 
+ 
+ 
+To export the Skelton.hkx, Skeleton.hkt and the Ragdoll.hkt and will need to use the Havok 
+Exporter. 
+Make sure that all your skeleton nodes are visible but hide the Character Controller and the 
+Character Bumper. 
+Open the Havok Exporter through the Havok Menu in the top menu bar. Havok Content Tools -> 
+Export. 
+ 
+This window will open. 
+ 
+Use the Preset configurations ragdoll.hko and rig.hko to export the Ragdoll.hkt and the Skeleton.hkt 
+respectively. These are used for HAT later. 
+When exporting the rig (Skeleton.hkt) you will have to adjust the presets to your scene. See next 
+page how to do that. 
+ 
+ 
+ 
+
+
+=== PAGE 26 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 1: Skeleton, Ragdolls, Dismemberment and Sub-Segment Damage. 
+ 
+26 
+ 
+ 
+ 
+Here, make sure the Node selection is your 
+root node. If you followed this tutorial, it 
+should be named Root. You can either enter 
+the text right into the box, our use the button 
+to select the node from a node list. 
+Make sure the other flags are set as in the 
+image on the right. 
+ 
+ 
+ 
+ 
+In the Create Skeleton 
+step, you have  to setup 
+the skeleton that is used 
+for Havok. Use the Add 
+button and select the 
+Root Bone.  
+ 
+ 
+This will add the Root bone and all sub bones to 
+the skeleton. But it also adds all ragdolls and also 
+potential attach points, as well as nodes that are 
+not supposed to go into the Havok skeleton. 
+ 
+This means, that after adding the hierarchy, you must go through the list and remove every object 
+that you don’t want to have in the Havok skeleton. This also includes bones like separate VATS 
+Targets (although it won’t break anything if you include those). If you’re not sure whether a bone is 
+needed or not in the Havok skeleton, leave it in. Extra nodes almost never break something.  
+ 
+When you’re done with removing all unnecessary objects, use the Save Rig Button that is at the 
+bottom of the Create Skeleton rollout. This will allow you to save your skeleton to a txt file for re-
+use. Name it something like Rig.txt or Skeleton.txt. 
+You have to keep this file as you will need it for all your animation exports. If you change one node in 
+this skeleton or just re-order the bones, all animation will be invalid and won’t properly map onto the 
+skeleton. 
+  
+
+
+=== PAGE 27 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 1: Skeleton, Ragdolls, Dismemberment and Sub-Segment Damage. 
+ 
+27 
+ 
+ 
+Now move to the last step Write to Platform. Make 
+sure the exporter is set to Binary and Tagfile. Name the 
+file Skeleton.hkt. Keep in mind that HCT has a bug that 
+won’t allow you write to the same disk except you 
+write to the same directory your max file is in. 
+Otherwise, you have to write onto another disk. 
+ 
+ 
+ 
+ 
+Now click on Run Configuration. You 
+will likely get some warnings in the 
+log. Most of them are no problem and 
+can be safely ignored. 
+ 
+ 
+ 
+ 
+After you exported the rig, load the 
+ragdoll.hko preset to export the 
+Ragdoll skeleton. 
+Do the same steps as before for Align 
+Scene to node. For Create Skeletons, 
+just select From File and select your 
+txt file you created earlier. Make sure 
+Use File Order is checked. 
+ 
+You might want to remove the 
+Preview Tool from the stack.  
+ 
+Name your file Ragdoll.hkt and select 
+Binary and Tagfile as ouput format. 
+Then click on Run Configuration. Like before, you might encounter some warnings. 
+  
+
+
+=== PAGE 28 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 1: Skeleton, Ragdolls, Dismemberment and Sub-Segment Damage. 
+ 
+28 
+ 
+ 
+If you see warnings like these in the log, you have a problem with your constraints or your ragdoll <-> 
+bone linking. 
+ 
+ 
+ 
+ 
+ 
+Finally, export the Skelton.hkx. This is used by the 
+game and Creation Kit. 
+For this purpose, load the supplied 
+ExportConfiguration.hko and select ExportSkeleton in 
+the Configuration List. Select the Create Skeletons 
+Filter and select your txt file for your skeleton that you 
+created earlier, then go to Write to Platform and select 
+your output file. It should be named Skeleton.hkx. 
+The output format must be Binary, Packfile and 
+AMD64 MSVC as platform. 
+ 
+Then run the configuration. 
+ 
+ 
+ 
+ 
+ 
+Done. Now you have your skeletons and ragdolls exported. If everything ran smoothly, move on to 
+part 2 for creating a corresponding behavior and animations for your new creature. 
+If you got any errors, look at the next page for possible troubleshooting. 
+ 
+  
+
+
+=== PAGE 29 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 1: Skeleton, Ragdolls, Dismemberment and Sub-Segment Damage. 
+ 
+29 
+ 
+ 
+Possible Problems during Export and their Solutions 
+You will likely encounter the one or other problem when exporting. Here are some known export 
+problems and how to fix them regarding to skeletons. 
+ 
+1) Ragdoll not fully articulated. 
+Although the error message is self-
+explaining, it’s also not helpful.  
+This error means, that you haven’t 
+constrained one of your ragdoll bones 
+or you used an unsupported 
+constrained. It’s also possible that you 
+just forgot to check the Limited flag on a 
+Hinge Constraint. Also check whether 
+you’ve set the parent rigid body on 
+every constraint to a proper parent 
+body. 
+Sadly, the message doesn’t list the affecting rigid bodies. But: The list does get longer the more 
+bodies are affected. Just one of the many bugs in this exporter plugin. 
+Even though the skeleton mesh will be exported, its ragdolls are invalid and will either glitch out or 
+do other weird stuff. It’s important that you check all ragdoll bodies again and make sure they’re all 
+properly constrained. You will need n-1 constrained bodies where n is the total number of ragdoll 
+bodies. 
+ 
+ 
+2) XForm Problems 
+This lists all meshes that need a XForm reset and 
+stack collapse. Remember to unparent all children 
+of these meshes before resetting XForm or it might 
+mess up their position or size. Re-parent them after 
+collapsing the stack. 
+ 
+ 

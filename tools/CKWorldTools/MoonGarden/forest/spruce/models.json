@@ -1,0 +1,30 @@
+[
+  {
+    "id": "NorwaySpruceA",
+    "mesh": "MoonGarden\\Forest\\NorwaySpruceA.nif",
+    "bounds": [
+      -339,
+      -281,
+      -47,
+      297,
+      297,
+      1044
+    ],
+    "height_m": 14.91,
+    "radius_m": 4.83
+  },
+  {
+    "id": "NorwaySpruceB",
+    "mesh": "MoonGarden\\Forest\\NorwaySpruceB.nif",
+    "bounds": [
+      -215,
+      -210,
+      -15,
+      212,
+      240,
+      855
+    ],
+    "height_m": 12.21,
+    "radius_m": 3.43
+  }
+]

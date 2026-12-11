@@ -1,0 +1,114 @@
+{
+  "schema": 1,
+  "name": "Native Travel escort arrival, objective and one-time reward",
+  "quest": "CKWTPatternEscort",
+  "requires": [
+    {
+      "path": "/stage",
+      "equals": 0
+    },
+    {
+      "path": "/completed",
+      "equals": false
+    }
+  ],
+  "steps": [
+    {
+      "label": "Load escort area",
+      "action": {
+        "kind": "travel_alias",
+        "alias": 1
+      }
+    },
+    {
+      "label": "Reward baseline",
+      "capture": "before"
+    },
+    {
+      "label": "Start pattern",
+      "action": {
+        "kind": "set_stage",
+        "stage": 10
+      }
+    },
+    {
+      "label": "Escort arrives without forced success",
+      "wait": [
+        {
+          "path": "/stage",
+          "equals": 100
+        },
+        {
+          "path": "/completed",
+          "equals": true
+        },
+        {
+          "path": "/player/caps",
+          "capture": "before",
+          "equals": 50
+        },
+        {
+          "path": "/player/experience",
+          "capture": "before",
+          "min": 1
+        },
+        {
+          "path": "/stages/200",
+          "equals": false
+        },
+        {
+          "path": "/objectives/10/completed",
+          "equals": true
+        },
+        {
+          "path": "/objectives/10/failed",
+          "equals": false
+        },
+        {
+          "path": "/aliases/1/dead",
+          "equals": false
+        }
+      ],
+      "timeout": 60
+    },
+    {
+      "label": "Capture completed escort reward",
+      "capture": "after_reward"
+    },
+    {
+      "label": "Completion holds without repeated caps or XP",
+      "hold": [
+        {
+          "path": "/stage",
+          "equals": 100
+        },
+        {
+          "path": "/completed",
+          "equals": true
+        },
+        {
+          "path": "/stages/200",
+          "equals": false
+        },
+        {
+          "path": "/objectives/10/completed",
+          "equals": true
+        },
+        {
+          "path": "/player/caps",
+          "capture": "after_reward",
+          "equals": 0
+        },
+        {
+          "path": "/player/experience",
+          "capture": "after_reward",
+          "equals": 0
+        }
+      ],
+      "duration": 3
+    }
+  ],
+  "requires_capabilities": [
+    "experience"
+  ]
+}

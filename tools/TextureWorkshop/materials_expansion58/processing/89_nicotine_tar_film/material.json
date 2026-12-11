@@ -1,0 +1,82 @@
+{
+  "id": "89",
+  "proposal_id": 121,
+  "slug": "89_nicotine_tar_film",
+  "material_key": "nicotine_tar_film",
+  "material_name": "Nicotine and Tar Film",
+  "family": "stain",
+  "roughness_base": 0.65,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 0.6,
+  "relief_amplitude_m": 0.0001,
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Pigment remains almost flat; only thin residue and substrate microtexture affect normals.",
+    "relief_range_m": 0.0001,
+    "roughness_range": [
+      0.3500000238418579,
+      0.4853035509586334
+    ],
+    "specular_strength_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+  },
+  "runtime_files": [
+    {
+      "file": "89_nicotine_tar_film_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "a0a0c19962ed5262d38b98dbc131c97bff311dbf440cda707f70eeab88174297"
+    },
+    {
+      "file": "89_nicotine_tar_film_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "ffbf729d96a84f26ed76a622bd83284ffa9e5227b7098d234a144f141c023703"
+    },
+    {
+      "file": "89_nicotine_tar_film_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "18d41284879bb41123d851371b7d50c4c4a6868c2898e78373a4cc070122157a"
+    }
+  ],
+  "source_sha256": "773e1a8861ca6daedbc79b47e4f12a07525b0786c33869ec932acc02dfe15d5d",
+  "prompt": "Use case: photorealistic-natural. Asset type: original 2048x2048 seamless game-material BASE COLOR texture. Subject: nicotine and tar film built up on worn cream industrial enamel in a long abandoned retrofuturistic control room. Uneven translucent amber-brown oily residue, subtle vertical smoke streaks, clean rubbed interruptions and fine dull enamel scratches. Realistic microstructure, muted earthy Fallout 1-inspired industrial decay without copying any game asset. Entire square is a flat continuous planar surface, front orthographic material scan under perfectly even neutral diffuse illumination. Color only; no perspective, panels or frames, cast shadows, ambient-occlusion shading, specular highlights, vignette, text, logos, UI, objects or border. Subtle nonuniform staining spread across image; seamless edge-to-edge coverage."
+}

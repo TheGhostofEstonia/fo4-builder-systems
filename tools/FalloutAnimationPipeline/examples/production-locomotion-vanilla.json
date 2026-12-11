@@ -1,0 +1,6 @@
+{
+  "kind": "locomotion",
+  "id": "FAPVanillaMotionDemo",
+  "vanilla_clips": true,
+  "output": "../test-output/production/locomotion-vanilla"
+}

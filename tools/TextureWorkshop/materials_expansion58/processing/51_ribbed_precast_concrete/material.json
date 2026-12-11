@@ -1,0 +1,82 @@
+{
+  "id": "51",
+  "proposal_id": 2,
+  "slug": "51_ribbed_precast_concrete",
+  "material_key": "ribbed_precast_concrete",
+  "material_name": "Ribbed Precast Concrete",
+  "family": "ribbed",
+  "roughness_base": 0.86,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 1.2,
+  "relief_amplitude_m": 0.035,
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Continuous column corrugation fitted to artwork: 11 cycles; shallow mineral micrograin.",
+    "relief_range_m": 0.035,
+    "roughness_range": [
+      0.8600000143051147,
+      0.8849999904632568
+    ],
+    "specular_strength_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+  },
+  "runtime_files": [
+    {
+      "file": "51_ribbed_precast_concrete_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "26878358e5c5d913d328d7b22e348cfbd4c4fd8a1afc4c489f33df1604f46b94"
+    },
+    {
+      "file": "51_ribbed_precast_concrete_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "6e60af2590534cd052303ad5ab1ae4602dfed354958d6794ae4975b4d282459a"
+    },
+    {
+      "file": "51_ribbed_precast_concrete_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "72cb25d179bbbfce4b19389819e1d8ed73580cc86ef1f9420dea37a21dcee3c0"
+    }
+  ],
+  "source_sha256": "ee1ccbdf74affa144b404d74a1d21ddb77a087081b2d0bfd057bf1370b95f80d",
+  "prompt": "Use case: photorealistic-natural. Asset type: original hyperrealistic game-material BASE COLOR scan, 2048x2048 square. Subject: RIBBED PRECAST CONCRETE wall, six evenly spaced narrow vertical structural ribs separated by broad recessed channels, dusty worn sandy gray cement, tiny pits and sand aggregate, chipped ridge edges and old mineral weathering. Grounded industrial retrofuturistic wasteland inspired by Fallout 1. Flat orthographic front view covering entire image. Seamless repeat horizontally and vertically; ribs continue through image edges. Perfectly even neutral diffuse lighting; no directional shadows, no dramatic AO, no baked highlights, perspective, captions, border or objects. Color microdetail and subtle form cues only; all relief will come from separate normal maps. Muted gray beige palette."
+}

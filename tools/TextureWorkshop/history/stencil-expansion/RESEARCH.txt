@@ -1,0 +1,57 @@
+Texture Workshop 2.3: independently selected video research
+
+Method: primary YouTube transcripts, with direct inspection of relevant on-screen
+brush/stencil demonstrations. These are new resources beyond the six supplied
+earlier. Captions are automatic; technical settings are checked against installed
+Blender 5.2 RNA and exercised in Blender rather than copied by version number.
+No third-party scripts or paid addons from the tutorials were installed.
+
+Easy TEXTURES in BLENDER - GoodGood (20:47)
+https://www.youtube.com/watch?v=6uoH5i4Rfos
+Reviewed complete transcript and inspected the robot-arm painting demonstration.
+7:24-8:08 distinguishes individual high-resolution wear stamps from decal sheets.
+10:44-11:35 shows hand-directed edge wear and common wrong-canvas failure.
+13:18-14:30 uses textured erasure, then separates layers to preserve other marks.
+15:55-16:08 aligns the projection with the face instead of painting at an angle.
+19:37-20:31 reuses painted detail in roughness and metallic, making wear visible
+through reflections as well as colour.
+Applied: individual 19-image picker; safe local erasing; stricter active-canvas
+validation; surface relief from the same painted mask. Existing PBR layers already
+change roughness/metallic with coverage. Preserve this architecture. Do not force
+all scratches to bright white or metallic: the selected underlying material
+determines what is exposed.
+
+Blender 4.3 Texture Painting: Beginner's Guide & New Brushes - Grant Abbitt (11:53)
+https://www.youtube.com/watch?v=_-zAhCOUpog
+Reviewed complete transcript and inspected the anchored rock-brush demonstration
+around10:48-10:53. 2:18-3:05 explicitly illustrates screen projection stretching on
+oblique faces; this remains relevant in current Blender. 5:52-8:20 covers native
+blur, clone, fill and smear tools.10:33-10:56 changes Space to Anchored to stamp
+surface detail with click-and-drag sizing.
+Applied: native stroke-method selection, explicit recommended anchored stamp,
+mask angle, direction-aware random rotation, visible-surface and backface options,
+normal-angle falloff and UV seam bleed. Radius/strength are preserved. Align the
+view with the target face for precise stamps; protection does not eliminate UV
+overlap or change Blender's projection algorithm.
+
+Photorealism Explained - Blender Guru (53:47)
+https://www.youtube.com/watch?v=R1-Ef54uTeU
+Reviewed modelling/material chapters14:01-18:08 and22:55-31:56 in the transcript.
+14:07-16:39 explains real-world scale;16:42-17:47 shows small bevels catching light.
+26:05-29:50 explains spatial variation across several material properties.
+29:54-31:54 discusses small surface imperfections such as scratches and residue.
+Applied: material-specific footprint/orientation/depth guidance and opt-in signed
+paint relief, including cracks/pits vs raised fibres/colonies. The 2016 claims
+about default Cycles shaders predate modern Principled BSDF and are not adopted.
+Existing bevel modifiers remain editable native modelling tools; no automatic
+geometry changes are imposed on the user's mesh by a stencil selection.
+
+Design invariant: a stencil is scalar coverage, not a photograph or measured scan.
+Black blocks paint; white permits paint. It never replaces the PBR source maps.
+Geometry analysis drives directional cracks, grains, cellular crazing, granular
+spall, dimples and fibres. No lighting is baked into the stencil. Suggested real
+dimensions are artistic starting points, not measured material specifications.
+Signed Paint relief is bump shading inside the painted PBR layer, combined after
+the source normal/height; it does not add polygons or change silhouettes. Default
+zero leaves previous appearances unchanged. Full exports still need compatible
+baked game textures. Native CK landscape limits are outside this addon change.

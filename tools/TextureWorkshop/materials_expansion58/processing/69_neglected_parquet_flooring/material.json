@@ -1,0 +1,82 @@
+{
+  "id": "69",
+  "proposal_id": 45,
+  "slug": "69_neglected_parquet_flooring",
+  "material_key": "neglected_parquet_flooring",
+  "material_name": "Neglected Parquet Flooring",
+  "family": "wood",
+  "roughness_base": 0.71,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 1.2,
+  "relief_amplitude_m": 0.007,
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Locally estimated fibers, checks and weave relief; dark stains are suppressed by local rather than absolute brightness.",
+    "relief_range_m": 0.007,
+    "roughness_range": [
+      0.7019999623298645,
+      0.7949999570846558
+    ],
+    "specular_strength_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+  },
+  "runtime_files": [
+    {
+      "file": "69_neglected_parquet_flooring_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "c3000c5e34082c315daf5e3a7c144997e8d94bb9c8b660cb96e031744c3a57f9"
+    },
+    {
+      "file": "69_neglected_parquet_flooring_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "ceaf504ade6c16603e05ef7f670c9b3389a3ca6e6656e64e4f1f136373e2b80a"
+    },
+    {
+      "file": "69_neglected_parquet_flooring_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "cf009d926f0359e230f9aec694998974d41387275d1c6738f55c03f5b0214a22"
+    }
+  ],
+  "source_sha256": "4b86eef1e55dcfc9bfea9317366b6b950eb5374432b340d2e073d8ab32312b37",
+  "prompt": "Use case: photorealistic-natural. Original hyperrealistic game-material BASE COLOR texture of neglected 1950s industrial-office parquet flooring. Square 2048x2048 straight-on orthographic planar surface filling every edge, repeating herringbone blocks of narrow medium oak strips, warm brown and desaturated honey timber grain, faded patchy old varnish, blackened narrow joints, damp tide marks and occasional lifted split edges. Dense real wood microstructure and restrained uneven aging; grounded retrofuturistic Fallout 1 industrial palette without copied assets. Diffuse color only with uniform flat neutral illumination, no perspective or room, no cast shadows or reflections, no text or logo or border, no collage. Repeating pattern must align at image edges; keep all blocks physically coherent rather than random disconnected pieces."
+}

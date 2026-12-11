@@ -1,0 +1,64 @@
+QUEST LOAD CRASH INVESTIGATION - 2026-12-01
+
+Reported sequence:
+Fresh session: coc QASmoke -> setstage CKWTNativeWorkflow 10 -> coc SanctuaryExt.
+Fallout 4 exits to desktop. Starting in Sanctuary also failed to advance the
+quest's travel objective, leaving the vanilla Codsworth objective prominent.
+
+Captured failure:
+reproduce/exceptions.txt and crash_20261201_135213.dmp
+Fallout4.exe 1.11.240, exception C0000005 at Fallout4.exe+10F4B87.
+First and second chance report the same instruction; game exits C0000005.
+The instruction calls a virtual function through invalid script type metadata.
+
+Dump trace (addresses apply only to this captured process):
+RDI 1C48399F290 is a BSScript::Internal::CodeTasklet, independently identified
+by the installed executable's RTTI at vtable RVA 28FDC48.
+Its top frame at 1CC810E9994 has instruction position 5C, four variables,
+self object 1C2832E4900, and a native Quest variable at frame+40/+48.
+The self object handle identifies quest 12000800, alias 3 (second bridge raider).
+The native Quest variable's object 1C0855D8050 identifies the same quest,
+alias FFFF. The destination type at frame+50 is invalid pointer 1C682F25390.
+This ties the failing conversion to the generated raider alias' owning-quest
+cast, during area loading. The old OnLoad and OnDeath functions both used:
+  CKWT_CKWTNativeWorkflo_c7decd68_Q q = GetOwningQuest() as ..._Q
+
+The native Quest returned by GetOwningQuest is present. The failure occurs
+when resolving the generated custom fragment-script type. This evidence does
+not establish why the engine's custom-type metadata became invalid; removing
+that dependency avoids the failing conversion altogether.
+
+Fix in quest_encounters.py and quest_native.py:
+One global helper script accepts native Quest q and checks required actor
+aliases' IsDead state. OnLoad, OnDeath, and the combat starting stage call it.
+Alias scripts no longer depend on or cast to the fragment-script class.
+The helper is compiled, hashed, published, and backed up with other assets.
+Stage gates, allow-dead alias flags, all-dead semantics, and rewards remain.
+
+Isolation build v3.1-castfix changes scripts only. Its ESP is byte-identical
+to v3, SHA256 012124d7a9d85b73cf9991bcd8131854aabc854717153de3255310732b68c2dc.
+Thus a successful repeat with v3.1 can distinguish the script fix from changes
+to placements, actor donors, dialogue records, or quest aliases.
+
+Starting objective fix in blueprint-v4.json:
+Stage 10 checks the player's SanctuaryHillsLocation (0001F228), including
+child locations, and immediately sets stage 20 if already there.
+Both starting/assignment stages activate this quest.
+OnLocationChange is now filtered to Sanctuary and its child locations.
+The generator supports validated Location properties and typed destination
+event bindings for future quests. Unfiltered legacy events remain supported.
+Elise remains alias 1 -> local ACHR 000811 -> NPC 000810. No Codsworth reference
+is assigned by this blueprint. Other selected quests can still show markers.
+
+Evidence limits:
+Compiler and native readback are not gameplay verification. See validation.json
+for test results and outstanding live checks. Use a fresh game session for the
+regression: saves can retain earlier script instances and a Run Once quest's
+completed state. No saves, other plugins, or load-order settings were changed.
+
+Structure references used to interpret the dump (checked against installed RTTI):
+https://raw.githubusercontent.com/libxse/commonlibf4/main/include/RE/B/BSScript_Internal_CodeTasklet.h
+https://raw.githubusercontent.com/libxse/commonlibf4/main/include/RE/B/BSScript_StackFrame.h
+
+Tool/source backups: Tools/CKWorldTools/backups/quest-crash-20261201.
+Installed asset rollback receipts are recorded in current-native-revision.json.

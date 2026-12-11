@@ -1,0 +1,141 @@
+{
+  "id": "25",
+  "stencil_file": "25_rust_runoff.png",
+  "stencil_name": "Rust runoff drips",
+  "material_key": "rust_runoff",
+  "material_name": "Rust Streaked Facility Wall",
+  "substrate": "rust runoff over faded painted steel",
+  "palette": [
+    "#A3AC96",
+    "#935C35",
+    "#C0B89A"
+  ],
+  "description": "Desaturated pale green utility paint with long narrow vertical oxide drips, deep orange brown near drip origins and faded ochre tails; local fine paint checking.",
+  "resolution": [
+    2048,
+    2048
+  ],
+  "texture_span_m": 1.0,
+  "suggested_relief_range_m": 0.0003,
+  "source_stencil_relief_m": 0,
+  "orientation": "Align with the surface direction; disable random rotation",
+  "surface_mode": "opaque",
+  "alpha_mode": "OPAQUE",
+  "alpha_threshold": 0,
+  "two_sided": false,
+  "tiling_intent": "repeatable surface; verify edges before claiming seamless",
+  "roughness_base": 0.76,
+  "roughness_range": [
+    0.59,
+    0.84
+  ],
+  "specular_base": 0.05,
+  "specular_range": [
+    0.023,
+    0.08
+  ],
+  "emittance_multiplier": 0,
+  "maps": {
+    "basecolor": {
+      "encoding": "sRGB RGB; add linear alpha for cutout",
+      "dds": "BC7_UNORM_SRGB",
+      "runtime_slot": "diffuse"
+    },
+    "normal_dx": {
+      "encoding": "linear tangent-space DirectX; +Y down",
+      "dds": "BC5_UNORM",
+      "runtime_slot": "normal"
+    },
+    "smoothspec": {
+      "encoding": "linear R=scalar specular; G=1-roughness; B unused",
+      "dds": "BC5_UNORM",
+      "runtime_slot": "smoothspec"
+    },
+    "height": {
+      "encoding": "linear normalized grayscale, preferably 16-bit PNG",
+      "role": "authoring only; not assigned to generic runtime displacement"
+    },
+    "roughness": {
+      "encoding": "linear grayscale PNG",
+      "role": "authoring; converted into smoothspec G"
+    },
+    "specular": {
+      "encoding": "linear grayscale PNG",
+      "role": "authoring; packed into smoothspec R"
+    }
+  },
+  "map_design_notes": "Separate material regions where possible. Height follows physical relief, never image brightness alone. Normal uses relief and physical span; tune subtly. Specular/roughness follow substrate and weathering, not just global grayscale. All numeric settings are artistic starting points, not measured BRDF values. Dried rust streaks are mostly color and roughness, not deep grooves.",
+  "image_prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Desaturated pale green utility paint with long narrow vertical oxide drips, deep orange brown near drip origins and faded ochre tails; local fine paint checking. Palette: #A3AC96,#935C35,#C0B89A. Opaque full-coverage material; no transparent background. Arrange surface features to repeat naturally at all image boundaries; no central focal object. ",
+  "slug": "25_rust_runoff",
+  "opacity_mode": "OPAQUE",
+  "prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Desaturated pale green utility paint with long narrow vertical oxide drips, deep orange brown near drip origins and faded ochre tails; local fine paint checking. Palette: #A3AC96,#935C35,#C0B89A. Opaque full-coverage material; no transparent background. Arrange surface features to repeat naturally at all image boundaries; no central focal object. ",
+  "base_roughness": 0.76,
+  "base_specular": 0.05,
+  "relief_amplitude_m": 0.0003,
+  "physical_tile_size_m": 1.0,
+  "family": "metal",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Stain pigment remains nearly flat; only substrate pores and thin residue contribute.",
+    "height_min_m": -1.7375572497257963e-05,
+    "height_max_m": 4.2170024244114757e-05,
+    "slope_scale": 1.0,
+    "normal_min_z": 0.9996999502182007,
+    "roughness_range": [
+      0.5856977105140686,
+      0.9900000095367432
+    ],
+    "specular_range": [
+      0.19999998807907104,
+      0.8999999761581421
+    ],
+    "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+    "alpha_coverage_at_128": 1.0,
+    "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+  },
+  "runtime_files": [
+    {
+      "file": "25_rust_runoff_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "fb5f9586f2d3d7986d3a3822f9a04b5cd5f6b80cd289d11189b6f0e7f7278ef9"
+    },
+    {
+      "file": "25_rust_runoff_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "c93d664f5dacdc9b756614729c36e0d393d782b82973226fbcac0b5da568b00b"
+    },
+    {
+      "file": "25_rust_runoff_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "618e043213363e809b4e0f1109441a1d146e9d294c5a100fbcc4946391b410d0"
+    }
+  ],
+  "source_sha256": "759f955ce7f32f80e3524e12d0808c13877ae777343b6bbf4dfe05ad103509c2"
+}

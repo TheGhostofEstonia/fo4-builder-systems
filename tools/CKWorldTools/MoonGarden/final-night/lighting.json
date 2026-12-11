@@ -1,0 +1,14 @@
+{
+  "far bank": {
+    "test": 0.02495,
+    "installed": 0.0069
+  },
+  "night sky": {
+    "test": 0.11483,
+    "installed": 0.04152
+  },
+  "shadow on entry stone": {
+    "test": 0.08261,
+    "installed": 0.01625
+  }
+}

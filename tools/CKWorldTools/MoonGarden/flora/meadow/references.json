@@ -1,0 +1,192 @@
+{
+  "purpose": "Visual research only. Photographs stay with their original rightsholders. Meshes and runtime texture atlas are original.",
+  "species": [
+    {
+      "species": "Bellis perennis",
+      "gallery": "https://gobotany.nativeplanttrust.org/species/bellis/perennis/",
+      "photographs": [
+        {
+          "image": "https://newfs.s3.amazonaws.com/taxon-images-239x239/Asteraceae/bellis-perennis-fl-ahaines-c.jpg",
+          "caption": "Flowers: Bellis perennis. ~ By Arthur Haines."
+        },
+        {
+          "image": "https://newfs.s3.amazonaws.com/taxon-images-239x239/Asteraceae/bellis-perennis-ha-ahaines-b.jpg",
+          "caption": "Plant form: Bellis perennis. ~ By Arthur Haines."
+        },
+        {
+          "image": "https://newfs.s3.amazonaws.com/taxon-images-239x239/Asteraceae/bellis-perennis-le-gcarr1.jpg",
+          "caption": "Leaves: Bellis perennis. ~ By Gerry Carr."
+        }
+      ],
+      "modeled_traits": "Basal spoon leaves, short naked scapes, tight golden button, narrow crowded white rays with blush reverses."
+    },
+    {
+      "species": "Leucanthemum vulgare",
+      "gallery": "https://gobotany.nativeplanttrust.org/species/leucanthemum/vulgare/",
+      "photographs": [
+        {
+          "image": "https://newfs.s3.amazonaws.com/taxon-images-239x239/Asteraceae/leucanthemum-vulgare-fl-gmittelhauser-a.jpg",
+          "caption": "Flowers: Leucanthemum vulgare. ~ By Glen Mittelhauser."
+        },
+        {
+          "image": "https://newfs.s3.amazonaws.com/taxon-images-239x239/Asteraceae/leucanthemum-vulgare-ha-sbaskauf.jpg",
+          "caption": "Plant form: Leucanthemum vulgare. ~ By Steven Baskauf."
+        },
+        {
+          "image": "https://newfs.s3.amazonaws.com/taxon-images-239x239/Asteraceae/leucanthemum-vulgare-le-gmittelhauser-b.jpg",
+          "caption": "Leaves: Leucanthemum vulgare. ~ By Glen Mittelhauser."
+        }
+      ],
+      "modeled_traits": "Toothed basal and alternate stem leaves; upright solitary broad disc with clean white ray florets."
+    },
+    {
+      "species": "Papaver rhoeas",
+      "gallery": "https://gobotany.nativeplanttrust.org/species/papaver/rhoeas/",
+      "photographs": [
+        {
+          "image": "https://newfs.s3.amazonaws.com/taxon-images-239x239/Papaveraceae/papaver-rhoeas-ha-nysm.jpg",
+          "caption": "Plant form: Papaver rhoeas. ~ By New York State Museum. Botanical illustration."
+        },
+        {
+          "image": "https://newfs.s3.amazonaws.com/taxon-images-239x239/Papaveraceae/papaver-rhoeas-le-sbaskauf.jpg",
+          "caption": "Leaves: Papaver rhoeas. ~ By Steven Baskauf."
+        },
+        {
+          "gallery": "https://www.rhs.org.uk/plants/56687/papaver-rhoeas/details",
+          "image": "https://apps.rhs.org.uk/plantselectorimages/detail/sepa09486.jpg",
+          "caption": "Common poppy in flower, Royal Horticultural Society."
+        }
+      ],
+      "modeled_traits": "Four overlapping pleated scarlet petals, black anthers, dark basal blotches, stigmatic rays and hooked hairy buds."
+    },
+    {
+      "species": "Centaurea cyanus",
+      "gallery": "https://gobotany.nativeplanttrust.org/species/centaurea/cyanus/",
+      "photographs": [
+        {
+          "image": "https://newfs.s3.amazonaws.com/taxon-images-239x239/Asteraceae/centaurea-cyanus-fl-sbaskauf-b.jpg",
+          "caption": "Flowers: Centaurea cyanus. ~ By Steven Baskauf."
+        },
+        {
+          "image": "https://newfs.s3.amazonaws.com/taxon-images-239x239/Asteraceae/centaurea-cyanus-ha-sbaskauf.jpg",
+          "caption": "Plant form: Centaurea cyanus. ~ By Steven Baskauf."
+        },
+        {
+          "image": "https://newfs.s3.amazonaws.com/taxon-images-239x239/Asteraceae/centaurea-cyanus-le-kstarr3.jpg",
+          "caption": "Leaves: Centaurea cyanus. ~ By Kim Starr."
+        }
+      ],
+      "modeled_traits": "Slender gray-green linear leaves; shingled head; azure sterile outer florets with long divided funnel tips and purple inner disc."
+    },
+    {
+      "species": "Trifolium pratense",
+      "gallery": "https://gobotany.nativeplanttrust.org/species/trifolium/pratense/",
+      "photographs": [
+        {
+          "image": "https://newfs.s3.amazonaws.com/taxon-images-239x239/Fabaceae/trifolium-pratense-fl-lslocombe.jpg",
+          "caption": "Flowers: Trifolium pratense. ~ By Lorna Slocombe."
+        },
+        {
+          "image": "https://newfs.s3.amazonaws.com/taxon-images-239x239/Fabaceae/trifolium-pratense-ha-jbaxter-a.jpg",
+          "caption": "Plant form: Trifolium pratense. ~ By Jean Baxter."
+        },
+        {
+          "image": "https://newfs.s3.amazonaws.com/taxon-images-239x239/Fabaceae/trifolium-pratense-le-gmittelhauser-b.jpg",
+          "caption": "Leaves: Trifolium pratense. ~ By Glen Mittelhauser."
+        }
+      ],
+      "modeled_traits": "Paired upper leaves subtend an ovoid pink head, each trifoliate leaf bears pale V marks; tubular pea florets sit in an imbricated spiral."
+    },
+    {
+      "species": "Ranunculus acris",
+      "gallery": "https://gobotany.nativeplanttrust.org/species/ranunculus/acris/",
+      "photographs": [
+        {
+          "image": "https://newfs.s3.amazonaws.com/taxon-images-239x239/Ranunculaceae/ranunculus-acris-fl-dcameron-a.jpg",
+          "caption": "Flowers: Ranunculus acris. ~ By Donald Cameron."
+        },
+        {
+          "image": "https://newfs.s3.amazonaws.com/taxon-images-239x239/Ranunculaceae/ranunculus-acris-ha-gmittelhauser-a.jpg",
+          "caption": "Plant form: Ranunculus acris. ~ By Glen Mittelhauser."
+        },
+        {
+          "image": "https://newfs.s3.amazonaws.com/taxon-images-239x239/Ranunculaceae/ranunculus-acris-le-gmittelhauser-b.jpg",
+          "caption": "Leaves: Ranunculus acris. ~ By Glen Mittelhauser."
+        }
+      ],
+      "modeled_traits": "Five spreading varnished butter-yellow petals, central green carpels and golden anthers, branching pedicels, deeply divided palmate leaves."
+    },
+    {
+      "species": "Achillea millefolium",
+      "gallery": "https://gobotany.nativeplanttrust.org/species/achillea/millefolium/",
+      "photographs": [
+        {
+          "image": "https://newfs.s3.amazonaws.com/taxon-images-239x239/Asteraceae/achillea-millefolium-lanulosa-fl-gmittelhauser-c.jpg",
+          "caption": "Flowers: Achillea millefolium. ~ By Glen Mittelhauser."
+        },
+        {
+          "image": "https://newfs.s3.amazonaws.com/taxon-images-239x239/Asteraceae/achillea-millefolium-ha-dcameron-c.jpg",
+          "caption": "Plant form: Achillea millefolium. ~ By Donald Cameron."
+        },
+        {
+          "image": "https://newfs.s3.amazonaws.com/taxon-images-239x239/Asteraceae/achillea-millefolium-occidentalis-le-gmittelhauser-b.jpg",
+          "caption": "Leaves: Achillea millefolium. ~ By Glen Mittelhauser."
+        }
+      ],
+      "modeled_traits": "A many-branched flat-topped array of white composite buttons; alternate narrow leaves repeatedly divided into green pinnae."
+    },
+    {
+      "species": "Lotus corniculatus",
+      "gallery": "https://gobotany.nativeplanttrust.org/species/lotus/corniculatus/",
+      "photographs": [
+        {
+          "image": "https://newfs.s3.amazonaws.com/taxon-images-239x239/Fabaceae/lotus-corniculatus-fl-cheffron.jpg",
+          "caption": "Flowers: Lotus corniculatus. ~ By Catherine Heffron."
+        },
+        {
+          "image": "https://newfs.s3.amazonaws.com/taxon-images-239x239/Fabaceae/lotus-corniculatus-ha-mconrad1-g.jpg",
+          "caption": "Plant form: Lotus corniculatus. ~ By Mareike Conrad."
+        },
+        {
+          "image": "https://newfs.s3.amazonaws.com/taxon-images-239x239/Fabaceae/lotus-corniculatus-le-cheffron.jpg",
+          "caption": "Leaves: Lotus corniculatus. ~ By Catherine Heffron."
+        }
+      ],
+      "modeled_traits": "Low ascending crown; five apparent leaflets per node; small umbels of golden pea flowers and occasional radiating slim pods."
+    },
+    {
+      "species": "Centaurea nigra",
+      "gallery": "https://gobotany.nativeplanttrust.org/species/centaurea/nigra/",
+      "photographs": [
+        {
+          "image": "https://newfs.s3.amazonaws.com/taxon-images-239x239/Asteraceae/centaurea-nigra-fl-mlovit-b.jpg",
+          "caption": "Flowers: Centaurea nigra. ~ By Marilee Lovit."
+        },
+        {
+          "image": "https://newfs.s3.amazonaws.com/taxon-images-239x239/Asteraceae/centaurea-nigra-ha-mlovit-c.jpg",
+          "caption": "Plant form: Centaurea nigra. ~ By Marilee Lovit."
+        },
+        {
+          "image": "https://newfs.s3.amazonaws.com/taxon-images-239x239/Asteraceae/centaurea-nigra-le-mlovit.jpg",
+          "caption": "Leaves: Centaurea nigra. ~ By Marilee Lovit."
+        }
+      ],
+      "modeled_traits": "Broad woolly involucral basket with black-brown overlapping fringed bracts; purple central tubular florets without the showy outer cornflower rays."
+    },
+    {
+      "species": "Primula veris",
+      "gallery": "https://gobotany.nativeplanttrust.org/species/primula/veris/",
+      "photographs": [
+        {
+          "image": "https://newfs.s3.amazonaws.com/taxon-images-239x239/Primulaceae/primula-veris-fl-ahaines-c.jpg",
+          "caption": "Flowers: Primula veris. ~ By Arthur Haines."
+        },
+        {
+          "image": "https://newfs.s3.amazonaws.com/taxon-images-239x239/Primulaceae/primula-veris-le-atrnkoczy-b.jpg",
+          "caption": "Leaves: Primula veris. ~ By Amadej Trnkoczy."
+        }
+      ],
+      "modeled_traits": "Wrinkled oblong basal leaves taper to winged petioles; one-sided nodding umbel, inflated pale calyces and orange-throated yellow corollas."
+    }
+  ]
+}

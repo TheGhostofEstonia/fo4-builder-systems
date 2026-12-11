@@ -1,0 +1,80 @@
+{
+  "id": "11",
+  "slug": "GAZ51_11_Blue_Bed_Wood",
+  "family": "wood",
+  "roughness_base": 0.81,
+  "relief_amplitude_m": 0.0012,
+  "physical_tile_size_m": 0.7,
+  "use": "Blue-painted bed boards",
+  "subject": "Horizontal old timber grain beneath flaking medium blue paint, about 65 percent blue with exposed weathered gray brown fibers, fine linear cracks and worn patches. Continuous board surface, no plank seams, no fasteners.",
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "delivered_dimensions": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "prompt": "Use case: photorealistic-natural. Asset: one seamless square 2048x2048 basecolor texture for painting a vintage GAZ truck. Horizontal old timber grain beneath flaking medium blue paint, about 65 percent blue with exposed weathered gray brown fibers, fine linear cracks and worn patches. Continuous board surface, no plank seams, no fasteners. Straight-on orthographic close surface scan, fills every edge, even flat neutral diffuse illumination, no directional shadows, no reflections or baked highlights, no perspective. No objects, truck shape, hardware, bolts, text, watermarks, borders or collage. Physically plausible detailed surface. Seamlessly repeatable edges. Color map only.",
+  "map_method": {
+    "method": "Material-aware artistic estimates, not measured PBR or photogrammetry.",
+    "normal_convention": "DirectX tangent normals: X right, Y down; BC5 RG with positive reconstructed Z.",
+    "height_range_m": [
+      -0.0008453684276901186,
+      0.0002435391943436116
+    ],
+    "normal_min_z": 0.7528446912765503,
+    "roughness_range": [
+      0.8100000023841858,
+      0.8600000143051147
+    ],
+    "specular_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ]
+  },
+  "runtime_files": [
+    {
+      "file": "gaz51_11_blue_bed_wood_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "a0c62b0b79e3caa209421c538fc5387d83e4bb58d6e151c1aa9a8e951168f8a8"
+    },
+    {
+      "file": "gaz51_11_blue_bed_wood_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "7b5953074566657f2184cd7a837349c03c92d49b78dfd20e8e2168afe5e1f23c"
+    },
+    {
+      "file": "gaz51_11_blue_bed_wood_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "d27aafc6eec6a4719f3b598fa0512f9c5b4f95b0507a6bf30a61d995a5fa3b1b"
+    }
+  ]
+}

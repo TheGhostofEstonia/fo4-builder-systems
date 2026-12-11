@@ -1,0 +1,12 @@
+{
+  "id": "82",
+  "prompt": "Use case: photorealistic-natural. Asset: original 2048x2048 seamless game-material BASE COLOR texture. Subject: rotten fiberboard sheet, compacted tiny wood fibers swollen and loosened by repeated damp, tan and gray-brown fibrous surface, soft crumbled patches, ragged shallow divots, muted dark olive fungal discoloration and water tide marks. Fine random fiber grain rather than large wood chips or timber grain. Grounded hyperrealistic post-apocalyptic Fallout 1 inspired industrial material, subdued earthy colors. Continuous flat fullframe surface, orthographic material scan, perfectly even neutral diffuse lighting, no dramatic shadows, specular highlights, perspective, labels or borders. All edges tile seamlessly.",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1fe4d-dd85-79e0-8c07-8d55d483f507\\exec-75beb5d5-f196-409a-acb9-e693cc2fabc2.png",
+  "engine": "built-in image_gen",
+  "review": "Visually inspected for material identity, physically plausible weathering and fullframe surface composition. Some generated relief shading remains.",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "saved_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials_expansion58\\artwork\\82.png"
+}

@@ -1,0 +1,36 @@
+{
+ "label": "ab6-u_offacoustic-r1",
+ "changes": [
+  "off=Data/F4SE/Plugins/AcousticOcclusionRD.dll"
+ ],
+ "runs": [
+  {
+   "run": 1,
+   "cell": "sanctuaryext",
+   "launched": "22:46:15",
+   "data_ready_s": 25.6,
+   "command_at_s": 34.7,
+   "coc_to_ingame_s": 5.48,
+   "ce_lines": [
+    "#1 startup: 22.36 s, 0 frames shown, 0 skipped, 0.00 s inside Present, fast task wait on, texture inflate 1 MB in 0.00 s (0 MB by workers), LZ4 archive data 0 MB in 0.00 s, read 1827 MB (0 MB read ahead), string cache off, absent-string filter 1578614 walks skipped (24663 checked, 0 wrong), block lookups 7234009 hinted / 16920 walked (114824 checked, 0 wrong), lines 1339925 from buffer / 3225 by byte, link checks 53432 indexed / 0 walked, form list removals 1115 (48894788 entries compared), shader cache 9 hits / 0 compiled, INI reads 7251 cached / 0 by Windows, 7251 file checks, passes off",
+    "#2 loading_screen: 4.77 s, 18 frames shown, 0 skipped, 0.04 s inside Present, fast task wait on, texture inflate 961 MB in 0.43 s (697 MB by workers), LZ4 archive data 47 MB in 0.02 s, read 1778 MB (648 MB read ahead), string cache off, absent-string filter 17568 walks skipped (273 checked, 0 wrong), block lookups 1797560 hinted / 28172 walked (28531 checked, 0 wrong), lines 0 from buffer / 64 by byte, link checks 161 indexed / 0 walked, form list removals 562 (3789566 entries compared), shader cache 0 hits / 0 compiled, INI reads 0 cached / 0 by Windows, 0 file checks, passes off",
+    "#2 after load: 704 frames in 10.0 s, longest frame 125 ms, shader cache 13 hits / 0 compiled"
+   ],
+   "loading_screen_s": 4.77,
+   "read_mb": 1778,
+   "ce_startup_s": 22.36,
+   "after_longest_frame_ms": 125,
+   "dialogs": [
+    {
+     "title": "F4SE Plugin Loader (0.7.9)",
+     "text": "A mod you have installed contains a DLL plugin that has failed to load correctly. If a new version of Fallout was just released, the plugin needs to be updated. Please check the mod's webpage for updates. This is not a problem with F4SE.\n\nHHS.dll: disabled, incompatible with current version of the game\n\nContinuing to load may result in lost save data or other undesired behavior.\nExit game? (yes highly suggested)",
+     "answered": "No"
+    }
+   ],
+   "missing_saves": [],
+   "rewritten_by_game": [
+    "Upscaling.ini"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+  "instance": "397976-01DD84D6ECE5CE6D",
+  "runtimeVersion": "1.3.1",
+  "installedDllSHA256": "5a8fbcaab9302dee0c6529afdcd9e494cf91ecb7e53362ce21c23bbe1276685b",
+  "cell": "0x07000800",
+  "samples": 272,
+  "seconds": 59.9527,
+  "source": "water-native-samples.csv",
+  "sourceSHA256": "3d0a207acefebfa7f0755a5f2bcf60cecc231065973a7db684db4486ac041c49",
+  "expectedRings": 161,
+  "registeredRings": [
+    161
+  ],
+  "maximumSimultaneousRings": 28,
+  "current": {
+    "petal": "West02 petal 01",
+    "contactClock": 2.83521,
+    "centre": [
+      -821.001,
+      -1748.079,
+      -40.76
+    ],
+    "lifetime": 1.45,
+    "pulses": [
+      {
+        "start": 0.0,
+        "end": 0.644778,
+        "samples": 4,
+        "radiusRange": [
+          9.31118,
+          12.421
+        ],
+        "peakReadbackAlpha": 0.503644,
+        "lastReadbackAlpha": 0.0181806,
+        "hiddenBeforeAndAfter": false
+      },
+      {
+        "start": 27.4985,
+        "end": 28.6133,
+        "samples": 6,
+        "radiusRange": [
+          4.42415,
+          12.4422
+        ],
+        "peakReadbackAlpha": 0.866067,
+        "lastReadbackAlpha": 0.0134147,
+        "hiddenBeforeAndAfter": true
+      },
+      {
+        "start": 55.3181,
+        "end": 56.6337,
+        "samples": 7,
+        "radiusRange": [
+          2.58532,
+          12.4938
+        ],
+        "peakReadbackAlpha": 0.917164,
+        "lastReadbackAlpha": 0.00148487,
+        "hiddenBeforeAndAfter": true
+      }
+    ],
+    "idleSamples": 255,
+    "maxRadiusError": 5e-05,
+    "maxMaterialAlphaError": 0.0,
+    "passed": true
+  },
+  "gust": {
+    "petal": "GustEastReach petal 01",
+    "contactClock": 4.57684,
+    "centre": [
+      531.489,
+      -487.301,
+      -40.76
+    ],
+    "lifetime": 1.45,
+    "pulses": [
+      {
+        "start": 12.9,
+        "end": 14.1967,
+        "samples": 7,
+        "radiusRange": [
+          2.91252,
+          12.4951
+        ],
+        "peakReadbackAlpha": 0.911011,
+        "lastReadbackAlpha": 0.00118559,
+        "hiddenBeforeAndAfter": true
+      },
+      {
+        "start": 47.7834,
+        "end": 49.1281,
+        "samples": 7,
+        "radiusRange": [
+          1.15288,
+          12.4469
+        ],
+        "peakReadbackAlpha": 0.870609,
+        "lastReadbackAlpha": 0.0123523,
+        "hiddenBeforeAndAfter": true
+      }
+    ],
+    "idleSamples": 258,
+    "maxRadiusError": 0.0001,
+    "maxMaterialAlphaError": 1e-05,
+    "passed": true
+  },
+  "activeWaterLayers": [
+    2
+  ],
+  "waterMirror": {
+    "expectedCyclesPerSecond": -0.04625,
+    "medianCyclesPerSecond": -0.04625,
+    "maxStepError": 5e-06,
+    "passed": true
+  },
+  "waterGlints": {
+    "expectedCyclesPerSecond": -0.054000000000000006,
+    "medianCyclesPerSecond": -0.054,
+    "maxStepError": 5e-06,
+    "passed": true
+  },
+  "sampledNativeUpdateMicroseconds": {
+    "samples": 272,
+    "median": 777.0,
+    "p95": 1419.5,
+    "p99": 1797.7,
+    "max": 2412
+  },
+  "passed": true
+}

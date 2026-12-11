@@ -1,0 +1,14 @@
+{
+  "id": "13",
+  "slug": "13_chipped_paint",
+  "prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Muted military olive enamel broken into irregular chips, bone primer exposed at thin boundaries, dark steel and orange corrosion at older chips; distinct layered paint thickness. Palette: #6F7350,#B2A27B,#4B4D42. Opaque full-coverage material; no transparent background. Arrange surface features to repeat naturally at all image boundaries; no central focal object. ",
+  "opacity_mode": "OPAQUE",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1f9aa-3e70-7413-807e-1a4a75f7b4cc\\exec-585d406d-10fb-48e2-8270-b6aff5dbffc5.png",
+  "output_hint": "Generated images are saved to C:\\Users\\taavi\\.codex\\generated_images\\01a1f9aa-3e70-7413-807e-1a4a75f7b4cc as C:\\Users\\taavi\\.codex\\generated_images\\01a1f9aa-3e70-7413-807e-1a4a75f7b4cc\\exec-585d406d-10fb-48e2-8270-b6aff5dbffc5.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+  "artwork_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials49\\artwork\\13.png",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "built_in_tool": true
+}

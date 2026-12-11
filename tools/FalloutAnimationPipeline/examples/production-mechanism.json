@@ -1,0 +1,19 @@
+{
+  "kind": "mechanism",
+  "id": "FAPDoorDemo",
+  "output": "../test-output/production/mechanism",
+  "initial": "Closed",
+  "states": {
+    "Closed": {"sequence": "Closed", "next": "Opening", "duration": 0},
+    "Opening": {"sequence": "Opening", "from": "Closed", "next": "Open", "duration": 1.2},
+    "Open": {"sequence": "Open", "next": "Closing", "duration": 0},
+    "Closing": {"sequence": "Closing", "from": "Open", "next": "Closed", "duration": 1.2}
+  },
+  "parts": [
+    {"name": "Frame", "size": [4, 0.3, 3], "poses": {}},
+    {"name": "Door", "size": [1.8, 0.2, 2.5], "poses": {
+      "Closed": {"location": [0, -0.4, 0]}, "Opening": {"location": [-2, -0.4, 0]},
+      "Open": {"location": [-2, -0.4, 0]}, "Closing": {"location": [0, -0.4, 0]}
+    }}
+  ]
+}

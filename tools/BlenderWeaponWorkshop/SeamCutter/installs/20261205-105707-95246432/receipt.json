@@ -1,0 +1,48 @@
+{
+  "label": "M-7 Seam Cutter",
+  "state": "installed",
+  "files": [
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Scripts\\M7Optics.pex",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\SeamCutter\\installs\\20261205-105707-95246432\\0.before",
+      "before_sha256": "4c336427dfa64431764d8dceab0dea246665d188ccbabb1b849b0825eab8b867",
+      "after_sha256": "6d2affc23ddf990d4885cb33fac55df9003d1741f385b4be9788960f65c043b7"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Scripts\\M7ThermalController.pex",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\SeamCutter\\installs\\20261205-105707-95246432\\1.before",
+      "before_sha256": "c5ddbca43cd1594bdd4deb066ed1aa7c335534d0f22eda3c5d0c2edc5a8d4904",
+      "after_sha256": "bdf0035f90774cbd9bc3838eb4dfc82b013a99aa9cd39cebbd237c7fdeacc895"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\weapons\\M7SeamCutter\\AluminumDeposit.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\SeamCutter\\installs\\20261205-105707-95246432\\2.before",
+      "before_sha256": "bf3771ab02edf1594ac5446eda34958a0087af30247209d1a90d8d84ceebbf58",
+      "after_sha256": "d7d211ef72ae9fc7ee213af94a3c0ee1abda3810361e38e3e51e772d8e75f998"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\weapons\\M7SeamCutter\\CopperDeposit.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\SeamCutter\\installs\\20261205-105707-95246432\\3.before",
+      "before_sha256": "587692fd7e1f130d037f7103ba422924ea5677dcf3f6bf7c27879f5fc508f703",
+      "after_sha256": "8970618e7292594843b6403d1f93a4055037303b0ac501ad721c79b294955ab1"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\weapons\\M7SeamCutter\\LeadDeposit.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\SeamCutter\\installs\\20261205-105707-95246432\\4.before",
+      "before_sha256": "e2977bea1ccaff5f0fc0a5b1223e2aecf0778d866020af80d9e72c69272969f6",
+      "after_sha256": "c4c068e37d1057e9afcd8acdeee55a49279e7950f0b26c83b416882bd4d8e501"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\weapons\\M7SeamCutter\\Stream.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\SeamCutter\\installs\\20261205-105707-95246432\\5.before",
+      "before_sha256": "7860546cb482cd00b20017534dc1a0595d2d76d6f6cd339ce280fec42defb3f8",
+      "after_sha256": "37cbc360529fa5536a719b3d629e2eb4111e53d4b09ebb4eb94cf943c8095fa7"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\F4SE\\Plugins\\M7SeamCutter.dll",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\SeamCutter\\installs\\20261205-105707-95246432\\6.before",
+      "before_sha256": "808b611a4ce08f3c56d90a43b3ba6d21edea0e619c3cd58db2a2254c0e1b20dd",
+      "after_sha256": "d67b64b6993b6d0b093b4f5374e760315e4d8b841bdb1a9664fa6aa285fbabea"
+    }
+  ]
+}

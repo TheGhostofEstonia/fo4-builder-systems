@@ -1,0 +1,25 @@
+{
+  "record_counts": {
+    "TES4": 1,
+    "WRLD": 1,
+    "CELL": 4,
+    "REFR": 2,
+    "LAND": 3,
+    "GLOB": 1,
+    "ACTI": 2
+  },
+  "three_native_land_cells": true,
+  "persistent_reference_count": 2,
+  "compiled_pex": true,
+  "source_nif_unchanged": true,
+  "package_files_hash_verified": 4,
+  "dependency_scan_unresolved": [],
+  "plugin_sha256": "bf555a81615582cbcc9b964059a9cd8bd4fd33576314e0eb23524cb4266b55fb",
+  "script_sha256": "5ba700f6a3f5fbf7f368ee423540b23875f28cae3dea9745b1e371797b6982ef",
+  "pex_sha256": "46539145da913d46cd2c6e1d17345382cae9e874d13000ffcd3559da65c797aa",
+  "package_sha256": "910f434fb7d0b4aaacf8f03a905a30e35fe0e9ba426db69f9d3124ec8e1051a1",
+  "creation_kit_checked": false,
+  "gameplay_verified": false,
+  "rendered_nif_streaming_verified": false,
+  "passenger_carrying_verified": false
+}

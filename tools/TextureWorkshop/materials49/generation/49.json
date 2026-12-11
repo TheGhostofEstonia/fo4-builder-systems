@@ -1,0 +1,23 @@
+{
+  "id": "49",
+  "slug": "49_root_intrusion",
+  "prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Thin branching woody roots invading cracks across aged gray concrete, tapered organic branch junctions, bark fibers and dark accumulated soil alongside roots; restrained dead moss traces. Palette: #7E795D,#A69370,#514F39. Opaque full-coverage material; no transparent background. Arrange surface features to repeat naturally at all image boundaries; no central focal object. ",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1f9a8-66ad-75c0-8519-1fdcc17837bc\\exec-203283ef-5781-4c29-9998-80ff0dc55ab5.png",
+  "saved_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials49\\artwork\\49.png",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "engine": "built-in image_gen.imagegen",
+  "native_artwork_unchanged": true,
+  "mode": "RGB",
+  "alpha_range": null,
+  "transparent_background_requested": false,
+  "review": "Accepted: fine branching woody roots follow paving cracks, muted mineral palette and restrained moss. Root relief must be separated from dark recessed cracks.",
+  "delivery_resolution": [
+    2048,
+    2048
+  ],
+  "resampling_required": true,
+  "sha256": "dd4d0531e1c1bcd3cbce40f21a8529290ad44eb03638bcf836bfa819901ee8f4"
+}

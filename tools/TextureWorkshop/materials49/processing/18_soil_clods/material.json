@@ -1,0 +1,141 @@
+{
+  "id": "18",
+  "stencil_file": "18_soil_clods.png",
+  "stencil_name": "Soil clods",
+  "material_key": "soil_clods",
+  "material_name": "Compacted Wasteland Soil",
+  "substrate": "dry mineral soil and clay clods",
+  "palette": [
+    "#71634A",
+    "#9D8965",
+    "#4F4D3B"
+  ],
+  "description": "Compact dry brown soil with angular friable clods, silt between clods, sparse stone grit and organic flecks; varied natural cluster sizes and occasional shrinkage cracks.",
+  "resolution": [
+    2048,
+    2048
+  ],
+  "texture_span_m": 1.0,
+  "suggested_relief_range_m": 0.006,
+  "source_stencil_relief_m": 0.004,
+  "orientation": "Free rotation",
+  "surface_mode": "opaque",
+  "alpha_mode": "OPAQUE",
+  "alpha_threshold": 0,
+  "two_sided": false,
+  "tiling_intent": "repeatable surface; verify edges before claiming seamless",
+  "roughness_base": 0.95,
+  "roughness_range": [
+    0.78,
+    0.99
+  ],
+  "specular_base": 0.03,
+  "specular_range": [
+    0.015,
+    0.048
+  ],
+  "emittance_multiplier": 0,
+  "maps": {
+    "basecolor": {
+      "encoding": "sRGB RGB; add linear alpha for cutout",
+      "dds": "BC7_UNORM_SRGB",
+      "runtime_slot": "diffuse"
+    },
+    "normal_dx": {
+      "encoding": "linear tangent-space DirectX; +Y down",
+      "dds": "BC5_UNORM",
+      "runtime_slot": "normal"
+    },
+    "smoothspec": {
+      "encoding": "linear R=scalar specular; G=1-roughness; B unused",
+      "dds": "BC5_UNORM",
+      "runtime_slot": "smoothspec"
+    },
+    "height": {
+      "encoding": "linear normalized grayscale, preferably 16-bit PNG",
+      "role": "authoring only; not assigned to generic runtime displacement"
+    },
+    "roughness": {
+      "encoding": "linear grayscale PNG",
+      "role": "authoring; converted into smoothspec G"
+    },
+    "specular": {
+      "encoding": "linear grayscale PNG",
+      "role": "authoring; packed into smoothspec R"
+    }
+  },
+  "map_design_notes": "Separate material regions where possible. Height follows physical relief, never image brightness alone. Normal uses relief and physical span; tune subtly. Specular/roughness follow substrate and weathering, not just global grayscale. All numeric settings are artistic starting points, not measured BRDF values.",
+  "image_prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Compact dry brown soil with angular friable clods, silt between clods, sparse stone grit and organic flecks; varied natural cluster sizes and occasional shrinkage cracks. Palette: #71634A,#9D8965,#4F4D3B. Opaque full-coverage material; no transparent background. Arrange surface features to repeat naturally at all image boundaries; no central focal object. ",
+  "slug": "18_soil_clods",
+  "opacity_mode": "OPAQUE",
+  "prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Compact dry brown soil with angular friable clods, silt between clods, sparse stone grit and organic flecks; varied natural cluster sizes and occasional shrinkage cracks. Palette: #71634A,#9D8965,#4F4D3B. Opaque full-coverage material; no transparent background. Arrange surface features to repeat naturally at all image boundaries; no central focal object. ",
+  "base_roughness": 0.95,
+  "base_specular": 0.03,
+  "relief_amplitude_m": 0.006,
+  "physical_tile_size_m": 1.0,
+  "family": "ground",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Joint or impression recesses selected by local contrast; granular surface detail.",
+    "height_min_m": -0.004623446147888899,
+    "height_max_m": 0.00021538037981372327,
+    "slope_scale": 1.0,
+    "normal_min_z": 0.48626071214675903,
+    "roughness_range": [
+      0.9449999928474426,
+      0.9900000095367432
+    ],
+    "specular_range": [
+      0.14999999105930328,
+      0.14999999105930328
+    ],
+    "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+    "alpha_coverage_at_128": 1.0,
+    "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+  },
+  "runtime_files": [
+    {
+      "file": "18_soil_clods_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "1b69fa8c22f6a040443e8525429f5666725d03bb162c602f9b28955054f5ee87"
+    },
+    {
+      "file": "18_soil_clods_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "ce8f0a326814cebdfefc057de09cd2ed3399e513b1ef1f0d344039c2c5ee4d54"
+    },
+    {
+      "file": "18_soil_clods_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "39ffea812c6ca841952c7ac3f2251f3af3e81e78fe41fa1d2512187f2dba7c29"
+    }
+  ],
+  "source_sha256": "0b0f59d8403d2c11627beaa43384efd46da96c5db58dfcd1aafcb39b7d9a532c"
+}

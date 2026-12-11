@@ -1,0 +1,60 @@
+{
+  "version": "2.13.0",
+  "archive": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\texture-performance\\texture_workshop-2.13.0.zip",
+  "packaged_files": 135,
+  "changed_files": [
+    "MASK_MEMORY_GUIDE.txt",
+    "USER_GUIDE.txt",
+    "__init__.py",
+    "mask_memory.py",
+    "material_paint.py",
+    "paint_uv.py",
+    "ui.py"
+  ],
+  "unit_tests": {
+    "passed": 19,
+    "total": 19
+  },
+  "scene": {
+    "file": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\GarbageTruck\\Truck_GarbageTruck_Weathered.blend",
+    "optimize": {
+      "images": 422,
+      "before_mb": 3365.0,
+      "after_mb": 1888.27734375,
+      "flat": 12,
+      "unseen": 0,
+      "detail": 40,
+      "kept": 370,
+      "bypassed": 3,
+      "shared": 92,
+      "seconds": 89.1
+    },
+    "compare": {
+      "rear": {
+        "psnr_db": 68.36,
+        "max_step": 6.0,
+        "pixels_over_2_steps_pct": 0.002
+      },
+      "wide": {
+        "psnr_db": 72.77,
+        "max_step": 3.0,
+        "pixels_over_2_steps_pct": 0.001
+      }
+    },
+    "exact_restore": [
+      [
+        "TW | TR_Garb_Body Wind Sand mask",
+        true
+      ],
+      [
+        "TW | TR_Garb_Tailgate Wind Sand mask",
+        true
+      ],
+      [
+        "TW | TR_Garb_Body Bullet Impact mask",
+        true
+      ]
+    ]
+  },
+  "backup": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\texture-performance\\original-2.12.3"
+}

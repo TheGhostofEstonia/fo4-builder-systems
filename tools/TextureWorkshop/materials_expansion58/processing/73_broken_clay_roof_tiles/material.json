@@ -1,0 +1,82 @@
+{
+  "id": "73",
+  "proposal_id": 58,
+  "slug": "73_broken_clay_roof_tiles",
+  "material_key": "broken_clay_roof_tiles",
+  "material_name": "Broken Clay Roof Tiles",
+  "family": "ceramic",
+  "roughness_base": 0.78,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 1.1,
+  "relief_amplitude_m": 0.018,
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Smooth intact glaze, rough exposed chips and fine recessed cracks; tile relief is an approximation.",
+    "relief_range_m": 0.018,
+    "roughness_range": [
+      0.7799999713897705,
+      0.9900000095367432
+    ],
+    "specular_strength_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+  },
+  "runtime_files": [
+    {
+      "file": "73_broken_clay_roof_tiles_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "eb7f05652d8fb4bacc1d9e13efabf3ea392c528296d255bca7299276c310e815"
+    },
+    {
+      "file": "73_broken_clay_roof_tiles_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "5604a857638badf87705169750fddc3317e61142f33cc792e00473f2729fd7bf"
+    },
+    {
+      "file": "73_broken_clay_roof_tiles_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "c2aa2c755bacc96b0784de6773baae9ca6266b7ed52eec59f6129c174158a5a2"
+    }
+  ],
+  "source_sha256": "917ca7a1e0814ba264ebbce27adfe9434e45467c3059e3e85de80f5737878e35",
+  "prompt": "Use case: photorealistic-natural. Asset: square 2048x2048 seamless game-material BASE COLOR texture. Subject: overlapping rows of neglected terracotta clay roof tiles, warm desaturated burnt sienna, old brown-red glaze worn to pale porous ceramic at chipped edges, small broken corners and hairline cracks, chalk and dirty moss remnants in joints. Hyperrealistic grounded material ageing, Fallout 1 inspired earthy retrofuturistic industrial architecture, original design. Surface fills fullframe, straight-on orthographic planar scan; regular staggered tile rows continuing through opposite edges. Flat even diffuse neutral illumination for albedo, no directional lighting, shadows, strong highlights, perspective, roof scene, background, text or border."
+}

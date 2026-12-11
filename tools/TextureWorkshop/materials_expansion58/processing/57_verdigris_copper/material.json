@@ -1,0 +1,82 @@
+{
+  "id": "57",
+  "proposal_id": 22,
+  "slug": "57_verdigris_copper",
+  "material_key": "verdigris_copper",
+  "material_name": "Verdigris Copper",
+  "family": "metal",
+  "roughness_base": 0.58,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 0.6,
+  "relief_amplitude_m": 0.0006,
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Conductive exposed regions use stronger specular; patina, rust and protective coatings are rougher dielectric layers.",
+    "relief_range_m": 0.0006,
+    "roughness_range": [
+      0.3595999777317047,
+      0.934999942779541
+    ],
+    "specular_strength_range": [
+      0.20000000298023224,
+      0.8500000238418579
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+  },
+  "runtime_files": [
+    {
+      "file": "57_verdigris_copper_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "03fc1fdd60452fa700e4beae38f2784a308810d98f42f5b0a9cf9e3f9b7274a2"
+    },
+    {
+      "file": "57_verdigris_copper_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "e89d46710e93000d16bc1a0f63748f0a265bb59467fc32fdec2be471df53cbdf"
+    },
+    {
+      "file": "57_verdigris_copper_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "30ff0256999aae63552751f9e7fc89cb390817071a9ce86677ba8a3465a4ed66"
+    }
+  ],
+  "source_sha256": "0e83ec8e73bb507049af14ea09526101002d25108a8a75f9d3fd1a03d7379821",
+  "prompt": "Use case: photorealistic-natural. One original 2048x2048 square game-material BASE COLOR scan of VERDIGRIS COPPER. Continuous aged copper sheet with naturally irregular mottled turquoise and muted green carbonate patina, reddish-brown exposed copper islands and darker brown oxide boundary zones, fine scratches and scattered tiny corrosion pits. Physically plausible real-life chemistry appearance, rich dense microdetail, grounded retrofuturistic industrial wasteland inspired by Fallout 1. Full-frame planar orthographic scan, seamless edges, even flat neutral diffuse illumination. Absolutely no baked specular reflections or bright metallic glints, no directional shadow, lighting gradient, perspective, seams, objects, border, text or collage. Patina is powdery and variable, exposed copper has subtle warm color."
+}

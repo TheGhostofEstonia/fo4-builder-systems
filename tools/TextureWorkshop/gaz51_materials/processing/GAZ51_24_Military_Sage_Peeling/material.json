@@ -1,0 +1,80 @@
+{
+  "id": "24",
+  "slug": "GAZ51_24_Military_Sage_Peeling",
+  "family": "coated_metal",
+  "roughness_base": 0.86,
+  "relief_amplitude_m": 0.0007,
+  "physical_tile_size_m": 0.6,
+  "use": "Derelict pale green shelter/body panels",
+  "subject": "Old pale sage mint green enamel #94a58d peeling from metal, irregular layered flakes exposing red oxide primer, brown rust and dull gray steel. About 60 percent muted green remains. Realistic varied natural chips, not stylized camouflage.",
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "delivered_dimensions": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "prompt": "Use case: photorealistic-natural. Asset: one seamless square 2048x2048 BASE COLOR texture for painting an old military GAZ-51 truck. Old pale sage mint green enamel #94a58d peeling from metal, irregular layered flakes exposing red oxide primer, brown rust and dull gray steel. About 60 percent muted green remains. Realistic varied natural chips, not stylized camouflage. Straight-on orthographic close surface scan filling every edge, even flat neutral diffuse illumination. No directional shadows, reflections or baked highlights. No perspective, truck shape, hardware, bolts, panel seams, text, markings, watermarks, borders or collage. Physically plausible fine surface detail with restrained wear. Seamlessly repeatable edges. Color map only.",
+  "map_method": {
+    "method": "Material-aware artistic estimates, not measured PBR or photogrammetry.",
+    "normal_convention": "DirectX tangent normals: X right, Y down; BC5 RG with positive reconstructed Z.",
+    "height_range_m": [
+      -8.478797826683149e-05,
+      0.00022762161097489297
+    ],
+    "normal_min_z": 0.9633705615997314,
+    "roughness_range": [
+      0.8600000143051147,
+      0.9900000095367432
+    ],
+    "specular_range": [
+      0.20000000298023224,
+      0.6549999713897705
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ]
+  },
+  "runtime_files": [
+    {
+      "file": "gaz51_24_military_sage_peeling_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "582912f87b37b6fa97de83fbdde1692d26baa0481dc9e32f9a07d425656293bd"
+    },
+    {
+      "file": "gaz51_24_military_sage_peeling_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "035a67c84c755d58dff97bdaa9b4d195924a74f6292f315ad2a61a206ab733ea"
+    },
+    {
+      "file": "gaz51_24_military_sage_peeling_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "246363a5d53e4199aa35229089d54fbc732ae3137171362f7233d9980efe6b98"
+    }
+  ]
+}

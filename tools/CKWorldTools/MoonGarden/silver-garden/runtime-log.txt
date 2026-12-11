@@ -1,0 +1,9 @@
+Moon Garden native runtime 1.0.4
+DMUI page 1 result 0
+garden 1
+local 17:9:30 degrees 57.001 154.75 worldDegrees 57.001 154.75 loaded 1 1 play 1 atlasResult 0 region 0x0 frames 0 sprites 0
+local 17:9:40 degrees 58.0419 154.837 worldDegrees 58.0419 154.837 loaded 1 1 play 1 atlasResult 0 region 1904x1184 frames 705 sprites 32
+local 17:9:50 degrees 59.0722 154.923 worldDegrees 59.0722 154.923 loaded 1 1 play 1 atlasResult 0 region 1904x1184 frames 1398 sprites 32
+garden 0
+garden 1
+local 17:11:5 degrees 66.5761 155.548 worldDegrees 66.5761 155.548 loaded 1 1 play 1 atlasResult 0 region 1904x1184 frames 6379 sprites 32

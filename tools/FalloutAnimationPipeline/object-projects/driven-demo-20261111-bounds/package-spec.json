@@ -1,0 +1,18 @@
+{
+  "data_root": "Data",
+  "files": [
+    "FAPDriven_DrivenDemo.esp",
+    "Scripts\\FAPDriverLever_DrivenDemo.pex",
+    "Scripts\\FAPDriver_DrivenDemo.pex",
+    "Scripts\\FAPExperimentStart_DrivenDemo.pex",
+    "Scripts\\Source\\User\\FAPDriverLever_DrivenDemo.psc",
+    "Scripts\\Source\\User\\FAPDriver_DrivenDemo.psc",
+    "Scripts\\Source\\User\\FAPExperimentStart_DrivenDemo.psc",
+    "Meshes\\FAPDriven\\DrivenDemo\\Control.nif",
+    "Meshes\\FAPDriven\\DrivenDemo\\Train.nif"
+  ],
+  "external_dependencies": [
+    "Fallout4.esm",
+    "FAPAnimationLab.esp"
+  ]
+}

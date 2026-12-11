@@ -1,0 +1,1677 @@
+{
+  "gustENE": [
+    0.8412,
+    0.5407
+  ],
+  "durationSeconds": 22.0,
+  "reaches": [
+    {
+      "id": "GustEastReach",
+      "sourceRef": "0x945",
+      "tracks": [
+        {
+          "node": "GustEastReach petal 01",
+          "sourceGroup": "Bough01_Blossoms",
+          "triangle": 374,
+          "flowerUV": [
+            0.199707,
+            0.399414
+          ],
+          "source": [
+            360.72,
+            -597.06,
+            161.83
+          ],
+          "releaseSec": 0.278,
+          "contactSec": 4.577,
+          "landing": [
+            531.49,
+            -487.3,
+            -40.7
+          ],
+          "driftEnd": [
+            694.93,
+            -134.3,
+            -40.7
+          ],
+          "hiddenSec": 18.956,
+          "ripple": {
+            "petal": "GustEastReach petal 01",
+            "node": "GustEastReach petal 01 ripple",
+            "centre": [
+              531.489,
+              -487.301,
+              -40.76
+            ],
+            "contactClock": 4.57684,
+            "lifetime": 1.45,
+            "maximumRadius": 12.5,
+            "authoredRadius": 9,
+            "idleOpacity": 0,
+            "clockSource": "petal native interpolator"
+          }
+        },
+        {
+          "node": "GustEastReach petal 02",
+          "sourceGroup": "Spray06_Blossoms",
+          "triangle": 2,
+          "flowerUV": [
+            0.284668,
+            0.5
+          ],
+          "source": [
+            382.81,
+            -603.41,
+            255.28
+          ],
+          "releaseSec": 0.558,
+          "contactSec": 5.372,
+          "landing": [
+            553.58,
+            -493.65,
+            -40.7
+          ],
+          "driftEnd": [
+            608.64,
+            -378.72,
+            -40.66
+          ],
+          "hiddenSec": 18.974,
+          "ripple": {
+            "petal": "GustEastReach petal 02",
+            "node": "GustEastReach petal 02 ripple",
+            "centre": [
+              553.578,
+              -493.651,
+              -40.76
+            ],
+            "contactClock": 5.37184,
+            "lifetime": 1.45,
+            "maximumRadius": 12.5,
+            "authoredRadius": 9,
+            "idleOpacity": 0,
+            "clockSource": "petal native interpolator"
+          },
+          "eddy": {
+            "pocket": "Cherry Bank",
+            "center": [
+              550.9,
+              -447.93,
+              -40.7
+            ],
+            "axes": [
+              13.195,
+              16.098
+            ],
+            "approachSec": 2.45,
+            "orbitSec": 8.932,
+            "lapSec": 8.757,
+            "measuredTurns": 0.993,
+            "rotation": "counterclockwise",
+            "exit": [
+              611.1,
+              -371.7
+            ],
+            "minDepthM": 0.258
+          }
+        },
+        {
+          "node": "GustEastReach petal 03",
+          "sourceGroup": "Bough01_Blossoms",
+          "triangle": 283,
+          "flowerUV": [
+            0.328125,
+            0.327148
+          ],
+          "source": [
+            373.61,
+            -577.94,
+            197.13
+          ],
+          "releaseSec": 0.802,
+          "contactSec": 5.41,
+          "landing": [
+            544.38,
+            -468.17,
+            -40.7
+          ],
+          "driftEnd": [
+            673.89,
+            -185.73,
+            -40.69
+          ],
+          "hiddenSec": 19.847,
+          "ripple": {
+            "petal": "GustEastReach petal 03",
+            "node": "GustEastReach petal 03 ripple",
+            "centre": [
+              544.377,
+              -468.174,
+              -40.76
+            ],
+            "contactClock": 5.40979,
+            "lifetime": 1.45,
+            "maximumRadius": 12.5,
+            "authoredRadius": 9,
+            "idleOpacity": 0,
+            "clockSource": "petal native interpolator"
+          }
+        },
+        {
+          "node": "GustEastReach petal 04",
+          "sourceGroup": "Bough06_Blossoms",
+          "triangle": 166,
+          "flowerUV": [
+            0.284668,
+            0.5
+          ],
+          "source": [
+            383.78,
+            -562.25,
+            204.34
+          ],
+          "releaseSec": 1.175,
+          "contactSec": 5.924,
+          "landing": [
+            554.55,
+            -452.49,
+            -40.7
+          ],
+          "driftEnd": [
+            616.56,
+            -367.63,
+            -40.77
+          ],
+          "hiddenSec": 21.419,
+          "ripple": {
+            "petal": "GustEastReach petal 04",
+            "node": "GustEastReach petal 04 ripple",
+            "centre": [
+              554.549,
+              -452.487,
+              -40.76
+            ],
+            "contactClock": 5.9236,
+            "lifetime": 1.45,
+            "maximumRadius": 12.5,
+            "authoredRadius": 9,
+            "idleOpacity": 0,
+            "clockSource": "petal native interpolator"
+          },
+          "eddy": {
+            "pocket": "Cherry Bank",
+            "center": [
+              551.648,
+              -450.163,
+              -40.7
+            ],
+            "axes": [
+              15.123,
+              19.131
+            ],
+            "approachSec": 2.55,
+            "orbitSec": 10.665,
+            "lapSec": 9.996,
+            "measuredTurns": 1.044,
+            "rotation": "counterclockwise",
+            "exit": [
+              617.4,
+              -364.7
+            ],
+            "minDepthM": 0.254
+          }
+        },
+        {
+          "node": "GustEastReach petal 05",
+          "sourceGroup": "Bough06_Blossoms",
+          "triangle": 190,
+          "flowerUV": [
+            0.284668,
+            0.5
+          ],
+          "source": [
+            385.8,
+            -541.55,
+            191.55
+          ],
+          "releaseSec": 1.41,
+          "contactSec": 6.001,
+          "landing": [
+            556.56,
+            -431.79,
+            -40.7
+          ],
+          "driftEnd": [
+            690.97,
+            -154.52,
+            -40.74
+          ],
+          "hiddenSec": 19.546,
+          "ripple": {
+            "petal": "GustEastReach petal 05",
+            "node": "GustEastReach petal 05 ripple",
+            "centre": [
+              556.561,
+              -431.792,
+              -40.76
+            ],
+            "contactClock": 6.001,
+            "lifetime": 1.45,
+            "maximumRadius": 12.5,
+            "authoredRadius": 9,
+            "idleOpacity": 0,
+            "clockSource": "petal native interpolator"
+          }
+        },
+        {
+          "node": "GustEastReach petal 06",
+          "sourceGroup": "Bough06_Blossoms",
+          "triangle": 675,
+          "flowerUV": [
+            0.328125,
+            0.327148
+          ],
+          "source": [
+            437.35,
+            -597.47,
+            218.84
+          ],
+          "releaseSec": 1.661,
+          "contactSec": 6.411,
+          "landing": [
+            522.73,
+            -542.59,
+            -40.7
+          ],
+          "driftEnd": [
+            635.73,
+            -290.34,
+            -40.73
+          ],
+          "hiddenSec": 19.05,
+          "ripple": {
+            "petal": "GustEastReach petal 06",
+            "node": "GustEastReach petal 06 ripple",
+            "centre": [
+              522.734,
+              -542.585,
+              -40.76
+            ],
+            "contactClock": 6.41087,
+            "lifetime": 1.45,
+            "maximumRadius": 12.5,
+            "authoredRadius": 9,
+            "idleOpacity": 0,
+            "clockSource": "petal native interpolator"
+          }
+        },
+        {
+          "node": "GustEastReach petal 07",
+          "sourceGroup": "Bough06_Blossoms",
+          "triangle": 474,
+          "flowerUV": [
+            0.199707,
+            0.399414
+          ],
+          "source": [
+            417.75,
+            -613.06,
+            223.09
+          ],
+          "releaseSec": 1.973,
+          "contactSec": 6.707,
+          "landing": [
+            541.41,
+            -533.58,
+            -40.7
+          ],
+          "driftEnd": [
+            681.42,
+            -229.4,
+            -40.63
+          ],
+          "hiddenSec": 20.31,
+          "ripple": {
+            "petal": "GustEastReach petal 07",
+            "node": "GustEastReach petal 07 ripple",
+            "centre": [
+              541.409,
+              -533.58,
+              -40.76
+            ],
+            "contactClock": 6.70731,
+            "lifetime": 1.45,
+            "maximumRadius": 12.5,
+            "authoredRadius": 9,
+            "idleOpacity": 0,
+            "clockSource": "petal native interpolator"
+          }
+        },
+        {
+          "node": "GustEastReach petal 08",
+          "sourceGroup": "Bough01_Blossoms",
+          "triangle": 54,
+          "flowerUV": [
+            0.284668,
+            0.5
+          ],
+          "source": [
+            385.13,
+            -556.03,
+            189.13
+          ],
+          "releaseSec": 2.342,
+          "contactSec": 6.843,
+          "landing": [
+            555.89,
+            -446.27,
+            -40.7
+          ],
+          "driftEnd": [
+            620.05,
+            -365.5,
+            -40.63
+          ],
+          "hiddenSec": 19.611,
+          "ripple": {
+            "petal": "GustEastReach petal 08",
+            "node": "GustEastReach petal 08 ripple",
+            "centre": [
+              555.892,
+              -446.267,
+              -40.76
+            ],
+            "contactClock": 6.84251,
+            "lifetime": 1.45,
+            "maximumRadius": 12.5,
+            "authoredRadius": 9,
+            "idleOpacity": 0,
+            "clockSource": "petal native interpolator"
+          },
+          "eddy": {
+            "pocket": "Cherry Bank",
+            "center": [
+              549.548,
+              -452.266,
+              -40.7
+            ],
+            "axes": [
+              17.052,
+              22.338
+            ],
+            "approachSec": 2.65,
+            "orbitSec": 7.779,
+            "lapSec": 6.983,
+            "measuredTurns": 1.038,
+            "rotation": "counterclockwise",
+            "exit": [
+              623.7,
+              -357.7
+            ],
+            "minDepthM": 0.226
+          }
+        },
+        {
+          "node": "GustEastReach petal 09",
+          "sourceGroup": "Bough06_Blossoms",
+          "triangle": 450,
+          "flowerUV": [
+            0.199707,
+            0.399414
+          ],
+          "source": [
+            386.21,
+            -599.78,
+            212.02
+          ],
+          "releaseSec": 2.627,
+          "contactSec": 7.084,
+          "landing": [
+            556.97,
+            -490.02,
+            -40.7
+          ],
+          "driftEnd": [
+            664.84,
+            -231.17,
+            -40.64
+          ],
+          "hiddenSec": 19.186,
+          "ripple": {
+            "petal": "GustEastReach petal 09",
+            "node": "GustEastReach petal 09 ripple",
+            "centre": [
+              556.969,
+              -490.023,
+              -40.76
+            ],
+            "contactClock": 7.08446,
+            "lifetime": 1.45,
+            "maximumRadius": 12.5,
+            "authoredRadius": 9,
+            "idleOpacity": 0,
+            "clockSource": "petal native interpolator"
+          }
+        }
+      ]
+    },
+    {
+      "id": "GustEastShrine",
+      "sourceRef": "0x946",
+      "tracks": [
+        {
+          "node": "GustEastShrine petal 01",
+          "sourceGroup": "Bough01_Blossoms",
+          "triangle": 1018,
+          "flowerUV": [
+            0.199707,
+            0.399414
+          ],
+          "source": [
+            713.78,
+            86.33,
+            286.03
+          ],
+          "releaseSec": 0.209,
+          "contactSec": 5.118,
+          "landing": [
+            837.44,
+            165.82,
+            -40.7
+          ],
+          "driftEnd": [
+            928.54,
+            448.93,
+            -40.71
+          ],
+          "hiddenSec": 19.669,
+          "ripple": {
+            "petal": "GustEastShrine petal 01",
+            "node": "GustEastShrine petal 01 ripple",
+            "centre": [
+              837.439,
+              165.817,
+              -40.76
+            ],
+            "contactClock": 5.11756,
+            "lifetime": 1.45,
+            "maximumRadius": 12.5,
+            "authoredRadius": 9,
+            "idleOpacity": 0,
+            "clockSource": "petal native interpolator"
+          }
+        },
+        {
+          "node": "GustEastShrine petal 02",
+          "sourceGroup": "Spray01_Blossoms",
+          "triangle": 970,
+          "flowerUV": [
+            0.199707,
+            0.399414
+          ],
+          "source": [
+            684.34,
+            75.77,
+            328.1
+          ],
+          "releaseSec": 0.546,
+          "contactSec": 5.704,
+          "landing": [
+            855.11,
+            185.54,
+            -40.7
+          ],
+          "driftEnd": [
+            932.2,
+            474.6,
+            -40.65
+          ],
+          "hiddenSec": 20.416,
+          "ripple": {
+            "petal": "GustEastShrine petal 02",
+            "node": "GustEastShrine petal 02 ripple",
+            "centre": [
+              855.106,
+              185.537,
+              -40.76
+            ],
+            "contactClock": 5.70429,
+            "lifetime": 1.45,
+            "maximumRadius": 12.5,
+            "authoredRadius": 9,
+            "idleOpacity": 0,
+            "clockSource": "petal native interpolator"
+          }
+        },
+        {
+          "node": "GustEastShrine petal 03",
+          "sourceGroup": "Spray01_Blossoms",
+          "triangle": 914,
+          "flowerUV": [
+            0.199707,
+            0.399414
+          ],
+          "source": [
+            664.81,
+            57.67,
+            351.66
+          ],
+          "releaseSec": 0.866,
+          "contactSec": 6.609,
+          "landing": [
+            835.58,
+            167.43,
+            -40.7
+          ],
+          "driftEnd": [
+            929.88,
+            475.57,
+            -40.76
+          ],
+          "hiddenSec": 21.488,
+          "ripple": {
+            "petal": "GustEastShrine petal 03",
+            "node": "GustEastShrine petal 03 ripple",
+            "centre": [
+              835.576,
+              167.432,
+              -40.76
+            ],
+            "contactClock": 6.60879,
+            "lifetime": 1.45,
+            "maximumRadius": 12.5,
+            "authoredRadius": 9,
+            "idleOpacity": 0,
+            "clockSource": "petal native interpolator"
+          }
+        },
+        {
+          "node": "GustEastShrine petal 04",
+          "sourceGroup": "Spray01_Blossoms",
+          "triangle": 1002,
+          "flowerUV": [
+            0.284668,
+            0.5
+          ],
+          "source": [
+            705.66,
+            84.47,
+            303.66
+          ],
+          "releaseSec": 1.179,
+          "contactSec": 6.162,
+          "landing": [
+            876.43,
+            194.24,
+            -40.7
+          ],
+          "driftEnd": [
+            942.59,
+            449.83,
+            -40.76
+          ],
+          "hiddenSec": 18.937,
+          "ripple": {
+            "petal": "GustEastShrine petal 04",
+            "node": "GustEastShrine petal 04 ripple",
+            "centre": [
+              876.428,
+              194.236,
+              -40.76
+            ],
+            "contactClock": 6.16247,
+            "lifetime": 1.45,
+            "maximumRadius": 12.5,
+            "authoredRadius": 9,
+            "idleOpacity": 0,
+            "clockSource": "petal native interpolator"
+          }
+        },
+        {
+          "node": "GustEastShrine petal 05",
+          "sourceGroup": "Spray01_Blossoms",
+          "triangle": 966,
+          "flowerUV": [
+            0.284668,
+            0.5
+          ],
+          "source": [
+            678.19,
+            55.81,
+            332.5
+          ],
+          "releaseSec": 1.409,
+          "contactSec": 6.972,
+          "landing": [
+            848.96,
+            165.57,
+            -40.7
+          ],
+          "driftEnd": [
+            936.71,
+            470.09,
+            -40.76
+          ],
+          "hiddenSec": 20.798,
+          "ripple": {
+            "petal": "GustEastShrine petal 05",
+            "node": "GustEastShrine petal 05 ripple",
+            "centre": [
+              848.956,
+              165.57,
+              -40.76
+            ],
+            "contactClock": 6.9724,
+            "lifetime": 1.45,
+            "maximumRadius": 12.5,
+            "authoredRadius": 9,
+            "idleOpacity": 0,
+            "clockSource": "petal native interpolator"
+          }
+        },
+        {
+          "node": "GustEastShrine petal 06",
+          "sourceGroup": "Spray06_Blossoms",
+          "triangle": 990,
+          "flowerUV": [
+            0.284668,
+            0.5
+          ],
+          "source": [
+            669.84,
+            42.14,
+            322.11
+          ],
+          "releaseSec": 1.708,
+          "contactSec": 6.854,
+          "landing": [
+            840.61,
+            151.9,
+            -40.7
+          ],
+          "driftEnd": [
+            916.43,
+            408.45,
+            -40.77
+          ],
+          "hiddenSec": 19.634,
+          "ripple": {
+            "petal": "GustEastShrine petal 06",
+            "node": "GustEastShrine petal 06 ripple",
+            "centre": [
+              840.608,
+              151.901,
+              -40.76
+            ],
+            "contactClock": 6.85386,
+            "lifetime": 1.45,
+            "maximumRadius": 12.5,
+            "authoredRadius": 9,
+            "idleOpacity": 0,
+            "clockSource": "petal native interpolator"
+          }
+        },
+        {
+          "node": "GustEastShrine petal 07",
+          "sourceGroup": "Bough01_Blossoms",
+          "triangle": 1022,
+          "flowerUV": [
+            0.199707,
+            0.399414
+          ],
+          "source": [
+            699.83,
+            116.72,
+            303.18
+          ],
+          "releaseSec": 2.063,
+          "contactSec": 7.441,
+          "landing": [
+            870.59,
+            226.49,
+            -40.7
+          ],
+          "driftEnd": [
+            931.07,
+            459.13,
+            -40.66
+          ],
+          "hiddenSec": 19.303,
+          "ripple": {
+            "petal": "GustEastShrine petal 07",
+            "node": "GustEastShrine petal 07 ripple",
+            "centre": [
+              870.593,
+              226.487,
+              -40.76
+            ],
+            "contactClock": 7.44124,
+            "lifetime": 1.45,
+            "maximumRadius": 12.5,
+            "authoredRadius": 9,
+            "idleOpacity": 0,
+            "clockSource": "petal native interpolator"
+          }
+        },
+        {
+          "node": "GustEastShrine petal 08",
+          "sourceGroup": "Bough01_Blossoms",
+          "triangle": 1034,
+          "flowerUV": [
+            0.199707,
+            0.399414
+          ],
+          "source": [
+            697.77,
+            137.07,
+            331.38
+          ],
+          "releaseSec": 2.322,
+          "contactSec": 7.875,
+          "landing": [
+            868.53,
+            246.83,
+            -40.7
+          ],
+          "driftEnd": [
+            941.87,
+            562.05,
+            -40.66
+          ],
+          "hiddenSec": 20.738,
+          "ripple": {
+            "petal": "GustEastShrine petal 08",
+            "node": "GustEastShrine petal 08 ripple",
+            "centre": [
+              868.533,
+              246.833,
+              -40.76
+            ],
+            "contactClock": 7.87469,
+            "lifetime": 1.45,
+            "maximumRadius": 12.5,
+            "authoredRadius": 9,
+            "idleOpacity": 0,
+            "clockSource": "petal native interpolator"
+          }
+        },
+        {
+          "node": "GustEastShrine petal 09",
+          "sourceGroup": "Spray01_Blossoms",
+          "triangle": 938,
+          "flowerUV": [
+            0.328125,
+            0.327148
+          ],
+          "source": [
+            665.37,
+            42.83,
+            339.32
+          ],
+          "releaseSec": 2.569,
+          "contactSec": 8.089,
+          "landing": [
+            836.13,
+            152.6,
+            -40.7
+          ],
+          "driftEnd": [
+            924.45,
+            419.22,
+            -40.68
+          ],
+          "hiddenSec": 19.515,
+          "ripple": {
+            "petal": "GustEastShrine petal 09",
+            "node": "GustEastShrine petal 09 ripple",
+            "centre": [
+              836.131,
+              152.597,
+              -40.76
+            ],
+            "contactClock": 8.08934,
+            "lifetime": 1.45,
+            "maximumRadius": 12.5,
+            "authoredRadius": 9,
+            "idleOpacity": 0,
+            "clockSource": "petal native interpolator"
+          }
+        }
+      ]
+    },
+    {
+      "id": "GustWestEntry",
+      "sourceRef": "0x94b",
+      "tracks": [
+        {
+          "node": "GustWestEntry petal 01",
+          "sourceGroup": "Bough01_Blossoms",
+          "triangle": 398,
+          "flowerUV": [
+            0.328125,
+            0.327148
+          ],
+          "source": [
+            -1052.93,
+            -2105.51,
+            164.94
+          ],
+          "releaseSec": 0.251,
+          "contactSec": 4.414,
+          "landing": [
+            -882.17,
+            -1995.75,
+            -40.7
+          ],
+          "driftEnd": [
+            -953.86,
+            -1631.38,
+            -40.63
+          ],
+          "hiddenSec": 19.937,
+          "ripple": {
+            "petal": "GustWestEntry petal 01",
+            "node": "GustWestEntry petal 01 ripple",
+            "centre": [
+              -882.17,
+              -1995.749,
+              -40.76
+            ],
+            "contactClock": 4.41372,
+            "lifetime": 1.45,
+            "maximumRadius": 12.5,
+            "authoredRadius": 9,
+            "idleOpacity": 0,
+            "clockSource": "petal native interpolator"
+          }
+        },
+        {
+          "node": "GustWestEntry petal 02",
+          "sourceGroup": "Spray06_Blossoms",
+          "triangle": 294,
+          "flowerUV": [
+            0.199707,
+            0.399414
+          ],
+          "source": [
+            -1012.63,
+            -2098.78,
+            247.07
+          ],
+          "releaseSec": 0.493,
+          "contactSec": 5.165,
+          "landing": [
+            -841.87,
+            -1989.02,
+            -40.7
+          ],
+          "driftEnd": [
+            -824.78,
+            -1801.94,
+            -40.74
+          ],
+          "hiddenSec": 20.284,
+          "ripple": {
+            "petal": "GustWestEntry petal 02",
+            "node": "GustWestEntry petal 02 ripple",
+            "centre": [
+              -841.865,
+              -1989.019,
+              -40.76
+            ],
+            "contactClock": 5.16502,
+            "lifetime": 1.45,
+            "maximumRadius": 12.5,
+            "authoredRadius": 9,
+            "idleOpacity": 0,
+            "clockSource": "petal native interpolator"
+          },
+          "eddy": {
+            "pocket": "Entry Bend",
+            "center": [
+              -885.5,
+              -1877.33,
+              -40.7
+            ],
+            "axes": [
+              13.65,
+              16.653
+            ],
+            "approachSec": 2.45,
+            "orbitSec": 10.449,
+            "lapSec": 10.244,
+            "measuredTurns": 0.991,
+            "rotation": "counterclockwise",
+            "exit": [
+              -824.6,
+              -1801.1
+            ],
+            "minDepthM": 0.475
+          }
+        },
+        {
+          "node": "GustWestEntry petal 03",
+          "sourceGroup": "Spray06_Blossoms",
+          "triangle": 86,
+          "flowerUV": [
+            0.284668,
+            0.5
+          ],
+          "source": [
+            -1046.61,
+            -2106.17,
+            259.12
+          ],
+          "releaseSec": 0.812,
+          "contactSec": 5.642,
+          "landing": [
+            -875.84,
+            -1996.4,
+            -40.7
+          ],
+          "driftEnd": [
+            -948.85,
+            -1657.96,
+            -40.76
+          ],
+          "hiddenSec": 21.026,
+          "ripple": {
+            "petal": "GustWestEntry petal 03",
+            "node": "GustWestEntry petal 03 ripple",
+            "centre": [
+              -875.843,
+              -1996.403,
+              -40.76
+            ],
+            "contactClock": 5.64178,
+            "lifetime": 1.45,
+            "maximumRadius": 12.5,
+            "authoredRadius": 9,
+            "idleOpacity": 0,
+            "clockSource": "petal native interpolator"
+          }
+        },
+        {
+          "node": "GustWestEntry petal 04",
+          "sourceGroup": "Spray06_Blossoms",
+          "triangle": 291,
+          "flowerUV": [
+            0.328125,
+            0.327148
+          ],
+          "source": [
+            -1030.24,
+            -2076.76,
+            244.99
+          ],
+          "releaseSec": 1.168,
+          "contactSec": 6.104,
+          "landing": [
+            -859.48,
+            -1967.0,
+            -40.7
+          ],
+          "driftEnd": [
+            -819.92,
+            -1798.93,
+            -40.65
+          ],
+          "hiddenSec": 19.928,
+          "ripple": {
+            "petal": "GustWestEntry petal 04",
+            "node": "GustWestEntry petal 04 ripple",
+            "centre": [
+              -859.479,
+              -1967.002,
+              -40.76
+            ],
+            "contactClock": 6.10381,
+            "lifetime": 1.45,
+            "maximumRadius": 12.5,
+            "authoredRadius": 9,
+            "idleOpacity": 0,
+            "clockSource": "petal native interpolator"
+          },
+          "eddy": {
+            "pocket": "Entry Bend",
+            "center": [
+              -884.752,
+              -1879.563,
+              -40.7
+            ],
+            "axes": [
+              15.645,
+              19.791
+            ],
+            "approachSec": 2.55,
+            "orbitSec": 8.995,
+            "lapSec": 8.43,
+            "measuredTurns": 1.032,
+            "rotation": "counterclockwise",
+            "exit": [
+              -818.3,
+              -1794.1
+            ],
+            "minDepthM": 0.455
+          }
+        },
+        {
+          "node": "GustWestEntry petal 05",
+          "sourceGroup": "Spray06_Blossoms",
+          "triangle": 70,
+          "flowerUV": [
+            0.328125,
+            0.327148
+          ],
+          "source": [
+            -1036.51,
+            -2101.94,
+            246.53
+          ],
+          "releaseSec": 1.419,
+          "contactSec": 6.133,
+          "landing": [
+            -865.75,
+            -1992.18,
+            -40.7
+          ],
+          "driftEnd": [
+            -930.67,
+            -1676.46,
+            -40.76
+          ],
+          "hiddenSec": 20.691,
+          "ripple": {
+            "petal": "GustWestEntry petal 05",
+            "node": "GustWestEntry petal 05 ripple",
+            "centre": [
+              -865.751,
+              -1992.181,
+              -40.76
+            ],
+            "contactClock": 6.1333,
+            "lifetime": 1.45,
+            "maximumRadius": 12.5,
+            "authoredRadius": 9,
+            "idleOpacity": 0,
+            "clockSource": "petal native interpolator"
+          }
+        },
+        {
+          "node": "GustWestEntry petal 06",
+          "sourceGroup": "Spray06_Blossoms",
+          "triangle": 78,
+          "flowerUV": [
+            0.284668,
+            0.5
+          ],
+          "source": [
+            -1033.26,
+            -2120.13,
+            257.55
+          ],
+          "releaseSec": 1.769,
+          "contactSec": 6.608,
+          "landing": [
+            -862.49,
+            -2010.36,
+            -40.7
+          ],
+          "driftEnd": [
+            -942.68,
+            -1695.59,
+            -40.77
+          ],
+          "hiddenSec": 19.512,
+          "ripple": {
+            "petal": "GustWestEntry petal 06",
+            "node": "GustWestEntry petal 06 ripple",
+            "centre": [
+              -862.494,
+              -2010.363,
+              -40.76
+            ],
+            "contactClock": 6.60801,
+            "lifetime": 1.45,
+            "maximumRadius": 12.5,
+            "authoredRadius": 9,
+            "idleOpacity": 0,
+            "clockSource": "petal native interpolator"
+          }
+        },
+        {
+          "node": "GustWestEntry petal 07",
+          "sourceGroup": "Spray06_Blossoms",
+          "triangle": 122,
+          "flowerUV": [
+            0.328125,
+            0.327148
+          ],
+          "source": [
+            -1045.97,
+            -2086.0,
+            255.88
+          ],
+          "releaseSec": 2.004,
+          "contactSec": 6.659,
+          "landing": [
+            -875.21,
+            -1976.23,
+            -40.7
+          ],
+          "driftEnd": [
+            -930.06,
+            -1703.55,
+            -40.76
+          ],
+          "hiddenSec": 20.944,
+          "ripple": {
+            "petal": "GustWestEntry petal 07",
+            "node": "GustWestEntry petal 07 ripple",
+            "centre": [
+              -875.207,
+              -1976.233,
+              -40.76
+            ],
+            "contactClock": 6.65884,
+            "lifetime": 1.45,
+            "maximumRadius": 12.5,
+            "authoredRadius": 9,
+            "idleOpacity": 0,
+            "clockSource": "petal native interpolator"
+          }
+        },
+        {
+          "node": "GustWestEntry petal 08",
+          "sourceGroup": "Bough06_Blossoms",
+          "triangle": 518,
+          "flowerUV": [
+            0.284668,
+            0.5
+          ],
+          "source": [
+            -1063.6,
+            -2032.48,
+            225.73
+          ],
+          "releaseSec": 2.385,
+          "contactSec": 7.052,
+          "landing": [
+            -892.84,
+            -1922.72,
+            -40.7
+          ],
+          "driftEnd": [
+            -815.69,
+            -1794.82,
+            -40.75
+          ],
+          "hiddenSec": 19.241,
+          "ripple": {
+            "petal": "GustWestEntry petal 08",
+            "node": "GustWestEntry petal 08 ripple",
+            "centre": [
+              -892.836,
+              -1922.721,
+              -40.76
+            ],
+            "contactClock": 7.05223,
+            "lifetime": 1.45,
+            "maximumRadius": 12.5,
+            "authoredRadius": 9,
+            "idleOpacity": 0,
+            "clockSource": "petal native interpolator"
+          },
+          "eddy": {
+            "pocket": "Entry Bend",
+            "center": [
+              -886.852,
+              -1881.666,
+              -40.7
+            ],
+            "axes": [
+              17.64,
+              23.108
+            ],
+            "approachSec": 2.65,
+            "orbitSec": 7.199,
+            "lapSec": 6.462,
+            "measuredTurns": 1.032,
+            "rotation": "counterclockwise",
+            "exit": [
+              -812.0,
+              -1787.1
+            ],
+            "minDepthM": 0.404
+          }
+        },
+        {
+          "node": "GustWestEntry petal 09",
+          "sourceGroup": "Spray06_Blossoms",
+          "triangle": 98,
+          "flowerUV": [
+            0.328125,
+            0.327148
+          ],
+          "source": [
+            -1036.31,
+            -2127.83,
+            242.38
+          ],
+          "releaseSec": 2.608,
+          "contactSec": 7.562,
+          "landing": [
+            -865.54,
+            -2018.07,
+            -40.7
+          ],
+          "driftEnd": [
+            -935.76,
+            -1774.8,
+            -40.76
+          ],
+          "hiddenSec": 20.062,
+          "ripple": {
+            "petal": "GustWestEntry petal 09",
+            "node": "GustWestEntry petal 09 ripple",
+            "centre": [
+              -865.542,
+              -2018.07,
+              -40.76
+            ],
+            "contactClock": 7.5618,
+            "lifetime": 1.45,
+            "maximumRadius": 12.5,
+            "authoredRadius": 9,
+            "idleOpacity": 0,
+            "clockSource": "petal native interpolator"
+          }
+        }
+      ]
+    },
+    {
+      "id": "GustWestGrove",
+      "sourceRef": "0x94c",
+      "tracks": [
+        {
+          "node": "GustWestGrove petal 01",
+          "sourceGroup": "Bough01_Blossoms",
+          "triangle": 378,
+          "flowerUV": [
+            0.199707,
+            0.399414
+          ],
+          "source": [
+            -774.53,
+            1683.03,
+            232.56
+          ],
+          "releaseSec": 0.206,
+          "contactSec": 4.832,
+          "landing": [
+            -689.15,
+            1737.91,
+            -40.7
+          ],
+          "driftEnd": [
+            -702.68,
+            2136.29,
+            -40.65
+          ],
+          "hiddenSec": 21.462,
+          "ripple": {
+            "petal": "GustWestGrove petal 01",
+            "node": "GustWestGrove petal 01 ripple",
+            "centre": [
+              -689.149,
+              1737.915,
+              -40.76
+            ],
+            "contactClock": 4.83155,
+            "lifetime": 1.45,
+            "maximumRadius": 12.5,
+            "authoredRadius": 9,
+            "idleOpacity": 0,
+            "clockSource": "petal native interpolator"
+          }
+        },
+        {
+          "node": "GustWestGrove petal 02",
+          "sourceGroup": "Bough06_Blossoms",
+          "triangle": 134,
+          "flowerUV": [
+            0.199707,
+            0.399414
+          ],
+          "source": [
+            -766.73,
+            1677.56,
+            258.77
+          ],
+          "releaseSec": 0.508,
+          "contactSec": 5.656,
+          "landing": [
+            -681.35,
+            1732.44,
+            -40.7
+          ],
+          "driftEnd": [
+            -686.01,
+            1999.9,
+            -40.67
+          ],
+          "hiddenSec": 19.146,
+          "ripple": {
+            "petal": "GustWestGrove petal 02",
+            "node": "GustWestGrove petal 02 ripple",
+            "centre": [
+              -681.352,
+              1732.437,
+              -40.76
+            ],
+            "contactClock": 5.65561,
+            "lifetime": 1.45,
+            "maximumRadius": 12.5,
+            "authoredRadius": 9,
+            "idleOpacity": 0,
+            "clockSource": "petal native interpolator"
+          }
+        },
+        {
+          "node": "GustWestGrove petal 03",
+          "sourceGroup": "Bough01_Blossoms",
+          "triangle": 278,
+          "flowerUV": [
+            0.284668,
+            0.5
+          ],
+          "source": [
+            -803.83,
+            1686.35,
+            274.18
+          ],
+          "releaseSec": 0.873,
+          "contactSec": 5.775,
+          "landing": [
+            -680.17,
+            1765.83,
+            -40.7
+          ],
+          "driftEnd": [
+            -690.0,
+            2071.4,
+            -40.76
+          ],
+          "hiddenSec": 19.843,
+          "ripple": {
+            "petal": "GustWestGrove petal 03",
+            "node": "GustWestGrove petal 03 ripple",
+            "centre": [
+              -680.172,
+              1765.83,
+              -40.76
+            ],
+            "contactClock": 5.77474,
+            "lifetime": 1.45,
+            "maximumRadius": 12.5,
+            "authoredRadius": 9,
+            "idleOpacity": 0,
+            "clockSource": "petal native interpolator"
+          }
+        },
+        {
+          "node": "GustWestGrove petal 04",
+          "sourceGroup": "Bough06_Blossoms",
+          "triangle": 198,
+          "flowerUV": [
+            0.199707,
+            0.399414
+          ],
+          "source": [
+            -816.91,
+            1717.76,
+            277.66
+          ],
+          "releaseSec": 1.167,
+          "contactSec": 6.163,
+          "landing": [
+            -693.25,
+            1797.24,
+            -40.7
+          ],
+          "driftEnd": [
+            -705.96,
+            2091.97,
+            -40.64
+          ],
+          "hiddenSec": 20.809,
+          "ripple": {
+            "petal": "GustWestGrove petal 04",
+            "node": "GustWestGrove petal 04 ripple",
+            "centre": [
+              -693.249,
+              1797.238,
+              -40.76
+            ],
+            "contactClock": 6.1629,
+            "lifetime": 1.45,
+            "maximumRadius": 12.5,
+            "authoredRadius": 9,
+            "idleOpacity": 0,
+            "clockSource": "petal native interpolator"
+          }
+        },
+        {
+          "node": "GustWestGrove petal 05",
+          "sourceGroup": "Bough01_Blossoms",
+          "triangle": 166,
+          "flowerUV": [
+            0.199707,
+            0.399414
+          ],
+          "source": [
+            -838.61,
+            1705.79,
+            291.77
+          ],
+          "releaseSec": 1.372,
+          "contactSec": 6.376,
+          "landing": [
+            -714.95,
+            1785.27,
+            -40.7
+          ],
+          "driftEnd": [
+            -728.65,
+            2087.75,
+            -40.66
+          ],
+          "hiddenSec": 20.803,
+          "ripple": {
+            "petal": "GustWestGrove petal 05",
+            "node": "GustWestGrove petal 05 ripple",
+            "centre": [
+              -714.952,
+              1785.275,
+              -40.76
+            ],
+            "contactClock": 6.37608,
+            "lifetime": 1.45,
+            "maximumRadius": 12.5,
+            "authoredRadius": 9,
+            "idleOpacity": 0,
+            "clockSource": "petal native interpolator"
+          }
+        },
+        {
+          "node": "GustWestGrove petal 06",
+          "sourceGroup": "Bough01_Blossoms",
+          "triangle": 174,
+          "flowerUV": [
+            0.199707,
+            0.399414
+          ],
+          "source": [
+            -823.18,
+            1706.08,
+            283.91
+          ],
+          "releaseSec": 1.683,
+          "contactSec": 6.689,
+          "landing": [
+            -699.53,
+            1785.56,
+            -40.7
+          ],
+          "driftEnd": [
+            -704.09,
+            2090.6,
+            -40.67
+          ],
+          "hiddenSec": 19.478,
+          "ripple": {
+            "petal": "GustWestGrove petal 06",
+            "node": "GustWestGrove petal 06 ripple",
+            "centre": [
+              -699.528,
+              1785.56,
+              -40.76
+            ],
+            "contactClock": 6.68924,
+            "lifetime": 1.45,
+            "maximumRadius": 12.5,
+            "authoredRadius": 9,
+            "idleOpacity": 0,
+            "clockSource": "petal native interpolator"
+          }
+        },
+        {
+          "node": "GustWestGrove petal 07",
+          "sourceGroup": "Bough06_Blossoms",
+          "triangle": 119,
+          "flowerUV": [
+            0.328125,
+            0.327148
+          ],
+          "source": [
+            -718.8,
+            1653.46,
+            244.92
+          ],
+          "releaseSec": 2.059,
+          "contactSec": 6.81,
+          "landing": [
+            -633.41,
+            1708.34,
+            -40.7
+          ],
+          "driftEnd": [
+            -639.5,
+            2006.71,
+            -40.66
+          ],
+          "hiddenSec": 19.43,
+          "ripple": {
+            "petal": "GustWestGrove petal 07",
+            "node": "GustWestGrove petal 07 ripple",
+            "centre": [
+              -633.415,
+              1708.342,
+              -40.76
+            ],
+            "contactClock": 6.80963,
+            "lifetime": 1.45,
+            "maximumRadius": 12.5,
+            "authoredRadius": 9,
+            "idleOpacity": 0,
+            "clockSource": "petal native interpolator"
+          }
+        },
+        {
+          "node": "GustWestGrove petal 08",
+          "sourceGroup": "Bough06_Blossoms",
+          "triangle": 311,
+          "flowerUV": [
+            0.328125,
+            0.327148
+          ],
+          "source": [
+            -730.8,
+            1666.14,
+            283.8
+          ],
+          "releaseSec": 2.283,
+          "contactSec": 7.564,
+          "landing": [
+            -645.41,
+            1721.02,
+            -40.7
+          ],
+          "driftEnd": [
+            -660.86,
+            2008.73,
+            -40.69
+          ],
+          "hiddenSec": 20.349,
+          "ripple": {
+            "petal": "GustWestGrove petal 08",
+            "node": "GustWestGrove petal 08 ripple",
+            "centre": [
+              -645.414,
+              1721.025,
+              -40.76
+            ],
+            "contactClock": 7.56356,
+            "lifetime": 1.45,
+            "maximumRadius": 12.5,
+            "authoredRadius": 9,
+            "idleOpacity": 0,
+            "clockSource": "petal native interpolator"
+          }
+        },
+        {
+          "node": "GustWestGrove petal 09",
+          "sourceGroup": "Bough01_Blossoms",
+          "triangle": 242,
+          "flowerUV": [
+            0.284668,
+            0.5
+          ],
+          "source": [
+            -809.48,
+            1746.19,
+            292.26
+          ],
+          "releaseSec": 2.589,
+          "contactSec": 7.526,
+          "landing": [
+            -685.83,
+            1825.67,
+            -40.7
+          ],
+          "driftEnd": [
+            -702.54,
+            2099.73,
+            -40.75
+          ],
+          "hiddenSec": 20.711,
+          "ripple": {
+            "petal": "GustWestGrove petal 09",
+            "node": "GustWestGrove petal 09 ripple",
+            "centre": [
+              -685.826,
+              1825.675,
+              -40.76
+            ],
+            "contactClock": 7.52609,
+            "lifetime": 1.45,
+            "maximumRadius": 12.5,
+            "authoredRadius": 9,
+            "idleOpacity": 0,
+            "clockSource": "petal native interpolator"
+          }
+        }
+      ]
+    }
+  ]
+}

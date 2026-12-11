@@ -1,0 +1,82 @@
+{
+  "id": "75",
+  "proposal_id": 63,
+  "slug": "75_yellowed_polycarbonate",
+  "material_key": "yellowed_polycarbonate",
+  "material_name": "Yellowed Polycarbonate",
+  "family": "glass",
+  "roughness_base": 0.32,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 0.6,
+  "relief_amplitude_m": 0.00035,
+  "opacity_mode": "BLEND",
+  "two_sided": true,
+  "emittance_multiplier": 0,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Shallow glass imperfections; authoring opacity models transmission without claiming physical refraction. Lead cames stay opaque.",
+    "relief_range_m": 0.00035,
+    "roughness_range": [
+      0.30399999022483826,
+      0.5042033195495605
+    ],
+    "specular_strength_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      0.699999988079071,
+      0.8757883310317993
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+  },
+  "runtime_files": [
+    {
+      "file": "75_yellowed_polycarbonate_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "d67750df441a29dd31b86e1e13959408ce83bde65e2c3e69270a1b014ad82f8a"
+    },
+    {
+      "file": "75_yellowed_polycarbonate_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "30fa3e239bd903b7c403e3297397c287d91e4e2be58c499ba9d85593b415e82c"
+    },
+    {
+      "file": "75_yellowed_polycarbonate_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "3de2ec51fbc869edade305717ea7ca3d27297b660ea57b7c352bc279ba9fca1e"
+    }
+  ],
+  "source_sha256": "0d17d94ba5a26d12b9bd109695ca86cb662ce28de6b817ed2703a50725e5cac2",
+  "prompt": "Use case: photorealistic-natural. Asset: square 2048x2048 game-material BASE COLOR texture. Subject: yellowed old polycarbonate protective sheet, the material unwrapped flat, edge-to-edge amber-cream translucent plastic color seen against neutral backing, subtle uneven clouding, tiny impact stress whitening marks, faint shallow scratches, minute grime and weathered polymer crazing. Flat continuous panel without frame or fasteners. Realistic protective material from a decayed mid-century industrial laboratory, grounded retrofuturistic Fallout 1 inspired muted palette, original. Orthographic straight-on macro material scan, no perspective. Precisely uniform neutral diffuse illumination; absolutely no window, room, object or environment visible behind or reflected in it, no shiny highlight or directional shading. No labels, border or watermark. Full square seamless texture field."
+}

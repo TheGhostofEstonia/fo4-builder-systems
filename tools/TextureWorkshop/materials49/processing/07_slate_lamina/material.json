@@ -1,0 +1,141 @@
+{
+  "id": "07",
+  "stencil_file": "07_slate_lamina.png",
+  "stencil_name": "Slate lamina splits",
+  "material_key": "slate_lamina",
+  "material_name": "Split Charcoal Slate",
+  "substrate": "laminated slate",
+  "palette": [
+    "#4F5751",
+    "#71766B",
+    "#918D77"
+  ],
+  "description": "Fine flat slate cleavage in slightly diagonal strata, thin overlapping fractured laminae, subtle green-gray mineral variation and sparse dusty chipped edges.",
+  "resolution": [
+    2048,
+    2048
+  ],
+  "texture_span_m": 0.8,
+  "suggested_relief_range_m": 0.003,
+  "source_stencil_relief_m": -0.002,
+  "orientation": "Align cleavage to visible stone strata",
+  "surface_mode": "opaque",
+  "alpha_mode": "OPAQUE",
+  "alpha_threshold": 0,
+  "two_sided": false,
+  "tiling_intent": "repeatable surface; verify edges before claiming seamless",
+  "roughness_base": 0.79,
+  "roughness_range": [
+    0.62,
+    0.87
+  ],
+  "specular_base": 0.05,
+  "specular_range": [
+    0.023,
+    0.08
+  ],
+  "emittance_multiplier": 0,
+  "maps": {
+    "basecolor": {
+      "encoding": "sRGB RGB; add linear alpha for cutout",
+      "dds": "BC7_UNORM_SRGB",
+      "runtime_slot": "diffuse"
+    },
+    "normal_dx": {
+      "encoding": "linear tangent-space DirectX; +Y down",
+      "dds": "BC5_UNORM",
+      "runtime_slot": "normal"
+    },
+    "smoothspec": {
+      "encoding": "linear R=scalar specular; G=1-roughness; B unused",
+      "dds": "BC5_UNORM",
+      "runtime_slot": "smoothspec"
+    },
+    "height": {
+      "encoding": "linear normalized grayscale, preferably 16-bit PNG",
+      "role": "authoring only; not assigned to generic runtime displacement"
+    },
+    "roughness": {
+      "encoding": "linear grayscale PNG",
+      "role": "authoring; converted into smoothspec G"
+    },
+    "specular": {
+      "encoding": "linear grayscale PNG",
+      "role": "authoring; packed into smoothspec R"
+    }
+  },
+  "map_design_notes": "Separate material regions where possible. Height follows physical relief, never image brightness alone. Normal uses relief and physical span; tune subtly. Specular/roughness follow substrate and weathering, not just global grayscale. All numeric settings are artistic starting points, not measured BRDF values.",
+  "image_prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Fine flat slate cleavage in slightly diagonal strata, thin overlapping fractured laminae, subtle green-gray mineral variation and sparse dusty chipped edges. Palette: #4F5751,#71766B,#918D77. Opaque full-coverage material; no transparent background. Arrange surface features to repeat naturally at all image boundaries; no central focal object. ",
+  "slug": "07_slate_lamina",
+  "opacity_mode": "OPAQUE",
+  "prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Fine flat slate cleavage in slightly diagonal strata, thin overlapping fractured laminae, subtle green-gray mineral variation and sparse dusty chipped edges. Palette: #4F5751,#71766B,#918D77. Opaque full-coverage material; no transparent background. Arrange surface features to repeat naturally at all image boundaries; no central focal object. ",
+  "base_roughness": 0.79,
+  "base_specular": 0.05,
+  "relief_amplitude_m": 0.003,
+  "physical_tile_size_m": 0.8,
+  "family": "mineral",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Fine aggregate relief and locally detected recessed pores; restrained depth.",
+    "height_min_m": -0.0008232464897446334,
+    "height_max_m": 5.9377867728471756e-05,
+    "slope_scale": 1.0,
+    "normal_min_z": 0.8080393671989441,
+    "roughness_range": [
+      0.7850000262260437,
+      0.8300000429153442
+    ],
+    "specular_range": [
+      0.25,
+      0.25
+    ],
+    "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+    "alpha_coverage_at_128": 1.0,
+    "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+  },
+  "runtime_files": [
+    {
+      "file": "07_slate_lamina_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "9a6af459eb0aaaa329acfdaa16b5ec07d23b811997d1f4cddbf0325b34716740"
+    },
+    {
+      "file": "07_slate_lamina_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "adc5877f1de0a75a27fd6e394c43f6a7cc76e189491f9dc6704c0fbac3df4415"
+    },
+    {
+      "file": "07_slate_lamina_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "077152d644f199201b19499ee98e4d0a494a9b0f70b76562f658bcd012459ea1"
+    }
+  ],
+  "source_sha256": "014a534c202b476a75a5d1a9fd9e8c15be0357d55c0ffc5efe5b2c601c9b1a1a"
+}

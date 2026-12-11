@@ -1,0 +1,141 @@
+{
+  "id": "12",
+  "stencil_file": "12_hammered_dents.png",
+  "stencil_name": "Hammered metal dents",
+  "material_key": "hammered_dents",
+  "material_name": "Hammered Salvage Steel",
+  "substrate": "hand-worked oxidized sheet steel",
+  "palette": [
+    "#62685E",
+    "#8F9383",
+    "#684B35"
+  ],
+  "description": "Uneven hand-hammered steel with overlapping shallow round and polygonal dents, irregular hammer size and occasional brown oxide; broad shape variation without baked highlights.",
+  "resolution": [
+    2048,
+    2048
+  ],
+  "texture_span_m": 0.4,
+  "suggested_relief_range_m": 0.0015,
+  "source_stencil_relief_m": -0.001,
+  "orientation": "Free rotation; low brush strength",
+  "surface_mode": "opaque",
+  "alpha_mode": "OPAQUE",
+  "alpha_threshold": 0,
+  "two_sided": false,
+  "tiling_intent": "repeatable surface; verify edges before claiming seamless",
+  "roughness_base": 0.57,
+  "roughness_range": [
+    0.4,
+    0.65
+  ],
+  "specular_base": 0.43,
+  "specular_range": [
+    0.194,
+    0.688
+  ],
+  "emittance_multiplier": 0,
+  "maps": {
+    "basecolor": {
+      "encoding": "sRGB RGB; add linear alpha for cutout",
+      "dds": "BC7_UNORM_SRGB",
+      "runtime_slot": "diffuse"
+    },
+    "normal_dx": {
+      "encoding": "linear tangent-space DirectX; +Y down",
+      "dds": "BC5_UNORM",
+      "runtime_slot": "normal"
+    },
+    "smoothspec": {
+      "encoding": "linear R=scalar specular; G=1-roughness; B unused",
+      "dds": "BC5_UNORM",
+      "runtime_slot": "smoothspec"
+    },
+    "height": {
+      "encoding": "linear normalized grayscale, preferably 16-bit PNG",
+      "role": "authoring only; not assigned to generic runtime displacement"
+    },
+    "roughness": {
+      "encoding": "linear grayscale PNG",
+      "role": "authoring; converted into smoothspec G"
+    },
+    "specular": {
+      "encoding": "linear grayscale PNG",
+      "role": "authoring; packed into smoothspec R"
+    }
+  },
+  "map_design_notes": "Separate material regions where possible. Height follows physical relief, never image brightness alone. Normal uses relief and physical span; tune subtly. Specular/roughness follow substrate and weathering, not just global grayscale. All numeric settings are artistic starting points, not measured BRDF values.",
+  "image_prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Uneven hand-hammered steel with overlapping shallow round and polygonal dents, irregular hammer size and occasional brown oxide; broad shape variation without baked highlights. Palette: #62685E,#8F9383,#684B35. Opaque full-coverage material; no transparent background. Arrange surface features to repeat naturally at all image boundaries; no central focal object. ",
+  "slug": "12_hammered_dents",
+  "opacity_mode": "OPAQUE",
+  "prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Uneven hand-hammered steel with overlapping shallow round and polygonal dents, irregular hammer size and occasional brown oxide; broad shape variation without baked highlights. Palette: #62685E,#8F9383,#684B35. Opaque full-coverage material; no transparent background. Arrange surface features to repeat naturally at all image boundaries; no central focal object. ",
+  "base_roughness": 0.57,
+  "base_specular": 0.43,
+  "relief_amplitude_m": 0.0015,
+  "physical_tile_size_m": 0.4,
+  "family": "metal",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Low-frequency hammered relief estimate with restrained microtexture.",
+    "height_min_m": -0.00023501670511905104,
+    "height_max_m": 0.00035237125121057034,
+    "slope_scale": 1.0,
+    "normal_min_z": 0.974826455116272,
+    "roughness_range": [
+      0.42250001430511475,
+      0.6841275095939636
+    ],
+    "specular_range": [
+      0.19999998807907104,
+      0.8999999761581421
+    ],
+    "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+    "alpha_coverage_at_128": 1.0,
+    "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+  },
+  "runtime_files": [
+    {
+      "file": "12_hammered_dents_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "40842d6449285561619c2d1e0d56a2b0b980d69b9bd780609678da99b881264d"
+    },
+    {
+      "file": "12_hammered_dents_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "4df518dec6086aca50994b9be1a1818b15c4a59016cf93c3fe246941919bcdc8"
+    },
+    {
+      "file": "12_hammered_dents_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "a3996d91e643ba64451cd5cdf6487f38ee82fd94b28a9b5582fed972b74c325e"
+    }
+  ],
+  "source_sha256": "384dad4c9bf8a7a575d18aec5478875a5459ff3a4a16e1bd5e289633b58039f5"
+}

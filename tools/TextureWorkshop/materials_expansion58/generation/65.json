@@ -1,0 +1,12 @@
+{
+  "id": "65",
+  "prompt": "Use case: photorealistic-natural. Original hyperrealistic 2048x2048 square game-material BASE COLOR scan: PHOSPHATED MACHINERY STEEL. Uniformly continuous dark charcoal-gray phosphate conversion coating with fine crystalline matte grain, subtle blackened oil handling smears, gently burnished dull steel contact patches and sparse fine scratches. Industrial mid-century machinery, retrofuturistic Fallout 1-inspired wasteland realism. Muted graphite and warm oily gray colors; no orange rust carpet. Orthographic edge-to-edge material scan, seamless repeat, flat neutral diffuse illumination. Only color, no baked reflection, bright shine or directional shadow, no gradient, objects, joints, bolts, labels, logos, borders, perspective or collage.",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1fe4d-add4-74c3-8f7f-4fd52cd4e7c2\\exec-c19dc458-0d4a-4d98-9fe0-c21cecd32175.png",
+  "engine": "built-in image_gen",
+  "review": "Inspected fine phosphate grain, dark oily smears and sparse scratches; restrained low relief.",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "saved_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials_expansion58\\artwork\\65.png"
+}

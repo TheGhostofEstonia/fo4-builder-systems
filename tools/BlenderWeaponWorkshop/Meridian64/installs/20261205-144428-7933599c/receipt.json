@@ -1,0 +1,24 @@
+{
+  "label": "Meridian 64",
+  "state": "installed",
+  "files": [
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\weapons\\Meridian64\\AuroraCarton.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\Meridian64\\installs\\20261205-144428-7933599c\\0.before",
+      "before_sha256": "a90bb0c34e7e29726b413c490705d4f2dd61527ec796a07453e496d6847500fe",
+      "after_sha256": "d00c215385e998cb1c85dc5eb80d37bd9643cb2443b1783121bbd09bed70dc52"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\weapons\\Meridian64\\Meridian64.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\Meridian64\\installs\\20261205-144428-7933599c\\1.before",
+      "before_sha256": "08117e4f9d02301eeabedd023ea473500a7b490da5ef5581bfc926355ffa2747",
+      "after_sha256": "4072672bd0a370670bc81601303ffd53c387b7491b426e290c12cb10714c54b3"
+    },
+    {
+      "path": "C:\\Users\\taavi\\AppData\\Local\\Fallout4\\loadorder.txt",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\Meridian64\\installs\\20261205-144428-7933599c\\2.before",
+      "before_sha256": "c227da8b5ef2cdfbf237520a73e4350b07259816bf36269bc1f47dd2a446ce3b",
+      "after_sha256": "6f1890bf1c9979c757e3031553307d2a61d35a33885e8f341d42e8fb2109dc4c"
+    }
+  ]
+}

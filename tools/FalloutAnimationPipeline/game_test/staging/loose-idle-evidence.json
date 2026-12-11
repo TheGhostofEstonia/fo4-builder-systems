@@ -1,0 +1,32 @@
+{
+  "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\KziitdAnimationPoses.esp",
+  "sha256": "8256934636bf6428fc6c9c9b0f0a596b8d57a3713a5f366a815ce80bc3e80fc0",
+  "record": "00000800",
+  "observed_subrecords": [
+    {
+      "signature": "EDID",
+      "hex": "4b7a696974642d30303100"
+    },
+    {
+      "signature": "DNAM",
+      "hex": "6163746f72735c4368617261637465725c4265686176696f72735c526169646572526f6f744265686176696f722e686b7800"
+    },
+    {
+      "signature": "ENAM",
+      "hex": "64796e5f41637469766174696f6e4c6f6f7000"
+    },
+    {
+      "signature": "ANAM",
+      "hex": "0000000000000000"
+    },
+    {
+      "signature": "DATA",
+      "hex": "ffff01000000"
+    },
+    {
+      "signature": "GNAM",
+      "hex": "6163746f72735c6368617261637465725c416e696d6174696f6e735c6b7a696974645c706f7365735c6b7a696974642d3030312e686b7800"
+    }
+  ],
+  "use": "Only the record field schema and dynamic event name informed this builder. No animation content copied."
+}

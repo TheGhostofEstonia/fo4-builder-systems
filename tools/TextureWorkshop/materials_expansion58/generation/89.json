@@ -1,0 +1,14 @@
+{
+  "id": "89",
+  "prompt": "Use case: photorealistic-natural. Asset type: original 2048x2048 seamless game-material BASE COLOR texture. Subject: nicotine and tar film built up on worn cream industrial enamel in a long abandoned retrofuturistic control room. Uneven translucent amber-brown oily residue, subtle vertical smoke streaks, clean rubbed interruptions and fine dull enamel scratches. Realistic microstructure, muted earthy Fallout 1-inspired industrial decay without copying any game asset. Entire square is a flat continuous planar surface, front orthographic material scan under perfectly even neutral diffuse illumination. Color only; no perspective, panels or frames, cast shadows, ambient-occlusion shading, specular highlights, vignette, text, logos, UI, objects or border. Subtle nonuniform staining spread across image; seamless edge-to-edge coverage.",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1fe4e-118c-7283-882e-c6a8db0e08f3\\exec-eb71c175-d124-4db6-abc1-f1a503934fca.png",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "engine": "built-in image_gen",
+  "review": "Inspected: evenly lit amber tobacco film, fine worn enamel grain, no extraneous objects or text.",
+  "artwork_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials_expansion58\\artwork\\89.png",
+  "sha256": "773e1a8861ca6daedbc79b47e4f12a07525b0786c33869ec932acc02dfe15d5d",
+  "built_in_tool": true
+}

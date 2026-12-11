@@ -1,0 +1,23 @@
+{
+  "id": "43",
+  "slug": "43_radiation",
+  "prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. One large geometrically accurate black radiation trefoil with circular center on aged mustard-yellow enamel steel, chipped perimeter paint and small oxide freckles; no text and no radioactive glow. Palette: #B7A34C,#353B31,#8A7652. Opaque full-coverage material; no transparent background. The distinctive damage or graphic is readable within the material, with ordinary matching substrate reaching image edges. ",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1f9a8-66ad-75c0-8519-1fdcc17837bc\\exec-90c863db-bcd9-4fe0-90de-456ecea1a54c.png",
+  "saved_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials49\\artwork\\43.png",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "engine": "built-in image_gen.imagegen",
+  "native_artwork_unchanged": true,
+  "mode": "RGB",
+  "alpha_range": null,
+  "transparent_background_requested": false,
+  "review": "Accepted: clear three-bladed radiation trefoil and center circle, worn mustard enamel with fine cracks and chips; no glow.",
+  "delivery_resolution": [
+    2048,
+    2048
+  ],
+  "resampling_required": true,
+  "sha256": "7f77e78eb140721a34e88089a8c995d382d971751a6d33c9382e359e771663a6"
+}

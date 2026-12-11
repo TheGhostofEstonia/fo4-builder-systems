@@ -1,0 +1,847 @@
+DEFAULT: We have lost some logs! reinjecting... lost: 1
+DEFAULT: We have lost some logs! reinjecting... lost: 2
+MASTERFILE:				===========================================================
+MASTERFILE:				GameSetting 'fEnduranceCrippledAPReduction' in file 'Fallout4.esm' is not recognized by the current EXE.
+EDITOR:			KYWD '' (00054BA4)	Editor ID 'WorkshopPowerConnection' for KYWD (00054BA4) is not unique, previous object (000002D0) is type AVIF. Editor ID will be set to 'WorkshopPowerConnectionDUPLICATE000'.
+SYSTEM:			SCEN '010SurvivorSceneReward' (0001C245)	Scene Form ID: (0001C245), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN '010SurvivorSceneReward' (0001C245)	Scene Form ID: (0001C245), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN '010SurvivorSceneReward' (0001C245)	Scene Form ID: (0001C245), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN '010SurvivorSceneReward' (0001C245)	Scene Form ID: (0001C245), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN '010SurvivorSceneReward' (0001C245)	Scene Form ID: (0001C245), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN '011SurvivorLobbyScene2' (0005DFB0)	Scene Form ID: (0005DFB0), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN 'MS09CabotHouseIntroUninvited' (000495D9)	Scene Form ID: (000495D9), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN 'MS09CabotHouseIntroMain' (0004A192)	Scene Form ID: (0004A192), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN 'MS09Mission2MagnoliaScene' (000518D1)	Scene Form ID: (000518D1), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN 'MS09Mission2MagnoliaHamScene' (000518D2)	Scene Form ID: (000518D2), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN 'MS09Mission2MagnoliaAnswer' (00076375)	Scene Form ID: (00076375), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN 'MS09Mission3ParsonsExterior01' (00076377)	Scene Form ID: (00076377), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN 'MS09ParsonsBossRoomFreeLorenzoChoice' (001A8C4C)	Scene Form ID: (001A8C4C), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN 'MS13IntroScene' (00039A36)	Scene Form ID: (00039A36), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN 'MS13IntroFightScene' (001CC898)	Scene Form ID: (001CC898), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN 'DN154_Arlen_020_Intro01' (00031AB1)	Scene Form ID: (00031AB1), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN 'DN154_Arlen_020_Intro01' (00031AB1)	Scene Form ID: (00031AB1), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN 'DN154_Arlen_080_Return' (00031AB2)	Scene Form ID: (00031AB2), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN 'DN154_Arlen_215_AtomatoysCleared' (000BFB3A)	Scene Form ID: (000BFB3A), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN 'DN154_Arlen_020_Intro02' (000ED3CB)	Scene Form ID: (000ED3CB), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN 'DN154_Arlen_020_Intro03' (000ED3CC)	Scene Form ID: (000ED3CC), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN 'DN154_Arlen_020_Intro04' (000ED3CD)	Scene Form ID: (000ED3CD), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN 'DN154_Arlen_020_Precomplete' (000ED402)	Scene Form ID: (000ED402), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN 'DN154_Arlen_210_RecognizeArlen' (00118B05)	Scene Form ID: (00118B05), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN 'DN154_Arlen_200_LeadIn' (001196CF)	Scene Form ID: (001196CF), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN 'BoS201_06_MaxsonStage130' (000486F3)	Scene Form ID: (000486F3), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN 'GoodneighborIntroScene02A' (0003358B)	Scene Form ID: (0003358B), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN 'Min01PrestonIntroCallSturges' (0019E462)	Scene Form ID: (0019E462), HoldPackageNextScene set to on load: true
+SYSTEM:			SCEN 'DN053_Virgil_Stage20_Return' (000AECBE)	Scene Form ID: (000AECBE), HoldPackageNextScene set to on load: true
+MASTERFILE:				DefaultObject 'WorkshopForceNewList_DO' in file 'Fallout4.esm' is not recognized by the current EXE.
+MASTERFILE:				DefaultObject 'MapMarkerPotentialVassal_DO' in file 'Fallout4.esm' is not recognized by the current EXE.
+MASTERFILE:			DFOB 'WorkshopForceNewList_DO' (0024A043)	Could not find valid form (0024A042) in init for default object 'WorkshopForceNewList_DO' (0024A043)
+MASTERFILE:			DFOB 'MapMarkerPotentialVassal_DO' (00249FDB)	Could not find valid form (00249FD9) in init for default object 'MapMarkerPotentialVassal_DO' (00249FDB)
+FORMS:			RACE 'HumanRace' (00013746)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint32.dds' on race 'HumanRace' (00013746)
+FORMS:			RACE 'HumanRace' (00013746)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint31.dds' on race 'HumanRace' (00013746)
+FORMS:			RACE 'HumanRace' (00013746)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint30.dds' on race 'HumanRace' (00013746)
+FORMS:			RACE 'HumanRace' (00013746)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint29.dds' on race 'HumanRace' (00013746)
+FORMS:			RACE 'HumanRace' (00013746)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint28.dds' on race 'HumanRace' (00013746)
+FORMS:			RACE 'HumanRace' (00013746)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint27.dds' on race 'HumanRace' (00013746)
+FORMS:			RACE 'HumanRace' (00013746)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint26.dds' on race 'HumanRace' (00013746)
+FORMS:			RACE 'HumanRace' (00013746)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint25.dds' on race 'HumanRace' (00013746)
+FORMS:			RACE 'HumanRace' (00013746)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint24.dds' on race 'HumanRace' (00013746)
+FORMS:			RACE 'HumanRace' (00013746)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint23.dds' on race 'HumanRace' (00013746)
+FORMS:			RACE 'HumanRace' (00013746)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint22.dds' on race 'HumanRace' (00013746)
+FORMS:			RACE 'HumanRace' (00013746)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint21.dds' on race 'HumanRace' (00013746)
+FORMS:			RACE 'HumanRace' (00013746)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint32.dds' on race 'HumanRace' (00013746)
+FORMS:			RACE 'HumanRace' (00013746)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint31.dds' on race 'HumanRace' (00013746)
+FORMS:			RACE 'HumanRace' (00013746)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint30.dds' on race 'HumanRace' (00013746)
+FORMS:			RACE 'HumanRace' (00013746)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint29.dds' on race 'HumanRace' (00013746)
+FORMS:			RACE 'HumanRace' (00013746)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint28.dds' on race 'HumanRace' (00013746)
+FORMS:			RACE 'HumanRace' (00013746)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint27.dds' on race 'HumanRace' (00013746)
+FORMS:			RACE 'HumanRace' (00013746)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint26.dds' on race 'HumanRace' (00013746)
+FORMS:			RACE 'HumanRace' (00013746)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint25.dds' on race 'HumanRace' (00013746)
+FORMS:			RACE 'HumanRace' (00013746)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint24.dds' on race 'HumanRace' (00013746)
+FORMS:			RACE 'HumanRace' (00013746)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint23.dds' on race 'HumanRace' (00013746)
+FORMS:			RACE 'HumanRace' (00013746)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint22.dds' on race 'HumanRace' (00013746)
+FORMS:			RACE 'HumanRace' (00013746)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint21.dds' on race 'HumanRace' (00013746)
+FORMS:			RACE 'FAPDirectControlRace' (02000800)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint32.dds' on race 'FAPDirectControlRace' (02000800)
+FORMS:			RACE 'FAPDirectControlRace' (02000800)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint31.dds' on race 'FAPDirectControlRace' (02000800)
+FORMS:			RACE 'FAPDirectControlRace' (02000800)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint30.dds' on race 'FAPDirectControlRace' (02000800)
+FORMS:			RACE 'FAPDirectControlRace' (02000800)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint29.dds' on race 'FAPDirectControlRace' (02000800)
+FORMS:			RACE 'FAPDirectControlRace' (02000800)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint28.dds' on race 'FAPDirectControlRace' (02000800)
+FORMS:			RACE 'FAPDirectControlRace' (02000800)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint27.dds' on race 'FAPDirectControlRace' (02000800)
+FORMS:			RACE 'FAPDirectControlRace' (02000800)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint26.dds' on race 'FAPDirectControlRace' (02000800)
+FORMS:			RACE 'FAPDirectControlRace' (02000800)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint25.dds' on race 'FAPDirectControlRace' (02000800)
+FORMS:			RACE 'FAPDirectControlRace' (02000800)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint24.dds' on race 'FAPDirectControlRace' (02000800)
+FORMS:			RACE 'FAPDirectControlRace' (02000800)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint23.dds' on race 'FAPDirectControlRace' (02000800)
+FORMS:			RACE 'FAPDirectControlRace' (02000800)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint22.dds' on race 'FAPDirectControlRace' (02000800)
+FORMS:			RACE 'FAPDirectControlRace' (02000800)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint21.dds' on race 'FAPDirectControlRace' (02000800)
+FORMS:			RACE 'FAPDirectControlRace' (02000800)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint32.dds' on race 'FAPDirectControlRace' (02000800)
+FORMS:			RACE 'FAPDirectControlRace' (02000800)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint31.dds' on race 'FAPDirectControlRace' (02000800)
+FORMS:			RACE 'FAPDirectControlRace' (02000800)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint30.dds' on race 'FAPDirectControlRace' (02000800)
+FORMS:			RACE 'FAPDirectControlRace' (02000800)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint29.dds' on race 'FAPDirectControlRace' (02000800)
+FORMS:			RACE 'FAPDirectControlRace' (02000800)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint28.dds' on race 'FAPDirectControlRace' (02000800)
+FORMS:			RACE 'FAPDirectControlRace' (02000800)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint27.dds' on race 'FAPDirectControlRace' (02000800)
+FORMS:			RACE 'FAPDirectControlRace' (02000800)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint26.dds' on race 'FAPDirectControlRace' (02000800)
+FORMS:			RACE 'FAPDirectControlRace' (02000800)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint25.dds' on race 'FAPDirectControlRace' (02000800)
+FORMS:			RACE 'FAPDirectControlRace' (02000800)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint24.dds' on race 'FAPDirectControlRace' (02000800)
+FORMS:			RACE 'FAPDirectControlRace' (02000800)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint23.dds' on race 'FAPDirectControlRace' (02000800)
+FORMS:			RACE 'FAPDirectControlRace' (02000800)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint22.dds' on race 'FAPDirectControlRace' (02000800)
+FORMS:			RACE 'FAPDirectControlRace' (02000800)	Could not find face customization texture 'DLC03\Actors\Character\Character Assets\TintMasks\FacePaint21.dds' on race 'FAPDirectControlRace' (02000800)
+ANIMATION:			RACE 'FAPDirectControlRace' (02000800)	Could not load stance data for base graph 'Actors\FAPDirectControl\Behaviors\FAPDirectControlCore.hkx' (2958505697518074128) on race 'FAPDirectControlRace' (02000800)
+MASTERFILE:			INFO '' (0002D4FB)	Info 0002D4FB points to unnamed start phase 1 on scene 'RRAct3LostPrestonScene' (0002D564). Please ensure that the linkage is correct, as phases pointed to by infos need names.
+MASTERFILE:			INFO '' (0002D51A)	Info 0002D51A points to unnamed start phase 1 on scene 'RRAct3LostPrestonScene' (0002D564). Please ensure that the linkage is correct, as phases pointed to by infos need names.
+MASTERFILE:			INFO '' (002480BF)	Info 002480BF points to unnamed start phase 3 on scene 'MinRecruit03AcceptScene' (00106F64). Please ensure that the linkage is correct, as phases pointed to by infos need names.
+MASTERFILE:			INFO '' (0014DDCD)	Info 0014DDCD points to unnamed start phase 1 on scene 'RR201_0350_MeetZ1' (0014DDD1). Please ensure that the linkage is correct, as phases pointed to by infos need names.
+MASTERFILE:			INFO '' (00147AD0)	Topic info (00147AD0) cannot set quest stage 20 on end because the parent quest FFDiamondCity07 (000456E8) doesn't have a stage with that index.
+MASTERFILE:			INFO '' (0002D9F8)	Topic info (0002D9F8) cannot set quest stage 475 on end because the parent quest DN121 (00026340) doesn't have a stage with that index.
+MAGIC:			ALCH 'HC_SleepEffect_Rested' (00000827)	Magic Item (00000827) 'HC_SleepEffect_Rested' has no effects defined.
+MAGIC:			ALCH 'HC_ThirstEffect_Hydrated' (0000087B)	Magic Item (0000087B) 'HC_ThirstEffect_Hydrated' has no effects defined.
+MASTERFILE:			RFGP '' (0023AF80)	Empty reference group '' (0023AF80).
+MASTERFILE:			RFGP '' (002079CC)	Empty reference group '' (002079CC).
+MASTERFILE:			RFGP '' (002079B0)	Empty reference group '' (002079B0).
+MASTERFILE:			RFGP '' (001C95F5)	Empty reference group '' (001C95F5).
+MASTERFILE:			RFGP '' (0016B833)	Empty reference group '' (0016B833).
+MASTERFILE:			RFGP '' (0016B7DE)	Empty reference group '' (0016B7DE).
+MASTERFILE:			RFGP '' (000B2512)	Empty reference group '' (000B2512).
+MASTERFILE:			RFGP '' (000B2508)	Empty reference group '' (000B2508).
+MASTERFILE:			RFGP '' (0019B031)	Empty reference group '' (0019B031).
+MASTERFILE:			RFGP '' (0019ADE7)	Empty reference group '' (0019ADE7).
+MASTERFILE:			RFGP '' (0019326A)	Empty reference group '' (0019326A).
+MASTERFILE:			RFGP '' (001835CA)	Empty reference group '' (001835CA).
+MASTERFILE:			RFGP '' (00149DCB)	Empty reference group '' (00149DCB).
+MASTERFILE:			RFGP '' (0012BDDD)	Empty reference group '' (0012BDDD).
+MASTERFILE:			RFGP '' (00126D91)	Empty reference group '' (00126D91).
+MASTERFILE:			RFGP '' (0011AF84)	Empty reference group '' (0011AF84).
+MASTERFILE:			RFGP '' (0011A67B)	Empty reference group '' (0011A67B).
+MASTERFILE:			RFGP '' (0005E881)	Empty reference group '' (0005E881).
+MASTERFILE:			RFGP '' (0005E622)	Empty reference group '' (0005E622).
+MASTERFILE:			RFGP '' (00050ACA)	Empty reference group '' (00050ACA).
+MASTERFILE:			SCCO 'DN079_TheoCollection1' (000E9890)	Unable to find scene (000E9891) on scene collection (000e9890) 'DN079_TheoCollection1'
+FORMS:			SCEN 'CathyGreetSceneTrailoff02' (0013A440)	Scene 'CathyGreetSceneTrailoff02' (0013A440) is not a player dialogue scene but has a nonzero max dialogue distance
+FORMS:			SCEN 'DN092_EntryCombatScene' (0001D80A)	Package action 14 in scene 'DN092_EntryCombatScene' (0001D80A) has no packages in its list
+FORMS:			SCEN '003b_OpenCyropodScene' (000A24C5)	Scene '003b_OpenCyropodScene' (000A24C5) is not a player dialogue scene but has a nonzero max dialogue distance
+FORMS:			SCEN 'z013_MQ104_MemoryDen' (000393DD)	Package action 1 in scene 'z013_MQ104_MemoryDen' (000393DD) has no packages in its list
+FORMS:			SCEN 'zzRadioDiamondCitySilverShroudScene01' (00036FE0)	Scene 'zzRadioDiamondCitySilverShroudScene01' (00036FE0) is not a player dialogue scene but has a nonzero max dialogue distance
+FORMS:			SCEN 'RadioDiamondCityNewsScene07_MQ302' (001764B7)	Scene 'RadioDiamondCityNewsScene07_MQ302' (001764B7) is not a player dialogue scene but has a nonzero max dialogue distance
+FORMS:			SCEN 'RadioDiamondCityNewsScene45_RR303' (001764DC)	Scene 'RadioDiamondCityNewsScene45_RR303' (001764DC) is not a player dialogue scene but has a nonzero max dialogue distance
+FORMS:			SCEN 'CZ_Arena_Combat_Pre_B' (0002347D)	Scene 'CZ_Arena_Combat_Pre_B' (0002347D) is not a player dialogue scene but has a nonzero max dialogue distance
+FORMS:			SCEN 'CZ_Arena_Combat_StartFight_B' (00023484)	Scene 'CZ_Arena_Combat_StartFight_B' (00023484) is not a player dialogue scene but has a nonzero max dialogue distance
+FORMS:			SCEN 'CZ_Arena_Combat_Pre_A' (0010C017)	Scene 'CZ_Arena_Combat_Pre_A' (0010C017) is not a player dialogue scene but has a nonzero max dialogue distance
+FORMS:			SCEN 'MQ202_010_MemoryLounger' (0016897A)	Scene 'MQ202_010_MemoryLounger' (0016897A) has multiple actions that share ID 8
+FORMS:			SCEN 'MQ202_010_MemoryLounger' (0016897A)	Scene 'MQ202_010_MemoryLounger' (0016897A) has multiple actions that share ID 9
+FORMS:			SCEN 'MQ203AmariVoiceoverScene' (000E2B06)	Scene 'MQ203AmariVoiceoverScene' (000E2B06) is not a player dialogue scene but has a nonzero max dialogue distance
+FORMS:			SCEN '001b_MS07NickEllieEarlSterlingScene' (0005FE3F)	Scene '001b_MS07NickEllieEarlSterlingScene' (0005FE3F) is not a player dialogue scene but has a nonzero max dialogue distance
+FORMS:			SCEN '004b_NickEllieMartyScene' (0005FE40)	Scene '004b_NickEllieMartyScene' (0005FE40) is not a player dialogue scene but has a nonzero max dialogue distance
+FORMS:			SCEN '001a_MS07EllieIntrosEarlSterling' (0013C2F7)	Scene '001a_MS07EllieIntrosEarlSterling' (0013C2F7) is not a player dialogue scene but has a nonzero max dialogue distance
+FORMS:			SCEN '005_MS07EllieTransitionFromAToB' (00192828)	Scene '005_MS07EllieTransitionFromAToB' (00192828) is not a player dialogue scene but has a nonzero max dialogue distance
+FORMS:			SCEN 'MS07b_003_ApproachFanueilHall' (00061511)	Scene 'MS07b_003_ApproachFanueilHall' (00061511) is not a player dialogue scene but has a nonzero max dialogue distance
+FORMS:			SCEN 'MS07b_004_NickMartyCommentScene' (00061514)	Scene 'MS07b_004_NickMartyCommentScene' (00061514) is not a player dialogue scene but has a nonzero max dialogue distance
+FORMS:			SCEN 'MS07b_002_NickSeesMartyCorpse' (00196AC4)	Scene 'MS07b_002_NickSeesMartyCorpse' (00196AC4) is not a player dialogue scene but has a nonzero max dialogue distance
+FORMS:			SCEN 'MS07c_011_EddieDead' (000DD38C)	Scene 'MS07c_011_EddieDead' (000DD38C) is not a player dialogue scene but has a nonzero max dialogue distance
+FORMS:			SCEN 'MS07c_004_OpeningBunker' (0014BF21)	Scene 'MS07c_004_OpeningBunker' (0014BF21) is not a player dialogue scene but has a nonzero max dialogue distance
+FORMS:			SCEN 'MS07c_012_NickGraveScene' (0014BF2E)	Scene 'MS07c_012_NickGraveScene' (0014BF2E) is not a player dialogue scene but has a nonzero max dialogue distance
+FORMS:			SCEN 'MS07c_005_StartledEddie' (0014F65E)	Scene 'MS07c_005_StartledEddie' (0014F65E) is not a player dialogue scene but has a nonzero max dialogue distance
+FORMS:			SCEN 'MS07c_012a_NickGraveSceneBailOut' (00184408)	Scene 'MS07c_012a_NickGraveSceneBailOut' (00184408) is not a player dialogue scene but has a nonzero max dialogue distance
+FORMS:			SCEN 'MS07c_006_EddieShouts' (00198911)	Scene 'MS07c_006_EddieShouts' (00198911) is not a player dialogue scene but has a nonzero max dialogue distance
+FORMS:			SCEN 'MS09ParsonsBossRoomFreeLorenzo' (00077ED9)	Scene 'MS09ParsonsBossRoomFreeLorenzo' (00077ED9) is not a player dialogue scene but has a nonzero max dialogue distance
+FORMS:			SCEN 'MS09Mission3ParsonsInterior05' (001A7CC9)	Scene 'MS09Mission3ParsonsInterior05' (001A7CC9) has multiple actions that share ID 9
+FORMS:			SCEN 'MS09Mission3ParsonsInterior05' (001A7CC9)	Scene 'MS09Mission3ParsonsInterior05' (001A7CC9) has multiple actions that share ID 9
+FORMS:			SCEN 'MS09Mission3ParsonsInterior05' (001A7CC9)	Scene 'MS09Mission3ParsonsInterior05' (001A7CC9) has multiple actions that share ID 10
+FORMS:			SCEN 'MS09Mission3ParsonsInterior05' (001A7CC9)	Scene 'MS09Mission3ParsonsInterior05' (001A7CC9) has multiple actions that share ID 11
+FORMS:			SCEN 'MS09Mission3ParsonsInterior05' (001A7CC9)	Scene 'MS09Mission3ParsonsInterior05' (001A7CC9) has multiple actions that share ID 12
+FORMS:			SCEN 'MS09Mission3ParsonsInterior05' (001A7CC9)	Scene 'MS09Mission3ParsonsInterior05' (001A7CC9) has multiple actions that share ID 13
+FORMS:			SCEN 'MS09ParsonsBossRoomRaidersLooping' (001A7CCA)	Scene 'MS09ParsonsBossRoomRaidersLooping' (001A7CCA) has multiple actions that share ID 6
+FORMS:			SCEN 'MS09ParsonsBossRoomRaidersLooping' (001A7CCA)	Scene 'MS09ParsonsBossRoomRaidersLooping' (001A7CCA) has multiple actions that share ID 7
+FORMS:			SCEN 'MS09ParsonsBossRoomFreeLorenzoChoice' (001A8C4C)	Scene 'MS09ParsonsBossRoomFreeLorenzoChoice' (001A8C4C) has multiple actions that share ID 7
+FORMS:			SCEN 'ConvDiamondCityGenericNPC04Scene' (00022ED1)	Scene 'ConvDiamondCityGenericNPC04Scene' (00022ED1) is not a player dialogue scene but has a nonzero max dialogue distance
+FORMS:			SCEN 'ConvDiamondCityGenericNPC06Scene' (00022ED3)	Scene 'ConvDiamondCityGenericNPC06Scene' (00022ED3) is not a player dialogue scene but has a nonzero max dialogue distance
+FORMS:			SCEN 'MayorWallScene02' (001AADED)	Scene 'MayorWallScene02' (001AADED) has multiple actions that share ID 27
+FORMS:			SCEN 'MayorWallScene02' (001AADED)	Scene 'MayorWallScene02' (001AADED) has multiple actions that share ID 28
+FORMS:			SCEN 'MayorWallScene02' (001AADED)	Scene 'MayorWallScene02' (001AADED) has multiple actions that share ID 29
+FORMS:			SCEN 'MayorWallScene02' (001AADED)	Scene 'MayorWallScene02' (001AADED) has multiple actions that share ID 30
+FORMS:			SCEN 'DN154_Arlen_215_AtomatoysCleared' (000BFB3A)	Scene 'DN154_Arlen_215_AtomatoysCleared' (000BFB3A) has multiple actions that share ID 5
+FORMS:			SCEN 'DN154_Arlen_215_AtomatoysCleared' (000BFB3A)	Scene 'DN154_Arlen_215_AtomatoysCleared' (000BFB3A) has multiple actions that share ID 6
+FORMS:			SCEN 'DN154_Arlen_020_Intro02' (000ED3CB)	Scene 'DN154_Arlen_020_Intro02' (000ED3CB) has multiple actions that share ID 17
+FORMS:			SCEN 'DN154_Arlen_020_Intro04' (000ED3CD)	Scene 'DN154_Arlen_020_Intro04' (000ED3CD) has multiple actions that share ID 6
+FORMS:			SCEN 'RelayTower12Scene' (001A0D2C)	Scene 'RelayTower12Scene' (001A0D2C) is not a player dialogue scene but has a nonzero max dialogue distance
+FORMS:			SCEN 'RR303_0825_ApproachPrydwen' (00046AA6)	Scene 'RR303_0825_ApproachPrydwen' (00046AA6) is not a player dialogue scene but has a nonzero max dialogue distance
+FORMS:			SCEN 'BoSM02_Kells_Stage400_Main2' (000BDA52)	Scene 'BoSM02_Kells_Stage400_Main2' (000BDA52) has multiple actions that share ID 7
+FORMS:			SCEN 'BoSM02_Kells_Stage400_Main3' (000BDA53)	Scene 'BoSM02_Kells_Stage400_Main3' (000BDA53) has multiple actions that share ID 9
+FORMS:			SCEN 'BoSM02_ClarkeStage260_Main09' (000BDCDC)	Scene 'BoSM02_ClarkeStage260_Main09' (000BDCDC) has multiple actions that share ID 5
+FORMS:			SCEN 'FFDiamondCity07MQ103Branch' (00095431)	Scene 'FFDiamondCity07MQ103Branch' (00095431) has multiple actions that share ID 4
+FORMS:			SCEN 'REAssaultSC01_Stage110C_NessExplain1' (000CB2AC)	Scene 'REAssaultSC01_Stage110C_NessExplain1' (000CB2AC) has multiple actions that share ID 12
+FORMS:			SCEN 'MVIFatherStage10Scene' (00079587)	Package action 28 in scene 'MVIFatherStage10Scene' (00079587) has no packages in its list
+FORMS:			SCEN 'Min01SturgesNextObjectiveFood' (0007303F)	Scene 'Min01SturgesNextObjectiveFood' (0007303F) has multiple actions that share ID 2
+FORMS:			SCEN 'Min01PrestonOutroFinal' (000B140E)	Scene 'Min01PrestonOutroFinal' (000B140E) has multiple actions that share ID 4
+FORMS:			SCEN 'Min01PrestonOutroFinal' (000B140E)	Scene 'Min01PrestonOutroFinal' (000B140E) has multiple actions that share ID 7
+FORMS:			SCEN 'MinutemenRadioMainLoop' (0009FF46)	Scene 'MinutemenRadioMainLoop' (0009FF46) is not a player dialogue scene but has a nonzero max dialogue distance
+FORMS:			SCEN 'AO_Companion_Bar_Switchboard' (000424D2)	Scene 'AO_Companion_Bar_Switchboard' (000424D2) is not a player dialogue scene but has a nonzero max dialogue distance
+FORMS:			SCEN 'Min03RonnieArmoryScene02' (0012E2CC)	Scene 'Min03RonnieArmoryScene02' (0012E2CC) has multiple actions that share ID 9
+FORMS:			SCEN 'Min03RonnieInsideArmoryDoorNEW' (0012EFA5)	Scene 'Min03RonnieInsideArmoryDoorNEW' (0012EFA5) has multiple actions that share ID 8
+FORMS:			SCEN 'BoSM01_Brandis_100C' (000B3D78)	Scene 'BoSM01_Brandis_100C' (000B3D78) has multiple actions that share ID 10
+FORMS:			SCEN 'BoSM01_Brandis_100C' (000B3D78)	Scene 'BoSM01_Brandis_100C' (000B3D78) has multiple actions that share ID 12
+FORMS:			SCEN 'BoSM01_Brandis_100D' (000B3D79)	Scene 'BoSM01_Brandis_100D' (000B3D79) has multiple actions that share ID 6
+FORMS:			SCEN 'MQ206RR_004_TinkerTomPlatformBuilt' (000D101C)	Scene 'MQ206RR_004_TinkerTomPlatformBuilt' (000D101C) has multiple actions that share ID 6
+FORMS:			SCEN 'MQ206MinTeleportScene' (000CF9CB)	Scene 'MQ206MinTeleportScene' (000CF9CB) has multiple actions that share ID 5
+FORMS:			SCEN 'InstM03OpenHydroDoor1' (000BE7F6)	Scene 'InstM03OpenHydroDoor1' (000BE7F6) has multiple actions that share ID 6
+FORMS:			SCEN 'BoSM01PostquestStage25_Main' (000B35BF)	Scene 'BoSM01PostquestStage25_Main' (000B35BF) has multiple actions that share ID 4
+FORMS:			SCEN 'BoSM01PostquestStage25_Main' (000B35BF)	Scene 'BoSM01PostquestStage25_Main' (000B35BF) has multiple actions that share ID 5
+MASTERFILE:			SCEN 'DN035_Announcement01_Idle' (0011FBCC)	Start Scene Action 4 on scene 'DN035_Announcement01_Idle' (0011FBCC) points to unnamed start phase 2 on scene 'DN035_Announcement01_Idle' (0011FBCC). Please ensure that the linkage is correct, as phases pointed to by start scene actions need names.
+MASTERFILE:			SCEN 'DN035_Announcement01_Idle' (0011FBCC)	Start Scene Action 15 on scene 'DN035_Announcement01_Idle' (0011FBCC) points to unnamed start phase 2 on scene 'DN035_Announcement01_Idle' (0011FBCC). Please ensure that the linkage is correct, as phases pointed to by start scene actions need names.
+FORMS:			SCEN 'MinRadiantOwned10ShootSynthScene' (00109DD5)	Scene 'MinRadiantOwned10ShootSynthScene' (00109DD5) has multiple actions that share ID 10
+FORMS:			SCEN 'MS05B_TurnInEggToWellingham01_WrapUp' (001685EA)	Scene 'MS05B_TurnInEggToWellingham01_WrapUp' (001685EA) is not a player dialogue scene but has a nonzero max dialogue distance
+FORMS:			SCEN 'MS05B_PoppaWatchesScene' (00168600)	Scene 'MS05B_PoppaWatchesScene' (00168600) is not a player dialogue scene but has a nonzero max dialogue distance
+FORMS:			SCEN 'REObjectRJ02Scene01' (001AC74D)	Package action 23 in scene 'REObjectRJ02Scene01' (001AC74D) has no packages in its list
+FORMS:			NPC_ 'EmogeneCabotYoung' (001A0094)	No match for tinting entry 1763 in NPC 'EmogeneCabotYoung' (001A0094)
+FORMS:			NPC_ 'DN123_NessMercenary01' (0004B36C)	No match for tinting entry 1763 in NPC 'DN123_NessMercenary01' (0004B36C)
+MASTERFILE:			QUST 'InstM01_OLD' (000498B5)	No quest completion XP global on completable quest 'InstM01_OLD' (000498B5)
+MASTERFILE:			QUST 'InstR01_OLD' (000E8D19)	No quest completion XP global on completable quest 'InstR01_OLD' (000E8D19)
+MASTERFILE:			QUST 'InstR03_OLD' (000EC1E9)	No quest completion XP global on completable quest 'InstR03_OLD' (000EC1E9)
+MASTERFILE:			NAVM '' (002269BE)	NavMesh ID 002269BE in cell 'Wilderness' (0000E4BC) (-23, -5) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00228B35)	NavMesh ID 00228B35 in cell 'Wilderness' (0000E6CB) (-22, -21) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00217B76)	NavMesh ID 00217B76 in cell 'Wilderness' (0000E1E5) (12, -15) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (0023E480)	NavMesh ID 0023E480 in cell 'Financial22Ext' (0000E095) (7, -4) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249A56)	NavMesh ID 00249A56 in cell 'GreaterMassBloodClinicExt' (0000E479) (-22, -3) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249A55)	NavMesh ID 00249A55 in cell 'GreaterMassBloodClinicExt' (0000E479) (-22, -3) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249A54)	NavMesh ID 00249A54 in cell 'GreaterMassBloodClinicExt' (0000E479) (-22, -3) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249A53)	NavMesh ID 00249A53 in cell 'GreaterMassBloodClinicExt' (0000E479) (-22, -3) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249A52)	NavMesh ID 00249A52 in cell 'GreaterMassBloodClinicExt' (0000E479) (-22, -3) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00247256)	NavMesh ID 00247256 in cell 'GreaterMassBloodClinicExt' (0000E479) (-22, -3) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (002472F7)	NavMesh ID 002472F7 in cell 'Wilderness' (0000E794) (-25, -27) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			REFR 'defaultLightCool03FlickerNSGoboCage' (00091D49)	Unable to find linked reference 00091D4A for reference defaultLightCool03FlickerNSGoboCage (00091D49). Linked reference data will be removed.
+MASTERFILE:			REFR 'defaultLightCool03FlickerNSGoboCage' (00091D49)	Errors were encountered during InitItem for reference:
+
+Base: 'defaultLightCool03FlickerNSGoboCage' (0006FFD1)
+Ref: '' (00091D49)
+Cell: 'Wilderness' (0000DCF6) (-13, 24) in world 'Commonwealth' (0000003C) 
+
+See Warnings file for more information.
+MASTERFILE:			NAVM '' (0024970D)	NavMesh ID 0024970D in cell 'Wilderness' (0000D936) (3, 24) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00140AE2)	NavMesh ID 00140AE2 in cell 'Wilderness' (0000D936) (3, 24) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+CELLS:			REFR 'DummyNoEdit_Food_All' (0023D709)	Dummy object ref does not have a leveled list. This ref will never be visible in game.
+MASTERFILE:			REFR 'DummyNoEdit_Food_All' (0023D709)	Errors were encountered during InitItem for reference:
+
+Base: 'DummyNoEdit_Food_All' (00198E04)
+Ref: '' (0023D709)
+Cell: 'CrossRoadsExt01' (0000E0D5) (5, -6) in world 'Commonwealth' (0000003C) 
+
+See Warnings file for more information.
+MASTERFILE:			NAVM '' (00249A5F)	NavMesh ID 00249A5F in cell 'Wilderness' (0000E455) (-19, -2) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (0017173C)	NavMesh ID 0017173C in cell 'Wilderness' (0000E455) (-19, -2) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (0024746F)	NavMesh ID 0024746F in cell 'Wilderness' (0000E201) (15, -16) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249A64)	NavMesh ID 00249A64 in cell 'Wilderness' (0000E559) (-15, -10) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249A63)	NavMesh ID 00249A63 in cell 'Wilderness' (0000E559) (-15, -10) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00228788)	NavMesh ID 00228788 in cell 'Wilderness' (0000E559) (-15, -10) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249A65)	NavMesh ID 00249A65 in cell 'RevereBeachStationExt' (0000DB3B) (13, 7) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (0022F1C4)	NavMesh ID 0022F1C4 in cell 'RevereBeachStationExt' (0000DB3B) (13, 7) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249A66)	NavMesh ID 00249A66 in cell 'FederalSurveillanceCenterExt' (0000E6CF) (-26, -21) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (0022433E)	NavMesh ID 0022433E in cell 'FederalSurveillanceCenterExt' (0000E6CF) (-26, -21) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (0024970F)	NavMesh ID 0024970F in cell 'Wilderness' (0000D917) (3, 25) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (0024970E)	NavMesh ID 0024970E in cell 'Wilderness' (0000D917) (3, 25) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00140ADF)	NavMesh ID 00140ADF in cell 'Wilderness' (0000D917) (3, 25) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249A60)	NavMesh ID 00249A60 in cell 'Wilderness' (0000E6EB) (-21, -22) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (002496B7)	NavMesh ID 002496B7 in cell 'Wilderness' (0000E6EB) (-21, -22) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (002496DA)	NavMesh ID 002496DA in cell 'FiddlersGreenExt' (0000E434) (-19, -1) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (002496D9)	NavMesh ID 002496D9 in cell 'FiddlersGreenExt' (0000E434) (-19, -1) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00171735)	NavMesh ID 00171735 in cell 'FiddlersGreenExt' (0000E434) (-19, -1) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+CELLS:			REFR 'MS17OldFisherman' (000EECB0)	Ref is not in its persistence location 'MysticPinesLocation' (0004E011).
+MASTERFILE:			REFR 'MS17OldFisherman' (000EECB0)	Errors were encountered during InitItem for reference:
+
+Base: 'MS17OldFisherman' (000EECAF)
+Ref: '' (000EECB0)
+Cell: 'CovenantHQExt' (0000DE9B) (-5, 11) in world 'Commonwealth' (0000003C) 
+
+See Warnings file for more information.
+CELLS:			REFR 'DummyNoEdit_Food_All' (0023D706)	Dummy object ref does not have a leveled list. This ref will never be visible in game.
+MASTERFILE:			REFR 'DummyNoEdit_Food_All' (0023D706)	Errors were encountered during InitItem for reference:
+
+Base: 'DummyNoEdit_Food_All' (00198E04)
+Ref: '' (0023D706)
+Cell: 'TheaterHub360Ext' (0000E0B6) (5, -5) in world 'Commonwealth' (0000003C) 
+
+See Warnings file for more information.
+CELLS:			REFR 'DummyNoEdit_Food_All' (0023D707)	Dummy object ref does not have a leveled list. This ref will never be visible in game.
+MASTERFILE:			REFR 'DummyNoEdit_Food_All' (0023D707)	Errors were encountered during InitItem for reference:
+
+Base: 'DummyNoEdit_Food_All' (00198E04)
+Ref: '' (0023D707)
+Cell: 'TheaterHub360Ext' (0000E0B6) (5, -5) in world 'Commonwealth' (0000003C) 
+
+See Warnings file for more information.
+CELLS:			REFR 'DummyNoEdit_Food_All' (0023D708)	Dummy object ref does not have a leveled list. This ref will never be visible in game.
+MASTERFILE:			REFR 'DummyNoEdit_Food_All' (0023D708)	Errors were encountered during InitItem for reference:
+
+Base: 'DummyNoEdit_Food_All' (00198E04)
+Ref: '' (0023D708)
+Cell: 'TheaterHub360Ext' (0000E0B6) (5, -5) in world 'Commonwealth' (0000003C) 
+
+See Warnings file for more information.
+MASTERFILE:			NAVM '' (00249A67)	NavMesh ID 00249A67 in cell 'Wilderness' (0000E666) (-20, -18) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00228B3D)	NavMesh ID 00228B3D in cell 'Wilderness' (0000E666) (-20, -18) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249718)	NavMesh ID 00249718 in cell 'Wilderness' (0000E0D3) (7, -6) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (0018486E)	NavMesh ID 0018486E in cell 'Wilderness' (0000E0D3) (7, -6) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			REFR 'SWCurb4x1Str01Grass' (001A618A)	Reference 001A618A ('SWCurb4x1Str01Grass') has a custom material swap. Please change to a standard material swap.
+MASTERFILE:			REFR 'SWCurb4x1Str01Grass' (001A618A)	Errors were encountered during InitItem for reference:
+
+Base: 'SWCurb4x1Str01Grass' (00036CF8)
+Ref: '' (001A618A)
+Cell: 'Wilderness' (0000E47A) (-23, -3) in world 'Commonwealth' (0000003C) 
+
+See Warnings file for more information.
+MASTERFILE:			NAVM '' (00175FBC)	NavMesh ID 00175FBC in cell 'POIJS027' (0000DFC9) (-10, 2) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00172975)	NavMesh ID 00172975 in cell 'Wilderness' (0000E413) (-19, 0) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249A6D)	NavMesh ID 00249A6D in cell 'GreaterMassBloodClinicExt02' (0000E49A) (-22, -4) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249A6C)	NavMesh ID 00249A6C in cell 'GreaterMassBloodClinicExt02' (0000E49A) (-22, -4) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249A6B)	NavMesh ID 00249A6B in cell 'GreaterMassBloodClinicExt02' (0000E49A) (-22, -4) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00247255)	NavMesh ID 00247255 in cell 'GreaterMassBloodClinicExt02' (0000E49A) (-22, -4) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (002496EF)	NavMesh ID 002496EF in cell 'POIJS017' (0000DB45) (3, 7) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+LOOTJOY:			REFR 'WorkshopTurretLaser' (00064DCA)	Unable to find default template item for Bound Object 'WorkshopTurretLaser' (0019a7f2). First Object Template Item used.
+DEFAULT:			REFR 'WorkshopTurretLaser' (00064DCA)	Warnings were encountered in CreateInstanceDataForReference for ref 'WorkshopTurretLaser' (00064DCA)
+MASTERFILE:			REFR 'WorkshopTurretLaser' (00064DCA)	Errors were encountered during InitItem for reference:
+
+Base: 'WorkshopTurretLaser' (0019A7F2)
+Ref: '' (00064DCA)
+Cell: 'TheCastleExt' (0000E189) (11, -12) in world 'Commonwealth' (0000003C) 
+
+See Warnings file for more information.
+LOOTJOY:			REFR 'WorkshopTurretLaser' (00064DC9)	Unable to find default template item for Bound Object 'WorkshopTurretLaser' (0019a7f2). First Object Template Item used.
+DEFAULT:			REFR 'WorkshopTurretLaser' (00064DC9)	Warnings were encountered in CreateInstanceDataForReference for ref 'WorkshopTurretLaser' (00064DC9)
+MASTERFILE:			REFR 'WorkshopTurretLaser' (00064DC9)	Errors were encountered during InitItem for reference:
+
+Base: 'WorkshopTurretLaser' (0019A7F2)
+Ref: '' (00064DC9)
+Cell: 'TheCastleExt' (0000E189) (11, -12) in world 'Commonwealth' (0000003C) 
+
+See Warnings file for more information.
+LOOTJOY:			REFR 'WorkshopTurretLaser' (00064DC7)	Unable to find default template item for Bound Object 'WorkshopTurretLaser' (0019a7f2). First Object Template Item used.
+DEFAULT:			REFR 'WorkshopTurretLaser' (00064DC7)	Warnings were encountered in CreateInstanceDataForReference for ref 'WorkshopTurretLaser' (00064DC7)
+MASTERFILE:			REFR 'WorkshopTurretLaser' (00064DC7)	Errors were encountered during InitItem for reference:
+
+Base: 'WorkshopTurretLaser' (0019A7F2)
+Ref: '' (00064DC7)
+Cell: 'TheCastleExt' (0000E189) (11, -12) in world 'Commonwealth' (0000003C) 
+
+See Warnings file for more information.
+MASTERFILE:			REFR 'MuseumBounceWarm04NS' (000BAFB5)	Unable to find linked reference 00246B4D for reference MuseumBounceWarm04NS (000BAFB5). Linked reference data will be removed.
+MASTERFILE:			REFR 'MuseumBounceWarm04NS' (000BAFB5)	Errors were encountered during InitItem for reference:
+
+Base: 'MuseumBounceWarm04NS' (0004DE07)
+Ref: '' (000BAFB5)
+Cell: 'TheCastleExt' (0000E189) (11, -12) in world 'Commonwealth' (0000003C) 
+
+See Warnings file for more information.
+MASTERFILE:			NAVM '' (00249A70)	NavMesh ID 00249A70 in cell 'Wilderness' (0000E825) (-19, -31) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00140FC7)	NavMesh ID 00140FC7 in cell 'Wilderness' (0000E825) (-19, -31) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (002496D5)	NavMesh ID 002496D5 in cell 'CustomHouseTowerExt' (0000E075) (8, -3) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (001868A0)	NavMesh ID 001868A0 in cell 'CustomHouseTowerExt' (0000E075) (8, -3) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00247479)	NavMesh ID 00247479 in cell 'SpectacleIslandExt16' (0000E23C) (18, -18) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249A73)	NavMesh ID 00249A73 in cell 'Wilderness' (0000E822) (-17, -32) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249A72)	NavMesh ID 00249A72 in cell 'Wilderness' (0000E822) (-17, -32) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249A71)	NavMesh ID 00249A71 in cell 'Wilderness' (0000E822) (-17, -32) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (0018FB3A)	NavMesh ID 0018FB3A in cell 'Wilderness' (0000E822) (-17, -32) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (002496B2)	NavMesh ID 002496B2 in cell 'Wilderness' (0000E53C) (-19, -9) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00184BAD)	NavMesh ID 00184BAD in cell 'Wilderness' (0000E53C) (-19, -9) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			REFR 'RockPileL01RubbleRock01' (000C8AC4)	Reference 000C8AC4 ('RockPileL01RubbleRock01') has a custom material swap. Please change to a standard material swap.
+MASTERFILE:			REFR 'RockPileL01RubbleRock01' (000C8AC4)	Errors were encountered during InitItem for reference:
+
+Base: 'RockPileL01RubbleRock01' (000A05D1)
+Ref: '' (000C8AC4)
+Cell: 'LakeQuannapowittExt' (0000DCE9) (0, 24) in world 'Commonwealth' (0000003C) 
+
+See Warnings file for more information.
+MASTERFILE:			NAVM '' (0022F301)	NavMesh ID 0022F301 in cell 'Wilderness' (0000E276) (22, -20) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (002496F9)	NavMesh ID 002496F9 in cell 'PoseidonEnergyExt04' (0000E2E0) (9, -23) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (002496F8)	NavMesh ID 002496F8 in cell 'PoseidonEnergyExt04' (0000E2E0) (9, -23) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (002496F7)	NavMesh ID 002496F7 in cell 'PoseidonEnergyExt04' (0000E2E0) (9, -23) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (0024627A)	NavMesh ID 0024627A in cell 'PoseidonEnergyExt04' (0000E2E0) (9, -23) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+CELLS:			REFR 'DummyFood' (0023A712)	Dummy object ref does not have a leveled list. This ref will never be visible in game.
+MASTERFILE:			REFR 'DummyFood' (0023A712)	Errors were encountered during InitItem for reference:
+
+Base: 'DummyFood' (000928CF)
+Ref: '' (0023A712)
+Cell: 'Wilderness' (0000E447) (-5, -2) in world 'Commonwealth' (0000003C) 
+
+See Warnings file for more information.
+MASTERFILE:			NAVM '' (00249715)	NavMesh ID 00249715 in cell 'Wilderness' (0000E4CA) (-4, -6) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249714)	NavMesh ID 00249714 in cell 'Wilderness' (0000E4CA) (-4, -6) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249713)	NavMesh ID 00249713 in cell 'Wilderness' (0000E4CA) (-4, -6) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (000F93F1)	NavMesh ID 000F93F1 in cell 'Wilderness' (0000E4CA) (-4, -6) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (0024749E)	NavMesh ID 0024749E in cell 'Wilderness' (0000E647) (-22, -17) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249A7C)	NavMesh ID 00249A7C in cell 'QuincyQuarriesExt03' (0000E289) (3, -20) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249A7B)	NavMesh ID 00249A7B in cell 'QuincyQuarriesExt03' (0000E289) (3, -20) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249A7A)	NavMesh ID 00249A7A in cell 'QuincyQuarriesExt03' (0000E289) (3, -20) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249A79)	NavMesh ID 00249A79 in cell 'QuincyQuarriesExt03' (0000E289) (3, -20) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249A78)	NavMesh ID 00249A78 in cell 'QuincyQuarriesExt03' (0000E289) (3, -20) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249A77)	NavMesh ID 00249A77 in cell 'QuincyQuarriesExt03' (0000E289) (3, -20) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249A76)	NavMesh ID 00249A76 in cell 'QuincyQuarriesExt03' (0000E289) (3, -20) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249A75)	NavMesh ID 00249A75 in cell 'QuincyQuarriesExt03' (0000E289) (3, -20) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00245948)	NavMesh ID 00245948 in cell 'QuincyQuarriesExt03' (0000E289) (3, -20) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+CELLS:			REFR 'DummyDrugs' (00245C0D)	Dummy object ref does not have a leveled list. This ref will never be visible in game.
+MASTERFILE:			REFR 'DummyDrugs' (00245C0D)	Errors were encountered during InitItem for reference:
+
+Base: 'DummyDrugs' (000928D1)
+Ref: '' (00245C0D)
+Cell: 'ConcordExt03' (0000DDBE) (-15, 18) in world 'Commonwealth' (0000003C) 
+
+See Warnings file for more information.
+CELLS:			REFR 'DummyNoEdit_Drink_Alcohol' (00178E4B)	Dummy object ref does not have a leveled list. This ref will never be visible in game.
+MASTERFILE:			REFR 'DummyNoEdit_Drink_Alcohol' (00178E4B)	Errors were encountered during InitItem for reference:
+
+Base: 'DummyNoEdit_Drink_Alcohol' (000B363D)
+Ref: '' (00178E4B)
+Cell: 'BostonCommonExt02' (0000E0D8) (2, -6) in world 'Commonwealth' (0000003C) 
+
+See Warnings file for more information.
+CELLS:			REFR 'DummyNoEdit_Drink_Alcohol' (00178E4A)	Dummy object ref does not have a leveled list. This ref will never be visible in game.
+MASTERFILE:			REFR 'DummyNoEdit_Drink_Alcohol' (00178E4A)	Errors were encountered during InitItem for reference:
+
+Base: 'DummyNoEdit_Drink_Alcohol' (000B363D)
+Ref: '' (00178E4A)
+Cell: 'BostonCommonExt02' (0000E0D8) (2, -6) in world 'Commonwealth' (0000003C) 
+
+See Warnings file for more information.
+MASTERFILE:			NAVM '' (002496FC)	NavMesh ID 002496FC in cell 'QuincyQuarriesExt02' (0000E2A8) (3, -21) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (002496FB)	NavMesh ID 002496FB in cell 'QuincyQuarriesExt02' (0000E2A8) (3, -21) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (002496FA)	NavMesh ID 002496FA in cell 'QuincyQuarriesExt02' (0000E2A8) (3, -21) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00238323)	NavMesh ID 00238323 in cell 'QuincyQuarriesExt02' (0000E2A8) (3, -21) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249A80)	NavMesh ID 00249A80 in cell 'GeneralAtomicsFactoryExt' (0000E12E) (9, -9) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249A7F)	NavMesh ID 00249A7F in cell 'GeneralAtomicsFactoryExt' (0000E12E) (9, -9) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00186994)	NavMesh ID 00186994 in cell 'GeneralAtomicsFactoryExt' (0000E12E) (9, -9) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (002470A7)	NavMesh ID 002470A7 in cell 'ParsonsPOIExt02' (0000D92E) (11, 24) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (002496ED)	NavMesh ID 002496ED in cell 'MahkraFishpackingExt02' (0000D925) (20, 24) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (002496EC)	NavMesh ID 002496EC in cell 'MahkraFishpackingExt02' (0000D925) (20, 24) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00107715)	NavMesh ID 00107715 in cell 'MahkraFishpackingExt02' (0000D925) (20, 24) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (002496DD)	NavMesh ID 002496DD in cell 'ForestGroveMarshExt05' (0000E4B5) (-16, -5) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (0014A1CB)	NavMesh ID 0014A1CB in cell 'ForestGroveMarshExt05' (0000E4B5) (-16, -5) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249A82)	NavMesh ID 00249A82 in cell 'Wilderness' (0000DB13) (23, 8) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (001F60FF)	NavMesh ID 001F60FF in cell 'Wilderness' (0000DB13) (23, 8) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (002496FE)	NavMesh ID 002496FE in cell 'QuincyRuinsExt07' (0000E2E2) (7, -23) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00245F38)	NavMesh ID 00245F38 in cell 'QuincyRuinsExt07' (0000E2E2) (7, -23) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (0022CF74)	NavMesh ID 0022CF74 in cell 'Wilderness' (0000E522) (-26, -8) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+CELLS:			REFR 'DummyDrugs' (0023A713)	Dummy object ref does not have a leveled list. This ref will never be visible in game.
+MASTERFILE:			REFR 'DummyDrugs' (0023A713)	Errors were encountered during InitItem for reference:
+
+Base: 'DummyDrugs' (000928D1)
+Ref: '' (0023A713)
+Cell: 'USSRiptideExt02' (0000E448) (-6, -2) in world 'Commonwealth' (0000003C) 
+
+See Warnings file for more information.
+CELLS:			REFR 'DummyNoEdit_PipeBoltAction_SniperRifle' (0019355F)	Dummy object ref does not have a leveled list. This ref will never be visible in game.
+MASTERFILE:			REFR 'DummyNoEdit_PipeBoltAction_SniperRifle' (0019355F)	Errors were encountered during InitItem for reference:
+
+Base: 'DummyNoEdit_PipeBoltAction_SniperRifle' (000B3612)
+Ref: '' (0019355F)
+Cell: 'BigJohnsSalvageExt03' (0000E58C) (0, -12) in world 'Commonwealth' (0000003C) 
+
+See Warnings file for more information.
+MASTERFILE:			REFR 'RockCliff03_NF' (00132B49)	Reference 00132B49 ('RockCliff03_NF') has a custom material swap. Please change to a standard material swap.
+MASTERFILE:			REFR 'RockCliff03_NF' (00132B49)	Errors were encountered during InitItem for reference:
+
+Base: 'RockCliff03_NF' (000C8D77)
+Ref: '' (00132B49)
+Cell: 'ReconBunkerThetaExt' (0000D935) (4, 24) in world 'Commonwealth' (0000003C) 
+
+See Warnings file for more information.
+MASTERFILE:			REFR 'CampFireMed01_Off_Blocks_NoSkirt' (002308BF)	Unable to find material swap 0022CE41. Material swap data will be removed.
+MASTERFILE:			REFR 'CampFireMed01_Off_Blocks_NoSkirt' (002308BF)	Errors were encountered during InitItem for reference:
+
+Base: 'CampFireMed01_Off_Blocks_NoSkirt' (00065582)
+Ref: '' (002308BF)
+Cell: 'POIJS036' (0000E71E) (-6, -24) in world 'Commonwealth' (0000003C) 
+
+See Warnings file for more information.
+MASTERFILE:			NAVM '' (002496F4)	NavMesh ID 002496F4 in cell 'POIJS036' (0000E71E) (-6, -24) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00135BB3)	NavMesh ID 00135BB3 in cell 'POIJS036' (0000E71E) (-6, -24) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B06)	NavMesh ID 00249B06 in cell 'Wilderness' (0000DFCF) (-16, 2) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (0023AFEC)	NavMesh ID 0023AFEC in cell 'Wilderness' (0000DFCF) (-16, 2) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (002496F5)	NavMesh ID 002496F5 in cell 'POIRJ14' (0000D952) (6, 23) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00245966)	NavMesh ID 00245966 in cell 'POIRJ14' (0000D952) (6, 23) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (002496A3)	NavMesh ID 002496A3 in cell 'Wilderness' (0000DAF4) (23, 9) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (001F6100)	NavMesh ID 001F6100 in cell 'Wilderness' (0000DAF4) (23, 9) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (002496BD)	NavMesh ID 002496BD in cell 'Wilderness' (0000E70D) (-22, -23) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00135C01)	NavMesh ID 00135C01 in cell 'Wilderness' (0000E70D) (-22, -23) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (002496BA)	NavMesh ID 002496BA in cell 'Wilderness' (0000E51D) (-21, -8) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (002496B9)	NavMesh ID 002496B9 in cell 'Wilderness' (0000E51D) (-21, -8) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (0015FE96)	NavMesh ID 0015FE96 in cell 'Wilderness' (0000E51D) (-21, -8) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B0E)	NavMesh ID 00249B0E in cell 'FortStrongExt07' (0000E0AA) (18, -5) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B0D)	NavMesh ID 00249B0D in cell 'FortStrongExt07' (0000E0AA) (18, -5) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (0023884E)	NavMesh ID 0023884E in cell 'FortStrongExt07' (0000E0AA) (18, -5) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B0C)	NavMesh ID 00249B0C in cell 'Wilderness' (0000E465) (-2, -3) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B0B)	NavMesh ID 00249B0B in cell 'Wilderness' (0000E465) (-2, -3) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (0024601F)	NavMesh ID 0024601F in cell 'Wilderness' (0000E465) (-2, -3) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			REFR 'DiamondConcreteBlock07' (0004BEF5)	Unable to find reference group 000DB86D. Reference group data will be removed.
+MASTERFILE:			REFR 'DiamondConcreteBlock07' (0004BEF5)	Errors were encountered during InitItem for reference:
+
+Base: 'DiamondConcreteBlock07' (0000105B)
+Ref: '' (0004BEF5)
+Cell: 'RoadsidePinesMotelExt04' (0000E561) (-23, -10) in world 'Commonwealth' (0000003C) 
+
+See Warnings file for more information.
+CELLS:			REFR 'DummyNoEdit_HuntingRifle' (002326CA)	Dummy object ref does not have a leveled list. This ref will never be visible in game.
+MASTERFILE:			REFR 'DummyNoEdit_HuntingRifle' (002326CA)	Errors were encountered during InitItem for reference:
+
+Base: 'DummyNoEdit_HuntingRifle' (000B3646)
+Ref: '' (002326CA)
+Cell: 'GNNExt' (0000E676) (-3, -19) in world 'Commonwealth' (0000003C) 
+
+See Warnings file for more information.
+MASTERFILE:			NAVM '' (00249B10)	NavMesh ID 00249B10 in cell 'Wilderness' (0000E770) (-22, -26) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (002472FC)	NavMesh ID 002472FC in cell 'Wilderness' (0000E770) (-22, -26) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B11)	NavMesh ID 00249B11 in cell 'Wilderness' (0000E6D4) (-31, -21) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (0022C850)	NavMesh ID 0022C850 in cell 'Wilderness' (0000E6D4) (-31, -21) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249712)	NavMesh ID 00249712 in cell 'Wilderness' (0000E4A9) (-4, -5) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249711)	NavMesh ID 00249711 in cell 'Wilderness' (0000E4A9) (-4, -5) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249710)	NavMesh ID 00249710 in cell 'Wilderness' (0000E4A9) (-4, -5) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00119FF3)	NavMesh ID 00119FF3 in cell 'Wilderness' (0000E4A9) (-4, -5) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249719)	NavMesh ID 00249719 in cell 'Wilderness' (0000E406) (-6, 0) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00239B0F)	NavMesh ID 00239B0F in cell 'Wilderness' (0000E406) (-6, 0) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (0017E164)	NavMesh ID 0017E164 in cell 'Wilderness' (0000DF80) (-3, 4) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B17)	NavMesh ID 00249B17 in cell 'FortStrongExt06' (0000E08B) (18, -4) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B16)	NavMesh ID 00249B16 in cell 'FortStrongExt06' (0000E08B) (18, -4) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B15)	NavMesh ID 00249B15 in cell 'FortStrongExt06' (0000E08B) (18, -4) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00238851)	NavMesh ID 00238851 in cell 'FortStrongExt06' (0000E08B) (18, -4) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (0022D139)	NavMesh ID 0022D139 in cell 'Wilderness' (0000E45C) (-26, -2) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B19)	NavMesh ID 00249B19 in cell 'Wilderness' (0000DB35) (20, 7) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00209862)	NavMesh ID 00209862 in cell 'Wilderness' (0000DB35) (20, 7) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B1A)	NavMesh ID 00249B1A in cell 'SuffolkCountyCharterSchoolExt' (0000E6B5) (0, -21) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (0020ECFE)	NavMesh ID 0020ECFE in cell 'SuffolkCountyCharterSchoolExt' (0000E6B5) (0, -21) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+CELLS:			REFR 'DummyNoEdit_HuntingRifle_Sniper' (0020E219)	Dummy object ref does not have a leveled list. This ref will never be visible in game.
+MASTERFILE:			REFR 'DummyNoEdit_HuntingRifle_Sniper' (0020E219)	Errors were encountered during InitItem for reference:
+
+Base: 'DummyNoEdit_HuntingRifle_Sniper' (00198DAF)
+Ref: '' (0020E219)
+Cell: 'FaneuilHallExt' (0000E058) (6, -2) in world 'Commonwealth' (0000003C) 
+
+See Warnings file for more information.
+MASTERFILE:			NAVM '' (002496B3)	NavMesh ID 002496B3 in cell 'Wilderness' (0000E4B9) (-20, -5) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (0023AFC3)	NavMesh ID 0023AFC3 in cell 'Wilderness' (0000E4B9) (-20, -5) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			REFR 'AutoloadDoorNoText' (000998E3)	Automatic door 'AutoloadDoorNoText' (000998E3) [105 units] in cell 'Vault111Ext' has its teleport marker too close to the linked door.
+MASTERFILE:			REFR 'AutoloadDoorNoText' (000998E3)	Errors were encountered during InitItem for reference:
+
+Base: 'AutoloadDoorNoText' (0007ECFC)
+Ref: '' (000998E3)
+Cell: 'Vault111Ext' (0000DD41) (-22, 22) in world 'Commonwealth' (0000003C) 
+
+See Warnings file for more information.
+MASTERFILE:			NAVM '' (00249716)	NavMesh ID 00249716 in cell 'Wilderness' (0000DB44) (4, 7) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00231DAF)	NavMesh ID 00231DAF in cell 'Wilderness' (0000DB44) (4, 7) in WorldSpace 'Commonwealth' (0000003C) has invalid cover data.  It will be removed.
+MASTERFILE:			REFR 'ExtRubble_BricksLrg_Med_Mid01' (0006752A)	Reference 0006752A ('ExtRubble_BricksLrg_Med_Mid01') has a custom material swap. Please change to a standard material swap.
+MASTERFILE:			REFR 'ExtRubble_BricksLrg_Med_Mid01' (0006752A)	Errors were encountered during InitItem for reference:
+
+Base: 'ExtRubble_BricksLrg_Med_Mid01' (0003CFAD)
+Ref: '' (0006752A)
+Cell: 'GoodneighborOrigin' (00054BE9) (5, -3) in world 'Goodneighbor' (00054BD5) 
+
+See Warnings file for more information.
+MASTERFILE:			REFR 'ExtRubble_BricksLrg_Med_Mid01' (0006752B)	Reference 0006752B ('ExtRubble_BricksLrg_Med_Mid01') has a custom material swap. Please change to a standard material swap.
+MASTERFILE:			REFR 'ExtRubble_BricksLrg_Med_Mid01' (0006752B)	Errors were encountered during InitItem for reference:
+
+Base: 'ExtRubble_BricksLrg_Med_Mid01' (0003CFAD)
+Ref: '' (0006752B)
+Cell: 'GoodneighborOrigin' (00054BE9) (5, -3) in world 'Goodneighbor' (00054BD5) 
+
+See Warnings file for more information.
+CELLS:			REFR 'DummyDrugs' (00245C0C)	Dummy object ref does not have a leveled list. This ref will never be visible in game.
+MASTERFILE:			REFR 'DummyDrugs' (00245C0C)	Errors were encountered during InitItem for reference:
+
+Base: 'DummyDrugs' (000928D1)
+Ref: '' (00245C0C)
+Cell: 'ConcordFactory' (000E3CC4)
+
+See Warnings file for more information.
+CELLS:			REFR 'DummyNoEdit_BaseballBat' (001F2B86)	Dummy object ref does not have a leveled list. This ref will never be visible in game.
+MASTERFILE:			REFR 'DummyNoEdit_BaseballBat' (001F2B86)	Errors were encountered during InitItem for reference:
+
+Base: 'DummyNoEdit_BaseballBat' (00198DCD)
+Ref: '' (001F2B86)
+Cell: 'InstituteConcourse' (0002A199)
+
+See Warnings file for more information.
+LOOTJOY:			REFR 'MQ302InstituteBoss01' (00063C68)	Unable to find default template item for Bound Object 'MQ302InstituteBoss01' (001cfb17). First Object Template Item used.
+DEFAULT:			REFR 'MQ302InstituteBoss01' (00063C68)	Warnings were encountered in CreateInstanceDataForReference for ref 'MQ302InstituteBoss01' (00063C68)
+MASTERFILE:			REFR 'MQ302InstituteBoss01' (00063C68)	Errors were encountered during InitItem for reference:
+
+Base: 'MQ302InstituteBoss01' (001CFB17)
+Ref: '' (00063C68)
+Cell: 'InstituteConcourse' (0002A199)
+
+See Warnings file for more information.
+MASTERFILE:			REFR 'AutoloadDoor' (00186949)	Automatic door 'AutoloadDoor' (00186949) [0 units] in cell 'InstituteConcourse' has its teleport marker too close to the linked door.
+MASTERFILE:			REFR 'AutoloadDoor' (00186949)	Errors were encountered during InitItem for reference:
+
+Base: 'AutoloadDoor' (0001ED77)
+Ref: '' (00186949)
+Cell: 'InstituteConcourse' (0002A199)
+
+See Warnings file for more information.
+MASTERFILE:			NAVM '' (0024969B)	NavMesh ID 0024969B in cell 'InstituteConcourse' (0002A199) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (0024969A)	NavMesh ID 0024969A in cell 'InstituteConcourse' (0002A199) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (001EC54E)	NavMesh ID 001EC54E in cell 'InstituteConcourse' (0002A199) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249701)	NavMesh ID 00249701 in cell 'FensStreetSewer01' (0003B381) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249700)	NavMesh ID 00249700 in cell 'FensStreetSewer01' (0003B381) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (000B3CB2)	NavMesh ID 000B3CB2 in cell 'FensStreetSewer01' (0003B381) has invalid cover data.  It will be removed.
+MASTERFILE:			REFR 'RaiderDismemberedBody05' (000939E3)	Unable to find reference group 000939E1. Reference group data will be removed.
+MASTERFILE:			REFR 'RaiderDismemberedBody05' (000939E3)	Errors were encountered during InitItem for reference:
+
+Base: 'RaiderDismemberedBody05' (0007C5CB)
+Ref: '' (000939E3)
+Cell: 'COPY0281' (000939BA)
+
+See Warnings file for more information.
+MASTERFILE:			REFR 'SuperMutant_Chain02' (000939E4)	Unable to find reference group 000939E1. Reference group data will be removed.
+MASTERFILE:			REFR 'SuperMutant_Chain02' (000939E4)	Errors were encountered during InitItem for reference:
+
+Base: 'SuperMutant_Chain02' (000FB1A5)
+Ref: '' (000939E4)
+Cell: 'COPY0281' (000939BA)
+
+See Warnings file for more information.
+MASTERFILE:			REFR 'Meathook01' (001A325C)	Unable to find reference group 000939E1. Reference group data will be removed.
+MASTERFILE:			REFR 'Meathook01' (001A325C)	Errors were encountered during InitItem for reference:
+
+Base: 'Meathook01' (0007C5D2)
+Ref: '' (001A325C)
+Cell: 'COPY0281' (000939BA)
+
+See Warnings file for more information.
+MASTERFILE:			NAVM '' (00249702)	NavMesh ID 00249702 in cell 'TheBigDig01' (0004E428) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (0009D46D)	NavMesh ID 0009D46D in cell 'TheBigDig01' (0004E428) has invalid cover data.  It will be removed.
+MASTERFILE:			REFR 'DebugJPVendor' (0017610D)	Unable to find location 0002768B. Location data will be removed.
+MASTERFILE:			REFR 'DebugJPVendor' (0017610D)	Errors were encountered during InitItem for reference:
+
+Base: 'DebugJPVendor' (0017610B)
+Ref: '' (0017610D)
+Cell: 'DebugCompanions' (000275F8)
+
+See Warnings file for more information.
+CELLS:			REFR 'DummyNoEdit_10mm' (001AD3BA)	Dummy object ref does not have a leveled list. This ref will never be visible in game.
+MASTERFILE:			REFR 'DummyNoEdit_10mm' (001AD3BA)	Errors were encountered during InitItem for reference:
+
+Base: 'DummyNoEdit_10mm' (000B3DA2)
+Ref: '' (001AD3BA)
+Cell: 'FortHagen01' (000BB078)
+
+See Warnings file for more information.
+CELLS:			REFR 'DummyNoEdit_Ammo_10mm' (0020E61D)	Dummy object ref does not have a leveled list. This ref will never be visible in game.
+MASTERFILE:			REFR 'DummyNoEdit_Ammo_10mm' (0020E61D)	Errors were encountered during InitItem for reference:
+
+Base: 'DummyNoEdit_Ammo_10mm' (000B361C)
+Ref: '' (0020E61D)
+Cell: 'CambridgeKendallHospital01' (000CFDA3)
+
+See Warnings file for more information.
+MASTERFILE:			REFR 'PlaneMarker' (000A14C8)	Occlusion box has < 16.0 half-extent and should be switched to a plane : REFR Form '' (000A14C8) to STAT form 'PlaneMarker' (00000017) in Cell 'ConcordMuseum01' (00017DF7)
+MASTERFILE:			REFR 'PlaneMarker' (000A14C8)	Errors were encountered during InitItem for reference:
+
+Base: 'PlaneMarker' (00000017)
+Ref: '' (000A14C8)
+Cell: 'ConcordMuseum01' (00017DF7)
+
+See Warnings file for more information.
+MASTERFILE:			REFR 'PlaneMarker' (000A14C1)	Occlusion box has < 16.0 half-extent and should be switched to a plane : REFR Form '' (000A14C1) to STAT form 'PlaneMarker' (00000017) in Cell 'ConcordMuseum01' (00017DF7)
+MASTERFILE:			REFR 'PlaneMarker' (000A14C1)	Errors were encountered during InitItem for reference:
+
+Base: 'PlaneMarker' (00000017)
+Ref: '' (000A14C1)
+Cell: 'ConcordMuseum01' (00017DF7)
+
+See Warnings file for more information.
+MASTERFILE:			REFR 'PlaneMarker' (000A14C0)	Occlusion box has < 16.0 half-extent and should be switched to a plane : REFR Form '' (000A14C0) to STAT form 'PlaneMarker' (00000017) in Cell 'ConcordMuseum01' (00017DF7)
+MASTERFILE:			REFR 'PlaneMarker' (000A14C0)	Errors were encountered during InitItem for reference:
+
+Base: 'PlaneMarker' (00000017)
+Ref: '' (000A14C0)
+Cell: 'ConcordMuseum01' (00017DF7)
+
+See Warnings file for more information.
+MASTERFILE:			REFR 'PlaneMarker' (000A14BF)	Occlusion box has < 16.0 half-extent and should be switched to a plane : REFR Form '' (000A14BF) to STAT form 'PlaneMarker' (00000017) in Cell 'ConcordMuseum01' (00017DF7)
+MASTERFILE:			REFR 'PlaneMarker' (000A14BF)	Errors were encountered during InitItem for reference:
+
+Base: 'PlaneMarker' (00000017)
+Ref: '' (000A14BF)
+Cell: 'ConcordMuseum01' (00017DF7)
+
+See Warnings file for more information.
+MASTERFILE:			REFR 'SkeletonClothedF03' (00203BDD)	Potentially Invalid Z value (-142001.25) on reference:
+
+REFR Form '' (00203BDD) to MSTT form 'SkeletonClothedF03' (001A4D3E) in Cell '' (00203B1B)
+CELLS:			REFR 'DummyNoEdit_BaseballBat' (0023FCB4)	Dummy object ref does not have a leveled list. This ref will never be visible in game.
+MASTERFILE:			REFR 'DummyNoEdit_BaseballBat' (0023FCB4)	Errors were encountered during InitItem for reference:
+
+Base: 'DummyNoEdit_BaseballBat' (00198DCD)
+Ref: '' (0023FCB4)
+Cell: 'WaldenPond01' (000317D0)
+
+See Warnings file for more information.
+MASTERFILE:			NAVM '' (002496FF)	NavMesh ID 002496FF in cell 'AndrewStation01' (00074D28) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (0009C702)	NavMesh ID 0009C702 in cell 'AndrewStation01' (00074D28) has invalid cover data.  It will be removed.
+CELLS:			REFR 'CustomTerribleShotgunMarker' (0022DD48)	Dummy object ref does not have a leveled list. This ref will never be visible in game.
+MASTERFILE:			REFR 'CustomTerribleShotgunMarker' (0022DD48)	Errors were encountered during InitItem for reference:
+
+Base: 'DummyNoEdit_Ammo_CombatShotgun' (000B3634)
+Ref: 'CustomTerribleShotgunMarker' (0022DD48)
+Cell: 'Libertalia01' (0011E7EC)
+
+See Warnings file for more information.
+MASTERFILE:			REFR 'PlaneMarker' (00057C2E)	No occlusion plane for occlusion plane ref extra.
+MASTERFILE:			REFR 'PlaneMarker' (00057C2E)	No occlusion plane for occlusion plane ref extra.
+MASTERFILE:			REFR 'PlaneMarker' (00057C2E)	No occlusion plane for occlusion plane ref extra.
+MASTERFILE:			REFR 'PlaneMarker' (00057C2E)	No occlusion plane for occlusion plane ref extra.
+MASTERFILE:			REFR 'PlaneMarker' (00057C2E)	Errors were encountered during InitItem for reference:
+
+Base: 'PlaneMarker' (00000017)
+Ref: '' (00057C2E)
+Cell: 'CambridgePolymerLabs01' (000560EE)
+
+See Warnings file for more information.
+LOOTJOY:			REFR 'DN136_BossMissileREF' (001E1D8B)	Unable to find default template item for Bound Object 'MQ302InstituteBoss03' (001cfb19). First Object Template Item used.
+DEFAULT:			REFR 'DN136_BossMissileREF' (001E1D8B)	Warnings were encountered in CreateInstanceDataForReference for ref 'DN136_BossMissileREF' (001E1D8B)
+MASTERFILE:			REFR 'DN136_BossMissileREF' (001E1D8B)	Errors were encountered during InitItem for reference:
+
+Base: 'MQ302InstituteBoss03' (001CFB19)
+Ref: 'DN136_BossMissileREF' (001E1D8B)
+Cell: 'InstituteReactor' (000B36AE)
+
+See Warnings file for more information.
+LOOTJOY:			REFR 'DN136_BossFlamerREF' (001E1D8A)	Unable to find default template item for Bound Object 'MQ302InstituteBoss02' (001cfb18). First Object Template Item used.
+DEFAULT:			REFR 'DN136_BossFlamerREF' (001E1D8A)	Warnings were encountered in CreateInstanceDataForReference for ref 'DN136_BossFlamerREF' (001E1D8A)
+MASTERFILE:			REFR 'DN136_BossFlamerREF' (001E1D8A)	Errors were encountered during InitItem for reference:
+
+Base: 'MQ302InstituteBoss02' (001CFB18)
+Ref: 'DN136_BossFlamerREF' (001E1D8A)
+Cell: 'InstituteReactor' (000B36AE)
+
+See Warnings file for more information.
+MASTERFILE:			NAVM '' (0024969C)	NavMesh ID 0024969C in cell 'InstituteReactor' (000B36AE) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (000B38E1)	NavMesh ID 000B38E1 in cell 'InstituteReactor' (000B36AE) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (0006388C)	NavMesh ID 0006388C in cell 'zUnusedFinancial23' (0004D414) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B1B)	NavMesh ID 00249B1B in cell 'zUnusedFinancial23' (0004D414) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B1C)	NavMesh ID 00249B1C in cell 'zUnusedFinancial23' (0004D414) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B1D)	NavMesh ID 00249B1D in cell 'zUnusedFinancial23' (0004D414) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B1E)	NavMesh ID 00249B1E in cell 'zUnusedFinancial23' (0004D414) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B1F)	NavMesh ID 00249B1F in cell 'zUnusedFinancial23' (0004D414) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B20)	NavMesh ID 00249B20 in cell 'zUnusedFinancial23' (0004D414) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B21)	NavMesh ID 00249B21 in cell 'zUnusedFinancial23' (0004D414) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B22)	NavMesh ID 00249B22 in cell 'zUnusedFinancial23' (0004D414) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B23)	NavMesh ID 00249B23 in cell 'zUnusedFinancial23' (0004D414) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B24)	NavMesh ID 00249B24 in cell 'zUnusedFinancial23' (0004D414) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B25)	NavMesh ID 00249B25 in cell 'zUnusedFinancial23' (0004D414) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B26)	NavMesh ID 00249B26 in cell 'zUnusedFinancial23' (0004D414) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B27)	NavMesh ID 00249B27 in cell 'zUnusedFinancial23' (0004D414) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B28)	NavMesh ID 00249B28 in cell 'zUnusedFinancial23' (0004D414) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B29)	NavMesh ID 00249B29 in cell 'zUnusedFinancial23' (0004D414) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B2A)	NavMesh ID 00249B2A in cell 'zUnusedFinancial23' (0004D414) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B2B)	NavMesh ID 00249B2B in cell 'zUnusedFinancial23' (0004D414) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B2C)	NavMesh ID 00249B2C in cell 'zUnusedFinancial23' (0004D414) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B2D)	NavMesh ID 00249B2D in cell 'zUnusedFinancial23' (0004D414) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B2E)	NavMesh ID 00249B2E in cell 'zUnusedFinancial23' (0004D414) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B30)	NavMesh ID 00249B30 in cell 'zUnusedFinancial23' (0004D414) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B31)	NavMesh ID 00249B31 in cell 'zUnusedFinancial23' (0004D414) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B32)	NavMesh ID 00249B32 in cell 'zUnusedFinancial23' (0004D414) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B33)	NavMesh ID 00249B33 in cell 'zUnusedFinancial23' (0004D414) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B35)	NavMesh ID 00249B35 in cell 'zUnusedFinancial23' (0004D414) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B36)	NavMesh ID 00249B36 in cell 'zUnusedFinancial23' (0004D414) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B37)	NavMesh ID 00249B37 in cell 'zUnusedFinancial23' (0004D414) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B38)	NavMesh ID 00249B38 in cell 'zUnusedFinancial23' (0004D414) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B39)	NavMesh ID 00249B39 in cell 'zUnusedFinancial23' (0004D414) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B3A)	NavMesh ID 00249B3A in cell 'zUnusedFinancial23' (0004D414) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B3B)	NavMesh ID 00249B3B in cell 'zUnusedFinancial23' (0004D414) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B3C)	NavMesh ID 00249B3C in cell 'zUnusedFinancial23' (0004D414) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B3D)	NavMesh ID 00249B3D in cell 'zUnusedFinancial23' (0004D414) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B3E)	NavMesh ID 00249B3E in cell 'zUnusedFinancial23' (0004D414) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (002496A2)	NavMesh ID 002496A2 in cell 'Financial14' (0004ACB4) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (001CA7D7)	NavMesh ID 001CA7D7 in cell 'Financial14' (0004ACB4) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249708)	NavMesh ID 00249708 in cell 'WarrenTheater01' (000941DE) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (0016A5FA)	NavMesh ID 0016A5FA in cell 'WarrenTheater01' (000941DE) has invalid cover data.  It will be removed.
+MASTERFILE:			CELL 'SanctuaryRosaHouse' (0001F398)	Cell 'SanctuaryRosaHouse' (0001F398) has a hand tagged location and an encounter zone applied location. Hand tagged location will be ignored in game.
+CELLS:			REFR 'CambridgeDrifterFem' (000C3C52)	Ref is not in its persistence location 'CommonwealthLocation' (00002CF0).
+MASTERFILE:			REFR 'CambridgeDrifterFem' (000C3C52)	Errors were encountered during InitItem for reference:
+
+Base: 'CambridgeDrifterFem' (000C3C53)
+Ref: '' (000C3C52)
+Cell: 'CambridgeParkingGarage01' (001BD31D)
+
+See Warnings file for more information.
+MASTERFILE:			NAVM '' (0024596C)	NavMesh ID 0024596C in cell 'NavMeshGenCell' (00000025) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00203B0D)	NavMesh ID 00203B0D in cell 'NavMeshGenCell' (00000025) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (001F97C3)	NavMesh ID 001F97C3 in cell 'NavMeshGenCell' (00000025) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (001A90C5)	NavMesh ID 001A90C5 in cell 'NavMeshGenCell' (00000025) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00151E6C)	NavMesh ID 00151E6C in cell 'NavMeshGenCell' (00000025) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00151E54)	NavMesh ID 00151E54 in cell 'NavMeshGenCell' (00000025) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00151E49)	NavMesh ID 00151E49 in cell 'NavMeshGenCell' (00000025) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00151E47)	NavMesh ID 00151E47 in cell 'NavMeshGenCell' (00000025) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (0018F9B3)	NavMesh ID 0018F9B3 in cell 'QASmoke' (0001F7A9) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B3F)	NavMesh ID 00249B3F in cell 'QASmoke' (0001F7A9) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B40)	NavMesh ID 00249B40 in cell 'QASmoke' (0001F7A9) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B41)	NavMesh ID 00249B41 in cell 'QASmoke' (0001F7A9) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B42)	NavMesh ID 00249B42 in cell 'QASmoke' (0001F7A9) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B43)	NavMesh ID 00249B43 in cell 'QASmoke' (0001F7A9) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B44)	NavMesh ID 00249B44 in cell 'QASmoke' (0001F7A9) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B45)	NavMesh ID 00249B45 in cell 'QASmoke' (0001F7A9) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B46)	NavMesh ID 00249B46 in cell 'QASmoke' (0001F7A9) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B47)	NavMesh ID 00249B47 in cell 'QASmoke' (0001F7A9) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B48)	NavMesh ID 00249B48 in cell 'QASmoke' (0001F7A9) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B49)	NavMesh ID 00249B49 in cell 'QASmoke' (0001F7A9) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B4A)	NavMesh ID 00249B4A in cell 'QASmoke' (0001F7A9) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B4B)	NavMesh ID 00249B4B in cell 'QASmoke' (0001F7A9) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B4C)	NavMesh ID 00249B4C in cell 'QASmoke' (0001F7A9) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B4D)	NavMesh ID 00249B4D in cell 'QASmoke' (0001F7A9) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B4E)	NavMesh ID 00249B4E in cell 'QASmoke' (0001F7A9) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B4F)	NavMesh ID 00249B4F in cell 'QASmoke' (0001F7A9) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B50)	NavMesh ID 00249B50 in cell 'QASmoke' (0001F7A9) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B51)	NavMesh ID 00249B51 in cell 'QASmoke' (0001F7A9) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B52)	NavMesh ID 00249B52 in cell 'QASmoke' (0001F7A9) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B53)	NavMesh ID 00249B53 in cell 'QASmoke' (0001F7A9) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B54)	NavMesh ID 00249B54 in cell 'QASmoke' (0001F7A9) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B55)	NavMesh ID 00249B55 in cell 'QASmoke' (0001F7A9) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B56)	NavMesh ID 00249B56 in cell 'QASmoke' (0001F7A9) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B57)	NavMesh ID 00249B57 in cell 'QASmoke' (0001F7A9) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B58)	NavMesh ID 00249B58 in cell 'QASmoke' (0001F7A9) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B59)	NavMesh ID 00249B59 in cell 'QASmoke' (0001F7A9) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B5A)	NavMesh ID 00249B5A in cell 'QASmoke' (0001F7A9) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B5B)	NavMesh ID 00249B5B in cell 'QASmoke' (0001F7A9) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B5C)	NavMesh ID 00249B5C in cell 'QASmoke' (0001F7A9) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B5D)	NavMesh ID 00249B5D in cell 'QASmoke' (0001F7A9) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B5E)	NavMesh ID 00249B5E in cell 'QASmoke' (0001F7A9) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B5F)	NavMesh ID 00249B5F in cell 'QASmoke' (0001F7A9) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B60)	NavMesh ID 00249B60 in cell 'QASmoke' (0001F7A9) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B61)	NavMesh ID 00249B61 in cell 'QASmoke' (0001F7A9) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B62)	NavMesh ID 00249B62 in cell 'QASmoke' (0001F7A9) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B63)	NavMesh ID 00249B63 in cell 'QASmoke' (0001F7A9) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (00249B64)	NavMesh ID 00249B64 in cell 'QASmoke' (0001F7A9) has invalid cover data.  It will be removed.
+MASTERFILE:			REFR 'BldConcSmFlrOnly01' (0015A221)	Reference 0015A221 ('BldConcSmFlrOnly01') has a custom material swap. Please change to a standard material swap.
+MASTERFILE:			REFR 'BldConcSmFlrOnly01' (0015A221)	Errors were encountered during InitItem for reference:
+
+Base: 'BldConcSmFlrOnly01' (00067A40)
+Ref: '' (0015A221)
+Cell: 'PackInFloorTypesPackInStorageCell' (0015A1E1)
+
+See Warnings file for more information.
+CELLS:			REFR 'DummyNoEdit_LaserGun_SemiAutoPistol' (000C78F9)	Dummy object ref does not have a leveled list. This ref will never be visible in game.
+MASTERFILE:			REFR 'DummyNoEdit_LaserGun_SemiAutoPistol' (000C78F9)	Errors were encountered during InitItem for reference:
+
+Base: 'DummyNoEdit_LaserGun_SemiAutoPistol' (00198DBB)
+Ref: '' (000C78F9)
+Cell: 'SouthBostonPoliceDepartment01' (0009AE28)
+
+See Warnings file for more information.
+MASTERFILE:			REFR 'AutoloadDoor' (0003A897)	Automatic door 'AutoloadDoor' (0003A897) [330 units] in cell 'OldGulletSinkhole01' has its teleport marker too close to the linked door.
+MASTERFILE:			REFR 'AutoloadDoor' (0003A897)	Errors were encountered during InitItem for reference:
+
+Base: 'AutoloadDoor' (0001ED77)
+Ref: '' (0003A897)
+Cell: 'OldGulletSinkhole01' (0003A870)
+
+See Warnings file for more information.
+MASTERFILE:			NAVM '' (00249B65)	NavMesh ID 00249B65 in cell 'AtomatoysCorporateHQ01' (0009087E) has invalid cover data.  It will be removed.
+MASTERFILE:			NAVM '' (001FB9FB)	NavMesh ID 001FB9FB in cell 'AtomatoysCorporateHQ01' (0009087E) has invalid cover data.  It will be removed.
+MASTERFILE:			CELL 'Vault111Start' (000016D9)	Cell 'Vault111Start' (000016D9) has a hand tagged location and an encounter zone applied location. Hand tagged location will be ignored in game.
+CELLS:			REFR 'DN083_DummyNoEdit_HuntingRifle' (002301D0)	Dummy object ref does not have a leveled list. This ref will never be visible in game.
+MASTERFILE:			REFR 'DN083_DummyNoEdit_HuntingRifle' (002301D0)	Errors were encountered during InitItem for reference:
+
+Base: 'DN083_DummyNoEdit_HuntingRifle' (0023A412)
+Ref: '' (002301D0)
+Cell: 'BarneysBunker01' (0003FA33)
+
+See Warnings file for more information.
+ANIMATION:				Could not queue animation Meshes\AnimTextData\AnimationOffsets\2958505697518074128.txt
+
+ANIMATION:				Could not get proper data when querying about length of reload animation for weapon VRWorkshopShared_AlienBlaster_NonPlayable (0024A3B0) using NPC VRWorkshopShared_encAlien (0024A37D) with race AlienRace (00184C4D)
+FORMS:				Could not find NPC for FillAttackSecondsFromAnimation for weapon VRWorkshopShared_Flamer_NonPlayable (0024A3A6)

@@ -1,0 +1,197 @@
+{
+  "schema": 1,
+  "plugin": "CKWTPatternEscort.esp",
+  "masters": [
+    "Fallout4.esm"
+  ],
+  "form_id": 16779264,
+  "quest": {
+    "editor_id": "CKWTPatternEscort",
+    "title": "Native Escort Example",
+    "priority": 80,
+    "type": 7,
+    "start_game_enabled": false,
+    "run_once": true
+  },
+  "stages": [
+    {
+      "index": 10,
+      "log": "Protect the traveler on the short walk.",
+      "start": true,
+      "complete": false,
+      "fail": false
+    },
+    {
+      "index": 100,
+      "log": "The traveler arrived alive.",
+      "start": false,
+      "complete": true,
+      "fail": false
+    },
+    {
+      "index": 200,
+      "log": "The traveler died, could not reach the marker, or timed out.",
+      "start": false,
+      "complete": false,
+      "fail": true
+    }
+  ],
+  "objectives": [
+    {
+      "index": 10,
+      "text": "Protect the traveler until arrival",
+      "targets": [
+        1
+      ]
+    }
+  ],
+  "aliases": [
+    {
+      "id": 0,
+      "name": "Player",
+      "fill": {
+        "kind": "reference",
+        "form": 20
+      },
+      "optional": false
+    },
+    {
+      "id": 1,
+      "name": "CKWTPEscortTraveler",
+      "fill": {
+        "kind": "reference",
+        "form": 16779281
+      },
+      "optional": false,
+      "allow_dead": true
+    }
+  ],
+  "fragment_script": {
+    "name": "CKWT_CKWTPatternEscort_5f00ed77_Q",
+    "properties": [],
+    "fragments": [
+      {
+        "stage": 10,
+        "index": 0,
+        "name": "Fragment_Stage_0010_Item_00"
+      },
+      {
+        "stage": 100,
+        "index": 0,
+        "name": "Fragment_Stage_0100_Item_00"
+      },
+      {
+        "stage": 200,
+        "index": 0,
+        "name": "Fragment_Stage_0200_Item_00"
+      }
+    ]
+  },
+  "alias_scripts": {
+    "1": [
+      {
+        "name": "CKWT_CKWTPatternEscort_5f00ed77_Eded6",
+        "properties": []
+      }
+    ]
+  },
+  "native": {
+    "quest_flags": 256,
+    "stage_flags": {
+      "10": 2,
+      "100": 0,
+      "200": 0
+    },
+    "objective_flags": {
+      "10": 0
+    },
+    "target_flags": [
+      {
+        "objective": 10,
+        "alias": 1,
+        "flags": 0,
+        "keyword": 0
+      }
+    ],
+    "alias_flags": {
+      "0": 0,
+      "1": 16
+    },
+    "extra_subrecords": [],
+    "other_records": [
+      "NPC_",
+      "WRLD",
+      "CELL",
+      "ACHR"
+    ],
+    "base_scripts": [],
+    "delay_time": 0.0,
+    "next_alias_id": 2
+  },
+  "companion_records": [
+    {
+      "signature": "ACHR",
+      "form": 16779281,
+      "flags": 1024,
+      "payload_sha256": "08661276c58e8fe804b3aa2336fe65a728b96824a3b9e0df5d7596fb8ea5c63c",
+      "groups": [
+        [
+          "57524c44",
+          0
+        ],
+        [
+          "3c000000",
+          1
+        ],
+        [
+          "a28a0100",
+          6
+        ],
+        [
+          "a28a0100",
+          8
+        ]
+      ]
+    },
+    {
+      "signature": "CELL",
+      "form": 101026,
+      "flags": 1024,
+      "payload_sha256": "68122f89f1fb6cfecc052b58c6431cf4f22ef000ec0dd8bd49f2669191fb58c7",
+      "groups": [
+        [
+          "57524c44",
+          0
+        ],
+        [
+          "3c000000",
+          1
+        ]
+      ]
+    },
+    {
+      "signature": "NPC_",
+      "form": 16779280,
+      "flags": 0,
+      "payload_sha256": "149e512a9da5b7ea83fbfd3c842c4aa6355c3d0664bc0d1150aec924cb1e99cd",
+      "groups": [
+        [
+          "4e50435f",
+          0
+        ]
+      ]
+    },
+    {
+      "signature": "WRLD",
+      "form": 60,
+      "flags": 16384,
+      "payload_sha256": "e606d916a272fd5428ec08068bd18abd639c7b6234103d8178ee938a6f5667a6",
+      "groups": [
+        [
+          "57524c44",
+          0
+        ]
+      ]
+    }
+  ]
+}

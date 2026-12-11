@@ -1,0 +1,82 @@
+{
+  "id": "74",
+  "proposal_id": 60,
+  "slug": "74_gravel_covered_flat_roofing",
+  "material_key": "gravel_covered_flat_roofing",
+  "material_name": "Gravel-covered Flat Roofing",
+  "family": "ground",
+  "roughness_base": 0.89,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 0.85,
+  "relief_amplitude_m": 0.009,
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Local stone/aggregate crowns above narrow recesses; color hue does not determine height.",
+    "relief_range_m": 0.009,
+    "roughness_range": [
+      0.8819999694824219,
+      0.9549999833106995
+    ],
+    "specular_strength_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+  },
+  "runtime_files": [
+    {
+      "file": "74_gravel_covered_flat_roofing_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "3225350a800f3ae8713590c1c5d1b775470a9407761de451429defb44d3a782c"
+    },
+    {
+      "file": "74_gravel_covered_flat_roofing_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "87aa5915750a1f02af4c51dca7285f7a8eee8585d6941c0c5df3cbc323676e23"
+    },
+    {
+      "file": "74_gravel_covered_flat_roofing_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "eb44ef7f1db05874911ec29fba79ad56f040313177bd94f2f330b5835c869148"
+    }
+  ],
+  "source_sha256": "66af1e4f029939f07b47b2a5e851a8464f98dc12245805a3bc99ccc0416cbc58",
+  "prompt": "Use case: photorealistic-natural. Asset: original seamless 2048x2048 game-material BASE COLOR texture. A gravel-covered old industrial flat roof: small pale gray and beige rounded pea gravel tightly scattered over dark charcoal waterproof bituminous membrane, several irregular thin exposed membrane patches, gritty dust and faint moss specks, aged restrained mid-century industrial retrofuturism inspired by Fallout 1. Entire square is the roof surface seen orthographically straight down. No buildings, horizon, fixtures, large rocks or puddles. Photorealistic material scan under perfectly flat neutral diffuse light, no directional shadow, baked highlights, perspective, captions or borders. Consistent detail density with opposite edges tiling."
+}

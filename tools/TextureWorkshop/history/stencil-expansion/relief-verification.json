@@ -1,0 +1,18 @@
+{
+  "signed_relief": {
+    "raised_mean_render_change": 0.0011298509780317545,
+    "recessed_mean_render_change": 0.0011223448673263192,
+    "opposite_shading_correlation": -0.97409444942302
+  },
+  "version": "2.3.0",
+  "22_upgrade": {
+    "mask_preserved": true,
+    "controls_preserved": true,
+    "maximum_render_difference": 0.0
+  },
+  "unpainted_mask_remains_neutral": true,
+  "Normal strength_still_effective": 0.007795138284564018,
+  "Height strength_still_effective": 0.0005796568584628403,
+  "update_preserves_depth_pixels_and_appearance": true,
+  "save_reopen_preserves_pixels_and_relief": true
+}

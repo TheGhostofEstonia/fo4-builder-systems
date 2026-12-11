@@ -1,0 +1,147 @@
+{
+  "schema": 1,
+  "name": "delivery isolated success path",
+  "quest": "CKWTPatternDelivery",
+  "requires": [
+    {
+      "path": "/stage",
+      "equals": 0
+    },
+    {
+      "path": "/completed",
+      "equals": false
+    },
+    {
+      "path": "/deliveries/Medicine/player_count",
+      "max": 2
+    }
+  ],
+  "steps": [
+    {
+      "label": "Travel to recipient",
+      "action": {
+        "kind": "travel_alias",
+        "alias": 1
+      }
+    },
+    {
+      "label": "Start pattern",
+      "action": {
+        "kind": "set_stage",
+        "stage": 10
+      }
+    },
+    {
+      "label": "Insufficient inventory cannot advance",
+      "hold": [
+        {
+          "path": "/stage",
+          "equals": 10
+        }
+      ],
+      "duration": 3
+    },
+    {
+      "label": "Supply declared delivery items",
+      "action": {
+        "kind": "supply_delivery",
+        "id": "Medicine"
+      }
+    },
+    {
+      "label": "Inventory gate reaches turn-in",
+      "wait": [
+        {
+          "path": "/stage",
+          "equals": 20
+        }
+      ],
+      "timeout": 30
+    },
+    {
+      "label": "Inventory baseline",
+      "capture": "before"
+    },
+    {
+      "label": "Hand over items",
+      "action": {
+        "kind": "activate_alias",
+        "alias": 1
+      }
+    },
+    {
+      "label": "Transfer and completion observed",
+      "wait": [
+        {
+          "path": "/stage",
+          "equals": 100
+        },
+        {
+          "path": "/deliveries/Medicine/recipient_count",
+          "capture": "before",
+          "equals": 3
+        },
+        {
+          "path": "/deliveries/Medicine/player_count",
+          "capture": "before",
+          "equals": -3
+        },
+        {
+          "path": "/completed",
+          "equals": true
+        },
+        {
+          "path": "/player/caps",
+          "capture": "before",
+          "equals": 50
+        },
+        {
+          "path": "/player/experience",
+          "capture": "before",
+          "min": 1
+        }
+      ],
+      "timeout": 30
+    },
+    {
+      "label": "Post-reward baseline",
+      "capture": "after_reward"
+    },
+    {
+      "label": "Activate again",
+      "action": {
+        "kind": "activate_alias",
+        "alias": 1
+      }
+    },
+    {
+      "label": "No duplicate transfer",
+      "hold": [
+        {
+          "path": "/deliveries/Medicine/player_count",
+          "capture": "before",
+          "equals": -3
+        },
+        {
+          "path": "/deliveries/Medicine/recipient_count",
+          "capture": "before",
+          "equals": 3
+        },
+        {
+          "path": "/player/caps",
+          "capture": "before",
+          "equals": 50
+        },
+        {
+          "path": "/player/experience",
+          "capture": "after_reward",
+          "equals": 0
+        }
+      ],
+      "duration": 3
+    }
+  ],
+  "requires_capabilities": [
+    "experience"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "date": "2026-11-11",
+  "navmesh_schema_version": 15,
+  "pathing_cell_crc": "A5E9A03C",
+  "navi_override_form_id": "00000FF1",
+  "tiny_vanilla_examples": [
+    {
+      "form_id": "00249B3E",
+      "nvnm_bytes": 143,
+      "vertices": 3,
+      "triangles": 1,
+      "nvmi_bytes": 123
+    },
+    {
+      "form_id": "00249B61",
+      "nvnm_bytes": 143,
+      "vertices": 3,
+      "triangles": 1,
+      "nvmi_bytes": 123
+    },
+    {
+      "form_id": "00249B63",
+      "nvnm_bytes": 143,
+      "vertices": 3,
+      "triangles": 1,
+      "nvmi_bytes": 123
+    }
+  ],
+  "byte_roundtrip_tests": {
+    "NAVM": 150,
+    "NVMI": 200
+  },
+  "focused_tests": {
+    "navmesh": 9,
+    "exterior": 4
+  },
+  "ck_finalized": false,
+  "pathfinding_verified": false,
+  "rendered_nif_streaming_verified": false,
+  "passenger_carrying_verified": false,
+  "game_launched": false
+}

@@ -1,0 +1,37 @@
+{
+  "created": "2026-10-26 23:20:41",
+  "examples": {
+    "CKWHeightDemo": {
+      "plan": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWHeightDemo\\staging\\20261026-232035-94e9e9\\plan.json",
+      "plugin_matches_installed": true,
+      "assets_match_installed": true,
+      "inputs_recorded": 1,
+      "placement": "worldspace"
+    },
+    "CKWMeshDemo": {
+      "plan": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\staging\\20261026-232038-8b00b7\\plan.json",
+      "plugin_matches_installed": true,
+      "assets_match_installed": true,
+      "inputs_recorded": 1,
+      "placement": "worldspace"
+    },
+    "CKWBlendDemo": {
+      "plan": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWBlendDemo\\staging\\20261026-232041-6ae9f4\\plan.json",
+      "plugin_matches_installed": true,
+      "assets_match_installed": true,
+      "inputs_recorded": 3,
+      "placement": "palette"
+    }
+  },
+  "native_dll_sha256": "90fa6a43d247db244bbcc7f373f93c8eb9f36cec8a7f6c8bf4ffdb31ab4f1d67",
+  "native_launcher_sha256": "0e1c72b7ba29a32a40a6da04d018ee34e05d331df4b4a59a8910cfe458f46444",
+  "python_tests_passed": 12,
+  "scale_guard_test_passed": true,
+  "native_patch_and_menu_observed": true,
+  "both_demo_plugins_loaded_in_CK": true,
+  "native_new_chooser_clickthrough_verified": false,
+  "reference_scale_save_reopen_verified": false,
+  "in_game_collision_navmesh_verified": false,
+  "animation_lab_original_hash_preserved": true,
+  "desktop_limitation": "After CK plugin load, pointer movement remained observable but clicks and keys stopped reliably applying. A fresh runtime connection did not resolve it."
+}

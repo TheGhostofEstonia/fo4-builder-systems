@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "name": "Defense with loaded attackers and 30-second survival fixture",
+  "quest": "CKWTPatternDefense",
+  "requires_capabilities": ["experience"],
+  "requires": [
+    {"path": "/stage", "equals": 0},
+    {"path": "/completed", "equals": false}
+  ],
+  "steps": [
+    {
+      "label": "Load defender area before starting the timer",
+      "action": {"kind": "travel_alias", "alias": 1}
+    },
+    {
+      "label": "Start the 30-second defense fixture",
+      "action": {"kind": "set_stage", "stage": 10}
+    },
+    {
+      "label": "All combatants are loaded and the defender is alive",
+      "wait": [
+        {"path": "/stage", "equals": 10},
+        {"path": "/aliases/1/loaded", "equals": true},
+        {"path": "/aliases/2/loaded", "equals": true},
+        {"path": "/aliases/3/loaded", "equals": true},
+        {"path": "/aliases/1/dead", "equals": false},
+        {"path": "/stages/200", "equals": false}
+      ],
+      "timeout": 15
+    },
+    {
+      "label": "Kill the first loaded attacker",
+      "action": {"kind": "kill_alias", "alias": 2}
+    },
+    {
+      "label": "Kill the second loaded attacker",
+      "action": {"kind": "kill_alias", "alias": 3}
+    },
+    {
+      "label": "Both attackers are dead while the defense remains active",
+      "wait": [
+        {"path": "/stage", "equals": 10},
+        {"path": "/completed", "equals": false},
+        {"path": "/aliases/1/dead", "equals": false},
+        {"path": "/aliases/2/dead", "equals": true},
+        {"path": "/aliases/3/dead", "equals": true},
+        {"path": "/stages/200", "equals": false}
+      ],
+      "timeout": 10
+    },
+    {
+      "label": "Capture reward baseline after attacker deaths",
+      "capture": "after_kills"
+    },
+    {
+      "label": "Reward baseline precedes defense completion",
+      "assert": [
+        {"path": "/stage", "equals": 10},
+        {"path": "/completed", "equals": false}
+      ]
+    },
+    {
+      "label": "Survival completes with a living defender and one reward",
+      "wait": [
+        {"path": "/stage", "equals": 100},
+        {"path": "/completed", "equals": true},
+        {"path": "/stages/200", "equals": false},
+        {"path": "/aliases/1/dead", "equals": false},
+        {"path": "/player/caps", "capture": "after_kills", "equals": 50},
+        {"path": "/player/experience", "capture": "after_kills", "min": 1}
+      ],
+      "timeout": 45
+    },
+    {
+      "label": "Capture the completed reward",
+      "capture": "after_reward"
+    },
+    {
+      "label": "Completion remains successful without repeated caps or experience",
+      "hold": [
+        {"path": "/stage", "equals": 100},
+        {"path": "/completed", "equals": true},
+        {"path": "/stages/200", "equals": false},
+        {"path": "/aliases/1/dead", "equals": false},
+        {"path": "/player/caps", "capture": "after_kills", "equals": 50},
+        {"path": "/player/caps", "capture": "after_reward", "equals": 0},
+        {"path": "/player/experience", "capture": "after_reward", "equals": 0}
+      ],
+      "duration": 3
+    }
+  ]
+}

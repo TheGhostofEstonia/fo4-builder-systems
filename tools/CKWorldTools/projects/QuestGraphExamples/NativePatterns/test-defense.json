@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "name": "Defense timer with pre-cleared attackers",
+  "quest": "CKWTPatternDefense",
+  "requires": [
+    {
+      "path": "/stage",
+      "equals": 0
+    },
+    {
+      "path": "/completed",
+      "equals": false
+    }
+  ],
+  "steps": [
+    {
+      "label": "Pre-kill test attacker",
+      "action": {
+        "kind": "kill_alias",
+        "alias": 2
+      }
+    },
+    {
+      "label": "Pre-kill test attacker",
+      "action": {
+        "kind": "kill_alias",
+        "alias": 3
+      }
+    },
+    {
+      "label": "Reward baseline after setup",
+      "capture": "before"
+    },
+    {
+      "label": "Start pattern",
+      "action": {
+        "kind": "set_stage",
+        "stage": 10
+      }
+    },
+    {
+      "label": "Both attackers confirmed dead before area load",
+      "wait": [
+        {
+          "path": "/aliases/2/dead",
+          "equals": true
+        },
+        {
+          "path": "/aliases/3/dead",
+          "equals": true
+        },
+        {
+          "path": "/stage",
+          "equals": 10
+        }
+      ],
+      "timeout": 5
+    },
+    {
+      "label": "Load defender area",
+      "action": {
+        "kind": "travel_alias",
+        "alias": 1
+      }
+    },
+    {
+      "label": "Timer does not finish early",
+      "hold": [
+        {
+          "path": "/stage",
+          "equals": 10
+        }
+      ],
+      "duration": 3
+    },
+    {
+      "label": "Survival timer completes",
+      "wait": [
+        {
+          "path": "/stage",
+          "equals": 100
+        },
+        {
+          "path": "/completed",
+          "equals": true
+        },
+        {
+          "path": "/aliases/1/dead",
+          "equals": false
+        },
+        {
+          "path": "/player/caps",
+          "capture": "before",
+          "equals": 50
+        },
+        {
+          "path": "/player/experience",
+          "capture": "before",
+          "min": 1
+        }
+      ],
+      "timeout": 30
+    }
+  ],
+  "requires_capabilities": [
+    "experience"
+  ]
+}

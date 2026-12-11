@@ -1,0 +1,44 @@
+[
+  {
+    "type": "ACTI",
+    "editor_id": "PowerLiftMiniCart",
+    "form_id": "001AE23F",
+    "flags": 2048,
+    "models": [
+      "Interiors\\HighTech\\Animated\\PowerLiftMini\\PowerLiftMiniCart\\PowerLiftMiniCart01.nif"
+    ],
+    "fields": [
+      [
+        "MODT",
+        "152 bytes"
+      ],
+      [
+        "PNAM",
+        "cc4c3300"
+      ],
+      [
+        "FNAM",
+        "0000"
+      ]
+    ]
+  },
+  {
+    "type": "STAT",
+    "editor_id": "AirportFloor01",
+    "form_id": "0012DC30",
+    "flags": 0,
+    "models": [
+      "Architecture\\Airport\\Interior\\AirportFloor01.nif"
+    ],
+    "fields": [
+      [
+        "MODT",
+        "68 bytes"
+      ],
+      [
+        "DNAM",
+        "0000b442000000000000803f0000803f"
+      ]
+    ]
+  }
+]

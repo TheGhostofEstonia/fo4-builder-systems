@@ -1,0 +1,15 @@
+{
+  "count": 0,
+  "countExact": true,
+  "inventoryAvailable": false,
+  "items": [],
+  "owner": {
+    "editorId": "M64DemonstratorRef",
+    "formId": 150996993,
+    "formIdHex": "0x09000801",
+    "formType": "REFR",
+    "name": null
+  },
+  "returned": 0,
+  "truncated": false
+}

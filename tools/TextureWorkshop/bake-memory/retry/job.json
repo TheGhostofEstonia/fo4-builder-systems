@@ -1,0 +1,50 @@
+{
+  "scene": "Scene",
+  "target": "Cube",
+  "sources": [],
+  "settings": {
+    "name": "",
+    "output_folder": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\bake-memory",
+    "asset_name": "Corrected2K",
+    "texture_folder": "000UPT",
+    "resolution": "2048",
+    "new_uv": true,
+    "projection_distance": 0.0,
+    "projection_keep_detail": true,
+    "projection_preview": true,
+    "uv_map": "",
+    "metal_policy": "SPECULAR",
+    "alpha_mode": "OPAQUE",
+    "alpha_threshold": 128,
+    "two_sided": false,
+    "emittance": 1.0,
+    "specular_multiplier": 1.0,
+    "smoothness_multiplier": 1.0,
+    "specular_map": "",
+    "roughness_map": "",
+    "diffuse_map": "",
+    "opacity_map": "",
+    "normal_map": "",
+    "packed_map": "",
+    "glow_map": "",
+    "cubemap": "",
+    "wrinkle_map": "",
+    "skin": false,
+    "palette_map": "",
+    "palette_enabled": false,
+    "palette_dark": [
+      0.019999999552965164,
+      0.009999999776482582,
+      0.004999999888241291
+    ],
+    "palette_light": [
+      0.800000011920929,
+      0.5,
+      0.20000000298023224
+    ],
+    "preview_channel": "diffuse",
+    "last_export": "",
+    "status": "Recovered 14:12 autosave. 2K background baking ready."
+  },
+  "game_data": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data"
+}

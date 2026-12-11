@@ -1,0 +1,80 @@
+{
+  "id": "22",
+  "slug": "GAZ51_22_Military_Olive_Chipped",
+  "family": "coated_metal",
+  "roughness_base": 0.8,
+  "relief_amplitude_m": 0.00065,
+  "physical_tile_size_m": 0.6,
+  "use": "Worn military panels and hood",
+  "subject": "Worn gray olive drab enamel #62664e with irregular chips exposing dull dark steel, tiny gray primer remnants and brown red rust. About 65 percent olive remains, varied small 1 to 4 cm paint chips, restrained corrosion.",
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "delivered_dimensions": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "prompt": "Use case: photorealistic-natural. Asset: one seamless square 2048x2048 BASE COLOR texture for painting an old military GAZ-51 truck. Worn gray olive drab enamel #62664e with irregular chips exposing dull dark steel, tiny gray primer remnants and brown red rust. About 65 percent olive remains, varied small 1 to 4 cm paint chips, restrained corrosion. Straight-on orthographic close surface scan filling every edge, even flat neutral diffuse illumination. No directional shadows, reflections or baked highlights. No perspective, truck shape, hardware, bolts, panel seams, text, markings, watermarks, borders or collage. Physically plausible fine surface detail with restrained wear. Seamlessly repeatable edges. Color map only.",
+  "map_method": {
+    "method": "Material-aware artistic estimates, not measured PBR or photogrammetry.",
+    "normal_convention": "DirectX tangent normals: X right, Y down; BC5 RG with positive reconstructed Z.",
+    "height_range_m": [
+      -7.763355097267777e-05,
+      0.0001618070964468643
+    ],
+    "normal_min_z": 0.9830213785171509,
+    "roughness_range": [
+      0.800000011920929,
+      0.9600000381469727
+    ],
+    "specular_range": [
+      0.20000000298023224,
+      0.6549999713897705
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ]
+  },
+  "runtime_files": [
+    {
+      "file": "gaz51_22_military_olive_chipped_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "6299b0a6612eee788f282b323f3a7f1e4d903054664dbb5b150591841d00bc85"
+    },
+    {
+      "file": "gaz51_22_military_olive_chipped_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "87fd62910bf31b9c6d7327c397fbee3c6d35f8e4fee72cba558231540876c96b"
+    },
+    {
+      "file": "gaz51_22_military_olive_chipped_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "aeb3a10bc8e7b89cfe1d362a612f7bec3b2b43f921f78e3f6ce077977c613079"
+    }
+  ]
+}

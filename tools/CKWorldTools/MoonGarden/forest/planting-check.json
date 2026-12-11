@@ -1,0 +1,73 @@
+{
+  "trees": 258,
+  "floor": {
+    "FlyAgaric": 27,
+    "Chanterelle": 32,
+    "AmethystDeceiver": 27,
+    "Moonbell": 30,
+    "StarRosette": 24
+  },
+  "grassSections": 60,
+  "grassTufts": 11006,
+  "grassTriangles": 1311752,
+  "showcase": {
+    "FlyAgaric": [
+      265.3,
+      -1665.86,
+      -20.34
+    ],
+    "Chanterelle": [
+      223.3,
+      -1759.03,
+      -14.437
+    ],
+    "AmethystDeceiver": [
+      193.9,
+      -1648.92,
+      -12.489
+    ],
+    "Moonbell": [
+      244.3,
+      -1598.1,
+      -14.397
+    ],
+    "StarRosette": [
+      193.9,
+      -1538.81,
+      -12.554
+    ]
+  },
+  "nearbyLamp": [
+    116.9,
+    -1680,
+    79.8
+  ],
+  "northTrees": 77,
+  "northBotanicals": {
+    "LeucanthemumVulgare": 12,
+    "PrimulaVeris": 10,
+    "HyacinthoidesNonScripta": 22,
+    "PrimulaVulgaris": 14,
+    "ViolaOdorata": 13,
+    "AnemoneNemorosa": 18,
+    "AlliumUrsinum": 18,
+    "MyosotisScorpioides": 13,
+    "IrisPseudacorus": 10,
+    "FilipendulaUlmaria": 12,
+    "DigitalisPurpurea": 15,
+    "DryopterisFilixMas": 25
+  },
+  "northForestFloor": {
+    "Chanterelle": 14,
+    "AmethystDeceiver": 12,
+    "Moonbell": 12,
+    "FlyAgaric": 10,
+    "StarRosette": 9
+  },
+  "northTreeHeightRange": [
+    1.36,
+    14.29
+  ],
+  "northCentralTrunks": 30,
+  "northMoonConeMaximumTipDegrees": 9.18
+}

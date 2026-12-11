@@ -1,0 +1,12 @@
+{
+  "proved": true,
+  "strongerThanBothControlFrames": 1.0,
+  "azimuths": 64,
+  "centerXY": [
+    959.5,
+    776.0
+  ],
+  "medianPeakDifference8Bit": 149.03,
+  "medianPeakDistancePixels": 96.54,
+  "method": "Minimum of two held-on grayscale frames minus maximum of three held-off frames along 64 radial profiles"
+}

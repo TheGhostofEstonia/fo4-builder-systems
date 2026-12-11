@@ -1,0 +1,55 @@
+{
+  "id": "BridgeRaiders",
+  "contact": "CKWTElise",
+  "assignment_stage": 20,
+  "combat_stage": 30,
+  "return_stage": 40,
+  "complete_stage": 100,
+  "assignment_response": 486064,
+  "thanks_response": 336393,
+  "thanks_local_id": 2068,
+  "objective": "Kill the raiders across Sanctuary's bridge",
+  "caps": 100,
+  "xp": 100,
+  "actors": [
+    {
+      "editor_id": "CKWTBridgeRaider01",
+      "name": "Raider",
+      "local_id": 2080,
+      "alias": 2,
+      "base": 202810,
+      "anchor": 1147031,
+      "offset": [
+        0,
+        0,
+        8
+      ]
+    },
+    {
+      "editor_id": "CKWTBridgeRaider02",
+      "name": "Raider",
+      "local_id": 2082,
+      "alias": 3,
+      "base": 202810,
+      "anchor": 1147031,
+      "offset": [
+        -160,
+        80,
+        8
+      ]
+    },
+    {
+      "editor_id": "CKWTBridgeRaider03",
+      "name": "Raider",
+      "local_id": 2084,
+      "alias": 4,
+      "base": 202810,
+      "anchor": 1147031,
+      "offset": [
+        160,
+        -80,
+        8
+      ]
+    }
+  ]
+}

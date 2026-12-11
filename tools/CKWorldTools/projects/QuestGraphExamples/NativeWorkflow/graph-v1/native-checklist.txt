@@ -1,0 +1,53 @@
+NATIVE BUILD CHECKLIST — CKWTNativeGraphTest
+Generated from the authoring graph. Creation Kit owns the actual records: create or verify each item in its native editor. Regenerate after graph edits.
+Order of work: create sections 1-4, paste each fragment from section 6 into its stage and Compile, assign the properties in section 5, then Apply/OK and Save the plugin.
+
+1. QUEST STAGES (Quest Stages tab)
+   [ ] Stage 10 — Meet the station guard
+         graph entry: enable the stage's Run On Start flag if the quest should begin here
+         has a Papyrus fragment (section 6)
+   [ ] Stage 20 — Restore the signal
+         has a Papyrus fragment (section 6)
+   [ ] Stage 30 — Depart on the train
+         has a Papyrus fragment (section 6)
+   [ ] Stage 40 — Quest completed
+         graph terminal: its fragment completes or stops the quest
+         has a Papyrus fragment (section 6)
+
+2. OBJECTIVES (Quest Objectives tab; the title is the display text)
+   [ ] Objective 10 — Meet the station guard
+   [ ] Objective 20 — Restore the signal
+   [ ] Objective 30 — Depart on the train
+
+3. ALIASES (Quest Aliases tab)
+   No alias nodes.
+
+4. SCENES (create the Scene, then assign it to the fragment property below)
+   No scene nodes.
+
+5. FRAGMENT SCRIPT PROPERTIES (one fragment script serves every stage of the quest)
+   No typed properties are required by graph actions.
+
+6. STAGE FRAGMENTS (Quest Stages > select the stage > Papyrus Fragment)
+
+   --- Stage 10 — Meet the station guard ---
+; Quest-context fragment for CKWTNativeGraphTest. Review and compile in CK.
+SetObjectiveDisplayed(10, true)
+
+   --- Stage 20 — Restore the signal ---
+; Quest-context fragment for CKWTNativeGraphTest. Review and compile in CK.
+SetObjectiveCompleted(10, true)
+SetObjectiveDisplayed(20, true)
+
+   --- Stage 30 — Depart on the train ---
+; Quest-context fragment for CKWTNativeGraphTest. Review and compile in CK.
+SetObjectiveCompleted(20, true)
+SetObjectiveDisplayed(30, true)
+
+   --- Stage 40 — Quest completed ---
+; Quest-context fragment for CKWTNativeGraphTest. Review and compile in CK.
+SetObjectiveCompleted(30, true)
+CompleteQuest()
+
+7. REVIEW BEFORE TESTING
+   Nothing to review.

@@ -1,0 +1,141 @@
+{
+  "id": "14",
+  "stencil_file": "14_ceramic_crazing.png",
+  "stencil_name": "Ceramic glaze crazing",
+  "material_key": "ceramic_crazing",
+  "material_name": "Crazed Utility Ceramic",
+  "substrate": "aged ivory glazed ceramic",
+  "palette": [
+    "#D2C9AC",
+    "#A9AF98",
+    "#756F5B"
+  ],
+  "description": "Warm ivory glazed ceramic with a delicate branching glaze-craze network, gray-brown staining within hairline cracks and a few tiny glaze losses; largely intact smooth glaze.",
+  "resolution": [
+    2048,
+    2048
+  ],
+  "texture_span_m": 0.3,
+  "suggested_relief_range_m": 0.00025,
+  "source_stencil_relief_m": -0.00015,
+  "orientation": "Free rotation; apply sparsely",
+  "surface_mode": "opaque",
+  "alpha_mode": "OPAQUE",
+  "alpha_threshold": 0,
+  "two_sided": false,
+  "tiling_intent": "repeatable surface; verify edges before claiming seamless",
+  "roughness_base": 0.28,
+  "roughness_range": [
+    0.11,
+    0.36
+  ],
+  "specular_base": 0.045,
+  "specular_range": [
+    0.02,
+    0.072
+  ],
+  "emittance_multiplier": 0,
+  "maps": {
+    "basecolor": {
+      "encoding": "sRGB RGB; add linear alpha for cutout",
+      "dds": "BC7_UNORM_SRGB",
+      "runtime_slot": "diffuse"
+    },
+    "normal_dx": {
+      "encoding": "linear tangent-space DirectX; +Y down",
+      "dds": "BC5_UNORM",
+      "runtime_slot": "normal"
+    },
+    "smoothspec": {
+      "encoding": "linear R=scalar specular; G=1-roughness; B unused",
+      "dds": "BC5_UNORM",
+      "runtime_slot": "smoothspec"
+    },
+    "height": {
+      "encoding": "linear normalized grayscale, preferably 16-bit PNG",
+      "role": "authoring only; not assigned to generic runtime displacement"
+    },
+    "roughness": {
+      "encoding": "linear grayscale PNG",
+      "role": "authoring; converted into smoothspec G"
+    },
+    "specular": {
+      "encoding": "linear grayscale PNG",
+      "role": "authoring; packed into smoothspec R"
+    }
+  },
+  "map_design_notes": "Separate material regions where possible. Height follows physical relief, never image brightness alone. Normal uses relief and physical span; tune subtly. Specular/roughness follow substrate and weathering, not just global grayscale. All numeric settings are artistic starting points, not measured BRDF values. Smooth glaze roughness about 0.18-0.30; stained cracks and exposed ceramic roughness about 0.75. Normal crazing must remain very shallow.",
+  "image_prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Warm ivory glazed ceramic with a delicate branching glaze-craze network, gray-brown staining within hairline cracks and a few tiny glaze losses; largely intact smooth glaze. Palette: #D2C9AC,#A9AF98,#756F5B. Opaque full-coverage material; no transparent background. Arrange surface features to repeat naturally at all image boundaries; no central focal object. ",
+  "slug": "14_ceramic_crazing",
+  "opacity_mode": "OPAQUE",
+  "prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Warm ivory glazed ceramic with a delicate branching glaze-craze network, gray-brown staining within hairline cracks and a few tiny glaze losses; largely intact smooth glaze. Palette: #D2C9AC,#A9AF98,#756F5B. Opaque full-coverage material; no transparent background. Arrange surface features to repeat naturally at all image boundaries; no central focal object. ",
+  "base_roughness": 0.28,
+  "base_specular": 0.045,
+  "relief_amplitude_m": 0.00025,
+  "physical_tile_size_m": 0.3,
+  "family": "mineral",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Narrow scratches/craze lines are recessed; intact surface stays smooth.",
+    "height_min_m": -0.0001959827495738864,
+    "height_max_m": 3.457786533545004e-06,
+    "slope_scale": 1.0,
+    "normal_min_z": 0.9226962327957153,
+    "roughness_range": [
+      0.2750000059604645,
+      0.4899999797344208
+    ],
+    "specular_range": [
+      0.22500000894069672,
+      0.22500000894069672
+    ],
+    "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+    "alpha_coverage_at_128": 1.0,
+    "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+  },
+  "runtime_files": [
+    {
+      "file": "14_ceramic_crazing_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "3c16c9f9372781fb1d44b6e9106e2b73273d29c9bc663f6a34759cbeb421a097"
+    },
+    {
+      "file": "14_ceramic_crazing_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "e9f39750463083efa5b4cc984c71f7278f14f6ed519752e6d9802bb5cc43fdb1"
+    },
+    {
+      "file": "14_ceramic_crazing_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "e7b757919fa02eda3745c504644175ef757a3a0fc72148fea68b84f91bb8f748"
+    }
+  ],
+  "source_sha256": "a727ec61a8c367388645063b273dbfc5e94daa48b2618d9e465dda532b0e8b7e"
+}

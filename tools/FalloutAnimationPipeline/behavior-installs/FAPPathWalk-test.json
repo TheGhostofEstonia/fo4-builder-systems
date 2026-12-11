@@ -1,0 +1,25 @@
+{
+  "plan": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\behavior-projects\\FAPPathWalk\\builds\\20261023-160854-6a785c08\\registration\\20261023-160859-e84e97\\plan.json",
+  "metadata": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FAPBehaviorSandboxes\\FAPPathWalk\\20261023-160900-46d149\\metadata.json",
+  "files": {
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\AnimTextData\\AnimationFileData\\2140094428221488836.txt": "7d6b82607995d51ffc5f74f41d3fa3e6018ac390525371b488336767c2b9b6de",
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\AnimTextData\\AnimationOffsets\\1731055868.txt": "21be46bdd1a0f44190ff4f87b8abed18787d87cb6e0647889006964bd4d884d5",
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\AnimTextData\\AnimationOffsets\\2140094428221488836.txt": "d581e3783d6277ff46b2824fdacbaa14b94d3aa952156a726a2708929fda7223",
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\AnimTextData\\AnimEventInfo\\1630969862.txt": "30e6e9e81b36eedf2d1ade86d111fec3e616d7c702f1902a761a2db40e2178a5",
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\AnimTextData\\AnimEventInfo\\871317188.txt": "3a719064b4188e95ddf207214066f6f40fc7c62553522390bc536fb3c2dcdd5c",
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\AnimTextData\\ClipGeneratorData\\1630969862.txt": "155e50d340cd1ff0d069b4e2b2bf2db088b5906e7aa0acc1102eb7485ccca166",
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\AnimTextData\\ClipGeneratorData\\871317188.txt": "c2adc6e29978740e43e59b60d9c1f8464899228532d3b4ec6f1a055bae3060f9",
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\AnimTextData\\SyncAnimData\\ResolvedSyncAnimDataFAPPathWalkTest.txt": "e7ada1e4547b937e36de355a5001b1373f4fd169a4a60a7b56838e329aef2935",
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\Actors\\FAPPathWalk\\FAPPathWalkProject.hkx": "6a07d1faca8c96c22c9a477f461f68cbae8683bfc4bf1bb20a3e1ccec1e39cf3",
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\Actors\\FAPPathWalk\\Animations\\Idle.hkx": "876980384d635df4467d4b2f43f2dca8979cb5f69ef1e91694fbfb118c66f158",
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\Actors\\FAPPathWalk\\Animations\\WalkPath.hkx": "f4079ba6dfc75004dee83294a54ffe23a00f1f1914eae6275b6f74be4de42f21",
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\Actors\\FAPPathWalk\\Behaviors\\FAPPathWalkCore.hkx": "59fbee29ec7b6f69f50d733cb5dfca80c5f63b54ecd7ec829cdfc9b4aad73fd6",
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\Actors\\FAPPathWalk\\Behaviors\\FAPPathWalkRoot.hkx": "d7a287f58cdedae5ee06545febb00073b60025141a54ca64d53ae6b29760f083",
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\Actors\\FAPPathWalk\\CharacterAssets\\Skeleton.hkx": "ffd2a5d68c47cf998e505bae2af117ccf641fb7107182f0f28ebcedc65f60d96",
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\Actors\\FAPPathWalk\\Characters\\FAPPathWalkCharacter.hkx": "15963cfad183279d6d9f9aff7509a3ef8af90c5c5a564f4dd82ac3baeeaef293",
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\FAPPathWalkTest.esp": "658ea96886b010a628490163b043cfb08566898b5cab4e7434c51b2bbd767a43",
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Scripts\\FAPBehaviorProbe.pex": "c0b4ca039a33447997b05141eb49c71e4316c12d8b95ae12e88b0cb4873a9262",
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Scripts\\Source\\User\\FAPBehaviorProbe.psc": "4b6fbe8f63ae48fe63e2b9cc624c4affc5c89ffb6db71b70aa8ad0ee8b652374",
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\AnimTextData\\AnimationOffsets\\PersistantSubgraphInfoAndOffsetData.txt": "79ac311f6e624e0800c37f1771207f4dc2cf88588471e9b8e2a65faa830f3964"
+  }
+}

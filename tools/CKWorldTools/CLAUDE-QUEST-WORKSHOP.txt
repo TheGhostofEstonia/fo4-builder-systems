@@ -1,0 +1,551 @@
+CLAUDE HANDOFF: FALLOUT 4 QUEST WORKSHOP
+Updated 2026-12-01. Read current files before making changes.
+
+1. PURPOSE AND WORKING DIRECTORY
+
+Help the user build complex Fallout 4 quests quickly from natural-language
+instructions. Reuse this working authoring system. Prefer its file/CLI workflow
+to computer-use automation. Keep mechanics simple and expand one coherent
+feature at a time. Follow the user's AGENTS.md and applicable local instructions.
+
+Game: D:\SteamLibrary\steamapps\common\Fallout 4
+Tools: D:\SteamLibrary\steamapps\common\Fallout 4\Tools\CKWorldTools
+Project: Tools\CKWorldTools\projects\QuestGraphExamples\NativeWorkflow
+
+PowerShell setup for commands below:
+  Set-Location 'D:\SteamLibrary\steamapps\common\Fallout 4\Tools\CKWorldTools'
+
+Read, in order:
+  projects\QuestGraphExamples\NativeWorkflow\current-native-revision.json
+  QUEST_NATIVE.md
+  QUEST_ASSISTANT.md
+  the current blueprint and bundle manifest named by the revision pointer
+  projects\QuestGraphExamples\NativeWorkflow\crash-20261201\validation.json
+
+The .codegraph directory exists here. Before locating/understanding/editing
+code, use CodeGraph: codegraph_explore with projectPath set to this tools
+directory, or `codegraph explore "quest_native.scripts_for"` from this directory.
+Query exact symbols when broad queries return unrelated tools. If source is
+omitted or marked stale, read that file directly. Do not initialize a new index.
+
+2. CURRENT INSTALLED QUEST AND EVIDENCE
+
+Plugin: Data\CKWTNativeWorkflow.esp
+Editor ID: CKWTNativeWorkflow
+Title: Trouble Across the Bridge
+Current source: blueprint-v4.json; bundle: build-v4
+Publication receipt: install-history\20261201-141309-dfe16640\receipt.json
+Always recheck current-native-revision.json; these paths can become historical.
+
+Stage 10: travel to Sanctuary; if already there, immediately advance to 20.
+Stage 20: speak to Elise; her request's native response-end binding sets 30.
+Stage 30: kill all three dedicated raiders across the bridge toward Red Rocket.
+Stage 40: return to Elise; her thanks response sets 100.
+Stage 100: award 100 caps and 100 base XP once, complete the quest.
+XP is subject to normal game modifiers.
+
+Stable identities:
+  Quest local form 000800.
+  Player alias 0, engine reference 00000014.
+  Elise alias 1, NPC 000810, placed ACHR 000811, topic 000812.
+  Elise assignment INFO 000813; thanks INFO 000814.
+  Raider aliases 2/3/4, NPCs 000820/000822/000824,
+  placed ACHRs 000821/000823/000825.
+  SanctuaryHillsLocation is Fallout4.esm form 0001F228 (decimal 127528).
+
+Elise inherits vanilla blonde encMinutemenFaceF02b traits and FemaleEvenToned
+voice. The two conversations reuse vanilla voiced response records. These are
+activation greetings, not a four-choice branching dialogue wheel or new audio.
+
+Original v4 publication evidence (latest live outcomes are in Section 9):
+  - 33 focused Python tests passed before installation; six Papyrus scripts
+    compiled with the installed Bethesda compiler.
+  - Revision 4 published with CK/game closed. Native semantic verification
+    reported no differences; all 13 installed assets matched manifest hashes.
+  - User confirmed the v3.1 crash-only fix loads Sanctuary after QASmoke ->
+    setstage 10 -> Sanctuary. Its ESP was byte-identical to v3: scripts changed.
+  - At original v4 publication, already-in-Sanctuary startup and the complete
+    kill/return/reward retest were outstanding. Section 9 records their later
+    actual live evidence, including the hunt's interrupted/resumed test boundary.
+  - Earlier v3 CK inspection covers actors/dialogue, not a new v4 save/reopen.
+Keep user-reported, automated, CK, and game results separately identified.
+
+3. TWO COMPLEMENTARY AUTHORING INTERFACES
+
+QuestAuthor.exe produces editable visual .ckquest graphs, numbered stages,
+objectives, aliases/properties, outline expansions, reusable blocks, refactors,
+dialogue drafts, and Papyrus fragments. A graph is not itself a playable ESP.
+The assistant interprets natural language; the tools consume explicit data.
+
+Read its actual grammar rather than inventing outline syntax:
+  .\QuestAuthor.exe help
+  .\QuestAuthor.exe syntax
+  .\QuestAuthor.exe inspect --input PATH_TO_SAVED_WORKSPACE.ckquest
+
+Existing graph commands: outline, sequence, block, refactor, card, annotate,
+export. See QUEST_ASSISTANT.md for exact arguments. Use --base for extensions,
+preserve the previous revision, and use refactor for identity/index changes.
+Graph edges describe planning flow unless explicit actions cause runtime flow.
+Converting a graph does not infer every missing native reference or scene.
+
+quest_native.py is the native build pipeline: explicit JSON blueprint ->
+validated native records and Papyrus -> compiled bundle -> transactional install.
+It can be used directly, with no graph, CK UI, model API key, or network service.
+For an existing native quest, edit its current blueprint rather than regenerating
+from an older graph and losing its native-only additions.
+
+4. SAFE, REPEATABLE EDIT/BUILD/PUBLISH PROCEDURE
+
+A. Inspect current installed/source state. Resolve the requested change into
+   stages, objective targets, aliases, dialogue eligibility, events and rewards.
+   Reuse existing identities. Back up tool code before modifying the generator;
+   there may be no Git repository. Keep new blueprint/build revisions separate.
+B. Write a NEW blueprint or use contact/hunt to write one. Do not edit compiled
+   PEX files or the installed ESP directly. Do not patch source inside an already
+   built bundle: publication checks it against its blueprint and generator.
+C. Build. For an update of this installed quest, use --replace-installed on BOTH
+   build and publish. New plugins omit the flag and must have unused filenames.
+D. Review manifest, compiler logs, expected-native.json, and before-native.json.
+   Inspect changes for accidental loss of stages, rewards, bindings or records.
+E. Publish with CK and Fallout 4 CLOSED. Do not forcibly close a user's unsaved
+   CK session. Publication validates hashes and writes a rollback receipt.
+F. Verify installed native records AND all manifest file hashes. Record the
+   receipt and current revision only after successful publication. Load order
+   is not modified automatically; an existing enabled plugin remains enabled.
+G. Test relevant behavior in CK/game. Label outstanding checks honestly.
+
+Example commands (choose fresh v5 names if those already exist):
+  python quest_native.py build --input projects/QuestGraphExamples/NativeWorkflow/blueprint-v5.json --out projects/QuestGraphExamples/NativeWorkflow/build-v5 --replace-installed
+  python quest_native.py publish --bundle projects/QuestGraphExamples/NativeWorkflow/build-v5 --replace-installed
+  python quest_native.py verify --bundle projects/QuestGraphExamples/NativeWorkflow/build-v5 --plugin "../../Data/CKWTNativeWorkflow.esp"
+  python quest_native.py inspect --plugin "../../Data/CKWTNativeWorkflow.esp"
+
+Check exit codes and JSON `ok`; do not keep publishing after an error. A failed
+build retains compiler logs in a .pending-* directory and does not install.
+Publication refuses drift, escaped paths, missing assets and removal of existing
+companion records. Resolve discrepancies rather than bypassing these guards.
+
+Rollback uses installation.rollback(receipt); import quest_native first to
+initialize the shared module path. The implementation is in
+Tools\FalloutAnimationPipeline\installation.py. Inspect it and the exact receipt
+before use. Keep CK/game closed; do not overwrite intervening user changes.
+Rollback restores files, not save-game script state. No rollback is requested now.
+
+5. NPCS, DIALOGUE, ENEMIES, LOCATIONS AND REWARDS
+
+Find real records instead of guessing form IDs:
+  python quest_native.py lookup --signature NPC_ --query PlatinumBlond
+  python quest_native.py lookup --signature REFR --query SanctuaryLocationCenterMarker
+  python quest_native.py lookup --signature LCTN --query Sanctuary
+  python quest_native.py lookup --signature INFO --query "Thank you." --voice FemaleEvenToned --limit 20
+
+Blueprint form integers use the output plugin's MASTER INDEX space, not the
+current game load order. With Fallout4.esm as sole master, an own local 000811
+becomes 01000811 in the file; the runtime prefix can differ. Do not hardcode the
+previous observed game prefix 12. Do not confuse decimal 20 (PlayerRef) with
+hexadecimal 20. Light/ESL masters (.esl or ESL-flagged) use the same master
+index; their object IDs must be 000-FFF, e.g. Remnants.esl 0001E6 -> 010001E6.
+
+contacts: create/revise a stable NPC identity, inherited appearance/voice,
+persistent placement, alias, greeting topic and stage-gated INFOs. A dialogue
+entry contains local_id, shared_response, requires_stage, stage. One eligibility
+stage per contact conversation. Speaker and quest-stage conditions are native.
+Use the contact command with a spec taken from the current contacts array:
+  python quest_native.py contact --input CURRENT.json --spec contact-spec.json --out NEXT.json
+Contact local_id/alias are stable. Inspect allocated ranges before adding INFOs.
+Placement offsets are limited to 512 units per axis around a persistent exterior
+anchor. Contact donors currently require Fallout4.esm as sole master.
+
+hunt-bridge-raiders.json is the reusable assignment -> all enemies dead ->
+return -> reward recipe. Copy/edit it for a new hunt, then:
+  python quest_native.py hunt --input CURRENT.json --spec hunt-spec.json --out NEXT.json
+It requires an existing contact conversation at assignment_stage and replaces
+the selected combat/return/completion stages and objectives. It upserts actors,
+kill group and reward. Reapplying the same recipe is idempotent. Inspect the
+affected stages before applying; do not overwrite custom chapter logic blindly.
+
+actors: dedicated mortal, nonrespawning enemy bases and placed actors. Donors
+must be direct, unscripted mortal vanilla NPCs without template chains. Required
+allow_dead aliases preserve pre-killed actors. Vanilla enemies are not replaced.
+kill_groups: actual IsDead state of every required actor determines completion,
+with stage checks on assignment, OnDeath and OnLoad. Missing aliases block the
+gate. No fragile incrementing counter and no per-alias busy flag that can discard
+the final simultaneous death. Never credit unrelated nearby dead enemies.
+rewards: prerequisite stage plus saved one-time flag, then caps/base XP. Preserve
+the guard; repeated conversation must not pay twice.
+
+For travel, bind a typed Location property and a location-filtered event:
+  property: {"name":"SanctuaryLocation","type":"Location","form":127528}
+  event: {"alias":0,"event":"OnLocationChange","requires_stage":10,"stage":20,"location":127528}
+The location filter accepts the destination and its children. Omitting it means
+any location change. The event alone cannot handle starting inside the area:
+the starting fragment must also call Game.GetPlayer().IsInLocation with the
+same bound Location and SetStage when already there. See blueprint-v4.json.
+SetActive selects this quest; it does not deselect other user-selected quests.
+Talk to Codsworth belongs to vanilla Out of Time, not Elise's alias.
+
+6. CRASH LESSON: PRESERVE THIS INVARIANT
+
+The previous raider alias OnLoad/OnDeath scripts cast GetOwningQuest() to the
+generated _Q fragment-script class. A captured C0000005 during Sanctuary loading
+was traced to script type conversion on this quest's raider alias 3. See
+crash-20261201\DIAGNOSIS.txt, reproduce\exceptions.txt and its dump.
+
+The repaired generator emits a shared _G global script with functions taking
+native Quest q. Alias callbacks pass GetOwningQuest(); stage fragments pass Self.
+They never cast to or depend on the generated fragment-script class. The helper
+checks native aliases and actor death state. The reward's persistent flag stays
+on the owning quest fragment script. Do not reintroduce the custom _Q cast to
+share logic, and do not claim the engine's metadata corruption origin is proven.
+The user-confirmed isolated script-only retest supports this repair.
+
+7. EXTENDING THE SYSTEM AT THE RESPONSIBLE LAYER
+
+Map of existing ownership:
+  quest_native.py: blueprint orchestration, typed properties, event generation,
+    scripts_for, check_references, compilation, build/publish/verify CLI.
+  quest_native_records.py: native QUST/stage/objective/alias/VMAD encoding,
+    strict schema validation and independent inspect_plugin readback.
+  quest_contacts.py: donor/anchor/voice lookup, NPC/ACHR/topic/INFO assembly.
+  quest_encounters.py: actor/kill-group/reward validation, shared Papyrus helper
+    generation, and hunt recipe expansion.
+  quest_ck.py: guarded native CK dialog commands, not a headless game API.
+  native/quest_graph*.h and native/quest_author.cpp: visual graph and CLI layer.
+  tests/test_quest_native*.py, test_quest_contacts.py, test_quest_encounters.py:
+    focused native pipeline regression coverage.
+
+For each extension:
+  1. State the observable behavior, event ownership and completion invariant.
+  2. Explore the responsible functions and callers with CodeGraph.
+  3. Extend the existing schema/validator and responsible generator together.
+     Validate identities, duplicates, limits, native form types and collisions.
+  4. If adding a record format, extend writer AND independent reader, using
+     actual CK/vanilla examples and the local xEdit schema as evidence.
+  5. Preserve identities, recipe repeatability, installation checks and receipts.
+  6. Add a focused regression for the failure/behavior, compile with Bethesda's
+     compiler, inspect actual records, and perform the smallest relevant game test.
+  7. Update QUEST_NATIVE.md, QUEST_ASSISTANT.md and the current project evidence.
+
+Run the focused Python suites separately:
+  python -m unittest discover -s tests -p "test_quest_native*.py"
+  python -m unittest discover -s tests -p "test_quest_contacts.py"
+  python -m unittest discover -s tests -p "test_quest_encounters.py"
+Avoid broad test_quest*.py discovery: the legacy QuestAuthor harness expects an
+executable argument and is not an ordinary unittest discovery module. Consult
+its own invocation before running it. Run native graph tests if changing C++.
+
+Do not add a parallel authoring engine or a mandatory remote service. A future
+Claude/MCP adapter should call these existing functions, retaining their checks.
+Unknown JSON fields currently fail validation; add public fields deliberately.
+Use process argument arrays and UTF-8 data files, never interpolate user text
+into shell commands. Use new revision destinations rather than mutating history.
+
+8. CREATION KIT AND GAME VERIFICATION
+
+Native file authoring needs no live CK. For editor validation, use:
+  python quest_native.py ck status
+  python quest_native.py ck load --plugin CKWTNativeWorkflow.esp
+  python quest_native.py ck open --quest CKWTNativeWorkflow
+  python quest_native.py ck page --quest CKWTNativeWorkflow --name "Quest Stages"
+  python quest_native.py ck snapshot --quest CKWTNativeWorkflow
+
+Start CK through the installed CKWorldTools.exe launcher. The first load call
+may only open Data; inspect state before repeating. Character > Quest must be
+selected for open. A queued response is not proof of completion. Compile, accept,
+save and reload exist; see QUEST_NATIVE.md. Never discard an unsaved plugin to
+force a load. Use manual left-button double-click/control interaction if CK's
+Data dialog cannot be controlled; do not repeatedly fight inaccessible controls.
+After saving/reopening, verify the installed ESP against its build. A CK edit
+must be reconciled into the authoring source before a later generated update.
+
+Use fresh game sessions or a save from BEFORE the quest started. Running saves
+can retain old scripts; completed Run Once quests remain complete. Never delete
+or reset the user's saves to make a test pass.
+
+Already-in-Sanctuary regression (now passed; see Section 9), from the main menu:
+  coc SanctuaryExt
+After loading:
+  setstage CKWTNativeWorkflow 10
+Close console, let scripts run, then:
+  getstage CKWTNativeWorkflow
+Expected: 20 and Talk to Elise in Sanctuary, without leaving/re-entering.
+If Codsworth is also shown, inspect selected quests rather than changing his
+record or stopping vanilla quests. Deselect Out of Time manually if desired.
+
+Then repeat in another fresh session:
+  coc QASmoke
+  setstage CKWTNativeWorkflow 10
+  coc SanctuaryExt
+Close the console between steps to allow scripts/loading. Expect no CTD and
+stage 20. Follow PLAYTEST-RAIDERS.txt: talk -> 30, first two kills stay 30,
+third kill -> 40, return/talk -> 100, +100 caps and base XP, no repeated reward.
+Read `sqv CKWTNativeWorkflow` for alias fill and `sqs` for completed stages.
+Do not force stage 40/100 during the functional test: that skips the behavior.
+Optional edge checks: unrelated travel does not reach 20; pre-killed targets
+are credited; saving/loading partway preserves progress.
+
+Computer-use keyboard injection did not reliably reach Fallout 4's console in
+the last session. Prefer a short manual test over many failed automated inputs.
+Existing crash catcher: Tools\LoadProfiler\crashcatch.py (run --help first).
+Capture a repeatable CTD before blaming unrelated mods; keep mod/load-order
+changes out of an isolated quest fix unless evidence requires them.
+
+9. SHARED TOOLS, PATCHES, PATTERNS AND RUNTIME DEVELOPMENT
+
+These source features have now been added. All 112 focused Python tests passed
+against the current source, including reset guards. The live Elise hunt continuation
+and additional
+cases passed; their exact observed scope and remaining cases are below.
+Keep automated, compiler, native-file and live results separate. The installed
+Elise quest remains revision 4; installed runtime service bundle v10 is a separate
+sequence. Keep Fallout 4 foreground and unpaused for its service heartbeat.
+
+A. Shared Claude/Codex interface: quest_assistant.py provides the same local
+   tools through a CLI and standard stdio MCP. No cloud API key or MCP package
+   is required. Native validation/publication remain in the existing owners.
+   Read QUEST_ASSISTANT_TOOLS.md. quest-assistant.mcp.example.json is a runnable
+   configuration example; no user's client settings were changed.
+     python quest_assistant.py tools
+     python quest_assistant.py --project-root projects call quest_inspect_blueprint --args quest-assistant.inspect.example.json
+     python quest_assistant.py --project-root projects mcp
+
+B. Stable-ID revisions: quest_patch.py applies keyed partial updates to stages,
+   objectives, aliases, contacts, actors, dialogues, events, kill groups, rewards
+   and the new pattern collections. Inspect returns a source SHA256; preview and
+   apply require that hash. The preview is a deterministic semantic before/after
+   diff. Apply preserves existing identities and atomically writes a NEW file.
+   No array-position edits, record deletion or whole-array dialogue replacement
+   are exposed. A build remains responsible for installed reference resolution
+   and compiler validation. See quest-assistant.patch.example.json.
+
+   The real shared CLI was exercised through inspect -> preview -> apply ->
+   build -> publish for the 30-second defense live variant. Exactly three edits
+   changed HoldPosition.seconds 15 to 30 and the objective/stage log text; the
+   original source was preserved. Three scripts compiled and publication used
+   the explicit installed-replacement baseline. Argument and response evidence:
+     test-output/quest-system-20261201-live/defense-authoring/
+   Publication response and receipt:
+     test-output/quest-system-20261201-live/defense-authoring/publish-response.json
+     install-history/20261201-151415-d0d1dfe4/receipt.json
+   Its summary.json describes the earlier build-only point; the later publication
+   response is the evidence that installation occurred. The fresh complete live
+   defense case later passed; see defense-loaded-v9 below.
+
+C. Additional recipes: quest_patterns.expand_recipe(blueprint,spec), exposed by
+   quest_native.py recipe and the quest_recipe assistant tool, provides delivery,
+   escort, timed defense and branching message conversations. A spec contains
+   kind, pattern and optional supporting authored arrays. Existing graph drafting
+   remains separate. These conversations are message choices, not a voiced CK
+   four-choice dialogue wheel or scene system. Examples are under
+   projects/QuestGraphExamples/NativePatterns.
+     python quest_native.py recipe --input CURRENT.json --spec RECIPE.json --out NEXT.json
+
+   Escort movement now uses a stage-gated native Travel PACK attached to the
+   actor alias through ALPC, generated/read back by quest_ai_packages.py.
+   EvaluatePackage(True) selects eligible native AI; a 0.5-second script poll
+   independently requires a living actor within the arrival radius, matching
+   worldspaces and, for interiors, the same parent cell. Saved start/terminal
+   guards retain the original timeout and one terminal outcome. Speed 0 maps
+   to native walk, intermediate values to jog, and 1 to run. This replaces the
+   earlier PathToReference attempt. Native-PACK v5/v6 also failed. The native
+   audit confirmed that old-format Any-month FF in a version-131 PACK was rejected
+   before CTDA; the corrected writer emits 00. Readback reports schedule_error
+   for that legacy broken encoding while retaining inspection for repair.
+   Corrected v7 passed live package selection, movement, arrival and reward checks;
+   its separate native reset cleared state but Run Once restart was refused.
+
+D. Runtime bridge: quest_runtime.py and native/quest_runtime implement a separate
+   F4SE/Papyrus service for the exact supported game build. capabilities reports
+   availability; configure registers the blueprint/installed plugin; inspect
+   returns observed quest, objective, alias, player and location data. Missing
+   bridge/service or incompatible versions return an error, never guessed state.
+   Private saved reward flags are unavailable; test payment through observed
+   caps/experience deltas. Build/install of the service is explicit and separate
+   from ordinary native quest publication. It is not silently installed by MCP.
+     python quest_runtime.py capabilities
+     python quest_runtime.py configure --input CURRENT.json
+     python quest_runtime.py inspect CKWTNativeWorkflow
+
+   Local named-pipe transport rejects remote clients; engine calls run through
+   Papyrus. Scoped actions set a declared stage, kill a declared nonfriendly
+   enemy, travel to an owned alias, activate a registered contact, or supply the
+   exact item/count of a declared delivery pattern. Explicit disposable test
+   sessions are required; callers cannot supply arbitrary forms or commands.
+   Saved/loaded games and expired sessions invalidate mutation access.
+   Do not automatically retry a timed-out action: it may have executed.
+   Runtime v9 refuses kill_alias when the actual actor is not 3D-loaded; load the
+   area and verify loaded/dead observations. It also exposes native XYZ position,
+   cell and worldspace for the player and available alias references.
+
+   Runtime v10 is installed. reset_quest
+   performs Stop -> bounded IsStopped wait -> Reset in the same disposable,
+   exact-quest session; evaluate_alias requests EvaluatePackage(false) for an
+   owned actor. Snapshots add stopped and current_package/current_scene runtime
+   form IDs (null when unavailable/unfilled). Reset does not restore inventory,
+   caps/XP, actor life or position. Full saved guard/timer reset requires rebuilt
+   OnReset/OnAliasReset handlers; older installed examples and Elise v4 lack
+   them. Rebuilt escort v7 cleared native state on reset, but Run Once restart
+   was refused. The audit confirmed native Reset preserves the already-run
+   restriction. Replay requires a repeatable quest and remains untested; the
+   attempted Run Once replay report is still an error.
+   Service receipt: runtime-installs/20261201-161029-ed046f71/receipt.json
+   Escort receipt: install-history/20261201-161027-67584214/receipt.json
+
+   Main-menu COC does not emit F4SE NewGame on this tested runtime. The native
+   guard accepts this initial console path only with disposable:true, generation
+   exactly zero, and a live service heartbeat younger than three seconds. The
+   token records console_bootstrap origin. Save/load/revert callbacks advance
+   generation and clear authority; a later heartbeat cannot restore eligibility.
+   An ordinary F4SE-observed new game remains supported. Read
+   native/quest_runtime/README.md for the exact guard and transport contract.
+
+E. Observed-state tests: quest_test.run(spec_path,out_dir,allow_actions=False)
+   and the quest_test_run assistant tool produce a NEW evidence directory.
+   Test steps capture state, assert, wait, hold an invariant, or request a scoped
+   action. Actions require explicit allow_actions and bridge session checks.
+   The runner must finish with observed assertions; submitted commands alone
+   are never a passing test. Cases under NativeWorkflow/runtime-tests cover
+   startup already in Sanctuary, outside travel/hunt and alias inspection.
+   observations.jsonl retains every successful snapshot, including intermediate
+   polls, alongside the atomic report.json. Keep failed attempts and their traces.
+     python quest_test.py --spec TEST.json --out NEW_REPORT_DIRECTORY
+   Add --allow-actions only for an explicitly selected disposable test session.
+
+   A live startup returned ok:true but accepted:false from native set_stage even
+   though stage 10 was subsequently observed done. The runner now reconciles
+   only that exact set_stage case with ONE independent same-quest/generation
+   snapshot requiring /stages/{requested_stage} to be boolean true. It preserves
+   the raw response and a warning, never repeats the mutation, and still requires
+   subsequent authored assertions. Other false action returns remain errors.
+   See QUEST_TESTING.txt; this narrow rule is covered by runner regression tests.
+
+Observed evidence recorded 2026-12-01:
+  - Final Python run: 112 passed, zero failures/errors/skips, covering the
+    current source including the reset-handler changes.
+    test-output/quest-system-20261201-final/python-tests-final.json
+  - Initial live hunt attempt: error at the false native startup return. Keep
+    this failed report; do not relabel it as a passing end-to-end attempt.
+    test-output/quest-system-20261201-live/hunt-v7/report.json
+  - Live continuation from independently verified stage 10: PASSED, 49.708 s.
+    test-output/quest-system-20261201-live/hunt-v7-resume/report.json
+    Outside Sanctuary stage 10 -> arrival stage 20 -> activate Elise stage 30.
+    The first two deaths left stage 30; the third death reached 40. Returning
+    and activating Elise reached stage 100 with completed:true, +100 caps and
+    positive XP. Reactivation retained the caps total and gave XP delta 0 during
+    the five-second observation window. No success stage was forced by the test.
+    This used actual live snapshots and scoped activation/death/teleport actions,
+    not manual combat or proof of a walkable route. It was a resumed run after
+    the recorded startup-return error, not one uninterrupted full-case pass.
+  - Startup already in Sanctuary: PASSED, 9.428 s. Starting the quest produced
+    stage 20 and the Elise objective without leaving/re-entering Sanctuary.
+    test-output/quest-system-20261201-live/startup-in-sanctuary/report.json
+  - Delivery v2: full case PASSED, 19.488 s, including insufficient-inventory
+    gate, supplied declared items, real transfer/completion and repeat checks.
+    test-output/quest-system-20261201-live/delivery-v2/report.json
+  - Conversation medical-help branch: observed stage 100 PASSED.
+    test-output/quest-system-20261201-live/conversation-result/report.json
+  - Conversation defense-help branch: observed stage 120 PASSED after the
+    native UI selected help during an intended postpone test. The intended
+    postpone result FAILED (expected 130, actual 120); do not claim postpone
+    coverage or turn this mismatched UI selection into a successful test.
+    test-output/quest-system-20261201-live/conversation-defense-result/report.json
+    test-output/quest-system-20261201-live/conversation-defense-help-observed/report.json
+  - Defense v2: setup FAILED because acknowledged pre-kills of unloaded actors
+    left both attackers alive. A later snapshot observed timer completion, but
+    this is not a full passing defense case. Loading the area and clearing both
+    actors then PASSED as a separate clear-defense case.
+    test-output/quest-system-20261201-live/defense-v2/report.json
+    test-output/quest-system-20261201-live/defense-v2-after-wait.json
+    test-output/quest-system-20261201-live/clear-defense/report.json
+  - Escort v2: FAILED at stage 200 with no success reward. The underlying path
+    cause is unproven; do not claim that a specific navmesh/placement defect was
+    established merely from this outcome.
+    test-output/quest-system-20261201-live/escort-v2/report.json
+  - Defense loaded v9: full fresh 30-second case PASSED, 46.611 s. Both loaded
+    attackers were observed dead while stage 10 remained active. Timer completion
+    reached 100 with the Defender alive, +50 caps and +25.75 observed XP, followed
+    by no repeated caps/XP during the authored observation window. No success
+    stage was forced. Scoped kills establish death/timer/reward behavior, not
+    ordinary combat difficulty or manual protection gameplay.
+    test-output/quest-system-20261201-live/defense-loaded-v9/report.json
+  - Escort live v3 and isolated v4: both FAILED at 200 with caps/XP delta zero.
+    The isolated failure remains distinct from hostile-fixture interference.
+    These reports do not establish one specific navmesh or package root cause.
+    test-output/quest-system-20261201-live/escort-live-v3/report.json
+    test-output/quest-system-20261201-live/escort-isolated-v4/report.json
+
+  - Escort native-PACK v5: FAILED at 200, 69.808 s, caps/XP delta zero. The
+    terminal trace found the actor alive, loaded, out of combat and about 391
+    units from the destination, with DefaultMasterPackage (00042A1C) current.
+    This proves the requested Travel package was not current at that sample;
+    the later native audit identified the schedule rejection described below.
+    test-output/quest-system-20261201-live/escort-native-v5/report.json
+    test-output/quest-system-20261201-live/escort-native-v5/Papyrus.log
+
+  - Escort native-PACK v6: FAILED at 200, 70.315 s, caps/XP delta zero.
+    Native stage-10 inspection confirmed the quest was enabled and its instanced
+    alias package was attached. The version-131 schedule used old Any-month FF;
+    read-only native selection analysis proved rejection before stage CTDA.
+    test-output/quest-system-20261201-live/escort-native-v6/report.json
+    test-output/quest-system-20261201-live/runtime-package-audit/SCHEDULE_FINDING.md
+
+  - Escort corrected-schedule v7: PASSED, 18.245 s. The generated
+    CKWTTravel_5f00ed77_ShortWalk (runtime 3DC33307) was current; trace distance
+    changed 140.762039 -> 74.888115. Stage 100 and completed objective were
+    observed, with 50 caps and 25.75 XP once and a no-repeat reward hold.
+    test-output/quest-system-20261201-live/escort-native-v7/report.json
+    test-output/quest-system-20261201-live/escort-native-v7/Papyrus.log
+    test-output/quest-system-20261201-final/installed-escort-v7.json
+  - Escort reset v7: PARTIAL, overall report ERROR (8.946 s). Native reset
+    reached stage 0/stopped:true, cleared objective flags and aliases, and
+    preserved caps/XP. evaluate_alias was acknowledged. The following stage-10
+    restart was refused on the Run Once quest; no second run/reward was verified.
+    test-output/quest-system-20261201-live/escort-reset-v7/report.json
+
+  - Reset semantics confirmed: native read-only audit found Run Once and
+    already_run=1 after reset; the engine does not clear that restriction. The
+    user manually ran console resetquest then setstage 10 with the same result:
+    stage 0/stopped:true, unfilled aliases, cleared objectives and unchanged
+    rewards. No runtime flag change or unsupported replay bypass was applied.
+    test-output/quest-system-20261201-live/runtime-reset-audit/findings.json
+    test-output/quest-system-20261201-live/runtime-package-audit/reset-run-once-160908.json
+    test-output/quest-system-20261201-live/escort-console-reset-v7/after.json
+
+Escort success and native reset clearing are verified for v7. Replay requires a
+repeatable quest; actual repeatable replay has not been live tested.
+Conversation postponement remains unverified (the intended defense/postpone
+selection produced help/120). Earlier timer observations, compiled examples and
+automated tests do not establish these pending gameplay outcomes. The compact
+machine-readable case index is
+  test-output/quest-system-20261201-final/quest-system-delivery.json
+Also keep manual choice selection, voice/appearance, path/collision checks and
+broader save/load or mod-conflict coverage separate from the observed hunt pass.
+
+Selective cleanup COMPLETED after the disposable game was closed:
+  test-output/quest-system-20261201-final/cleanup-plan/plan.json
+  test-output/quest-system-20261201-final/cleanup-history/20261201-162046-c390ed44/receipt.json
+Delivery/Conversation/Escort are disabled; the added Defense entry was removed
+from both plugin lists. Unrelated current bytes, comments and ordering, plus
+runtime/Elise enablement, were preserved. Owned bEnableLogging/bEnableTrace
+values were restored to 0 in both INIs. All four before/after hashes matched.
+Final installed parity: runtime v10 6/6 files, Elise v4 13/13, escort v7 5/5,
+and cleanup 4/4 post-hashes match:
+  test-output/quest-system-20261201-final/final-installed-hashes.json
+
+Operational observation: background/unfocused gameplay produced service_ready:
+false during the live session; Sky.activate_window restored the foreground and
+service heartbeat. Keep gameplay foreground and unpaused, then inspect again.
+This separate UI action is not automatic behavior of the runner or bridge.
+
+Reference checks for bridge compatibility and local IPC:
+  F4SE releases/compatibility: https://f4se.silverlock.org/
+  Windows local IPC and security considerations:
+  https://learn.microsoft.com/en-us/windows/win32/ipc/named-pipes
+
+10. DELIVERY CONTRACT
+
+Report what changed, source/build/receipt paths, checks actually run, user reports
+separately attributed, and anything still unverified. Keep detailed evidence in
+the project and give the user concise next steps. Never label compilation or
+record inspection as full gameplay success. No guarantee covers every future
+mod conflict; retain regression tests for known failure paths.

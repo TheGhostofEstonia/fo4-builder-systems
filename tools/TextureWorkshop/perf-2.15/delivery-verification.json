@@ -1,0 +1,224 @@
+{
+  "version": "2.15.1",
+  "archive": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\perf-2.15\\texture_workshop-2.15.1.zip",
+  "packaged_files": 188,
+  "changed_files": [
+    "USER_GUIDE.txt",
+    "__init__.py",
+    "core.py",
+    "fo4_export.py",
+    "geometry_bake.py",
+    "layers.py",
+    "map_controls.py",
+    "map_tools.py",
+    "material_paint.py",
+    "nif_collision.py",
+    "nif_export.py"
+  ],
+  "backup": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\perf-2.15\\original-2.15.0\\texture_workshop",
+  "companion_collision_writer": {
+    "installed": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\io_scene_nifly\\pyn\\bhk_autopack.py",
+    "copy": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\perf-2.15\\bhk_autopack.py",
+    "sha256": "d6debc31828d7e0fb3cc33fb10efd55f48351dd1a03cc7191a7e381fe168e2e8",
+    "backup": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\perf-2.15\\original-packer\\bhk_autopack.py",
+    "backup_sha256": "63df549a7960e04d591e772eed9a7d4b8d1c7fcdf75ffcd08e53296e941ed50f"
+  },
+  "byte_identity_checks": {
+    "check_packer_identical": {
+      "passed": 17,
+      "failed": 0
+    },
+    "check_nif_identical": {
+      "passed": 17,
+      "failed": 0
+    },
+    "check_misc_identical": {
+      "passed": 18,
+      "failed": 0
+    },
+    "check_export_identical": {
+      "passed": 2,
+      "failed": 0
+    }
+  },
+  "map_control_tests": {
+    "passed": 32,
+    "total": 32
+  },
+  "packed_map_tests": {
+    "passed": 25,
+    "total": 25
+  },
+  "mask_memory_regression": {
+    "passed": 19,
+    "total": 19
+  },
+  "interactive_benchmark_seconds_2_15_0_vs_2_15_1": {
+    "total": [
+      37.19,
+      20.822
+    ],
+    "panel_draws_ms": [
+      16.359,
+      2.698
+    ],
+    "stages": {
+      "scan 224 images": [
+        0.0838,
+        0.0671
+      ],
+      "load library previews": [
+        0.0005,
+        0.0005
+      ],
+      "paint layer 1 (2K canvas)": [
+        0.417,
+        0.34
+      ],
+      "paint layer 2 (2K canvas)": [
+        0.2135,
+        0.1852
+      ],
+      "paint layer 3 (2K canvas)": [
+        0.2181,
+        0.1814
+      ],
+      "paint layer 4 (2K canvas)": [
+        0.2284,
+        0.1793
+      ],
+      "paint layer 5 (2K canvas)": [
+        0.2245,
+        0.1851
+      ],
+      "paint layer 6 (2K canvas)": [
+        0.2165,
+        0.184
+      ],
+      "paint layer 7 (2K canvas)": [
+        0.1975,
+        0.1842
+      ],
+      "paint layer 8 (2K canvas)": [
+        0.2092,
+        0.1852
+      ],
+      "layers.stack (8 layers)": [
+        0.002,
+        0.0005
+      ],
+      "layers.stack strict": [
+        0.0062,
+        0.0006
+      ],
+      "active_parts": [
+        0.0001,
+        0.0001
+      ],
+      "nodes_for": [
+        0.0001,
+        0.0001
+      ],
+      "map_controls.status": [
+        0.0068,
+        0.0023
+      ],
+      "set layer opacity": [
+        0.0001,
+        0.0001
+      ],
+      "toggle layer visibility": [
+        0.0048,
+        0.0015
+      ],
+      "move layer": [
+        0.0133,
+        0.0048
+      ],
+      "optimise masks (8 layers)": [
+        2.2671,
+        1.8266
+      ],
+      "export stack 1K (low only)": [
+        15.1937,
+        7.2899
+      ],
+      "export stack 1K high-to-low (250k faces)": [
+        16.9089,
+        9.8132
+      ]
+    }
+  },
+  "benchmark_4k_seconds_2_15_0_vs_2_15_1": {
+    "total": [
+      2.522,
+      2.513
+    ],
+    "stages": {
+      "scan folder": [
+        0.005,
+        0.005
+      ],
+      "load 4K texture set": [
+        0.365,
+        0.366
+      ],
+      "reload cached texture set": [
+        0.001,
+        0.001
+      ],
+      "build PBR material": [
+        0.004,
+        0.004
+      ],
+      "coverage AUTO on opaque 4K": [
+        0.07,
+        0.071
+      ],
+      "coverage AUTO on alpha 4K": [
+        0.071,
+        0.07
+      ],
+      "stencil DARK from 4K": [
+        0.276,
+        0.276
+      ],
+      "stencil ALPHA from 4K": [
+        0.226,
+        0.231
+      ],
+      "prepare paint UV (25k faces)": [
+        0.172,
+        0.172
+      ],
+      "paint layer 2K canvas": [
+        0.166,
+        0.179
+      ],
+      "update painted layer": [
+        0.058,
+        0.058
+      ],
+      "optimise masks": [
+        0.995,
+        0.977
+      ],
+      "UV audit": [
+        0.049,
+        0.049
+      ],
+      "vertex blend overlay": [
+        0.03,
+        0.03
+      ],
+      "pack workshop images": [
+        0.0,
+        0.0
+      ],
+      "pack workshop images again": [
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

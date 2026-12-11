@@ -1,0 +1,82 @@
+{
+  "id": "78",
+  "proposal_id": 75,
+  "slug": "78_spiral_reinforced_hydraulic_hose",
+  "material_key": "spiral_reinforced_hydraulic_hose",
+  "material_name": "Spiral-reinforced Hydraulic Hose",
+  "family": "rubber",
+  "roughness_base": 0.77,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 0.4,
+  "relief_amplitude_m": 0.004,
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Locally estimated fibers, checks and weave relief; dark stains are suppressed by local rather than absolute brightness.",
+    "relief_range_m": 0.004,
+    "roughness_range": [
+      0.7619999647140503,
+      0.8499367833137512
+    ],
+    "specular_strength_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+  },
+  "runtime_files": [
+    {
+      "file": "78_spiral_reinforced_hydraulic_hose_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "abb6e2cadf15ca4fc637af6a87b203837b291e512ec30673f0afbe639bb710fd"
+    },
+    {
+      "file": "78_spiral_reinforced_hydraulic_hose_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "1a914c2df258ccaef709177913293fa21a625616b5a3b4dec67613596ade8f05"
+    },
+    {
+      "file": "78_spiral_reinforced_hydraulic_hose_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "cf54d164d675108a43a702e527328192d25ae1a77d59d9c005e013565f5c2b09"
+    }
+  ],
+  "source_sha256": "e8aa1e4c8d8bec6cba46b6be25b8ff8ca73cac0bbeb14af07115380d0a5965a1",
+  "prompt": "Use case: photorealistic-natural. Asset: original 2048x2048 seamless game-material BASE COLOR texture for wrapping a cylinder. Subject: spiral-reinforced hydraulic hose material UNWRAPPED FLAT, fullframe continuous charcoal rubber surface crossed by shallow regularly spaced diagonal reinforcement ribs at 35 degrees, dusty worn rib crowns, thin oxidized steel spiral strands exposed in several rubbed areas, tiny rubber fissures and oily dark stains. This is a planar unwrapped hose skin, NOT a photograph of a hose, NOT multiple cylinders, no cylinder edges, no background. Grounded realistic aged retrofuturistic industrial style inspired by Fallout 1. Orthographic material scan, all-over microstructure, flat even neutral diffuse illumination without highlights, directional shadows or perspective; no text, logos or borders. Both edges tile continuously."
+}

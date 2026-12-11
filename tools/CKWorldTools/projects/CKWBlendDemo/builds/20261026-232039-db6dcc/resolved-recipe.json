@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "id": "CKWBlendDemo",
+  "terrain_mode": "mesh",
+  "units_per_meter": 70,
+  "origin_game_units": [
+    2048,
+    2048,
+    0
+  ],
+  "placement": "palette",
+  "tile_size_m": 16,
+  "section_triangle_limit": 50000,
+  "base": {
+    "kind": "grid",
+    "size_m": [
+      32,
+      32
+    ],
+    "resolution": [
+      32,
+      32
+    ],
+    "thickness_m": 4,
+    "height_range_m": [
+      0,
+      20
+    ]
+  },
+  "landscape": {
+    "cells": [
+      2,
+      2
+    ],
+    "height_range_m": [
+      0,
+      20
+    ]
+  },
+  "materials": [
+    {
+      "name": "Soil",
+      "color": [
+        0.45,
+        0.38,
+        0.25,
+        1
+      ],
+      "bgsm": "Materials/Landscape/DirtCliffs/DirtCliffSoil01.bgsm",
+      "uv_scale_m": 2
+    }
+  ],
+  "modifiers": [
+    {
+      "kind": "boundary_blend",
+      "target": "heightmap",
+      "heightmap": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWBlendDemo\\builds\\20261026-232039-db6dcc\\landscape-target.png",
+      "width_m": 5.0,
+      "height_range_m": [
+        -5.314285714285714,
+        -0.7428571428571429
+      ]
+    }
+  ],
+  "landscape_blend": {
+    "enabled": true,
+    "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\CKWHeightDemo.esp",
+    "world": "CKWHeightDemo",
+    "width_m": 5
+  }
+}

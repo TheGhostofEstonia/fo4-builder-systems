@@ -1,0 +1,9 @@
+{
+  "auto_feet": true,
+  "height_band_units": 1.5,
+  "max_speed_units_s": 15,
+  "min_frames": 4,
+  "blend_frames": 3,
+  "max_correction_units": 8,
+  "rotation_offsets_degrees": {}
+}

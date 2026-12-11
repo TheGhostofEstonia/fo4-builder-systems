@@ -1,0 +1,80 @@
+{
+  "id": "2",
+  "slug": "GAZ51_02_Blue_Chipped",
+  "family": "coated_metal",
+  "roughness_base": 0.72,
+  "relief_amplitude_m": 0.00065,
+  "physical_tile_size_m": 0.6,
+  "use": "Worn cab edges and bumper",
+  "subject": "Old medium blue enamel #417fab with irregular peeling chips exposing gray primer, dark iron and small burnt brown rust patches. 65 percent blue coating remains. Fine scratches and layered ragged paint edges, patch sizes varied 1 to 5 cm.",
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "delivered_dimensions": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "prompt": "Use case: photorealistic-natural. Asset: one seamless square 2048x2048 basecolor texture for painting a vintage GAZ truck. Old medium blue enamel #417fab with irregular peeling chips exposing gray primer, dark iron and small burnt brown rust patches. 65 percent blue coating remains. Fine scratches and layered ragged paint edges, patch sizes varied 1 to 5 cm. Straight-on orthographic close surface scan, fills every edge, even flat neutral diffuse illumination, no directional shadows, no reflections or baked highlights, no perspective. No objects, truck shape, hardware, bolts, text, watermarks, borders or collage. Physically plausible detailed surface. Seamlessly repeatable edges. Color map only.",
+  "map_method": {
+    "method": "Material-aware artistic estimates, not measured PBR or photogrammetry.",
+    "normal_convention": "DirectX tangent normals: X right, Y down; BC5 RG with positive reconstructed Z.",
+    "height_range_m": [
+      -8.229042578022927e-05,
+      0.0002149696520064026
+    ],
+    "normal_min_z": 0.9661286473274231,
+    "roughness_range": [
+      0.7200000286102295,
+      0.9000000357627869
+    ],
+    "specular_range": [
+      0.20000000298023224,
+      0.6875
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ]
+  },
+  "runtime_files": [
+    {
+      "file": "gaz51_02_blue_chipped_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "e78969fb98979d60748c4c703dd2db6271a7d5474e5cc928cfb54e0e2288781c"
+    },
+    {
+      "file": "gaz51_02_blue_chipped_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "64420ab171343e217907891c634f35f89a95fe74a138c087051571bbb5700a9d"
+    },
+    {
+      "file": "gaz51_02_blue_chipped_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "dfbd4f4d3649666738fb079dd156ea990d8bb06f96c77fd7bac36e380f9c3c2e"
+    }
+  ]
+}

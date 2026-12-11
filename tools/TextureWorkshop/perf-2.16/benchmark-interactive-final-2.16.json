@@ -1,0 +1,353 @@
+{
+  "stages": [
+    {
+      "stage": "scan 224 images",
+      "seconds": 0.0588,
+      "repeat": 1,
+      "error": null,
+      "top": [
+        "1 0.001 0.001 0.059 0.059 library.py:44(discover)",
+        "224 0.003 0.000 0.018 0.000 library.py:18(classify)",
+        "225 0.000 0.000 0.006 0.000 library.py:52(<genexpr>)",
+        "224 0.000 0.000 0.000 0.000 library.py:52(<lambda>)",
+        "416 0.000 0.000 0.000 0.000 library.py:64(<genexpr>)"
+      ]
+    },
+    {
+      "stage": "load library previews",
+      "seconds": 0.0005,
+      "repeat": 1,
+      "error": null,
+      "top": []
+    },
+    {
+      "stage": "paint layer 1 (2K canvas)",
+      "seconds": 0.3156,
+      "repeat": 1,
+      "error": null,
+      "top": [
+        "1 0.000 0.000 0.316 0.316 material_paint.py:198(prepare)",
+        "1 0.000 0.000 0.161 0.161 paint_uv.py:232(prepare_for_paint)",
+        "1 0.000 0.000 0.161 0.161 paint_uv.py:138(prepare)",
+        "1 0.103 0.103 0.139 0.139 material_paint.py:223(add_layer)",
+        "1 0.045 0.045 0.136 0.136 paint_uv.py:39(layout)",
+        "1 0.010 0.010 0.053 0.053 uv_audit.py:8(measure)",
+        "1 0.005 0.005 0.035 0.035 material_paint.py:40(surface_group)",
+        "1 0.005 0.005 0.022 0.022 surface_detail.py:7(build)",
+        "5 0.000 0.000 0.018 0.004 uv_audit.py:16(read)",
+        "1 0.000 0.000 0.016 0.016 core.py:101(load_maps)"
+      ]
+    },
+    {
+      "stage": "paint layer 2 (2K canvas)",
+      "seconds": 0.1693,
+      "repeat": 1,
+      "error": null,
+      "top": [
+        "1 0.000 0.000 0.169 0.169 material_paint.py:198(prepare)",
+        "1 0.098 0.098 0.135 0.135 material_paint.py:223(add_layer)",
+        "1 0.005 0.005 0.036 0.036 material_paint.py:40(surface_group)",
+        "1 0.005 0.005 0.023 0.023 surface_detail.py:7(build)",
+        "1 0.000 0.000 0.020 0.020 paint_uv.py:232(prepare_for_paint)",
+        "1 0.000 0.000 0.020 0.020 paint_uv.py:138(prepare)",
+        "1 0.000 0.000 0.014 0.014 core.py:101(load_maps)",
+        "3 0.001 0.000 0.014 0.005 core.py:64(read_image)",
+        "1 0.000 0.000 0.013 0.013 paint_uv.py:17(signature)",
+        "80 0.012 0.000 0.012 0.000 core.py:191(make_node)"
+      ]
+    },
+    {
+      "stage": "paint layer 3 (2K canvas)",
+      "seconds": 0.1696,
+      "repeat": 1,
+      "error": null,
+      "top": [
+        "1 0.000 0.000 0.170 0.170 material_paint.py:198(prepare)",
+        "1 0.101 0.101 0.136 0.136 material_paint.py:223(add_layer)",
+        "1 0.005 0.005 0.034 0.034 material_paint.py:40(surface_group)",
+        "1 0.004 0.004 0.023 0.023 surface_detail.py:7(build)",
+        "1 0.000 0.000 0.019 0.019 paint_uv.py:232(prepare_for_paint)",
+        "1 0.000 0.000 0.019 0.019 paint_uv.py:138(prepare)",
+        "1 0.000 0.000 0.015 0.015 core.py:101(load_maps)",
+        "3 0.001 0.000 0.014 0.005 core.py:64(read_image)",
+        "80 0.012 0.000 0.012 0.000 core.py:191(make_node)",
+        "1 0.000 0.000 0.012 0.012 paint_uv.py:17(signature)"
+      ]
+    },
+    {
+      "stage": "paint layer 4 (2K canvas)",
+      "seconds": 0.1676,
+      "repeat": 1,
+      "error": null,
+      "top": [
+        "1 0.000 0.000 0.167 0.167 material_paint.py:198(prepare)",
+        "1 0.100 0.100 0.133 0.133 material_paint.py:223(add_layer)",
+        "1 0.005 0.005 0.031 0.031 material_paint.py:40(surface_group)",
+        "1 0.004 0.004 0.020 0.020 surface_detail.py:7(build)",
+        "1 0.000 0.000 0.019 0.019 paint_uv.py:232(prepare_for_paint)",
+        "1 0.000 0.000 0.019 0.019 paint_uv.py:138(prepare)",
+        "1 0.000 0.000 0.015 0.015 core.py:101(load_maps)",
+        "3 0.001 0.000 0.015 0.005 core.py:64(read_image)",
+        "9 0.012 0.001 0.012 0.001 core.py:56(image_size)",
+        "80 0.012 0.000 0.012 0.000 core.py:191(make_node)"
+      ]
+    },
+    {
+      "stage": "paint layer 5 (2K canvas)",
+      "seconds": 0.1676,
+      "repeat": 1,
+      "error": null,
+      "top": [
+        "1 0.000 0.000 0.168 0.168 material_paint.py:198(prepare)",
+        "1 0.100 0.100 0.133 0.133 material_paint.py:223(add_layer)",
+        "1 0.005 0.005 0.032 0.032 material_paint.py:40(surface_group)",
+        "1 0.004 0.004 0.021 0.021 surface_detail.py:7(build)",
+        "1 0.000 0.000 0.019 0.019 paint_uv.py:232(prepare_for_paint)",
+        "1 0.000 0.000 0.019 0.019 paint_uv.py:138(prepare)",
+        "1 0.000 0.000 0.015 0.015 core.py:101(load_maps)",
+        "3 0.002 0.001 0.015 0.005 core.py:64(read_image)",
+        "9 0.012 0.001 0.012 0.001 core.py:56(image_size)",
+        "80 0.012 0.000 0.012 0.000 core.py:191(make_node)"
+      ]
+    },
+    {
+      "stage": "paint layer 6 (2K canvas)",
+      "seconds": 0.1773,
+      "repeat": 1,
+      "error": null,
+      "top": [
+        "1 0.000 0.000 0.177 0.177 material_paint.py:198(prepare)",
+        "1 0.111 0.111 0.144 0.144 material_paint.py:223(add_layer)",
+        "1 0.005 0.005 0.031 0.031 material_paint.py:40(surface_group)",
+        "1 0.004 0.004 0.020 0.020 surface_detail.py:7(build)",
+        "1 0.000 0.000 0.019 0.019 paint_uv.py:232(prepare_for_paint)",
+        "1 0.000 0.000 0.019 0.019 paint_uv.py:138(prepare)",
+        "1 0.000 0.000 0.014 0.014 core.py:101(load_maps)",
+        "3 0.001 0.000 0.014 0.005 core.py:64(read_image)",
+        "80 0.012 0.000 0.012 0.000 core.py:191(make_node)",
+        "9 0.011 0.001 0.011 0.001 core.py:56(image_size)"
+      ]
+    },
+    {
+      "stage": "paint layer 7 (2K canvas)",
+      "seconds": 0.1706,
+      "repeat": 1,
+      "error": null,
+      "top": [
+        "1 0.000 0.000 0.170 0.170 material_paint.py:198(prepare)",
+        "1 0.102 0.102 0.135 0.135 material_paint.py:223(add_layer)",
+        "1 0.004 0.004 0.031 0.031 material_paint.py:40(surface_group)",
+        "1 0.004 0.004 0.021 0.021 surface_detail.py:7(build)",
+        "1 0.000 0.000 0.019 0.019 paint_uv.py:232(prepare_for_paint)",
+        "1 0.000 0.000 0.019 0.019 paint_uv.py:138(prepare)",
+        "1 0.000 0.000 0.016 0.016 core.py:101(load_maps)",
+        "3 0.002 0.001 0.016 0.005 core.py:64(read_image)",
+        "80 0.012 0.000 0.012 0.000 core.py:191(make_node)",
+        "9 0.012 0.001 0.012 0.001 core.py:56(image_size)"
+      ]
+    },
+    {
+      "stage": "paint layer 8 (2K canvas)",
+      "seconds": 0.1695,
+      "repeat": 1,
+      "error": null,
+      "top": [
+        "1 0.000 0.000 0.169 0.169 material_paint.py:198(prepare)",
+        "1 0.102 0.102 0.134 0.134 material_paint.py:223(add_layer)",
+        "1 0.004 0.004 0.030 0.030 material_paint.py:40(surface_group)",
+        "1 0.004 0.004 0.019 0.019 surface_detail.py:7(build)",
+        "1 0.000 0.000 0.019 0.019 paint_uv.py:232(prepare_for_paint)",
+        "1 0.000 0.000 0.019 0.019 paint_uv.py:138(prepare)",
+        "1 0.000 0.000 0.016 0.016 core.py:101(load_maps)",
+        "3 0.001 0.000 0.016 0.005 core.py:64(read_image)",
+        "9 0.012 0.001 0.012 0.001 core.py:56(image_size)",
+        "80 0.012 0.000 0.012 0.000 core.py:191(make_node)"
+      ]
+    },
+    {
+      "stage": "layers.stack (8 layers)",
+      "seconds": 0.0005,
+      "repeat": 50,
+      "error": null,
+      "top": [
+        "50 0.003 0.000 0.024 0.000 layers.py:49(stack)",
+        "50 0.012 0.000 0.018 0.000 layers.py:29(__init__)",
+        "3200 0.001 0.000 0.001 0.000 layers.py:73(<genexpr>)",
+        "450 0.000 0.000 0.001 0.000 layers.py:41(linked)",
+        "100 0.000 0.000 0.000 0.000 layers.py:57(<genexpr>)"
+      ]
+    },
+    {
+      "stage": "layers.stack strict",
+      "seconds": 0.0005,
+      "repeat": 50,
+      "error": null,
+      "top": [
+        "50 0.004 0.000 0.024 0.000 layers.py:49(stack)",
+        "50 0.011 0.000 0.016 0.000 layers.py:29(__init__)",
+        "1250 0.001 0.000 0.001 0.000 layers.py:41(linked)",
+        "3200 0.001 0.000 0.001 0.000 layers.py:73(<genexpr>)",
+        "400 0.000 0.000 0.000 0.000 layers.py:45(links_from)",
+        "100 0.000 0.000 0.000 0.000 layers.py:57(<genexpr>)",
+        "450 0.000 0.000 0.000 0.000 layers.py:87(<genexpr>)"
+      ]
+    },
+    {
+      "stage": "active_parts",
+      "seconds": 0.0001,
+      "repeat": 50,
+      "error": null,
+      "top": [
+        "50 0.002 0.000 0.004 0.000 layers.py:14(active_parts)",
+        "50 0.002 0.000 0.002 0.000 material_paint.py:15(nodes_for)"
+      ]
+    },
+    {
+      "stage": "nodes_for",
+      "seconds": 0.0001,
+      "repeat": 50,
+      "error": null,
+      "top": [
+        "50 0.002 0.000 0.002 0.000 material_paint.py:15(nodes_for)"
+      ]
+    },
+    {
+      "stage": "map_controls.status",
+      "seconds": 0.002,
+      "repeat": 50,
+      "error": null,
+      "top": [
+        "50 0.001 0.000 0.097 0.002 map_controls.py:394(status)",
+        "450 0.054 0.000 0.071 0.000 map_controls.py:290(__init__)",
+        "50 0.009 0.000 0.020 0.000 map_controls.py:281(_shaders)",
+        "1300/500 0.010 0.000 0.010 0.000 map_controls.py:269(_trees)",
+        "450 0.004 0.000 0.005 0.000 map_controls.py:299(wired)"
+      ]
+    },
+    {
+      "stage": "set layer opacity",
+      "seconds": 0.0001,
+      "repeat": 50,
+      "error": null,
+      "top": []
+    },
+    {
+      "stage": "toggle layer visibility",
+      "seconds": 0.0015,
+      "repeat": 4,
+      "error": null,
+      "top": [
+        "4 0.001 0.000 0.006 0.001 layers.py:137(toggle_visibility)",
+        "8 0.001 0.000 0.005 0.001 layers.py:49(stack)",
+        "8 0.003 0.000 0.004 0.000 layers.py:29(__init__)",
+        "512 0.000 0.000 0.000 0.000 layers.py:73(<genexpr>)",
+        "72 0.000 0.000 0.000 0.000 layers.py:41(linked)",
+        "4 0.000 0.000 0.000 0.000 core.py:48(selected_mesh)",
+        "4 0.000 0.000 0.000 0.000 core.py:176(owned_material)",
+        "16 0.000 0.000 0.000 0.000 layers.py:57(<genexpr>)",
+        "8 0.000 0.000 0.000 0.000 layers.py:98(_find)"
+      ]
+    },
+    {
+      "stage": "move layer",
+      "seconds": 0.0049,
+      "repeat": 2,
+      "error": null,
+      "top": [
+        "2 0.000 0.000 0.010 0.005 layers.py:122(move)",
+        "2 0.007 0.003 0.007 0.003 layers.py:104(_connect_stack)",
+        "4 0.000 0.000 0.003 0.001 layers.py:49(stack)",
+        "4 0.001 0.000 0.002 0.000 layers.py:29(__init__)",
+        "100 0.000 0.000 0.000 0.000 layers.py:41(linked)",
+        "256 0.000 0.000 0.000 0.000 layers.py:73(<genexpr>)",
+        "2 0.000 0.000 0.000 0.000 core.py:48(selected_mesh)",
+        "2 0.000 0.000 0.000 0.000 core.py:176(owned_material)",
+        "32 0.000 0.000 0.000 0.000 layers.py:45(links_from)",
+        "8 0.000 0.000 0.000 0.000 layers.py:57(<genexpr>)"
+      ]
+    },
+    {
+      "stage": "optimise masks (8 layers)",
+      "seconds": 0.7412,
+      "repeat": 1,
+      "error": null,
+      "top": [
+        "1 0.012 0.012 0.741 0.741 mask_memory.py:459(optimize)",
+        "8 0.006 0.001 0.349 0.044 mask_memory.py:168(seen)",
+        "8 0.000 0.000 0.334 0.042 mask_memory.py:152(slot_map)",
+        "1 0.003 0.003 0.333 0.333 mask_memory.py:70(_slot_map)",
+        "1 0.218 0.218 0.309 0.309 mask_memory.py:95(_rasterize_large)",
+        "8 0.036 0.004 0.167 0.021 mask_memory.py:263(plan)",
+        "8 0.063 0.008 0.160 0.020 mask_memory.py:190(mask_values)",
+        "8 0.003 0.000 0.041 0.005 mask_memory.py:343(apply)",
+        "8 0.036 0.005 0.036 0.005 mask_memory.py:283(_set_gray)",
+        "8 0.007 0.001 0.008 0.001 mask_memory.py:136(_dilate)"
+      ]
+    },
+    {
+      "stage": "export stack 1K (low only)",
+      "seconds": 6.3077,
+      "repeat": 1,
+      "error": null,
+      "top": [
+        "1 0.050 0.050 6.308 6.308 fo4_export.py:118(export_stack)",
+        "1 0.015 0.015 3.317 3.317 nif_export.py:176(export)",
+        "1 0.005 0.005 2.585 2.585 nif_collision.py:24(add)",
+        "1 0.000 0.000 1.361 1.361 fo4_export.py:107(write_maps)",
+        "1 0.017 0.017 1.231 1.231 map_tools.py:47(dds_many)",
+        "3/1 0.000 0.000 1.191 1.191 map_tools.py:71(run)",
+        "1 0.278 0.278 1.047 1.047 bake.py:206(run)",
+        "2 0.107 0.054 0.311 0.156 bake.py:101(isolated)",
+        "1 0.045 0.045 0.303 0.303 nif_collision.py:90(verify)",
+        "1 0.059 0.059 0.157 0.157 paint_uv.py:39(layout)"
+      ]
+    },
+    {
+      "stage": "export stack 1K high-to-low (250k faces)",
+      "seconds": 8.0837,
+      "repeat": 1,
+      "error": null,
+      "top": [
+        "1 0.056 0.056 8.084 8.084 fo4_export.py:118(export_stack)",
+        "1 0.013 0.013 3.206 3.206 nif_export.py:176(export)",
+        "1 0.006 0.006 2.576 2.576 nif_collision.py:24(add)",
+        "1 0.589 0.589 1.918 1.918 geometry_bake.py:130(project)",
+        "1 0.000 0.000 1.350 1.350 fo4_export.py:107(write_maps)",
+        "1 0.042 0.042 1.200 1.200 map_tools.py:47(dds_many)",
+        "3/1 0.000 0.000 1.132 1.132 map_tools.py:71(run)",
+        "1 0.285 0.285 1.028 1.028 bake.py:206(run)",
+        "1 0.010 0.010 0.481 0.481 geometry_bake.py:63(estimate_distance)",
+        "1 0.057 0.057 0.319 0.319 nif_collision.py:90(verify)"
+      ]
+    }
+  ],
+  "draws": {
+    "TW_PT_PaintedLayers": 0.566,
+    "TW_PT_MaskMemory": 0.079,
+    "TW_PT_MapControls": 1.419,
+    "TW_PT_Main": "KeyError: 'bpy_prop_collection[key]: key \"texture_workshop\" not found'",
+    "TW_PT_Files": 0.002,
+    "TW_PT_Apply": 0.021,
+    "TW_PT_MaterialControls": 0.111,
+    "TW_PT_Brush": 0.002,
+    "TW_PT_Save": 0.001,
+    "TW_PT_Stencils": "AttributeError: 'NoneType' object has no attribute 'width'",
+    "TW_PT_FO4": 0.003,
+    "TW_PT_FO4Bake": 0.005,
+    "TW_PT_FO4HighLow": 0.005,
+    "TW_PT_FO4Projection": 0.001,
+    "TW_PT_FO4Pack": 0.003,
+    "TW_PT_FO4Special": 0.005,
+    "TW_PT_SurfaceDetail": 0.086,
+    "TW_PT_UVAudit": 0.007
+  },
+  "version": [
+    2,
+    16,
+    0
+  ],
+  "module": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\texture_workshop\\__init__.py",
+  "material_nodes": 66,
+  "draw_total_ms": 2.316,
+  "total_seconds": 16.88
+}

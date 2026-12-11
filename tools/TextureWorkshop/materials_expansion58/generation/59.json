@@ -1,0 +1,12 @@
+{
+  "id": "59",
+  "prompt": "Use case: photorealistic-natural. Original 2048x2048 game-material BASE COLOR texture, hyperrealistic AGED ARCHITECTURAL BRONZE. Continuous solid flat bronze cladding surface, deep muted warm brown patina over bronze, shallow old abrasions revealing restrained dull golden-brown alloy, dark oxidized micropits, small deposits of subdued green verdigris concentrated in hairline scratches and recesses. Fine casting texture. Grounded post-apocalyptic industrial retrofuturism inspired by Fallout 1 and actual aged bronze. Orthographic scan fills all image edges, seamlessly repeatable, no panel perimeter. Even neutral diffuse illumination; no environmental reflections, bright specular glints, directional shadow, lighting gradient, perspective, text, logos, borders, objects or collage.",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1fe4d-add4-74c3-8f7f-4fd52cd4e7c2\\exec-bc6db6be-c593-4768-8022-fd5ba78c6b89.png",
+  "engine": "built-in image_gen",
+  "review": "Inspected dark bronze patina with subdued verdigris in scratches and tiny pits; no lighting gradient.",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "saved_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials_expansion58\\artwork\\59.png"
+}

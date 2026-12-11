@@ -1,0 +1,39 @@
+[
+  {
+    "seconds": 0.02,
+    "active": []
+  },
+  {
+    "seconds": 1.18,
+    "active": [
+      "M7SmeltAluminum"
+    ]
+  },
+  {
+    "seconds": 2.1,
+    "active": [
+      "M7SmeltAluminum",
+      "M7SmeltHeat",
+      "M7SmeltSparks"
+    ]
+  },
+  {
+    "seconds": 5.26,
+    "active": [
+      "M7SmeltAluminum",
+      "M7SmeltHeat",
+      "M7SmeltPour",
+      "M7SmeltSparks"
+    ]
+  },
+  {
+    "seconds": 9.35,
+    "active": [
+      "M7SmeltAluminum"
+    ]
+  },
+  {
+    "seconds": 10.16,
+    "active": []
+  }
+]

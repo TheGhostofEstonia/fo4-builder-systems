@@ -1,0 +1,10 @@
+{
+  "workspace": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\RTKCKTest",
+  "original_files_modified": false,
+  "variants": [
+    "custom BGSM",
+    "vanilla BGSM",
+    "inline textures"
+  ],
+  "status": "prepared"
+}

@@ -1,0 +1,141 @@
+{
+  "id": "09",
+  "stencil_file": "09_endgrain_checks.png",
+  "stencil_name": "Endgrain checks",
+  "material_key": "endgrain_checks",
+  "material_name": "Checked Timber Endgrain",
+  "substrate": "cut weathered hardwood end grain",
+  "palette": [
+    "#998265",
+    "#B6A182",
+    "#5F5240"
+  ],
+  "description": "Cross-cut timber with off-center growth rings of uneven thickness and radial drying checks; fine pores and gray weathering; fills image as a flat wood surface.",
+  "resolution": [
+    2048,
+    2048
+  ],
+  "texture_span_m": 0.4,
+  "suggested_relief_range_m": 0.003,
+  "source_stencil_relief_m": -0.002,
+  "orientation": "Centre on cut end of timber; modest rotation only",
+  "surface_mode": "opaque",
+  "alpha_mode": "OPAQUE",
+  "alpha_threshold": 0,
+  "two_sided": false,
+  "tiling_intent": "localized motif on full surface; no seamless claim",
+  "roughness_base": 0.88,
+  "roughness_range": [
+    0.71,
+    0.96
+  ],
+  "specular_base": 0.04,
+  "specular_range": [
+    0.018,
+    0.064
+  ],
+  "emittance_multiplier": 0,
+  "maps": {
+    "basecolor": {
+      "encoding": "sRGB RGB; add linear alpha for cutout",
+      "dds": "BC7_UNORM_SRGB",
+      "runtime_slot": "diffuse"
+    },
+    "normal_dx": {
+      "encoding": "linear tangent-space DirectX; +Y down",
+      "dds": "BC5_UNORM",
+      "runtime_slot": "normal"
+    },
+    "smoothspec": {
+      "encoding": "linear R=scalar specular; G=1-roughness; B unused",
+      "dds": "BC5_UNORM",
+      "runtime_slot": "smoothspec"
+    },
+    "height": {
+      "encoding": "linear normalized grayscale, preferably 16-bit PNG",
+      "role": "authoring only; not assigned to generic runtime displacement"
+    },
+    "roughness": {
+      "encoding": "linear grayscale PNG",
+      "role": "authoring; converted into smoothspec G"
+    },
+    "specular": {
+      "encoding": "linear grayscale PNG",
+      "role": "authoring; packed into smoothspec R"
+    }
+  },
+  "map_design_notes": "Separate material regions where possible. Height follows physical relief, never image brightness alone. Normal uses relief and physical span; tune subtly. Specular/roughness follow substrate and weathering, not just global grayscale. All numeric settings are artistic starting points, not measured BRDF values.",
+  "image_prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Cross-cut timber with off-center growth rings of uneven thickness and radial drying checks; fine pores and gray weathering; fills image as a flat wood surface. Palette: #998265,#B6A182,#5F5240. Opaque full-coverage material; no transparent background. The distinctive damage or graphic is readable within the material, with ordinary matching substrate reaching image edges. ",
+  "slug": "09_endgrain_checks",
+  "opacity_mode": "OPAQUE",
+  "prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Cross-cut timber with off-center growth rings of uneven thickness and radial drying checks; fine pores and gray weathering; fills image as a flat wood surface. Palette: #998265,#B6A182,#5F5240. Opaque full-coverage material; no transparent background. The distinctive damage or graphic is readable within the material, with ordinary matching substrate reaching image edges. ",
+  "base_roughness": 0.88,
+  "base_specular": 0.04,
+  "relief_amplitude_m": 0.003,
+  "physical_tile_size_m": 0.4,
+  "family": "wood",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Aligned fine fibers or pores with locally detected narrow checks/creases.",
+    "height_min_m": -0.001608407124876976,
+    "height_max_m": 8.62560627865605e-05,
+    "slope_scale": 0.7248258775535127,
+    "normal_min_z": 0.33736082911491394,
+    "roughness_range": [
+      0.8550000190734863,
+      0.9800000190734863
+    ],
+    "specular_range": [
+      0.19999998807907104,
+      0.19999998807907104
+    ],
+    "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+    "alpha_coverage_at_128": 1.0,
+    "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+  },
+  "runtime_files": [
+    {
+      "file": "09_endgrain_checks_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "eadafc6f8923fe7ed22526009884facecb4b1acb46eb02822271bc65844857e3"
+    },
+    {
+      "file": "09_endgrain_checks_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "a64f1182dae2b255e740a747c708b90c88b18cd9b11cd73c872b080ed25b6689"
+    },
+    {
+      "file": "09_endgrain_checks_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "ac7cd1905d66ea6ef45b994add939201450fb6514a4ed01d5145704360b8f74a"
+    }
+  ],
+  "source_sha256": "0b7cecbb86fdfa9c578778e1d365e4c2d28cc74426411a67a4e31524abb4bfd3"
+}

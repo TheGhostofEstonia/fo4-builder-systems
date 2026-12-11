@@ -1,0 +1,145 @@
+{
+  "id": "31",
+  "stencil_file": "31_torn_sheet.png",
+  "stencil_name": "Torn sheet metal",
+  "material_key": "torn_sheet",
+  "material_name": "Torn Salvage Sheet",
+  "substrate": "thin painted steel with ragged tear",
+  "palette": [
+    "#737765",
+    "#A5A38A",
+    "#775137"
+  ],
+  "description": "Aged gray-green thin steel sheet with a central irregular jagged tear and curled short metal edges, small rust patches and worn paint; tear reveals true transparent void.",
+  "resolution": [
+    2048,
+    2048
+  ],
+  "texture_span_m": 0.8,
+  "suggested_relief_range_m": 0.0025,
+  "source_stencil_relief_m": -0.002,
+  "orientation": "Align with the surface direction; disable random rotation",
+  "surface_mode": "cutout",
+  "alpha_mode": "CLIP",
+  "alpha_threshold": 128,
+  "two_sided": true,
+  "tiling_intent": "localized motif on full surface; no seamless claim",
+  "roughness_base": 0.66,
+  "roughness_range": [
+    0.49,
+    0.74
+  ],
+  "specular_base": 0.24,
+  "specular_range": [
+    0.108,
+    0.384
+  ],
+  "emittance_multiplier": 0,
+  "maps": {
+    "basecolor": {
+      "encoding": "sRGB RGB; add linear alpha for cutout",
+      "dds": "BC7_UNORM_SRGB",
+      "runtime_slot": "diffuse"
+    },
+    "normal_dx": {
+      "encoding": "linear tangent-space DirectX; +Y down",
+      "dds": "BC5_UNORM",
+      "runtime_slot": "normal"
+    },
+    "smoothspec": {
+      "encoding": "linear R=scalar specular; G=1-roughness; B unused",
+      "dds": "BC5_UNORM",
+      "runtime_slot": "smoothspec"
+    },
+    "height": {
+      "encoding": "linear normalized grayscale, preferably 16-bit PNG",
+      "role": "authoring only; not assigned to generic runtime displacement"
+    },
+    "roughness": {
+      "encoding": "linear grayscale PNG",
+      "role": "authoring; converted into smoothspec G"
+    },
+    "specular": {
+      "encoding": "linear grayscale PNG",
+      "role": "authoring; packed into smoothspec R"
+    },
+    "opacity": {
+      "encoding": "linear grayscale; white surface, black hole",
+      "role": "packed into basecolor DDS alpha; BGSM alpha test"
+    }
+  },
+  "map_design_notes": "Separate material regions where possible. Height follows physical relief, never image brightness alone. Normal uses relief and physical span; tune subtly. Specular/roughness follow substrate and weathering, not just global grayscale. All numeric settings are artistic starting points, not measured BRDF values. Use opacity only for the actual tear opening; clipped alpha does not create thickness. Close-up rolled edges need mesh geometry.",
+  "image_prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Aged gray-green thin steel sheet with a central irregular jagged tear and curled short metal edges, small rust patches and worn paint; tear reveals true transparent void. Palette: #737765,#A5A38A,#775137. Use perfectly transparent true voids only in the described gaps; preserve solid surface and fringe alpha. The distinctive damage or graphic is readable within the material, with ordinary matching substrate reaching image edges. ",
+  "slug": "31_torn_sheet",
+  "opacity_mode": "CUTOUT",
+  "prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Aged gray-green thin steel sheet with a central irregular jagged tear and curled short metal edges, small rust patches and worn paint; tear reveals true transparent void. Palette: #737765,#A5A38A,#775137. Use perfectly transparent true voids only in the described gaps; preserve solid surface and fringe alpha. The distinctive damage or graphic is readable within the material, with ordinary matching substrate reaching image edges. ",
+  "base_roughness": 0.66,
+  "base_specular": 0.24,
+  "relief_amplitude_m": 0.0025,
+  "physical_tile_size_m": 0.8,
+  "family": "metal",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "True alpha tear with shallow lifted metal lip around the opening.",
+    "height_min_m": -4.994013215764426e-05,
+    "height_max_m": 0.001410108059644699,
+    "slope_scale": 1.0,
+    "normal_min_z": 0.6286006569862366,
+    "roughness_range": [
+      0.49000000953674316,
+      0.8200000524520874
+    ],
+    "specular_range": [
+      0.19999998807907104,
+      0.8999999761581421
+    ],
+    "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+    "alpha_coverage_at_128": 0.916614294052124,
+    "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+  },
+  "runtime_files": [
+    {
+      "file": "31_torn_sheet_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "b5cfef9debe6278c5d3abf815db4aa3526e5836d83c2e6209673887c881541ed"
+    },
+    {
+      "file": "31_torn_sheet_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "bf6334d7f63cfc8aac2a744b9aefd64455c69bd7bc6429bc5d7d94495da2b05c"
+    },
+    {
+      "file": "31_torn_sheet_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "6700f33704791753fb49fd5300dff6f0b391d31f02c5cae57806cb9c750e9d9b"
+    }
+  ],
+  "source_sha256": "e6c25b10fa0fed9e1fc0e354b897b41dac29a3fb46696b05d6c49858891c1897"
+}

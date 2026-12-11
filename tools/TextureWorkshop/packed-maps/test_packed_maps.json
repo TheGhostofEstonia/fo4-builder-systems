@@ -1,0 +1,127 @@
+[
+  {
+    "test": "addon version 2.14+",
+    "pass": true,
+    "detail": "(2, 16, 0)"
+  },
+  {
+    "test": "ORM token joins its family",
+    "pass": true,
+    "detail": "{'color': 'C:\\\\Users\\\\taavi\\\\AppData\\\\Local\\\\Temp\\\\tw-packed-csn0widx\\\\rock\\\\Rock_BaseColor_2K.png', 'orm': 'C:\\\\Users\\\\taavi\\\\AppData\\\\Local\\\\Temp\\\\tw-packed-csn0widx\\\\rock\\\\Rock_ORM_2K.png'}"
+  },
+  {
+    "test": "RMA token joins its family",
+    "pass": true,
+    "detail": "{'color': 'C:\\\\Users\\\\taavi\\\\AppData\\\\Local\\\\Temp\\\\tw-packed-csn0widx\\\\metal\\\\plate_albedo.png', 'rma': 'C:\\\\Users\\\\taavi\\\\AppData\\\\Local\\\\Temp\\\\tw-packed-csn0widx\\\\metal\\\\plate_rma.png'}"
+  },
+  {
+    "test": "ARM classifies as ORM layout",
+    "pass": true,
+    "detail": "{'orm': 'C:\\\\Users\\\\taavi\\\\AppData\\\\Local\\\\Temp\\\\tw-packed-csn0widx\\\\mixed\\\\tile_arm.png', 'color': 'C:\\\\Users\\\\taavi\\\\AppData\\\\Local\\\\Temp\\\\tw-packed-csn0widx\\\\mixed\\\\tile_color.png', 'roughness': 'C:\\\\Users\\\\taavi\\\\AppData\\\\Local\\\\Temp\\\\tw-packed-csn0widx\\\\mixed\\\\tile_roughness.png'}"
+  },
+  {
+    "test": "word containing arm stays colour",
+    "pass": true,
+    "detail": "{'color': 'C:\\\\Users\\\\taavi\\\\AppData\\\\Local\\\\Temp\\\\tw-packed-csn0widx\\\\fx\\\\farm_color.png'}"
+  },
+  {
+    "test": "specialized env map still skipped with a note",
+    "pass": true,
+    "detail": "['Skipped specialized shader map (model-space normal, cubemap, palette or wrinkles): pipe_env.png']"
+  },
+  {
+    "test": "ORM packed image is Non-Color",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "test": "ORM green drives roughness",
+    "pass": true,
+    "detail": "0.5999999642372131"
+  },
+  {
+    "test": "ORM blue drives metallic",
+    "pass": true,
+    "detail": "0.9019608497619629"
+  },
+  {
+    "test": "RMA packed image is Non-Color",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "test": "RMA red drives roughness",
+    "pass": true,
+    "detail": "0.3490195870399475"
+  },
+  {
+    "test": "RMA green drives metallic",
+    "pass": true,
+    "detail": "0.8000001311302185"
+  },
+  {
+    "test": "Mixed packed image is Non-Color",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "test": "separate roughness file overrides packed green",
+    "pass": true,
+    "detail": "0.05098039656877518"
+  },
+  {
+    "test": "packed blue still supplies metallic",
+    "pass": true,
+    "detail": "0.7490196228027344"
+  },
+  {
+    "test": "ORM plus RMA refused",
+    "pass": true,
+    "detail": "Choose either a packed ORM/ARM or an RMA map, not both."
+  },
+  {
+    "test": "SmoothSpec packed image is Non-Color",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "test": "packed roughness takes precedence over SmoothSpec",
+    "pass": true,
+    "detail": "0.5999999642372131"
+  },
+  {
+    "test": "vertex blend wires packed RMA channels",
+    "pass": true,
+    "detail": "{'Roughness': 'Packed RMA channels', 'Metallic': 'Packed RMA channels'}"
+  },
+  {
+    "test": "opaque image refused for AUTO alpha",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "test": "transparent sampled texel selects ALPHA",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "test": "unsampled transparency keeps the original sampling",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "test": "unchanged packed images are not re-encoded",
+    "pass": true,
+    "detail": "1"
+  },
+  {
+    "test": "edited image is packed again",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "test": "UV audit density matches per-element reference",
+    "pass": true,
+    "detail": "{'object': 'plane', 'uv': 'UVMap', 'resolution': [1024, 1024], 'scope': 'Base mesh; world transform included; modifiers not evaluated', 'triangles': 2, 'density_area_weighted': 512.0, 'density_min': 512.0, 'density_median': 512.0, 'density_max': 512.0, 'distortion_max': 1.0, 'degenerate_faces': [], 'outside_0_1_faces': [], 'distortion_over_2_faces': [], 'mirrored_triangles': 0, 'overlap_checked': False}"
+  }
+]

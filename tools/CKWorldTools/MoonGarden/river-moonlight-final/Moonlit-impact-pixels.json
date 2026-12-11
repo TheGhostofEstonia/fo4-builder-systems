@@ -1,0 +1,124 @@
+{
+  "reference": "Moonlit-touchdown-02.jpg",
+  "geometry": "Stationary first EastReach contact XY [531.489,-487.301]; projected centre (967,682) at 1920x1200. Ellipse minor/major 0.85.",
+  "method": "For each radius sample the change in luminance against pre-impact and take its angular median. Strongest moon-facing crest between 185 and 257 degrees clockwise from screen right. Opposite sector between 5 and 77 degrees within 4 px of same radius. Radii after contrast returns to background are not a visible wave.",
+  "samples": [
+    {
+      "image": "Moonlit-touchdown-03.jpg",
+      "secondsAfterContact": 0.02,
+      "crestRadiusPx": 11,
+      "moonwardMedianLumaRise": 114.46,
+      "oppositeMedianLumaRise": 0.0,
+      "nativeRadiusUnits": 1.28787,
+      "nativeOpacity": 0.410809
+    },
+    {
+      "image": "Moonlit-touchdown-04.jpg",
+      "secondsAfterContact": 0.15,
+      "crestRadiusPx": 27,
+      "moonwardMedianLumaRise": 61.07,
+      "oppositeMedianLumaRise": 2.64,
+      "nativeRadiusUnits": 1.28787,
+      "nativeOpacity": 0.410809
+    },
+    {
+      "image": "Moonlit-touchdown-05.jpg",
+      "secondsAfterContact": 0.28,
+      "crestRadiusPx": 49,
+      "moonwardMedianLumaRise": 68.66,
+      "oppositeMedianLumaRise": 1.61,
+      "nativeRadiusUnits": 4.35565,
+      "nativeOpacity": 0.868711
+    },
+    {
+      "image": "Moonlit-touchdown-06.jpg",
+      "secondsAfterContact": 0.41,
+      "crestRadiusPx": 71,
+      "moonwardMedianLumaRise": 80.55,
+      "oppositeMedianLumaRise": 3.67,
+      "nativeRadiusUnits": 4.35565,
+      "nativeOpacity": 0.868711
+    },
+    {
+      "image": "Moonlit-touchdown-07.jpg",
+      "secondsAfterContact": 0.56,
+      "crestRadiusPx": 91,
+      "moonwardMedianLumaRise": 62.66,
+      "oppositeMedianLumaRise": 1.74,
+      "nativeRadiusUnits": 7.0809,
+      "nativeOpacity": 0.714849
+    },
+    {
+      "image": "Moonlit-touchdown-08.jpg",
+      "secondsAfterContact": 0.72,
+      "crestRadiusPx": 109,
+      "moonwardMedianLumaRise": 44.49,
+      "oppositeMedianLumaRise": 1.19,
+      "nativeRadiusUnits": 9.13466,
+      "nativeOpacity": 0.523647
+    },
+    {
+      "image": "Moonlit-touchdown-09.jpg",
+      "secondsAfterContact": 0.9,
+      "crestRadiusPx": 122,
+      "moonwardMedianLumaRise": 23.7,
+      "oppositeMedianLumaRise": 0.0,
+      "nativeRadiusUnits": 9.13466,
+      "nativeOpacity": 0.523647
+    },
+    {
+      "image": "Moonlit-touchdown-10.jpg",
+      "secondsAfterContact": 1.08,
+      "crestRadiusPx": 135,
+      "moonwardMedianLumaRise": 6.83,
+      "oppositeMedianLumaRise": -0.2,
+      "nativeRadiusUnits": 10.881,
+      "nativeOpacity": 0.295602
+    },
+    {
+      "image": "Moonlit-touchdown-11.jpg",
+      "secondsAfterContact": 1.26,
+      "crestRadiusPx": 77,
+      "moonwardMedianLumaRise": 0.1,
+      "oppositeMedianLumaRise": -0.31,
+      "nativeRadiusUnits": 11.9962,
+      "nativeOpacity": 0.105594
+    },
+    {
+      "image": "Moonlit-touchdown-12.jpg",
+      "secondsAfterContact": 1.43,
+      "crestRadiusPx": 23,
+      "moonwardMedianLumaRise": 0.99,
+      "oppositeMedianLumaRise": -1.15,
+      "nativeRadiusUnits": 12.4694,
+      "nativeOpacity": 0.00720681
+    },
+    {
+      "image": "Moonlit-touchdown-13.jpg",
+      "secondsAfterContact": 1.68,
+      "crestRadiusPx": 156,
+      "moonwardMedianLumaRise": 0.0,
+      "oppositeMedianLumaRise": 0.0,
+      "nativeRadiusUnits": 0.0,
+      "nativeOpacity": 0.0
+    },
+    {
+      "image": "Moonlit-touchdown-14.jpg",
+      "secondsAfterContact": 1.98,
+      "crestRadiusPx": 38,
+      "moonwardMedianLumaRise": 2.35,
+      "oppositeMedianLumaRise": -1.95,
+      "nativeRadiusUnits": 0.0,
+      "nativeOpacity": 0.0
+    },
+    {
+      "image": "Moonlit-touchdown-15.jpg",
+      "secondsAfterContact": 2.52,
+      "crestRadiusPx": 45,
+      "moonwardMedianLumaRise": 3.79,
+      "oppositeMedianLumaRise": 7.14,
+      "nativeRadiusUnits": 0.0,
+      "nativeOpacity": 0.0
+    }
+  ]
+}

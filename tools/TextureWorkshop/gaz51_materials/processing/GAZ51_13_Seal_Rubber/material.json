@@ -1,0 +1,80 @@
+{
+  "id": "13",
+  "slug": "GAZ51_13_Seal_Rubber",
+  "family": "rubber",
+  "roughness_base": 0.62,
+  "relief_amplitude_m": 0.0001,
+  "physical_tile_size_m": 0.25,
+  "use": "Window seals, hoses, mudflaps",
+  "subject": "Dense near-black rubber, gently scuffed surface with very fine pores and barely visible shallow aging lines, almost intact satin dark charcoal surface. No shapes, seams, lettering or tread.",
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "delivered_dimensions": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "prompt": "Use case: photorealistic-natural. Asset: one seamless square 2048x2048 basecolor texture for painting a vintage GAZ truck. Dense near-black rubber, gently scuffed surface with very fine pores and barely visible shallow aging lines, almost intact satin dark charcoal surface. No shapes, seams, lettering or tread. Straight-on orthographic close surface scan, fills every edge, even flat neutral diffuse illumination, no directional shadows, no reflections or baked highlights, no perspective. No objects, truck shape, hardware, bolts, text, watermarks, borders or collage. Physically plausible detailed surface. Seamlessly repeatable edges. Color map only.",
+  "map_method": {
+    "method": "Material-aware artistic estimates, not measured PBR or photogrammetry.",
+    "normal_convention": "DirectX tangent normals: X right, Y down; BC5 RG with positive reconstructed Z.",
+    "height_range_m": [
+      -8.858443720782816e-07,
+      4.1300035036329064e-07
+    ],
+    "normal_min_z": 0.9999958276748657,
+    "roughness_range": [
+      0.6200000047683716,
+      0.6233168244361877
+    ],
+    "specular_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ]
+  },
+  "runtime_files": [
+    {
+      "file": "gaz51_13_seal_rubber_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "d89037f773d248b8385547760e739c8ea16c35033037889ba95b24c4d2113d9c"
+    },
+    {
+      "file": "gaz51_13_seal_rubber_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "88d28ed61b8c03189bff529c3dd2911413155fbdddfe04befda32bfe4c7e2e5a"
+    },
+    {
+      "file": "gaz51_13_seal_rubber_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "fef6ed6139d399f6e2fb04771cea81ccc4ef40a737def4d643ae617edf46c508"
+    }
+  ]
+}

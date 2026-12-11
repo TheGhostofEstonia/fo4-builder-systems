@@ -1,0 +1,80 @@
+{
+  "id": "10",
+  "slug": "GAZ51_10_Gray_Bed_Wood",
+  "family": "wood",
+  "roughness_base": 0.94,
+  "relief_amplitude_m": 0.002,
+  "physical_tile_size_m": 0.7,
+  "use": "Sun-bleached cargo bed boards",
+  "subject": "Silver gray sun-bleached weathered timber, horizontal elongated fine fibers with soft brown remnants, narrow checking and splinter wear, sparse small knots. Continuous wood surface without board seams or fasteners.",
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "delivered_dimensions": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "prompt": "Use case: photorealistic-natural. Asset: one seamless square 2048x2048 basecolor texture for painting a vintage GAZ truck. Silver gray sun-bleached weathered timber, horizontal elongated fine fibers with soft brown remnants, narrow checking and splinter wear, sparse small knots. Continuous wood surface without board seams or fasteners. Straight-on orthographic close surface scan, fills every edge, even flat neutral diffuse illumination, no directional shadows, no reflections or baked highlights, no perspective. No objects, truck shape, hardware, bolts, text, watermarks, borders or collage. Physically plausible detailed surface. Seamlessly repeatable edges. Color map only.",
+  "map_method": {
+    "method": "Material-aware artistic estimates, not measured PBR or photogrammetry.",
+    "normal_convention": "DirectX tangent normals: X right, Y down; BC5 RG with positive reconstructed Z.",
+    "height_range_m": [
+      -0.0014855903573334217,
+      0.0003548008680809289
+    ],
+    "normal_min_z": 0.5655646920204163,
+    "roughness_range": [
+      0.9399999976158142,
+      0.9900000095367432
+    ],
+    "specular_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ]
+  },
+  "runtime_files": [
+    {
+      "file": "gaz51_10_gray_bed_wood_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "a73b9bfd01818e34d78ae964dea19cebc059604e579575a59fdef12734fe1eec"
+    },
+    {
+      "file": "gaz51_10_gray_bed_wood_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "56740335e06205960a0d9e58aae4472c63b9d8ea0ad684728e90623172004390"
+    },
+    {
+      "file": "gaz51_10_gray_bed_wood_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "8146d78fec6c4cb9e3525b6947fd3a076052fae4c0e2de037321290f85239811"
+    }
+  ]
+}

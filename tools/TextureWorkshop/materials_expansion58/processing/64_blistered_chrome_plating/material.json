@@ -1,0 +1,82 @@
+{
+  "id": "64",
+  "proposal_id": 30,
+  "slug": "64_blistered_chrome_plating",
+  "material_key": "blistered_chrome_plating",
+  "material_name": "Blistered Chrome Plating",
+  "family": "metal",
+  "roughness_base": 0.28,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 0.5,
+  "relief_amplitude_m": 0.001,
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Conductive exposed regions use stronger specular; patina, rust and protective coatings are rougher dielectric layers.",
+    "relief_range_m": 0.001,
+    "roughness_range": [
+      0.1736000031232834,
+      0.6349999308586121
+    ],
+    "specular_strength_range": [
+      0.20000000298023224,
+      0.8500000238418579
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+  },
+  "runtime_files": [
+    {
+      "file": "64_blistered_chrome_plating_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "fd81801089b11d587e79e94b269ed7d9b5d54d29d5128516ef4e144b3775c883"
+    },
+    {
+      "file": "64_blistered_chrome_plating_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "2c9d26dda9b4d436df1273eadf9a9940b74f48f8416648318ce0ca9928bd397f"
+    },
+    {
+      "file": "64_blistered_chrome_plating_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "14441bc1a0e839f59a71e5fdd1697e0ef07c74d13186ce4810242371d11c52ae"
+    }
+  ],
+  "source_sha256": "b7a763d28250e126bdad21266db4e8fb8fa2450426a9ff1aeeac128d719021e3",
+  "prompt": "Use case: photorealistic-natural. Original hyperrealistic 2048x2048 square game-material BASE COLOR scan of BLISTERED CHROME PLATING. Full-frame flat plated steel surface, dull cool silvery gray chrome coating with many small irregular lifted flaky blisters and sparse larger missing islands revealing dark steel and muted reddish brown rust. Fine scratched surviving chromium, thin dark seams under curled flakes, convincing aged appliance trim from retrofuturistic Fallout 1-inspired wasteland. Orthographic unwrapped planar scan, evenly flat neutral diffuse lighting. Color only, no reflected room or sky, no bright white mirror glints, dramatic directional shadows or gradient. Repeatable texture edges; no whole objects, trim outline, border, labels, logos, perspective or collage."
+}

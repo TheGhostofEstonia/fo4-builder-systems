@@ -1,0 +1,141 @@
+{
+  "id": "03",
+  "stencil_file": "03_plaster_peeling.png",
+  "stencil_name": "Plaster peeling",
+  "material_key": "plaster_peeling",
+  "material_name": "Peeling Institutional Plaster",
+  "substrate": "mineral plaster under old mint paint",
+  "palette": [
+    "#7C8F7C",
+    "#D2C6A7",
+    "#8F826D"
+  ],
+  "description": "Worn muted institutional mint paint and thin plaster peeling into curled brittle flakes; chalky cream undercoat and warm gray porous plaster; irregular connected islands.",
+  "resolution": [
+    2048,
+    2048
+  ],
+  "texture_span_m": 0.7,
+  "suggested_relief_range_m": 0.002,
+  "source_stencil_relief_m": -0.0015,
+  "orientation": "Free rotation",
+  "surface_mode": "opaque",
+  "alpha_mode": "OPAQUE",
+  "alpha_threshold": 0,
+  "two_sided": false,
+  "tiling_intent": "repeatable surface; verify edges before claiming seamless",
+  "roughness_base": 0.83,
+  "roughness_range": [
+    0.66,
+    0.91
+  ],
+  "specular_base": 0.04,
+  "specular_range": [
+    0.018,
+    0.064
+  ],
+  "emittance_multiplier": 0,
+  "maps": {
+    "basecolor": {
+      "encoding": "sRGB RGB; add linear alpha for cutout",
+      "dds": "BC7_UNORM_SRGB",
+      "runtime_slot": "diffuse"
+    },
+    "normal_dx": {
+      "encoding": "linear tangent-space DirectX; +Y down",
+      "dds": "BC5_UNORM",
+      "runtime_slot": "normal"
+    },
+    "smoothspec": {
+      "encoding": "linear R=scalar specular; G=1-roughness; B unused",
+      "dds": "BC5_UNORM",
+      "runtime_slot": "smoothspec"
+    },
+    "height": {
+      "encoding": "linear normalized grayscale, preferably 16-bit PNG",
+      "role": "authoring only; not assigned to generic runtime displacement"
+    },
+    "roughness": {
+      "encoding": "linear grayscale PNG",
+      "role": "authoring; converted into smoothspec G"
+    },
+    "specular": {
+      "encoding": "linear grayscale PNG",
+      "role": "authoring; packed into smoothspec R"
+    }
+  },
+  "map_design_notes": "Separate material regions where possible. Height follows physical relief, never image brightness alone. Normal uses relief and physical span; tune subtly. Specular/roughness follow substrate and weathering, not just global grayscale. All numeric settings are artistic starting points, not measured BRDF values.",
+  "image_prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Worn muted institutional mint paint and thin plaster peeling into curled brittle flakes; chalky cream undercoat and warm gray porous plaster; irregular connected islands. Palette: #7C8F7C,#D2C6A7,#8F826D. Opaque full-coverage material; no transparent background. Arrange surface features to repeat naturally at all image boundaries; no central focal object. ",
+  "slug": "03_plaster_peeling",
+  "opacity_mode": "OPAQUE",
+  "prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Worn muted institutional mint paint and thin plaster peeling into curled brittle flakes; chalky cream undercoat and warm gray porous plaster; irregular connected islands. Palette: #7C8F7C,#D2C6A7,#8F826D. Opaque full-coverage material; no transparent background. Arrange surface features to repeat naturally at all image boundaries; no central focal object. ",
+  "base_roughness": 0.83,
+  "base_specular": 0.04,
+  "relief_amplitude_m": 0.002,
+  "physical_tile_size_m": 0.7,
+  "family": "mineral",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Colored enamel/plaster sits above exposed chips; oxide has fine crust.",
+    "height_min_m": -2.1029160052421503e-05,
+    "height_max_m": 0.001137693296186626,
+    "slope_scale": 1.0,
+    "normal_min_z": 0.8604280352592468,
+    "roughness_range": [
+      0.7549999952316284,
+      0.9900000095367432
+    ],
+    "specular_range": [
+      0.19999998807907104,
+      0.19999998807907104
+    ],
+    "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+    "alpha_coverage_at_128": 1.0,
+    "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+  },
+  "runtime_files": [
+    {
+      "file": "03_plaster_peeling_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "a754e7811ff26b43205509be5edbaaa721e8ed60f979bd4692883dd1a8ec603c"
+    },
+    {
+      "file": "03_plaster_peeling_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "db817c7b51414009700ec05927c1a35d56c1f497ce200b74b6607d458a84b87a"
+    },
+    {
+      "file": "03_plaster_peeling_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "b33d86efa82a34347663f8b7a5fde32b3f3283f5a5e740c18eb41c78eb1f3d6c"
+    }
+  ],
+  "source_sha256": "9972087d900ff59fd99b0bf468622a8e81b1aec84515df28e38e6c8332b480e4"
+}

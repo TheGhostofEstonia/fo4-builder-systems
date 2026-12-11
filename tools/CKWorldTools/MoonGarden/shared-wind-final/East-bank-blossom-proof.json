@@ -1,0 +1,486 @@
+{
+  "passed": true,
+  "independentSource": "Hydra scene-node world transform and scale",
+  "sampledNodes": {
+    "GustEastReach petal 01": 466,
+    "GustEastReach petal 05": 466,
+    "GustEastShrine petal 01": 466,
+    "GustEastShrine petal 05": 466,
+    "GustWestEntry petal 01": 466,
+    "GustWestEntry petal 05": 466,
+    "GustWestGrove petal 01": 466,
+    "GustWestGrove petal 05": 466,
+    "West02 petal 01": 466,
+    "West02 petal 07": 466
+  },
+  "observations": {
+    "GustEastReach petal 01": [
+      {
+        "firstVisible": 5.717,
+        "touchdownBy": 10.114,
+        "hiddenBy": 24.405,
+        "quietBefore": 5.688,
+        "quietAfter": 16.476,
+        "nextRelease": 40.881,
+        "sourceErrorUnits": 5.19,
+        "contactErrorUnits": 5.0,
+        "fallUnits": 203.97,
+        "windTravelXY": [
+          168.78,
+          111.71
+        ],
+        "currentTravelY": 345.49,
+        "wetHeightDeviation": 0.069
+      },
+      {
+        "firstVisible": 40.881,
+        "touchdownBy": 45.064,
+        "hiddenBy": 59.468,
+        "quietBefore": 16.476,
+        "quietAfter": 23.224,
+        "nextRelease": 82.692,
+        "sourceErrorUnits": 13.01,
+        "contactErrorUnits": 1.92,
+        "fallUnits": 205.39,
+        "windTravelXY": [
+          160.89,
+          104.76
+        ],
+        "currentTravelY": 348.88,
+        "wetHeightDeviation": 0.069
+      }
+    ],
+    "GustEastReach petal 05": [
+      {
+        "firstVisible": 6.868,
+        "touchdownBy": 11.503,
+        "hiddenBy": 24.972,
+        "quietBefore": 6.839,
+        "quietAfter": 17.043,
+        "nextRelease": 42.015,
+        "sourceErrorUnits": 6.97,
+        "contactErrorUnits": 3.72,
+        "fallUnits": 233.98,
+        "windTravelXY": [
+          166.66,
+          109.79
+        ],
+        "currentTravelY": 271.72,
+        "wetHeightDeviation": 0.07
+      },
+      {
+        "firstVisible": 42.015,
+        "touchdownBy": 46.58,
+        "hiddenBy": 60.071,
+        "quietBefore": 17.043,
+        "quietAfter": 23.953,
+        "nextRelease": 84.024,
+        "sourceErrorUnits": 13.05,
+        "contactErrorUnits": 3.83,
+        "fallUnits": 234.55,
+        "windTravelXY": [
+          161.58,
+          106.57
+        ],
+        "currentTravelY": 271.89,
+        "wetHeightDeviation": 0.069
+      }
+    ],
+    "GustEastShrine petal 01": [
+      {
+        "firstVisible": 5.717,
+        "touchdownBy": 10.475,
+        "hiddenBy": 25.157,
+        "quietBefore": 5.688,
+        "quietAfter": 15.541,
+        "nextRelease": 40.698,
+        "sourceErrorUnits": 6.2,
+        "contactErrorUnits": 0.25,
+        "fallUnits": 327.66,
+        "windTravelXY": [
+          118.01,
+          77.6
+        ],
+        "currentTravelY": 275.3,
+        "wetHeightDeviation": 0.07
+      },
+      {
+        "firstVisible": 40.698,
+        "touchdownBy": 45.63,
+        "hiddenBy": 60.071,
+        "quietBefore": 15.541,
+        "quietAfter": 22.621,
+        "nextRelease": 82.692,
+        "sourceErrorUnits": 2.96,
+        "contactErrorUnits": 2.31,
+        "fallUnits": 327.3,
+        "windTravelXY": [
+          121.83,
+          80.63
+        ],
+        "currentTravelY": 273.63,
+        "wetHeightDeviation": 0.069
+      }
+    ],
+    "GustEastShrine petal 05": [
+      {
+        "firstVisible": 6.868,
+        "touchdownBy": 12.412,
+        "hiddenBy": 26.29,
+        "quietBefore": 6.839,
+        "quietAfter": 15.725,
+        "nextRelease": 42.015,
+        "sourceErrorUnits": 5.63,
+        "contactErrorUnits": 2.42,
+        "fallUnits": 373.77,
+        "windTravelXY": [
+          167.28,
+          108.8
+        ],
+        "currentTravelY": 297.13,
+        "wetHeightDeviation": 0.068
+      },
+      {
+        "firstVisible": 42.015,
+        "touchdownBy": 47.574,
+        "hiddenBy": 61.332,
+        "quietBefore": 15.725,
+        "quietAfter": 22.692,
+        "nextRelease": 84.024,
+        "sourceErrorUnits": 10.65,
+        "contactErrorUnits": 5.39,
+        "fallUnits": 373.19,
+        "windTravelXY": [
+          164.73,
+          108.32
+        ],
+        "currentTravelY": 294.04,
+        "wetHeightDeviation": 0.068
+      }
+    ],
+    "GustWestEntry petal 01": [
+      {
+        "firstVisible": 5.717,
+        "touchdownBy": 9.905,
+        "hiddenBy": 25.354,
+        "quietBefore": 5.688,
+        "quietAfter": 15.344,
+        "nextRelease": 40.698,
+        "sourceErrorUnits": 7.33,
+        "contactErrorUnits": 3.66,
+        "fallUnits": 207.62,
+        "windTravelXY": [
+          163.09,
+          110.43
+        ],
+        "currentTravelY": 356.83,
+        "wetHeightDeviation": 0.066
+      },
+      {
+        "firstVisible": 40.698,
+        "touchdownBy": 44.88,
+        "hiddenBy": 60.538,
+        "quietBefore": 15.344,
+        "quietAfter": 22.154,
+        "nextRelease": 82.692,
+        "sourceErrorUnits": 1.93,
+        "contactErrorUnits": 1.56,
+        "fallUnits": 206.17,
+        "windTravelXY": [
+          168.55,
+          110.5
+        ],
+        "currentTravelY": 360.4,
+        "wetHeightDeviation": 0.066
+      }
+    ],
+    "GustWestEntry petal 05": [
+      {
+        "firstVisible": 6.868,
+        "touchdownBy": 11.503,
+        "hiddenBy": 26.103,
+        "quietBefore": 6.839,
+        "quietAfter": 15.912,
+        "nextRelease": 42.015,
+        "sourceErrorUnits": 6.11,
+        "contactErrorUnits": 0.56,
+        "fallUnits": 288.37,
+        "windTravelXY": [
+          165.48,
+          107.0
+        ],
+        "currentTravelY": 309.38,
+        "wetHeightDeviation": 0.065
+      },
+      {
+        "firstVisible": 42.015,
+        "touchdownBy": 46.58,
+        "hiddenBy": 61.151,
+        "quietBefore": 15.912,
+        "quietAfter": 22.873,
+        "nextRelease": 84.024,
+        "sourceErrorUnits": 12.03,
+        "contactErrorUnits": 0.67,
+        "fallUnits": 288.5,
+        "windTravelXY": [
+          160.21,
+          104.22
+        ],
+        "currentTravelY": 308.78,
+        "wetHeightDeviation": 0.066
+      }
+    ],
+    "GustWestGrove petal 01": [
+      {
+        "firstVisible": 5.717,
+        "touchdownBy": 10.294,
+        "hiddenBy": 26.855,
+        "quietBefore": 5.688,
+        "quietAfter": 13.843,
+        "nextRelease": 40.698,
+        "sourceErrorUnits": 4.82,
+        "contactErrorUnits": 2.17,
+        "fallUnits": 274.82,
+        "windTravelXY": [
+          82.21,
+          53.9
+        ],
+        "currentTravelY": 390.25,
+        "wetHeightDeviation": 0.069
+      },
+      {
+        "firstVisible": 40.698,
+        "touchdownBy": 45.25,
+        "hiddenBy": 61.996,
+        "quietBefore": 13.843,
+        "quietAfter": 20.696,
+        "nextRelease": 82.692,
+        "sourceErrorUnits": 2.38,
+        "contactErrorUnits": 0.62,
+        "fallUnits": 274.15,
+        "windTravelXY": [
+          83.79,
+          54.02
+        ],
+        "currentTravelY": 391.4,
+        "wetHeightDeviation": 0.068
+      }
+    ],
+    "GustWestGrove petal 05": [
+      {
+        "firstVisible": 6.868,
+        "touchdownBy": 11.735,
+        "hiddenBy": 26.29,
+        "quietBefore": 6.839,
+        "quietAfter": 15.54,
+        "nextRelease": 41.83,
+        "sourceErrorUnits": 6.12,
+        "contactErrorUnits": 0.29,
+        "fallUnits": 333.33,
+        "windTravelXY": [
+          119.18,
+          75.64
+        ],
+        "currentTravelY": 297.5,
+        "wetHeightDeviation": 0.067
+      },
+      {
+        "firstVisible": 41.83,
+        "touchdownBy": 46.765,
+        "hiddenBy": 61.332,
+        "quietBefore": 15.54,
+        "quietAfter": 22.492,
+        "nextRelease": 83.824,
+        "sourceErrorUnits": 1.56,
+        "contactErrorUnits": 0.24,
+        "fallUnits": 332.52,
+        "windTravelXY": [
+          122.53,
+          78.42
+        ],
+        "currentTravelY": 297.3,
+        "wetHeightDeviation": 0.235
+      }
+    ]
+  },
+  "naturalGustReplays": {
+    "GustEastReach petal 01": {
+      "firstVisible": 5.717,
+      "touchdownBy": 10.114,
+      "hiddenBy": 24.405,
+      "quietBefore": 5.688,
+      "quietAfter": 16.476,
+      "nextRelease": 40.881,
+      "sourceErrorUnits": 5.19,
+      "contactErrorUnits": 5.0,
+      "fallUnits": 203.97,
+      "windTravelXY": [
+        168.78,
+        111.71
+      ],
+      "currentTravelY": 345.49,
+      "wetHeightDeviation": 0.069
+    },
+    "GustEastReach petal 05": {
+      "firstVisible": 6.868,
+      "touchdownBy": 11.503,
+      "hiddenBy": 24.972,
+      "quietBefore": 6.839,
+      "quietAfter": 17.043,
+      "nextRelease": 42.015,
+      "sourceErrorUnits": 6.97,
+      "contactErrorUnits": 3.72,
+      "fallUnits": 233.98,
+      "windTravelXY": [
+        166.66,
+        109.79
+      ],
+      "currentTravelY": 271.72,
+      "wetHeightDeviation": 0.07
+    },
+    "GustEastShrine petal 01": {
+      "firstVisible": 5.717,
+      "touchdownBy": 10.475,
+      "hiddenBy": 25.157,
+      "quietBefore": 5.688,
+      "quietAfter": 15.541,
+      "nextRelease": 40.698,
+      "sourceErrorUnits": 6.2,
+      "contactErrorUnits": 0.25,
+      "fallUnits": 327.66,
+      "windTravelXY": [
+        118.01,
+        77.6
+      ],
+      "currentTravelY": 275.3,
+      "wetHeightDeviation": 0.07
+    },
+    "GustEastShrine petal 05": {
+      "firstVisible": 6.868,
+      "touchdownBy": 12.412,
+      "hiddenBy": 26.29,
+      "quietBefore": 6.839,
+      "quietAfter": 15.725,
+      "nextRelease": 42.015,
+      "sourceErrorUnits": 5.63,
+      "contactErrorUnits": 2.42,
+      "fallUnits": 373.77,
+      "windTravelXY": [
+        167.28,
+        108.8
+      ],
+      "currentTravelY": 297.13,
+      "wetHeightDeviation": 0.068
+    },
+    "GustWestEntry petal 01": {
+      "firstVisible": 5.717,
+      "touchdownBy": 9.905,
+      "hiddenBy": 25.354,
+      "quietBefore": 5.688,
+      "quietAfter": 15.344,
+      "nextRelease": 40.698,
+      "sourceErrorUnits": 7.33,
+      "contactErrorUnits": 3.66,
+      "fallUnits": 207.62,
+      "windTravelXY": [
+        163.09,
+        110.43
+      ],
+      "currentTravelY": 356.83,
+      "wetHeightDeviation": 0.066
+    },
+    "GustWestEntry petal 05": {
+      "firstVisible": 6.868,
+      "touchdownBy": 11.503,
+      "hiddenBy": 26.103,
+      "quietBefore": 6.839,
+      "quietAfter": 15.912,
+      "nextRelease": 42.015,
+      "sourceErrorUnits": 6.11,
+      "contactErrorUnits": 0.56,
+      "fallUnits": 288.37,
+      "windTravelXY": [
+        165.48,
+        107.0
+      ],
+      "currentTravelY": 309.38,
+      "wetHeightDeviation": 0.065
+    },
+    "GustWestGrove petal 01": {
+      "firstVisible": 5.717,
+      "touchdownBy": 10.294,
+      "hiddenBy": 26.855,
+      "quietBefore": 5.688,
+      "quietAfter": 13.843,
+      "nextRelease": 40.698,
+      "sourceErrorUnits": 4.82,
+      "contactErrorUnits": 2.17,
+      "fallUnits": 274.82,
+      "windTravelXY": [
+        82.21,
+        53.9
+      ],
+      "currentTravelY": 390.25,
+      "wetHeightDeviation": 0.069
+    },
+    "GustWestGrove petal 05": {
+      "firstVisible": 6.868,
+      "touchdownBy": 11.735,
+      "hiddenBy": 26.29,
+      "quietBefore": 6.839,
+      "quietAfter": 15.54,
+      "nextRelease": 41.83,
+      "sourceErrorUnits": 6.12,
+      "contactErrorUnits": 0.29,
+      "fallUnits": 333.33,
+      "windTravelXY": [
+        119.18,
+        75.64
+      ],
+      "currentTravelY": 297.5,
+      "wetHeightDeviation": 0.067
+    }
+  },
+  "normalControlsMovingThroughRelease": {
+    "West02 petal 01": 38.94,
+    "West02 petal 07": 14.0
+  },
+  "nativeGustRows": 427,
+  "nativeModes": [
+    "natural"
+  ],
+  "nativeReleasePhases": {
+    "GustEastReach petal 01": {
+      "event": 1,
+      "burstSeconds": 0.313754
+    },
+    "GustEastReach petal 05": {
+      "event": 1,
+      "burstSeconds": 1.60793
+    },
+    "GustEastShrine petal 01": {
+      "event": 1,
+      "burstSeconds": 0.313754
+    },
+    "GustEastShrine petal 05": {
+      "event": 1,
+      "burstSeconds": 1.60793
+    },
+    "GustWestEntry petal 01": {
+      "event": 1,
+      "burstSeconds": 0.313754
+    },
+    "GustWestEntry petal 05": {
+      "event": 1,
+      "burstSeconds": 1.60793
+    },
+    "GustWestGrove petal 01": {
+      "event": 1,
+      "burstSeconds": 0.313754
+    },
+    "GustWestGrove petal 05": {
+      "event": 1,
+      "burstSeconds": 1.60793
+    }
+  }
+}

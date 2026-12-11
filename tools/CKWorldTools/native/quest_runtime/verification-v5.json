@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "bundle": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\native\\quest_runtime\\bundle-v5",
+  "native_build": "passed MSVC Release x64",
+  "papyrus_compile": "both service scripts passed installed Bethesda compiler",
+  "client_tests": {
+    "command": "python -m unittest discover -s tests -p test_quest_runtime.py",
+    "tests": 9,
+    "result": "passed"
+  },
+  "transport_tests": {
+    "command": "python native/quest_runtime/test_transport.py",
+    "result": "passed",
+    "checks": [
+      "25 sequential real Windows pipe request/response exchanges with ACK and matching IDs",
+      "disposable opt-in and cryptographic test token",
+      "native stage/enemy/contact/delivery scope rejection",
+      "missing Papyrus request timeout without dispatch",
+      "closed token rejection"
+    ],
+    "host": "standalone native test executable; no game engine calls"
+  },
+  "bundle_verification": {
+    "all_6_hashes_match": true,
+    "both_pex_headers_valid": true,
+    "exports": [
+      "F4SEPlugin_Load",
+      "F4SEPlugin_Version"
+    ],
+    "service_quest": "CKWTQuestRuntimeService",
+    "start_game_enabled": true,
+    "player_alias_form": 20,
+    "alias_script": "CKWT_RuntimeService"
+  },
+  "files": {
+    "Scripts/Source/User/CKWT_RuntimeAPI.psc": {
+      "source": "Scripts/Source/User/CKWT_RuntimeAPI.psc",
+      "sha256": "7e98398b8280de2941d043082c6f55bf00c186eaa679ec9488e1de5f13bc0bed"
+    },
+    "Scripts/CKWT_RuntimeAPI.pex": {
+      "source": "Scripts/CKWT_RuntimeAPI.pex",
+      "sha256": "a452c842b3dc30704b4c90cae4a90575349d063e0a6778c97b8fb66948930689"
+    },
+    "Scripts/Source/User/CKWT_RuntimeService.psc": {
+      "source": "Scripts/Source/User/CKWT_RuntimeService.psc",
+      "sha256": "cc4a62d662d56903b7cf1e7b6558e1266bf79c37282ead3b53fe28c3c7a39f61"
+    },
+    "Scripts/CKWT_RuntimeService.pex": {
+      "source": "Scripts/CKWT_RuntimeService.pex",
+      "sha256": "324353834970fcc1129c75548d7dc87e7b10439b8d06c06ea2b31dad3d254646"
+    },
+    "CKWTQuestRuntime.esp": {
+      "source": "CKWTQuestRuntime.esp",
+      "sha256": "f1b237d704f63ccf42a7d58ac25e2e5f63b159396174dfd857941ee4364581ee"
+    },
+    "F4SE/Plugins/CKWTQuestRuntime.dll": {
+      "source": "F4SE/Plugins/CKWTQuestRuntime.dll",
+      "sha256": "3e11426c0a98cb65d09ec3f77d82e72a28b20b9fe98e7e1e342e9210416c8ad1"
+    }
+  },
+  "not_run": [
+    "live F4SE DLL load",
+    "fresh COC event delivery",
+    "service startup in game",
+    "runtime inspection in game",
+    "gameplay and reward tests"
+  ],
+  "installed_by_this_agent": false
+}

@@ -1,0 +1,113 @@
+TEXTURE WORKSHOP 2.11.1 - AUTOMATIC FALLOUT NIF, COLLISION AND MAP EXPORT
+
+Texture Lab > Fallout 4 export is the common starting point. Choose an existing
+export folder, an asset name, and a mod texture folder relative to Data/Textures.
+Every operation creates a new numbered version folder. Source files and earlier
+exports are retained. Paths, flags and conversions are recorded in manifest.json.
+
+BAKE COMPLETE MATERIAL STACK
+Select the mesh, choose resolution and click Bake + export Fallout NIF + DDS.
+The evaluated mesh includes visible modifiers. Every material slot and visible
+shader layer is baked onto one common UV. New unique game UV (default) unwraps only
+the export copy. Existing export UV requires an already unique 0-1 unwrap.
+Original paint UVs, texture coordinates, node groups, materials and selection stay
+editable. The exported copy has only the game UV and is converted to NIF automatically.
+
+The supported surface graph is Principled BSDF, Mix Shader, Transparent, Emission,
+reroutes and groups built from those nodes, including Texture Workshop painted and
+vertex layers. Original data nodes and mask links drive the bake. Hidden shader
+layers are bypassed. Unsupported surface shaders produce an error before delivery;
+they are not silently flattened to an arbitrary colour.
+
+Outputs:
+- Data/Textures/<mod>/<asset>/*_d.dds: colour RGB plus linear alpha, BC7 sRGB.
+- *_n.dds: evaluated tangent normals, DirectX green convention, BC5 linear.
+- *_s.dds: red specular / green smoothness, BC5 linear.
+- *_g.dds when needed: combined emission, BC7 sRGB.
+- Every DDS has mipmaps. Sources/ retains the corresponding PNGs.
+- Data/Materials/<mod>/<asset>.bgsm: actual Fallout 4 v2 binary material.
+- Data/Meshes/<mod>/<asset>/<asset>.nif: verified Fallout 4 mesh and static collision.
+- baked_mesh.blend and <asset>.fbx: authoring copies retained only in the backup bundle.
+- manifest.json: paths, scope, policy and glow normalization.
+
+NIF conversion uses the installed PyNifly dependency, checked before starting a bake.
+The NIF references the generated BGSM and its matching diffuse, DirectX normal,
+SmoothSpec and optional glow maps. Conversion and read-back validation run in the
+background worker before any game files are installed. NIF conversion is automatic
+for both complete-stack and high-to-low baking; there is no separate conversion button.
+Only NIF, DDS and BGSM files are installed under the corresponding Data/000UPT folders.
+Legacy <asset>.fbx and baked_mesh.blend files in that asset's game mesh directory are
+backed up and verified in PreviousGameFiles/ before removal. A failed installation
+restores them and previous game files. Original bundles and editable scenes remain.
+STATIC COLLISION
+Every full-stack and high-to-low mesh export generates Fallout static triangle
+collision from the evaluated baked mesh. It follows concave surfaces and geometric
+holes; high-to-low exports use the low mesh, not the high-detail source. Collision
+transforms match the visual mesh, including mirrored and non-uniform scales.
+The compressed Havok collision and its root links are checked before installation.
+There is no separate collision button or setup step. Collision generation failure
+fails the staged export, leaving the installed game files intact.
+Texture alpha and normal-map detail do not change collision geometry. Use geometry
+for openings that must admit a player or projectile. Dense source meshes produce
+dense collision; use a simpler target with high-to-low baking for complex assets.
+The generated body is static: movable Havok props, skeletons, plugin records and
+CK lights are not created by this workflow.
+
+SPECULAR POLICY
+Specular input preserves the red channel of imported Fallout SmoothSpec via the
+Principled Specular IOR Level input. For generic metallic/roughness sources choose
+Metalness to reflectance: this explicitly approximates scalar reflectance by mixing
+0.04 with base-colour luminance using metallic. Fallout lighting differs from
+Principled; tune the result in game. Neither policy promises renderer equivalence.
+Smoothness is 1 - baked roughness. The BGSM exposes separate specular/smoothness
+multipliers for final adjustment.
+
+GLOW
+All visible layers contribute their colour, coverage and relative intensity. Values
+above 1 are normalized into the texture, with the normalization factor stored in
+the BGSM Emittance Multiplier. The export Glow multiplier is an additional artistic
+scale. Relative neon brightness survives without clipping the whole texture to white.
+Use CK lights for illumination on nearby surfaces. Game bloom/exposure need tuning.
+
+ALPHA AND PREVIEWS
+Select Opaque, Alpha test, or Alpha blend for the BGSM. Alpha threshold is 0-255.
+The alpha-test mesh preview is a separate object beside the authoring mesh; changing
+the threshold updates that copy. It is hidden from final renders. Ctrl+Z removes
+the preview creation. Other preview copies are ordinary editable Blender objects.
+View exported channel opens the chosen channel in the current Image Editor area;
+Shift+F5 returns to the 3D View. Specular and smoothness are shown separately.
+
+PACK EXISTING MAPS
+SmoothSpec: choose a scalar specular image and a scalar roughness image. Red channels
+are read as linear data; output R=specular, G=1-roughness. Do not sRGB-encode these
+scalar values. Separate grayscale previews are generated. Dimensions must match.
+Diffuse-alpha: choose diffuse colour and opacity. RGB is treated as colour; opacity
+red stays linear and becomes alpha. Alpha and threshold previews are generated.
+Both tools accept readable authoring images and export mipmapped DDS plus PNGs.
+
+PALETTE, CUBEMAP AND SKIN / WRINKLE PROFILES
+Create palette ramp DDS builds a 256x16 horizontal gradient from two chosen colours.
+For an existing indexed diffuse, assign a palette DDS and explicitly enable Diffuse
+contains palette indices. This is a specialized BGSM profile; ordinary full-colour
+stack baking cannot also preserve palette indices automatically.
+Validate six-face cubemap checks DDS dimensions, cube flags, face count, mip count
+and payload length. Assigning a cubemap copies it and sets the BGSM environment path.
+Skin / Facegen profile sets the corresponding flags and accepts an existing wrinkle
+DDS. It requires a matching character mesh and correctly authored maps. It does not
+generate facial expressions or claim a universal wrinkle-map layout. Skin tint and
+glow are kept in separate game materials.
+Export BGSM profile + textures builds a material from existing game DDS files using
+the alpha, two-sided and multiplier controls above. External textures are copied,
+never moved. The specialized fields also accompany a full stack export when valid.
+
+VERIFICATION
+Checked actual Cycles channel baking, layer mute behavior, transparent colour and
+alpha, DirectX normal output, DDS formats and mipmaps, preservation in Texture Paint,
+packers, preview controls and specialist profiles. BGSM output is independently
+parsed and reserialized by Material Editor's source reader. Runtime CK/game visual
+parity and character animation remain unverified.
+
+FORMAT REFERENCES
+https://github.com/ousnius/Material-Editor/blob/master/MaterialLib/BaseMaterialFile.cs
+https://github.com/ousnius/Material-Editor/blob/master/MaterialLib/BGSM.cs
+https://github.com/niftools/nifskope/blob/develop/res/shaders/fo4_default.frag

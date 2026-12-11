@@ -1,0 +1,14 @@
+{
+  "id": "94",
+  "prompt": "Use case: photorealistic-natural. Square 2048x2048 original tileable game-material BASE COLOR texture: FINE ASH DEPOSITION over old charcoal-gray industrial steel. Soft dusty pale gray powder accumulated unevenly, very fine soot grains, a few darker rubbed interruptions revealing scratched metal, delicate charcoal fragments no larger than sand grains. Quiet muted postapocalyptic retrofuturism inspired by Fallout 1, hyperrealistic actual material microstructure. Entire frame flat continuous surface viewed front orthographic, neutral perfectly uniform diffuse lighting. No glowing embers, fire, smoke, piles, raised rocks, objects, perspective, shadow, AO shading, reflection, highlights, vignette, text or border. Natural nonrepetitive fine ash distribution, seamlessly continuing beyond all edges.",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1fe4e-118c-7283-882e-c6a8db0e08f3\\exec-c54fd33b-de1d-4028-8612-67f1cf9826b5.png",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "engine": "built-in image_gen",
+  "review": "Inspected: fine uneven ash on worn steel, no embers or exaggerated grain.",
+  "artwork_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials_expansion58\\artwork\\94.png",
+  "sha256": "8ba9d2cb6a1556c52263c41934c7a55d2c4f2dad8b57e5ff76116092a8e95e13",
+  "built_in_tool": true
+}

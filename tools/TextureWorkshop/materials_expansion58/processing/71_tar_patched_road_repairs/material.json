@@ -1,0 +1,82 @@
+{
+  "id": "71",
+  "proposal_id": 54,
+  "slug": "71_tar_patched_road_repairs",
+  "material_key": "tar_patched_road_repairs",
+  "material_name": "Tar-patched Road Repairs",
+  "family": "road",
+  "roughness_base": 0.81,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 1.5,
+  "relief_amplitude_m": 0.009,
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Dark tar patches form thin raised repairs with lower roughness, not holes.",
+    "relief_range_m": 0.009,
+    "roughness_range": [
+      0.6759488582611084,
+      0.9226802587509155
+    ],
+    "specular_strength_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+  },
+  "runtime_files": [
+    {
+      "file": "71_tar_patched_road_repairs_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "d82305ac169408bb994e8b4caa42d3a8c824c620f350b708e593401e2ed111e4"
+    },
+    {
+      "file": "71_tar_patched_road_repairs_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "984c5202d87d6e70bd382e0229908a33ae642e311a0905d249f781ce4ac71ccb"
+    },
+    {
+      "file": "71_tar_patched_road_repairs_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "f188cf6c10a3df39b8dce6fd162155f0bf873a23c318c68249c468b9c485bd72"
+    }
+  ],
+  "source_sha256": "aec6d0eae509334e1b3bc6d3efc8ecd2f94a4aa11e242945f87a2d96cd064f21",
+  "prompt": "Use case: photorealistic-natural. Asset: original seamless 2048x2048 game-material BASE COLOR texture. Subject: tar-patched road repairs across old asphalt; dark charcoal irregular repair patches and thin rounded bitumen seams surrounded by weathered gray aggregate asphalt, embedded stone chips, dusty uneven wear, subtle dull tire abrasion. No markings, no road scene. Hyperrealistic industrial decay inspired by the grounded muted retrofuturistic palette of Fallout 1. Orthographic straight-down flat material scan filling whole square, opposite edges tile. Diffuse color under completely flat neutral even illumination, no directional shadows, ambient occlusion, shiny reflections, perspective, border, text or watermark. Patches must differ by their material color and grain rather than dramatic lighting."
+}

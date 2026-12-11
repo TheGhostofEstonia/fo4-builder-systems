@@ -1,0 +1,12 @@
+Use a fresh session or a save from before this quest started.
+From the main menu console: coc QASmoke
+After loading: startquest CKWTNativeWorkflow
+setstage CKWTNativeWorkflow 10
+coc SanctuaryExt
+Close the console; wait for scripts, then getstage CKWTNativeWorkflow (expect 20).
+Track Workshop Native Workflow in Pip-Boy. Follow Talk to Elise in Sanctuary.
+Approach Elise without activating her: stage must remain 20.
+Activate Elise and wait for her voiced Thank you line to finish.
+getstage CKWTNativeWorkflow (expect 100); second objective and quest complete.
+If needed: help CKWTElise 4 NPC_ finds the base actor; do not player.placeatme because a persistent placed reference already exists.
+This ending has compiled/native record checks, but no live gameplay verification yet.

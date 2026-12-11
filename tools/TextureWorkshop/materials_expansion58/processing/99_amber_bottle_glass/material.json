@@ -1,0 +1,82 @@
+{
+  "id": "99",
+  "proposal_id": 161,
+  "slug": "99_amber_bottle_glass",
+  "material_key": "amber_bottle_glass",
+  "material_name": "Amber Bottle Glass",
+  "family": "glass",
+  "roughness_base": 0.17,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 0.5,
+  "relief_amplitude_m": 0.00015,
+  "opacity_mode": "BLEND",
+  "two_sided": true,
+  "emittance_multiplier": 0,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Shallow glass imperfections; authoring opacity models transmission without claiming physical refraction. Lead cames stay opaque.",
+    "relief_range_m": 0.00015,
+    "roughness_range": [
+      0.15399999916553497,
+      0.23580898344516754
+    ],
+    "specular_strength_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      0.47999998927116394,
+      0.5598136782646179
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+  },
+  "runtime_files": [
+    {
+      "file": "99_amber_bottle_glass_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "ac3a4c05f1d02b7a494e2fd8c400c56f70f95940de929b885ab3e937a1db6a3c"
+    },
+    {
+      "file": "99_amber_bottle_glass_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "d2a751f90cef911c3101cb0544221d789bc22400f487ebacaae2d9c8f4b49025"
+    },
+    {
+      "file": "99_amber_bottle_glass_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "1fe62004eca017fb0cae1d2c0a1254d21b0a4d2532b65b204acb63b021c44812"
+    }
+  ],
+  "source_sha256": "b7823980b7ade4f752d296770f99bcf2b1a43a3bdf32382ae7b1a04c13a461dd",
+  "prompt": "Use case: photorealistic-natural. Original square 2048x2048 seamless game-material color/transmittance texture for AGED AMBER BOTTLE GLASS, flattened unwrapped glass material. Uniform warm tobacco-amber brown glass fills entire frame, subtle swirls from old glass manufacture, tiny trapped microbubbles, sparse shallow scratches and lightly clouded scuff patches. Pale neutral backing only to reveal glass coloration; no scene visible through glass. Hyperrealistic aged industrial bottle glass, muted Fallout 1-inspired postapocalyptic retrofuturism. Orthographic perfectly planar material scan under even neutral illumination. No bottles, bottle shapes, labels, seams, liquid, edges, frame, objects, text, reflections, specular highlights, directional lighting, shadows, vignette or perspective. Color and very restrained fine surface structure only, consistent hue and brightness to all edges."
+}

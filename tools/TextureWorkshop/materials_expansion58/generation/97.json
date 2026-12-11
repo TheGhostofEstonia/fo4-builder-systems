@@ -1,0 +1,14 @@
+{
+  "id": "97",
+  "prompt": "Use case: photorealistic-natural. Original square 2048x2048 seamless game-material BASE COLOR scan of aged GLASS-FIBER WIRE INSULATION. Full-frame flattened unwrapped insulation surface: tightly woven diagonal herringbone glass-fiber yarn in muted ivory beige, subtle tan heat tint and frayed fine pale filaments, occasional darker dirt embedded between strands. Continuous woven fabric fills image; no actual wires, cylinders, cables, background, metal or isolated objects. Hyperrealistic microscopic fibrous structure, grounded Fallout 1-inspired industrial retrofuturism and believable aged electrical insulation. Orthographic planar scan with perfectly even neutral diffuse light. No cast shadows, AO shading, specular highlights, bloom, perspective, vignette, text, logos, borders. Fine textile weave should remain physically consistent and tile across all sides.",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1fe4e-118c-7283-882e-c6a8db0e08f3\\exec-6b189972-4857-4d21-ba57-c7cd4b1b4278.png",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "engine": "built-in image_gen",
+  "review": "Inspected: dense flattened insulation braid with fine pale frayed fibers and subtle heat tint; no cylinder curvature.",
+  "artwork_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials_expansion58\\artwork\\97.png",
+  "sha256": "0657042f8def3c188db01d735ec9a506a4a31db1f8f719c270d1c4093cd9cab4",
+  "built_in_tool": true
+}

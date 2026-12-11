@@ -1,0 +1,191 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__codegraph__*"
+    ]
+  },
+  "model": "fable[1m]",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "codegraph.cmd prompt-hook"
+          }
+        ]
+      },
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "& 'C:/Users/taavi/.caveman/bin/caveman-proxy.exe' native-hook claude --adapter 'C:/Users/taavi/AppData/Roaming/npm/node_modules/@caveman-ai/cli/dist/native-hook-fast.js' --node 'C:/Program Files/nodejs/node.EXE'",
+            "timeout": 30,
+            "shell": "powershell"
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "rtk hook claude"
+          }
+        ]
+      },
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "& 'C:/Users/taavi/.caveman/bin/caveman-proxy.exe' native-hook claude --adapter 'C:/Users/taavi/AppData/Roaming/npm/node_modules/@caveman-ai/cli/dist/native-hook-fast.js' --node 'C:/Program Files/nodejs/node.EXE'",
+            "timeout": 30,
+            "shell": "powershell"
+          }
+        ]
+      },
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "& 'C:/Users/taavi/AppData/Roaming/npm/caveman.CMD' shrink-hook",
+            "timeout": 30,
+            "shell": "powershell"
+          }
+        ]
+      },
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "'C:\\Users\\taavi\\.local\\share\\caveman-blocks\\bin\\caveman-blocks.exe' hook --harness claude",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "& 'C:/Users/taavi/.caveman/bin/caveman-proxy.exe' native-hook claude --adapter 'C:/Users/taavi/AppData/Roaming/npm/node_modules/@caveman-ai/cli/dist/native-hook-fast.js' --node 'C:/Program Files/nodejs/node.EXE'",
+            "timeout": 30,
+            "shell": "powershell"
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "& 'C:/Users/taavi/.caveman/bin/caveman-proxy.exe' native-hook claude --adapter 'C:/Users/taavi/AppData/Roaming/npm/node_modules/@caveman-ai/cli/dist/native-hook-fast.js' --node 'C:/Program Files/nodejs/node.EXE'",
+            "timeout": 30,
+            "shell": "powershell"
+          }
+        ]
+      }
+    ],
+    "PostToolUseFailure": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "& 'C:/Users/taavi/.caveman/bin/caveman-proxy.exe' native-hook claude --adapter 'C:/Users/taavi/AppData/Roaming/npm/node_modules/@caveman-ai/cli/dist/native-hook-fast.js' --node 'C:/Program Files/nodejs/node.EXE'",
+            "timeout": 30,
+            "shell": "powershell"
+          }
+        ]
+      }
+    ],
+    "PreCompact": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "& 'C:/Users/taavi/.caveman/bin/caveman-proxy.exe' native-hook claude --adapter 'C:/Users/taavi/AppData/Roaming/npm/node_modules/@caveman-ai/cli/dist/native-hook-fast.js' --node 'C:/Program Files/nodejs/node.EXE'",
+            "timeout": 30,
+            "shell": "powershell"
+          }
+        ]
+      }
+    ],
+    "SubagentStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "& 'C:/Users/taavi/.caveman/bin/caveman-proxy.exe' native-hook claude --adapter 'C:/Users/taavi/AppData/Roaming/npm/node_modules/@caveman-ai/cli/dist/native-hook-fast.js' --node 'C:/Program Files/nodejs/node.EXE'",
+            "timeout": 30,
+            "shell": "powershell"
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "& 'C:/Users/taavi/.caveman/bin/caveman-proxy.exe' native-hook claude --adapter 'C:/Users/taavi/AppData/Roaming/npm/node_modules/@caveman-ai/cli/dist/native-hook-fast.js' --node 'C:/Program Files/nodejs/node.EXE'",
+            "timeout": 30,
+            "shell": "powershell"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "& 'C:/Users/taavi/.caveman/bin/caveman-proxy.exe' native-hook claude --adapter 'C:/Users/taavi/AppData/Roaming/npm/node_modules/@caveman-ai/cli/dist/native-hook-fast.js' --node 'C:/Program Files/nodejs/node.EXE'",
+            "timeout": 30,
+            "shell": "powershell"
+          }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "& 'C:/Users/taavi/.caveman/bin/caveman-proxy.exe' native-hook claude --adapter 'C:/Users/taavi/AppData/Roaming/npm/node_modules/@caveman-ai/cli/dist/native-hook-fast.js' --node 'C:/Program Files/nodejs/node.EXE'",
+            "timeout": 30,
+            "shell": "powershell"
+          }
+        ]
+      }
+    ]
+  },
+  "enableWorkflows": true,
+  "extraKnownMarketplaces": {
+    "tokeneconomizer": {
+      "source": {
+        "source": "directory",
+        "path": "D:\\MSFTTokenEcon\\TokenEconomizer"
+      }
+    }
+  },
+  "effortLevel": "xhigh",
+  "autoUpdatesChannel": "latest",
+  "theme": "dark",
+  "enabledPlugins": {
+    "tokeneconomizer@tokeneconomizer": true
+  },
+  "env": {
+    "ANTHROPIC_BASE_URL": "http://127.0.0.1:8787/w/claude",
+    "_CLAUDE_CODE_ASSUME_FIRST_PARTY_BASE_URL": "1",
+    "ENABLE_TOOL_SEARCH": "true",
+    "ANTHROPIC_CUSTOM_MODEL_OPTION": "caveman-auto[1m]",
+    "ANTHROPIC_CUSTOM_MODEL_OPTION_NAME": "Auto",
+    "ANTHROPIC_CUSTOM_MODEL_OPTION_DESCRIPTION": "Caveman pick model + effort each turn. Hard ask, big brain. Easy ask, save rocks.",
+    "ANTHROPIC_CUSTOM_MODEL_OPTION_SUPPORTED_CAPABILITIES": "effort,max_effort,xhigh_effort,thinking,adaptive_thinking,interleaved_thinking"
+  }
+}

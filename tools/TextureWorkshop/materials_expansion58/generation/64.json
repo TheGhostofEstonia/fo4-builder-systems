@@ -1,0 +1,12 @@
+{
+  "id": "64",
+  "prompt": "Use case: photorealistic-natural. Original hyperrealistic 2048x2048 square game-material BASE COLOR scan of BLISTERED CHROME PLATING. Full-frame flat plated steel surface, dull cool silvery gray chrome coating with many small irregular lifted flaky blisters and sparse larger missing islands revealing dark steel and muted reddish brown rust. Fine scratched surviving chromium, thin dark seams under curled flakes, convincing aged appliance trim from retrofuturistic Fallout 1-inspired wasteland. Orthographic unwrapped planar scan, evenly flat neutral diffuse lighting. Color only, no reflected room or sky, no bright white mirror glints, dramatic directional shadows or gradient. Repeatable texture edges; no whole objects, trim outline, border, labels, logos, perspective or collage.",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1fe4d-add4-74c3-8f7f-4fd52cd4e7c2\\exec-2710fe78-145f-49be-94a0-ca60202109ff.png",
+  "engine": "built-in image_gen",
+  "review": "Inspected lifted gray plating and exposed steel/rust islands. Thin flake edges retain some baked form shading.",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "saved_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials_expansion58\\artwork\\64.png"
+}

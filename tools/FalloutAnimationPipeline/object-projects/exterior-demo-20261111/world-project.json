@@ -1,0 +1,20 @@
+{
+  "id": "FAPExteriorDemo20261111",
+  "name": "FAPExteriorDemo20261111 exterior handoff experiment",
+  "terrain_mode": "heightmap",
+  "units_per_meter": 70,
+  "landscape": {
+    "cells": [
+      3,
+      1
+    ],
+    "start_cell": [
+      0,
+      0
+    ],
+    "height_range_m": [
+      0,
+      0
+    ]
+  }
+}

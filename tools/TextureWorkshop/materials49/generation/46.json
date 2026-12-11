@@ -1,0 +1,23 @@
+{
+  "id": "46",
+  "slug": "46_diamond_tread",
+  "prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Repeating industrial raised diamond-lug tread in dull steel, rounded worn crowns, oxidized recesses and restrained old olive paint fragments; consistent engineered lattice. Palette: #677164,#9C9E89,#7F5D3D. Opaque full-coverage material; no transparent background. Arrange surface features to repeat naturally at all image boundaries; no central focal object. ",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1f9a8-66ad-75c0-8519-1fdcc17837bc\\exec-dc141254-71d6-4587-8034-8d26617748b4.png",
+  "saved_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials49\\artwork\\46.png",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "engine": "built-in image_gen.imagegen",
+  "native_artwork_unchanged": true,
+  "mode": "RGB",
+  "alpha_range": null,
+  "transparent_background_requested": false,
+  "review": "Accepted: repeating raised diamond-lug steel tread, worn crowns and oxide; residual directional relief shading in artwork should not be amplified in normals.",
+  "delivery_resolution": [
+    2048,
+    2048
+  ],
+  "resampling_required": true,
+  "sha256": "973e0e3cd9ecbfc5a2f02643a54dd602d054f5a1dfbe5543aa45bdb260839f81"
+}

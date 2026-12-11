@@ -1,0 +1,23 @@
+{
+  "instance": "178052-01DD84991D87E780",
+  "start": {
+    "Copper": 0,
+    "Lead": 0,
+    "Aluminum": 0
+  },
+  "physics-FF000F5B": {
+    "travelXY": 79.66,
+    "floorRebound": 2.91,
+    "restZ": 7.7,
+    "sleepVerified": true
+  },
+  "landed-Copper": {
+    "id": "FF000F5B",
+    "ore": "Copper",
+    "position": {
+      "x": 360.10247802734375,
+      "y": -883.2193603515625,
+      "z": 7.69964075088501
+    }
+  }
+}

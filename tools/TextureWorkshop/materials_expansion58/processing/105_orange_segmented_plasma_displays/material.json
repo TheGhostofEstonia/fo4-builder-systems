@@ -1,0 +1,94 @@
+{
+  "id": "105",
+  "proposal_id": 178,
+  "slug": "105_orange_segmented_plasma_displays",
+  "material_key": "orange_segmented_plasma_displays",
+  "material_name": "Orange Segmented Plasma Displays",
+  "family": "display",
+  "roughness_base": 0.24,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 0.7,
+  "relief_amplitude_m": 0.00015,
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 2.0,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Only colored active phosphor/tube/panel/segments emit; dark housing and inactive traces remain unlit. No bloom baked into glow.",
+    "relief_range_m": 0.00015,
+    "roughness_range": [
+      0.23999999463558197,
+      0.26499998569488525
+    ],
+    "specular_strength_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking.",
+    "emissive_coverage": 0.11592626571655273
+  },
+  "runtime_files": [
+    {
+      "file": "105_orange_segmented_plasma_displays_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "aa56aa064806f20a530ecc12858a01e9d5b6a23476063ceb94713573dff5d2c1"
+    },
+    {
+      "file": "105_orange_segmented_plasma_displays_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "e05abc6dce381fe632ce83ad5c4d6b3edfd0d90175bdf5c6ef13841497b9d5a4"
+    },
+    {
+      "file": "105_orange_segmented_plasma_displays_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "dae97852bade7e97ca6c5ef8ad7ddbda12b45bec7d538a9c08f95eea6bd37980"
+    },
+    {
+      "file": "105_orange_segmented_plasma_displays_g.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "ec1f66c0a2b4f632adaa007b75846e61d84971ac29f716c880b9cec88c4dd9de"
+    }
+  ],
+  "source_sha256": "df46425124a75ba9402fb45f4b3e3f6acf5473681b88bd2bcff2571676b976b3",
+  "prompt": "Use case: photorealistic-natural. Original square 2048x2048 repeatable game-material texture of ORANGE SEGMENTED PLASMA DISPLAY modules on charcoal-black aged industrial glass. Dense orderly four-column by four-row grid of seven-segment figure-eight modules, all seven segments present in each module, with mixed bright amber-orange active segments and faint dark brown inactive segment traces. Mechanically consistent beveled bar geometry, tiny phosphor grain and dead specks within orange segments, fine age scratches and dust on black glass. No words or labels or readable messaging. Grounded hyperrealistic Fallout 1-inspired retrofuturistic instrumentation. Flat exact orthographic front view, full-frame repeating panel surface with no bezel. Emissive-core color must remain sharply bounded. No bloom, halo, lightspill, cast shadow, reflection, glossy highlights, perspective, vignette, border, UI overlay or logo."
+}

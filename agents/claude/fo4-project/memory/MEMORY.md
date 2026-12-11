@@ -1,0 +1,7 @@
+- [FO4 tools environment](fo4-tools-environment.md) — pipeline locations, test commands/timings, PS 5.1-only, backup convention, CKWorldTools native build + LF/escaping pitfalls
+- [FO4 runtime setup](fo4-runtime-setup.md) — 1.11.240/F4SE 0.7.9, Vortex owns INIs, perf plugins, menu_coc harness (Alt scan-code pitfall), 2026-12-08 ranking and the 7 plugins turned off (mod_switch.py)
+- [Blender MCP socket](blender-mcp-socket.md) — drive live Blender via localhost:9876 null-delimited JSON when no Blender tools are exposed
+- [ER2 train generator](er2-train-generator.md) — build_er2.py is source of truth; full build overwrites the open .blend; pipeline order + 2026-11-30 fix/rebuild backups
+- [REA toolkit on Windows](rea-toolkit-windows.md) — rea_mcp.py one-import sessions, 10G heap + disabled analyzers, no existing-project reuse on Windows
+- [Default female face + body](fo4-default-female-face.md) — EmilyDefaultFemaleFace.esp + Loose BodyGen zEmily* files; rebuild tools, save/co-save formats, in-game test
+- [CK Body Studio](ck-body-studio.md) — LooksMenu body types + fitted clothing (ClothingStudio.esp via SPID) per NPC from CK; files, tests, .tri/harness pitfalls, live-CK click unverified

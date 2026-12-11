@@ -1,0 +1,696 @@
+{
+  "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FAPTrainDemo\\assets\\TrainCar.nif",
+  "source_sha256": "6c120e63ec25ddf3c3cdfdb5158119f9da629d21b89766eb5a38ed2f8f478b2a",
+  "reader": "installed PyNifly 29.1; explicit local-to-parent composition",
+  "game": "FO4",
+  "geometry_bounds_units": [
+    -70.45688474178314,
+    -420.0000305175781,
+    10.5,
+    92.73990631103516,
+    420.0000305175781,
+    227.08042907714844
+  ],
+  "dimensions_m": [
+    2.3313827293259757,
+    12.000000871930803,
+    3.094006129673549
+  ],
+  "root_translation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "root_scale": 1.0,
+  "root_rotation": [
+    [
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "root_type": "BSFadeNode",
+  "controller_type": "NiControllerManager",
+  "sequences": [
+    "DoorClose",
+    "DoorOpen",
+    "WheelsFast",
+    "WheelsMedium",
+    "WheelsSlow",
+    "WheelsStop"
+  ],
+  "collision_objects": [
+    {
+      "node": "TrainRoot",
+      "type": "bhkNPCollisionObject",
+      "body_id": 0
+    }
+  ],
+  "materials_and_textures": [
+    {
+      "shape": "door_Geometry",
+      "material": "",
+      "textures": {
+        "Diffuse": "",
+        "Normal": "",
+        "Specular": ""
+      }
+    },
+    {
+      "shape": "trainbody_Geometry",
+      "material": "",
+      "textures": {
+        "Diffuse": "",
+        "Normal": "",
+        "Specular": ""
+      }
+    },
+    {
+      "shape": "wheel1_Geometry",
+      "material": "",
+      "textures": {
+        "Diffuse": "",
+        "Normal": "",
+        "Specular": ""
+      }
+    },
+    {
+      "shape": "wheel1_RotationMark0",
+      "material": "",
+      "textures": {
+        "Diffuse": "",
+        "Normal": "",
+        "Specular": ""
+      }
+    },
+    {
+      "shape": "wheel1_RotationMark1",
+      "material": "",
+      "textures": {
+        "Diffuse": "",
+        "Normal": "",
+        "Specular": ""
+      }
+    },
+    {
+      "shape": "wheel2_Geometry",
+      "material": "",
+      "textures": {
+        "Diffuse": "",
+        "Normal": "",
+        "Specular": ""
+      }
+    },
+    {
+      "shape": "wheel2_RotationMark0",
+      "material": "",
+      "textures": {
+        "Diffuse": "",
+        "Normal": "",
+        "Specular": ""
+      }
+    },
+    {
+      "shape": "wheel2_RotationMark1",
+      "material": "",
+      "textures": {
+        "Diffuse": "",
+        "Normal": "",
+        "Specular": ""
+      }
+    },
+    {
+      "shape": "wheel3_Geometry",
+      "material": "",
+      "textures": {
+        "Diffuse": "",
+        "Normal": "",
+        "Specular": ""
+      }
+    },
+    {
+      "shape": "wheel3_RotationMark0",
+      "material": "",
+      "textures": {
+        "Diffuse": "",
+        "Normal": "",
+        "Specular": ""
+      }
+    },
+    {
+      "shape": "wheel3_RotationMark1",
+      "material": "",
+      "textures": {
+        "Diffuse": "",
+        "Normal": "",
+        "Specular": ""
+      }
+    },
+    {
+      "shape": "wheel4_Geometry",
+      "material": "",
+      "textures": {
+        "Diffuse": "",
+        "Normal": "",
+        "Specular": ""
+      }
+    },
+    {
+      "shape": "wheel4_RotationMark0",
+      "material": "",
+      "textures": {
+        "Diffuse": "",
+        "Normal": "",
+        "Specular": ""
+      }
+    },
+    {
+      "shape": "wheel4_RotationMark1",
+      "material": "",
+      "textures": {
+        "Diffuse": "",
+        "Normal": "",
+        "Specular": ""
+      }
+    },
+    {
+      "shape": "wheel5_Geometry",
+      "material": "",
+      "textures": {
+        "Diffuse": "",
+        "Normal": "",
+        "Specular": ""
+      }
+    },
+    {
+      "shape": "wheel5_RotationMark0",
+      "material": "",
+      "textures": {
+        "Diffuse": "",
+        "Normal": "",
+        "Specular": ""
+      }
+    },
+    {
+      "shape": "wheel5_RotationMark1",
+      "material": "",
+      "textures": {
+        "Diffuse": "",
+        "Normal": "",
+        "Specular": ""
+      }
+    },
+    {
+      "shape": "wheel6_Geometry",
+      "material": "",
+      "textures": {
+        "Diffuse": "",
+        "Normal": "",
+        "Specular": ""
+      }
+    },
+    {
+      "shape": "wheel6_RotationMark0",
+      "material": "",
+      "textures": {
+        "Diffuse": "",
+        "Normal": "",
+        "Specular": ""
+      }
+    },
+    {
+      "shape": "wheel6_RotationMark1",
+      "material": "",
+      "textures": {
+        "Diffuse": "",
+        "Normal": "",
+        "Specular": ""
+      }
+    },
+    {
+      "shape": "wheel7_Geometry",
+      "material": "",
+      "textures": {
+        "Diffuse": "",
+        "Normal": "",
+        "Specular": ""
+      }
+    },
+    {
+      "shape": "wheel7_RotationMark0",
+      "material": "",
+      "textures": {
+        "Diffuse": "",
+        "Normal": "",
+        "Specular": ""
+      }
+    },
+    {
+      "shape": "wheel7_RotationMark1",
+      "material": "",
+      "textures": {
+        "Diffuse": "",
+        "Normal": "",
+        "Specular": ""
+      }
+    },
+    {
+      "shape": "wheel8_Geometry",
+      "material": "",
+      "textures": {
+        "Diffuse": "",
+        "Normal": "",
+        "Specular": ""
+      }
+    },
+    {
+      "shape": "wheel8_RotationMark0",
+      "material": "",
+      "textures": {
+        "Diffuse": "",
+        "Normal": "",
+        "Specular": ""
+      }
+    },
+    {
+      "shape": "wheel8_RotationMark1",
+      "material": "",
+      "textures": {
+        "Diffuse": "",
+        "Normal": "",
+        "Specular": ""
+      }
+    }
+  ],
+  "binary_dependencies": [],
+  "shapes": 26,
+  "vertices": 792,
+  "per_shape": [
+    {
+      "shape": "door_Geometry",
+      "bounds_units": [
+        49.339908599853516,
+        -28.350000381469727,
+        83.23042678833008,
+        92.73990631103516,
+        28.350000381469727,
+        202.9304313659668
+      ],
+      "horizontal_center_surfaces": []
+    },
+    {
+      "shape": "trainbody_Geometry",
+      "bounds_units": [
+        -70.0,
+        -420.0000305175781,
+        18.517654418945312,
+        70.0,
+        420.0000305175781,
+        227.08042907714844
+      ],
+      "horizontal_center_surfaces": [
+        {
+          "z_units": 59.08042907714844,
+          "upward": false,
+          "triangle": [
+            2,
+            6,
+            4
+          ]
+        },
+        {
+          "z_units": 59.08042907714844,
+          "upward": false,
+          "triangle": [
+            2,
+            4,
+            0
+          ]
+        },
+        {
+          "z_units": 227.08042907714844,
+          "upward": true,
+          "triangle": [
+            7,
+            3,
+            1
+          ]
+        },
+        {
+          "z_units": 227.08042907714844,
+          "upward": true,
+          "triangle": [
+            7,
+            1,
+            5
+          ]
+        },
+        {
+          "z_units": 77.313720703125,
+          "upward": true,
+          "triangle": [
+            19,
+            18,
+            22
+          ]
+        },
+        {
+          "z_units": 77.313720703125,
+          "upward": true,
+          "triangle": [
+            19,
+            22,
+            23
+          ]
+        },
+        {
+          "z_units": 208.84713745117188,
+          "upward": false,
+          "triangle": [
+            16,
+            21,
+            20
+          ]
+        },
+        {
+          "z_units": 208.84713745117188,
+          "upward": false,
+          "triangle": [
+            16,
+            20,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "shape": "wheel1_Geometry",
+      "bounds_units": [
+        61.10350704193115,
+        257.30704498291016,
+        10.5,
+        68.10350894927979,
+        304.90706634521484,
+        58.100006103515625
+      ],
+      "horizontal_center_surfaces": []
+    },
+    {
+      "shape": "wheel1_RotationMark0",
+      "bounds_units": [
+        67.99850618839264,
+        264.30705642700195,
+        33.075003027915955,
+        69.04850614070892,
+        297.90705490112305,
+        35.52500307559967
+      ],
+      "horizontal_center_surfaces": []
+    },
+    {
+      "shape": "wheel1_RotationMark1",
+      "bounds_units": [
+        67.99850618839264,
+        279.88205564022064,
+        17.500003814697266,
+        69.04850614070892,
+        282.33205568790436,
+        51.10000228881836
+      ],
+      "horizontal_center_surfaces": []
+    },
+    {
+      "shape": "wheel2_Geometry",
+      "bounds_units": [
+        61.10350704193115,
+        327.7258071899414,
+        10.5,
+        68.10350894927979,
+        375.3258285522461,
+        58.100006103515625
+      ],
+      "horizontal_center_surfaces": []
+    },
+    {
+      "shape": "wheel2_RotationMark0",
+      "bounds_units": [
+        67.99850618839264,
+        334.7258186340332,
+        33.075003027915955,
+        69.04850614070892,
+        368.3258171081543,
+        35.52500307559967
+      ],
+      "horizontal_center_surfaces": []
+    },
+    {
+      "shape": "wheel2_RotationMark1",
+      "bounds_units": [
+        67.99850618839264,
+        350.3008178472519,
+        17.500003814697266,
+        69.04850614070892,
+        352.7508178949356,
+        51.10000228881836
+      ],
+      "horizontal_center_surfaces": []
+    },
+    {
+      "shape": "wheel3_Geometry",
+      "bounds_units": [
+        61.10350704193115,
+        -303.7712631225586,
+        10.5,
+        68.10350894927979,
+        -256.1712417602539,
+        58.100006103515625
+      ],
+      "horizontal_center_surfaces": []
+    },
+    {
+      "shape": "wheel3_RotationMark0",
+      "bounds_units": [
+        67.99850618839264,
+        -296.7712516784668,
+        33.075003027915955,
+        69.04850614070892,
+        -263.1712532043457,
+        35.52500307559967
+      ],
+      "horizontal_center_surfaces": []
+    },
+    {
+      "shape": "wheel3_RotationMark1",
+      "bounds_units": [
+        67.99850618839264,
+        -281.1962524652481,
+        17.500003814697266,
+        69.04850614070892,
+        -278.7462524175644,
+        51.10000228881836
+      ],
+      "horizontal_center_surfaces": []
+    },
+    {
+      "shape": "wheel4_Geometry",
+      "bounds_units": [
+        61.10350704193115,
+        -370.7826461791992,
+        10.5,
+        68.10350894927979,
+        -323.18262481689453,
+        58.100006103515625
+      ],
+      "horizontal_center_surfaces": []
+    },
+    {
+      "shape": "wheel4_RotationMark0",
+      "bounds_units": [
+        67.99850618839264,
+        -363.7826347351074,
+        33.075003027915955,
+        69.04850614070892,
+        -330.1826362609863,
+        35.52500307559967
+      ],
+      "horizontal_center_surfaces": []
+    },
+    {
+      "shape": "wheel4_RotationMark1",
+      "bounds_units": [
+        67.99850618839264,
+        -348.20763552188873,
+        17.500003814697266,
+        69.04850614070892,
+        -345.757635474205,
+        51.10000228881836
+      ],
+      "horizontal_center_surfaces": []
+    },
+    {
+      "shape": "wheel5_Geometry",
+      "bounds_units": [
+        -69.511887550354,
+        327.7258071899414,
+        10.5,
+        -62.51188564300537,
+        375.3258285522461,
+        58.100006103515625
+      ],
+      "horizontal_center_surfaces": []
+    },
+    {
+      "shape": "wheel5_RotationMark0",
+      "bounds_units": [
+        -70.45688474178314,
+        334.7258186340332,
+        33.075003027915955,
+        -69.40688478946686,
+        368.3258171081543,
+        35.52500307559967
+      ],
+      "horizontal_center_surfaces": []
+    },
+    {
+      "shape": "wheel5_RotationMark1",
+      "bounds_units": [
+        -70.45688474178314,
+        350.3008178472519,
+        17.500003814697266,
+        -69.40688478946686,
+        352.7508178949356,
+        51.10000228881836
+      ],
+      "horizontal_center_surfaces": []
+    },
+    {
+      "shape": "wheel6_Geometry",
+      "bounds_units": [
+        -69.511887550354,
+        257.30704498291016,
+        10.5,
+        -62.51188564300537,
+        304.90706634521484,
+        58.100006103515625
+      ],
+      "horizontal_center_surfaces": []
+    },
+    {
+      "shape": "wheel6_RotationMark0",
+      "bounds_units": [
+        -70.45688474178314,
+        264.30705642700195,
+        33.075003027915955,
+        -69.40688478946686,
+        297.90705490112305,
+        35.52500307559967
+      ],
+      "horizontal_center_surfaces": []
+    },
+    {
+      "shape": "wheel6_RotationMark1",
+      "bounds_units": [
+        -70.45688474178314,
+        279.88205564022064,
+        17.500003814697266,
+        -69.40688478946686,
+        282.33205568790436,
+        51.10000228881836
+      ],
+      "horizontal_center_surfaces": []
+    },
+    {
+      "shape": "wheel7_Geometry",
+      "bounds_units": [
+        -69.511887550354,
+        -303.7712631225586,
+        10.5,
+        -62.51188564300537,
+        -256.1712417602539,
+        58.100006103515625
+      ],
+      "horizontal_center_surfaces": []
+    },
+    {
+      "shape": "wheel7_RotationMark0",
+      "bounds_units": [
+        -70.45688474178314,
+        -296.7712516784668,
+        33.075003027915955,
+        -69.40688478946686,
+        -263.1712532043457,
+        35.52500307559967
+      ],
+      "horizontal_center_surfaces": []
+    },
+    {
+      "shape": "wheel7_RotationMark1",
+      "bounds_units": [
+        -70.45688474178314,
+        -281.1962524652481,
+        17.500003814697266,
+        -69.40688478946686,
+        -278.7462524175644,
+        51.10000228881836
+      ],
+      "horizontal_center_surfaces": []
+    },
+    {
+      "shape": "wheel8_Geometry",
+      "bounds_units": [
+        -69.511887550354,
+        -370.7826461791992,
+        10.5,
+        -62.51188564300537,
+        -323.18262481689453,
+        58.100006103515625
+      ],
+      "horizontal_center_surfaces": []
+    },
+    {
+      "shape": "wheel8_RotationMark0",
+      "bounds_units": [
+        -70.45688474178314,
+        -363.7826347351074,
+        33.075003027915955,
+        -69.40688478946686,
+        -330.1826362609863,
+        35.52500307559967
+      ],
+      "horizontal_center_surfaces": []
+    },
+    {
+      "shape": "wheel8_RotationMark1",
+      "bounds_units": [
+        -70.45688474178314,
+        -348.20763552188873,
+        17.500003814697266,
+        -69.40688478946686,
+        -345.757635474205,
+        51.10000228881836
+      ],
+      "horizontal_center_surfaces": []
+    }
+  ],
+  "interior_floor": {
+    "center_xy": [
+      0,
+      0
+    ],
+    "upward_geometry_z_units": 77.313720703125,
+    "suggested_five_unit_clearance_offset": 82.313720703125,
+    "origin_plus_20_below_floor_units": 57.313720703125,
+    "collision_basis": "Tools/FAPTrainDemo/build_assets.py lines175-180 builds collision from identical trainbody vertices+pivot+TRAIN_LIFT. Native physics contact and carrying remain unverified."
+  },
+  "suitability": "Reference-driven rest-pose experiment only. Existing door/wheel sequences remain; this controller never requests them. Not a stripped static NIF, baked root animation or carrying proof."
+}

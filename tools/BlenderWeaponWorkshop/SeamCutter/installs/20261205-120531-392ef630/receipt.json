@@ -1,0 +1,24 @@
+{
+  "label": "M-7 Seam Cutter",
+  "state": "installed",
+  "files": [
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\UPTW_M7SeamCutter.esp",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\SeamCutter\\installs\\20261205-120531-392ef630\\0.before",
+      "before_sha256": "bf2fcad60579393791653047094e2b08b55c0629db0395e44ba8dcba1be22a80",
+      "after_sha256": "e0bcad2da31e9ca277689c5e80ba4c3ae1f8f271ef3f469b5fc1b645b86f5606"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\UPTW_M7SeamCutter_Hall.esp",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\SeamCutter\\installs\\20261205-120531-392ef630\\1.before",
+      "before_sha256": "decf9305773f0210831b29b68dcad5780c2359b1bc78d9ea68fb30adb1a10c0d",
+      "after_sha256": "801211550dc8abfcdd2c5a910495d2b8b782a8cd6a2cb6c2e178d8af707fa785"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Scripts\\M7OreChunk.pex",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\SeamCutter\\installs\\20261205-120531-392ef630\\2.before",
+      "before_sha256": "e58f0b55ceedd905151600c64b4ca17b53d43949dd3fe9349ab2d92179a20595",
+      "after_sha256": "5a4bd77fd6ba94fc74d63d95657c95058f08246074ff5a7330485f43b8e2786d"
+    }
+  ]
+}

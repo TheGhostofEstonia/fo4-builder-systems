@@ -1,0 +1,82 @@
+{
+  "id": "79",
+  "proposal_id": 80,
+  "slug": "79_battered_polyethylene_crates",
+  "material_key": "battered_polyethylene_crates",
+  "material_name": "Battered Polyethylene Crates",
+  "family": "plastic",
+  "roughness_base": 0.73,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 0.7,
+  "relief_amplitude_m": 0.002,
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Locally estimated fibers, checks and weave relief; dark stains are suppressed by local rather than absolute brightness.",
+    "relief_range_m": 0.002,
+    "roughness_range": [
+      0.722000002861023,
+      0.8143212199211121
+    ],
+    "specular_strength_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+  },
+  "runtime_files": [
+    {
+      "file": "79_battered_polyethylene_crates_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "1a43b526fa553df004e7ca34c4c86dcbacaa174d1040332c0a1122b8cd00f55f"
+    },
+    {
+      "file": "79_battered_polyethylene_crates_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "8ed63ac4c98bd35ab41783d657797fae4d0e5ca23e908e1dc1f1c7ec2576e772"
+    },
+    {
+      "file": "79_battered_polyethylene_crates_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "cb9a3827440012562e86faa2c917381864fab14b097ee65dbc987e6d3f9bd3e2"
+    }
+  ],
+  "source_sha256": "9ef996f1ce393f1853c39a7f9454d6dfe1272125cadd7a0d3dbd41213aa914a2",
+  "prompt": "Use case: photorealistic-natural. Asset: original square 2048x2048 seamless game-material BASE COLOR texture. Subject: battered industrial polyethylene crate plastic, FLAT molded wall panel with shallow repeating square stiffening ribs, faded dull olive teal plastic, localized white stress marks and pale abrasion along rib crowns, embedded dirt and fine scuffs, waxy aged polymer. Grounded photorealistic Fallout 1 inspired retrofuturistic storage material. Entire image is a repeating crate-wall material surface, no whole crate, no handles, no perspective, no open holes or background. Flat orthographic material scan under perfectly uniform neutral diffuse illumination, no shadows or glossy highlights. No labels, stamps, text or borders. Seamless across opposite edges."
+}

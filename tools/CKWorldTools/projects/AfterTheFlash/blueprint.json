@@ -1,0 +1,211 @@
+{
+  "schema": 1,
+  "plugin": "UPTAfterTheFlash.esp",
+  "masters": [
+    "Fallout4.esm",
+    "000UPT_AssetTest.esp",
+    "UPTFX_VariationLab.esp",
+    "UPTFX_TestHallCue.esp"
+  ],
+  "quest": {
+    "editor_id": "UPTAfterTheFlash",
+    "title": "After the Flash",
+    "priority": 55,
+    "type": 7,
+    "start_game_enabled": false,
+    "run_once": true
+  },
+  "aliases": [
+    {
+      "id": 0,
+      "name": "IgnitionConsole",
+      "optional": true,
+      "fill": {
+        "kind": "reference",
+        "form": 50333712
+      }
+    },
+    {
+      "id": 1,
+      "name": "FireShutoff",
+      "optional": true,
+      "fill": {
+        "kind": "reference",
+        "form": 50333717
+      }
+    }
+  ],
+  "fx_cues": [
+    {
+      "alias": 0,
+      "requires_stage": 10,
+      "shutoff_stage": 20,
+      "uninterrupted_stage": 30
+    }
+  ],
+  "events": [
+    {
+      "alias": 3,
+      "event": "OnActivate",
+      "player_only": true,
+      "requires_stage": 20,
+      "stage": 100
+    },
+    {
+      "alias": 4,
+      "event": "OnActivate",
+      "player_only": true,
+      "requires_stage": 30,
+      "stage": 110
+    }
+  ],
+  "stages": [
+    {
+      "index": 0,
+      "log": ""
+    },
+    {
+      "index": 5,
+      "log": "",
+      "code": "(GetAlias(0) as ReferenceAlias).ForceRefTo(Game.GetFormFromFile(0x810, \"UPTFX_TestHallCue.esp\") as ObjectReference)\n(GetAlias(1) as ReferenceAlias).ForceRefTo(Game.GetFormFromFile(0x815, \"UPTFX_TestHallCue.esp\") as ObjectReference)\nSetStage(10)"
+    },
+    {
+      "index": 10,
+      "log": "I signed the burn-bay inspection sheet. The test can begin.",
+      "code": "SetObjectiveDisplayed(10)"
+    },
+    {
+      "index": 20,
+      "log": "I used the shutoff. Steam has cleared from the bed. The cooling-line pressure needs recording.",
+      "code": "SetObjectiveCompleted(10)\nSetObjectiveDisplayed(20)"
+    },
+    {
+      "index": 30,
+      "log": "I let the bed explode. The embers have gone cold. A scorched sample is ready to tag.",
+      "code": "SetObjectiveCompleted(10)\nSetObjectiveDisplayed(30)"
+    },
+    {
+      "index": 100,
+      "log": "I logged the cooling-line pressure and signed off the controlled shutdown.",
+      "code": "SetObjectiveCompleted(20)\nCompleteQuest()",
+      "complete": true
+    },
+    {
+      "index": 110,
+      "log": "I tagged a scorched sample and filed the blowout report.",
+      "code": "SetObjectiveCompleted(30)\nCompleteQuest()",
+      "complete": true
+    }
+  ],
+  "objectives": [
+    {
+      "index": 10,
+      "text": "Start Ignition and Blowout, then use Fire Shutoff or let the bed explode",
+      "targets": [
+        0
+      ]
+    },
+    {
+      "index": 20,
+      "text": "Record the cooling-line pressure at the gauge stand",
+      "targets": [
+        3
+      ]
+    },
+    {
+      "index": 30,
+      "text": "Tag a scorched sample at the evidence case",
+      "targets": [
+        4
+      ]
+    }
+  ],
+  "instructions": "Read the Burn Bay Inspection Sheet beside Ignition and Blowout on the southern floor. Start the ignition console, then follow the journal after the selected FX ending.",
+  "props": [
+    {
+      "editor_id": "UPTAFInspection",
+      "local_id": 2112,
+      "type": "ACTI",
+      "name": "Burn Bay Inspection Sheet",
+      "model": "SetDressing\\Construction\\Sawhorse01.nif",
+      "bounds": [
+        -60,
+        -12,
+        0,
+        60,
+        12,
+        48
+      ],
+      "placements": [
+        {
+          "editor_id": "UPTAFInspectionRef",
+          "local_id": 2113,
+          "interior_cell": 16779264,
+          "position": [
+            930,
+            -1490,
+            0
+          ],
+          "alias": 2
+        }
+      ],
+      "start_stage": 5
+    },
+    {
+      "editor_id": "UPTAFGauge",
+      "local_id": 2114,
+      "type": "ACTI",
+      "name": "Cooling-Line Gauge Stand",
+      "model": "SetDressing\\Construction\\Sawhorse01.nif",
+      "bounds": [
+        -60,
+        -12,
+        0,
+        60,
+        12,
+        48
+      ],
+      "placements": [
+        {
+          "editor_id": "UPTAFGaugeRef",
+          "local_id": 2115,
+          "interior_cell": 16779264,
+          "position": [
+            640,
+            -1730,
+            0
+          ],
+          "alias": 3
+        }
+      ]
+    },
+    {
+      "editor_id": "UPTAFCase",
+      "local_id": 2116,
+      "type": "ACTI",
+      "name": "Blowout Evidence Case",
+      "model": "SetDressing\\Suitcase\\Suitcase01.nif",
+      "bounds": [
+        -18,
+        -9,
+        0,
+        18,
+        9,
+        24
+      ],
+      "placements": [
+        {
+          "editor_id": "UPTAFCaseRef",
+          "local_id": 2117,
+          "interior_cell": 16779264,
+          "position": [
+            920,
+            -1730,
+            0
+          ],
+          "alias": 4
+        }
+      ]
+    }
+  ]
+}

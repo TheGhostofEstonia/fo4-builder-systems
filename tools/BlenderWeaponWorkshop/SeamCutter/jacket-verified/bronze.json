@@ -1,0 +1,6 @@
+{
+  "startHeat": 0.0,
+  "heatPerSecond": 10.0,
+  "lockHeat": 100,
+  "beamSecondsToLock": 9.99091
+}

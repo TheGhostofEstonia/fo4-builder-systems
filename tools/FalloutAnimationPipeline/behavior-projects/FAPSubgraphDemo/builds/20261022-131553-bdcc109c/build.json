@@ -1,0 +1,66 @@
+{
+  "id": "FAPSubgraphDemo",
+  "state": "failed",
+  "config": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\examples\\behavior-subgraph.json",
+  "config_sha256": "caf19d8ae94622d52d087f99b075a64c43c9a33fa03409db0d2a28e363ceab46",
+  "work": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\behavior-projects\\FAPSubgraphDemo\\builds\\20261022-131553-bdcc109c",
+  "bundle": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\behavior-projects\\FAPSubgraphDemo\\builds\\20261022-131553-bdcc109c\\Data\\Meshes\\Actors\\FAPSubgraphDemo",
+  "profile": "human_third",
+  "events": [
+    "FAP_Idle",
+    "FAP_Wave",
+    "FAP_Dance",
+    "_FAP_FINISHED_Wave"
+  ],
+  "states": [
+    {
+      "name": "Idle",
+      "animation": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\exports\\SubgraphNeutral.hkx",
+      "event": "FAP_Idle",
+      "loop": true,
+      "motion": "in_place",
+      "filename": "Animations\\Idle.hkx",
+      "duration": 1.0,
+      "source_sha256": "35ecc98f4e4614b734273089a99bead010483667befce0e4b0feb216e413bede"
+    },
+    {
+      "name": "Wave",
+      "animation": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\exports\\HandWave.hkx",
+      "event": "FAP_Wave",
+      "loop": false,
+      "return_to": "Idle",
+      "motion": "in_place",
+      "filename": "Animations\\Wave.hkx",
+      "duration": 4.0,
+      "source_sha256": "1cd9eccb55711056f98663d70085c82bceae3786403582a16ab8e33b028b8e70"
+    },
+    {
+      "name": "Dance",
+      "animation": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\exports\\FAPDance.hkx",
+      "event": "FAP_Dance",
+      "loop": true,
+      "motion": "in_place",
+      "filename": "Animations\\Dance.hkx",
+      "duration": 8.0,
+      "source_sha256": "ddf9243b9d50e3dcb518fb4ed92b64120af8e29808db3790c357da83049a01e8"
+    }
+  ],
+  "variables": {
+    "bGraphDriven": false,
+    "bAnimationDriven": false,
+    "bAllowRotation": false,
+    "bEquipOk": true,
+    "IsAttackReady": false,
+    "Speed": 0.0,
+    "SpeedSmoothed": 0.0,
+    "TurnDeltaSmoothed": 0.0,
+    "iState": 0,
+    "weaponSpeedMult": 1.0
+  },
+  "gameplay_verified": false,
+  "ck_verified": false,
+  "files": {},
+  "packed": {},
+  "linkage": "BSBehaviorGraphSwapGenerator -> default hkbBehaviorReferenceGenerator -> generated core. Conditional race registrations remain separate.",
+  "error": "Packed behavior changed during round trip: D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\behavior-projects\\FAPSubgraphDemo\\builds\\20261022-131553-bdcc109c\\Data\\Meshes\\Actors\\FAPSubgraphDemo\\Behaviors\\FAPSubgraphDemoCore.xml"
+}

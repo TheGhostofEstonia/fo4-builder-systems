@@ -1,0 +1,82 @@
+{
+  "id": "81",
+  "proposal_id": 86,
+  "slug": "81_charred_oak",
+  "material_key": "charred_oak",
+  "material_name": "Charred Oak",
+  "family": "wood",
+  "roughness_base": 0.95,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 0.65,
+  "relief_amplitude_m": 0.006,
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Locally estimated fibers, checks and weave relief; dark stains are suppressed by local rather than absolute brightness.",
+    "relief_range_m": 0.006,
+    "roughness_range": [
+      0.9419999718666077,
+      0.9900000095367432
+    ],
+    "specular_strength_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+  },
+  "runtime_files": [
+    {
+      "file": "81_charred_oak_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "4d3fd34fffb38f0a546050e572115164f8b2faed7a55a8c6ab5e772bcc0abe05"
+    },
+    {
+      "file": "81_charred_oak_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "9385fca4d7d7780984397ce88f72da855c691959b0f04da6f6ab51152aaf340b"
+    },
+    {
+      "file": "81_charred_oak_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "4aba262d7be9d3d9710bfd0c8029a2ff1a203692690adba1ea32ac8da6fa7516"
+    }
+  ],
+  "source_sha256": "1ac19e27c003e2328fc869b42f09a1e6703b944720d3d772542640af990b72bf",
+  "prompt": "Use case: photorealistic-natural. Asset: original square 2048x2048 seamless game-material BASE COLOR texture. Subject: charred oak timber surface, cooled black-brown wood with blocky alligator charcoal checks and fine longitudinal grain, patches of dark chocolate partially burnt oak visible between carbonized islands, sparse dusty ash caught in shallow fissures. No fire, embers, smoke or glow. Realistic post-apocalyptic grounded Fallout 1 inspired material, weathered and believable, no fantasy. Fullframe flat continuous wood skin scanned orthographically, evenly distributed microdetail, no objects or plank edges. Completely even neutral diffuse albedo illumination with minimal shadow and no specular highlights, no perspective, text, border or watermark. Opposite edges tile."
+}

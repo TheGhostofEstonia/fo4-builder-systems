@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "plugin": "CKWTPatternDefense.esp",
+  "quest": "CKWTPatternDefense",
+  "compiler_run": true,
+  "native_records_created": true,
+  "gameplay_verified": false,
+  "references": [
+    {
+      "master": "CKWTPatternDefense.esp",
+      "local_id": "000811",
+      "signature": "ACHR"
+    },
+    {
+      "master": "CKWTPatternDefense.esp",
+      "local_id": "000821",
+      "signature": "ACHR"
+    },
+    {
+      "master": "CKWTPatternDefense.esp",
+      "local_id": "000823",
+      "signature": "ACHR"
+    },
+    {
+      "master": "Fallout4.esm",
+      "local_id": "000014",
+      "signature": "PLYR",
+      "editor_id": "PlayerRef",
+      "engine_singleton": true
+    }
+  ],
+  "contacts": [
+    {
+      "actor": "CKWTPDefenseDefender",
+      "npc": 16779280,
+      "reference": 16779281,
+      "base": 202810,
+      "anchor": "SanctuaryLocationCenterMarker",
+      "position": [
+        -81800.125,
+        87332.40625,
+        7695.283203125,
+        0.0,
+        -0.0,
+        2.650003671646118
+      ],
+      "respawn": false
+    },
+    {
+      "actor": "CKWTPDefenseAttackerOne",
+      "npc": 16779296,
+      "reference": 16779297,
+      "base": 202810,
+      "anchor": "SanctuaryLocationCenterMarker",
+      "position": [
+        -81600.125,
+        87132.40625,
+        7695.283203125,
+        0.0,
+        -0.0,
+        2.650003671646118
+      ],
+      "respawn": false
+    },
+    {
+      "actor": "CKWTPDefenseAttackerTwo",
+      "npc": 16779298,
+      "reference": 16779299,
+      "base": 202810,
+      "anchor": "SanctuaryLocationCenterMarker",
+      "position": [
+        -82000.125,
+        87132.40625,
+        7695.283203125,
+        0.0,
+        -0.0,
+        2.650003671646118
+      ],
+      "respawn": false
+    }
+  ],
+  "events": [],
+  "kill_groups": [],
+  "rewards": [
+    {
+      "stage": 100,
+      "requires_stage": 10,
+      "caps": 50,
+      "xp": 25
+    }
+  ],
+  "patterns": {
+    "deliveries": [],
+    "escorts": [],
+    "defenses": [
+      {
+        "id": "HoldPosition",
+        "controller_alias": 0,
+        "protected_aliases": [
+          1
+        ],
+        "enemy_aliases": [
+          2,
+          3
+        ],
+        "requires_stage": 10,
+        "stage": 100,
+        "fail_stage": 200,
+        "seconds": 15
+      }
+    ],
+    "conversations": []
+  },
+  "files": {
+    "Scripts/CKWT_CKWTPatternDefens_67963246_Q.pex": {
+      "source": "compiled/CKWT_CKWTPatternDefens_67963246_Q.pex",
+      "sha256": "e1561141cb5411f7a20d9fed5293c17dc7cdcd5be04c17cc5ae6428a39325c9f"
+    },
+    "Scripts/Source/User/CKWT_CKWTPatternDefens_67963246_Q.psc": {
+      "source": "source/CKWT_CKWTPatternDefens_67963246_Q.psc",
+      "sha256": "0ede5d25772fadca1a91665d45c5afa3c6ec781e1eb4f11f938f09f1250daaf1"
+    },
+    "Scripts/CKWT_CKWTPatternDefens_67963246_T943f.pex": {
+      "source": "compiled/CKWT_CKWTPatternDefens_67963246_T943f.pex",
+      "sha256": "5d4be203d07141aac9f90f87ad29d2d3cbfe97be8a4ecea9d0a4a9ae7db5654b"
+    },
+    "Scripts/Source/User/CKWT_CKWTPatternDefens_67963246_T943f.psc": {
+      "source": "source/CKWT_CKWTPatternDefens_67963246_T943f.psc",
+      "sha256": "296e9da5037764772f3f66164d845209e1f5b9ed7043c31302e4a86071620426"
+    },
+    "Scripts/CKWT_CKWTPatternDefens_67963246_P.pex": {
+      "source": "compiled/CKWT_CKWTPatternDefens_67963246_P.pex",
+      "sha256": "250f01eed8e88ac2f928a2d3266be948d7a52a5872ed84dfa27861a17518634b"
+    },
+    "Scripts/Source/User/CKWT_CKWTPatternDefens_67963246_P.psc": {
+      "source": "source/CKWT_CKWTPatternDefens_67963246_P.psc",
+      "sha256": "7e1d45ba37f7b847e1a9e21c15ae3c8181c876f1d976b9bdafcfa503392b84bd"
+    },
+    "CKWTPatternDefense.esp": {
+      "source": "CKWTPatternDefense.esp",
+      "sha256": "85b1b90f31274fecc289b58abe35b934daaf7e0bd09c169b21ab59fe21a04a3f"
+    }
+  }
+}

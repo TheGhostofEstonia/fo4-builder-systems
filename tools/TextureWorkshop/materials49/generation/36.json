@@ -1,0 +1,23 @@
+{
+  "id": "36",
+  "slug": "36_frayed_cables",
+  "prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Close parallel vertical aged olive-black cable bundle strapped to dull canvas backing, broken insulation sections expose fine brown copper strands and a few loose fibers; no exposed background void. Palette: #3C4237,#8E6D47,#8B8B63. Opaque full-coverage material; no transparent background. Arrange surface features to repeat naturally at all image boundaries; no central focal object. ",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1f9a8-66ad-75c0-8519-1fdcc17837bc\\exec-4567547d-6e75-4e68-b0ff-1f8e2a2bf6db.png",
+  "saved_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials49\\artwork\\36.png",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "engine": "built-in image_gen.imagegen",
+  "native_artwork_unchanged": true,
+  "mode": "RGB",
+  "alpha_range": null,
+  "transparent_background_requested": false,
+  "review": "Accepted: vertical worn rubber cables and exposed strands on textile backing; full opaque material. Generated relief shading remains a limitation.",
+  "delivery_resolution": [
+    2048,
+    2048
+  ],
+  "resampling_required": true,
+  "sha256": "40cc9227ade8badb03427565e704fa38224afde255a09e128265d068e8fac301"
+}

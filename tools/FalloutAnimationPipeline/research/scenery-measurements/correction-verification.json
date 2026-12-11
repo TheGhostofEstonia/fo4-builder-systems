@@ -1,0 +1,18 @@
+{
+  "focused_scenery_tests_passed": 10,
+  "native_models_composed_and_compared": 30,
+  "only_substantial_corrected_candidate": "HighTechMetalBench_Clean_Static",
+  "default_layout_unchanged": true,
+  "incorrect_bench_25_percent_claim_withdrawn": true,
+  "blender_ck_game_launched": false,
+  "files_sha256": {
+    "train_scenery.py": "369b53b5d5ba32bde2678f59e5b6b2dc4f05e13771a8cbefdc3e8ad3e8be63bd",
+    "train_scenery_catalogue.json": "dfe1ca0f06a2b1c31d0b9e685a3db1a9f58b64446fca317a5f776030e60428c4",
+    "research/scenery-measurements/measure_catalogue.py": "7063d79a724f97f595fe75a278ff438372701cd783ea68fb34975bcc27abd5aa",
+    "research/scenery-measurements/candidate-measurements.json": "d6ce00084a6fa88baf8011717b5a6d8cf48505de74291b880ad44c951d456f81",
+    "research/scenery-measurements/candidate-measurements-composed.json": "372f63b39ded95d36e20bc106a10690b18ed28674561d9f56b8f96edb6a729e2",
+    "tests/test_scenery_extended.py": "012579198bd238339a724c3444c3a09fcccc13a9e7ac2694338e7e0b71183fc8",
+    "research/scenery-measurements/README.md": "7bc442e24ef0787266706c715d7f977978a70c0f021a81ba105b37fac395f91f",
+    "REMAINING_FEATURES.md": "e440ae3743e1c9b92b723469f9d346e9f4ce9286154948de88b3966884121d3c"
+  }
+}

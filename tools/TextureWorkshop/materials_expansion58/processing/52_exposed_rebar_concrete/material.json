@@ -1,0 +1,82 @@
+{
+  "id": "52",
+  "proposal_id": 3,
+  "slug": "52_exposed_rebar_concrete",
+  "material_key": "exposed_rebar_concrete",
+  "material_name": "Exposed-rebar Concrete",
+  "family": "composite",
+  "roughness_base": 0.91,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 0.8,
+  "relief_amplitude_m": 0.025,
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Broken concrete cavities with shallow reinforcement ridges; no alpha holes through concrete backing.",
+    "relief_range_m": 0.025,
+    "roughness_range": [
+      0.9100000262260437,
+      0.9350000023841858
+    ],
+    "specular_strength_range": [
+      0.20000000298023224,
+      0.4520884156227112
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+  },
+  "runtime_files": [
+    {
+      "file": "52_exposed_rebar_concrete_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "3b6131397fcfc14c393fe2a002514254c6bbee0aa0b3af782be35e18d20274f1"
+    },
+    {
+      "file": "52_exposed_rebar_concrete_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "992d093f86959c8cb2260bcefaa237407715b109223c21304bc533e71ccdf44c"
+    },
+    {
+      "file": "52_exposed_rebar_concrete_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "9dfbe540606d8d3814f6c1a339d12d89828e7f1e96f472da01cfa248f26bc6e9"
+    }
+  ],
+  "source_sha256": "aac36774e4fddf93d790a8fb788321902458573c1d9280600e7fd5955557597e",
+  "prompt": "Use case: photorealistic-natural. Create an original hyperrealistic 2048x2048 BASE COLOR game texture: EXPOSED-REBAR CONCRETE, an aged industrial shelter wall with irregular shallow spalled zones showing rust-brown ribbed steel reinforcing bars crossing horizontally and vertically inside coarse broken cement. Cement remains across most of surface; dense angular aggregate at fractured boundaries; realistic iron runoff, dusty gray beige cement and subdued burnt orange corrosion. Full-frame planar orthographic scan, edge-to-edge material with no wall silhouette or background, flat neutral diffuse illumination, minimal baked shading, no cast shadows or highlights. Physically plausible post-apocalyptic industrial retrofuturism inspired by Fallout 1, real-life microdetail. Seamless edge continuity where possible; no text, border, logos, perspective or collage. Opaque substrate behind all reinforcement; no transparent holes."
+}

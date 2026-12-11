@@ -1,0 +1,71 @@
+{
+  "id": "FAPDirectControl",
+  "state": "failed",
+  "config": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\examples\\behavior-direct-control.json",
+  "config_sha256": "6d0bf264da6ca2e0e489acb5e8eff12bc8ee8599813990e8df8e84f328a83762",
+  "work": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\behavior-projects\\FAPDirectControl\\builds\\20261022-134900-f22a9c41",
+  "bundle": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\behavior-projects\\FAPDirectControl\\builds\\20261022-134900-f22a9c41\\Data\\Meshes\\Actors\\FAPDirectControl",
+  "profile": "human_third",
+  "entry_mode": "direct",
+  "events": [
+    "FAP_Idle",
+    "FAP_Wave",
+    "FAP_Dance",
+    "FAP_Entered_Idle",
+    "FAP_Clip_Idle",
+    "FAP_Entered_Wave",
+    "FAP_Clip_Wave",
+    "_FAP_FINISHED_Wave",
+    "FAP_Entered_Dance",
+    "FAP_Clip_Dance"
+  ],
+  "states": [
+    {
+      "name": "Idle",
+      "animation": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\exports\\SubgraphNeutral.hkx",
+      "event": "FAP_Idle",
+      "loop": true,
+      "entered_event": "FAP_Entered_Idle",
+      "motion": "in_place",
+      "clip_event": "FAP_Clip_Idle",
+      "filename": "Animations\\Idle.hkx"
+    },
+    {
+      "name": "Wave",
+      "animation": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\exports\\HandWave.hkx",
+      "event": "FAP_Wave",
+      "loop": false,
+      "return_to": "Idle",
+      "entered_event": "FAP_Entered_Wave",
+      "motion": "in_place",
+      "clip_event": "FAP_Clip_Wave"
+    },
+    {
+      "name": "Dance",
+      "animation": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\exports\\FAPDance.hkx",
+      "event": "FAP_Dance",
+      "loop": true,
+      "entered_event": "FAP_Entered_Dance",
+      "motion": "in_place",
+      "clip_event": "FAP_Clip_Dance"
+    }
+  ],
+  "variables": {
+    "bGraphDriven": false,
+    "bAnimationDriven": false,
+    "bAllowRotation": false,
+    "bEquipOk": true,
+    "IsAttackReady": false,
+    "Speed": 0.0,
+    "SpeedSmoothed": 0.0,
+    "TurnDeltaSmoothed": 0.0,
+    "iState": 0,
+    "weaponSpeedMult": 1.0
+  },
+  "gameplay_verified": false,
+  "ck_verified": false,
+  "files": {},
+  "packed": {},
+  "linkage": "Native BSBehaviorGraphSwapGenerator (MT slot userData=1); RACE SGNM/SAPT/SRAF selects the generated core. Stage a race registration before testing.",
+  "error": "Probe annotation rewriting does not preserve extracted motion; disable probe_annotations for traveling clips"
+}

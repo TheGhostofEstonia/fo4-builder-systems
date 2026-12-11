@@ -1,0 +1,12 @@
+{
+  "id": "72",
+  "prompt": "Use case: photorealistic-natural. Asset type: original 2048x2048 seamless game-material BASE COLOR texture. Fullframe weathered fiber-cement roofing: evenly spaced vertical corrugated ribs with chalky gray cement, faint fibrous inclusions, dusty ocher staining, thin longitudinal erosion and small lichen flecks. Old industrial shelter material, hyperrealistic muted grounded Fallout 1 retrofuturism. Flat orthographic surface scan with ribs extending straight from top to bottom; frame filled entirely, no roof skyline, bolts, objects or perspective. Color only, uniform flat neutral illumination, no cast shadows or highlights; ribs recognizable through subtle weathering and joint traces, not dramatic lighting. Opposite edges tile; no captions, labels, border or watermark.",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1fe4d-dd85-79e0-8c07-8d55d483f507\\exec-30440649-a633-4c64-87c9-12f249a1c103.png",
+  "engine": "built-in image_gen",
+  "review": "Visually inspected for identity, flat composition and industrial weathering; generated relief shading remains.",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "saved_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials_expansion58\\artwork\\72.png"
+}

@@ -1,0 +1,15 @@
+﻿loading Exitsave0_00000000S_Commonwealth_000000_20261127191358_1_2.fos; 14 files of character 00000000 backed up
+  Enter sent (try 0) at 23:32:26.170
+  Enter sent (try 1) at 23:32:29.611
+  Enter sent (try 2) at 23:32:33.226
+  save loaded at 23:32:40; playing 1500 s
+  game exited at 23:38:37
+  restored deleted save: Exitsave0_00000000S_Commonwealth_000000_20261127191358_1_2.fos
+  restored deleted save: Exitsave0_00000000S_Commonwealth_000000_20261127191358_1_2.f4se
+lm3  data ready after 29.2 s
+  #1 startup: 25.41 s, 0 frames shown, 0 skipped, 0.00 s inside Present, fast task wait on, texture inflate 1 MB in 0.00 s (0 MB by workers), LZ4 archive data 0 MB in 0.00 s, read 1818 MB (0 MB read ahead), string cache off, absent-string filter 1546437 walks skipped (24160 checked, 0 wrong), lines 1337354 from buffer / 3214 by by
+  #2 loading_screen: 6.09 s, 23 frames shown, 0 skipped, 0.03 s inside Present, fast task wait on, texture inflate 1025 MB in 0.37 s (823 MB by workers), LZ4 archive data 47 MB in 0.02 s, read 1575 MB (763 MB read ahead), string cache off, absent-string filter 27827 walks skipped (434 checked, 0 wrong), lines 0 from buffer / 63 by
+  #2 after load: 536 frames in 10.0 s, longest frame 795 ms, shader cache 14 hits / 0 compiled
+marks: launch 23:31:52.501 ready 23:32:21.688 loaded 23:32:40.456
+  CloudShadows: [23:32:33.919] [I] [CloudShadows] Message received: type=2
+  CloudShadows: [23:32:38.661] [I] [CloudShadows] Message received: type=3

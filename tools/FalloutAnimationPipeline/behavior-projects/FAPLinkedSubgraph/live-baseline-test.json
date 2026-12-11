@@ -1,0 +1,54 @@
+{
+  "state": "restored",
+  "pid": 38348,
+  "cell": "FAPAnimationLab",
+  "files": [
+    {
+      "path": "C:\\Users\\taavi\\AppData\\Local\\Fallout4\\Plugins.txt",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\test-sessions\\20261022-183036-cb87ed13\\0.before",
+      "before_sha256": "ba4bbd956f76317542ace16e609176f435fdc914547d3a43e10c530ef0f6bcfc"
+    },
+    {
+      "path": "C:\\Users\\taavi\\AppData\\Local\\Fallout4\\loadorder.txt",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\test-sessions\\20261022-183036-cb87ed13\\1.before",
+      "before_sha256": "4649baee57992270e242f7ebb6a36c8ee5b0ad5cfb4f54dc799149842d2d3a39"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Documents\\My Games\\Fallout4\\Fallout4.ini",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\test-sessions\\20261022-183036-cb87ed13\\2.before",
+      "before_sha256": "ac5714206526c476cf988fdc98124cbb6db6217d8094159a7eac4e1eb16e18b9"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Documents\\My Games\\Fallout4\\Fallout4Custom.ini",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\test-sessions\\20261022-183036-cb87ed13\\3.before",
+      "before_sha256": "e90f2a9d5eeb9c6ed8e7ed1aaf3dd8040ae48142f9e3368af7288c41b56332aa"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Documents\\My Games\\Fallout4\\Fallout4Prefs.ini",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\test-sessions\\20261022-183036-cb87ed13\\4.before",
+      "before_sha256": "bc272df7118cca8751f3a9590d49c16f807678fac9cbfa5907203d44c931c293"
+    }
+  ],
+  "started": 1792683036.766167,
+  "journal": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\test-sessions\\20261022-183036-cb87ed13\\session.json",
+  "runtime_verified": false,
+  "preflight": {
+    "game": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4",
+    "executable_exists": true,
+    "game_version": "1.11.240.0",
+    "running_game_pids": [],
+    "f4se_loader_installed": true,
+    "version_named_address_library_files": [
+      "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\F4SE\\Plugins\\version-1-11-240-0.bin"
+    ],
+    "test_launch": "Fallout4.exe directly; F4SE loader is not invoked",
+    "note": "Version-file inventory is diagnostic, not proof of mod compatibility. The test profile uses only explicitly selected plugins and their masters."
+  },
+  "plugins": [
+    "Fallout4.esm",
+    "FAPAnimationLab.esp"
+  ],
+  "settings": "C:\\Users\\taavi\\Documents\\My Games\\Fallout4",
+  "exit_code": 1,
+  "restored_at": 1792683127.306733
+}

@@ -1,0 +1,28 @@
+{
+  "files": [
+    {
+      "destination": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\FAPAnimationLab.esp",
+      "sha256": "b8529f09917b5ab6a79a3545257f306e2e83a8e0c2c680e7285f042aa0badf6f",
+      "backup": null
+    },
+    {
+      "destination": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Scripts\\FAPLabNPC.pex",
+      "sha256": "b047808f006c8ba1d61086aa7209089f0c19b39555708ea40de20661a532842d",
+      "backup": null
+    },
+    {
+      "destination": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Scripts\\Source\\User\\FAPLabNPC.psc",
+      "sha256": "cbd82d85bc241718f4f89cd1fca3a65573c9f817dd2ead55d842bb6fc5617a7f",
+      "backup": null
+    },
+    {
+      "destination": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\Actors\\Character\\Animations\\FAPLab\\FAPDemo.hkx",
+      "sha256": "2e6f661d73dbe225ef396c7d72a696206b37020d6ffd660ba78370946a5b32de",
+      "backup": null
+    }
+  ],
+  "backup": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\game_test\\backups\\20261021-181701",
+  "plugin_enabled": true,
+  "coc": "coc FAPAnimationLab",
+  "game_runtime_tested": false
+}

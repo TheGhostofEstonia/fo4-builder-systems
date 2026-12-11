@@ -1,0 +1,96 @@
+{
+  "route_type": "loop",
+  "length_m": 868.4955572522039,
+  "stations_m": [
+    125.7,
+    302.1,
+    621.4
+  ],
+  "stops": 3,
+  "cycle_seconds": 220.36666666666667,
+  "leg_seconds": [
+    34.6,
+    64.03333333333333,
+    61.733333333333334
+  ],
+  "max_speed_m_s": 11.998092586632975,
+  "max_accel_m_s2": 0.9999461713046021,
+  "max_uncompensated_lateral_m_s2": 0.8077431554273611,
+  "min_curve_radius_m": 19.804547767610114,
+  "max_grade_percent": 0.0,
+  "max_bank_deg": 0.0,
+  "warnings": [],
+  "speed_profile": [
+    {
+      "leg": 0,
+      "seconds": 34.6,
+      "peak_m_s": 10.88239339903483,
+      "binding": [
+        "curve"
+      ]
+    },
+    {
+      "leg": 1,
+      "seconds": 64.03333333333333,
+      "peak_m_s": 10.798150257048261,
+      "binding": [
+        "curve"
+      ]
+    },
+    {
+      "leg": 2,
+      "seconds": 61.733333333333334,
+      "peak_m_s": 11.998092586630856,
+      "binding": [
+        "curve",
+        "speed"
+      ]
+    }
+  ],
+  "max_lateral_limit_m_s2": 0.8,
+  "max_decel_limit_m_s2": 1.0,
+  "speed_limits": [],
+  "corner_rounding": {
+    "requested_radius_m": 20.0,
+    "original_length_m": 920.0,
+    "rounded_length_m": 868.4955572522039,
+    "corners": [
+      {
+        "vertex": 0,
+        "turn_deg": 90.0,
+        "radius_m": 20.0,
+        "shrunk": false
+      },
+      {
+        "vertex": 1,
+        "turn_deg": 90.0,
+        "radius_m": 20.0,
+        "shrunk": false
+      },
+      {
+        "vertex": 2,
+        "turn_deg": 90.0,
+        "radius_m": 20.0,
+        "shrunk": false
+      },
+      {
+        "vertex": 3,
+        "turn_deg": 90.0,
+        "radius_m": 20.0,
+        "shrunk": false
+      },
+      {
+        "vertex": 4,
+        "turn_deg": 90.0,
+        "radius_m": 20.0,
+        "shrunk": false
+      },
+      {
+        "vertex": 5,
+        "turn_deg": 90.0,
+        "radius_m": 20.0,
+        "shrunk": false
+      }
+    ]
+  }
+}

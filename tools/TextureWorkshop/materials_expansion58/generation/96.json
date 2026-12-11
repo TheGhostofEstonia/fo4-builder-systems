@@ -1,0 +1,14 @@
+{
+  "id": "96",
+  "prompt": "Use case: photorealistic-natural. Create original 2048x2048 square tileable game-material BASE COLOR texture: a dense regular repeating array of aged CERAMIC VACUUM-TUBE SOCKETS mounted flush in dark charcoal industrial metal. Four columns by four rows of circular ivory ceramic octal sockets; each has eight small dark metal contact openings around a central keyed opening. Fine ceramic crazing, light brown heat staining near holes, dusty dull contact metal, subtle worn mounting hardware. Hyperrealistic 1940s industrial retrofuturism and grounded Fallout 1-inspired decay, mechanically consistent repeat pattern. Orthographic exact front view, flat surface crop continuing at all edges; no tubes installed, no projecting wires. Uniform neutral diffuse illumination. Color only, no strong shadow, AO, shiny reflections, perspective, vignette, border, text, numbers, logo or standalone product photograph.",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1fe4e-118c-7283-882e-c6a8db0e08f3\\exec-621fe4ce-11db-4940-8d86-b46259c4a016.png",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "engine": "built-in image_gen",
+  "review": "Inspected: 4x4 socket array with ceramic crazing and contact recesses. Some generated rim shading remains; suitable for detail panels rather than exact manufactured socket geometry.",
+  "artwork_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials_expansion58\\artwork\\96.png",
+  "sha256": "f43d12c8a64dbc59adfed692c3b52b227bfe4becb7a23610097a1cccde4a07d5",
+  "built_in_tool": true
+}

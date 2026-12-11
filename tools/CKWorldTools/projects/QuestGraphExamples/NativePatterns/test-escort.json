@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "name": "escort isolated success path",
+  "quest": "CKWTPatternEscort",
+  "requires": [
+    {
+      "path": "/stage",
+      "equals": 0
+    },
+    {
+      "path": "/completed",
+      "equals": false
+    }
+  ],
+  "steps": [
+    {
+      "label": "Load escort area",
+      "action": {
+        "kind": "travel_alias",
+        "alias": 1
+      }
+    },
+    {
+      "label": "Reward baseline",
+      "capture": "before"
+    },
+    {
+      "label": "Start pattern",
+      "action": {
+        "kind": "set_stage",
+        "stage": 10
+      }
+    },
+    {
+      "label": "Escort arrives without forced success",
+      "wait": [
+        {
+          "path": "/stage",
+          "equals": 100
+        },
+        {
+          "path": "/completed",
+          "equals": true
+        },
+        {
+          "path": "/player/caps",
+          "capture": "before",
+          "equals": 50
+        },
+        {
+          "path": "/player/experience",
+          "capture": "before",
+          "min": 1
+        }
+      ],
+      "timeout": 60
+    }
+  ],
+  "requires_capabilities": [
+    "experience"
+  ]
+}

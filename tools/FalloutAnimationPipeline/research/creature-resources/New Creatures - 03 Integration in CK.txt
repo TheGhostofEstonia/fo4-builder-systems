@@ -1,0 +1,1116 @@
+=== PAGE 1 ===
+ 
+ 
+Fallout 4 Tutorial 
+New Creatures from Scratch 
+Using 3ds MAX and Havok Animation Tool 
+ 
+Part 3/3 
+ 
+By IceStormNG 
+Commission by Velvet Goat 
+ 
+ 
+   
+
+
+=== PAGE 2 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 3: Integration in Creation Kit 
+ 
+2 
+ 
+ 
+Table Of Contents 
+ 
+Overview & Requirements .......................................................................................................................3 
+Getting Started .........................................................................................................................................4 
+Step 1: Create Body Part Data ..................................................................................................................5 
+Step 1.1: Dismemberment and Gore .......................................................................................................7 
+Step 2: Create Basic Race Record .......................................................................................................... 10 
+Step 2.1: General Data .......................................................................................................................... 11 
+Step 2.2: Body Data ............................................................................................................................... 15 
+Step 2.3: Blood ...................................................................................................................................... 17 
+Step 2.4: Text Data ................................................................................................................................ 17 
+Step 2.5: Movement Data ..................................................................................................................... 18 
+Step 2.6: Attack Data ............................................................................................................................. 19 
+Step 2.7: Combat Data .......................................................................................................................... 20 
+Step 2.8: Phoneme Mapping ................................................................................................................. 22 
+Step 2.9: Subgraphs ............................................................................................................................... 23 
+Step 3: Create the Skin .......................................................................................................................... 24 
+Step 4: Setup Behavior Graph Integration ............................................................................................ 25 
+Step 5: Generate AnimTextData ............................................................................................................ 30 
+Step 6: Create a Weapon Record .......................................................................................................... 31 
+Step 7: Create NPC Record .................................................................................................................... 32 
+Conclusion ............................................................................................................................................. 35 
+ 
+ 
+         
+  
+
+=== PAGE 3 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 3: Integration in Creation Kit 
+ 
+3 
+ 
+ 
+Overview 
+This tutorial will guide you through the process of creating a new creature for Fallout 4. This is the 
+last of three parts and aims on integrating your new creature in Creation Kit. 
+I assume knowledge of how to work with Creation Kit. 
+ 
+Make sure you completed parts 1 and 2 before you start here, as you will need the files from these 
+parts for the integration. 
+You do not have to fully finish the behavior yet, but make sure to have a basic behavior ready that 
+can idle, move, ragdoll and attack (if this race can attack). 
+You can always add further feature later. But if you haven’t implemented the basic functionality 
+already, you will not be able to fully implement the basic graph yet. 
+ 
+ 
+ 
+ 
+ 
+Requirements 
+The following software is required for this part of the tutorial. 
+• Creation Kit 
+• Fallout 4 itself for testing 
+ 
+  
+
+=== PAGE 4 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 3: Integration in Creation Kit 
+ 
+4 
+ 
+ 
+Getting Started 
+Launch Creation Kit and load the masters you want to use. This will at least include Fallout4.esm and 
+any other DLC that you want to use as a master. You can add masters later so you might want to start 
+with Fallout4.esm only for faster loading and less cluttered object views. 
+After that, follow the tutorial to integrate your creature and behavior. 
+The implementation will be done in multiple steps. 
+ 
+1. Create Body Part Data (and optionally dismemberment/subsegment damage) 
+2. Create basic Race Record 
+3. Create Creature Skin/Armor 
+4. Setup Behavior Graph integration 
+5. Generate AnimTextData 
+6. Create Weapon Records 
+7. Create Actor (NPC) Records 
+  
+
+=== PAGE 5 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 3: Integration in Creation Kit 
+ 
+5 
+ 
+ 
+Step 1: Create Body Part Data 
+When CK loaded the selected master files, open an Object Window and navigate to the Actors -> 
+BodyPartData section. Right click and select New. 
+ 
+The following dialog will open 
+(yours will be empty). 
+ 
+First, use the Edit button 
+above to select your 
+Skeleton.nif. Then also enter 
+an ID for your data. Name it 
+something like [name of your 
+creature]BodyPartData. 
+Afterwards, right click into 
+the table below and select New. 
+ 
+The first body part you should implement is the Root 
+Part. This is less of an individual body part, but more the 
+base of your creature. This is an important part. 
+Name the part like you would name your creature in-
+game. Set the remaining values like shown in the 
+screenshot left. Click on OK afterwards. You should now 
+have one entry in your table. 
+Now, you can setup all the different body parts that your 
+creature should have. Which and how many is purely 
+dependent on your creature and how you want to 
+implement it. I will show examples from the Combat 
+Drone here. 
+ 
+ 
+ 
+  
+
+
+=== PAGE 6 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 3: Integration in Creation Kit 
+ 
+6 
+ 
+ 
+The next part you will likely implement for 
+every creature, is the Torso or Body Part. 
+Here some explanations about what these 
+values mean. 
+Part Name: This is the display name shown in 
+VATS for this body part. 
+ 
+Part Type: This is the type of the Part. I 
+haven’t found a way yet to add more parts, so 
+just choose what fits best. Some parts have 
+speacial meanings. For example the part 
+marked as Head1 or Head2 are the nodes that 
+are used for the vision of your creature. So if 
+your creature has no Head parts, it will likely 
+have issues navigating or detecting enemies or 
+other things. For turrets, it’s common to mark 
+the gun part of the turret as Head1. For my 
+drone, I also used the weapon as Head1. 
+ 
+Part Node: This is the Bone (NiNode) in your skeleton that is the (root) bone of this body part. If you 
+followed Part 1 carefull, you noticed that I explained to use extra bones for separate body parts. Even 
+if they do not move or are not intended to be animated. This is the reason why. 
+ 
+VATS Target: By default, the VATS target is the Part Node. But 
+sometimes this could be problematic. The VATS Target is the 
+node that your character will shoot at when attacking in VATS. 
+If your bone is somewhere at the ends of your body part, or at 
+a spot where it is likely to miss the body part, you can add a 
+separate Bone as VATS Target or define another already 
+existing node that fits better as a target. I used that for the 
+Rotor Body Parts, as the C-FRArm Node is where the rotor 
+arms of the drone are connected to the body. The FR_Rotor 
+bone is in the center of the rotor itself. So it’s a better target 
+for VATS and is also more what you would aim for when trying 
+to hit the rotors. If you now find out that you do not have enough bones, you can go back to 3ds MAX 
+and add the missing bones. Then re-export the Skeleton.nif and restart Creation Kit. Creation Kit 
+seems to cache the Skeleton Node list and doesn’t always reloead the file when you replace it. 
+Don’t forget to save your file before you do that or you lost all progress! 
+ 
+ 
+
+
+=== PAGE 7 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 3: Integration in Creation Kit 
+ 
+7 
+ 
+ 
+Geometry Segment Index: This is the Segement Index of the body part. It is the Segment you chose 
+in 3ds MAX for this part. You remember that I suggested creating a txt file containing the body parts 
+and their indices? The file will now help you finding the correct indices for your body parts. If you 
+skipped that, go into CK and lookup what you entered as Segment Indedx in the BSPartSelection 
+Modifier for the respective body part. 
+ 
+Actor Value: This it the ActorValue that will be damaged when hitting this body part. Multiple body 
+parts can share the same ActorValue. This will result in them all being damaged equally when one 
+part gets hit. When the ActorValue reaches 0 health, the body part is considered crippled. Keep in 
+mind that certain actors values cause special behaviors when they reach 0 health. If Left and Right 
+Mobility is damaged, your creature will be unable to move. Each Attack Condition maps to a slot. If 
+the Attack Condition is crippled, the weapon on that slot cannot be used anymore. 
+(AttackConditionAlt1 maps to the slot AltAttackSlot1, LeftAttackCondition maps to LeftHand). 
+BrainCondition can cause the enmy to frenzy when reaching 0 health. Perception condition affects 
+the creature’s accuracy and ability to spot threats. RotationSpeedCondition affects the creatures 
+ability to turn around. This is mostly used for Vertibirds, but you can use it for your own purposes, 
+too. If you look at some vanilla BodyPartData sets, you will quickly learn when to use which actor 
+value. 
+ 
+Damage Mult: This is the damage multiplier when hitting this body part. This works both in and out 
+of VATS. You can use that to define weak spots. Like, use 1.33 for a part will increase damage by 33% 
+when hitting that part. You can also do the opposite and make some part more robust and act as 
+armor. You can change the values later and you will likely have to when you test out the balancing of 
+your creature. 
+ 
+Health Percent: This defines how much of the total creature health is given to this part. This doesn’t 
+have to sum up to 100% for all body parts. This has two consequences: a) The less health you 
+allocated to a part, the less sturdy it is and the easier it is to cripple that part. B) this also defines the 
+maximum amount you can damage the overall health of that NPC when hitting that part only. 
+Destroyed(crippled) limbs have a big reduction in damage to the creature. Usually, the Body (Torso) 
+takes between 80% and 100% health. But this is up to you and your creature. 
+ 
+To Hit Chance: This is the base chance to hit this body part in VATS. This is not the final chance, 
+because there are a lot of factors that are calcualted, like the weapon, distance, perception stat, and 
+other boni and perks that will increase VATS hit chance. You can checkout the vanilla body parts to 
+an understanding about what values to use. You can change these later if you find that a weakspot is 
+too easy to hit or some parts are too hard to hit. 
+  
+
+=== PAGE 8 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 3: Integration in Creation Kit 
+ 
+8 
+ 
+ 
+Step 1.1: Dismemberment and Gore 
+Some of your creature’s body parts should probably dismember/explode or show gore when 
+crippled. You know which parts these are as you had to implement special nodes and subsegment 
+data for those in 3ds MAX in part 1 of the tutorial. 
+ 
+For this you have multiple options depeding on 
+what you want to do. 
+ 
+In this case, I only implemented the On Cripple 
+Section. On Cripple will be applied when the body 
+part readches 0 health. In this case, I just applied an 
+explosion effect that shows the rotor arm to 
+explode into pieces. As my drone uses Subsegment 
+Damage, the body part will also be removed when 
+reaching 0 health. So it looks like you fully 
+destroyed that part. 
+If we look at the Assaultron Arm part for example, 
+you can also see that the Explodable section is 
+enabled. Explodable will be applied multiple times. 
+From my testing it happens every time 20% health 
+is dropped from the part. This does not remove the 
+body part but plays the Explosion and spawns 
+generic debris. If you combine that with 
+SubSegment damage, like Bethesda did, then you 
+can get the look of constant shooting off smaller 
+parts from the part. 
+Explosion chance defines how likely it is to trigger 
+the explosion when reaching the engine internal 
+threasholds. 100% means that it will be triggered 
+every time. 
+The Gore Effects Positioning defines where to 
+spawn the parts. This is the source node for the 
+effects under Explodable or Severable. 
+ 
+ 
+ 
+ 
+ 
+
+
+=== PAGE 9 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 3: Integration in Creation Kit 
+ 
+9 
+ 
+ 
+For organic creatures you might 
+want to have a look at other values, 
+too. Organic creatures do not use 
+SubSegment damage (at least not 
+usually, but if you see a good reason 
+for it, you can do it anyways). 
+ 
+Hit Reaction sends a Havok Event to 
+the graph. This uses the Twist 
+Modifier in your behavior to create 
+a dynamic hit reaction (you’ve 
+already seen them in games when 
+hitting enemies hard). If you want 
+to use them, you need a 
+corresponding twist modifier and 
+the variables with the prefix. Then 
+enables that and set the bones 
+segment that should be twisted. 
+You need the variables HeadXTwist, 
+HeadYTwist and HeadZTwist (all 
+float). Head is the prefix here. So if 
+you want to have a separate hit 
+reaction for the spine, you would 
+also add SpineXTwist, SpineYTwist 
+and SpineZTwist and use Spine as prefix here. 
+Here, you can see that Explodable has a Limb Replacement set. This is the gore that will be shown 
+when dismembering the limb (here: the head). It consists out of multiple pieces with separate Havok 
+collision, so it falls apart. The game replaces the whole body part (every triangle that is marked with 
+this Segment Index) with the new replacement NIF. Your replacement NIF can contain bone 
+weighting. The weighted parts will stay attached to the body (for example limb stumps) and the 
+dynamic parts will fall of and/or fly around. 
+Ticking Meat Cap Sever will show meat caps. This also requires to check Show Cripple Geometry 
+(Sub-Seg 102). If you remember part 1 of the tutorial, I explained to mark the meat caps for your 
+parts as SubSegment 102. This is the reason for that. The game has a special functionality for this 
+SubSegment. You can also use different things for SubSegment 102. Whatever is marked with that 
+will be shown instead of the actual limb when the body part is crippled and dismembered. 
+ 
+Continue with all your body parts and save the record. Remember to save your work to ESP regularly 
+or you will lose work if CK decided to crash. Make sure to not use spaces in the ESP name or any 
+special characters (besides _ and - ). If you do that, generating Animation Meta Data will not 
+succeed. 
+  
+
+
+=== PAGE 10 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 3: Integration in Creation Kit 
+ 
+10 
+ 
+ 
+Step 2: Create Basic Race Record 
+Now, that the Body Part data is done, it’s time to setup the Race record.  
+To do that, go to Character -> Race, right-click and select New. 
+If you never created a Race or haven’t at least looked at it, the amount of settings might seem 
+overwhelming at first. Don’t worry, we will go through that step by step. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+First thing to set, is of course the ID. Name it something like [creatuer name]Race. Here, I named it 
+DroneRace. Then, select whether your creature is gendered. This will likely not be used often, but 
+the game has that feature and you might want to use it. Most creatures and especially robots are 
+ungendered.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+=== PAGE 11 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 3: Integration in Creation Kit 
+ 
+11 
+ 
+ 
+Step 2.1: General Data 
+Base Actor Values defines a list of actor values that every NPC of that race will have. The effective 
+actor values are summeed up from Race + Class + Actor + Perks/Spells/Magic Effects. 
+You can always changed that later if you need to. You might want to copy the values from a similar 
+existing race.  
+On the right to that, is the Movement Section. Here you define which types of movement are 
+allowed for your creature. This totally depends on your creature. 
+Immobile is used for turrets and other NPCs that cannot move at all. 
+Walks means regular ground movement. Sentry bots also Walk. 
+Swims means, the creature can swim (obviously). 
+Flies means flying. The only flying creature in the game is the Vertibird. Flying needs special behavior 
+events to work and also has limited AI support. You might not want to use that.  
+ 
+ 
+Floats is similar to walking, but with a constant offset from the ground. Eyeboats, most bugs and yes, 
+also my drone, are floating. Floats needs to be used together with Walk. Floating needs the NavMesh 
+under the creature for pathing. Flying creatures do not need NavMesh. 
+Avoids Roads simply means that this creature always tries to be away from paths marked as Road. 
+Not Pushable means that you cannot push that creature away. This is mostly used with heavy and 
+large creatures. 
+No Combat in Water can only be selected when you creatures swims. If selected, your creature 
+cannot fight when swimming. But if you want to make a Piranha, you would uncheck that. 
+No Rotating to Head-Track. This defines whether you creature can turn around completely to head-
+track a target. Head tracking means that the head will face and follow another NPC or object. IF 
+checked, the creature will only head track when the target is inside its head rotation radius. If 
+unchecked, the creature will fully tun around to head track their target if necessary. 
+Use Head Track anims: Whether to use animations for head tracking or not. Defines on whether your 
+creature and behavior supports that. 
+Low Priority Pushable. Well. TBH. I have no idea. I haven’t seen any Race in the game that uses that. 
+Just ignore it. ;)  
+ 
+Check the boxes that suit your creature here. 
+ 
+
+=== PAGE 12 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 3: Integration in Creation Kit 
+ 
+12 
+ 
+Below that you will find the list of Specials. This is a set of Spells that every Actor of this race will 
+have. These spells are of type Ability with delivery set to Self. You can add as many as you need. 
+ 
+Below that on the left you will find a lot of flags. Check the ones that suit your creature. Here are 
+some explanations. 
+ 
+ 
+Tilt Front/Back: Whether the game engine can fully tilt you creature forwwards or backwards. This is 
+used for example by the Sentry Bot. 
+Tilt Left/Right: Same as above but for sideways tilting. 
+No Shadow: Afaik, unused. And should not be checked. Probably a left over from older titles to make 
+sure something like ghosts don’t cast shadows. Shadow casting is controlled by the material records. 
+Spells align w/ Magic Node: Likely unused/not implemented/leftover 
+Use World Raycast For FootIK: This will raycast the world on movement to find exact foot 
+placement. Mostly used for larger creatures. If disabled, a simplified FootIK system is used instead.  
+Only applies if your creature actually uses FootIK. 
+ 
+Always use Proxy Controller: Whether or not to always use the Proxy Controller of your creature or 
+only when at certain distance. Can be beneifical for larger creatures for easier pathing and better 
+performance. 
+No Knockdowns: Whether you creature can be knocked down or not. When checked, knockdown is 
+not possible for your creature. 
+Child: Marks the race as child and applies some hardcoded limitations, like invincibility, to your 
+creature. 
+Use Large Actor Pathing: Uses a different pathing system designed for large actors. This is helpful if 
+you creature is very large and has problems pathing in certain dense areas. Large Actors is something 
+like a Deathclaw or Sentry Bot and larger. Super Mutants use regular pathing. Behemoths are very 
+large and therefore use large actor pathing. 
+Use SubSegment Damage: Whether to use Sub Segment Damage or not. This depends on whether 
+you decided to implement it for your creature in 3ds MAX or not. 
+Disable Weapon Culling: Whether your creature should be able to cull their weapon or not. If your 
+creature has weapons that are part of the body (like robots, or claws on creatures), check this so the 
+game doesn’t cull the weapon parts for LOD. 
+Can Use Crippled Limbs: In the section about BodyPartData, I explained that some actor values 
+cause specific behavior and even prevent movement when they get crippled. If you check that, these 
+limitations are not applied to this race and the actors can still move when both mobiltiy values 
+reached 0 health. 
+
+=== PAGE 13 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 3: Integration in Creation Kit 
+ 
+13 
+ 
+Allow Ragdoll Collision: Whether the ragdolls of your creature collide with other actors or not. By 
+derfault this is disabled. If you enable that, dead bodies and wrecks are considered obstacles and 
+collide. So you cannot walk through them anymore. 
+Regen HP in Combat: Whether your creature can regenerate HP also in Combat. Most regnerations 
+only work outside of combat otherwise. 
+Allow Pickpocket: Whether you can pickpocket this creature and steal objects or place live grenades. 
+Can’t Open Doors: If checked, this creature cannot open doors on its own. 
+Allow Multiple Membrane Shaders: Whether to limit the amount of membrane shaders to one or 
+allow multiple. Can have a performance impact. Membrane shaders are for example used when a 
+charatcer is set on fire using a molotov or hit by acid. 
+Allow PC Dialoge: Whether the PC (Player Character) can talk to Actors of this race or not.  
+FaceGen Head: Whether the head supports face gen. Only supported for the Human Race right now. 
+But feel free to go fancy and make  your own face gen supported creature. 
+Has Factial Rig: Determines whether the face has a separate rig (and skeleton) for facial expressions. 
+Playble: Whether the PC can actually control this race and be from this race. Only useful if you want 
+to make an alternative player race. 
+ 
+ 
+Calc Character Controller Rotation Center: Whether to use the pivot of the Character Controller to 
+determine rotation center, or whether to calcuate it automatically. I would recommend to turn this 
+off and set your CharacterController Pivot correctly on 3ds MAX. 
+Use Quadruped Controller: I cannot confirm whether this is implemented. A Quadruped Controller is 
+optimized for creature with 4 feet/legs. But: All 4 legged creatures in this game have the flag 
+unchecked. So.. you might want to test it, but this might be a “useless flag”. 
+ 
+On the right of that section, you can set other values: 
+XP Value: The base XP value the player will receive when defeating this creature in combat. 
+Size: The size of the creature. This mostly affects LOD and how to change creature controlling. Set it  
+appropriate to get the best performance and usability. Human Race is Medium. Same goes for Super 
+Mutants. Vertibird and Yao Guai are Extra Large. Some smaller bugs are Small. You can checkout 
+other races to get a reference value for your creature. 
+ 
+Flight Radius: Used to dertime the radius in game units that the creature will circle when in Orbit 
+Package. Only relevant for flying creatures. 
+Defer Kill: Whether to defer the actual kill until the creature crashed into the ground. Used for flying 
+creatures only. 
+
+=== PAGE 14 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 3: Integration in Creation Kit 
+ 
+14 
+ 
+Allow Procedural Crash Land: Whether to apply a generated crash landing when a flying actor is 
+killed in mid-air. 
+Orientation Limits: Used for flying creatures to limit their Pitch and Roll (in degrees). Pitching and 
+rolling for flying actors is not animation controlled, but by the game engine. 
+IdleChatterMinTime: Minimum time in seconds between Idle chatters when applied.  
+IdleChatterMinTime: Maximum time in seconds between Idle chatters when applied. 
+ 
+On the right pane you can also add keywords that are applied to every actor of this race. 
+That’s it for the General Data. I would recommend now to click ok, save your ESP and then re-open 
+your race record for further editing. 
+  
+
+=== PAGE 15 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 3: Integration in Creation Kit 
+ 
+15 
+ 
+ 
+Step 2.2: Body Data 
+ 
+ 
+Body Data defines the visual data, skeletons, behavior and biped slots. 
+Height: Defines the height multiplier for your actor. Usually, this is 1.0, but you can also make size 
+variations by re-using assets and skeletons and applying this modifier. 
+Skeleton: Path to the Skeleton.nif 
+Behavior Graph: Path to the HKX Packed Project file of your havok behavior (not the actual behavior 
+files). 
+Body Texture: This is probably a left over. Just fill in Actors\Character\UpperBodyHumanMale.egt 
+and call it a day. Every race in the game has this set. This file doesn’t even exist, so it shouldn’t 
+matter at all. 
+Skin: The Amror Record for your character that defines it’s visuals. You can leave that empty for now 
+until you created one later. The Skin record needs the Race Record present to be created. We will 
+create the record later. 
+Default Voice Type: The Voice Type for your character. If your character is not talking use 
+DefaultNoTalkingVoice. 
+Body Part Data: The Body Part data we created in Step 1. 
+Head Axis: Likely unused. I couldn’t find any difference with these values. I would recommend to set 
+Y as this is the general forward axis. 
+
+
+=== PAGE 16 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 3: Integration in Creation Kit 
+ 
+16 
+ 
+ 
+Biped Object Names: Here you can set the slots and names that your creature can use. If your 
+creature cannot equip any type of armor or clothings you will likely not need many of these. 33 
+should always be the BODY slot. First Person slots can be ignored unless you want to create a 
+playable race. 
+Attach Parent Slots: Creatures can also use attach slots like weapons do. If you want to attach parts 
+to the creature, create the attach points here. Mostly used for robots with dyanmic body build 
+system. 
+In-game Biped Objects: Defines which slot is the Body, Shield (not used in FO4, so skip that) and 
+Pipboy (only used for playable races, skip it otherwise). 
+Default Weight: Used if your creature supports Body Gen to morphing. If so, define the weights that 
+are considered as the default. 
+ 
+  
+
+=== PAGE 17 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 3: Integration in Creation Kit 
+ 
+17 
+ 
+ 
+Step 2.3: Blood 
+ 
+Here you can set blood data for hit 
+effects. You can also set overrides for 
+the body part data. This was mostly used 
+in-game as all the robotos share assets 
+and records here and there. 
+I assume those are self explaining from 
+their names. There’s nothing really 
+special here. 
+ 
+ 
+Step 2.4: Text Data 
+Just fill out the Name. This is only 
+relevant if for a playable race and is a 
+left over from Skyrim where you could 
+switch races. 
+ 
+ 
+  
+
+
+=== PAGE 18 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 3: Integration in Creation Kit 
+ 
+18 
+ 
+ 
+Step 2.5: Movement Data 
+ 
+ 
+Here you can define movement data for your creature. 
+Acceleration Rate: The time in second it takes for the creature to reach full speed. For floating 
+creatures, 1.0 is the highest allowed value. 
+Deceleration Rate: Same as above just for decelerating. 
+Angular Acceleration Rate: Acceleration for turn movements. Same unit as Acceleration Rate and 
+Deceleration Rate. 
+Angular Tolerance: How precies the angles have to be reached to consider a turn to be complete. 
+Shouldn’t go too low or your creature will have pathing issues. 5.0 is a good default. 
+Use Advanced Avoidance: Advanced system to avoid threats. This allows the creature to use more 
+movements to dodge and evade threats. 
+Use Optimal Speed: Uses some advanced speed control system to adjust speed more dynamically 
+depending on circumstances. Most creatures don’t need that, but it can be helpful for smoother 
+movement instead of start-and-stop movement. 
+Base Movement Defaults: Here you can set the defaults for Movement Types. If you use iState 
+variable in your behavior for dynamically switching movemen types, leave these emtpy here. 
+  
+
+
+=== PAGE 19 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 3: Integration in Creation Kit 
+ 
+19 
+ 
+ 
+Step 2.6: Attack Data 
+ 
+ 
+Only relevant if your creature can use melee attacks. As you might noticed, the picture above doesn’t 
+show the drone race, because the drone race does not have any melee attacks. 
+If you have melee attacks in your behavior graph, use the Update Events button on the bottom to let 
+CK find these events. Remember that CK requires event names for melee attacks to start with melee. 
+ 
+You can now adjust the advanced settings on the bottom for each attack. The fields should be self 
+explaining from their names and the values you can set. 
+  
+
+
+=== PAGE 20 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 3: Integration in Creation Kit 
+ 
+20 
+ 
+ 
+Step 2.7: Combat Data 
+ 
+ 
+Here you can set general combat data and slots. 
+Aim Angle Tolerance: The max angle tolerance for NPC Aim. Might needs to be higher for certain 
+melee attacks. Is not used for ranged attacks. 
+Unarmed Weapon: The weapon record that defines the unarmed weapon for this creature. Only 
+select if your creature can actually unequip its weapon. For humans this would be bare fists. 
+Can Pickup Items: Whether this creature can pickup items from the ground or from other sources. 
+Can Dual Wield: Whether this creature can control multiple weapons at once. This can also be more 
+than two. Needs behavior implementation for this to work. 
+Non-Hostile: Whether this creature is never hostile. 
+Can Melee When Knocked Down: Allows this creature to still do melee attacks when in knock down 
+state. 
+Can Move When Knocked Down: Whether the creature can still move when knocked down. The 
+Assaultrons for example do that. 
+Use Idle Chatter during Combat: Whether to allow creatures to use idle chatter duing combat. Huma 
+race does that, for example. 
+Cannot use Playable Items: Whether this creature cannot equip weapons or other items marked as 
+Playable. 
+
+
+=== PAGE 21 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 3: Integration in Creation Kit 
+ 
+21 
+ 
+ 
+Equipment Restrictions: Add all the slots that your creature has for weapon equipments. You can 
+also define the parent node (in the skeleton) for each slot to attach the weapon to. If your creature 
+dual wields, add as many slots as it can use weapons. And maybe other slots if needed. These slots 
+depend on your weapons. The weapon record defines which slots it needs. As you will also create the 
+weapon records yourself, you can choose. 
+ 
+Equip Types: Select the types of weapons to equip. The drone can only use a spell (enemy detection) 
+and a gun (ranged attacks). Select every Equip Type that your creature is able to use. 
+  
+
+=== PAGE 22 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 3: Integration in Creation Kit 
+ 
+22 
+ 
+ 
+Step 2.8: Phoneme Mapping 
+ 
+This is used for lip sync. Unless your creature can talk and has moving lips that should be animated, 
+and also has a facial rig, just skip that whole tab altogether. 
+  
+
+
+=== PAGE 23 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 3: Integration in Creation Kit 
+ 
+23 
+ 
+ 
+Step 2.9: Subgraphs 
+ 
+Here, you can setup all the subgraphs if 
+needed. I assume you know by now how 
+subgraphs work. This is only relevant if your 
+behavior actually has subgraphing 
+functionality. Yo can for example also include 
+the game’s generic Furntiure behaviors if you 
+want your creature to use furnitures or 
+ambushes. Or have different behaviors for 
+regular and injured states. This is up to you 
+and how you want to implement your 
+creature. 
+  
+
+
+=== PAGE 24 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 3: Integration in Creation Kit 
+ 
+24 
+ 
+ 
+Step 3: Create the Skin 
+ 
+Move to the Armor Section under Items. 
+Set the Race at the top to your newly created 
+Race. It will now populate The Biped Objects 
+List. 
+Select all Body Slots that this Skin will occupy 
+and name it Skin[Creature]. For example SkinCat, 
+or SkinDrone, etc… 
+Create one or multiple Armor Addon Records 
+that hold your skins (the actual mesh of your 
+creature). 
+Make sure that your Armor record contains all 
+Biped slots of all your Armor Addons together. If 
+your creature is ungendered, you only have to 
+fill out the Male parts of the left section. You can 
+still fill out both parts. Make sure to select your 
+Race correctly above. 
+Add all Armor Addons that define your creatures’s skin to the Armor Record. Save eveything. 
+Go back to the Race Record and set the Skin under Body Data tot this newley createde Armor. 
+
+
+=== PAGE 25 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 3: Integration in Creation Kit 
+ 
+25 
+ 
+ 
+Step 4: Setup Behavior Graph Integration 
+To integrate the behavior graph 
+and to tell the game which events 
+to send in which case, go to the 
+Animation Manager. It can be 
+found under Gameplay -> 
+Animations…. 
+ 
+ 
+ 
+ 
+Right click on any Top level item and select Insert Sibling. A file open dialog will appear. Now select 
+your Root Behavior first. I will assume that your ragdoll states are in the Root Behavior and 
+everything else is in the Core Behavior. You can addapt this method to your behaviors. 
+ 
+Once added, you will see 
+your behavior in the list. 
+Now right click onto that 
+new behavior and select 
+Insert Child. A dialog will 
+open with Actor Actions. 
+Search for Ragdoll. You 
+will then find 
+ActionRagodllInstant. 
+Double click that. 
+ 
+ 
+
+
+=== PAGE 26 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 3: Integration in Creation Kit 
+ 
+26 
+ 
+ 
+Now it will be a child if your behavior and also have a child on its own. Select the child (by defalt it 
+has only a star and no name). Give it a descriptive name (names must be unique). Then, select the 
+Event that will lead your graph to the ragdoll state instantly. I named this event RagdollInstant in 
+HAT. 
+If your creature does not support Death animations, and just ragdoll instantly, also add the 
+ActorActions ActionDeath and ActionDeathWait. Assign the even to them that lets your creature 
+transition to Ragdoll using a blend transition or similar. If you don’t want or have that, use the same 
+Event as above. 
+If your creature supports custom death animations, and these states are in the Core behavior (like 
+for my drone), then do not implement these Actions here. We will now go on and implement the 
+Core Behavior. 
+ 
+Now, right click onto the Root Behavior in the list and click Add Sibling. Now add the Core Beavior by 
+selecting its HKX file. 
+This is how the complete implememntation of the drone looks like. I will now go through several 
+Actions and explain specific details if applicable. Otherwise, you just add events by adding the Actor 
+Action and then selecting the Event to send to the graph. 
+ 
+ 
+Remember that you only need to implement Actions that are relevant for your creature. If an action 
+is not implemented, the game assumse this is not supported and nothing will happen otherwise. 
+  
+
+
+=== PAGE 27 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 3: Integration in Creation Kit 
+ 
+27 
+ 
+ 
+ActionBleedoutStart: this Action is used when your creature is essentail or protected and “dies” (it 
+doesn’t really die then). Humans then go onto the ground and sit there until they regen. For my 
+drone, I set the drone to unconscious. So I sent the event startConscious which made the drone drop 
+to the ground.  
+ActionBleedoutStop: The vent to send when your creature recovers from bleedout. 
+ 
+ActionDeathWait: If your creature supports custom death animations, implement these here. My 
+drone has 4 death animations. 
+ 
+As you can see, you can have multiple children under a specific action node. You can then use the 
+conditions on the right on each child to let the game decide which to use. 
+Keep in mind that you need one dummy Root element (DroneDeathWaitRoot) directly under the 
+Action. Each action can only lead to one Child node. But these Nodes can have an infinite tree of 
+items below them. 
+ 
+Action Dodge: This is called when the creture is supposed to doge. Use the condition 
+GetActionDataByte to decide in which direction to dodge. 0 = Right, 1 = Left, 2 = Back, 3 = Front 
+Action Evade: Same as ActionDodge, but for Evade movement. 
+ActionDraw: The event to send when the creature should draw its wepaon. This should put your 
+creature into Combat Mode.  
+ 
+ 
+ 
+ 
+
+
+=== PAGE 28 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 3: Integration in Creation Kit 
+ 
+28 
+ 
+ 
+ActionInitializeGraphToBaseState: Used to initialize the 
+graph based on state. It should have separate substates to 
+handle Ragdoll, Default and maybe Unconscious. 
+Remmeber to add the correct conditions to each substate. 
+ActionInstantInitializeGraphToBaseState: Same as above 
+but without transition. Usually called after subgraphing 
+and graph changes.  
+ 
+ActionLargeMovementDelta: 
+This is used to play in-place turn 
+animations when doing larger 
+turns. Use the 
+MovementIdleMatches 
+Condition to define which 
+animation to play when. 
+ 
+ 
+ActionLegsCritical: Used when one of the legs enters critical state. Can be used to either cause a 
+manual subgraph change or play a special hit event animation. 
+ActionLimbCritical: Same as above but not limited to the legs. This is called whenever any liml enters 
+crticial state (crippled = health drops to 0). 
+ActionMoveStart: This is used when your creature starts moving from and Idle (standing) state. Use 
+this to transition from Idel to Locomotion state. 
+ActionMoveStop: Opposite of the above. 
+ActionMoveForward: Used to tell the creature to move forward (assumed to be default) 
+ActionMoveBackwards: Tells the creature to move backwards. 
+ActionSheath: Used to sheath the weapon. 
+ActionUnconsciousEnter: Enters unconscious state. 
+ActionUnconsciousExit: Exits the unconscious state. 
+ 
+These are just some actions to implement. There are way more. Most of them are self explaining as 
+you can see. 
+ 
+ 
+ 
+
+
+=== PAGE 29 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 3: Integration in Creation Kit 
+ 
+29 
+ 
+ 
+Special case: Dual wielding 
+ 
+This is a quick explanation on how dual wielding works in this games and how to implement it in the 
+game. 
+This is the behavior of a seeker missile turrent which has 4 barrels (actually: this creature quad 
+wields). You can do the same with any other amount of weapons > 1. 
+In the Fire Actions, you will need one event (and state) per weapon that can be fired. You will also 
+have to implement the ActionRightRelease Action. This is used to stop a certain weapon from firing. 
+Otherwise, the creature will not stop firing after it started once. 
+To differentiate between the weapons, use the GetActionDataByte condition and compare the value. 
+Weapons are numbered starting with 0. The order is the order of the slots in the Combat Data tab. So 
+the first slot is weapon number 0. The second is then 1. 
+In the animations of the firing events, you will then not use weaponFire to trigger the actual weapon 
+firing, but weaponFire.0 for the first weapon and weaponFire.1 for the second weapon and so on. 
+You can also use this behavior to give your creatures different weapons. Like a missile launcher and 
+two machine guns. Or A gatling gun, a missile launcher and two shoulder mortoars (sounds familiar? 
+Yeah. It’s the Sentry Bot. That thing also quad wields). 
+The game already comes with 5 weapon slots in total that are fully integrated and free to use. 
+LeftHand, RightHand, AttackSlotAlt1, AttackSlotAlt2 and AttackSlotAlt3. If these aren’t enough, you 
+can create even more. 
+ 
+ 
+ 
+ 
+ 
+
+
+=== PAGE 30 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 3: Integration in Creation Kit 
+ 
+30 
+ 
+ 
+Step 5: Generate AnimTextData 
+ 
+When you’re done with the implementation, save your plugin and close CK. Now go to the folder 
+where CK and Fallout4.exe are stored. Open a CMD or Powershell window and run  
+./CreationKit.exe -GenerateAnimInfo:ESPNAME.esp Data Data --speed –stance 
+ 
+Wait for it to finish. It will generate the necessary data for the game to apply the graphs and also 
+computes things like attack speed and movement speed. 
+ 
+When you change certain things like the fire animation, movement animations or add new events or 
+remove some, you will have to re-generate this data. To do that, clear your old AnimTextData 
+before. Some modders decided to not BA2 archive there mods which causes these mods to clutter 
+your data directory. There might already be a AnimTextData directory under Data\Meshes\. If so, 
+make a copy before you start generating text data. If you need to regenerate text data, delete the 
+AnimTextData folder, re-generate the data, and then copy the content of your backed up folder into 
+that, so your other mods still work.  
+Best would be if modders would pack their stuff. As this will not happen anytime soon, you might 
+want to use a second, clean install of Fallout 4 or use a Profiles feature of your mod manager. 
+ 
+If no AnimTextData folder was created or it was empty, the generation failed. This either means, you 
+haven’t set the animation events correctly, or your behavior graph is not set up correctly. 
+ 
+If everything worked, launch CK again and load your plugin to continue working. You can let CK 
+generated the data while CK is already running. But your already running CK might not pick up the 
+new data or might even crash after data was changed. 
+  
+
+=== PAGE 31 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 3: Integration in Creation Kit 
+ 
+31 
+ 
+ 
+Step 6: Create a Weapon Record 
+Creating weapon records is well know by now, so I won’t go that much into detail. 
+ 
+ 
+Creat the weapon record as usual. Make sure to set the correct EquipType (top). Integrated weapons 
+should have the Can’t Drop flag set. You will likely also want to create a custom Aim Model. Aim 
+models control the recoil and therefore affect NPCs fire behavior. They will not fire a high recoil 
+weapon full auto constantly as they have to tame the recoil, too. 
+Make sure to add the NPC Add Ammo List. Your creature needs at least 1 round for the weapon in its 
+inventory or it cannot fire at all. 
+You might also want to check the Embedded Weapon flag. Embedded weapons can add mods to the 
+creature itself (for example to add the specific wepaon arm to a robot). But Embedded Weapons 
+cannot eject shell casings. 
+  
+
+
+=== PAGE 32 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 3: Integration in Creation Kit 
+ 
+32 
+ 
+ 
+ Step 7: Create NPC Record 
+Now, it’s time for the final step. Your first actor record that is spawnable in the game. 
+To do that, go to Actors->Actor, right-click and then select New. 
+ 
+Fill out the data. Actor records are mostly known so I will only explain the specific parts. Of course, 
+you want to set the Race to your newly created Race. Also set the Skin you created earlier or leave it 
+to None (which will use the default skin of the race). 
+ 
+Also make sure to add your new 
+weapon record to the NPC. Keep in 
+mind that youre custom race 
+cannot just use vanilla weapons if 
+you haven’t specially implemented 
+that or created animations for 
+those. It’s recommended to not add 
+the weapon directly to the 
+inventory, but create a leveled list 
+that contains the weapon. 
+Otherwise, the NPC Add Ammo List 
+of the weapon will not be injected and your actor will spawn without ammo – rendering it unable to 
+attack. 
+ 
+ 
+ 
+
+
+=== PAGE 33 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 3: Integration in Creation Kit 
+ 
+33 
+ 
+ 
+In the Animation tab, you can see all 
+animations that the game could 
+resolve for your creature. You can 
+click on them and CK will play the 
+animation in the right window. This 
+is a good test to preview the 
+animations whether they actually 
+work how they should. Additive 
+animations will not play nicely 
+though. So don’t judge them by the 
+CK preivew. 
+ 
+In the Attack Data tab, you can 
+override the race attack data if 
+necessary. For example you could 
+add a poison spell that is only used 
+by a special (or legendary) variant of 
+your race but not by the others. This 
+way you can override the race attack 
+data per actor record. Keep in mind 
+that Attack Data only covers melee 
+attacks. Ranged attacks are handled 
+purely by the weapon records. 
+ 
+You will also likely want to adjust the 
+AI data and combat style. You can 
+always do that later if you just quickly 
+want to test your creature in-game. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+=== PAGE 34 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 3: Integration in Creation Kit 
+ 
+34 
+ 
+ 
+ 
+Also, don’t forget to create the Movement Types for your 
+creature. If you used the iState functionality, create all 
+corresponding Movement Types. You can adjust the values 
+later. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+
+
+=== PAGE 35 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 3: Integration in Creation Kit 
+ 
+35 
+ 
+ 
+Conclusion 
+You now learned how to add full custom Races and creatures to the game from scratch. You might 
+now go back to the first 2 parts of this tutorial series and improve your creature until it has all the 
+feastures you want.  
+Remember that this tutorial is not exahaustive. Explaining every single possbilitiy would cause the 
+page count of this document to become 3 if not 4 digit. 
+But: With knowledge you gathered here, you can easily adapt and learn the other possiblities by 
+looking at vanilla behaviors or just by trying things out. You will be surprised how much stuff is 
+possible in this ancient engine if you know how to do it. 

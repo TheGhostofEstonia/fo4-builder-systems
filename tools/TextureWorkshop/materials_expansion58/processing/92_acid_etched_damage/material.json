@@ -1,0 +1,82 @@
+{
+  "id": "92",
+  "proposal_id": 127,
+  "slug": "92_acid_etched_damage",
+  "material_key": "acid_etched_damage",
+  "material_name": "Acid-etched Damage",
+  "family": "coated_metal",
+  "roughness_base": 0.77,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 0.6,
+  "relief_amplitude_m": 0.0006,
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Conductive exposed regions use stronger specular; patina, rust and protective coatings are rougher dielectric layers.",
+    "relief_range_m": 0.0006,
+    "roughness_range": [
+      0.623699963092804,
+      0.9363107681274414
+    ],
+    "specular_strength_range": [
+      0.27139225602149963,
+      0.5250000357627869
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+  },
+  "runtime_files": [
+    {
+      "file": "92_acid_etched_damage_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "2f6bb511251b98417a106b9499762f490b4a7b70dc3c8ac774e14d0f35b9ba46"
+    },
+    {
+      "file": "92_acid_etched_damage_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "cc075ce211ea7468cec9cbf1cec59783e933325f098a58be3f375ecd6142510e"
+    },
+    {
+      "file": "92_acid_etched_damage_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "16f491f619af5c0ad99403062d21915dbbeb0282e2c53134cdff3e217fea48ed"
+    }
+  ],
+  "source_sha256": "3d5103a83e66aba1f0b479a474c8ba83e316729b957c10ad7d9a0f5bfe50d7c8",
+  "prompt": "Use case: photorealistic-natural. Original 2048x2048 square tileable game-material BASE COLOR scan. Subject: ACID-ETCHED DAMAGE on old industrial steel. Cold dull gray steel has irregular matte bleached chemical reaction patches, dense tiny etched pinprick pits, ragged branching reaction boundaries, limited brown oxidized contamination and thin fine machining marks. Believable hyperrealistic microscopic material detail, restrained muted Fallout 1-inspired industrial retrofuturism. Full image continuous flat material, front orthographic scan, neutral perfectly even diffuse illumination. Color only: no specular reflections, highlights, strong shadows, AO shading, lighting gradients, perspective, objects, text, border or vignette. Chemical discoloration is mostly flat, physical pits remain small."
+}

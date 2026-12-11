@@ -1,0 +1,12 @@
+{
+  "label": "Install Fallout 4 Weapon Workshop",
+  "state": "installed",
+  "files": [
+    {
+      "path": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\fo4_weapon_workshop\\publish.py",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\addon-install-history\\20261205-085220-5e5f0978\\0.before",
+      "before_sha256": "ace27f9db4a67d33c9c967189c37447dc59e67827fdfb02b71f5645e34b361ef",
+      "after_sha256": "36910276a2c3b60aa0189177d2aaeb9a8e9fae72cf3b7b15b39b932f1ae6f2e1"
+    }
+  ]
+}

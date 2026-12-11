@@ -1,0 +1,154 @@
+[
+ {
+  "file": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\CraneTruck\\Before_Crane_Weathering.blend",
+  "before_mb": 53.64,
+  "status": "unchanged"
+ },
+ {
+  "file": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\CraneTruck\\Truck_CraneTruck_Weathered.blend",
+  "before_mb": 281.45,
+  "status": "unchanged"
+ },
+ {
+  "file": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\DumpTruck\\Before_Dump_Weathering.blend",
+  "before_mb": 131.92,
+  "status": "restored",
+  "problems": [],
+  "missing_images": [
+   "TW | 20_bullet_impact_d.dds",
+   "TW | 20_bullet_impact_n.dds",
+   "TW | 20_bullet_impact_s.dds",
+   "TW | 25_rust_runoff_d.dds",
+   "TW | 25_rust_runoff_n.dds",
+   "TW | 25_rust_runoff_s.dds",
+   "TW | 27_oil_pool_d.dds",
+   "TW | 27_oil_pool_n.dds",
+   "TW | 27_oil_pool_s.dds",
+   "TW | 30_flaked_corrosion_d.dds",
+   "TW | 30_flaked_corrosion_n.dds",
+   "TW | 30_flaked_corrosion_s.dds"
+  ]
+ },
+ {
+  "file": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\DumpTruck\\Truck_DumpTruck_Weathered.blend",
+  "before_mb": 283.04,
+  "status": "unchanged"
+ },
+ {
+  "file": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\FuelTanker\\Before_Tanker_Weathering.blend",
+  "before_mb": 80.0,
+  "status": "restored",
+  "problems": [],
+  "missing_images": [
+   "TW | 08_wood_splits_d.dds"
+  ]
+ },
+ {
+  "file": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\FuelTanker\\Truck_FuelTanker_Weathered.blend",
+  "before_mb": 132.8,
+  "status": "cleaned",
+  "externalised": 0,
+  "purged": 1,
+  "after_mb": 127.45
+ },
+ {
+  "file": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\GarbageTruck\\Before_Garbage_Weathering.blend",
+  "before_mb": 312.62,
+  "status": "restored",
+  "problems": [],
+  "missing_images": [
+   "TW | 01_concrete_spall_d.dds",
+   "TW | 01_concrete_spall_n.dds",
+   "TW | 01_concrete_spall_s.dds",
+   "TW | 05_stone_chips_d.dds",
+   "TW | 05_stone_chips_n.dds",
+   "TW | 05_stone_chips_s.dds",
+   "TW | 18_soil_clods_d.dds",
+   "TW | 18_soil_clods_n.dds",
+   "TW | 18_soil_clods_s.dds",
+   "TW | 20_bullet_impact_d.dds",
+   "TW | 20_bullet_impact_n.dds",
+   "TW | 20_bullet_impact_s.dds",
+   "TW | 25_rust_runoff_d.dds",
+   "TW | 25_rust_runoff_n.dds",
+   "TW | 25_rust_runoff_s.dds",
+   "TW | 27_oil_pool_d.dds",
+   "TW | 27_oil_pool_n.dds",
+   "TW | 27_oil_pool_s.dds",
+   "TW | 30_flaked_corrosion_d.dds",
+   "TW | 30_flaked_corrosion_n.dds",
+   "TW | 30_flaked_corrosion_s.dds",
+   "TW | 38_wind_sand_d.dds",
+   "TW | 38_wind_sand_n.dds",
+   "TW | 38_wind_sand_s.dds",
+   "TW | 41_hazard_stripes_d.dds",
+   "TW | 41_hazard_stripes_n.dds",
+   "TW | 41_hazard_stripes_s.dds"
+  ]
+ },
+ {
+  "file": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\GarbageTruck\\Truck_GarbageTruck_Weathered.blend",
+  "before_mb": 299.8,
+  "status": "cleaned",
+  "externalised": 0,
+  "purged": 9,
+  "after_mb": 262.99
+ },
+ {
+  "file": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\LoggingTrailer\\Before_Trailer_Weathering.blend",
+  "before_mb": 59.2,
+  "status": "cleaned",
+  "externalised": 0,
+  "purged": 80,
+  "after_mb": 50.25
+ },
+ {
+  "file": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\LoggingTrailer\\Truck_Logging_Rebuilt.blend",
+  "before_mb": 80.07,
+  "status": "restored",
+  "problems": [],
+  "missing_images": [
+   "TW | 0103_d.dds.001",
+   "TW | 0103_n.dds.001",
+   "TW | 0103_s.dds.001"
+  ]
+ },
+ {
+  "file": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\LoggingTrailer\\Truck_Logging_Weathered.blend",
+  "before_mb": 66.95,
+  "status": "unchanged"
+ },
+ {
+  "file": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\Truck_PostApocalyptic.blend",
+  "before_mb": 58.95,
+  "status": "unchanged"
+ },
+ {
+  "file": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\Truck_before_weathering.blend",
+  "before_mb": 0.85,
+  "status": "cleaned",
+  "externalised": 0,
+  "purged": 1,
+  "after_mb": 0.8
+ },
+ {
+  "file": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\Truck_prepared.blend",
+  "before_mb": 1.51,
+  "status": "unchanged"
+ },
+ {
+  "file": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\Truck_ready_to_paint.blend",
+  "before_mb": 8.15,
+  "status": "unchanged"
+ },
+ {
+  "file": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\Truck_repaired.blend",
+  "before_mb": 2.26,
+  "status": "unchanged"
+ },
+ {
+  "file": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\Truck_trial.blend",
+  "before_mb": 2.24,
+  "status": "unchanged"
+ }
+]

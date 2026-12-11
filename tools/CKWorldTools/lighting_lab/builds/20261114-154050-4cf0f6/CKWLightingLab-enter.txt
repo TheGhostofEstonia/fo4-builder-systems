@@ -1,0 +1,4 @@
+; CKWorldTools isolated lighting fixture. Use in a disposable test session; do not save.
+coc CKWLightingLab
+set timescale to 0
+set gamehour to 12

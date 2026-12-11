@@ -1,0 +1,147 @@
+{
+  "version": [
+    2,
+    3,
+    0
+  ],
+  "stencils": [
+    {
+      "id": "01",
+      "name": "Concrete spall",
+      "unique": true,
+      "black_border": true,
+      "loaded": true
+    },
+    {
+      "id": "02",
+      "name": "Asphalt fissures",
+      "unique": true,
+      "black_border": true,
+      "loaded": true
+    },
+    {
+      "id": "03",
+      "name": "Plaster peeling",
+      "unique": true,
+      "black_border": true,
+      "loaded": true
+    },
+    {
+      "id": "04",
+      "name": "Brick mortar fractures",
+      "unique": true,
+      "black_border": true,
+      "loaded": true
+    },
+    {
+      "id": "05",
+      "name": "Stone granular chips",
+      "unique": true,
+      "black_border": true,
+      "loaded": true
+    },
+    {
+      "id": "06",
+      "name": "Limestone pits",
+      "unique": true,
+      "black_border": true,
+      "loaded": true
+    },
+    {
+      "id": "07",
+      "name": "Slate lamina splits",
+      "unique": true,
+      "black_border": true,
+      "loaded": true
+    },
+    {
+      "id": "08",
+      "name": "Wood longitudinal splits",
+      "unique": true,
+      "black_border": true,
+      "loaded": true
+    },
+    {
+      "id": "09",
+      "name": "Endgrain checks",
+      "unique": true,
+      "black_border": true,
+      "loaded": true
+    },
+    {
+      "id": "10",
+      "name": "Rust pitting",
+      "unique": true,
+      "black_border": true,
+      "loaded": true
+    },
+    {
+      "id": "11",
+      "name": "Brushed metal scratches",
+      "unique": true,
+      "black_border": true,
+      "loaded": true
+    },
+    {
+      "id": "12",
+      "name": "Hammered metal dents",
+      "unique": true,
+      "black_border": true,
+      "loaded": true
+    },
+    {
+      "id": "13",
+      "name": "Chipped paint islands",
+      "unique": true,
+      "black_border": true,
+      "loaded": true
+    },
+    {
+      "id": "14",
+      "name": "Ceramic glaze crazing",
+      "unique": true,
+      "black_border": true,
+      "loaded": true
+    },
+    {
+      "id": "15",
+      "name": "Rubber stress cracks",
+      "unique": true,
+      "black_border": true,
+      "loaded": true
+    },
+    {
+      "id": "16",
+      "name": "Leather creases",
+      "unique": true,
+      "black_border": true,
+      "loaded": true
+    },
+    {
+      "id": "17",
+      "name": "Woven fabric and fray",
+      "unique": true,
+      "black_border": true,
+      "loaded": true
+    },
+    {
+      "id": "18",
+      "name": "Soil clods",
+      "unique": true,
+      "black_border": true,
+      "loaded": true
+    },
+    {
+      "id": "19",
+      "name": "Moss colonies",
+      "unique": true,
+      "black_border": true,
+      "loaded": true
+    }
+  ],
+  "count": 19,
+  "picker_preserves_brush_settings": true,
+  "presets_explicit_direction_aware": true,
+  "paint_mask_unchanged": true,
+  "save_reopen_packed": true
+}

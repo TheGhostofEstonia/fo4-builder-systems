@@ -1,0 +1,38 @@
+{
+  "periodSeconds": 9.0,
+  "samples": 37,
+  "baseBounds": [
+    -331,
+    -321,
+    -20,
+    309,
+    331,
+    558
+  ],
+  "geometryPoseMaxDisplacementUnits": 27.545,
+  "seamErrorUnits": 0.0,
+  "havokPayloadSHA256": "c3b30c264169d9d4659cabb5402ed0de71ff3406bed70090d1caad1002af4218",
+  "camera": {
+    "reference": "MoonGardenCherry01",
+    "group": "Spray02_Blossoms",
+    "vertex": 712,
+    "meshPoint": [
+      -127.0625,
+      312.75,
+      398.25
+    ],
+    "target": [
+      -89.71,
+      -2576.65,
+      409.94
+    ],
+    "eye": [
+      13.91,
+      -2698.56,
+      394.94
+    ],
+    "yaw": 319.64,
+    "pitch": -5.36,
+    "tipTravelPeakToPeakUnits": 38.197
+  }
+}

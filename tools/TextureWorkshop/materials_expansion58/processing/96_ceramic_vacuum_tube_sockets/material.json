@@ -1,0 +1,82 @@
+{
+  "id": "96",
+  "proposal_id": 144,
+  "slug": "96_ceramic_vacuum_tube_sockets",
+  "material_key": "ceramic_vacuum_tube_sockets",
+  "material_name": "Ceramic Vacuum-tube Sockets",
+  "family": "electronics",
+  "roughness_base": 0.54,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 0.45,
+  "relief_amplitude_m": 0.007,
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Pale ceramic socket rims above recessed contact holes; metallic contacts have stronger specular.",
+    "relief_range_m": 0.007,
+    "roughness_range": [
+      0.30000001192092896,
+      0.7749999761581421
+    ],
+    "specular_strength_range": [
+      0.20000000298023224,
+      0.75
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+  },
+  "runtime_files": [
+    {
+      "file": "96_ceramic_vacuum_tube_sockets_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "44b7245c16b97780fb25d4b015bbf49965f8dbc2bafd528b831342864fcb7f0d"
+    },
+    {
+      "file": "96_ceramic_vacuum_tube_sockets_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "06aae5b29e9c62d0f3861e7404ceecd7ac491cda117cc3a82aec5e36869e6859"
+    },
+    {
+      "file": "96_ceramic_vacuum_tube_sockets_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "59396f7d0b04bc8e3c373c773ba2c0a2e06bec8ffb1a71c2b0bf204e91329b59"
+    }
+  ],
+  "source_sha256": "f43d12c8a64dbc59adfed692c3b52b227bfe4becb7a23610097a1cccde4a07d5",
+  "prompt": "Use case: photorealistic-natural. Create original 2048x2048 square tileable game-material BASE COLOR texture: a dense regular repeating array of aged CERAMIC VACUUM-TUBE SOCKETS mounted flush in dark charcoal industrial metal. Four columns by four rows of circular ivory ceramic octal sockets; each has eight small dark metal contact openings around a central keyed opening. Fine ceramic crazing, light brown heat staining near holes, dusty dull contact metal, subtle worn mounting hardware. Hyperrealistic 1940s industrial retrofuturism and grounded Fallout 1-inspired decay, mechanically consistent repeat pattern. Orthographic exact front view, flat surface crop continuing at all edges; no tubes installed, no projecting wires. Uniform neutral diffuse illumination. Color only, no strong shadow, AO, shiny reflections, perspective, vignette, border, text, numbers, logo or standalone product photograph."
+}

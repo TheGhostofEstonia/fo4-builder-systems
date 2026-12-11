@@ -1,0 +1,80 @@
+{
+  "id": "27",
+  "slug": "GAZ51_27_Military_Bleached_Canvas",
+  "family": "textile",
+  "roughness_base": 0.97,
+  "relief_amplitude_m": 0.0007,
+  "physical_tile_size_m": 0.25,
+  "use": "Sun-bleached canvas canopy from the first reference",
+  "subject": "Very weathered pale gray khaki cotton duck canvas #aaa994, densely woven visible fibers, irregular soft faded stains and tiny brown specks, abraded fuzzy yarns, subdued gray olive beige truck tarpaulin. Laid flat and taut. No folds, seams, stitching, eyelets, holes, ropes or objects.",
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "delivered_dimensions": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "prompt": "Use case: photorealistic-natural. Asset: one seamless square 2048x2048 BASE COLOR texture for painting an old military GAZ-51 truck. Very weathered pale gray khaki cotton duck canvas #aaa994, densely woven visible fibers, irregular soft faded stains and tiny brown specks, abraded fuzzy yarns, subdued gray olive beige truck tarpaulin. Laid flat and taut. No folds, seams, stitching, eyelets, holes, ropes or objects. Straight-on orthographic close surface scan filling every edge, even flat neutral diffuse illumination. No directional shadows, reflections or baked highlights. No perspective, truck shape, hardware, bolts, panel seams, text, markings, watermarks, borders or collage. Physically plausible fine surface detail with restrained wear. Seamlessly repeatable edges. Color map only.",
+  "map_method": {
+    "method": "Material-aware artistic estimates, not measured PBR or photogrammetry.",
+    "normal_convention": "DirectX tangent normals: X right, Y down; BC5 RG with positive reconstructed Z.",
+    "height_range_m": [
+      -0.00016916825552470982,
+      7.030107371974736e-05
+    ],
+    "normal_min_z": 0.875950038433075,
+    "roughness_range": [
+      0.9700000286102295,
+      0.9900000095367432
+    ],
+    "specular_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ]
+  },
+  "runtime_files": [
+    {
+      "file": "gaz51_27_military_bleached_canvas_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "4050b3cb1cc4f1478730d232c9eff01b27ee64a7e278c1504fe4f60367239c28"
+    },
+    {
+      "file": "gaz51_27_military_bleached_canvas_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "b534902529ae0110d716bf5cc7a68e8f4ce96438839617bd31c6db87e88ea489"
+    },
+    {
+      "file": "gaz51_27_military_bleached_canvas_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "7adf611ae1e75b384de5ecc7cc3d5eef0acddfd97900344fbb55cad51b23f08c"
+    }
+  ]
+}

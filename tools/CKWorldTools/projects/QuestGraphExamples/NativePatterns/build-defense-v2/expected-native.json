@@ -1,0 +1,295 @@
+{
+  "schema": 1,
+  "plugin": "CKWTPatternDefense.esp",
+  "masters": [
+    "Fallout4.esm"
+  ],
+  "form_id": 16779264,
+  "quest": {
+    "editor_id": "CKWTPatternDefense",
+    "title": "Native Defense Example",
+    "priority": 80,
+    "type": 7,
+    "start_game_enabled": false,
+    "run_once": true
+  },
+  "stages": [
+    {
+      "index": 10,
+      "log": "Keep the defender alive for fifteen seconds.",
+      "start": true,
+      "complete": false,
+      "fail": false
+    },
+    {
+      "index": 100,
+      "log": "The defender survived.",
+      "start": false,
+      "complete": true,
+      "fail": false
+    },
+    {
+      "index": 200,
+      "log": "The defender was lost.",
+      "start": false,
+      "complete": false,
+      "fail": true
+    }
+  ],
+  "objectives": [
+    {
+      "index": 10,
+      "text": "Keep the defender alive for 15 seconds",
+      "targets": [
+        1
+      ]
+    }
+  ],
+  "aliases": [
+    {
+      "id": 0,
+      "name": "Player",
+      "fill": {
+        "kind": "reference",
+        "form": 20
+      },
+      "optional": false
+    },
+    {
+      "id": 1,
+      "name": "CKWTPDefenseDefender",
+      "fill": {
+        "kind": "reference",
+        "form": 16779281
+      },
+      "optional": false,
+      "allow_dead": true
+    },
+    {
+      "id": 2,
+      "name": "CKWTPDefenseAttackerOne",
+      "fill": {
+        "kind": "reference",
+        "form": 16779297
+      },
+      "optional": false,
+      "allow_dead": true
+    },
+    {
+      "id": 3,
+      "name": "CKWTPDefenseAttackerTwo",
+      "fill": {
+        "kind": "reference",
+        "form": 16779299
+      },
+      "optional": false,
+      "allow_dead": true
+    }
+  ],
+  "fragment_script": {
+    "name": "CKWT_CKWTPatternDefens_67963246_Q",
+    "properties": [],
+    "fragments": [
+      {
+        "stage": 10,
+        "index": 0,
+        "name": "Fragment_Stage_0010_Item_00"
+      },
+      {
+        "stage": 100,
+        "index": 0,
+        "name": "Fragment_Stage_0100_Item_00"
+      },
+      {
+        "stage": 200,
+        "index": 0,
+        "name": "Fragment_Stage_0200_Item_00"
+      }
+    ]
+  },
+  "alias_scripts": {
+    "0": [
+      {
+        "name": "CKWT_CKWTPatternDefens_67963246_T943f",
+        "properties": []
+      }
+    ]
+  },
+  "native": {
+    "quest_flags": 256,
+    "stage_flags": {
+      "10": 2,
+      "100": 0,
+      "200": 0
+    },
+    "objective_flags": {
+      "10": 0
+    },
+    "target_flags": [
+      {
+        "objective": 10,
+        "alias": 1,
+        "flags": 0,
+        "keyword": 0
+      }
+    ],
+    "alias_flags": {
+      "0": 0,
+      "1": 16,
+      "2": 16,
+      "3": 16
+    },
+    "extra_subrecords": [],
+    "other_records": [
+      "NPC_",
+      "NPC_",
+      "NPC_",
+      "WRLD",
+      "CELL",
+      "ACHR",
+      "ACHR",
+      "ACHR"
+    ],
+    "base_scripts": [],
+    "delay_time": 0.0,
+    "next_alias_id": 4
+  },
+  "companion_records": [
+    {
+      "signature": "ACHR",
+      "form": 16779281,
+      "flags": 1024,
+      "payload_sha256": "251929657dc55aeaae4da38ae2a6d26891c7f7455ab8be9452d93e391eed69dc",
+      "groups": [
+        [
+          "57524c44",
+          0
+        ],
+        [
+          "3c000000",
+          1
+        ],
+        [
+          "a28a0100",
+          6
+        ],
+        [
+          "a28a0100",
+          8
+        ]
+      ]
+    },
+    {
+      "signature": "ACHR",
+      "form": 16779297,
+      "flags": 1024,
+      "payload_sha256": "27b74a8e832ca2a4c73c04d1f26a5a072f95e186e6790f78b97f7a02f73eabe3",
+      "groups": [
+        [
+          "57524c44",
+          0
+        ],
+        [
+          "3c000000",
+          1
+        ],
+        [
+          "a28a0100",
+          6
+        ],
+        [
+          "a28a0100",
+          8
+        ]
+      ]
+    },
+    {
+      "signature": "ACHR",
+      "form": 16779299,
+      "flags": 1024,
+      "payload_sha256": "27af1e7c1bdd91e0622ba3e00379141728a653a954b10a70292830d45ab5d41a",
+      "groups": [
+        [
+          "57524c44",
+          0
+        ],
+        [
+          "3c000000",
+          1
+        ],
+        [
+          "a28a0100",
+          6
+        ],
+        [
+          "a28a0100",
+          8
+        ]
+      ]
+    },
+    {
+      "signature": "CELL",
+      "form": 101026,
+      "flags": 1024,
+      "payload_sha256": "68122f89f1fb6cfecc052b58c6431cf4f22ef000ec0dd8bd49f2669191fb58c7",
+      "groups": [
+        [
+          "57524c44",
+          0
+        ],
+        [
+          "3c000000",
+          1
+        ]
+      ]
+    },
+    {
+      "signature": "NPC_",
+      "form": 16779280,
+      "flags": 0,
+      "payload_sha256": "4de35609d179bd27e38fe64dea722799f3d78a2c936d25ecf31691de24079a6c",
+      "groups": [
+        [
+          "4e50435f",
+          0
+        ]
+      ]
+    },
+    {
+      "signature": "NPC_",
+      "form": 16779296,
+      "flags": 0,
+      "payload_sha256": "14b05c98a897bfff3f867a4f4c393f8ab7abe0e872efc962979dcd9829485fe3",
+      "groups": [
+        [
+          "4e50435f",
+          0
+        ]
+      ]
+    },
+    {
+      "signature": "NPC_",
+      "form": 16779298,
+      "flags": 0,
+      "payload_sha256": "7e281fa3c8480ff8652781de784404c191fdba3ae5ad3399a222ed5004968f3c",
+      "groups": [
+        [
+          "4e50435f",
+          0
+        ]
+      ]
+    },
+    {
+      "signature": "WRLD",
+      "form": 60,
+      "flags": 16384,
+      "payload_sha256": "e606d916a272fd5428ec08068bd18abd639c7b6234103d8178ee938a6f5667a6",
+      "groups": [
+        [
+          "57524c44",
+          0
+        ]
+      ]
+    }
+  ]
+}

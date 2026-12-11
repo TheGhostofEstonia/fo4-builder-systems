@@ -1,0 +1,82 @@
+{
+  "id": "50",
+  "proposal_id": 1,
+  "slug": "50_board_formed_concrete",
+  "material_key": "board_formed_concrete",
+  "material_name": "Board-formed Concrete",
+  "family": "mineral",
+  "roughness_base": 0.88,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 1.2,
+  "relief_amplitude_m": 0.006,
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Local stone/aggregate crowns above narrow recesses; color hue does not determine height.",
+    "relief_range_m": 0.006,
+    "roughness_range": [
+      0.871999979019165,
+      0.9449999928474426
+    ],
+    "specular_strength_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+  },
+  "runtime_files": [
+    {
+      "file": "50_board_formed_concrete_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "20e932dcfc95cb758dac50f4af4bf937a22591ccea9fa59090e78da8c721c664"
+    },
+    {
+      "file": "50_board_formed_concrete_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "e9ccfdc5ea6dcbc3c926ecd0c3d837471211e3f935c8ddac479464638429eaa9"
+    },
+    {
+      "file": "50_board_formed_concrete_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "07734c6017803ce4c275aa4252dc4719fa68d471a09711f44b35e9afe58cb745"
+    }
+  ],
+  "source_sha256": "8d38150ca058e8f8043cc2fb0bbeb67ccf194bf7e9f720726dd02c0bfdb61cf0",
+  "prompt": "Use case: photorealistic-natural. Create one original hyperrealistic game-material BASE COLOR texture of aged BOARD-FORMED CONCRETE. Square 2048x2048. Orthographic straight-on scan of a continuous concrete surface filling every edge, horizontal timber shuttering grain impressed into dusty cement, shallow offset board seams, faint knot impressions, mineral grain, small air pores, slight old water discoloration. Muted warm gray and beige, grounded late-industrial retrofuturism inspired by Fallout 1 without copying assets. Physically plausible dense microdetail, restrained weathering. Even flat neutral diffuse illumination; color only, no strong directional shadows, no baked specular highlights, no perspective, no border, text, logo, objects or collage. Seamlessly repeatable edges."
+}

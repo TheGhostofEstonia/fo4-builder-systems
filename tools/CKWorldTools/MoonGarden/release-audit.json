@@ -1,0 +1,3627 @@
+{
+  "time_utc": "2026-12-05T16:54:33.381951+00:00",
+  "mode": "installed",
+  "passed": true,
+  "errors": [],
+  "files": 416,
+  "sha256": {
+    "f4se/plugins/moongardenruntime.dll": "fae6354212c16f7f04514d76b62dafed9fd985bba80187d1f11263dca490ed9a",
+    "materials/moongarden/agedbronze.bgsm": "ea8aaba6cc88a0e0c3361252c2770cfc2c5061fb461b93397bebcb6e177105b1",
+    "materials/moongarden/blackenediron.bgsm": "b39362f79d956b40699c7b6cb400bda24c03bd460baf204bb1ac4f4fd3b89904",
+    "materials/moongarden/cherrybark.bgsm": "8b12a9fa326bc116b0579d28181568f34c91e8c1a9f24f91ab435078d1fa5b8e",
+    "materials/moongarden/cherrycrown.bgsm": "524851a7599465037a65cbcdbeec62d5d5797bb001a99ce5ef866a318dce4c05",
+    "materials/moongarden/flora/meadowbotanicals.bgsm": "96e52fcbdd634557a4d8878e2add853c569bec798eff60b1cebc28aeafb0f8e6",
+    "materials/moongarden/flora/woodland/woodland.bgsm": "af7406c04733911efffa8db18bfe8a7b53b177c094211c40ec1c15b0b311d4a3",
+    "materials/moongarden/forest/forestbloom.bgsm": "7d3664d67c4d2232309b31d596d8ea4b39f98e01b523a76fb2311d522dc2c296",
+    "materials/moongarden/forest/forestfloor.bgsm": "7fd2d41f32c897a20d38dac9114ff15b288e482314b2cd4b0f533d49f78c326b",
+    "materials/moongarden/forest/piceabark.bgsm": "b1fc0316eb4f6d716463be47e54f67ecc465d685f1ac0757121d13c903b856e4",
+    "materials/moongarden/forest/piceaneedles.bgsm": "31781b6a48a32f86da1db753107f60c722c82a5c5aff780dc354a3916835c73b",
+    "materials/moongarden/ironwork/chasedsilver.bgsm": "f2fc746f8748b066042f2f02df801cf3604f929812d69bbc610ce585ddec7bab",
+    "materials/moongarden/ironwork/chimneyglass.bgsm": "1e8ff99264341e6cdd3930a0c7d064789399d879859deb7ebbdd095b98934875",
+    "materials/moongarden/ironwork/hammeredroof.bgsm": "c6c432944396882f5082a2ebfa78fa055a0c4e3ecf797e88bef1cece6d87a805",
+    "materials/moongarden/ironwork/mantle.bgsm": "0b2a1e646982fde1200c4171514beed476da209d156b2f8afddaba7a24fd11f2",
+    "materials/moongarden/ironwork/opal.bgsm": "a41edb2026a2ecedcf4055f4b971bcfe51055deeddc66e5456f649a33675bf03",
+    "materials/moongarden/ironwork/promenadeinlay.bgsm": "0c89efd52f561cc44b7d851ae39b4cd100ad5cd56e49acb82b9ac8363acec17a",
+    "materials/moongarden/ironwork/seedglass.bgsm": "9c8e818fd261a427dddd22a349b1643f18e212e1f8f75367ebece0e3e07b7cb5",
+    "materials/moongarden/lanternwashi.bgsm": "32aaabc374cb8410ef276a85abd8cdc9c897f59443fc4fbb337f75941c9d150f",
+    "materials/moongarden/mosscarpet.bgsm": "eafd34a489ec53eb49d15ed7f7734f75345ff84ca1710fd42ea7391e608b4f9b",
+    "materials/moongarden/rivercobble.bgsm": "79c476fff5b10c2edfc9b819f5df710fa844a03e94886791302f98e563a07ab5",
+    "materials/moongarden/shrine/basalt.bgsm": "0707d680b701eed719543d969b837b180140d5b9330b598ad988867a695221e2",
+    "materials/moongarden/shrine/bronze.bgsm": "8c068d114258abb7b1b6eb7bc209d2a95c984d793e9939b1d53aef10d25f7d97",
+    "materials/moongarden/shrine/crystal.bgsm": "68962f872b5095482115acfc525178f6a0984b9b2ba3408333d17f693edc346e",
+    "materials/moongarden/shrine/foliage.bgsm": "107e7cdae31c9bc9b3df4fd2776635d58fd3d85612bb4e847ba1a99fb05bb488",
+    "materials/moongarden/shrine/fur.bgsm": "2c6efccb46e63fc0a8d133f1b9d4f5dc4b89efa1e3e6fd629085ad75a55fb174",
+    "materials/moongarden/shrine/garnet.bgsm": "9facec83f0b9f14804440961424fe51b9483aa505e825faf610389404f38ccef",
+    "materials/moongarden/shrine/gold.bgsm": "14832c9a3b5531ca9c13d1ae068ed3565ea0bf926fd790e6cadb644569e12155",
+    "materials/moongarden/shrine/granite.bgsm": "adfa59c938ab04d7b886cb1fb93de6aa085df7dc075461f0c28e3e6419af9dd6",
+    "materials/moongarden/shrine/onyx.bgsm": "7efba9fc509b875275ac338394d46bd583a518bc5a7f42a70ae831fcac3cd1d5",
+    "materials/moongarden/shrine/velour.bgsm": "a48a5fc6f75547e02e68181d15a4c5284515c6e60326eec9986e1e2c2514c011",
+    "materials/moongarden/shrine/water.bgsm": "f3c78466353ce9293b8ecfe040eb5cb24cb71e74e2a1a9565c8c4b3d74b055fe",
+    "materials/moongarden/underleaf.bgsm": "acf941438803503c325820adcb5baafea598985a1cb095acfb29798da6d25c36",
+    "meshes/moongarden/fireflies.nif": "e274e12db1df312d27c47dc569279f47600603027d12be8b70c547f367ee86ba",
+    "meshes/moongarden/flora/achilleamillefolium.nif": "61505634a4e15b17d5f7060aee3c9fa680f8cb5a6656a0c9d266c30903934924",
+    "meshes/moongarden/flora/achilleamillefoliumb.nif": "8c93d1981d5e1877b1a434cff33e47e443852a721c3887b91a627821b5099042",
+    "meshes/moongarden/flora/alliumursinum.nif": "ce11ff0dafb2d4282de489261de5a7f506a80f312d18807c13b0598cd32cacea",
+    "meshes/moongarden/flora/anemonenemorosa.nif": "cf33b8daa20697fad158153cd603e0d1c528f71711a5dc872e00f8de00546e90",
+    "meshes/moongarden/flora/bellisperennis.nif": "096c9d52083b82108f7f2e3e8ab47b33b399e3f478cd654fafca77fd279ee2b2",
+    "meshes/moongarden/flora/bellisperennisb.nif": "4921815227d3154b3b57aa724265d6796e00c9d9c1724fea450294f2c70574d5",
+    "meshes/moongarden/flora/centaureacyanus.nif": "b98528611fc6cbdb01340a69eee0e6c260c8e0effdf6ef5909c842baa3575176",
+    "meshes/moongarden/flora/centaureacyanusb.nif": "607c9eee0716d5cc55463464f3287eac051990dfcdfb9f45eb5714101f27ea71",
+    "meshes/moongarden/flora/centaureanigra.nif": "95b034fcb26470dd8d1a9c05262b484781c5a79f05eb33cfe71604d2d34dd99c",
+    "meshes/moongarden/flora/centaureanigrab.nif": "0dd8fa18bd129ec0ab243cded8e6f4d6ef3617bcd4e1e1bbe7e5b2b3d3b920db",
+    "meshes/moongarden/flora/digitalispurpurea.nif": "0c73ba81047413ade8c3bcf36bd6170f9cdea01c164f3a90622b3986f4c33bdc",
+    "meshes/moongarden/flora/dryopterisfilixmas.nif": "c97212a9d65889577280314dc04c5ed5c671e48215f64020175fc50e69a0747c",
+    "meshes/moongarden/flora/filipendulaulmaria.nif": "88d238853e4f70b3b2c7c761075949b5b5376128bf50a9636d88b8741680dc8f",
+    "meshes/moongarden/flora/hyacinthoidesnonscripta.nif": "3749d7867ebc8b94950908b369832c1c54c4cd50bd546a9235539eeb41fc5f45",
+    "meshes/moongarden/flora/irispseudacorus.nif": "7b23f9045b50fe230590afafefa4363c708fad158e74845154500f9737081c00",
+    "meshes/moongarden/flora/leucanthemumvulgare.nif": "f81f0369f2c41010add14641030edf217fad3d2145a2efbce1a5e59517e6523d",
+    "meshes/moongarden/flora/leucanthemumvulgareb.nif": "0285ee15e72fe4d6d038189458fb65ab4c34fa45daceeb792ccb46989fbba633",
+    "meshes/moongarden/flora/lotuscorniculatus.nif": "dfb911a07d3c602dbfb5a2eaba178261403d0086d2dd0997a59d28fb84f7de7c",
+    "meshes/moongarden/flora/lotuscorniculatusb.nif": "2291e44a1887a345b9cc22264814076a8b0b342b94eeea646e3d1bfcf9b0ef3a",
+    "meshes/moongarden/flora/myosotisscorpioides.nif": "5d174dae203d8b9228382cdb11ef32cdcbbccd365a29bf1ce9490a8da1be940f",
+    "meshes/moongarden/flora/papaverrhoeas.nif": "11aee12e28a20f2d1e7fbe74e8a3ea9386b2026f6615b2cf55024550272acba8",
+    "meshes/moongarden/flora/papaverrhoeasb.nif": "446b23875deb570e724ce7720ce61c8eac53f99daefd394617d5716942c5f919",
+    "meshes/moongarden/flora/primulaveris.nif": "6adeb92c80b659df985b3f048455d8b01c162e71d20892b31f1d064b6dc7ace7",
+    "meshes/moongarden/flora/primulaverisb.nif": "0d64a054306c97a513bfeb2d07c3f260564e53d11cba9fe636b8a6b618c65509",
+    "meshes/moongarden/flora/primulavulgaris.nif": "e8ab821e04681c37a18f22d8bdaec0a3bd08f57e78e95e080faf34754f78e3d6",
+    "meshes/moongarden/flora/ranunculusacris.nif": "8832eb37e37a1e71598d55f38b35c452069fa29961bd62400055dcd69478787f",
+    "meshes/moongarden/flora/ranunculusacrisb.nif": "660cadf722beaa313db0b4ab3617a65d3b0b47ea88997d2baa7720772f4b6680",
+    "meshes/moongarden/flora/trifoliumpratense.nif": "335b8378978cd13e88142140c60c2937397db0cf33f6c70cb9dc8caf6dc41302",
+    "meshes/moongarden/flora/trifoliumpratenseb.nif": "38ad8a9c92cb9b7b16193028652c3996f845a8d80f5050841e5fd066775ae3cf",
+    "meshes/moongarden/flora/violaodorata.nif": "1b2282d20128d2eaf957da4c1d43689ac6bba0e3a4729ecc69243bc7ee82b46f",
+    "meshes/moongarden/floweringcherry.nif": "f156869b1829425e415b77b20a64c0f6577d5782c1a75a5e4e1fa14ca06e4602",
+    "meshes/moongarden/forest/amethystdeceiver.nif": "7bbd0bf3e03beefcd317f9cf6ef5f277cd1ed7076164ab2438c08a12b199eb4c",
+    "meshes/moongarden/forest/chanterelle.nif": "506079358cbc424b22358101fc6c34e278694ee6596a22a3517112adb2adc6f5",
+    "meshes/moongarden/forest/flyagaric.nif": "22605e821c43af0b658f0d1cac9831e8867dcba255493e9b7d9aaf5de354fe18",
+    "meshes/moongarden/forest/grass/woodgrass00.nif": "9542d805cad86b2892a9accc7ff9aebeab02e881f88337d4975c85630a413012",
+    "meshes/moongarden/forest/grass/woodgrass01.nif": "1d07551ac314ce4ff50f59f277dc3605fc6140cd3b1fcbd91f343cced5639de1",
+    "meshes/moongarden/forest/grass/woodgrass02.nif": "a83ccc3e6e6149ee2203de038b11b99ac2173589372ad09a44dda4e40b16873c",
+    "meshes/moongarden/forest/grass/woodgrass03.nif": "48e8aca3587272901ba3deaffb5acc5b583a257aa4ce3ebff8644dc8ab8e5b63",
+    "meshes/moongarden/forest/grass/woodgrass04.nif": "62ad73975946572d178f7a7f6d3c79dc03b545209b59b1c2c48fa35aca6b3c3b",
+    "meshes/moongarden/forest/grass/woodgrass05.nif": "281528fa51a2d3ab9b6a06b0ec5a8586a02e50bf50c7d14a9cafef8100e6876c",
+    "meshes/moongarden/forest/grass/woodgrass06.nif": "73f71e97775a1d5bda78771061a32d1481837d374869beef05902f2dcac52784",
+    "meshes/moongarden/forest/grass/woodgrass07.nif": "936682fcd728ab891c617bb83206121fe7e5f7e75b1bcc4a8cc4fd299424d67d",
+    "meshes/moongarden/forest/grass/woodgrass10.nif": "9cd6c1aea386186284ceca01dc29bef5a907da561daa7cde9854ae072c4cf73e",
+    "meshes/moongarden/forest/grass/woodgrass11.nif": "abd4d2504ba689545921b95ddb966ab5e690bfbbe9287de6e5a12b4da0e3a949",
+    "meshes/moongarden/forest/grass/woodgrass12.nif": "84a91ab6bbf01e87bf3634311c71b4e18c90f85dd43f7c92f4812af2e0456f63",
+    "meshes/moongarden/forest/grass/woodgrass13.nif": "2a214c1e0626ab7b8e5d1c13e3fa7c77c9c89fbd503e97add711ce227580b3da",
+    "meshes/moongarden/forest/grass/woodgrass14.nif": "f23a20e711134fa04afc3988fdf8c308c489bd3d01be2e0d55a9dbb9d6b33961",
+    "meshes/moongarden/forest/grass/woodgrass15.nif": "ed497866abcf687e91e86b9f6cb42022948952f0e7286eeb8aedc0a4c3c36725",
+    "meshes/moongarden/forest/grass/woodgrass16.nif": "5fe51a6bdd28ec0cca0f967453d0614cbf32aa785dc0c9299d2cbf129c9ba61d",
+    "meshes/moongarden/forest/grass/woodgrass17.nif": "8d64b6920fe493a9073fd9522141f5809f0644885b9afe3d9baafe7993d4ca20",
+    "meshes/moongarden/forest/grass/woodgrass20.nif": "dfbd7c954397f9877d1a9ee510058888a7043885bef5564bda70176d92c8bb8f",
+    "meshes/moongarden/forest/grass/woodgrass21.nif": "f8c74bacfa3272fe1b65a4dc145a868da208245813d8bdc7381ff009713083f3",
+    "meshes/moongarden/forest/grass/woodgrass22.nif": "737fd0996d53bc9b71f9b77d5facf6907df68c61bd0405477a68ee96fe66b46c",
+    "meshes/moongarden/forest/grass/woodgrass23.nif": "63d989071e61e838a7089c92c7bd40c6272657d03eb66207e6499c9c8bb6e56e",
+    "meshes/moongarden/forest/grass/woodgrass24.nif": "95ddc239f579c2d8568b5db6a3466046f64dca476fd539dfa916840d59f1a4b3",
+    "meshes/moongarden/forest/grass/woodgrass25.nif": "444bbc1dbab3d3a72828ce03ce2af2edb378b939b5b5ce52d1dc79773a5b2f88",
+    "meshes/moongarden/forest/grass/woodgrass26.nif": "5dc4ae2cadbce1dbbca1639ebdf18183732a4c35c8bea38b12ca9cccb5dfd2b8",
+    "meshes/moongarden/forest/grass/woodgrass27.nif": "8f62e09a6f76a5ecba5fc758505a7672b8434c8893855dbc486372b36e92dad5",
+    "meshes/moongarden/forest/grass/woodgrass30.nif": "ec12a173b91af7ccb4a5629f62e4e126d4eeb78109e9c485d63448b9415a6d74",
+    "meshes/moongarden/forest/grass/woodgrass31.nif": "2bd1db5c2d5ec348ae7efa2ed4530f07c71e3ba7fe4f0d9293c0af4d035241e0",
+    "meshes/moongarden/forest/grass/woodgrass34.nif": "cac5e00c14d7d4c28e8cc75f23918263ac694f698894f340c8dcab3a05a39615",
+    "meshes/moongarden/forest/grass/woodgrass35.nif": "83b6312651d92f4fb199b2abc63c06eef5cf44a472ab6fc4fad8f04799cf9f83",
+    "meshes/moongarden/forest/grass/woodgrass36.nif": "97cfe5c6799369b99c76f5b568db3a81309114668d280dc9c34f9804fc1e0d04",
+    "meshes/moongarden/forest/grass/woodgrass37.nif": "eb50d592e46ebc3a87b8875ccd089e33139b3211f548817c334ac9a1c0e45c12",
+    "meshes/moongarden/forest/grass/woodgrass40.nif": "baac5e77b6ed9c206d77217e813f19bdf1628be20c4358fa57c7c98783b0bc6c",
+    "meshes/moongarden/forest/grass/woodgrass41.nif": "a56530a40edbcbea7a64534eec4678a54b0e92233e0de27fd75163b48b534553",
+    "meshes/moongarden/forest/grass/woodgrass44.nif": "5f745f83cd0a1fb56bf28e0d917dabe5c985efac7dad478bf5888a30b0708320",
+    "meshes/moongarden/forest/grass/woodgrass45.nif": "43d86d8db739e191ae4036a9a1424b66d1e795474f2cdc259daa68ee6a7f3413",
+    "meshes/moongarden/forest/grass/woodgrass46.nif": "81da6481f8c3ec620a85ebc7405b5b1d0157b7917df0012deb3c55bee9f9d766",
+    "meshes/moongarden/forest/grass/woodgrass47.nif": "51fd0072a8bf44eeba12336484ee248d7ede9793f8e59405aaa29bb2004dddb8",
+    "meshes/moongarden/forest/grass/woodgrass50.nif": "c85034b76b3a87bc97506eb5610ea5fc4615dc41f99ac68bbd1bf17eeae4582c",
+    "meshes/moongarden/forest/grass/woodgrass51.nif": "9ba7fc7e996c18957ccbd6604135d0e15e7b95ae5c01cf59be47d69ae7170928",
+    "meshes/moongarden/forest/grass/woodgrass52.nif": "9fa37c16cf4fceb90a7c21d018c1741c6d68f24e2c9bd36f8dbc6de2f68e2c8b",
+    "meshes/moongarden/forest/grass/woodgrass53.nif": "3bc14083f7002c3a1bb6290f5c41b870ebca4b2c84e5f9055de9ca8c3ac81d8c",
+    "meshes/moongarden/forest/grass/woodgrass54.nif": "c1bb3dc22de7475896fdb09adf17a08b2b8e298bcfb04c70bc28c6b1f0686a73",
+    "meshes/moongarden/forest/grass/woodgrass55.nif": "7eaf733febda442ccba3e165808239b617c2c82feb9e615f0f614b5580f059cb",
+    "meshes/moongarden/forest/grass/woodgrass56.nif": "2f30f7be45574d8450ea343cb699ae147ebff89b13f622077caaa7e61ff475f6",
+    "meshes/moongarden/forest/grass/woodgrass57.nif": "6b5153ca84127eb81c941ce097d80ab8582a6df6ddc02f98512392247c2bd162",
+    "meshes/moongarden/forest/grass/woodgrass60.nif": "ee0fbcaafdbd818e6a6fc222c5eb7c450125a80d7c11937c2ce182e6050cdbf9",
+    "meshes/moongarden/forest/grass/woodgrass61.nif": "5f7d35e1463a9f9a6c4f8a20bf02b76bcb1f50e42727c21c7f6b7b60bc78147c",
+    "meshes/moongarden/forest/grass/woodgrass62.nif": "86b67f89d76665e0f1e86506c46bc14ab92742aaed3a179ff8ad7794b5e8738b",
+    "meshes/moongarden/forest/grass/woodgrass63.nif": "a2bb34e24c884145ed9d6621c925a103540b930bfd9e6d9e522082d6b2d79747",
+    "meshes/moongarden/forest/grass/woodgrass64.nif": "6144a3ce62a3c9e2142f3128443a69182162c1a796fe053ef3c33c01d60a2d7e",
+    "meshes/moongarden/forest/grass/woodgrass65.nif": "44a1d6156c2c8f43a11f0e8aa565d9cb2017f716724c26ccfb547e51aa430ef8",
+    "meshes/moongarden/forest/grass/woodgrass66.nif": "ec51e4016c3da069162946841ee2c3b7c3a7b7d63b221d336e23c22c45cf28a0",
+    "meshes/moongarden/forest/grass/woodgrass67.nif": "0fd799b667a9c4ed7924b08121a8101e39b74f1a368757b7c4226060cee1e52a",
+    "meshes/moongarden/forest/grass/woodgrass70.nif": "a8452888698758a7dd7e90c0cded7d3480074b52e4daeec1ed18ecbed857879b",
+    "meshes/moongarden/forest/grass/woodgrass71.nif": "49d1508e12ab598930af632bb8fb96aadd45823a517b818aec1c3bd721fcd3bb",
+    "meshes/moongarden/forest/grass/woodgrass72.nif": "631466d1184263ee16eb205fa6d013d93615924db739c1b80e9fd2544878254d",
+    "meshes/moongarden/forest/grass/woodgrass73.nif": "a997f48b29dde3ec9844cc12a118efe070ffbe78047e8105271ff3886f13cd21",
+    "meshes/moongarden/forest/grass/woodgrass74.nif": "cfa2bb57bd4fd460a84c0dd989778a3af56820ee1fb42fb8a751f6cc4a11f176",
+    "meshes/moongarden/forest/grass/woodgrass75.nif": "2f24a0f1f735d60ac29cdde67b1bf2e6b49b979316d23ce4ad3013bae3bab8e6",
+    "meshes/moongarden/forest/grass/woodgrass76.nif": "0e6bfb16f1a15e38f211d157f959baa7b2cf888e13e03ca06fc8981f6f35b8cd",
+    "meshes/moongarden/forest/grass/woodgrass77.nif": "08a31afda256094f33870c414516a3334cf9be1da5a1cfb5176460bfe89e6f70",
+    "meshes/moongarden/forest/moonbell.nif": "0752a7dbcf734731196039b0123c633bbaaf2276fb856c20dd1dd5613a56e15d",
+    "meshes/moongarden/forest/norwaysprucea.nif": "1235346cdbbd60096703f9a35f7ed2f93f7986f711680d02a86b2c87f3697e85",
+    "meshes/moongarden/forest/norwayspruceawind.nif": "1084a2e0019ccdd028155a5123794385b43e6a2be866f64f0b0085d6337cf0e0",
+    "meshes/moongarden/forest/norwayspruceb.nif": "3b0bcf7cee4cb8549b47884120d2d4e75ab18318a50461ad4817fb6763c7ca4e",
+    "meshes/moongarden/forest/norwaysprucebwind.nif": "820070a850825fb13e34b0b6f6b4edea2708b1bef0948a909cb1ac245c6eb528",
+    "meshes/moongarden/forest/starrosette.nif": "7a41b16b27e809ded029109126e76f331a489c7f331e6a14da8079c3797b70a1",
+    "meshes/moongarden/gardenbank00.nif": "c0e7812bd32d114f22afa4582bbee6e11971859d23615bafb5c89817694a30b5",
+    "meshes/moongarden/gardenbank01.nif": "867fa2c621472710253467c7c605f76a81ada1136a2ac787904eda7a3bfcf609",
+    "meshes/moongarden/gardenbank02.nif": "1794aac2874ac838a497cf387081509e34c30c556b82c0452161359f377d24f9",
+    "meshes/moongarden/gardenbank03.nif": "da0658ec9883a4524d91b3b0cccb0b46b5f1380ea07c43032d10ad9e24def98b",
+    "meshes/moongarden/gardenbank10.nif": "8be653650a2a19e948fc37bb78a9f10696e97f801ec41d7457e83d20f497d72f",
+    "meshes/moongarden/gardenbank11.nif": "8274ea4b584c33c89318464590decc2721e5e92e11c2e7bdf48161c402614e89",
+    "meshes/moongarden/gardenbank12.nif": "8a42fb0a244f4638e9e718d31d7418e9732b940ca19b43100b6e12e3ad45bcb7",
+    "meshes/moongarden/gardenbank13.nif": "df38f0e4ebf0802acb2a1ef31afe238926fb7f0a6467716dda8cec0dad864a48",
+    "meshes/moongarden/gardenbank20.nif": "9c61d0ff6d0d0185386ecf82aaae6332f00ff97261209bb800d8f39e2e3f585a",
+    "meshes/moongarden/gardenbank21.nif": "9a1011cf35baa8f4843399b60b5fedbc158680f6af550eedc16594c38b5d707f",
+    "meshes/moongarden/gardenbank22.nif": "7517ec8f84a2198a3d26a85820321130dc5300ab81413cb490497e2988b6bfdb",
+    "meshes/moongarden/gardenbank23.nif": "668dd45ff3a9b6bad8d65d27aaf5575e02fdafac08a41e20c272a348f2f1a52e",
+    "meshes/moongarden/gardenbank30.nif": "37380f6615fe26883a2cf91b2ca5dfa460daaf2df0a3391abbe84793e9d75fe6",
+    "meshes/moongarden/gardenbank31.nif": "507b8a05949029331c41cb2760e780213aac664c6c03dce8a2a767a48327fafd",
+    "meshes/moongarden/gardenbank32.nif": "805d608a805dc39c683146684b25e73f4a1e8005a5119af64706dc1146a70860",
+    "meshes/moongarden/gardenbank33.nif": "5c23b8d728b78c39243d2b96a33afa52904e46d0043990dbe5bf0757ab93b005",
+    "meshes/moongarden/nightsky.nif": "5c6e89d156bc685986828f608c793ddc033b01e54eb9b2a60f042a6fe782fa96",
+    "meshes/moongarden/pathlantern.nif": "1e3b5b213aa7b96fc8294cd348299ee66fa1cca1f541053b3b0e19118c8f652f",
+    "meshes/moongarden/pilgrimwalk.nif": "3b4eaf32eefca071fa275cae8ac54530df51a5d4bbd2a255e3fd2a0c6113b23f",
+    "meshes/moongarden/riverpetals/east01.nif": "689984fa50f2e36d71463745ae1298c6fa4315d16d5f2074460a2afe6734a70e",
+    "meshes/moongarden/riverpetals/east02.nif": "f4d95618673652d1c329a5892391fea6c43e552afa12e6c9832bd2a3c410c04c",
+    "meshes/moongarden/riverpetals/east03.nif": "6669687b74dda3264a1aca300f5a1727ffc29297dfda42e517c53c3fa565d33e",
+    "meshes/moongarden/riverpetals/east04.nif": "8120f6d201eb0b6eca799c302f1e1ecec0c3f465b3113cff1fe7f1f0ef3b4209",
+    "meshes/moongarden/riverpetals/east05.nif": "316b1da75f349c91a66da08ca073133c10700cb31fa9f789f28ba2d021bfa2c1",
+    "meshes/moongarden/riverpetals/east06.nif": "d78c07ab0fc7e8fa2534fe4ee06642aba229f48b5f255d20146662558fc4ab3d",
+    "meshes/moongarden/riverpetals/fork01.nif": "26800417adda44ae2473329492515cf720a828b6fdd95c3dd1dc0ed017f41b09",
+    "meshes/moongarden/riverpetals/fork02.nif": "0afbec1aedf73274d7f06bd33eb9fa4187331e8523da66aa4893a7f5e0b57a9e",
+    "meshes/moongarden/riverpetals/gusteastreach.nif": "27a2ea035cc2f15af70559b51f5f427857b44b104c1cc37367991e07fd30b05b",
+    "meshes/moongarden/riverpetals/gusteastshrine.nif": "c5f09c6cd2c6e210772c5837327a5a12c8df3c7d18dae0344a13930f2ce563ee",
+    "meshes/moongarden/riverpetals/gustwestentry.nif": "7b4a92be4040bb8acd0122ba7479e2dccee7970218aec657c488800a298acb0b",
+    "meshes/moongarden/riverpetals/gustwestgrove.nif": "a3bbd468b456e393beb56835a7965f067cdc86b3f3653256789fd4b69d920f27",
+    "meshes/moongarden/riverpetals/south01.nif": "b3fb031a03fd47b115edf71aefad1838d7be6da1f906425d0d705bf402825937",
+    "meshes/moongarden/riverpetals/south02.nif": "0824e0f28bf2834e178052f382f01a22b8b78eb412439293ad546b4561423156",
+    "meshes/moongarden/riverpetals/west01.nif": "282c55f76d548c31909a776a1a02bc90facefa473aa7a11328ebd53d4fe66e4e",
+    "meshes/moongarden/riverpetals/west02.nif": "b8fe259d57b3a06737232cbb08c0a9c9ac9912cd28bab3948d41809d1eaecbfb",
+    "meshes/moongarden/riverpetals/west03.nif": "5563a2c6e504f9197dec831cec4c9f15d5a78c7ebfac2cf2ba2348d78b96cb47",
+    "meshes/moongarden/riverpetals/west04.nif": "287961fdd599ad15f5a0c61ec737af36ad5f4a052826dda9573865e5bbe90d47",
+    "meshes/moongarden/riverpetals/west05.nif": "3e4ac88a4ecfcf1d0a2fa697eae27fd456b0aa9e9b17be7db203ffddd2f71342",
+    "meshes/moongarden/riverpetals/west06.nif": "7bba9c0a2432985941bc2185d4623bc385d236aae6a3d94279fcc179f3847bc4",
+    "meshes/moongarden/shrine/font.nif": "365c258aafc1cb21c84a4b0a1ca0446b93c385617e8be4d9595e076bfb0b7ed9",
+    "meshes/moongarden/shrine/fountainwater.nif": "53f68a66fb54cd31f8d756946731b50deea27788da881e98dc50f9a55d9f8722",
+    "meshes/moongarden/shrine/hour.nif": "fbeb5b4861da9cce213074ed48ca3a98e9f344be4c7763ce73f6e2a633ff9606",
+    "meshes/moongarden/shrine/minute.nif": "f62d92ab3d3d8fdd43811202f811abf25257abbc50678c4af383dfb2dffd8751",
+    "meshes/moongarden/shrine/sanctuary.nif": "286be84ffb6623bfd75dc9daf2f788f72c864f6cf8871634d3c84281ddc926bd",
+    "meshes/moongarden/streamreflection.nif": "cc4db35734e9b31f8686111089654ac6cbb88450d99a66768475c49b46288538",
+    "meshes/moongarden/streamstone.nif": "f9b7d7b782f526ae50415c4f51b6818c63701296b88b9aae74f572457842529a",
+    "meshes/moongarden/understory/understory_1_1.nif": "8b81822a84a1c5b44ddc2379ae2e54d5ff3624ffbbc90f35daffe6a095201d97",
+    "meshes/moongarden/understory/understory_1_2.nif": "592bad8f0aa30c0049a1014f908d005fe2738f2ec8789dea1be8e36a6ce96987",
+    "meshes/moongarden/understory/understory_1_3.nif": "c55697470187e988bcb99a9102b9084aaf2c1d8d2f002cebff129d243b096065",
+    "meshes/moongarden/understory/understory_1_4.nif": "b2ce1ad5c5b95e575d75bf61af3e9cdf657ba6d94818cf81bdd93a4ddfb61e91",
+    "meshes/moongarden/understory/understory_1_5.nif": "8d5d2def02578825381eaeec7bc871298dc4fa38325fab1a024cf4ddbb0c3599",
+    "meshes/moongarden/understory/understory_1_6.nif": "9672526ec0b87339442b037dbd682f9bdf59adbd741e6e9459bc1154cc05b5c4",
+    "meshes/moongarden/understory/understory_1_7.nif": "a7f41e3e1889f5cd1855f3eea3cb95a1973fcbfb0d5eb6da1fa9f27de53bddc1",
+    "meshes/moongarden/understory/understory_2_1.nif": "9a87199af7bdacb1826b9e7c00bffa8deed80e2b2f3b60ece5fdba6e8a879782",
+    "meshes/moongarden/understory/understory_2_2.nif": "e0df745957371291de9622a0a1e2e3668eb85c33b9829f2907b909fedf58f352",
+    "meshes/moongarden/understory/understory_2_3.nif": "236495f0b219d308f19808a727db1e3d9d3d7b2787ba04a952d7bb113bff4cbd",
+    "meshes/moongarden/understory/understory_2_4.nif": "483b7f8138bca017bb8688dcdfccc5c930361243ec76e4f5ccb4de92db0b3a4c",
+    "meshes/moongarden/understory/understory_2_5.nif": "069405ee905fd0de26c5392707b9dd4e45c835b9495de8503b4b541c5e7f2d8a",
+    "meshes/moongarden/understory/understory_2_6.nif": "e0f3130e4378513a600d67d9400bd6843e48ef56c9b6c839040800dbd4f97adf",
+    "meshes/moongarden/understory/understory_2_7.nif": "a8a477a75536262d244557f98e7c7d7d226d817a6747f4702e729fa261dcc7aa",
+    "meshes/moongarden/understory/understory_3_1.nif": "7063226031c436a1a73e93f959c4911a60e6dfc6c7832237c3df6a802cd8c437",
+    "meshes/moongarden/understory/understory_3_2.nif": "568bb65242ec8ad7595f0ebf9db4ee67eb6e20a5387a2f1492f40a322e37ca39",
+    "meshes/moongarden/understory/understory_3_3.nif": "39047a24ff84018e7d118966ddd360a99f868624e15d7c68ba8974c06efc3d63",
+    "meshes/moongarden/understory/understory_3_4.nif": "3dfa0f1d9de4dee10c22ea41fe83e6ce10e99fa99c1a08146111bba6ece3004c",
+    "meshes/moongarden/understory/understory_3_5.nif": "6e63bd1d246d1c5a367d76fb2f7217f6b5726d26ee0fe8d25c80aa610895a733",
+    "meshes/moongarden/understory/understory_3_6.nif": "84ef8ddf3187da94b045bbfdcde7547120be95b7fee030d3585263d1c56b91f0",
+    "meshes/moongarden/understory/understory_3_7.nif": "4654ac072d2f0a7c7f868bd7f21f530b8d4d53180e5282d8ce6e371dd36a97f3",
+    "meshes/moongarden/understory/understory_4_1.nif": "798972c0502493225da90d9aada27693e780eb9568c8b51f3e2c4e21407d9165",
+    "meshes/moongarden/understory/understory_4_2.nif": "7fbabf2cdc1b1c16e280614cff93a01217589691e327573bcbfd3b3e7a1960c6",
+    "meshes/moongarden/understory/understory_4_3.nif": "d00d32a5901d0efb6533e3e3d24276cda6c7929c0e3ab3f3dce0703c18e63d22",
+    "meshes/moongarden/understory/understory_4_4.nif": "c8b0160d812cd3af0247f0dac6e00eec9015e239b35a5a3c46ae91b228797761",
+    "meshes/moongarden/understory/understory_4_5.nif": "48fec16765e93d4fcdb37c4dd6f59e027f2e80f60ad024730610e8696d8228f2",
+    "meshes/moongarden/understory/understory_4_6.nif": "caaad05cadb761dc7f0068d1b3669ae1f55fa71b2cdfeb781e5d938b9236a8d5",
+    "meshes/moongarden/understory/understory_4_7.nif": "eb1b3c6c1d8fc6bc872cde3220d2bb3d177fb0d05ab324b211fb12f17cfd1f02",
+    "meshes/moongarden/understory/understory_5_1.nif": "a0c781b75fa64c3487357fd3ed079a5e9c5352360eaeb46696f489ba44ae5a32",
+    "meshes/moongarden/understory/understory_5_2.nif": "e05a068aa7bc5c10a02b21c6ae68136b523a811cafbff21a31f77d3e393da3da",
+    "meshes/moongarden/understory/understory_5_3.nif": "0554740bb1a9fac7a3f4571f3d7503ddaf5d18029649e124179dad97c478c8ef",
+    "meshes/moongarden/understory/understory_5_4.nif": "d75171e54ee78840ade76409daa1a829490443b9d674601d0a181d0041d2c395",
+    "meshes/moongarden/understory/understory_5_5.nif": "aa318e44b9879b698b1bbf2b890a3095b289bb51e81abfacc9c044cd520ed198",
+    "meshes/moongarden/understory/understory_5_6.nif": "dbfa91d65b82f59a714fe4dc30d0104ec5c8a3c3d99b46c356c07dcbbff2cbeb",
+    "meshes/moongarden/understory/understory_5_7.nif": "e7f8dd17ba87f5c03004a53536408fdbc1ce61ed1f12f3b77dad82b25f0e0531",
+    "meshes/moongarden/understory/understory_6_1.nif": "c71cc5496bf566ad7f4a3a1e72db6ab1cacf309f37081989d40be650cc482a38",
+    "meshes/moongarden/understory/understory_6_2.nif": "70486f9d0149f91ba8c34d0d3fd8404b78c727c2b5434336cdfdc038ac2a5561",
+    "meshes/moongarden/understory/understory_6_3.nif": "8de9681368a68eb08d7f68c7c7f82d592eca3c9195f64fcfa9580e31934a33d1",
+    "meshes/moongarden/understory/understory_6_4.nif": "41da064851de7f3f5c3b4ddcdf018c7e87b9976f830cfa5210c4ea7ca726cff6",
+    "meshes/moongarden/understory/understory_6_5.nif": "935a3691a3dd61453a3d47532753d0b13c1cdfec9798845de620bc3dd0e91a3b",
+    "meshes/moongarden/understory/understory_6_6.nif": "cad970b733e6defee594e26d0f4181f8124077337622af714ba3a577abb9dde0",
+    "meshes/moongarden/understory/understory_6_7.nif": "f75c47c227f99ea00afc0dd87015e905933e9c71a9c93e83459f30dfd57ec30a",
+    "meshes/moongarden/wind/achilleamillefolium.nif": "6ddc3042dc27ddf88c5ddc29c46dd8b45823b3fc88b43814d544b6dad6cf66c8",
+    "meshes/moongarden/wind/achilleamillefoliumb.nif": "3dc5b5403aff8d27655f4721d0b27e4f0346e86343dc308c4cb446204d1c0037",
+    "meshes/moongarden/wind/alliumursinum.nif": "cba9741a9c48c1a4bf0ab305c422cd38c38b1005c7784cfb3c1d2363f00fab8e",
+    "meshes/moongarden/wind/anemonenemorosa.nif": "9845070ab2df63148c7ad74ac622ddff591fbc393ba183873eff9c0919857891",
+    "meshes/moongarden/wind/bellisperennis.nif": "caca8d8d20c65e94a18d16a71fbff214250656b05dfbb4d550a05c460663f8cd",
+    "meshes/moongarden/wind/bellisperennisb.nif": "33e0d45ac62bde0b001525d2426c2b54c1b428417c14d0adb58792083559621c",
+    "meshes/moongarden/wind/centaureacyanus.nif": "3cc23f6ea5067779e08cbc41c12e1c6ce8f7e3857471ad330a9bb7078125604f",
+    "meshes/moongarden/wind/centaureacyanusb.nif": "4fc61b81f5cc7fd5794a55a04e9bcf14c4b1aebde94b9d64e6c4b0fa3c976241",
+    "meshes/moongarden/wind/centaureanigra.nif": "0334bf1673cdfda0f63751182e32d1e7342a7820269a5bf2200b748e1da0f070",
+    "meshes/moongarden/wind/centaureanigrab.nif": "937ddd8fb31e6cd42be23ac4962108b6e0f576c71dd2d59c9be1abf543e85082",
+    "meshes/moongarden/wind/digitalispurpurea.nif": "c2304d6233a48fb7ae658282c01cd8be62ebec928d1262afabddf0d7cfea0f20",
+    "meshes/moongarden/wind/dryopterisfilixmas.nif": "b1dce1629a5bdb94e17bb6f587ddae2eab1091eb99782eb22620b9ad886e902a",
+    "meshes/moongarden/wind/filipendulaulmaria.nif": "8b9de432d6d2cbbf3cadeadf69da751ff0105c7974b996d45e2dd5bff87b17b0",
+    "meshes/moongarden/wind/hyacinthoidesnonscripta.nif": "abb3e70bd326b7e85334ffad5fdcb4992cf9b8c641aa43b3d2cd942edba8a3aa",
+    "meshes/moongarden/wind/irispseudacorus.nif": "e88f90494c5480c254bd632fa65810650379e08b3989a5e360dc85f4bb51c1b7",
+    "meshes/moongarden/wind/leucanthemumvulgare.nif": "a09188e4140e72d8363a53f75d3909022683792d2c74f82e7616c1c899493e61",
+    "meshes/moongarden/wind/leucanthemumvulgareb.nif": "098a4fa88db0f3e0c3dc62f9b34dbfff00ebe2e8180d1ce690ed0d8e81c1bdd7",
+    "meshes/moongarden/wind/lotuscorniculatus.nif": "e160986adf07575de0356b1dde526ddff9b6b63e07fd2b79e0e1f2d6ef69529d",
+    "meshes/moongarden/wind/lotuscorniculatusb.nif": "8b6944551409d19f6a74e39a143eb782577c8a7612b8a3d4622e8eca565d0f50",
+    "meshes/moongarden/wind/moonbell.nif": "4f48ee87e735afa0167b7812ca9bccb260e09cdfbf0fb21ed70930455474b520",
+    "meshes/moongarden/wind/myosotisscorpioides.nif": "158d322336e1a27f6050cb8b4395c62c274ea5dc0711c27e0f41975feb6bfa02",
+    "meshes/moongarden/wind/papaverrhoeas.nif": "2db560a58432f80a896204e41a6a87843cf808293d726f1e83ca1897c4cc614b",
+    "meshes/moongarden/wind/papaverrhoeasb.nif": "6ff49a8d1ca4b35b10d28e5f9c56f4a71b89f4dd9707b47bc04124fdbaf99819",
+    "meshes/moongarden/wind/prewargrassclump01.nif": "9db9e3370aa3852a031d492c1f1d201c7d36c237eaa969733ab27279966dd69f",
+    "meshes/moongarden/wind/prewargrassclump02.nif": "fbefe5970cfe7358572cdc6231c81572637bfdb90976eb9c0ff4434a46da4ebe",
+    "meshes/moongarden/wind/primulaveris.nif": "00842ea3cb0d84d225277429e3494692328d34954ccb23647c8bd56592771f9b",
+    "meshes/moongarden/wind/primulaverisb.nif": "2d524459dafe6a232403b517f986b645a27082e3fd21644565e6d57fd9c8392a",
+    "meshes/moongarden/wind/primulavulgaris.nif": "d8dd209fe5f20461b9da7288a2b88eb7c53f6ad8ac8ea340f078dc211c0a23b6",
+    "meshes/moongarden/wind/ranunculusacris.nif": "cfbe3e3b3b6444bd386d154927869bb2b5d44f0ccc7f9f47c21f133d087371dc",
+    "meshes/moongarden/wind/ranunculusacrisb.nif": "78c7c66b21665e1f43f7a5fe1893b7bf71217424e197200057743e45e1ecd0af",
+    "meshes/moongarden/wind/starrosette.nif": "52dab8ca930a2d31c4bf530d4665f4466196a885bb0410f410af0a474e88d618",
+    "meshes/moongarden/wind/treefern01.nif": "8aade21b573d424c60e60704e855f8655837af688a253e614c7a0f7bfa9a7e25",
+    "meshes/moongarden/wind/treefern02.nif": "506c73128bd3ac59e6052c51530e5e43f228aef2648b43d95b1ea4df398b0deb",
+    "meshes/moongarden/wind/trifoliumpratense.nif": "2a53474b26beef6fba79a18a0db3c13cd57942eff083c37400db6d0c800ed306",
+    "meshes/moongarden/wind/trifoliumpratenseb.nif": "a6b7141611f4e83d8e89d06c440e164302ab7d1fc4e30504a9640641b80a6f65",
+    "meshes/moongarden/wind/understory_1_5.nif": "c8968ca8f4657de6a2e60245b43f37cb9374d138796d77ee18d1ac759f8ce26c",
+    "meshes/moongarden/wind/understory_1_6.nif": "d1d402276d5f663893995183c1d218836896f43e72682eb2d6bf6f9618e6d658",
+    "meshes/moongarden/wind/understory_1_7.nif": "a878bf79ef29eab84aa83ba970169a964a817b2e10804fc2b76c0ea2d2619232",
+    "meshes/moongarden/wind/understory_2_5.nif": "c9d42c3f45da58d641050350fd7939f31feef5396f35061aba0f5f0237d36cbf",
+    "meshes/moongarden/wind/understory_2_6.nif": "e8db26f42547fe5e1f4f5f4a1f43b738695d618837053fe11495fde8127ebea7",
+    "meshes/moongarden/wind/understory_2_7.nif": "53c000cad9f82c6d23ebe51e15cad7b3aac25a531462a7a1239bf90580906270",
+    "meshes/moongarden/wind/understory_3_5.nif": "5a07a5f0ae8b3c04c2a48daf28e0f49a1e934cb71321158f9669c4e2db9ce3c8",
+    "meshes/moongarden/wind/understory_3_6.nif": "7d2cb1ed76c426b29e5df26896ded8b3b8218d78dce2d6dde2e15cbbe7b981a8",
+    "meshes/moongarden/wind/understory_3_7.nif": "1471a0af0492ce82f9c21c549109e8440a4ffc636579915c43b5b9cef43da75e",
+    "meshes/moongarden/wind/understory_4_5.nif": "b6602ad1d7d0be8f9ef95e6d0f25b9375b74c17a0e248369e9ae8fd4db893533",
+    "meshes/moongarden/wind/understory_4_6.nif": "ce3c28799316fb3054e006e460a04b2b790acc6d1e88359dd90f407278a9c9e2",
+    "meshes/moongarden/wind/understory_4_7.nif": "c9f8d62f490849e16334288f8e09e199149fe130532219757ac18dc13dcf0e79",
+    "meshes/moongarden/wind/understory_5_5.nif": "e1357f3f3b12c52f8e9e032aa3ead1f6b5ebde69abea1fa6add0e3e8e5b641a6",
+    "meshes/moongarden/wind/understory_5_6.nif": "696f955bcdc73b37acaeaef929428f2deac732a5c691e9a2d3ff7238de9c796d",
+    "meshes/moongarden/wind/understory_5_7.nif": "e61b65f6070dcfacd05e29648885ab83500ab9beab5405afdd9265592e3b91b6",
+    "meshes/moongarden/wind/understory_6_5.nif": "f5304d47415ee1269c26d080412f44239090d0ecc805ff37b67eb6d773399fa0",
+    "meshes/moongarden/wind/understory_6_6.nif": "329d2ea014c97512cde46e9cd2f9ee1bbdf633f9547eea0469f83d2ae5207322",
+    "meshes/moongarden/wind/understory_6_7.nif": "b22bbc91fbc42192c52a109fce943498506fec2688ea2a6764ec5986667bc1bc",
+    "meshes/moongarden/wind/violaodorata.nif": "d3f761ad6bf644b7db8133b10d941b4d39e0ee17340d3009efd0580b04be3cb7",
+    "meshes/moongarden/wind/woodgrass04.nif": "aedade6614a45bbe6e0c3f55b191a240ac041bc1d176165d9716ee6ac87690db",
+    "meshes/moongarden/wind/woodgrass05.nif": "91da3b4e3868be840ccfbcf2c0f23bd65c7a6b846e635f56d5959186b5929c78",
+    "meshes/moongarden/wind/woodgrass06.nif": "fd2404962ca70cd52990b7de91aaba04f75a671fa925a45957367ca791d724b5",
+    "meshes/moongarden/wind/woodgrass07.nif": "8cb5036529dfdf34a0c859af7fe7c75f6d23e06823d208ebdfb9a3ed3cb0916d",
+    "meshes/moongarden/wind/woodgrass14.nif": "5feb73bb455544c58520210f6dd089afd84647388eb10291119f5c0c0c64f785",
+    "meshes/moongarden/wind/woodgrass15.nif": "b3340fe7d9bdf681d6be25701a0339364fc80135358c43e414f40ef1a2880763",
+    "meshes/moongarden/wind/woodgrass16.nif": "e44fa6ea6585ff7610871b5a8b373905774f29a0f6748b44e97610465c37b4f9",
+    "meshes/moongarden/wind/woodgrass17.nif": "bd3a9d60c61db5e889f0f03732d8505885203fbdbf0f91c308e264bc37dab6d8",
+    "meshes/moongarden/wind/woodgrass24.nif": "9ee7ef3c69b3f0892265bf13ea3a234e6c886db80abd9b709e2adcb60d1724b2",
+    "meshes/moongarden/wind/woodgrass25.nif": "242a1a59c8a99365052228204d7b0a062665d9807d61c37663e4c96573a829c8",
+    "meshes/moongarden/wind/woodgrass26.nif": "b1132cff5de5b799863e60f9dbef91857619853130d19c62a6fa62a38080dda2",
+    "meshes/moongarden/wind/woodgrass27.nif": "096e3bcda95ac5d8c750e681d3ca1ac2fc8232be61a2665ef0e95722e4773d56",
+    "meshes/moongarden/wind/woodgrass34.nif": "b3b119895ebf229e472eb6148db9c760190e59cb9a833592d172d716d81d3c39",
+    "meshes/moongarden/wind/woodgrass35.nif": "7816ce7120d61fbe96d36af60a1774f827739ba9991050d60f652932edbdf4aa",
+    "meshes/moongarden/wind/woodgrass36.nif": "ec23070d4b6e9659aa10e9efaadcfc9babfe194ed872ebdf003e23217bad5fc2",
+    "meshes/moongarden/wind/woodgrass37.nif": "3873a3cad2aa449bed905007ffb8adcef658b76990b1bd1026bd31cb824f235e",
+    "meshes/moongarden/wind/woodgrass44.nif": "9bd61ed60c1f18bb2620a6914cb83069fdddf3e348c992a23c51b3a3fd8a53f1",
+    "meshes/moongarden/wind/woodgrass45.nif": "829853d3adb7a76d7a5753e3a15216c54d97a7a9aa6944cc7f733a1f7220c810",
+    "meshes/moongarden/wind/woodgrass46.nif": "28041417322b6d22c67944cc3ac71c236c28a899e71f2bebd10a6e5fa0f87603",
+    "meshes/moongarden/wind/woodgrass47.nif": "74f24461441956a1e5edf6cf35c2978e460cc6b0f444488354c2c2545d9f8ee5",
+    "meshes/moongarden/wind/woodgrass54.nif": "44f0f32574c9bb5d47cefd3877abd183c99cb05a9bcddab669dc26c4dc82aad5",
+    "meshes/moongarden/wind/woodgrass55.nif": "c9420aec0a8f38334b996c9efcdd91272d8b31247bb796e958ffae6d3ec96c53",
+    "meshes/moongarden/wind/woodgrass56.nif": "f2e193adb5e2646e67201371ddc203593f33c7a4b6b818eb84bda8f5057e1cb2",
+    "meshes/moongarden/wind/woodgrass57.nif": "d45e4ee67991de7b3016085a1af8aabbc69b1382b76cd5a456d1d0f77d80ca32",
+    "meshes/moongarden/wind/woodgrass64.nif": "10616e93a6b388a28e83987906898f3c7e9316390a5925aed0a8eb6dcd540ca0",
+    "meshes/moongarden/wind/woodgrass65.nif": "20a2fe732727867c1f7821b61f8f2d531586effad2b02b3a6bca07f846e04929",
+    "meshes/moongarden/wind/woodgrass66.nif": "d97f7c8e1fd3dfc24b410a85e868d7f1669537db64aec52623534f604f372e6d",
+    "meshes/moongarden/wind/woodgrass67.nif": "5663fa1efe79e81cec586c766739a8aeff8fc649e5210e29f4ff46934d3244c7",
+    "meshes/moongarden/wind/woodgrass74.nif": "b1b11a9edf9bb5b17225e6602ae7b30ec32339f5d428013ad2134bdacb5dfb5e",
+    "meshes/moongarden/wind/woodgrass75.nif": "6e5a6820d07269a7afc7b3e0763bcdb1e1fcee80db8c82635a3229406d4c6ac0",
+    "meshes/moongarden/wind/woodgrass76.nif": "796cbf5dd7cc38d93ae7efd0fb433e9ee8ee9ca2a7dbc48a83adc7fbdf9a9f2f",
+    "meshes/moongarden/wind/woodgrass77.nif": "54511ce267ada14a0e2a56f67eef494b30c9c941471ab4b1ed7ee8ab10d15a65",
+    "moongarden.esp": "061b24855f191cdecf35010d89962bfa873560871f0078de9a9e1afaabf2e8ad",
+    "textures/moongarden/agedbronze_d.dds": "b1007c0d6a2954fe793a42b5a641d6285287ecaa40dd2629c775a5494db1fe50",
+    "textures/moongarden/agedbronze_n.dds": "a8ac431b0b76e30eacf1109954325e20e9fe7eda7769001496c4a252ee8c9151",
+    "textures/moongarden/agedbronze_s.dds": "475c059117675fa4c0b2dfa90c59dc6724a7507e63cdc9dfd60ce3478f803e63",
+    "textures/moongarden/blackenediron_d.dds": "e7c709a9fd38593211e0aa8c7f59e392fd89d2e7fc94181fce1e48ba5c0366f9",
+    "textures/moongarden/blackenediron_n.dds": "a8ac431b0b76e30eacf1109954325e20e9fe7eda7769001496c4a252ee8c9151",
+    "textures/moongarden/blackenediron_s.dds": "4bf898d6d212a5d8f66f98587eee0cee3b1fb184ddf98256ba5fdee3e0583496",
+    "textures/moongarden/capillarycrest.dds": "88bc6c4793a43334e5905379e2f3536159d725c948336e80974b23edd942af9d",
+    "textures/moongarden/capillarymask.dds": "015f21af3cf39a28ca9272d120226f7ddc72c9173c45b0413483824bc7457ff8",
+    "textures/moongarden/capillarynormal.dds": "1b7b7160c00ac3a2de42f9c47b9598b57224b36f962076ed66ae2cf65705ad42",
+    "textures/moongarden/cherrybark_d.dds": "d97e703c8c802bf231ad09f8262063a1baf11ad699549cdf4661ceb7b223afef",
+    "textures/moongarden/cherrybark_n.dds": "6f2e05de60245d475d97da4f3f306fef5119775270a1da6e6b946d896e7e34b1",
+    "textures/moongarden/cherrybark_s.dds": "efc6411ce2ba3eaa64cbd6c8a1e5b95e2f4abfc4295f8ffcd8bb8894553136b0",
+    "textures/moongarden/cherrycrown_d.dds": "11fbcd657199a3a6071f9871b599854782beac80bdaa381204e8b28d092c18e5",
+    "textures/moongarden/cherrycrown_n.dds": "5c780c0842bc9471c0900e6ea11c023f446b26f56d819bf9327863a09d2dd702",
+    "textures/moongarden/cherrycrown_s.dds": "3605bd3bbf8cad5409019a7464338aefe3ecdcba6cb28982a3d0a4afcc3231f9",
+    "textures/moongarden/flora/meadowbotanicals_d.dds": "962a92489634973884aa29317eb864be68363694ffa62e0fdab79b403b2f2ec6",
+    "textures/moongarden/flora/meadowbotanicals_n.dds": "cc7e3e401d2036a03b71022d0a84c61828f7c13081224c8e79226f3cf35fbbc4",
+    "textures/moongarden/flora/meadowbotanicals_s.dds": "0caf8b8f12b4f3273db0e0754e328b4e98a43f6c00d7685d7b9103f88e12c9ff",
+    "textures/moongarden/flora/woodland/woodland_d.dds": "abe8aaa9f92fe3fab09e506d19414c33b314f4335abe49e4ded5f1322e88e84d",
+    "textures/moongarden/flora/woodland/woodland_n.dds": "671b5024913056c015df7da19ead6f82a2f8031ae755efe5bd4837ad5bf263af",
+    "textures/moongarden/flora/woodland/woodland_s.dds": "9999dc1678275d32f295070698f8d5eeee80ec425fe1d08be67aae5aece1fdb6",
+    "textures/moongarden/forest/forestfloor_d.dds": "e61430e114427d88ee1acee9008bd40d5e896223de5e023f2a6989d9f87cd77b",
+    "textures/moongarden/forest/forestfloor_g.dds": "e2fb92e0aeed71c7aa7ed3ad6bd3ccde3c784e70a9057565091e3f4ea3859631",
+    "textures/moongarden/forest/forestfloor_n.dds": "6168a6b17887eebb84145f0e2a66a695e516eef58d96bdb064893ee94bf891f8",
+    "textures/moongarden/forest/forestfloor_s.dds": "53c90aa0e701adf6bc4e702b9adee6fbd723a1cb61ffed39b593beef2d4c1626",
+    "textures/moongarden/forest/piceabark_d.dds": "666d8cf1ab01fec09cd96e44a18aeb323b70ff4425a3f3eaa62886999bf587b7",
+    "textures/moongarden/forest/piceabark_n.dds": "b597027c6a937ad73bc80ab1faa4f55ca6c8bfd028ce4e2ddf40f5e869acc412",
+    "textures/moongarden/forest/piceabark_s.dds": "43ee7343baeb94310fb0e30cdc5936de51e979817d466343521933c5408bb281",
+    "textures/moongarden/forest/piceaneedles_d.dds": "03590c221479d34eff805d71ec5df28558a2dda3cfcec962caee91f33d0a31e3",
+    "textures/moongarden/forest/piceaneedles_n.dds": "dd571c52c7f717cb1947bbcc3a2fa99b48a97c445b45fea44d4d234b43309c9e",
+    "textures/moongarden/forest/piceaneedles_s.dds": "b83e7b7ced5684b17d0df24ca04a813544c94746d66a0d06b114618c9c6ee852",
+    "textures/moongarden/ironwork/chasedsilver_d.dds": "334fab9ae4028d127c587a40b19842f07db21e1ec3dab542d21245f01cee7d9f",
+    "textures/moongarden/ironwork/chasedsilver_n.dds": "767a3920934ad038bd75e443998b083c8a669d4203715fb25d53cfe168f2f2f4",
+    "textures/moongarden/ironwork/chasedsilver_s.dds": "0dcce5992613b5f7b2500f9bb4124c19aeed3abe4c6256b0aaec3633c892dac6",
+    "textures/moongarden/ironwork/chimneyglass_d.dds": "c1c45ad7b321a6e2aee733e780d81cdfa8aea8f62d3c7ae064f0f70f966ae296",
+    "textures/moongarden/ironwork/chimneyglass_n.dds": "9505948ce5452f0fe4bca143b25e53e3be4edb643bb54ecca43da9d90404f8ba",
+    "textures/moongarden/ironwork/chimneyglass_s.dds": "a8fe66c17fb4073103e0c89a08c87d028fe99ae27edfbe7d6d314352135c5f25",
+    "textures/moongarden/ironwork/hammeredroof_d.dds": "274c1097c0e53830d8df497ccae2a25839f80af8a92ae2bb0646c4d71232c16f",
+    "textures/moongarden/ironwork/hammeredroof_n.dds": "e1de87606bac4e448fbd94da39cb8c580b2cc07d9c7f5b764de3995eb95b7ac1",
+    "textures/moongarden/ironwork/hammeredroof_s.dds": "88967d1afc3504719d6ec6125a25e9eb658b53c01b304e7a5246e0e68032230b",
+    "textures/moongarden/ironwork/mantle_d.dds": "8ab395f51847f33b0db0212a1ba0090fc9347110ceb62561a14fc70df1b6cb3c",
+    "textures/moongarden/ironwork/mantle_g.dds": "7484565205c17a46d346589ade9e70c221737c88c110d9a54977ccd7dbeaceda",
+    "textures/moongarden/ironwork/mantle_n.dds": "1c9428f9fbaddbfaa6827ff6db26ef99c73067afa88b1cb75d38e50fae6a9c3a",
+    "textures/moongarden/ironwork/mantle_s.dds": "8392663a0c8164c76a0bd254b6238185115adb3fb0e328c5341f6028aa90a3ea",
+    "textures/moongarden/ironwork/opal_d.dds": "a0f8a131205db728f7d8ea3385db8282855bbc032995d6eccdd944963d48adf2",
+    "textures/moongarden/ironwork/opal_n.dds": "cdacdd28319b126613f5e89b527ea752b35cf716e38d992f1cbbc1265881f404",
+    "textures/moongarden/ironwork/opal_s.dds": "e47f4a83ee026cfa36398b12ac9180f79a575383640557ecf0330932b4a6ccfd",
+    "textures/moongarden/ironwork/promenadeinlay_d.dds": "020be3d4758bbf18cba497678e184830ff69190e6e35a7ac721bbbdbc334e623",
+    "textures/moongarden/ironwork/promenadeinlay_n.dds": "abaea2cd951e7945c93428015bc0bd8db4b0fe7d0daad13fc6cfdd1471a6dcb0",
+    "textures/moongarden/ironwork/promenadeinlay_s.dds": "72281d31f636abb50ecfd3b0877d1a88b476b7b88cb0968423e93e65f6269a6e",
+    "textures/moongarden/ironwork/seedglass_d.dds": "40b4814985d7b2424bb5b0f3bae245d178f80e0f275defd2d5368a8c59e7a0f3",
+    "textures/moongarden/ironwork/seedglass_n.dds": "62b5b5d3afc10712ca8a7d8fca2bab6c299ad85dc0e14d709ac72b9d524d9bde",
+    "textures/moongarden/ironwork/seedglass_s.dds": "bdff9c88b350fa28c9650e0a7a8c046d9f09c3272a095f26ab9f3e6406e5fada",
+    "textures/moongarden/lampyrid.dds": "bdae14f36221d3a5d29ad47fb82dc3e46bc243ad705d320f71ef429860c4e0a0",
+    "textures/moongarden/lanternwashi_d.dds": "b6434d418b787be67557d7af2d54e26a05dce5364eabd990236aeb4a9330a8f1",
+    "textures/moongarden/lanternwashi_n.dds": "b6787df6356ab8021290f82cb038e37a4776d496573c8ec0fe9282a8c3956260",
+    "textures/moongarden/lanternwashi_s.dds": "ee39938246522b6cc27cce229cb2da318035e5da742c809d68f5b37672d90edb",
+    "textures/moongarden/lunarsilk.dds": "6cea3bb0972aeaf16665316d14da390004de1d52f76ef1a09d2d63fd1936daf2",
+    "textures/moongarden/mirrorbase.dds": "b97d01fd1cc189015b0a1d01082e7aee06b25c72ff40ddb902dcb3cc714ca4dd",
+    "textures/moongarden/mirrormask.dds": "4e43ade33810e0065cff7276641c002d789b15ae6108ac5b71b8457e4c2f1b37",
+    "textures/moongarden/moonreflection.dds": "cd0e643b4ce4e783decf372efcbb40acb5719c58d464680acd955186620b5c04",
+    "textures/moongarden/mosscarpet_d.dds": "dc21027f867e3c07c964e22f17dc8e6c8a704b18e1f64aafaa3edaccb7bb8519",
+    "textures/moongarden/mosscarpet_n.dds": "686e80407ff8f987fc1e112c8b2cd720f687ebbfc14d6610e5bb722f20ddce99",
+    "textures/moongarden/mosscarpet_s.dds": "d17e9f4ac11959115033ec1b0457016a1837ff71bb944b71a20f9c09ff61c04f",
+    "textures/moongarden/petaltouchdown.dds": "62beb59cc53c8c761d84f4088c971a1a83654ee1fa12a7e8ad42a57a8b5c4384",
+    "textures/moongarden/rivercobble_d.dds": "53decab7f4e9ca26f1367792d8c7665434a42b87134205661d088bf6aba32564",
+    "textures/moongarden/rivercobble_n.dds": "a4041a2e5ae5fa61d1b62c5df9de8f369f262297ef47033b7ab0178b43cbc66c",
+    "textures/moongarden/rivercobble_s.dds": "dabc152d33c7e7281c16da9b3f92794db1e7c9bc5d7767728c10dc1b9101be41",
+    "textures/moongarden/riverpetal.dds": "8176552e0cd2a4e7148cb6375d6f069007dc67cca5ec90f2e96db545d0ecc78a",
+    "textures/moongarden/shrine/basalt_d.dds": "934248029988cac56d95c048a3b99c43a9df0b0cbd130b5bb0c488fb1c6dc4d1",
+    "textures/moongarden/shrine/basalt_n.dds": "64d1777fb96dec7ea677178411351ab931ce19292b7b87b10ba21451fbaa5135",
+    "textures/moongarden/shrine/basalt_s.dds": "42b0233a809947d4c563b2724004f23299b7216ab3337c1dee1ebf711f74e161",
+    "textures/moongarden/shrine/bronze_d.dds": "cbd0e3d51bb78e429f1f724a0ebbf065751f6828d1cbdd1be343a76f5f2f5ecf",
+    "textures/moongarden/shrine/bronze_n.dds": "9db503e5935f1f70a43e9ceaf4ba16b53384ef793a47d0ca914d086241b13e87",
+    "textures/moongarden/shrine/bronze_s.dds": "90f7c9eb9add6708332b63bceab2bce344cd46565f55a50010d50cdea9ce69df",
+    "textures/moongarden/shrine/crystal_d.dds": "9a5c4fd4e78e065b600f98277a8aa2c684c9f7d933cf2b21c7a936b2c30752c6",
+    "textures/moongarden/shrine/crystal_n.dds": "d48b60616e2511cc725da365fb2a5805e28c07f74d4c97b9ddcdcbd53ed3c79d",
+    "textures/moongarden/shrine/crystal_s.dds": "65555d50acc7fe35b43fe63b729dbc76bf314a134c6225aaa1b5ceda0b3e749f",
+    "textures/moongarden/shrine/foliage_d.dds": "6d7a3e3e51cb79539768fa3c6cb760a46abf58e932819752a0919a0b1263cad9",
+    "textures/moongarden/shrine/foliage_n.dds": "c48aaf9b0caf3b872bf623d59642b953e06174ab457e0f7075d7a4f4b77d97ec",
+    "textures/moongarden/shrine/foliage_s.dds": "3de972b6649461aad77c964fc0db501807fbc0069d1fa6de8cb6028e92de43d8",
+    "textures/moongarden/shrine/fur_d.dds": "06e64553a462ef4b7b425774d8e10a1c1bd0bd08cb8fc7069c4cd53e11235753",
+    "textures/moongarden/shrine/fur_n.dds": "028d453217c006b3b149d0c74147ab0d3849502a7337842e78e6ce450489652a",
+    "textures/moongarden/shrine/fur_s.dds": "cf6d27445b68444c4558be854ee58a4abee7da7730c93f3d2e1b1a38d2938aaf",
+    "textures/moongarden/shrine/garnet_d.dds": "9c0267c2b1e2bbb42335df3bcc21173eb41d75d50fdf2220965e1fac2ac0dd11",
+    "textures/moongarden/shrine/garnet_n.dds": "df4a8058c2502eec5b1dbcbbb77bfd0dab6c59c078ce72ebf033399adcad5748",
+    "textures/moongarden/shrine/garnet_s.dds": "4d8dcb67167a0bf2e46fedb461a71d30e1dc5f6d7e55d864f391522b43ac60c4",
+    "textures/moongarden/shrine/gold_d.dds": "69fdf63d3d7d67e0fb5c5abc44a2b2c28830394f65db2bf469993eed0f6bf2e2",
+    "textures/moongarden/shrine/gold_n.dds": "ffe28b5dcbc0bb270e17f39719a3f24625f132f9a4476ef0aed7d657f412c9f0",
+    "textures/moongarden/shrine/gold_s.dds": "cbe921afa40ab38570a0a1df431ea42bc3a55d50c8f75192aeaac73dfafbc1a5",
+    "textures/moongarden/shrine/granite_d.dds": "4f683d0a6352e84cdb9fb54dcc507035058ceea6afe3f33a09fb61d5f02324db",
+    "textures/moongarden/shrine/granite_n.dds": "97f636a63a7b9f8fcd88c9942a76e9983400b332f97ac8582e139a5167fd96bc",
+    "textures/moongarden/shrine/granite_s.dds": "836dbce330e810864b612a4ab7436f8bb610601cf1d4f0a1fa5fa153f3857086",
+    "textures/moongarden/shrine/onyx_d.dds": "8f92465f6afcc3b9e8898a24287562339303b6fc863c4fd386abfdc31b4458b5",
+    "textures/moongarden/shrine/onyx_n.dds": "04cb664f671aaead8131abec500afa984ceb7b8d7bd0aba437b0943109cbcbc2",
+    "textures/moongarden/shrine/onyx_s.dds": "3fbb5dba9bea00b665a91536fd22a8d9d54a28d8dd980a425899361189401caf",
+    "textures/moongarden/shrine/velour_d.dds": "079cb9ecde9f69958270cf5a99917c46cd0c045f1eb6ed60524840f11771aaf0",
+    "textures/moongarden/shrine/velour_n.dds": "93f25f98375b07be7b935b92aaeaee5bd0ae28dc54da25f02117cab7f3cda25d",
+    "textures/moongarden/shrine/velour_s.dds": "477b0717c1d409a79cdb1384159113da57e07f628c163f8d23899b7fb1591ffd",
+    "textures/moongarden/shrine/water_d.dds": "fe83f63a8886f32942b60adfb36659076aeda1a32919c002ee4485695aab0a61",
+    "textures/moongarden/shrine/water_n.dds": "bf5ae3ff8851419ccd983836eb60059ee534021e993ab41ec049d84becfe2d86",
+    "textures/moongarden/shrine/water_s.dds": "94144bb5fb1039b0202450aaa2316b985b331c9fec0d9058a45079674088f7cc",
+    "textures/moongarden/streammirror.dds": "1b36d7a8b37671d0373d1fca284e180c2b5906dfc294dcc2a87e0511145994f1",
+    "textures/moongarden/underleaf_d.dds": "4bed6c6b739f6813845a18f91221ea9a2720201e5222df1d611269c6b55d01ba",
+    "textures/moongarden/underleaf_n.dds": "67f76ab0c06e0b0a09227cfc5c272eb19c2ec8fadab1aa968b8a3b8dd3217306",
+    "textures/moongarden/underleaf_s.dds": "f401f3bce1f7c8496f91f8dfb0cc5b87908f04cdf8a168bee988c156adbf02b3",
+    "textures/moongarden/waterripple.dds": "b0d8bfe80584a6c62a9cf872612293166e38c3ed0734be1e7c2de434c82a1aa3"
+  },
+  "plugin": {
+    "records": 1837,
+    "species": {
+      "BellisPerennis": 32,
+      "LeucanthemumVulgare": 43,
+      "PapaverRhoeas": 25,
+      "CentaureaCyanus": 29,
+      "TrifoliumPratense": 29,
+      "RanunculusAcris": 32,
+      "AchilleaMillefolium": 28,
+      "LotusCorniculatus": 28,
+      "CentaureaNigra": 33,
+      "PrimulaVeris": 43,
+      "HyacinthoidesNonScripta": 53,
+      "PrimulaVulgaris": 43,
+      "ViolaOdorata": 41,
+      "AnemoneNemorosa": 43,
+      "AlliumUrsinum": 46,
+      "MyosotisScorpioides": 45,
+      "IrisPseudacorus": 30,
+      "FilipendulaUlmaria": 31,
+      "DigitalisPurpurea": 33,
+      "DryopterisFilixMas": 48
+    },
+    "variants": {
+      "BellisPerennis": 11,
+      "BellisPerennisB": 21,
+      "LeucanthemumVulgare": 15,
+      "LeucanthemumVulgareB": 28,
+      "PapaverRhoeas": 9,
+      "PapaverRhoeasB": 16,
+      "CentaureaCyanus": 10,
+      "CentaureaCyanusB": 19,
+      "TrifoliumPratense": 10,
+      "TrifoliumPratenseB": 19,
+      "RanunculusAcris": 11,
+      "RanunculusAcrisB": 21,
+      "AchilleaMillefolium": 10,
+      "AchilleaMillefoliumB": 18,
+      "LotusCorniculatus": 10,
+      "LotusCorniculatusB": 18,
+      "CentaureaNigra": 11,
+      "CentaureaNigraB": 22,
+      "PrimulaVeris": 15,
+      "PrimulaVerisB": 28,
+      "HyacinthoidesNonScripta": 53,
+      "PrimulaVulgaris": 43,
+      "ViolaOdorata": 41,
+      "AnemoneNemorosa": 43,
+      "AlliumUrsinum": 46,
+      "MyosotisScorpioides": 45,
+      "IrisPseudacorus": 30,
+      "FilipendulaUlmaria": 31,
+      "DigitalisPurpurea": 33,
+      "DryopterisFilixMas": 48
+    },
+    "placed_flower_references": 735,
+    "water_surfaces": {
+      "native": 21,
+      "reflection": 1
+    },
+    "wind_cherries": 16,
+    "petal_reaches": 16,
+    "forest_placements": {
+      "NorwaySpruceA": 112,
+      "NorwaySpruceB": 146,
+      "FlyAgaric": 27,
+      "Chanterelle": 32,
+      "AmethystDeceiver": 27,
+      "Moonbell": 30,
+      "StarRosette": 24,
+      "WoodGrass00": 1,
+      "WoodGrass01": 1,
+      "WoodGrass02": 1,
+      "WoodGrass03": 1,
+      "WoodGrass04": 1,
+      "WoodGrass05": 1,
+      "WoodGrass06": 1,
+      "WoodGrass07": 1,
+      "WoodGrass10": 1,
+      "WoodGrass11": 1,
+      "WoodGrass12": 1,
+      "WoodGrass13": 1,
+      "WoodGrass14": 1,
+      "WoodGrass15": 1,
+      "WoodGrass16": 1,
+      "WoodGrass17": 1,
+      "WoodGrass20": 1,
+      "WoodGrass21": 1,
+      "WoodGrass22": 1,
+      "WoodGrass23": 1,
+      "WoodGrass24": 1,
+      "WoodGrass25": 1,
+      "WoodGrass26": 1,
+      "WoodGrass27": 1,
+      "WoodGrass30": 1,
+      "WoodGrass31": 1,
+      "WoodGrass34": 1,
+      "WoodGrass35": 1,
+      "WoodGrass36": 1,
+      "WoodGrass37": 1,
+      "WoodGrass40": 1,
+      "WoodGrass41": 1,
+      "WoodGrass44": 1,
+      "WoodGrass45": 1,
+      "WoodGrass46": 1,
+      "WoodGrass47": 1,
+      "WoodGrass50": 1,
+      "WoodGrass51": 1,
+      "WoodGrass52": 1,
+      "WoodGrass53": 1,
+      "WoodGrass54": 1,
+      "WoodGrass55": 1,
+      "WoodGrass56": 1,
+      "WoodGrass57": 1,
+      "WoodGrass60": 1,
+      "WoodGrass61": 1,
+      "WoodGrass62": 1,
+      "WoodGrass63": 1,
+      "WoodGrass64": 1,
+      "WoodGrass65": 1,
+      "WoodGrass66": 1,
+      "WoodGrass67": 1,
+      "WoodGrass70": 1,
+      "WoodGrass71": 1,
+      "WoodGrass72": 1,
+      "WoodGrass73": 1,
+      "WoodGrass74": 1,
+      "WoodGrass75": 1,
+      "WoodGrass76": 1,
+      "WoodGrass77": 1
+    }
+  },
+  "foliage_maps": {
+    "flora/meadowbotanicals": {
+      "two_sided": true,
+      "alpha_test": false,
+      "alpha_threshold": 128,
+      "slots": {
+        "Diffuse": {
+          "path": "textures/moongarden/flora/meadowbotanicals_d.dds",
+          "header": {
+            "width": 2048,
+            "height": 1024,
+            "mips": 12,
+            "faces": 1,
+            "format": "DXGI-99"
+          },
+          "mode": "RGBA",
+          "sampled_ranges_rgba": [
+            [
+              92,
+              255
+            ],
+            [
+              70,
+              255
+            ],
+            [
+              38,
+              250
+            ],
+            [
+              254,
+              255
+            ]
+          ],
+          "alpha_range": [
+            254,
+            255
+          ]
+        },
+        "Normal": {
+          "path": "textures/moongarden/flora/meadowbotanicals_n.dds",
+          "header": {
+            "width": 2048,
+            "height": 1024,
+            "mips": 12,
+            "faces": 1,
+            "format": "BC5U"
+          },
+          "mode": "RGB",
+          "sampled_ranges_rgba": [
+            [
+              93,
+              163
+            ],
+            [
+              91,
+              165
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        },
+        "Specular": {
+          "path": "textures/moongarden/flora/meadowbotanicals_s.dds",
+          "header": {
+            "width": 2048,
+            "height": 1024,
+            "mips": 12,
+            "faces": 1,
+            "format": "BC5U"
+          },
+          "mode": "RGB",
+          "sampled_ranges_rgba": [
+            [
+              69,
+              176
+            ],
+            [
+              53,
+              53
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        }
+      }
+    },
+    "flora/woodland/woodland": {
+      "two_sided": true,
+      "alpha_test": false,
+      "alpha_threshold": 128,
+      "slots": {
+        "Diffuse": {
+          "path": "textures/moongarden/flora/woodland/woodland_d.dds",
+          "header": {
+            "width": 2048,
+            "height": 2048,
+            "mips": 12,
+            "faces": 1,
+            "format": "DXGI-99"
+          },
+          "mode": "RGBA",
+          "sampled_ranges_rgba": [
+            [
+              96,
+              255
+            ],
+            [
+              99,
+              254
+            ],
+            [
+              92,
+              253
+            ],
+            [
+              254,
+              255
+            ]
+          ],
+          "alpha_range": [
+            254,
+            255
+          ]
+        },
+        "Normal": {
+          "path": "textures/moongarden/flora/woodland/woodland_n.dds",
+          "header": {
+            "width": 2048,
+            "height": 2048,
+            "mips": 12,
+            "faces": 1,
+            "format": "BC5U"
+          },
+          "mode": "RGB",
+          "sampled_ranges_rgba": [
+            [
+              97,
+              153
+            ],
+            [
+              97,
+              154
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        },
+        "Specular": {
+          "path": "textures/moongarden/flora/woodland/woodland_s.dds",
+          "header": {
+            "width": 2048,
+            "height": 2048,
+            "mips": 12,
+            "faces": 1,
+            "format": "BC5U"
+          },
+          "mode": "RGB",
+          "sampled_ranges_rgba": [
+            [
+              23,
+              64
+            ],
+            [
+              27,
+              152
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        }
+      }
+    },
+    "cherrycrown": {
+      "two_sided": true,
+      "alpha_test": true,
+      "alpha_threshold": 128,
+      "slots": {
+        "Diffuse": {
+          "path": "textures/moongarden/cherrycrown_d.dds",
+          "header": {
+            "width": 2048,
+            "height": 1024,
+            "mips": 12,
+            "faces": 1,
+            "format": "DXGI-99"
+          },
+          "mode": "RGBA",
+          "sampled_ranges_rgba": [
+            [
+              0,
+              255
+            ],
+            [
+              0,
+              255
+            ],
+            [
+              0,
+              255
+            ],
+            [
+              0,
+              255
+            ]
+          ],
+          "alpha_range": [
+            0,
+            255
+          ]
+        },
+        "Normal": {
+          "path": "textures/moongarden/cherrycrown_n.dds",
+          "header": {
+            "width": 2048,
+            "height": 1024,
+            "mips": 12,
+            "faces": 1,
+            "format": "BC5U"
+          },
+          "mode": "RGB",
+          "sampled_ranges_rgba": [
+            [
+              108,
+              146
+            ],
+            [
+              107,
+              156
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        },
+        "Specular": {
+          "path": "textures/moongarden/cherrycrown_s.dds",
+          "header": {
+            "width": 2048,
+            "height": 1024,
+            "mips": 12,
+            "faces": 1,
+            "format": "BC5U"
+          },
+          "mode": "RGB",
+          "sampled_ranges_rgba": [
+            [
+              58,
+              135
+            ],
+            [
+              30,
+              69
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "dds": {
+    "textures/moongarden/agedbronze_d.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "DXGI-99"
+    },
+    "textures/moongarden/agedbronze_n.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/agedbronze_s.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/blackenediron_d.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "DXGI-99"
+    },
+    "textures/moongarden/blackenediron_n.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/blackenediron_s.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/capillarycrest.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "DXT5"
+    },
+    "textures/moongarden/capillarymask.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "DXT5"
+    },
+    "textures/moongarden/capillarynormal.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "DXT5"
+    },
+    "textures/moongarden/cherrybark_d.dds": {
+      "width": 1024,
+      "height": 1024,
+      "mips": 11,
+      "faces": 1,
+      "format": "DXGI-99"
+    },
+    "textures/moongarden/cherrybark_n.dds": {
+      "width": 1024,
+      "height": 1024,
+      "mips": 11,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/cherrybark_s.dds": {
+      "width": 1024,
+      "height": 1024,
+      "mips": 11,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/cherrycrown_d.dds": {
+      "width": 2048,
+      "height": 1024,
+      "mips": 12,
+      "faces": 1,
+      "format": "DXGI-99"
+    },
+    "textures/moongarden/cherrycrown_n.dds": {
+      "width": 2048,
+      "height": 1024,
+      "mips": 12,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/cherrycrown_s.dds": {
+      "width": 2048,
+      "height": 1024,
+      "mips": 12,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/flora/meadowbotanicals_d.dds": {
+      "width": 2048,
+      "height": 1024,
+      "mips": 12,
+      "faces": 1,
+      "format": "DXGI-99"
+    },
+    "textures/moongarden/flora/meadowbotanicals_n.dds": {
+      "width": 2048,
+      "height": 1024,
+      "mips": 12,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/flora/meadowbotanicals_s.dds": {
+      "width": 2048,
+      "height": 1024,
+      "mips": 12,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/flora/woodland/woodland_d.dds": {
+      "width": 2048,
+      "height": 2048,
+      "mips": 12,
+      "faces": 1,
+      "format": "DXGI-99"
+    },
+    "textures/moongarden/flora/woodland/woodland_n.dds": {
+      "width": 2048,
+      "height": 2048,
+      "mips": 12,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/flora/woodland/woodland_s.dds": {
+      "width": 2048,
+      "height": 2048,
+      "mips": 12,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/forest/forestfloor_d.dds": {
+      "width": 2048,
+      "height": 2048,
+      "mips": 12,
+      "faces": 1,
+      "format": "DXGI-99"
+    },
+    "textures/moongarden/forest/forestfloor_g.dds": {
+      "width": 2048,
+      "height": 2048,
+      "mips": 12,
+      "faces": 1,
+      "format": "DXGI-99"
+    },
+    "textures/moongarden/forest/forestfloor_n.dds": {
+      "width": 2048,
+      "height": 2048,
+      "mips": 12,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/forest/forestfloor_s.dds": {
+      "width": 2048,
+      "height": 2048,
+      "mips": 12,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/forest/piceabark_d.dds": {
+      "width": 1024,
+      "height": 1024,
+      "mips": 11,
+      "faces": 1,
+      "format": "DXGI-99"
+    },
+    "textures/moongarden/forest/piceabark_n.dds": {
+      "width": 1024,
+      "height": 1024,
+      "mips": 11,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/forest/piceabark_s.dds": {
+      "width": 1024,
+      "height": 1024,
+      "mips": 11,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/forest/piceaneedles_d.dds": {
+      "width": 2048,
+      "height": 1024,
+      "mips": 12,
+      "faces": 1,
+      "format": "DXGI-99"
+    },
+    "textures/moongarden/forest/piceaneedles_n.dds": {
+      "width": 2048,
+      "height": 1024,
+      "mips": 12,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/forest/piceaneedles_s.dds": {
+      "width": 2048,
+      "height": 1024,
+      "mips": 12,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/ironwork/chasedsilver_d.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "DXGI-99"
+    },
+    "textures/moongarden/ironwork/chasedsilver_n.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/ironwork/chasedsilver_s.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/ironwork/chimneyglass_d.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "DXGI-99"
+    },
+    "textures/moongarden/ironwork/chimneyglass_n.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/ironwork/chimneyglass_s.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/ironwork/hammeredroof_d.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "DXGI-99"
+    },
+    "textures/moongarden/ironwork/hammeredroof_n.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/ironwork/hammeredroof_s.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/ironwork/mantle_d.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "DXGI-99"
+    },
+    "textures/moongarden/ironwork/mantle_g.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "DXGI-99"
+    },
+    "textures/moongarden/ironwork/mantle_n.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/ironwork/mantle_s.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/ironwork/opal_d.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "DXGI-99"
+    },
+    "textures/moongarden/ironwork/opal_n.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/ironwork/opal_s.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/ironwork/promenadeinlay_d.dds": {
+      "width": 512,
+      "height": 2048,
+      "mips": 12,
+      "faces": 1,
+      "format": "DXGI-99"
+    },
+    "textures/moongarden/ironwork/promenadeinlay_n.dds": {
+      "width": 512,
+      "height": 2048,
+      "mips": 12,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/ironwork/promenadeinlay_s.dds": {
+      "width": 512,
+      "height": 2048,
+      "mips": 12,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/ironwork/seedglass_d.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "DXGI-99"
+    },
+    "textures/moongarden/ironwork/seedglass_n.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/ironwork/seedglass_s.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/lampyrid.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "DXGI-99"
+    },
+    "textures/moongarden/lanternwashi_d.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "DXGI-99"
+    },
+    "textures/moongarden/lanternwashi_n.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/lanternwashi_s.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/lunarsilk.dds": {
+      "width": 8192,
+      "height": 4096,
+      "mips": 14,
+      "faces": 1,
+      "format": "DXGI-99"
+    },
+    "textures/moongarden/mirrorbase.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "DXT5"
+    },
+    "textures/moongarden/mirrormask.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "DXT5"
+    },
+    "textures/moongarden/moonreflection.dds": {
+      "width": 1024,
+      "height": 1024,
+      "mips": 11,
+      "faces": 6,
+      "format": "DXT5"
+    },
+    "textures/moongarden/mosscarpet_d.dds": {
+      "width": 1024,
+      "height": 1024,
+      "mips": 11,
+      "faces": 1,
+      "format": "DXGI-99"
+    },
+    "textures/moongarden/mosscarpet_n.dds": {
+      "width": 1024,
+      "height": 1024,
+      "mips": 11,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/mosscarpet_s.dds": {
+      "width": 1024,
+      "height": 1024,
+      "mips": 11,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/petaltouchdown.dds": {
+      "width": 256,
+      "height": 256,
+      "mips": 9,
+      "faces": 1,
+      "format": "DXGI-99"
+    },
+    "textures/moongarden/rivercobble_d.dds": {
+      "width": 1536,
+      "height": 1536,
+      "mips": 11,
+      "faces": 1,
+      "format": "DXGI-99"
+    },
+    "textures/moongarden/rivercobble_n.dds": {
+      "width": 1536,
+      "height": 1536,
+      "mips": 11,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/rivercobble_s.dds": {
+      "width": 1536,
+      "height": 1536,
+      "mips": 11,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/riverpetal.dds": {
+      "width": 256,
+      "height": 256,
+      "mips": 9,
+      "faces": 1,
+      "format": "DXGI-99"
+    },
+    "textures/moongarden/shrine/basalt_d.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "DXGI-99"
+    },
+    "textures/moongarden/shrine/basalt_n.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/shrine/basalt_s.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/shrine/bronze_d.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "DXGI-99"
+    },
+    "textures/moongarden/shrine/bronze_n.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/shrine/bronze_s.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/shrine/crystal_d.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "DXGI-99"
+    },
+    "textures/moongarden/shrine/crystal_n.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/shrine/crystal_s.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/shrine/foliage_d.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "DXGI-99"
+    },
+    "textures/moongarden/shrine/foliage_n.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/shrine/foliage_s.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/shrine/fur_d.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "DXGI-99"
+    },
+    "textures/moongarden/shrine/fur_n.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/shrine/fur_s.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/shrine/garnet_d.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "DXGI-99"
+    },
+    "textures/moongarden/shrine/garnet_n.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/shrine/garnet_s.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/shrine/gold_d.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "DXGI-99"
+    },
+    "textures/moongarden/shrine/gold_n.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/shrine/gold_s.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/shrine/granite_d.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "DXGI-99"
+    },
+    "textures/moongarden/shrine/granite_n.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/shrine/granite_s.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/shrine/onyx_d.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "DXGI-99"
+    },
+    "textures/moongarden/shrine/onyx_n.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/shrine/onyx_s.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/shrine/velour_d.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "DXGI-99"
+    },
+    "textures/moongarden/shrine/velour_n.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/shrine/velour_s.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/shrine/water_d.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "DXGI-99"
+    },
+    "textures/moongarden/shrine/water_n.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/shrine/water_s.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/streammirror.dds": {
+      "width": 1024,
+      "height": 1024,
+      "mips": 11,
+      "faces": 6,
+      "format": "DXT5"
+    },
+    "textures/moongarden/underleaf_d.dds": {
+      "width": 256,
+      "height": 256,
+      "mips": 9,
+      "faces": 1,
+      "format": "DXGI-99"
+    },
+    "textures/moongarden/underleaf_n.dds": {
+      "width": 256,
+      "height": 256,
+      "mips": 9,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/underleaf_s.dds": {
+      "width": 256,
+      "height": 256,
+      "mips": 9,
+      "faces": 1,
+      "format": "BC5U"
+    },
+    "textures/moongarden/waterripple.dds": {
+      "width": 512,
+      "height": 512,
+      "mips": 10,
+      "faces": 1,
+      "format": "DXT5"
+    }
+  },
+  "dependencies": {
+    "moongarden.esp": [
+      "meshes/moongarden/fireflies.nif",
+      "meshes/moongarden/flora/achilleamillefolium.nif",
+      "meshes/moongarden/flora/achilleamillefoliumb.nif",
+      "meshes/moongarden/flora/alliumursinum.nif",
+      "meshes/moongarden/flora/anemonenemorosa.nif",
+      "meshes/moongarden/flora/bellisperennis.nif",
+      "meshes/moongarden/flora/bellisperennisb.nif",
+      "meshes/moongarden/flora/centaureacyanus.nif",
+      "meshes/moongarden/flora/centaureacyanusb.nif",
+      "meshes/moongarden/flora/centaureanigra.nif",
+      "meshes/moongarden/flora/centaureanigrab.nif",
+      "meshes/moongarden/flora/digitalispurpurea.nif",
+      "meshes/moongarden/flora/dryopterisfilixmas.nif",
+      "meshes/moongarden/flora/filipendulaulmaria.nif",
+      "meshes/moongarden/flora/hyacinthoidesnonscripta.nif",
+      "meshes/moongarden/flora/irispseudacorus.nif",
+      "meshes/moongarden/flora/leucanthemumvulgare.nif",
+      "meshes/moongarden/flora/leucanthemumvulgareb.nif",
+      "meshes/moongarden/flora/lotuscorniculatus.nif",
+      "meshes/moongarden/flora/lotuscorniculatusb.nif",
+      "meshes/moongarden/flora/myosotisscorpioides.nif",
+      "meshes/moongarden/flora/papaverrhoeas.nif",
+      "meshes/moongarden/flora/papaverrhoeasb.nif",
+      "meshes/moongarden/flora/primulaveris.nif",
+      "meshes/moongarden/flora/primulaverisb.nif",
+      "meshes/moongarden/flora/primulavulgaris.nif",
+      "meshes/moongarden/flora/ranunculusacris.nif",
+      "meshes/moongarden/flora/ranunculusacrisb.nif",
+      "meshes/moongarden/flora/trifoliumpratense.nif",
+      "meshes/moongarden/flora/trifoliumpratenseb.nif",
+      "meshes/moongarden/flora/violaodorata.nif",
+      "meshes/moongarden/floweringcherry.nif",
+      "meshes/moongarden/forest/amethystdeceiver.nif",
+      "meshes/moongarden/forest/chanterelle.nif",
+      "meshes/moongarden/forest/flyagaric.nif",
+      "meshes/moongarden/forest/grass/woodgrass00.nif",
+      "meshes/moongarden/forest/grass/woodgrass01.nif",
+      "meshes/moongarden/forest/grass/woodgrass02.nif",
+      "meshes/moongarden/forest/grass/woodgrass03.nif",
+      "meshes/moongarden/forest/grass/woodgrass04.nif",
+      "meshes/moongarden/forest/grass/woodgrass05.nif",
+      "meshes/moongarden/forest/grass/woodgrass06.nif",
+      "meshes/moongarden/forest/grass/woodgrass07.nif",
+      "meshes/moongarden/forest/grass/woodgrass10.nif",
+      "meshes/moongarden/forest/grass/woodgrass11.nif",
+      "meshes/moongarden/forest/grass/woodgrass12.nif",
+      "meshes/moongarden/forest/grass/woodgrass13.nif",
+      "meshes/moongarden/forest/grass/woodgrass14.nif",
+      "meshes/moongarden/forest/grass/woodgrass15.nif",
+      "meshes/moongarden/forest/grass/woodgrass16.nif",
+      "meshes/moongarden/forest/grass/woodgrass17.nif",
+      "meshes/moongarden/forest/grass/woodgrass20.nif",
+      "meshes/moongarden/forest/grass/woodgrass21.nif",
+      "meshes/moongarden/forest/grass/woodgrass22.nif",
+      "meshes/moongarden/forest/grass/woodgrass23.nif",
+      "meshes/moongarden/forest/grass/woodgrass24.nif",
+      "meshes/moongarden/forest/grass/woodgrass25.nif",
+      "meshes/moongarden/forest/grass/woodgrass26.nif",
+      "meshes/moongarden/forest/grass/woodgrass27.nif",
+      "meshes/moongarden/forest/grass/woodgrass30.nif",
+      "meshes/moongarden/forest/grass/woodgrass31.nif",
+      "meshes/moongarden/forest/grass/woodgrass34.nif",
+      "meshes/moongarden/forest/grass/woodgrass35.nif",
+      "meshes/moongarden/forest/grass/woodgrass36.nif",
+      "meshes/moongarden/forest/grass/woodgrass37.nif",
+      "meshes/moongarden/forest/grass/woodgrass40.nif",
+      "meshes/moongarden/forest/grass/woodgrass41.nif",
+      "meshes/moongarden/forest/grass/woodgrass44.nif",
+      "meshes/moongarden/forest/grass/woodgrass45.nif",
+      "meshes/moongarden/forest/grass/woodgrass46.nif",
+      "meshes/moongarden/forest/grass/woodgrass47.nif",
+      "meshes/moongarden/forest/grass/woodgrass50.nif",
+      "meshes/moongarden/forest/grass/woodgrass51.nif",
+      "meshes/moongarden/forest/grass/woodgrass52.nif",
+      "meshes/moongarden/forest/grass/woodgrass53.nif",
+      "meshes/moongarden/forest/grass/woodgrass54.nif",
+      "meshes/moongarden/forest/grass/woodgrass55.nif",
+      "meshes/moongarden/forest/grass/woodgrass56.nif",
+      "meshes/moongarden/forest/grass/woodgrass57.nif",
+      "meshes/moongarden/forest/grass/woodgrass60.nif",
+      "meshes/moongarden/forest/grass/woodgrass61.nif",
+      "meshes/moongarden/forest/grass/woodgrass62.nif",
+      "meshes/moongarden/forest/grass/woodgrass63.nif",
+      "meshes/moongarden/forest/grass/woodgrass64.nif",
+      "meshes/moongarden/forest/grass/woodgrass65.nif",
+      "meshes/moongarden/forest/grass/woodgrass66.nif",
+      "meshes/moongarden/forest/grass/woodgrass67.nif",
+      "meshes/moongarden/forest/grass/woodgrass70.nif",
+      "meshes/moongarden/forest/grass/woodgrass71.nif",
+      "meshes/moongarden/forest/grass/woodgrass72.nif",
+      "meshes/moongarden/forest/grass/woodgrass73.nif",
+      "meshes/moongarden/forest/grass/woodgrass74.nif",
+      "meshes/moongarden/forest/grass/woodgrass75.nif",
+      "meshes/moongarden/forest/grass/woodgrass76.nif",
+      "meshes/moongarden/forest/grass/woodgrass77.nif",
+      "meshes/moongarden/forest/moonbell.nif",
+      "meshes/moongarden/forest/norwaysprucea.nif",
+      "meshes/moongarden/forest/norwayspruceawind.nif",
+      "meshes/moongarden/forest/norwayspruceb.nif",
+      "meshes/moongarden/forest/norwaysprucebwind.nif",
+      "meshes/moongarden/forest/starrosette.nif",
+      "meshes/moongarden/gardenbank00.nif",
+      "meshes/moongarden/gardenbank01.nif",
+      "meshes/moongarden/gardenbank02.nif",
+      "meshes/moongarden/gardenbank03.nif",
+      "meshes/moongarden/gardenbank10.nif",
+      "meshes/moongarden/gardenbank11.nif",
+      "meshes/moongarden/gardenbank12.nif",
+      "meshes/moongarden/gardenbank13.nif",
+      "meshes/moongarden/gardenbank20.nif",
+      "meshes/moongarden/gardenbank21.nif",
+      "meshes/moongarden/gardenbank22.nif",
+      "meshes/moongarden/gardenbank23.nif",
+      "meshes/moongarden/gardenbank30.nif",
+      "meshes/moongarden/gardenbank31.nif",
+      "meshes/moongarden/gardenbank32.nif",
+      "meshes/moongarden/gardenbank33.nif",
+      "meshes/moongarden/nightsky.nif",
+      "meshes/moongarden/pathlantern.nif",
+      "meshes/moongarden/pilgrimwalk.nif",
+      "meshes/moongarden/riverpetals/east01.nif",
+      "meshes/moongarden/riverpetals/east02.nif",
+      "meshes/moongarden/riverpetals/east03.nif",
+      "meshes/moongarden/riverpetals/east04.nif",
+      "meshes/moongarden/riverpetals/east05.nif",
+      "meshes/moongarden/riverpetals/east06.nif",
+      "meshes/moongarden/riverpetals/fork01.nif",
+      "meshes/moongarden/riverpetals/fork02.nif",
+      "meshes/moongarden/riverpetals/gusteastreach.nif",
+      "meshes/moongarden/riverpetals/gusteastshrine.nif",
+      "meshes/moongarden/riverpetals/gustwestentry.nif",
+      "meshes/moongarden/riverpetals/gustwestgrove.nif",
+      "meshes/moongarden/riverpetals/south01.nif",
+      "meshes/moongarden/riverpetals/south02.nif",
+      "meshes/moongarden/riverpetals/west01.nif",
+      "meshes/moongarden/riverpetals/west02.nif",
+      "meshes/moongarden/riverpetals/west03.nif",
+      "meshes/moongarden/riverpetals/west04.nif",
+      "meshes/moongarden/riverpetals/west05.nif",
+      "meshes/moongarden/riverpetals/west06.nif",
+      "meshes/moongarden/shrine/font.nif",
+      "meshes/moongarden/shrine/fountainwater.nif",
+      "meshes/moongarden/shrine/hour.nif",
+      "meshes/moongarden/shrine/minute.nif",
+      "meshes/moongarden/shrine/sanctuary.nif",
+      "meshes/moongarden/streamreflection.nif",
+      "meshes/moongarden/streamstone.nif",
+      "meshes/moongarden/understory/understory_1_1.nif",
+      "meshes/moongarden/understory/understory_1_2.nif",
+      "meshes/moongarden/understory/understory_1_3.nif",
+      "meshes/moongarden/understory/understory_1_4.nif",
+      "meshes/moongarden/understory/understory_1_5.nif",
+      "meshes/moongarden/understory/understory_1_6.nif",
+      "meshes/moongarden/understory/understory_1_7.nif",
+      "meshes/moongarden/understory/understory_2_1.nif",
+      "meshes/moongarden/understory/understory_2_2.nif",
+      "meshes/moongarden/understory/understory_2_3.nif",
+      "meshes/moongarden/understory/understory_2_4.nif",
+      "meshes/moongarden/understory/understory_2_5.nif",
+      "meshes/moongarden/understory/understory_2_6.nif",
+      "meshes/moongarden/understory/understory_2_7.nif",
+      "meshes/moongarden/understory/understory_3_1.nif",
+      "meshes/moongarden/understory/understory_3_2.nif",
+      "meshes/moongarden/understory/understory_3_3.nif",
+      "meshes/moongarden/understory/understory_3_4.nif",
+      "meshes/moongarden/understory/understory_3_5.nif",
+      "meshes/moongarden/understory/understory_3_6.nif",
+      "meshes/moongarden/understory/understory_3_7.nif",
+      "meshes/moongarden/understory/understory_4_1.nif",
+      "meshes/moongarden/understory/understory_4_2.nif",
+      "meshes/moongarden/understory/understory_4_3.nif",
+      "meshes/moongarden/understory/understory_4_4.nif",
+      "meshes/moongarden/understory/understory_4_5.nif",
+      "meshes/moongarden/understory/understory_4_6.nif",
+      "meshes/moongarden/understory/understory_4_7.nif",
+      "meshes/moongarden/understory/understory_5_1.nif",
+      "meshes/moongarden/understory/understory_5_2.nif",
+      "meshes/moongarden/understory/understory_5_3.nif",
+      "meshes/moongarden/understory/understory_5_4.nif",
+      "meshes/moongarden/understory/understory_5_5.nif",
+      "meshes/moongarden/understory/understory_5_6.nif",
+      "meshes/moongarden/understory/understory_5_7.nif",
+      "meshes/moongarden/understory/understory_6_1.nif",
+      "meshes/moongarden/understory/understory_6_2.nif",
+      "meshes/moongarden/understory/understory_6_3.nif",
+      "meshes/moongarden/understory/understory_6_4.nif",
+      "meshes/moongarden/understory/understory_6_5.nif",
+      "meshes/moongarden/understory/understory_6_6.nif",
+      "meshes/moongarden/understory/understory_6_7.nif",
+      "meshes/moongarden/wind/achilleamillefolium.nif",
+      "meshes/moongarden/wind/achilleamillefoliumb.nif",
+      "meshes/moongarden/wind/alliumursinum.nif",
+      "meshes/moongarden/wind/anemonenemorosa.nif",
+      "meshes/moongarden/wind/bellisperennis.nif",
+      "meshes/moongarden/wind/bellisperennisb.nif",
+      "meshes/moongarden/wind/centaureacyanus.nif",
+      "meshes/moongarden/wind/centaureacyanusb.nif",
+      "meshes/moongarden/wind/centaureanigra.nif",
+      "meshes/moongarden/wind/centaureanigrab.nif",
+      "meshes/moongarden/wind/digitalispurpurea.nif",
+      "meshes/moongarden/wind/dryopterisfilixmas.nif",
+      "meshes/moongarden/wind/filipendulaulmaria.nif",
+      "meshes/moongarden/wind/hyacinthoidesnonscripta.nif",
+      "meshes/moongarden/wind/irispseudacorus.nif",
+      "meshes/moongarden/wind/leucanthemumvulgare.nif",
+      "meshes/moongarden/wind/leucanthemumvulgareb.nif",
+      "meshes/moongarden/wind/lotuscorniculatus.nif",
+      "meshes/moongarden/wind/lotuscorniculatusb.nif",
+      "meshes/moongarden/wind/moonbell.nif",
+      "meshes/moongarden/wind/myosotisscorpioides.nif",
+      "meshes/moongarden/wind/papaverrhoeas.nif",
+      "meshes/moongarden/wind/papaverrhoeasb.nif",
+      "meshes/moongarden/wind/prewargrassclump01.nif",
+      "meshes/moongarden/wind/prewargrassclump02.nif",
+      "meshes/moongarden/wind/primulaveris.nif",
+      "meshes/moongarden/wind/primulaverisb.nif",
+      "meshes/moongarden/wind/primulavulgaris.nif",
+      "meshes/moongarden/wind/ranunculusacris.nif",
+      "meshes/moongarden/wind/ranunculusacrisb.nif",
+      "meshes/moongarden/wind/starrosette.nif",
+      "meshes/moongarden/wind/treefern01.nif",
+      "meshes/moongarden/wind/treefern02.nif",
+      "meshes/moongarden/wind/trifoliumpratense.nif",
+      "meshes/moongarden/wind/trifoliumpratenseb.nif",
+      "meshes/moongarden/wind/understory_1_5.nif",
+      "meshes/moongarden/wind/understory_1_6.nif",
+      "meshes/moongarden/wind/understory_1_7.nif",
+      "meshes/moongarden/wind/understory_2_5.nif",
+      "meshes/moongarden/wind/understory_2_6.nif",
+      "meshes/moongarden/wind/understory_2_7.nif",
+      "meshes/moongarden/wind/understory_3_5.nif",
+      "meshes/moongarden/wind/understory_3_6.nif",
+      "meshes/moongarden/wind/understory_3_7.nif",
+      "meshes/moongarden/wind/understory_4_5.nif",
+      "meshes/moongarden/wind/understory_4_6.nif",
+      "meshes/moongarden/wind/understory_4_7.nif",
+      "meshes/moongarden/wind/understory_5_5.nif",
+      "meshes/moongarden/wind/understory_5_6.nif",
+      "meshes/moongarden/wind/understory_5_7.nif",
+      "meshes/moongarden/wind/understory_6_5.nif",
+      "meshes/moongarden/wind/understory_6_6.nif",
+      "meshes/moongarden/wind/understory_6_7.nif",
+      "meshes/moongarden/wind/violaodorata.nif",
+      "meshes/moongarden/wind/woodgrass04.nif",
+      "meshes/moongarden/wind/woodgrass05.nif",
+      "meshes/moongarden/wind/woodgrass06.nif",
+      "meshes/moongarden/wind/woodgrass07.nif",
+      "meshes/moongarden/wind/woodgrass14.nif",
+      "meshes/moongarden/wind/woodgrass15.nif",
+      "meshes/moongarden/wind/woodgrass16.nif",
+      "meshes/moongarden/wind/woodgrass17.nif",
+      "meshes/moongarden/wind/woodgrass24.nif",
+      "meshes/moongarden/wind/woodgrass25.nif",
+      "meshes/moongarden/wind/woodgrass26.nif",
+      "meshes/moongarden/wind/woodgrass27.nif",
+      "meshes/moongarden/wind/woodgrass34.nif",
+      "meshes/moongarden/wind/woodgrass35.nif",
+      "meshes/moongarden/wind/woodgrass36.nif",
+      "meshes/moongarden/wind/woodgrass37.nif",
+      "meshes/moongarden/wind/woodgrass44.nif",
+      "meshes/moongarden/wind/woodgrass45.nif",
+      "meshes/moongarden/wind/woodgrass46.nif",
+      "meshes/moongarden/wind/woodgrass47.nif",
+      "meshes/moongarden/wind/woodgrass54.nif",
+      "meshes/moongarden/wind/woodgrass55.nif",
+      "meshes/moongarden/wind/woodgrass56.nif",
+      "meshes/moongarden/wind/woodgrass57.nif",
+      "meshes/moongarden/wind/woodgrass64.nif",
+      "meshes/moongarden/wind/woodgrass65.nif",
+      "meshes/moongarden/wind/woodgrass66.nif",
+      "meshes/moongarden/wind/woodgrass67.nif",
+      "meshes/moongarden/wind/woodgrass74.nif",
+      "meshes/moongarden/wind/woodgrass75.nif",
+      "meshes/moongarden/wind/woodgrass76.nif",
+      "meshes/moongarden/wind/woodgrass77.nif",
+      "meshes/water/water1024.nif",
+      "textures/moongarden/moonreflection.dds"
+    ],
+    "materials/moongarden/agedbronze.bgsm": [
+      "textures/moongarden/agedbronze_d.dds",
+      "textures/moongarden/agedbronze_n.dds",
+      "textures/moongarden/agedbronze_s.dds"
+    ],
+    "materials/moongarden/blackenediron.bgsm": [
+      "textures/moongarden/blackenediron_d.dds",
+      "textures/moongarden/blackenediron_n.dds",
+      "textures/moongarden/blackenediron_s.dds"
+    ],
+    "materials/moongarden/cherrybark.bgsm": [
+      "materials/template/defaulttemplate_wet.bgsm",
+      "textures/moongarden/cherrybark_d.dds",
+      "textures/moongarden/cherrybark_n.dds",
+      "textures/moongarden/cherrybark_s.dds"
+    ],
+    "materials/moongarden/cherrycrown.bgsm": [
+      "materials/template/leaftemplate_wet.bgsm",
+      "textures/moongarden/cherrycrown_d.dds",
+      "textures/moongarden/cherrycrown_n.dds",
+      "textures/moongarden/cherrycrown_s.dds"
+    ],
+    "materials/moongarden/flora/meadowbotanicals.bgsm": [
+      "materials/template/leaftemplate_wet.bgsm",
+      "textures/moongarden/flora/meadowbotanicals_d.dds",
+      "textures/moongarden/flora/meadowbotanicals_n.dds",
+      "textures/moongarden/flora/meadowbotanicals_s.dds"
+    ],
+    "materials/moongarden/flora/woodland/woodland.bgsm": [
+      "textures/moongarden/flora/woodland/woodland_d.dds",
+      "textures/moongarden/flora/woodland/woodland_n.dds",
+      "textures/moongarden/flora/woodland/woodland_s.dds"
+    ],
+    "materials/moongarden/forest/forestbloom.bgsm": [
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_g.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "materials/moongarden/forest/forestfloor.bgsm": [
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "materials/moongarden/forest/piceabark.bgsm": [
+      "materials/template/defaulttemplate_wet.bgsm",
+      "textures/moongarden/forest/piceabark_d.dds",
+      "textures/moongarden/forest/piceabark_n.dds",
+      "textures/moongarden/forest/piceabark_s.dds"
+    ],
+    "materials/moongarden/forest/piceaneedles.bgsm": [
+      "materials/template/leaftemplate_wet.bgsm",
+      "textures/moongarden/forest/piceaneedles_d.dds",
+      "textures/moongarden/forest/piceaneedles_n.dds",
+      "textures/moongarden/forest/piceaneedles_s.dds"
+    ],
+    "materials/moongarden/ironwork/chasedsilver.bgsm": [
+      "textures/moongarden/ironwork/chasedsilver_d.dds",
+      "textures/moongarden/ironwork/chasedsilver_n.dds",
+      "textures/moongarden/ironwork/chasedsilver_s.dds",
+      "textures/moongarden/moonreflection.dds"
+    ],
+    "materials/moongarden/ironwork/chimneyglass.bgsm": [
+      "textures/moongarden/ironwork/chimneyglass_d.dds",
+      "textures/moongarden/ironwork/chimneyglass_n.dds",
+      "textures/moongarden/ironwork/chimneyglass_s.dds",
+      "textures/moongarden/moonreflection.dds"
+    ],
+    "materials/moongarden/ironwork/hammeredroof.bgsm": [
+      "textures/moongarden/ironwork/hammeredroof_d.dds",
+      "textures/moongarden/ironwork/hammeredroof_n.dds",
+      "textures/moongarden/ironwork/hammeredroof_s.dds"
+    ],
+    "materials/moongarden/ironwork/mantle.bgsm": [
+      "textures/moongarden/ironwork/mantle_d.dds",
+      "textures/moongarden/ironwork/mantle_g.dds",
+      "textures/moongarden/ironwork/mantle_n.dds",
+      "textures/moongarden/ironwork/mantle_s.dds"
+    ],
+    "materials/moongarden/ironwork/opal.bgsm": [
+      "textures/moongarden/ironwork/opal_d.dds",
+      "textures/moongarden/ironwork/opal_n.dds",
+      "textures/moongarden/ironwork/opal_s.dds",
+      "textures/moongarden/moonreflection.dds"
+    ],
+    "materials/moongarden/ironwork/promenadeinlay.bgsm": [
+      "textures/moongarden/ironwork/promenadeinlay_d.dds",
+      "textures/moongarden/ironwork/promenadeinlay_n.dds",
+      "textures/moongarden/ironwork/promenadeinlay_s.dds"
+    ],
+    "materials/moongarden/ironwork/seedglass.bgsm": [
+      "textures/moongarden/ironwork/seedglass_d.dds",
+      "textures/moongarden/ironwork/seedglass_n.dds",
+      "textures/moongarden/ironwork/seedglass_s.dds",
+      "textures/moongarden/moonreflection.dds"
+    ],
+    "materials/moongarden/lanternwashi.bgsm": [
+      "textures/moongarden/lanternwashi_d.dds",
+      "textures/moongarden/lanternwashi_n.dds",
+      "textures/moongarden/lanternwashi_s.dds"
+    ],
+    "materials/moongarden/mosscarpet.bgsm": [
+      "textures/moongarden/mosscarpet_d.dds",
+      "textures/moongarden/mosscarpet_n.dds",
+      "textures/moongarden/mosscarpet_s.dds"
+    ],
+    "materials/moongarden/rivercobble.bgsm": [
+      "textures/moongarden/rivercobble_d.dds",
+      "textures/moongarden/rivercobble_n.dds",
+      "textures/moongarden/rivercobble_s.dds"
+    ],
+    "materials/moongarden/shrine/basalt.bgsm": [
+      "textures/moongarden/shrine/basalt_d.dds",
+      "textures/moongarden/shrine/basalt_n.dds",
+      "textures/moongarden/shrine/basalt_s.dds"
+    ],
+    "materials/moongarden/shrine/bronze.bgsm": [
+      "textures/moongarden/shrine/bronze_d.dds",
+      "textures/moongarden/shrine/bronze_n.dds",
+      "textures/moongarden/shrine/bronze_s.dds"
+    ],
+    "materials/moongarden/shrine/crystal.bgsm": [
+      "textures/moongarden/shrine/crystal_d.dds",
+      "textures/moongarden/shrine/crystal_n.dds",
+      "textures/moongarden/shrine/crystal_s.dds"
+    ],
+    "materials/moongarden/shrine/foliage.bgsm": [
+      "textures/moongarden/shrine/foliage_d.dds",
+      "textures/moongarden/shrine/foliage_n.dds",
+      "textures/moongarden/shrine/foliage_s.dds"
+    ],
+    "materials/moongarden/shrine/fur.bgsm": [
+      "textures/moongarden/shrine/fur_d.dds",
+      "textures/moongarden/shrine/fur_n.dds",
+      "textures/moongarden/shrine/fur_s.dds"
+    ],
+    "materials/moongarden/shrine/garnet.bgsm": [
+      "textures/moongarden/shrine/garnet_d.dds",
+      "textures/moongarden/shrine/garnet_n.dds",
+      "textures/moongarden/shrine/garnet_s.dds"
+    ],
+    "materials/moongarden/shrine/gold.bgsm": [
+      "textures/moongarden/shrine/gold_d.dds",
+      "textures/moongarden/shrine/gold_n.dds",
+      "textures/moongarden/shrine/gold_s.dds"
+    ],
+    "materials/moongarden/shrine/granite.bgsm": [
+      "textures/moongarden/shrine/granite_d.dds",
+      "textures/moongarden/shrine/granite_n.dds",
+      "textures/moongarden/shrine/granite_s.dds"
+    ],
+    "materials/moongarden/shrine/onyx.bgsm": [
+      "textures/moongarden/shrine/onyx_d.dds",
+      "textures/moongarden/shrine/onyx_n.dds",
+      "textures/moongarden/shrine/onyx_s.dds"
+    ],
+    "materials/moongarden/shrine/velour.bgsm": [
+      "textures/moongarden/shrine/velour_d.dds",
+      "textures/moongarden/shrine/velour_n.dds",
+      "textures/moongarden/shrine/velour_s.dds"
+    ],
+    "materials/moongarden/shrine/water.bgsm": [
+      "textures/moongarden/shrine/water_d.dds",
+      "textures/moongarden/shrine/water_n.dds",
+      "textures/moongarden/shrine/water_s.dds"
+    ],
+    "materials/moongarden/underleaf.bgsm": [
+      "textures/moongarden/underleaf_d.dds",
+      "textures/moongarden/underleaf_n.dds",
+      "textures/moongarden/underleaf_s.dds"
+    ],
+    "meshes/moongarden/fireflies.nif": [
+      "meshes/genericbehaviors/blendbetweenstatesvariable/blendbetweenstatesvariable.hkx",
+      "textures/moongarden/lampyrid.dds"
+    ],
+    "meshes/moongarden/flora/achilleamillefolium.nif": [
+      "materials/moongarden/flora/meadowbotanicals.bgsm",
+      "textures/moongarden/flora/meadowbotanicals_d.dds",
+      "textures/moongarden/flora/meadowbotanicals_n.dds",
+      "textures/moongarden/flora/meadowbotanicals_s.dds"
+    ],
+    "meshes/moongarden/flora/achilleamillefoliumb.nif": [
+      "materials/moongarden/flora/meadowbotanicals.bgsm",
+      "textures/moongarden/flora/meadowbotanicals_d.dds",
+      "textures/moongarden/flora/meadowbotanicals_n.dds",
+      "textures/moongarden/flora/meadowbotanicals_s.dds"
+    ],
+    "meshes/moongarden/flora/alliumursinum.nif": [
+      "materials/moongarden/flora/woodland/woodland.bgsm"
+    ],
+    "meshes/moongarden/flora/anemonenemorosa.nif": [
+      "materials/moongarden/flora/woodland/woodland.bgsm"
+    ],
+    "meshes/moongarden/flora/bellisperennis.nif": [
+      "materials/moongarden/flora/meadowbotanicals.bgsm",
+      "textures/moongarden/flora/meadowbotanicals_d.dds",
+      "textures/moongarden/flora/meadowbotanicals_n.dds",
+      "textures/moongarden/flora/meadowbotanicals_s.dds"
+    ],
+    "meshes/moongarden/flora/bellisperennisb.nif": [
+      "materials/moongarden/flora/meadowbotanicals.bgsm",
+      "textures/moongarden/flora/meadowbotanicals_d.dds",
+      "textures/moongarden/flora/meadowbotanicals_n.dds",
+      "textures/moongarden/flora/meadowbotanicals_s.dds"
+    ],
+    "meshes/moongarden/flora/centaureacyanus.nif": [
+      "materials/moongarden/flora/meadowbotanicals.bgsm",
+      "textures/moongarden/flora/meadowbotanicals_d.dds",
+      "textures/moongarden/flora/meadowbotanicals_n.dds",
+      "textures/moongarden/flora/meadowbotanicals_s.dds"
+    ],
+    "meshes/moongarden/flora/centaureacyanusb.nif": [
+      "materials/moongarden/flora/meadowbotanicals.bgsm",
+      "textures/moongarden/flora/meadowbotanicals_d.dds",
+      "textures/moongarden/flora/meadowbotanicals_n.dds",
+      "textures/moongarden/flora/meadowbotanicals_s.dds"
+    ],
+    "meshes/moongarden/flora/centaureanigra.nif": [
+      "materials/moongarden/flora/meadowbotanicals.bgsm",
+      "textures/moongarden/flora/meadowbotanicals_d.dds",
+      "textures/moongarden/flora/meadowbotanicals_n.dds",
+      "textures/moongarden/flora/meadowbotanicals_s.dds"
+    ],
+    "meshes/moongarden/flora/centaureanigrab.nif": [
+      "materials/moongarden/flora/meadowbotanicals.bgsm",
+      "textures/moongarden/flora/meadowbotanicals_d.dds",
+      "textures/moongarden/flora/meadowbotanicals_n.dds",
+      "textures/moongarden/flora/meadowbotanicals_s.dds"
+    ],
+    "meshes/moongarden/flora/digitalispurpurea.nif": [
+      "materials/moongarden/flora/woodland/woodland.bgsm"
+    ],
+    "meshes/moongarden/flora/dryopterisfilixmas.nif": [
+      "materials/moongarden/flora/woodland/woodland.bgsm"
+    ],
+    "meshes/moongarden/flora/filipendulaulmaria.nif": [
+      "materials/moongarden/flora/woodland/woodland.bgsm"
+    ],
+    "meshes/moongarden/flora/hyacinthoidesnonscripta.nif": [
+      "materials/moongarden/flora/woodland/woodland.bgsm"
+    ],
+    "meshes/moongarden/flora/irispseudacorus.nif": [
+      "materials/moongarden/flora/woodland/woodland.bgsm"
+    ],
+    "meshes/moongarden/flora/leucanthemumvulgare.nif": [
+      "materials/moongarden/flora/meadowbotanicals.bgsm",
+      "textures/moongarden/flora/meadowbotanicals_d.dds",
+      "textures/moongarden/flora/meadowbotanicals_n.dds",
+      "textures/moongarden/flora/meadowbotanicals_s.dds"
+    ],
+    "meshes/moongarden/flora/leucanthemumvulgareb.nif": [
+      "materials/moongarden/flora/meadowbotanicals.bgsm",
+      "textures/moongarden/flora/meadowbotanicals_d.dds",
+      "textures/moongarden/flora/meadowbotanicals_n.dds",
+      "textures/moongarden/flora/meadowbotanicals_s.dds"
+    ],
+    "meshes/moongarden/flora/lotuscorniculatus.nif": [
+      "materials/moongarden/flora/meadowbotanicals.bgsm",
+      "textures/moongarden/flora/meadowbotanicals_d.dds",
+      "textures/moongarden/flora/meadowbotanicals_n.dds",
+      "textures/moongarden/flora/meadowbotanicals_s.dds"
+    ],
+    "meshes/moongarden/flora/lotuscorniculatusb.nif": [
+      "materials/moongarden/flora/meadowbotanicals.bgsm",
+      "textures/moongarden/flora/meadowbotanicals_d.dds",
+      "textures/moongarden/flora/meadowbotanicals_n.dds",
+      "textures/moongarden/flora/meadowbotanicals_s.dds"
+    ],
+    "meshes/moongarden/flora/myosotisscorpioides.nif": [
+      "materials/moongarden/flora/woodland/woodland.bgsm"
+    ],
+    "meshes/moongarden/flora/papaverrhoeas.nif": [
+      "materials/moongarden/flora/meadowbotanicals.bgsm",
+      "textures/moongarden/flora/meadowbotanicals_d.dds",
+      "textures/moongarden/flora/meadowbotanicals_n.dds",
+      "textures/moongarden/flora/meadowbotanicals_s.dds"
+    ],
+    "meshes/moongarden/flora/papaverrhoeasb.nif": [
+      "materials/moongarden/flora/meadowbotanicals.bgsm",
+      "textures/moongarden/flora/meadowbotanicals_d.dds",
+      "textures/moongarden/flora/meadowbotanicals_n.dds",
+      "textures/moongarden/flora/meadowbotanicals_s.dds"
+    ],
+    "meshes/moongarden/flora/primulaveris.nif": [
+      "materials/moongarden/flora/meadowbotanicals.bgsm",
+      "textures/moongarden/flora/meadowbotanicals_d.dds",
+      "textures/moongarden/flora/meadowbotanicals_n.dds",
+      "textures/moongarden/flora/meadowbotanicals_s.dds"
+    ],
+    "meshes/moongarden/flora/primulaverisb.nif": [
+      "materials/moongarden/flora/meadowbotanicals.bgsm",
+      "textures/moongarden/flora/meadowbotanicals_d.dds",
+      "textures/moongarden/flora/meadowbotanicals_n.dds",
+      "textures/moongarden/flora/meadowbotanicals_s.dds"
+    ],
+    "meshes/moongarden/flora/primulavulgaris.nif": [
+      "materials/moongarden/flora/woodland/woodland.bgsm"
+    ],
+    "meshes/moongarden/flora/ranunculusacris.nif": [
+      "materials/moongarden/flora/meadowbotanicals.bgsm",
+      "textures/moongarden/flora/meadowbotanicals_d.dds",
+      "textures/moongarden/flora/meadowbotanicals_n.dds",
+      "textures/moongarden/flora/meadowbotanicals_s.dds"
+    ],
+    "meshes/moongarden/flora/ranunculusacrisb.nif": [
+      "materials/moongarden/flora/meadowbotanicals.bgsm",
+      "textures/moongarden/flora/meadowbotanicals_d.dds",
+      "textures/moongarden/flora/meadowbotanicals_n.dds",
+      "textures/moongarden/flora/meadowbotanicals_s.dds"
+    ],
+    "meshes/moongarden/flora/trifoliumpratense.nif": [
+      "materials/moongarden/flora/meadowbotanicals.bgsm",
+      "textures/moongarden/flora/meadowbotanicals_d.dds",
+      "textures/moongarden/flora/meadowbotanicals_n.dds",
+      "textures/moongarden/flora/meadowbotanicals_s.dds"
+    ],
+    "meshes/moongarden/flora/trifoliumpratenseb.nif": [
+      "materials/moongarden/flora/meadowbotanicals.bgsm",
+      "textures/moongarden/flora/meadowbotanicals_d.dds",
+      "textures/moongarden/flora/meadowbotanicals_n.dds",
+      "textures/moongarden/flora/meadowbotanicals_s.dds"
+    ],
+    "meshes/moongarden/flora/violaodorata.nif": [
+      "materials/moongarden/flora/woodland/woodland.bgsm"
+    ],
+    "meshes/moongarden/floweringcherry.nif": [
+      "materials/moongarden/cherrybark.bgsm",
+      "materials/moongarden/cherrycrown.bgsm",
+      "textures/moongarden/cherrybark_d.dds",
+      "textures/moongarden/cherrybark_n.dds",
+      "textures/moongarden/cherrybark_s.dds",
+      "textures/moongarden/cherrycrown_d.dds",
+      "textures/moongarden/cherrycrown_n.dds",
+      "textures/moongarden/cherrycrown_s.dds"
+    ],
+    "meshes/moongarden/forest/amethystdeceiver.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/chanterelle.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/flyagaric.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass00.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass01.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass02.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass03.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass04.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass05.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass06.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass07.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass10.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass11.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass12.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass13.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass14.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass15.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass16.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass17.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass20.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass21.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass22.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass23.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass24.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass25.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass26.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass27.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass30.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass31.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass34.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass35.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass36.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass37.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass40.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass41.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass44.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass45.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass46.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass47.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass50.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass51.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass52.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass53.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass54.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass55.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass56.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass57.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass60.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass61.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass62.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass63.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass64.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass65.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass66.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass67.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass70.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass71.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass72.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass73.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass74.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass75.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass76.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/grass/woodgrass77.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/moonbell.nif": [
+      "materials/moongarden/forest/forestbloom.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_g.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/forest/norwaysprucea.nif": [
+      "materials/moongarden/forest/piceabark.bgsm",
+      "materials/moongarden/forest/piceaneedles.bgsm",
+      "textures/moongarden/forest/piceabark_d.dds",
+      "textures/moongarden/forest/piceabark_n.dds",
+      "textures/moongarden/forest/piceabark_s.dds",
+      "textures/moongarden/forest/piceaneedles_d.dds",
+      "textures/moongarden/forest/piceaneedles_n.dds",
+      "textures/moongarden/forest/piceaneedles_s.dds"
+    ],
+    "meshes/moongarden/forest/norwayspruceawind.nif": [
+      "materials/moongarden/forest/piceabark.bgsm",
+      "materials/moongarden/forest/piceaneedles.bgsm",
+      "textures/moongarden/forest/piceabark_d.dds",
+      "textures/moongarden/forest/piceabark_n.dds",
+      "textures/moongarden/forest/piceabark_s.dds",
+      "textures/moongarden/forest/piceaneedles_d.dds",
+      "textures/moongarden/forest/piceaneedles_n.dds",
+      "textures/moongarden/forest/piceaneedles_s.dds"
+    ],
+    "meshes/moongarden/forest/norwayspruceb.nif": [
+      "materials/moongarden/forest/piceabark.bgsm",
+      "materials/moongarden/forest/piceaneedles.bgsm",
+      "textures/moongarden/forest/piceabark_d.dds",
+      "textures/moongarden/forest/piceabark_n.dds",
+      "textures/moongarden/forest/piceabark_s.dds",
+      "textures/moongarden/forest/piceaneedles_d.dds",
+      "textures/moongarden/forest/piceaneedles_n.dds",
+      "textures/moongarden/forest/piceaneedles_s.dds"
+    ],
+    "meshes/moongarden/forest/norwaysprucebwind.nif": [
+      "materials/moongarden/forest/piceabark.bgsm",
+      "materials/moongarden/forest/piceaneedles.bgsm",
+      "textures/moongarden/forest/piceabark_d.dds",
+      "textures/moongarden/forest/piceabark_n.dds",
+      "textures/moongarden/forest/piceabark_s.dds",
+      "textures/moongarden/forest/piceaneedles_d.dds",
+      "textures/moongarden/forest/piceaneedles_n.dds",
+      "textures/moongarden/forest/piceaneedles_s.dds"
+    ],
+    "meshes/moongarden/forest/starrosette.nif": [
+      "materials/moongarden/forest/forestbloom.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_g.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/gardenbank00.nif": [
+      "materials/moongarden/mosscarpet.bgsm"
+    ],
+    "meshes/moongarden/gardenbank01.nif": [
+      "materials/moongarden/mosscarpet.bgsm"
+    ],
+    "meshes/moongarden/gardenbank02.nif": [
+      "materials/moongarden/mosscarpet.bgsm"
+    ],
+    "meshes/moongarden/gardenbank03.nif": [
+      "materials/moongarden/mosscarpet.bgsm"
+    ],
+    "meshes/moongarden/gardenbank10.nif": [
+      "materials/landscape/ground/riverbedrocks02wet.bgsm",
+      "materials/moongarden/mosscarpet.bgsm"
+    ],
+    "meshes/moongarden/gardenbank11.nif": [
+      "materials/landscape/ground/riverbedrocks02wet.bgsm",
+      "materials/moongarden/mosscarpet.bgsm"
+    ],
+    "meshes/moongarden/gardenbank12.nif": [
+      "materials/landscape/ground/riverbedrocks02wet.bgsm",
+      "materials/moongarden/mosscarpet.bgsm"
+    ],
+    "meshes/moongarden/gardenbank13.nif": [
+      "materials/landscape/ground/riverbedrocks02wet.bgsm",
+      "materials/moongarden/mosscarpet.bgsm"
+    ],
+    "meshes/moongarden/gardenbank20.nif": [
+      "materials/landscape/ground/riverbedrocks02wet.bgsm",
+      "materials/moongarden/mosscarpet.bgsm"
+    ],
+    "meshes/moongarden/gardenbank21.nif": [
+      "materials/landscape/ground/riverbedrocks02wet.bgsm",
+      "materials/moongarden/mosscarpet.bgsm"
+    ],
+    "meshes/moongarden/gardenbank22.nif": [
+      "materials/landscape/ground/riverbedrocks02wet.bgsm",
+      "materials/moongarden/mosscarpet.bgsm"
+    ],
+    "meshes/moongarden/gardenbank23.nif": [
+      "materials/landscape/ground/riverbedrocks02wet.bgsm",
+      "materials/moongarden/mosscarpet.bgsm"
+    ],
+    "meshes/moongarden/gardenbank30.nif": [
+      "materials/moongarden/mosscarpet.bgsm"
+    ],
+    "meshes/moongarden/gardenbank31.nif": [
+      "materials/moongarden/mosscarpet.bgsm"
+    ],
+    "meshes/moongarden/gardenbank32.nif": [
+      "materials/moongarden/mosscarpet.bgsm"
+    ],
+    "meshes/moongarden/gardenbank33.nif": [
+      "materials/moongarden/mosscarpet.bgsm"
+    ],
+    "meshes/moongarden/nightsky.nif": [
+      "textures/moongarden/lunarsilk.dds"
+    ],
+    "meshes/moongarden/pathlantern.nif": [
+      "materials/landscape/ground/coastrockmoss.bgsm",
+      "materials/moongarden/agedbronze.bgsm",
+      "materials/moongarden/blackenediron.bgsm",
+      "materials/moongarden/ironwork/chasedsilver.bgsm",
+      "materials/moongarden/ironwork/chimneyglass.bgsm",
+      "materials/moongarden/ironwork/hammeredroof.bgsm",
+      "materials/moongarden/ironwork/mantle.bgsm",
+      "materials/moongarden/ironwork/opal.bgsm",
+      "materials/moongarden/ironwork/seedglass.bgsm",
+      "textures/moongarden/ironwork/chasedsilver_d.dds",
+      "textures/moongarden/ironwork/chasedsilver_n.dds",
+      "textures/moongarden/ironwork/chasedsilver_s.dds",
+      "textures/moongarden/ironwork/chimneyglass_d.dds",
+      "textures/moongarden/ironwork/chimneyglass_n.dds",
+      "textures/moongarden/ironwork/chimneyglass_s.dds",
+      "textures/moongarden/ironwork/hammeredroof_d.dds",
+      "textures/moongarden/ironwork/hammeredroof_n.dds",
+      "textures/moongarden/ironwork/hammeredroof_s.dds",
+      "textures/moongarden/ironwork/mantle_d.dds",
+      "textures/moongarden/ironwork/mantle_g.dds",
+      "textures/moongarden/ironwork/mantle_n.dds",
+      "textures/moongarden/ironwork/mantle_s.dds",
+      "textures/moongarden/ironwork/opal_d.dds",
+      "textures/moongarden/ironwork/opal_n.dds",
+      "textures/moongarden/ironwork/opal_s.dds",
+      "textures/moongarden/ironwork/seedglass_d.dds",
+      "textures/moongarden/ironwork/seedglass_n.dds",
+      "textures/moongarden/ironwork/seedglass_s.dds",
+      "textures/moongarden/moonreflection.dds"
+    ],
+    "meshes/moongarden/pilgrimwalk.nif": [
+      "materials/architecture/buildings/concretepaintedwhite01.bgsm",
+      "materials/moongarden/ironwork/promenadeinlay.bgsm",
+      "materials/moongarden/rivercobble.bgsm",
+      "textures/moongarden/ironwork/promenadeinlay_d.dds",
+      "textures/moongarden/ironwork/promenadeinlay_n.dds",
+      "textures/moongarden/ironwork/promenadeinlay_s.dds"
+    ],
+    "meshes/moongarden/riverpetals/east01.nif": [
+      "textures/moongarden/petaltouchdown.dds",
+      "textures/moongarden/riverpetal.dds"
+    ],
+    "meshes/moongarden/riverpetals/east02.nif": [
+      "textures/moongarden/petaltouchdown.dds",
+      "textures/moongarden/riverpetal.dds"
+    ],
+    "meshes/moongarden/riverpetals/east03.nif": [
+      "textures/moongarden/petaltouchdown.dds",
+      "textures/moongarden/riverpetal.dds"
+    ],
+    "meshes/moongarden/riverpetals/east04.nif": [
+      "textures/moongarden/petaltouchdown.dds",
+      "textures/moongarden/riverpetal.dds"
+    ],
+    "meshes/moongarden/riverpetals/east05.nif": [
+      "textures/moongarden/petaltouchdown.dds",
+      "textures/moongarden/riverpetal.dds"
+    ],
+    "meshes/moongarden/riverpetals/east06.nif": [
+      "textures/moongarden/petaltouchdown.dds",
+      "textures/moongarden/riverpetal.dds"
+    ],
+    "meshes/moongarden/riverpetals/fork01.nif": [
+      "textures/moongarden/petaltouchdown.dds",
+      "textures/moongarden/riverpetal.dds"
+    ],
+    "meshes/moongarden/riverpetals/fork02.nif": [
+      "textures/moongarden/petaltouchdown.dds",
+      "textures/moongarden/riverpetal.dds"
+    ],
+    "meshes/moongarden/riverpetals/gusteastreach.nif": [
+      "textures/moongarden/petaltouchdown.dds",
+      "textures/moongarden/riverpetal.dds"
+    ],
+    "meshes/moongarden/riverpetals/gusteastshrine.nif": [
+      "textures/moongarden/petaltouchdown.dds",
+      "textures/moongarden/riverpetal.dds"
+    ],
+    "meshes/moongarden/riverpetals/gustwestentry.nif": [
+      "textures/moongarden/petaltouchdown.dds",
+      "textures/moongarden/riverpetal.dds"
+    ],
+    "meshes/moongarden/riverpetals/gustwestgrove.nif": [
+      "textures/moongarden/petaltouchdown.dds",
+      "textures/moongarden/riverpetal.dds"
+    ],
+    "meshes/moongarden/riverpetals/south01.nif": [
+      "textures/moongarden/petaltouchdown.dds",
+      "textures/moongarden/riverpetal.dds"
+    ],
+    "meshes/moongarden/riverpetals/south02.nif": [
+      "textures/moongarden/petaltouchdown.dds",
+      "textures/moongarden/riverpetal.dds"
+    ],
+    "meshes/moongarden/riverpetals/west01.nif": [
+      "textures/moongarden/petaltouchdown.dds",
+      "textures/moongarden/riverpetal.dds"
+    ],
+    "meshes/moongarden/riverpetals/west02.nif": [
+      "textures/moongarden/petaltouchdown.dds",
+      "textures/moongarden/riverpetal.dds"
+    ],
+    "meshes/moongarden/riverpetals/west03.nif": [
+      "textures/moongarden/petaltouchdown.dds",
+      "textures/moongarden/riverpetal.dds"
+    ],
+    "meshes/moongarden/riverpetals/west04.nif": [
+      "textures/moongarden/petaltouchdown.dds",
+      "textures/moongarden/riverpetal.dds"
+    ],
+    "meshes/moongarden/riverpetals/west05.nif": [
+      "textures/moongarden/petaltouchdown.dds",
+      "textures/moongarden/riverpetal.dds"
+    ],
+    "meshes/moongarden/riverpetals/west06.nif": [
+      "textures/moongarden/petaltouchdown.dds",
+      "textures/moongarden/riverpetal.dds"
+    ],
+    "meshes/moongarden/shrine/font.nif": [
+      "materials/moongarden/shrine/basalt.bgsm",
+      "materials/moongarden/shrine/bronze.bgsm",
+      "materials/moongarden/shrine/crystal.bgsm",
+      "materials/moongarden/shrine/foliage.bgsm",
+      "materials/moongarden/shrine/fur.bgsm",
+      "materials/moongarden/shrine/garnet.bgsm",
+      "materials/moongarden/shrine/gold.bgsm",
+      "materials/moongarden/shrine/granite.bgsm",
+      "materials/moongarden/shrine/onyx.bgsm",
+      "materials/moongarden/shrine/velour.bgsm"
+    ],
+    "meshes/moongarden/shrine/fountainwater.nif": [
+      "materials/moongarden/shrine/water.bgsm"
+    ],
+    "meshes/moongarden/shrine/hour.nif": [
+      "materials/moongarden/shrine/bronze.bgsm",
+      "materials/moongarden/shrine/gold.bgsm"
+    ],
+    "meshes/moongarden/shrine/minute.nif": [
+      "materials/moongarden/shrine/bronze.bgsm",
+      "materials/moongarden/shrine/gold.bgsm"
+    ],
+    "meshes/moongarden/shrine/sanctuary.nif": [
+      "materials/moongarden/shrine/basalt.bgsm",
+      "materials/moongarden/shrine/bronze.bgsm",
+      "materials/moongarden/shrine/gold.bgsm",
+      "materials/moongarden/shrine/granite.bgsm"
+    ],
+    "meshes/moongarden/streamreflection.nif": [
+      "textures/moongarden/capillarycrest.dds",
+      "textures/moongarden/capillarymask.dds",
+      "textures/moongarden/capillarynormal.dds",
+      "textures/moongarden/mirrorbase.dds",
+      "textures/moongarden/mirrormask.dds",
+      "textures/moongarden/streammirror.dds",
+      "textures/moongarden/waterripple.dds"
+    ],
+    "meshes/moongarden/streamstone.nif": [
+      "materials/landscape/ground/coastrockmoss.bgsm"
+    ],
+    "meshes/moongarden/understory/understory_1_1.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/understory/understory_1_2.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/understory/understory_1_3.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/understory/understory_1_4.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/understory/understory_1_5.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/understory/understory_1_6.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/understory/understory_1_7.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/understory/understory_2_1.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/understory/understory_2_2.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/understory/understory_2_3.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/understory/understory_2_4.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/understory/understory_2_5.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/understory/understory_2_6.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/understory/understory_2_7.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/understory/understory_3_1.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/understory/understory_3_2.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/understory/understory_3_3.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/understory/understory_3_4.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/understory/understory_3_5.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/understory/understory_3_6.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/understory/understory_3_7.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/understory/understory_4_1.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/understory/understory_4_2.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/understory/understory_4_3.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/understory/understory_4_4.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/understory/understory_4_5.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/understory/understory_4_6.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/understory/understory_4_7.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/understory/understory_5_1.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/understory/understory_5_2.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/understory/understory_5_3.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/understory/understory_5_4.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/understory/understory_5_5.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/understory/understory_5_6.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/understory/understory_5_7.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/understory/understory_6_1.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/understory/understory_6_2.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/understory/understory_6_3.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/understory/understory_6_4.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/understory/understory_6_5.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/understory/understory_6_6.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/understory/understory_6_7.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/wind/achilleamillefolium.nif": [
+      "materials/moongarden/flora/meadowbotanicals.bgsm",
+      "textures/moongarden/flora/meadowbotanicals_d.dds",
+      "textures/moongarden/flora/meadowbotanicals_n.dds",
+      "textures/moongarden/flora/meadowbotanicals_s.dds"
+    ],
+    "meshes/moongarden/wind/achilleamillefoliumb.nif": [
+      "materials/moongarden/flora/meadowbotanicals.bgsm",
+      "textures/moongarden/flora/meadowbotanicals_d.dds",
+      "textures/moongarden/flora/meadowbotanicals_n.dds",
+      "textures/moongarden/flora/meadowbotanicals_s.dds"
+    ],
+    "meshes/moongarden/wind/alliumursinum.nif": [
+      "materials/moongarden/flora/woodland/woodland.bgsm"
+    ],
+    "meshes/moongarden/wind/anemonenemorosa.nif": [
+      "materials/moongarden/flora/woodland/woodland.bgsm"
+    ],
+    "meshes/moongarden/wind/bellisperennis.nif": [
+      "materials/moongarden/flora/meadowbotanicals.bgsm",
+      "textures/moongarden/flora/meadowbotanicals_d.dds",
+      "textures/moongarden/flora/meadowbotanicals_n.dds",
+      "textures/moongarden/flora/meadowbotanicals_s.dds"
+    ],
+    "meshes/moongarden/wind/bellisperennisb.nif": [
+      "materials/moongarden/flora/meadowbotanicals.bgsm",
+      "textures/moongarden/flora/meadowbotanicals_d.dds",
+      "textures/moongarden/flora/meadowbotanicals_n.dds",
+      "textures/moongarden/flora/meadowbotanicals_s.dds"
+    ],
+    "meshes/moongarden/wind/centaureacyanus.nif": [
+      "materials/moongarden/flora/meadowbotanicals.bgsm",
+      "textures/moongarden/flora/meadowbotanicals_d.dds",
+      "textures/moongarden/flora/meadowbotanicals_n.dds",
+      "textures/moongarden/flora/meadowbotanicals_s.dds"
+    ],
+    "meshes/moongarden/wind/centaureacyanusb.nif": [
+      "materials/moongarden/flora/meadowbotanicals.bgsm",
+      "textures/moongarden/flora/meadowbotanicals_d.dds",
+      "textures/moongarden/flora/meadowbotanicals_n.dds",
+      "textures/moongarden/flora/meadowbotanicals_s.dds"
+    ],
+    "meshes/moongarden/wind/centaureanigra.nif": [
+      "materials/moongarden/flora/meadowbotanicals.bgsm",
+      "textures/moongarden/flora/meadowbotanicals_d.dds",
+      "textures/moongarden/flora/meadowbotanicals_n.dds",
+      "textures/moongarden/flora/meadowbotanicals_s.dds"
+    ],
+    "meshes/moongarden/wind/centaureanigrab.nif": [
+      "materials/moongarden/flora/meadowbotanicals.bgsm",
+      "textures/moongarden/flora/meadowbotanicals_d.dds",
+      "textures/moongarden/flora/meadowbotanicals_n.dds",
+      "textures/moongarden/flora/meadowbotanicals_s.dds"
+    ],
+    "meshes/moongarden/wind/digitalispurpurea.nif": [
+      "materials/moongarden/flora/woodland/woodland.bgsm"
+    ],
+    "meshes/moongarden/wind/dryopterisfilixmas.nif": [
+      "materials/moongarden/flora/woodland/woodland.bgsm"
+    ],
+    "meshes/moongarden/wind/filipendulaulmaria.nif": [
+      "materials/moongarden/flora/woodland/woodland.bgsm"
+    ],
+    "meshes/moongarden/wind/hyacinthoidesnonscripta.nif": [
+      "materials/moongarden/flora/woodland/woodland.bgsm"
+    ],
+    "meshes/moongarden/wind/irispseudacorus.nif": [
+      "materials/moongarden/flora/woodland/woodland.bgsm"
+    ],
+    "meshes/moongarden/wind/leucanthemumvulgare.nif": [
+      "materials/moongarden/flora/meadowbotanicals.bgsm",
+      "textures/moongarden/flora/meadowbotanicals_d.dds",
+      "textures/moongarden/flora/meadowbotanicals_n.dds",
+      "textures/moongarden/flora/meadowbotanicals_s.dds"
+    ],
+    "meshes/moongarden/wind/leucanthemumvulgareb.nif": [
+      "materials/moongarden/flora/meadowbotanicals.bgsm",
+      "textures/moongarden/flora/meadowbotanicals_d.dds",
+      "textures/moongarden/flora/meadowbotanicals_n.dds",
+      "textures/moongarden/flora/meadowbotanicals_s.dds"
+    ],
+    "meshes/moongarden/wind/lotuscorniculatus.nif": [
+      "materials/moongarden/flora/meadowbotanicals.bgsm",
+      "textures/moongarden/flora/meadowbotanicals_d.dds",
+      "textures/moongarden/flora/meadowbotanicals_n.dds",
+      "textures/moongarden/flora/meadowbotanicals_s.dds"
+    ],
+    "meshes/moongarden/wind/lotuscorniculatusb.nif": [
+      "materials/moongarden/flora/meadowbotanicals.bgsm",
+      "textures/moongarden/flora/meadowbotanicals_d.dds",
+      "textures/moongarden/flora/meadowbotanicals_n.dds",
+      "textures/moongarden/flora/meadowbotanicals_s.dds"
+    ],
+    "meshes/moongarden/wind/moonbell.nif": [
+      "materials/moongarden/forest/forestbloom.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_g.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/wind/myosotisscorpioides.nif": [
+      "materials/moongarden/flora/woodland/woodland.bgsm"
+    ],
+    "meshes/moongarden/wind/papaverrhoeas.nif": [
+      "materials/moongarden/flora/meadowbotanicals.bgsm",
+      "textures/moongarden/flora/meadowbotanicals_d.dds",
+      "textures/moongarden/flora/meadowbotanicals_n.dds",
+      "textures/moongarden/flora/meadowbotanicals_s.dds"
+    ],
+    "meshes/moongarden/wind/papaverrhoeasb.nif": [
+      "materials/moongarden/flora/meadowbotanicals.bgsm",
+      "textures/moongarden/flora/meadowbotanicals_d.dds",
+      "textures/moongarden/flora/meadowbotanicals_n.dds",
+      "textures/moongarden/flora/meadowbotanicals_s.dds"
+    ],
+    "meshes/moongarden/wind/prewargrassclump01.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "textures/landscape/grass/prewarlawngrassobj01_d.dds",
+      "textures/landscape/grass/prewarlawngrassobj01_n.dds",
+      "textures/landscape/grass/prewarlawngrassobj01_s.dds"
+    ],
+    "meshes/moongarden/wind/prewargrassclump02.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "textures/landscape/grass/prewarlawngrassobj01_d.dds",
+      "textures/landscape/grass/prewarlawngrassobj01_n.dds",
+      "textures/landscape/grass/prewarlawngrassobj01_s.dds"
+    ],
+    "meshes/moongarden/wind/primulaveris.nif": [
+      "materials/moongarden/flora/meadowbotanicals.bgsm",
+      "textures/moongarden/flora/meadowbotanicals_d.dds",
+      "textures/moongarden/flora/meadowbotanicals_n.dds",
+      "textures/moongarden/flora/meadowbotanicals_s.dds"
+    ],
+    "meshes/moongarden/wind/primulaverisb.nif": [
+      "materials/moongarden/flora/meadowbotanicals.bgsm",
+      "textures/moongarden/flora/meadowbotanicals_d.dds",
+      "textures/moongarden/flora/meadowbotanicals_n.dds",
+      "textures/moongarden/flora/meadowbotanicals_s.dds"
+    ],
+    "meshes/moongarden/wind/primulavulgaris.nif": [
+      "materials/moongarden/flora/woodland/woodland.bgsm"
+    ],
+    "meshes/moongarden/wind/ranunculusacris.nif": [
+      "materials/moongarden/flora/meadowbotanicals.bgsm",
+      "textures/moongarden/flora/meadowbotanicals_d.dds",
+      "textures/moongarden/flora/meadowbotanicals_n.dds",
+      "textures/moongarden/flora/meadowbotanicals_s.dds"
+    ],
+    "meshes/moongarden/wind/ranunculusacrisb.nif": [
+      "materials/moongarden/flora/meadowbotanicals.bgsm",
+      "textures/moongarden/flora/meadowbotanicals_d.dds",
+      "textures/moongarden/flora/meadowbotanicals_n.dds",
+      "textures/moongarden/flora/meadowbotanicals_s.dds"
+    ],
+    "meshes/moongarden/wind/starrosette.nif": [
+      "materials/moongarden/forest/forestbloom.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_g.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/wind/treefern01.nif": [
+      "materials/landscape/plants/fern01.bgsm",
+      "textures/landscape/plants/fern01_d.dds",
+      "textures/landscape/plants/fern01_n.dds"
+    ],
+    "meshes/moongarden/wind/treefern02.nif": [
+      "materials/landscape/plants/fern01.bgsm",
+      "textures/landscape/plants/fern01_d.dds",
+      "textures/landscape/plants/fern01_n.dds"
+    ],
+    "meshes/moongarden/wind/trifoliumpratense.nif": [
+      "materials/moongarden/flora/meadowbotanicals.bgsm",
+      "textures/moongarden/flora/meadowbotanicals_d.dds",
+      "textures/moongarden/flora/meadowbotanicals_n.dds",
+      "textures/moongarden/flora/meadowbotanicals_s.dds"
+    ],
+    "meshes/moongarden/wind/trifoliumpratenseb.nif": [
+      "materials/moongarden/flora/meadowbotanicals.bgsm",
+      "textures/moongarden/flora/meadowbotanicals_d.dds",
+      "textures/moongarden/flora/meadowbotanicals_n.dds",
+      "textures/moongarden/flora/meadowbotanicals_s.dds"
+    ],
+    "meshes/moongarden/wind/understory_1_5.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/wind/understory_1_6.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/wind/understory_1_7.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/wind/understory_2_5.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/wind/understory_2_6.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/wind/understory_2_7.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/wind/understory_3_5.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/wind/understory_3_6.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/wind/understory_3_7.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/wind/understory_4_5.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/wind/understory_4_6.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/wind/understory_4_7.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/wind/understory_5_5.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/wind/understory_5_6.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/wind/understory_5_7.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/wind/understory_6_5.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/wind/understory_6_6.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/wind/understory_6_7.nif": [
+      "materials/landscape/grass/prewarlawngrasstree8bit.bgsm",
+      "materials/landscape/plants/fern01.bgsm",
+      "materials/moongarden/underleaf.bgsm"
+    ],
+    "meshes/moongarden/wind/violaodorata.nif": [
+      "materials/moongarden/flora/woodland/woodland.bgsm"
+    ],
+    "meshes/moongarden/wind/woodgrass04.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/wind/woodgrass05.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/wind/woodgrass06.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/wind/woodgrass07.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/wind/woodgrass14.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/wind/woodgrass15.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/wind/woodgrass16.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/wind/woodgrass17.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/wind/woodgrass24.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/wind/woodgrass25.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/wind/woodgrass26.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/wind/woodgrass27.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/wind/woodgrass34.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/wind/woodgrass35.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/wind/woodgrass36.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/wind/woodgrass37.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/wind/woodgrass44.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/wind/woodgrass45.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/wind/woodgrass46.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/wind/woodgrass47.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/wind/woodgrass54.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/wind/woodgrass55.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/wind/woodgrass56.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/wind/woodgrass57.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/wind/woodgrass64.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/wind/woodgrass65.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/wind/woodgrass66.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/wind/woodgrass67.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/wind/woodgrass74.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/wind/woodgrass75.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/wind/woodgrass76.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "meshes/moongarden/wind/woodgrass77.nif": [
+      "materials/moongarden/forest/forestfloor.bgsm",
+      "textures/moongarden/forest/forestfloor_d.dds",
+      "textures/moongarden/forest/forestfloor_n.dds",
+      "textures/moongarden/forest/forestfloor_s.dds"
+    ],
+    "materials/architecture/buildings/concretepaintedwhite01.bgsm": [
+      "textures/architecture/buildings/concretepaintedwhite01_d.dds",
+      "textures/architecture/buildings/concretepaintedwhite01_n.dds",
+      "textures/architecture/buildings/concretepaintedwhite01_s.dds"
+    ],
+    "materials/landscape/grass/prewarlawngrasstree8bit.bgsm": [
+      "materials/template/grasstemplate_wet.bgsm",
+      "textures/landscape/grass/prewarlawngrassobj01_d.dds",
+      "textures/landscape/grass/prewarlawngrassobj01_n.dds",
+      "textures/landscape/grass/prewarlawngrassobj01_s.dds"
+    ],
+    "materials/landscape/ground/coastrockmoss.bgsm": [
+      "materials/template/grasstemplate_wet.bgsm",
+      "textures/landscape/ground/coastrockmoss_d.dds",
+      "textures/landscape/ground/coastrockmoss_n.dds",
+      "textures/landscape/ground/coastrockmoss_s.dds"
+    ],
+    "materials/landscape/ground/riverbedrocks02wet.bgsm": [
+      "textures/landscape/ground/riverbedrocks02wet_d.dds",
+      "textures/landscape/ground/riverbedrocks02wet_n.dds",
+      "textures/landscape/ground/riverbedrocks02wet_s.dds"
+    ],
+    "materials/landscape/plants/fern01.bgsm": [
+      "materials/template/leaftemplate_wet.bgsm",
+      "textures/landscape/plants/fern01_d.dds",
+      "textures/landscape/plants/fern01_n.dds",
+      "textures/landscape/plants/fern01_s.dds"
+    ],
+    "materials/template/defaulttemplate_wet.bgsm": [
+      "materials/template/defaulttemplate_wet.bgsm"
+    ],
+    "materials/template/leaftemplate_wet.bgsm": [
+      "materials/template/defaulttemplate_wet.bgsm"
+    ]
+  },
+  "base_archive_matches": {
+    "meshes/genericbehaviors/blendbetweenstatesvariable/blendbetweenstatesvariable.hkx": "Fallout4 - Animations.ba2",
+    "materials/architecture/buildings/concretepaintedwhite01.bgsm": "Fallout4 - Materials.ba2",
+    "materials/landscape/grass/prewarlawngrasstree8bit.bgsm": "Fallout4 - Materials.ba2",
+    "materials/landscape/ground/coastrockmoss.bgsm": "Fallout4 - Materials.ba2",
+    "materials/landscape/ground/riverbedrocks02wet.bgsm": "Fallout4 - Materials.ba2",
+    "materials/landscape/plants/fern01.bgsm": "Fallout4 - Materials.ba2",
+    "materials/template/defaulttemplate_wet.bgsm": "Fallout4 - Materials.ba2",
+    "materials/template/leaftemplate_wet.bgsm": "Fallout4 - Materials.ba2",
+    "meshes/water/water1024.nif": "Fallout4 - Meshes.ba2",
+    "textures/landscape/grass/prewarlawngrassobj01_s.dds": "Fallout4 - Textures1.ba2",
+    "textures/landscape/grass/prewarlawngrassobj01_d.dds": "Fallout4 - Textures1.ba2",
+    "textures/landscape/grass/prewarlawngrassobj01_n.dds": "Fallout4 - Textures1.ba2",
+    "textures/landscape/plants/fern01_n.dds": "Fallout4 - Textures2.ba2",
+    "textures/landscape/plants/fern01_d.dds": "Fallout4 - Textures2.ba2",
+    "materials/template/grasstemplate_wet.bgsm": "Fallout4 - Materials.ba2",
+    "textures/landscape/ground/riverbedrocks02wet_n.dds": "Fallout4 - Textures1.ba2",
+    "textures/landscape/ground/riverbedrocks02wet_s.dds": "Fallout4 - Textures1.ba2",
+    "textures/landscape/ground/riverbedrocks02wet_d.dds": "Fallout4 - Textures1.ba2",
+    "textures/landscape/ground/coastrockmoss_n.dds": "Fallout4 - Textures3.ba2",
+    "textures/landscape/ground/coastrockmoss_d.dds": "Fallout4 - Textures3.ba2",
+    "textures/landscape/ground/coastrockmoss_s.dds": "Fallout4 - Textures3.ba2",
+    "textures/architecture/buildings/concretepaintedwhite01_s.dds": "Fallout4 - Textures3.ba2",
+    "textures/architecture/buildings/concretepaintedwhite01_n.dds": "Fallout4 - Textures3.ba2",
+    "textures/architecture/buildings/concretepaintedwhite01_d.dds": "Fallout4 - Textures3.ba2",
+    "textures/landscape/plants/fern01_s.dds": "Fallout4 - Textures6.ba2"
+  },
+  "unresolved": [],
+  "installed": {
+    "compared": 416,
+    "missing": [],
+    "differing_sha256": [],
+    "enabled_in_profile": true,
+    "runtime_dependencies": {
+      "Fallout4.exe": true,
+      "f4se_loader.exe": true,
+      "f4se_1_11_240.dll": true,
+      "Data/Fallout4.esm": true,
+      "Data/F4SE/Plugins/DearModdingUI.dll": true,
+      "Data/F4SE/Plugins/version-1-11-240-0.bin": true
+    },
+    "passed": true
+  }
+}

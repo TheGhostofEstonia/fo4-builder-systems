@@ -1,0 +1,54 @@
+{
+  "label": "Moon Garden",
+  "state": "installed",
+  "files": [
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\MoonGarden.esp",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-163953-e862ff59\\0.before",
+      "before_sha256": "404a60bf24c81e92e22449de2f4d869b66cfd60f6a544770e8578c5d649acf6f",
+      "after_sha256": "b4fb03ee8636210e6e04b7e945c7a0e6406886367368af80f1a8392aebbcff06"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Interface\\MoonGardenPetals.swf",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-163953-e862ff59\\1.before",
+      "before_sha256": "1c7c4233aa6a05eebcfc69fbb2c3f92d34bd1fc5d166ac4d74e0892d45b4daed",
+      "after_sha256": "de394c19c8a730d19534df734f2116ba9182bf39c7538006773088d1ea5ce230"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Scripts\\MoonGardenKeeper.pex",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-163953-e862ff59\\2.before",
+      "before_sha256": "f30a247112eb1c4d4b61be1a00a5f7cc0ee4fe9c3b01eaddd180b24aca36e81d",
+      "after_sha256": "5965c3cbf19b424a34a13c8ad68809ec4b3e5a7752f71d1a872ae786fea660f5"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\MoonGarden\\LunarSilk.dds",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-163953-e862ff59\\3.before",
+      "before_sha256": "6e96f1dff41ca933c1d9be136ac37173ceeac639dcd525c4021b22a970531cd7",
+      "after_sha256": "c92271d8ab58315a52546ac1f001c428d4af2dec2cfd79471fb71cfb286f085f"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\MoonGarden\\MoonReflection.dds",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-163953-e862ff59\\4.before",
+      "before_sha256": "922ffed2fd47044d7a1f084755f5ec39d48c5bdc2b7d417d0fca531579c717ac",
+      "after_sha256": "2a86abe423161931c9482c04a4501f29cc8fd85dac4bfbdb144ac5d207ffb54e"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\FloweringCherry.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-163953-e862ff59\\5.before",
+      "before_sha256": "f1689f36066aa7b54c28746cffca9992ad1f06189c0e88b621a157a4642397bb",
+      "after_sha256": "5a2e226e637ef7ea8ae270e1aab2e79d6ee5d151da458d68f41a7e3d6ad05c44"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\NightSky.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-163953-e862ff59\\6.before",
+      "before_sha256": "1855312afe180a39dee95acef33ff9ab5ab25b2e42be0422eb379571087d2960",
+      "after_sha256": "9f1578b3443bc497b6e4667be0d50b8e8c46a68e7bac9a66973ad480661ab359"
+    },
+    {
+      "path": "C:\\Users\\taavi\\AppData\\Local\\Fallout4\\loadorder.txt",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-163953-e862ff59\\7.before",
+      "before_sha256": "4519bac25c1a1f9eab6dcfbfc572b89f217635568b726c8d965c8c606aa6d15e",
+      "after_sha256": "55589465a7bba61520deca3bad8bfc9f1b8b1707fb514253ccb650426c914d5c"
+    }
+  ]
+}

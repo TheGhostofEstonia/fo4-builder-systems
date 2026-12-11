@@ -1,0 +1,573 @@
+{
+  "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\object-projects\\GAZ51Drive\\Data\\Meshes\\Actors\\Character\\Animations\\GAZ51Drive\\.fo4-animation-jobs\\GAZ51Entry-5540cbf38141\\animation.hkx",
+  "valid": true,
+  "errors": [],
+  "warnings": [],
+  "expected_bone_count": 95,
+  "size": 16976,
+  "sha256": "4922c6a6339ef94615801927a7b343171041919e166ce18a7911050a16be36b4",
+  "packfile_version": 11,
+  "pointer_size": 8,
+  "little_endian": 1,
+  "contents_version": "hk_2014.1.0-r1",
+  "classes": [
+    "hkRootLevelContainer",
+    "hkaAnimationContainer",
+    "hkaSplineCompressedAnimation",
+    "hkaAnimationBinding"
+  ],
+  "num_float_tracks": 0,
+  "duration": 2.5999999046325684,
+  "num_frames": 78,
+  "num_tracks": 95,
+  "num_blocks": 1,
+  "fps": 29.615385786536578,
+  "binding_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94
+  ],
+  "original_skeleton_name": "Root",
+  "blend_hint": 0,
+  "track_names": [
+    "Root",
+    "COM",
+    "Pelvis",
+    "LLeg_Thigh",
+    "LLeg_Calf",
+    "LLeg_Foot",
+    "RLeg_Thigh",
+    "RLeg_Calf",
+    "RLeg_Foot",
+    "SPINE1",
+    "SPINE2",
+    "Chest",
+    "Neck",
+    "HEAD",
+    "LArm_Collarbone",
+    "LArm_UpperArm",
+    "LArm_ForeArm1",
+    "LArm_ForeArm2",
+    "LArm_ForeArm3",
+    "LArm_Hand",
+    "RArm_Collarbone",
+    "RArm_UpperArm",
+    "RArm_ForeArm1",
+    "RArm_ForeArm2",
+    "RArm_ForeArm3",
+    "PipboyBone",
+    "RArm_Hand",
+    "WeaponLeft",
+    "WEAPON",
+    "WeaponBolt",
+    "WeaponExtra1",
+    "WeaponExtra2",
+    "WeaponExtra3",
+    "WeaponMagazine",
+    "WeaponMagazineChild1",
+    "WeaponMagazineChild2",
+    "WeaponMagazineChild3",
+    "WeaponMagazineChild4",
+    "WeaponMagazineChild5",
+    "WeaponOptics1",
+    "WeaponOptics2",
+    "WeaponTrigger",
+    "LArm_UpperTwist1",
+    "LArm_UpperTwist2",
+    "RArm_UpperTwist1",
+    "RArm_UpperTwist2",
+    "LLeg_Toe1",
+    "RLeg_Toe1",
+    "LArm_Finger11",
+    "LArm_Finger12",
+    "LArm_Finger13",
+    "LArm_Finger21",
+    "LArm_Finger22",
+    "LArm_Finger23",
+    "LArm_Finger31",
+    "LArm_Finger32",
+    "LArm_Finger33",
+    "LArm_Finger41",
+    "LArm_Finger42",
+    "LArm_Finger43",
+    "LArm_Finger51",
+    "LArm_Finger52",
+    "LArm_Finger53",
+    "RArm_Finger11",
+    "RArm_Finger12",
+    "RArm_Finger13",
+    "RArm_Finger21",
+    "RArm_Finger22",
+    "RArm_Finger23",
+    "RArm_Finger31",
+    "RArm_Finger32",
+    "RArm_Finger33",
+    "RArm_Finger41",
+    "RArm_Finger42",
+    "RArm_Finger43",
+    "RArm_Finger51",
+    "RArm_Finger52",
+    "RArm_Finger53",
+    "Camera",
+    "Camera Control",
+    "AnimObjectA",
+    "AnimObjectB",
+    "WeaponIKTargetL",
+    "WeaponIKTargetR",
+    "WeaponIKTargetLMirror",
+    "WeaponIKTargetRMirror",
+    "AnimObjectL1",
+    "AnimObjectL2",
+    "AnimObjectL3",
+    "AnimObjectR1",
+    "AnimObjectR2",
+    "AnimObjectR3",
+    "L_RibHelper",
+    "R_RibHelper",
+    "CamTarget"
+  ],
+  "annotation_count": 0,
+  "annotations": [],
+  "nonfinite_count": 0,
+  "nonfinite": [],
+  "animated_track_count": 49,
+  "animated_tracks": [
+    {
+      "index": 1,
+      "bone": "COM",
+      "channels": [
+        "translation",
+        "rotation"
+      ]
+    },
+    {
+      "index": 3,
+      "bone": "LLeg_Thigh",
+      "channels": [
+        "rotation"
+      ]
+    },
+    {
+      "index": 4,
+      "bone": "LLeg_Calf",
+      "channels": [
+        "rotation"
+      ]
+    },
+    {
+      "index": 5,
+      "bone": "LLeg_Foot",
+      "channels": [
+        "rotation"
+      ]
+    },
+    {
+      "index": 6,
+      "bone": "RLeg_Thigh",
+      "channels": [
+        "rotation"
+      ]
+    },
+    {
+      "index": 7,
+      "bone": "RLeg_Calf",
+      "channels": [
+        "rotation"
+      ]
+    },
+    {
+      "index": 8,
+      "bone": "RLeg_Foot",
+      "channels": [
+        "rotation"
+      ]
+    },
+    {
+      "index": 9,
+      "bone": "SPINE1",
+      "channels": [
+        "rotation"
+      ]
+    },
+    {
+      "index": 10,
+      "bone": "SPINE2",
+      "channels": [
+        "rotation"
+      ]
+    },
+    {
+      "index": 11,
+      "bone": "Chest",
+      "channels": [
+        "rotation"
+      ]
+    },
+    {
+      "index": 12,
+      "bone": "Neck",
+      "channels": [
+        "rotation"
+      ]
+    },
+    {
+      "index": 14,
+      "bone": "LArm_Collarbone",
+      "channels": [
+        "rotation"
+      ]
+    },
+    {
+      "index": 15,
+      "bone": "LArm_UpperArm",
+      "channels": [
+        "rotation"
+      ]
+    },
+    {
+      "index": 16,
+      "bone": "LArm_ForeArm1",
+      "channels": [
+        "rotation"
+      ]
+    },
+    {
+      "index": 19,
+      "bone": "LArm_Hand",
+      "channels": [
+        "rotation"
+      ]
+    },
+    {
+      "index": 20,
+      "bone": "RArm_Collarbone",
+      "channels": [
+        "rotation"
+      ]
+    },
+    {
+      "index": 21,
+      "bone": "RArm_UpperArm",
+      "channels": [
+        "rotation"
+      ]
+    },
+    {
+      "index": 22,
+      "bone": "RArm_ForeArm1",
+      "channels": [
+        "rotation"
+      ]
+    },
+    {
+      "index": 26,
+      "bone": "RArm_Hand",
+      "channels": [
+        "rotation"
+      ]
+    },
+    {
+      "index": 48,
+      "bone": "LArm_Finger11",
+      "channels": [
+        "rotation"
+      ]
+    },
+    {
+      "index": 49,
+      "bone": "LArm_Finger12",
+      "channels": [
+        "rotation"
+      ]
+    },
+    {
+      "index": 50,
+      "bone": "LArm_Finger13",
+      "channels": [
+        "rotation"
+      ]
+    },
+    {
+      "index": 51,
+      "bone": "LArm_Finger21",
+      "channels": [
+        "rotation"
+      ]
+    },
+    {
+      "index": 52,
+      "bone": "LArm_Finger22",
+      "channels": [
+        "rotation"
+      ]
+    },
+    {
+      "index": 53,
+      "bone": "LArm_Finger23",
+      "channels": [
+        "rotation"
+      ]
+    },
+    {
+      "index": 54,
+      "bone": "LArm_Finger31",
+      "channels": [
+        "rotation"
+      ]
+    },
+    {
+      "index": 55,
+      "bone": "LArm_Finger32",
+      "channels": [
+        "rotation"
+      ]
+    },
+    {
+      "index": 56,
+      "bone": "LArm_Finger33",
+      "channels": [
+        "rotation"
+      ]
+    },
+    {
+      "index": 57,
+      "bone": "LArm_Finger41",
+      "channels": [
+        "rotation"
+      ]
+    },
+    {
+      "index": 58,
+      "bone": "LArm_Finger42",
+      "channels": [
+        "rotation"
+      ]
+    },
+    {
+      "index": 59,
+      "bone": "LArm_Finger43",
+      "channels": [
+        "rotation"
+      ]
+    },
+    {
+      "index": 60,
+      "bone": "LArm_Finger51",
+      "channels": [
+        "rotation"
+      ]
+    },
+    {
+      "index": 61,
+      "bone": "LArm_Finger52",
+      "channels": [
+        "rotation"
+      ]
+    },
+    {
+      "index": 62,
+      "bone": "LArm_Finger53",
+      "channels": [
+        "rotation"
+      ]
+    },
+    {
+      "index": 63,
+      "bone": "RArm_Finger11",
+      "channels": [
+        "rotation"
+      ]
+    },
+    {
+      "index": 64,
+      "bone": "RArm_Finger12",
+      "channels": [
+        "rotation"
+      ]
+    },
+    {
+      "index": 65,
+      "bone": "RArm_Finger13",
+      "channels": [
+        "rotation"
+      ]
+    },
+    {
+      "index": 66,
+      "bone": "RArm_Finger21",
+      "channels": [
+        "rotation"
+      ]
+    },
+    {
+      "index": 67,
+      "bone": "RArm_Finger22",
+      "channels": [
+        "rotation"
+      ]
+    },
+    {
+      "index": 68,
+      "bone": "RArm_Finger23",
+      "channels": [
+        "rotation"
+      ]
+    },
+    {
+      "index": 69,
+      "bone": "RArm_Finger31",
+      "channels": [
+        "rotation"
+      ]
+    },
+    {
+      "index": 70,
+      "bone": "RArm_Finger32",
+      "channels": [
+        "rotation"
+      ]
+    },
+    {
+      "index": 71,
+      "bone": "RArm_Finger33",
+      "channels": [
+        "rotation"
+      ]
+    },
+    {
+      "index": 72,
+      "bone": "RArm_Finger41",
+      "channels": [
+        "rotation"
+      ]
+    },
+    {
+      "index": 73,
+      "bone": "RArm_Finger42",
+      "channels": [
+        "rotation"
+      ]
+    },
+    {
+      "index": 74,
+      "bone": "RArm_Finger43",
+      "channels": [
+        "rotation"
+      ]
+    },
+    {
+      "index": 75,
+      "bone": "RArm_Finger51",
+      "channels": [
+        "rotation"
+      ]
+    },
+    {
+      "index": 76,
+      "bone": "RArm_Finger52",
+      "channels": [
+        "rotation"
+      ]
+    },
+    {
+      "index": 77,
+      "bone": "RArm_Finger53",
+      "channels": [
+        "rotation"
+      ]
+    }
+  ],
+  "nonunit_scale_tracks": []
+}

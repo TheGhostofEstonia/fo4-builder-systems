@@ -1,0 +1,18 @@
+{
+  "Grass": {
+    "worldDisplacementUnits": {
+      "tip": 5.4939,
+      "base": 0.0
+    },
+    "samples": 122,
+    "seconds": 21.926000000000002
+  },
+  "Spruce": {
+    "worldDisplacementUnits": {
+      "tip": 1.4376,
+      "base": 0.0
+    },
+    "samples": 122,
+    "seconds": 21.926000000000002
+  }
+}

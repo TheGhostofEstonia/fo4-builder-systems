@@ -1,0 +1,126 @@
+{
+  "schema": 1,
+  "plugin": "CKWTPatternConversation.esp",
+  "quest": "CKWTPatternConversation",
+  "compiler_run": true,
+  "native_records_created": true,
+  "gameplay_verified": false,
+  "references": [
+    {
+      "master": "CKWTPatternConversation.esp",
+      "local_id": "000811",
+      "signature": "ACHR"
+    },
+    {
+      "master": "Fallout4.esm",
+      "local_id": "000014",
+      "signature": "PLYR",
+      "editor_id": "PlayerRef",
+      "engine_singleton": true
+    }
+  ],
+  "contacts": [
+    {
+      "actor": "CKWTPConversationMara",
+      "npc": 16779280,
+      "reference": 16779281,
+      "base": 202810,
+      "anchor": "SanctuaryLocationCenterMarker",
+      "position": [
+        -81672.125,
+        87460.40625,
+        7695.283203125,
+        0.0,
+        -0.0,
+        2.650003671646118
+      ],
+      "respawn": false
+    }
+  ],
+  "events": [],
+  "kill_groups": [],
+  "rewards": [],
+  "patterns": {
+    "deliveries": [],
+    "escorts": [],
+    "defenses": [],
+    "conversations": [
+      {
+        "id": "MaraChoice",
+        "alias": 1,
+        "nodes": [
+          {
+            "local_id": 2304,
+            "requires_stage": 10,
+            "title": "Mara",
+            "text": "Sanctuary needs help. What should we focus on?",
+            "choices": [
+              {
+                "text": "Medical supplies",
+                "stage": 20
+              },
+              {
+                "text": "Defenses",
+                "stage": 30
+              }
+            ]
+          },
+          {
+            "local_id": 2305,
+            "requires_stage": 20,
+            "title": "Mara",
+            "text": "Will you organize the medical supplies?",
+            "choices": [
+              {
+                "text": "I will help",
+                "stage": 100
+              },
+              {
+                "text": "I need to think",
+                "stage": 110
+              }
+            ]
+          },
+          {
+            "local_id": 2306,
+            "requires_stage": 30,
+            "title": "Mara",
+            "text": "Will you organize the defenses?",
+            "choices": [
+              {
+                "text": "I will help",
+                "stage": 120
+              },
+              {
+                "text": "I need to think",
+                "stage": 130
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "files": {
+    "Scripts/CKWT_CKWTPatternConver_cde6c928_Q.pex": {
+      "source": "compiled/CKWT_CKWTPatternConver_cde6c928_Q.pex",
+      "sha256": "c4172ffcc970bf3545fb98cc11c1817406d1a9cae3f9d97b176bc22bd240a9d1"
+    },
+    "Scripts/Source/User/CKWT_CKWTPatternConver_cde6c928_Q.psc": {
+      "source": "source/CKWT_CKWTPatternConver_cde6c928_Q.psc",
+      "sha256": "7dbae3e6b967f5e88f54691eddd7c4a0f13b3fa6599cb8768b6030d74d1938f8"
+    },
+    "Scripts/CKWT_CKWTPatternConver_cde6c928_Cae5e.pex": {
+      "source": "compiled/CKWT_CKWTPatternConver_cde6c928_Cae5e.pex",
+      "sha256": "ef03589eca01dfab24cd1bc82c313c91a74b40fbcf3ade0c1268517d052286b5"
+    },
+    "Scripts/Source/User/CKWT_CKWTPatternConver_cde6c928_Cae5e.psc": {
+      "source": "source/CKWT_CKWTPatternConver_cde6c928_Cae5e.psc",
+      "sha256": "282f78e0cacfa3037d03bebb3b636d79e7ce75cc81cc22a20e3f79f73880eba6"
+    },
+    "CKWTPatternConversation.esp": {
+      "source": "CKWTPatternConversation.esp",
+      "sha256": "e5f0ac630f5827baca0f93a0dbd7136bdbfa44abd5aa347a6143d79d2374d2d0"
+    }
+  }
+}

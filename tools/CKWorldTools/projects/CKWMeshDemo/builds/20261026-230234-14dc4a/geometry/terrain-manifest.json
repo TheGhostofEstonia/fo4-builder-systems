@@ -1,0 +1,948 @@
+{
+  "version": 1,
+  "id": "CKWMeshDemo",
+  "recipe": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\resolved-recipe.json",
+  "recipe_sha256": "e8e8ce35ae7c4a29ce8b2c241d71458303324feabfde8d4962169ec9c617cd7d",
+  "source_files": {
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\resolved-recipe.json": "e8e8ce35ae7c4a29ce8b2c241d71458303324feabfde8d4962169ec9c617cd7d"
+  },
+  "units_per_meter": 70.0,
+  "image_row_origin": "lower_left",
+  "tile_size_m": 16.0,
+  "source_blend": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\geometry\\Terrain.blend",
+  "coverage": {
+    "source_area_m2": 10580.0,
+    "partition_area_m2": 10580.000000000022,
+    "section_count": 26
+  },
+  "sections": [
+    {
+      "id": "Section_m3_m1",
+      "tile": [
+        -3,
+        -1
+      ],
+      "model": "Meshes/CKWorldTools/CKWMeshDemo/Section_m3_m1.nif",
+      "file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\geometry\\Data\\Meshes\\CKWorldTools\\CKWMeshDemo\\Section_m3_m1.nif",
+      "position": [
+        -3360.0,
+        -1120.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          840.0,
+          980.0,
+          -35.0
+        ],
+        "max": [
+          1120.0,
+          1120.0,
+          70.0
+        ]
+      },
+      "sha256": "457e71a00c988cda1b58beb479f5f5f86232c099f50b6a917d23cc92ac2f9d70",
+      "triangles": 12,
+      "collision_validated": true,
+      "vertex_colors": true,
+      "weight_channels": 1
+    },
+    {
+      "id": "Section_m3_0",
+      "tile": [
+        -3,
+        0
+      ],
+      "model": "Meshes/CKWorldTools/CKWMeshDemo/Section_m3_0.nif",
+      "file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\geometry\\Data\\Meshes\\CKWorldTools\\CKWMeshDemo\\Section_m3_0.nif",
+      "position": [
+        -3360.0,
+        0.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          840.0,
+          0.0,
+          -35.0
+        ],
+        "max": [
+          1120.0,
+          140.0,
+          70.0
+        ]
+      },
+      "sha256": "7ebd510f32304e3124de8182ac0900d9e96bea119e281e77bdf5b98213374fa0",
+      "triangles": 43,
+      "collision_validated": true,
+      "vertex_colors": true,
+      "weight_channels": 1
+    },
+    {
+      "id": "Section_m2_m2",
+      "tile": [
+        -2,
+        -2
+      ],
+      "model": "Meshes/CKWorldTools/CKWMeshDemo/Section_m2_m2.nif",
+      "file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\geometry\\Data\\Meshes\\CKWorldTools\\CKWMeshDemo\\Section_m2_m2.nif",
+      "position": [
+        -2240.0,
+        -2240.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          0.0,
+          0.0,
+          -420.0
+        ],
+        "max": [
+          1120.0,
+          1120.0,
+          0.0
+        ]
+      },
+      "sha256": "40e056d6227afe2c83b1c5a4ff712ac92d60765a84d27a315ae1c4a1451f8e8d",
+      "triangles": 288,
+      "collision_validated": true,
+      "vertex_colors": true,
+      "weight_channels": 1
+    },
+    {
+      "id": "Section_m2_m1",
+      "tile": [
+        -2,
+        -1
+      ],
+      "model": "Meshes/CKWorldTools/CKWMeshDemo/Section_m2_m1.nif",
+      "file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\geometry\\Data\\Meshes\\CKWorldTools\\CKWMeshDemo\\Section_m2_m1.nif",
+      "position": [
+        -2240.0,
+        -1120.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          0.0,
+          0.0,
+          -420.0
+        ],
+        "max": [
+          1120.0,
+          1120.0,
+          70.0
+        ]
+      },
+      "sha256": "48b7c6d2b4eeb3b09a3cd314508093a87f0aaf75934099f1f9d25c82e607eea3",
+      "triangles": 278,
+      "collision_validated": true,
+      "vertex_colors": true,
+      "weight_channels": 1
+    },
+    {
+      "id": "Section_m2_0",
+      "tile": [
+        -2,
+        0
+      ],
+      "model": "Meshes/CKWorldTools/CKWMeshDemo/Section_m2_0.nif",
+      "file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\geometry\\Data\\Meshes\\CKWorldTools\\CKWMeshDemo\\Section_m2_0.nif",
+      "position": [
+        -2240.0,
+        0.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          0.0,
+          0.0,
+          -420.0
+        ],
+        "max": [
+          1120.0,
+          1120.0,
+          70.0
+        ]
+      },
+      "sha256": "1dc8a9d9c2fc801cb0c49f3c5e38e9f05642507ccba1fbd43c7350ae96990541",
+      "triangles": 324,
+      "collision_validated": true,
+      "vertex_colors": true,
+      "weight_channels": 1
+    },
+    {
+      "id": "Section_m2_1",
+      "tile": [
+        -2,
+        1
+      ],
+      "model": "Meshes/CKWorldTools/CKWMeshDemo/Section_m2_1.nif",
+      "file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\geometry\\Data\\Meshes\\CKWorldTools\\CKWMeshDemo\\Section_m2_1.nif",
+      "position": [
+        -2240.0,
+        1120.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          0.0,
+          0.0,
+          -420.0
+        ],
+        "max": [
+          1120.0,
+          1120.0,
+          0.0
+        ]
+      },
+      "sha256": "08008a5eb3793480b009acb1efab56b8a943162c750e3226388c02b0c523a57b",
+      "triangles": 272,
+      "collision_validated": true,
+      "vertex_colors": true,
+      "weight_channels": 1
+    },
+    {
+      "id": "Section_m2_2",
+      "tile": [
+        -2,
+        2
+      ],
+      "model": "Meshes/CKWorldTools/CKWMeshDemo/Section_m2_2.nif",
+      "file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\geometry\\Data\\Meshes\\CKWorldTools\\CKWMeshDemo\\Section_m2_2.nif",
+      "position": [
+        -2240.0,
+        2240.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          0.0,
+          0.0,
+          -420.0
+        ],
+        "max": [
+          1120.0,
+          0.0,
+          0.0
+        ]
+      },
+      "sha256": "f4b2ff29a48a18fcae761226565423d2dac1eb1be432fd3f4b4ecacf3094a2d5",
+      "triangles": 16,
+      "collision_validated": true,
+      "vertex_colors": true,
+      "weight_channels": 1
+    },
+    {
+      "id": "Section_m1_m2",
+      "tile": [
+        -1,
+        -2
+      ],
+      "model": "Meshes/CKWorldTools/CKWMeshDemo/Section_m1_m2.nif",
+      "file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\geometry\\Data\\Meshes\\CKWorldTools\\CKWMeshDemo\\Section_m1_m2.nif",
+      "position": [
+        -1120.0,
+        -2240.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          0.0,
+          0.0,
+          -420.0
+        ],
+        "max": [
+          1120.0,
+          1120.0,
+          0.0
+        ]
+      },
+      "sha256": "661978196efc28337b8c85f25b5b9aeb382d2933841f3d9d724f484a967c8fc7",
+      "triangles": 285,
+      "collision_validated": true,
+      "vertex_colors": true,
+      "weight_channels": 1
+    },
+    {
+      "id": "Section_m1_m1",
+      "tile": [
+        -1,
+        -1
+      ],
+      "model": "Meshes/CKWorldTools/CKWMeshDemo/Section_m1_m1.nif",
+      "file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\geometry\\Data\\Meshes\\CKWorldTools\\CKWMeshDemo\\Section_m1_m1.nif",
+      "position": [
+        -1120.0,
+        -1120.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          0.0,
+          0.0,
+          -420.0
+        ],
+        "max": [
+          1120.0,
+          1120.0,
+          70.0
+        ]
+      },
+      "sha256": "5dd70e758d7fb2fbc8af252ff31661dee0bb5ffafcc4d2f0737a51092cfbb1ec",
+      "triangles": 288,
+      "collision_validated": true,
+      "vertex_colors": true,
+      "weight_channels": 1
+    },
+    {
+      "id": "Section_m1_0",
+      "tile": [
+        -1,
+        0
+      ],
+      "model": "Meshes/CKWorldTools/CKWMeshDemo/Section_m1_0.nif",
+      "file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\geometry\\Data\\Meshes\\CKWorldTools\\CKWMeshDemo\\Section_m1_0.nif",
+      "position": [
+        -1120.0,
+        0.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          0.0,
+          0.0,
+          -420.0
+        ],
+        "max": [
+          1120.0,
+          1120.0,
+          70.0
+        ]
+      },
+      "sha256": "768b0fe5b1f250e1d480aefaaa6576cb3dca910f269717fd7c4079cd1654ef5d",
+      "triangles": 303,
+      "collision_validated": true,
+      "vertex_colors": true,
+      "weight_channels": 1
+    },
+    {
+      "id": "Section_m1_1",
+      "tile": [
+        -1,
+        1
+      ],
+      "model": "Meshes/CKWorldTools/CKWMeshDemo/Section_m1_1.nif",
+      "file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\geometry\\Data\\Meshes\\CKWorldTools\\CKWMeshDemo\\Section_m1_1.nif",
+      "position": [
+        -1120.0,
+        1120.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          0.0,
+          0.0,
+          -420.0
+        ],
+        "max": [
+          1120.0,
+          1120.0,
+          0.0
+        ]
+      },
+      "sha256": "e2c5524cd67ad61fa1d2df88ce0cfc821bc1920dbf109e11cd62babdb2a67606",
+      "triangles": 265,
+      "collision_validated": true,
+      "vertex_colors": true,
+      "weight_channels": 1
+    },
+    {
+      "id": "Section_m1_2",
+      "tile": [
+        -1,
+        2
+      ],
+      "model": "Meshes/CKWorldTools/CKWMeshDemo/Section_m1_2.nif",
+      "file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\geometry\\Data\\Meshes\\CKWorldTools\\CKWMeshDemo\\Section_m1_2.nif",
+      "position": [
+        -1120.0,
+        2240.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          0.0,
+          0.0,
+          -420.0
+        ],
+        "max": [
+          1120.0,
+          0.0,
+          0.0
+        ]
+      },
+      "sha256": "68d12f8ef80f29bff1f54fc798d8e8a3ceef0e83e6d0b9a4fcb88b81ac90751e",
+      "triangles": 20,
+      "collision_validated": true,
+      "vertex_colors": true,
+      "weight_channels": 1
+    },
+    {
+      "id": "Section_0_m2",
+      "tile": [
+        0,
+        -2
+      ],
+      "model": "Meshes/CKWorldTools/CKWMeshDemo/Section_0_m2.nif",
+      "file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\geometry\\Data\\Meshes\\CKWorldTools\\CKWMeshDemo\\Section_0_m2.nif",
+      "position": [
+        0.0,
+        -2240.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          0.0,
+          0.0,
+          -420.0
+        ],
+        "max": [
+          1120.0,
+          1120.0,
+          0.0
+        ]
+      },
+      "sha256": "bc54cafbdad1c2f7872703a022610f76941edab969e55a8227d4acd30b72c4f1",
+      "triangles": 285,
+      "collision_validated": true,
+      "vertex_colors": true,
+      "weight_channels": 1
+    },
+    {
+      "id": "Section_0_m1",
+      "tile": [
+        0,
+        -1
+      ],
+      "model": "Meshes/CKWorldTools/CKWMeshDemo/Section_0_m1.nif",
+      "file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\geometry\\Data\\Meshes\\CKWorldTools\\CKWMeshDemo\\Section_0_m1.nif",
+      "position": [
+        0.0,
+        -1120.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          0.0,
+          0.0,
+          -420.0
+        ],
+        "max": [
+          1120.0,
+          1120.0,
+          70.0
+        ]
+      },
+      "sha256": "c89924c43bbd7654776d7bbf12c052253553fcc0882393d41a7f4766780dc7d9",
+      "triangles": 303,
+      "collision_validated": true,
+      "vertex_colors": true,
+      "weight_channels": 1
+    },
+    {
+      "id": "Section_0_0",
+      "tile": [
+        0,
+        0
+      ],
+      "model": "Meshes/CKWorldTools/CKWMeshDemo/Section_0_0.nif",
+      "file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\geometry\\Data\\Meshes\\CKWorldTools\\CKWMeshDemo\\Section_0_0.nif",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          0.0,
+          0.0,
+          -420.0
+        ],
+        "max": [
+          1120.0,
+          1120.0,
+          70.0
+        ]
+      },
+      "sha256": "ea691c8da306e6a870ae5b7e5a678ab7fce2bfcb2570b9d23234cf9efb38aa04",
+      "triangles": 288,
+      "collision_validated": true,
+      "vertex_colors": true,
+      "weight_channels": 1
+    },
+    {
+      "id": "Section_0_1",
+      "tile": [
+        0,
+        1
+      ],
+      "model": "Meshes/CKWorldTools/CKWMeshDemo/Section_0_1.nif",
+      "file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\geometry\\Data\\Meshes\\CKWorldTools\\CKWMeshDemo\\Section_0_1.nif",
+      "position": [
+        0.0,
+        1120.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          0.0,
+          0.0,
+          -420.0
+        ],
+        "max": [
+          1120.0,
+          1120.0,
+          0.0
+        ]
+      },
+      "sha256": "d293e7db7acc6795c2df565fd3a9f7b73f3ed35b4ac8e7111e913524b17f42a0",
+      "triangles": 265,
+      "collision_validated": true,
+      "vertex_colors": true,
+      "weight_channels": 1
+    },
+    {
+      "id": "Section_0_2",
+      "tile": [
+        0,
+        2
+      ],
+      "model": "Meshes/CKWorldTools/CKWMeshDemo/Section_0_2.nif",
+      "file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\geometry\\Data\\Meshes\\CKWorldTools\\CKWMeshDemo\\Section_0_2.nif",
+      "position": [
+        0.0,
+        2240.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          0.0,
+          0.0,
+          -420.0
+        ],
+        "max": [
+          1120.0,
+          0.0,
+          0.0
+        ]
+      },
+      "sha256": "4dad367d9620332442e418934a17897fd23f1cca018128176e9732dae6134083",
+      "triangles": 20,
+      "collision_validated": true,
+      "vertex_colors": true,
+      "weight_channels": 1
+    },
+    {
+      "id": "Section_1_m2",
+      "tile": [
+        1,
+        -2
+      ],
+      "model": "Meshes/CKWorldTools/CKWMeshDemo/Section_1_m2.nif",
+      "file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\geometry\\Data\\Meshes\\CKWorldTools\\CKWMeshDemo\\Section_1_m2.nif",
+      "position": [
+        1120.0,
+        -2240.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          0.0,
+          0.0,
+          -420.0
+        ],
+        "max": [
+          1120.0,
+          1120.0,
+          0.0
+        ]
+      },
+      "sha256": "1c87b6a2a4d9059bd67c8d879f9e54f200fcb1fea2589bb4289e5dbce5c53e8d",
+      "triangles": 272,
+      "collision_validated": true,
+      "vertex_colors": true,
+      "weight_channels": 1
+    },
+    {
+      "id": "Section_1_m1",
+      "tile": [
+        1,
+        -1
+      ],
+      "model": "Meshes/CKWorldTools/CKWMeshDemo/Section_1_m1.nif",
+      "file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\geometry\\Data\\Meshes\\CKWorldTools\\CKWMeshDemo\\Section_1_m1.nif",
+      "position": [
+        1120.0,
+        -1120.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          0.0,
+          0.0,
+          -420.0
+        ],
+        "max": [
+          1120.0,
+          1120.0,
+          70.0
+        ]
+      },
+      "sha256": "45bbc35621c406d476c7576ba46b0a916a51d15dc8e40d662ca8992cf95ac280",
+      "triangles": 307,
+      "collision_validated": true,
+      "vertex_colors": true,
+      "weight_channels": 1
+    },
+    {
+      "id": "Section_1_0",
+      "tile": [
+        1,
+        0
+      ],
+      "model": "Meshes/CKWorldTools/CKWMeshDemo/Section_1_0.nif",
+      "file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\geometry\\Data\\Meshes\\CKWorldTools\\CKWMeshDemo\\Section_1_0.nif",
+      "position": [
+        1120.0,
+        0.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          0.0,
+          0.0,
+          -420.0
+        ],
+        "max": [
+          1120.0,
+          1120.0,
+          70.0
+        ]
+      },
+      "sha256": "c12c645cf922c3231fec2d429d48375eb88bf085497671fcafaf9618206f2b81",
+      "triangles": 261,
+      "collision_validated": true,
+      "vertex_colors": true,
+      "weight_channels": 1
+    },
+    {
+      "id": "Section_1_1",
+      "tile": [
+        1,
+        1
+      ],
+      "model": "Meshes/CKWorldTools/CKWMeshDemo/Section_1_1.nif",
+      "file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\geometry\\Data\\Meshes\\CKWorldTools\\CKWMeshDemo\\Section_1_1.nif",
+      "position": [
+        1120.0,
+        1120.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          0.0,
+          0.0,
+          -420.0
+        ],
+        "max": [
+          1120.0,
+          1120.0,
+          0.0
+        ]
+      },
+      "sha256": "bb77ef313cbcb41aa3ec8cdd3a6cf7a9d7e6c11f84dc4306f97c962896c96bb9",
+      "triangles": 256,
+      "collision_validated": true,
+      "vertex_colors": true,
+      "weight_channels": 1
+    },
+    {
+      "id": "Section_1_2",
+      "tile": [
+        1,
+        2
+      ],
+      "model": "Meshes/CKWorldTools/CKWMeshDemo/Section_1_2.nif",
+      "file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\geometry\\Data\\Meshes\\CKWorldTools\\CKWMeshDemo\\Section_1_2.nif",
+      "position": [
+        1120.0,
+        2240.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          0.0,
+          0.0,
+          -420.0
+        ],
+        "max": [
+          1120.0,
+          0.0,
+          0.0
+        ]
+      },
+      "sha256": "968a7ca31ef65e5b976706f01763d54e021d5032bc0223a6f6b225e29b703744",
+      "triangles": 16,
+      "collision_validated": true,
+      "vertex_colors": true,
+      "weight_channels": 1
+    },
+    {
+      "id": "Section_2_m2",
+      "tile": [
+        2,
+        -2
+      ],
+      "model": "Meshes/CKWorldTools/CKWMeshDemo/Section_2_m2.nif",
+      "file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\geometry\\Data\\Meshes\\CKWorldTools\\CKWMeshDemo\\Section_2_m2.nif",
+      "position": [
+        2240.0,
+        -2240.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          0.0,
+          0.0,
+          -420.0
+        ],
+        "max": [
+          0.0,
+          1120.0,
+          0.0
+        ]
+      },
+      "sha256": "71536aecde0ab66c51996ed375f8f48adb66f38095d3d36a3f13bb4b9d9f8cc2",
+      "triangles": 16,
+      "collision_validated": true,
+      "vertex_colors": true,
+      "weight_channels": 1
+    },
+    {
+      "id": "Section_2_m1",
+      "tile": [
+        2,
+        -1
+      ],
+      "model": "Meshes/CKWorldTools/CKWMeshDemo/Section_2_m1.nif",
+      "file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\geometry\\Data\\Meshes\\CKWorldTools\\CKWMeshDemo\\Section_2_m1.nif",
+      "position": [
+        2240.0,
+        -1120.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          0.0,
+          0.0,
+          -420.0
+        ],
+        "max": [
+          280.0,
+          1120.0,
+          70.0
+        ]
+      },
+      "sha256": "d238ecbd116c2ab71fc38d2e2414c792b22e3ef100094eac6feaa60ca70db6ea",
+      "triangles": 60,
+      "collision_validated": true,
+      "vertex_colors": true,
+      "weight_channels": 1
+    },
+    {
+      "id": "Section_2_0",
+      "tile": [
+        2,
+        0
+      ],
+      "model": "Meshes/CKWorldTools/CKWMeshDemo/Section_2_0.nif",
+      "file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\geometry\\Data\\Meshes\\CKWorldTools\\CKWMeshDemo\\Section_2_0.nif",
+      "position": [
+        2240.0,
+        0.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          0.0,
+          0.0,
+          -420.0
+        ],
+        "max": [
+          280.0,
+          1120.0,
+          70.0
+        ]
+      },
+      "sha256": "f28219a68955618cce68f9a94bc09659ed4de2fa4e7898ebf516da3699554fee",
+      "triangles": 29,
+      "collision_validated": true,
+      "vertex_colors": true,
+      "weight_channels": 1
+    },
+    {
+      "id": "Section_2_1",
+      "tile": [
+        2,
+        1
+      ],
+      "model": "Meshes/CKWorldTools/CKWMeshDemo/Section_2_1.nif",
+      "file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\geometry\\Data\\Meshes\\CKWorldTools\\CKWMeshDemo\\Section_2_1.nif",
+      "position": [
+        2240.0,
+        1120.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          0.0,
+          0.0,
+          -420.0
+        ],
+        "max": [
+          0.0,
+          1120.0,
+          0.0
+        ]
+      },
+      "sha256": "6b83c413c0b17490bc2342ced5aa796e263518b90cc54fa3185a24b269f1257e",
+      "triangles": 16,
+      "collision_validated": true,
+      "vertex_colors": true,
+      "weight_channels": 1
+    }
+  ],
+  "files": {
+    "Meshes/CKWorldTools/CKWMeshDemo/Section_m3_m1.nif": {
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\geometry\\Data\\Meshes\\CKWorldTools\\CKWMeshDemo\\Section_m3_m1.nif",
+      "sha256": "457e71a00c988cda1b58beb479f5f5f86232c099f50b6a917d23cc92ac2f9d70"
+    },
+    "Meshes/CKWorldTools/CKWMeshDemo/Section_m3_0.nif": {
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\geometry\\Data\\Meshes\\CKWorldTools\\CKWMeshDemo\\Section_m3_0.nif",
+      "sha256": "7ebd510f32304e3124de8182ac0900d9e96bea119e281e77bdf5b98213374fa0"
+    },
+    "Meshes/CKWorldTools/CKWMeshDemo/Section_m2_m2.nif": {
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\geometry\\Data\\Meshes\\CKWorldTools\\CKWMeshDemo\\Section_m2_m2.nif",
+      "sha256": "40e056d6227afe2c83b1c5a4ff712ac92d60765a84d27a315ae1c4a1451f8e8d"
+    },
+    "Meshes/CKWorldTools/CKWMeshDemo/Section_m2_m1.nif": {
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\geometry\\Data\\Meshes\\CKWorldTools\\CKWMeshDemo\\Section_m2_m1.nif",
+      "sha256": "48b7c6d2b4eeb3b09a3cd314508093a87f0aaf75934099f1f9d25c82e607eea3"
+    },
+    "Meshes/CKWorldTools/CKWMeshDemo/Section_m2_0.nif": {
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\geometry\\Data\\Meshes\\CKWorldTools\\CKWMeshDemo\\Section_m2_0.nif",
+      "sha256": "1dc8a9d9c2fc801cb0c49f3c5e38e9f05642507ccba1fbd43c7350ae96990541"
+    },
+    "Meshes/CKWorldTools/CKWMeshDemo/Section_m2_1.nif": {
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\geometry\\Data\\Meshes\\CKWorldTools\\CKWMeshDemo\\Section_m2_1.nif",
+      "sha256": "08008a5eb3793480b009acb1efab56b8a943162c750e3226388c02b0c523a57b"
+    },
+    "Meshes/CKWorldTools/CKWMeshDemo/Section_m2_2.nif": {
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\geometry\\Data\\Meshes\\CKWorldTools\\CKWMeshDemo\\Section_m2_2.nif",
+      "sha256": "f4b2ff29a48a18fcae761226565423d2dac1eb1be432fd3f4b4ecacf3094a2d5"
+    },
+    "Meshes/CKWorldTools/CKWMeshDemo/Section_m1_m2.nif": {
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\geometry\\Data\\Meshes\\CKWorldTools\\CKWMeshDemo\\Section_m1_m2.nif",
+      "sha256": "661978196efc28337b8c85f25b5b9aeb382d2933841f3d9d724f484a967c8fc7"
+    },
+    "Meshes/CKWorldTools/CKWMeshDemo/Section_m1_m1.nif": {
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\geometry\\Data\\Meshes\\CKWorldTools\\CKWMeshDemo\\Section_m1_m1.nif",
+      "sha256": "5dd70e758d7fb2fbc8af252ff31661dee0bb5ffafcc4d2f0737a51092cfbb1ec"
+    },
+    "Meshes/CKWorldTools/CKWMeshDemo/Section_m1_0.nif": {
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\geometry\\Data\\Meshes\\CKWorldTools\\CKWMeshDemo\\Section_m1_0.nif",
+      "sha256": "768b0fe5b1f250e1d480aefaaa6576cb3dca910f269717fd7c4079cd1654ef5d"
+    },
+    "Meshes/CKWorldTools/CKWMeshDemo/Section_m1_1.nif": {
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\geometry\\Data\\Meshes\\CKWorldTools\\CKWMeshDemo\\Section_m1_1.nif",
+      "sha256": "e2c5524cd67ad61fa1d2df88ce0cfc821bc1920dbf109e11cd62babdb2a67606"
+    },
+    "Meshes/CKWorldTools/CKWMeshDemo/Section_m1_2.nif": {
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\geometry\\Data\\Meshes\\CKWorldTools\\CKWMeshDemo\\Section_m1_2.nif",
+      "sha256": "68d12f8ef80f29bff1f54fc798d8e8a3ceef0e83e6d0b9a4fcb88b81ac90751e"
+    },
+    "Meshes/CKWorldTools/CKWMeshDemo/Section_0_m2.nif": {
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\geometry\\Data\\Meshes\\CKWorldTools\\CKWMeshDemo\\Section_0_m2.nif",
+      "sha256": "bc54cafbdad1c2f7872703a022610f76941edab969e55a8227d4acd30b72c4f1"
+    },
+    "Meshes/CKWorldTools/CKWMeshDemo/Section_0_m1.nif": {
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\geometry\\Data\\Meshes\\CKWorldTools\\CKWMeshDemo\\Section_0_m1.nif",
+      "sha256": "c89924c43bbd7654776d7bbf12c052253553fcc0882393d41a7f4766780dc7d9"
+    },
+    "Meshes/CKWorldTools/CKWMeshDemo/Section_0_0.nif": {
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\geometry\\Data\\Meshes\\CKWorldTools\\CKWMeshDemo\\Section_0_0.nif",
+      "sha256": "ea691c8da306e6a870ae5b7e5a678ab7fce2bfcb2570b9d23234cf9efb38aa04"
+    },
+    "Meshes/CKWorldTools/CKWMeshDemo/Section_0_1.nif": {
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\geometry\\Data\\Meshes\\CKWorldTools\\CKWMeshDemo\\Section_0_1.nif",
+      "sha256": "d293e7db7acc6795c2df565fd3a9f7b73f3ed35b4ac8e7111e913524b17f42a0"
+    },
+    "Meshes/CKWorldTools/CKWMeshDemo/Section_0_2.nif": {
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\geometry\\Data\\Meshes\\CKWorldTools\\CKWMeshDemo\\Section_0_2.nif",
+      "sha256": "4dad367d9620332442e418934a17897fd23f1cca018128176e9732dae6134083"
+    },
+    "Meshes/CKWorldTools/CKWMeshDemo/Section_1_m2.nif": {
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\geometry\\Data\\Meshes\\CKWorldTools\\CKWMeshDemo\\Section_1_m2.nif",
+      "sha256": "1c87b6a2a4d9059bd67c8d879f9e54f200fcb1fea2589bb4289e5dbce5c53e8d"
+    },
+    "Meshes/CKWorldTools/CKWMeshDemo/Section_1_m1.nif": {
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\geometry\\Data\\Meshes\\CKWorldTools\\CKWMeshDemo\\Section_1_m1.nif",
+      "sha256": "45bbc35621c406d476c7576ba46b0a916a51d15dc8e40d662ca8992cf95ac280"
+    },
+    "Meshes/CKWorldTools/CKWMeshDemo/Section_1_0.nif": {
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\geometry\\Data\\Meshes\\CKWorldTools\\CKWMeshDemo\\Section_1_0.nif",
+      "sha256": "c12c645cf922c3231fec2d429d48375eb88bf085497671fcafaf9618206f2b81"
+    },
+    "Meshes/CKWorldTools/CKWMeshDemo/Section_1_1.nif": {
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\geometry\\Data\\Meshes\\CKWorldTools\\CKWMeshDemo\\Section_1_1.nif",
+      "sha256": "bb77ef313cbcb41aa3ec8cdd3a6cf7a9d7e6c11f84dc4306f97c962896c96bb9"
+    },
+    "Meshes/CKWorldTools/CKWMeshDemo/Section_1_2.nif": {
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\geometry\\Data\\Meshes\\CKWorldTools\\CKWMeshDemo\\Section_1_2.nif",
+      "sha256": "968a7ca31ef65e5b976706f01763d54e021d5032bc0223a6f6b225e29b703744"
+    },
+    "Meshes/CKWorldTools/CKWMeshDemo/Section_2_m2.nif": {
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\geometry\\Data\\Meshes\\CKWorldTools\\CKWMeshDemo\\Section_2_m2.nif",
+      "sha256": "71536aecde0ab66c51996ed375f8f48adb66f38095d3d36a3f13bb4b9d9f8cc2"
+    },
+    "Meshes/CKWorldTools/CKWMeshDemo/Section_2_m1.nif": {
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\geometry\\Data\\Meshes\\CKWorldTools\\CKWMeshDemo\\Section_2_m1.nif",
+      "sha256": "d238ecbd116c2ab71fc38d2e2414c792b22e3ef100094eac6feaa60ca70db6ea"
+    },
+    "Meshes/CKWorldTools/CKWMeshDemo/Section_2_0.nif": {
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\geometry\\Data\\Meshes\\CKWorldTools\\CKWMeshDemo\\Section_2_0.nif",
+      "sha256": "f28219a68955618cce68f9a94bc09659ed4de2fa4e7898ebf516da3699554fee"
+    },
+    "Meshes/CKWorldTools/CKWMeshDemo/Section_2_1.nif": {
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\builds\\20261026-230234-14dc4a\\geometry\\Data\\Meshes\\CKWorldTools\\CKWMeshDemo\\Section_2_1.nif",
+      "sha256": "6b83c413c0b17490bc2342ced5aa796e263518b90cc54fa3185a24b269f1257e"
+    }
+  },
+  "external_materials": [
+    "Materials/Landscape/DirtCliffs/DirtCliffSoil01.bgsm"
+  ],
+  "runtime_verified": false,
+  "navmesh_generated": false,
+  "source_triangle_count": 4342,
+  "tools": {
+    "blender": "5.2.3 LTS",
+    "pynifly": [
+      29,
+      1,
+      0
+    ]
+  },
+  "seconds": 1.591,
+  "source_blend_sha256": "dab3c2571164452eed96824f9564d6cc8df25ad3d27a2fd884f8cef72d349923"
+}

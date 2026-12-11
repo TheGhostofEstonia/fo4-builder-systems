@@ -1,0 +1,13 @@
+{
+  "id": "18",
+  "slug": "18_soil_clods",
+  "prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Compact dry brown soil with angular friable clods, silt between clods, sparse stone grit and organic flecks; varied natural cluster sizes and occasional shrinkage cracks. Palette: #71634A,#9D8965,#4F4D3B. Opaque full-coverage material; no transparent background. Arrange surface features to repeat naturally at all image boundaries; no central focal object. ",
+  "opacity_mode": "OPAQUE",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1f9aa-6303-7d91-8683-5e961b9d16ff\\exec-64dbd016-9e63-4e94-8d34-d0695c0fdfbc.png",
+  "output_hint": "Generated images are saved to C:\\Users\\taavi\\.codex\\generated_images\\01a1f9aa-6303-7d91-8683-5e961b9d16ff as C:\\Users\\taavi\\.codex\\generated_images\\01a1f9aa-6303-7d91-8683-5e961b9d16ff\\exec-64dbd016-9e63-4e94-8d34-d0695c0fdfbc.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+  "generator": "built-in image_gen",
+  "visual_review": "Soil clods and granular grit match the intended material.",
+  "output_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials49\\artwork\\18.png",
+  "width": 1254,
+  "height": 1254
+}

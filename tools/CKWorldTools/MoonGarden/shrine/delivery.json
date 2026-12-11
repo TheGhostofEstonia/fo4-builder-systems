@@ -1,0 +1,72 @@
+{
+  "Font": {
+    "file": "Meshes\\MoonGarden\\Shrine\\Font.nif",
+    "bounds": [
+      -135,
+      -135,
+      -3,
+      135,
+      135,
+      148
+    ],
+    "draws": 10,
+    "triangles": 96785,
+    "parts": 212
+  },
+  "Hour": {
+    "file": "Meshes\\MoonGarden\\Shrine\\Hour.nif",
+    "bounds": [
+      -7,
+      -17,
+      67,
+      7,
+      78,
+      70
+    ],
+    "draws": 2,
+    "triangles": 640,
+    "parts": 4
+  },
+  "Minute": {
+    "file": "Meshes\\MoonGarden\\Shrine\\Minute.nif",
+    "bounds": [
+      -5,
+      -17,
+      69,
+      5,
+      99,
+      72
+    ],
+    "draws": 2,
+    "triangles": 640,
+    "parts": 4
+  },
+  "FountainWater": {
+    "file": "Meshes\\MoonGarden\\Shrine\\FountainWater.nif",
+    "bounds": [
+      -97,
+      -97,
+      58,
+      97,
+      97,
+      79
+    ],
+    "draws": 1,
+    "triangles": 10252,
+    "parts": 33
+  },
+  "Sanctuary": {
+    "file": "Meshes\\MoonGarden\\Shrine\\Sanctuary.nif",
+    "bounds": [
+      -186,
+      -139,
+      -2,
+      186,
+      139,
+      238
+    ],
+    "draws": 4,
+    "triangles": 17836,
+    "parts": 95
+  }
+}

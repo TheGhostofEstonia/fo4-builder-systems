@@ -1,0 +1,192 @@
+{
+  "version": 1,
+  "scripts": [
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\object-projects\\driven-demo-20261111-bounds\\compiled\\FAPDriver_DrivenDemo.psc",
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\object-projects\\driven-demo-20261111-bounds\\compiled\\FAPDriver_DrivenDemo.pex",
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\object-projects\\driven-demo-20261111-bounds\\compiled\\FAPDriverLever_DrivenDemo.psc",
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\object-projects\\driven-demo-20261111-bounds\\compiled\\FAPDriverLever_DrivenDemo.pex"
+  ],
+  "driver_script": "FAPDriver_DrivenDemo",
+  "lever_script": "FAPDriverLever_DrivenDemo",
+  "markers": [
+    {
+      "at_m": 0,
+      "point_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "yaw_deg": -0.0,
+      "station": true
+    },
+    {
+      "at_m": 2.0,
+      "point_m": [
+        0.0,
+        2.0,
+        0.0
+      ],
+      "yaw_deg": 0.0,
+      "station": false
+    },
+    {
+      "at_m": 4.0,
+      "point_m": [
+        0.0,
+        4.0,
+        0.0
+      ],
+      "yaw_deg": 0.0,
+      "station": false
+    },
+    {
+      "at_m": 6.0,
+      "point_m": [
+        0.0,
+        6.0,
+        0.0
+      ],
+      "yaw_deg": 0.0,
+      "station": false
+    },
+    {
+      "at_m": 8.0,
+      "point_m": [
+        0.0,
+        8.0,
+        0.0
+      ],
+      "yaw_deg": 0.0,
+      "station": false
+    },
+    {
+      "at_m": 10.0,
+      "point_m": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "yaw_deg": 0.0,
+      "station": false
+    },
+    {
+      "at_m": 12.0,
+      "point_m": [
+        0.0,
+        12.0,
+        0.0
+      ],
+      "yaw_deg": 0.0,
+      "station": false
+    },
+    {
+      "at_m": 14.0,
+      "point_m": [
+        0.0,
+        14.0,
+        0.0
+      ],
+      "yaw_deg": 0.0,
+      "station": false
+    },
+    {
+      "at_m": 16.0,
+      "point_m": [
+        0.0,
+        16.0,
+        0.0
+      ],
+      "yaw_deg": 0.0,
+      "station": false
+    },
+    {
+      "at_m": 18.0,
+      "point_m": [
+        0.0,
+        18.0,
+        0.0
+      ],
+      "yaw_deg": 0.0,
+      "station": false
+    },
+    {
+      "at_m": 20.0,
+      "point_m": [
+        0.0,
+        20.0,
+        0.0
+      ],
+      "yaw_deg": 0.0,
+      "station": false
+    },
+    {
+      "at_m": 22.0,
+      "point_m": [
+        0.0,
+        22.0,
+        0.0
+      ],
+      "yaw_deg": 0.0,
+      "station": false
+    },
+    {
+      "at_m": 24.0,
+      "point_m": [
+        0.0,
+        24.0,
+        0.0
+      ],
+      "yaw_deg": 0.0,
+      "station": false
+    },
+    {
+      "at_m": 26.0,
+      "point_m": [
+        0.0,
+        26.0,
+        0.0
+      ],
+      "yaw_deg": 0.0,
+      "station": false
+    },
+    {
+      "at_m": 28.0,
+      "point_m": [
+        0.0,
+        28.0,
+        0.0
+      ],
+      "yaw_deg": 0.0,
+      "station": false
+    },
+    {
+      "at_m": 30.0,
+      "point_m": [
+        0.0,
+        30.0,
+        0.0
+      ],
+      "yaw_deg": 0.0,
+      "station": true
+    }
+  ],
+  "signal_windows": [],
+  "settings": {
+    "marker_spacing_m": 2.0,
+    "max_speed_m_s": 8.0,
+    "accel_m_s2": 0.5,
+    "brake_m_s2": 1.0,
+    "clearance_m": 7.0
+  },
+  "runtime_verified": false,
+  "experimental": true,
+  "carrying_report": null,
+  "integration": [
+    "Attach driver to a single car NIF whose stationary pose is at local origin facing +Y.",
+    "Supply OriginX/Y/Z properties; attach lever script to cab activators with Vehicle pointing at the car.",
+    "RequestStop false cycles brake/coast/three power notches. RequestStop true requests the next station.",
+    "Use the old train DoorOpen/DoorClose and WheelsStop/Slow/Medium/Fast sequences, or export matching mechanisms.",
+    "Baked timetable controller must call SetScheduleEpoch(days) on loop start/resync; unsynchronized signals fail closed.",
+    "This candidate stops at the route end. Reversing, looping, player carrying and shared junction traffic require game validation."
+  ]
+}

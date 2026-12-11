@@ -1,0 +1,9 @@
+{
+  "kind": "creature",
+  "id": "FAPMoleratDemo",
+  "donor": "molerat",
+  "donor_race": "0001D810",
+  "donor_npc": "0001D966",
+  "animations": "../test-output/production/creature-source",
+  "output": "../test-output/production/creature"
+}

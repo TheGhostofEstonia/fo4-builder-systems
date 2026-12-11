@@ -1,0 +1,24 @@
+{
+  "label": "M-7 Seam Cutter",
+  "state": "installed",
+  "files": [
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\M7SeamCutter\\AluminumBronze_d.DDS",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\SeamCutter\\installs\\20261205-124623-b21c928b\\0.before",
+      "before_sha256": "fdd2bf8a99d1c1038c178df2263849e90efbd30948151714f96314f5f2c38aa4",
+      "after_sha256": "b1271a56445eca6b15c6b113556abc70127ae8e86e821d2e979a9a5df188db21"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\weapons\\M7SeamCutter\\AluminumBronze.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\SeamCutter\\installs\\20261205-124623-b21c928b\\1.before",
+      "before_sha256": "5f2916b9da8437e2232d588a7dcea5056cacf414cc566d7df9071abb4f5dff65",
+      "after_sha256": "00d62708b0b5d6f3039e8ff3f35194ee332ca9ced70f80cad7dc409892c60984"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\weapons\\M7SeamCutter\\SmeltAluminumBronze.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\SeamCutter\\installs\\20261205-124623-b21c928b\\2.before",
+      "before_sha256": "eda78ef6c9cdd0c9e19c4dc033086217745347d31d51a4b395c2c8a1911f8958",
+      "after_sha256": "15841e967150a2b183de811d6d3bdddd769b10c2530ccfe79dbff57647fe6570"
+    }
+  ]
+}

@@ -1,0 +1,297 @@
+{
+  "blender_version": "5.2.4 LTS",
+  "source": {
+    "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\000UPT\\001\\baked_mesh.blend",
+    "size": 17029135,
+    "sha256": "b2ee58cfa307877c5b17df3124f5e1d8b8d1ccb6500ea503b6e13c9150ff3af3"
+  },
+  "scenes": [
+    "TW isolated bake"
+  ],
+  "meshes": [
+    {
+      "name": "001 | Baked export",
+      "vertices": 48,
+      "polygons": 6,
+      "triangles": 84,
+      "uv_layers": [
+        "TW Game UV"
+      ],
+      "active_uv": "TW Game UV",
+      "degenerate_uv_triangles": [],
+      "matrix_world": [
+        [
+          9.999999046325684,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.10000000894069672,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bounds": [
+        [
+          -4.999999523162842,
+          -5.0,
+          -0.05000000447034836
+        ],
+        [
+          4.999999523162842,
+          5.0,
+          0.05000000447034836
+        ]
+      ],
+      "modifiers": [],
+      "materials": [
+        {
+          "name": "TW | 001 baked",
+          "custom": {
+            "tw_bgsm": "000UPT/001.bgsm",
+            "tw_export_preview": true
+          },
+          "images": [
+            {
+              "node": "Color",
+              "image": "TW | 001_d.dds",
+              "path": "E:\\000BACKUP\\.tw-export-cyywdsdg\\bundle\\Data\\Textures\\000UPT\\001\\001_d.DDS",
+              "size": [
+                2048,
+                2048
+              ],
+              "packed": true
+            },
+            {
+              "node": "Normal_Dx",
+              "image": "TW | 001_n.dds",
+              "path": "E:\\000BACKUP\\.tw-export-cyywdsdg\\bundle\\Data\\Textures\\000UPT\\001\\001_n.DDS",
+              "size": [
+                2048,
+                2048
+              ],
+              "packed": true
+            },
+            {
+              "node": "Smoothspec",
+              "image": "TW | 001_s.dds",
+              "path": "E:\\000BACKUP\\.tw-export-cyywdsdg\\bundle\\Data\\Textures\\000UPT\\001\\001_s.DDS",
+              "size": [
+                2048,
+                2048
+              ],
+              "packed": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "maps": [
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\000UPT\\001\\001_d.DDS",
+      "size": 5592580,
+      "sha256": "cac65432f5d4a4ff64f723db6f603161be31ed8c61f8cc2480664b299f4dce2c",
+      "height": 2048,
+      "width": 2048,
+      "mips": 12,
+      "fourcc": "DX10",
+      "dxgi": 99
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\000UPT\\001\\001_n.DDS",
+      "size": 5592560,
+      "sha256": "7b1562c1fe3067f2c53d4e9089d1800a8a4038f9705bfa512f0c3303f15a3f83",
+      "height": 2048,
+      "width": 2048,
+      "mips": 12,
+      "fourcc": "BC5U"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\000UPT\\001\\001_s.DDS",
+      "size": 5592560,
+      "sha256": "f1239a25c6a6710a18941607030c2b67153771e567345caa82ff4955e8409217",
+      "height": 2048,
+      "width": 2048,
+      "mips": 12,
+      "fourcc": "BC5U"
+    }
+  ],
+  "bgsm": {
+    "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Materials\\000UPT\\001.bgsm",
+    "size": 296,
+    "sha256": "21b25b23008cffdeb65a5b974bdad1b731092926a64de2f82587689ff5ec6139",
+    "fields": {
+      "signature": "BGSM",
+      "version": 2,
+      "tileFlags": 3,
+      "UV_Offset_U": 0.0,
+      "UV_Offset_V": 0.0,
+      "UV_Scale_U": 1.0,
+      "UV_Scale_V": 1.0,
+      "Alpha": 1.0,
+      "alphblend0": 0,
+      "alphblend1": 0,
+      "alphblend2": 0,
+      "alphatestref": 128,
+      "alphatest": false,
+      "zbufferwrite": true,
+      "zbuffertest": true,
+      "screenSpaceReflections": false,
+      "wetnessScreenSpaceReflections": false,
+      "decal": false,
+      "twoSided": false,
+      "decalNoFade": false,
+      "nonOccluder": false,
+      "refraction": false,
+      "refractionFalloff": false,
+      "refractionPower": 0.0,
+      "environmentMapping": false,
+      "environmentMappingMaskScale": 1.0,
+      "depthBias": false,
+      "grayscaleToPaletteColor": false,
+      "maskWrites": 0,
+      "enableEditorAlphaRef": false,
+      "translucency": false,
+      "translucencyThickObject": false,
+      "translucencyMixAlbedoWithSubsurfaceColor": false,
+      "translucencySubsurfaceColor": [
+        0,
+        0,
+        0
+      ],
+      "translucencyTransmissiveScale": 1.0,
+      "translucencyTurbulence": 0.0,
+      "rimLighting": false,
+      "rimPower": 2.0,
+      "backlightPower": 0.0,
+      "subsurfaceLighting": false,
+      "subsurfaceRolloff": 0.30000001192092896,
+      "specularEnabled": true,
+      "specularColor": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "specularMult": 1.0,
+      "smoothness": 1.0,
+      "fresnelPower": 5.0,
+      "wetnessSpecScale": -1.0,
+      "wetnessSpecPower": -1.0,
+      "wetnessMinVar": -1.0,
+      "wetnessEnvmapScale": -1.0,
+      "wetnessFresnelPower": -1.0,
+      "wetnessMetalness": -1.0,
+      "pbr": false,
+      "customPorosity": false,
+      "porosityValue": 0.0,
+      "anisoLighting": false,
+      "emitEnabled": false,
+      "emittanceColor": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emittanceMult": 1.0,
+      "modelSpaceNormals": false,
+      "externalEmittance": false,
+      "lumEmittance": 0.0,
+      "useAdaptativeEmissive": false,
+      "adaptativeEmissive_ExposureOffset": 0.0,
+      "adaptativeEmissive_FinalExposureMin": 0.0,
+      "adaptativeEmissive_FinalExposureMax": 0.0,
+      "backLighting": false,
+      "receiveShadows": true,
+      "hideSecret": false,
+      "castShadows": true,
+      "dissolveFade": false,
+      "assumeShadowmask": false,
+      "glowmap": false,
+      "environmentMappingWindow": false,
+      "environmentMappingEye": false,
+      "hair": false,
+      "hairTintColor": [
+        1056997505,
+        1056997505,
+        1056997505
+      ],
+      "tree": false,
+      "facegen": false,
+      "skinTint": false,
+      "tessellate": false,
+      "displacementTextureBias": -0.5,
+      "displacementTextureScale": 10.0,
+      "tessellationPnScale": 1.0,
+      "tessellationBaseFactor": 1.0,
+      "tessellationFadeDistance": 0.0,
+      "grayscaleToPaletteScale": 1.0,
+      "skewSpecularAlpha": false,
+      "terrain": false,
+      "unkInt1": 0,
+      "terrainThresholdFalloff": 0.0,
+      "terrainTilingDistance": 0.0,
+      "terrainRotationAngle": 0.0
+    },
+    "textures": {
+      "Diffuse": "000UPT/001/001_d.dds",
+      "Normal": "000UPT/001/001_n.dds",
+      "Specular": "000UPT/001/001_s.dds"
+    },
+    "texture_files_exist": {
+      "Diffuse": true,
+      "Normal": true,
+      "Specular": true
+    }
+  },
+  "matching_authoring_bundle": "E:\\000BACKUP\\001_v001",
+  "authoring_backup_hash_match": {
+    "001.fbx": true,
+    "baked_mesh.blend": true
+  },
+  "authoring_manifest": {
+    "asset": "001",
+    "uv": "TW Game UV",
+    "scope": "Evaluated active mesh, all its material slots and visible shader layers",
+    "textures": {
+      "diffuse": "000UPT/001/001_d.dds",
+      "normal": "000UPT/001/001_n.dds",
+      "smoothspec": "000UPT/001/001_s.dds"
+    },
+    "bgsm": "Data/Materials/000UPT/001.bgsm",
+    "mesh_object": "001 | Baked export",
+    "metal_policy": "SPECULAR",
+    "glow_normalization": 1,
+    "emittance_multiplier": 1.0,
+    "alpha_mode": "OPAQUE",
+    "alpha_threshold": 128,
+    "resolution": 2048,
+    "notes": [
+      "FBX and baked_mesh.blend use one common UV. Export that mesh through your Fallout NIF exporter.",
+      "Principled-to-Fallout reflectance is an authoring approximation; inspect in game.",
+      "Glow intensities are baked relatively, then normalized with one BGSM multiplier."
+    ],
+    "installed_files": [
+      "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\000UPT\\001\\001_d.DDS",
+      "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\000UPT\\001\\001_n.DDS",
+      "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\000UPT\\001\\001_s.DDS",
+      "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Materials\\000UPT\\001.bgsm",
+      "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\000UPT\\001\\001.fbx",
+      "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\000UPT\\001\\baked_mesh.blend"
+    ],
+    "game_data_folder": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data"
+  }
+}

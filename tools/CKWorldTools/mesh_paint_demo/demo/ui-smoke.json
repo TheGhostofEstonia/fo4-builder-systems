@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "method": "Blender operator API and synthetic modal arguments; no desktop automation",
+  "checks": [
+    "viewport_operator_invoke",
+    "screen_space_brush_hit",
+    "undo",
+    "redo",
+    "gpu_brush_cursor",
+    "operator_finish"
+  ]
+}

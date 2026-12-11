@@ -1,0 +1,319 @@
+{
+  "version": 1,
+  "id": "CKWBlendDemo",
+  "recipe": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWBlendDemo\\builds\\20261026-230118-5f0043\\resolved-recipe.json",
+  "recipe_sha256": "68e832147aa17b344f37e18754cd91b328c6022bf4deb953abac4ad15bd5b551",
+  "source_files": {
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWBlendDemo\\builds\\20261026-230118-5f0043\\resolved-recipe.json": "68e832147aa17b344f37e18754cd91b328c6022bf4deb953abac4ad15bd5b551",
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWBlendDemo\\builds\\20261026-230118-5f0043\\landscape-target.png": "275ef41a337d83c0fc162fb692ee15c144cc96608d5c7ffe1bf6d5d0810a335b"
+  },
+  "units_per_meter": 70.0,
+  "image_row_origin": "lower_left",
+  "tile_size_m": 16.0,
+  "source_blend": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWBlendDemo\\builds\\20261026-230118-5f0043\\geometry\\Terrain.blend",
+  "coverage": {
+    "source_area_m2": 2973.4943846924225,
+    "partition_area_m2": 2973.4943846924225,
+    "section_count": 8
+  },
+  "sections": [
+    {
+      "id": "Section_m1_m1",
+      "tile": [
+        -1,
+        -1
+      ],
+      "model": "Meshes/CKWorldTools/CKWBlendDemo/Section_m1_m1.nif",
+      "file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWBlendDemo\\builds\\20261026-230118-5f0043\\geometry\\Data\\Meshes\\CKWorldTools\\CKWBlendDemo\\Section_m1_m1.nif",
+      "position": [
+        -1120.0,
+        -1120.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          0.0,
+          0.0,
+          -652.0
+        ],
+        "max": [
+          1120.0,
+          1120.0,
+          0.0
+        ]
+      },
+      "sha256": "73455e363afb725221bfb069d4a762578817b612f05c916168113b17bb88dbfe",
+      "triangles": 1088,
+      "collision_validated": true,
+      "vertex_colors": true,
+      "weight_channels": 1
+    },
+    {
+      "id": "Section_m1_0",
+      "tile": [
+        -1,
+        0
+      ],
+      "model": "Meshes/CKWorldTools/CKWBlendDemo/Section_m1_0.nif",
+      "file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWBlendDemo\\builds\\20261026-230118-5f0043\\geometry\\Data\\Meshes\\CKWorldTools\\CKWBlendDemo\\Section_m1_0.nif",
+      "position": [
+        -1120.0,
+        0.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          0.0,
+          0.0,
+          -652.0
+        ],
+        "max": [
+          1120.0,
+          1120.0,
+          0.0
+        ]
+      },
+      "sha256": "ee611fbdaf3d74fb362494429793b5c2aadc72efe387eff9bad77062f5fbe898",
+      "triangles": 1056,
+      "collision_validated": true,
+      "vertex_colors": true,
+      "weight_channels": 1
+    },
+    {
+      "id": "Section_m1_1",
+      "tile": [
+        -1,
+        1
+      ],
+      "model": "Meshes/CKWorldTools/CKWBlendDemo/Section_m1_1.nif",
+      "file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWBlendDemo\\builds\\20261026-230118-5f0043\\geometry\\Data\\Meshes\\CKWorldTools\\CKWBlendDemo\\Section_m1_1.nif",
+      "position": [
+        -1120.0,
+        1120.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          0.0,
+          0.0,
+          -652.0
+        ],
+        "max": [
+          1120.0,
+          0.0,
+          -313.4981384277344
+        ]
+      },
+      "sha256": "0a331e5b140cb40e415725b751384d9ee90f78f85647b55e042dc0c592600b78",
+      "triangles": 32,
+      "collision_validated": true,
+      "vertex_colors": true,
+      "weight_channels": 1
+    },
+    {
+      "id": "Section_0_m1",
+      "tile": [
+        0,
+        -1
+      ],
+      "model": "Meshes/CKWorldTools/CKWBlendDemo/Section_0_m1.nif",
+      "file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWBlendDemo\\builds\\20261026-230118-5f0043\\geometry\\Data\\Meshes\\CKWorldTools\\CKWBlendDemo\\Section_0_m1.nif",
+      "position": [
+        0.0,
+        -1120.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          0.0,
+          0.0,
+          -652.0
+        ],
+        "max": [
+          1120.0,
+          1120.0,
+          0.0
+        ]
+      },
+      "sha256": "89e3d9e6151540921d90c4bf91696785d54e49c5ce2a92ed953d44c7ea1afef5",
+      "triangles": 1056,
+      "collision_validated": true,
+      "vertex_colors": true,
+      "weight_channels": 1
+    },
+    {
+      "id": "Section_0_0",
+      "tile": [
+        0,
+        0
+      ],
+      "model": "Meshes/CKWorldTools/CKWBlendDemo/Section_0_0.nif",
+      "file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWBlendDemo\\builds\\20261026-230118-5f0043\\geometry\\Data\\Meshes\\CKWorldTools\\CKWBlendDemo\\Section_0_0.nif",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          0.0,
+          0.0,
+          -652.0
+        ],
+        "max": [
+          1120.0,
+          1120.0,
+          0.0
+        ]
+      },
+      "sha256": "1899c219f6566fb80426cb5e09f2d277219ea8094dc447395b455266cac77f46",
+      "triangles": 1024,
+      "collision_validated": true,
+      "vertex_colors": true,
+      "weight_channels": 1
+    },
+    {
+      "id": "Section_0_1",
+      "tile": [
+        0,
+        1
+      ],
+      "model": "Meshes/CKWorldTools/CKWBlendDemo/Section_0_1.nif",
+      "file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWBlendDemo\\builds\\20261026-230118-5f0043\\geometry\\Data\\Meshes\\CKWorldTools\\CKWBlendDemo\\Section_0_1.nif",
+      "position": [
+        0.0,
+        1120.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          0.0,
+          0.0,
+          -652.0
+        ],
+        "max": [
+          1120.0,
+          0.0,
+          -313.4981384277344
+        ]
+      },
+      "sha256": "ed1e2a042f2ae67c330059e1b578e0bc335b4b829d2afd6a53cd2b8a0b2842d1",
+      "triangles": 32,
+      "collision_validated": true,
+      "vertex_colors": true,
+      "weight_channels": 1
+    },
+    {
+      "id": "Section_1_m1",
+      "tile": [
+        1,
+        -1
+      ],
+      "model": "Meshes/CKWorldTools/CKWBlendDemo/Section_1_m1.nif",
+      "file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWBlendDemo\\builds\\20261026-230118-5f0043\\geometry\\Data\\Meshes\\CKWorldTools\\CKWBlendDemo\\Section_1_m1.nif",
+      "position": [
+        1120.0,
+        -1120.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          0.0,
+          0.0,
+          -652.0
+        ],
+        "max": [
+          0.0,
+          1120.0,
+          -103.99787139892578
+        ]
+      },
+      "sha256": "56f7fbf787fd89895e32a194224e71178ce9acf47dad719ed16aac6fc8c4a76e",
+      "triangles": 32,
+      "collision_validated": true,
+      "vertex_colors": true,
+      "weight_channels": 1
+    },
+    {
+      "id": "Section_1_0",
+      "tile": [
+        1,
+        0
+      ],
+      "model": "Meshes/CKWorldTools/CKWBlendDemo/Section_1_0.nif",
+      "file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWBlendDemo\\builds\\20261026-230118-5f0043\\geometry\\Data\\Meshes\\CKWorldTools\\CKWBlendDemo\\Section_1_0.nif",
+      "position": [
+        1120.0,
+        0.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          0.0,
+          0.0,
+          -652.0
+        ],
+        "max": [
+          0.0,
+          1120.0,
+          -207.9984893798828
+        ]
+      },
+      "sha256": "0275d861b14ce86f05cef193e48427c3e092093271cce3ff8d81c1b5223f7cd6",
+      "triangles": 32,
+      "collision_validated": true,
+      "vertex_colors": true,
+      "weight_channels": 1
+    }
+  ],
+  "files": {
+    "Meshes/CKWorldTools/CKWBlendDemo/Section_m1_m1.nif": {
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWBlendDemo\\builds\\20261026-230118-5f0043\\geometry\\Data\\Meshes\\CKWorldTools\\CKWBlendDemo\\Section_m1_m1.nif",
+      "sha256": "73455e363afb725221bfb069d4a762578817b612f05c916168113b17bb88dbfe"
+    },
+    "Meshes/CKWorldTools/CKWBlendDemo/Section_m1_0.nif": {
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWBlendDemo\\builds\\20261026-230118-5f0043\\geometry\\Data\\Meshes\\CKWorldTools\\CKWBlendDemo\\Section_m1_0.nif",
+      "sha256": "ee611fbdaf3d74fb362494429793b5c2aadc72efe387eff9bad77062f5fbe898"
+    },
+    "Meshes/CKWorldTools/CKWBlendDemo/Section_m1_1.nif": {
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWBlendDemo\\builds\\20261026-230118-5f0043\\geometry\\Data\\Meshes\\CKWorldTools\\CKWBlendDemo\\Section_m1_1.nif",
+      "sha256": "0a331e5b140cb40e415725b751384d9ee90f78f85647b55e042dc0c592600b78"
+    },
+    "Meshes/CKWorldTools/CKWBlendDemo/Section_0_m1.nif": {
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWBlendDemo\\builds\\20261026-230118-5f0043\\geometry\\Data\\Meshes\\CKWorldTools\\CKWBlendDemo\\Section_0_m1.nif",
+      "sha256": "89e3d9e6151540921d90c4bf91696785d54e49c5ce2a92ed953d44c7ea1afef5"
+    },
+    "Meshes/CKWorldTools/CKWBlendDemo/Section_0_0.nif": {
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWBlendDemo\\builds\\20261026-230118-5f0043\\geometry\\Data\\Meshes\\CKWorldTools\\CKWBlendDemo\\Section_0_0.nif",
+      "sha256": "1899c219f6566fb80426cb5e09f2d277219ea8094dc447395b455266cac77f46"
+    },
+    "Meshes/CKWorldTools/CKWBlendDemo/Section_0_1.nif": {
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWBlendDemo\\builds\\20261026-230118-5f0043\\geometry\\Data\\Meshes\\CKWorldTools\\CKWBlendDemo\\Section_0_1.nif",
+      "sha256": "ed1e2a042f2ae67c330059e1b578e0bc335b4b829d2afd6a53cd2b8a0b2842d1"
+    },
+    "Meshes/CKWorldTools/CKWBlendDemo/Section_1_m1.nif": {
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWBlendDemo\\builds\\20261026-230118-5f0043\\geometry\\Data\\Meshes\\CKWorldTools\\CKWBlendDemo\\Section_1_m1.nif",
+      "sha256": "56f7fbf787fd89895e32a194224e71178ce9acf47dad719ed16aac6fc8c4a76e"
+    },
+    "Meshes/CKWorldTools/CKWBlendDemo/Section_1_0.nif": {
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWBlendDemo\\builds\\20261026-230118-5f0043\\geometry\\Data\\Meshes\\CKWorldTools\\CKWBlendDemo\\Section_1_0.nif",
+      "sha256": "0275d861b14ce86f05cef193e48427c3e092093271cce3ff8d81c1b5223f7cd6"
+    }
+  },
+  "external_materials": [
+    "Materials/Landscape/DirtCliffs/DirtCliffSoil01.bgsm"
+  ],
+  "runtime_verified": false,
+  "navmesh_generated": false,
+  "source_triangle_count": 4352,
+  "tools": {
+    "blender": "5.2.3 LTS",
+    "pynifly": [
+      29,
+      1,
+      0
+    ]
+  },
+  "seconds": 1.203,
+  "source_blend_sha256": "7d0bbdd8dccf3752b87b21d36ff09b6809fcf4a8c0ecba6ac617b91fbb3fd0da"
+}

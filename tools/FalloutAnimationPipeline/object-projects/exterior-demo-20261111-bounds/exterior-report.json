@@ -1,0 +1,106 @@
+{
+  "plugin": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\object-projects\\exterior-demo-20261111-bounds\\Data\\FAPExteriorDemo20261111.esp",
+  "package": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\object-projects\\exterior-demo-20261111-bounds\\package\\package.json",
+  "terrain_stage": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\object-projects\\exterior-demo-20261111-bounds\\terrain-work\\projects\\FAPExteriorDemo20261111\\staging\\20261111-212740-c4fa09\\plan.json",
+  "experiment": {
+    "cells": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "start_units": [
+      512.0,
+      2048.0,
+      -9
+    ],
+    "end_units": [
+      11776.0,
+      2048.0,
+      -9
+    ],
+    "join_x_units": 6144.0,
+    "speed_units_s": 350.0,
+    "duration_s": 32.182857142857145,
+    "reset_hold_s": 5.0,
+    "cycle_s": 37.182857142857145,
+    "segments": [
+      {
+        "index": 0,
+        "owner_cell": [
+          0,
+          0
+        ],
+        "from_x": 512.0,
+        "to_x": 6144.0
+      },
+      {
+        "index": 1,
+        "owner_cell": [
+          1,
+          0
+        ],
+        "from_x": 6144.0,
+        "to_x": 11776.0
+      }
+    ]
+  },
+  "script": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\object-projects\\exterior-demo-20261111-bounds\\Data\\Scripts\\Source\\User\\FAPExterior_FAPExteriorDemo20261111.psc",
+  "model_obnd_units": [
+    -72,
+    -422,
+    9,
+    94,
+    422,
+    229
+  ],
+  "model_height_units": -9,
+  "console": [
+    "cow FAPExteriorDemo20261111 0 0",
+    "player.setpos x 512",
+    "player.setpos y 1700",
+    "player.setpos z 300"
+  ],
+  "gameplay_verified": false,
+  "rendered_nif_streaming_verified": false,
+  "passenger_carrying_verified": false,
+  "warnings": [
+    "Experimental reference-driven handoff, not baked-NIF segmentation. Inspect model origin/bounds and geometry at the join.",
+    "A shared game-time clock cannot atomically change two references in one rendered frame; measure the overlap/gap.",
+    "Three cells can all remain loaded at the default uGridsToLoad. This experiment cannot establish long-distance streaming limits.",
+    "No distant LOD generated; CK object LOD and a visual game run remain required.",
+    "Input NIF retains its door/wheel controller manager but this reference experiment requests no animation sequences. Empty texture slots are intentional in the source model."
+  ],
+  "model_fit": {
+    "geometry_bounds_units": [
+      -70.45688474178314,
+      -420.0000305175781,
+      10.5,
+      92.73990631103516,
+      420.0000305175781,
+      227.08042907714844
+    ],
+    "obnd_units": [
+      -72,
+      -422,
+      9,
+      94,
+      422,
+      229
+    ],
+    "reference_z_units": -9,
+    "land_height_units": 0,
+    "geometry_bottom_clearance_units": 1.5,
+    "geometry_ground_contact_only": true,
+    "collision_ground_contact_verified": false,
+    "note": "Normal staging uses shared composed mesh_bounds. Padded OBND bottom rests on LAND; lowest wheel geometry is 1.5 units above it. Collision and rendering remain unverified."
+  }
+}

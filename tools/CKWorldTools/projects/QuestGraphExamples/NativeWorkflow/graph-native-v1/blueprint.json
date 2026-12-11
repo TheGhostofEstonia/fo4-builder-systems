@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "plugin": "CKWTNativeGraphTest.esp",
+  "masters": [
+    "Fallout4.esm"
+  ],
+  "quest": {
+    "editor_id": "CKWTNativeGraphTest",
+    "title": "CKWTNativeGraphTest",
+    "priority": 50,
+    "type": 7,
+    "start_game_enabled": false,
+    "run_once": true
+  },
+  "stages": [
+    {
+      "index": 10,
+      "log": "Meet the station guard",
+      "start": true,
+      "code": "; Quest-context fragment for CKWTNativeGraphTest. Review and compile in CK.\r\nSetObjectiveDisplayed(10, true)\r\n"
+    },
+    {
+      "index": 20,
+      "log": "Restore the signal",
+      "start": false,
+      "code": "; Quest-context fragment for CKWTNativeGraphTest. Review and compile in CK.\r\nSetObjectiveCompleted(10, true)\r\nSetObjectiveDisplayed(20, true)\r\n"
+    },
+    {
+      "index": 30,
+      "log": "Depart on the train",
+      "start": false,
+      "code": "; Quest-context fragment for CKWTNativeGraphTest. Review and compile in CK.\r\nSetObjectiveCompleted(20, true)\r\nSetObjectiveDisplayed(30, true)\r\n"
+    },
+    {
+      "index": 40,
+      "log": "Quest completed",
+      "start": false,
+      "code": "; Quest-context fragment for CKWTNativeGraphTest. Review and compile in CK.\r\nSetObjectiveCompleted(30, true)\r\nCompleteQuest()\r\n"
+    }
+  ],
+  "objectives": [
+    {
+      "index": 10,
+      "text": "Meet the station guard",
+      "targets": [
+        0
+      ]
+    },
+    {
+      "index": 20,
+      "text": "Restore the signal",
+      "targets": []
+    },
+    {
+      "index": 30,
+      "text": "Depart on the train",
+      "targets": []
+    }
+  ],
+  "aliases": [
+    {
+      "id": 0,
+      "name": "Player",
+      "fill": {
+        "kind": "reference",
+        "form": 20
+      },
+      "optional": false
+    }
+  ],
+  "properties": [
+    {
+      "name": "Alias_Player",
+      "type": "ReferenceAlias",
+      "alias": 0
+    }
+  ],
+  "events": [
+    {
+      "alias": 0,
+      "event": "OnActivate",
+      "requires_stage": 10,
+      "stage": 20,
+      "player_only": true
+    },
+    {
+      "alias": 0,
+      "event": "OnTriggerEnter",
+      "requires_stage": 10,
+      "stage": 20,
+      "player_only": true
+    },
+    {
+      "alias": 0,
+      "event": "OnDeath",
+      "requires_stage": 10,
+      "stage": 20,
+      "player_only": true
+    },
+    {
+      "alias": 0,
+      "event": "OnContainerChanged",
+      "requires_stage": 10,
+      "stage": 20,
+      "player_only": true
+    },
+    {
+      "alias": 0,
+      "event": "OnLocationChange",
+      "requires_stage": 10,
+      "stage": 20,
+      "player_only": false
+    }
+  ],
+  "instructions": "Resolve every null binding, add objective target alias IDs and events. Review custom Papyrus dependencies. This is a draft until native build succeeds."
+}

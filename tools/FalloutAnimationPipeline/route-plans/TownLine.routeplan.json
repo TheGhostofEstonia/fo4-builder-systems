@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "name": "TownLine",
+  "closed": true,
+  "points": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      260,
+      0,
+      0
+    ],
+    [
+      260,
+      110,
+      0
+    ],
+    [
+      120,
+      110,
+      0
+    ],
+    [
+      120,
+      200,
+      0
+    ],
+    [
+      0,
+      200,
+      0
+    ]
+  ],
+  "corner_radius_m": 20,
+  "stations": [
+    {
+      "at_m": 125.7,
+      "name": "Depot Road",
+      "doors": "left",
+      "dwell_s": 20
+    },
+    {
+      "at_m": 302.1,
+      "name": "Market",
+      "doors": "left",
+      "dwell_s": 20
+    },
+    {
+      "at_m": 621.4,
+      "name": "Old Mill",
+      "doors": "left",
+      "dwell_s": 20
+    }
+  ],
+  "crossings": [
+    {
+      "at_m": 418.5,
+      "warning_s": 15,
+      "road_width_m": 6
+    },
+    {
+      "at_m": 772.8,
+      "warning_s": 15,
+      "road_width_m": 6
+    }
+  ],
+  "signals": "auto",
+  "train": {
+    "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FAPTrainDemo\\UserTrain-original.blend",
+    "body": [
+      "trainbody"
+    ],
+    "doors": [
+      "door"
+    ],
+    "wheels": [
+      "wheel1",
+      "wheel2",
+      "wheel3",
+      "wheel4",
+      "wheel5",
+      "wheel6",
+      "wheel7",
+      "wheel8"
+    ],
+    "cars": 3,
+    "trains": 1,
+    "coupler_gap_m": 1.0
+  },
+  "speed_m_s": 12,
+  "max_accel_m_s2": 1.0,
+  "max_lateral_m_s2": 0.8,
+  "schedule": null,
+  "options": {
+    "track": true,
+    "platforms": true,
+    "lights": true,
+    "flashers": true,
+    "sounds": true,
+    "commuters": 0,
+    "moving_collision": false,
+    "ground": true
+  },
+  "placement": {
+    "source_plugin": "FAPAnimationLab.esp",
+    "cell": "FAPtraintest",
+    "identifier": "TownLine",
+    "center": [
+      -65,
+      -40000,
+      0
+    ]
+  }
+}

@@ -1,0 +1,800 @@
+[
+  {
+    "id": "Understory_1_1",
+    "mesh": "MoonGarden\\Understory\\Understory_1_1.nif",
+    "bounds": [
+      452,
+      284,
+      23,
+      994,
+      913,
+      135
+    ],
+    "pos": [
+      -2520,
+      -3360,
+      0
+    ],
+    "triangles": 5957,
+    "shapes": 3
+  },
+  {
+    "id": "Understory_1_2",
+    "mesh": "MoonGarden\\Understory\\Understory_1_2.nif",
+    "bounds": [
+      451,
+      8,
+      -22,
+      910,
+      914,
+      58
+    ],
+    "pos": [
+      -2520,
+      -2520,
+      0
+    ],
+    "triangles": 6612,
+    "shapes": 3
+  },
+  {
+    "id": "Understory_1_3",
+    "mesh": "MoonGarden\\Understory\\Understory_1_3.nif",
+    "bounds": [
+      476,
+      20,
+      -41,
+      941,
+      951,
+      42
+    ],
+    "pos": [
+      -2520,
+      -1680,
+      0
+    ],
+    "triangles": 4894,
+    "shapes": 3
+  },
+  {
+    "id": "Understory_1_4",
+    "mesh": "MoonGarden\\Understory\\Understory_1_4.nif",
+    "bounds": [
+      398,
+      -88,
+      -22,
+      940,
+      943,
+      88
+    ],
+    "pos": [
+      -2520,
+      -840,
+      0
+    ],
+    "triangles": 7152,
+    "shapes": 3
+  },
+  {
+    "id": "Understory_1_5",
+    "mesh": "MoonGarden\\Understory\\Understory_1_5.nif",
+    "bounds": [
+      465,
+      -135,
+      16,
+      951,
+      865,
+      90
+    ],
+    "pos": [
+      -2520,
+      0,
+      0
+    ],
+    "triangles": 6351,
+    "shapes": 3
+  },
+  {
+    "id": "Understory_1_6",
+    "mesh": "MoonGarden\\Understory\\Understory_1_6.nif",
+    "bounds": [
+      497,
+      -108,
+      -15,
+      961,
+      951,
+      81
+    ],
+    "pos": [
+      -2520,
+      840,
+      0
+    ],
+    "triangles": 7478,
+    "shapes": 3
+  },
+  {
+    "id": "Understory_1_7",
+    "mesh": "MoonGarden\\Understory\\Understory_1_7.nif",
+    "bounds": [
+      449,
+      -102,
+      -31,
+      965,
+      610,
+      68
+    ],
+    "pos": [
+      -2520,
+      1680,
+      0
+    ],
+    "triangles": 4158,
+    "shapes": 3
+  },
+  {
+    "id": "Understory_2_1",
+    "mesh": "MoonGarden\\Understory\\Understory_2_1.nif",
+    "bounds": [
+      -199,
+      87,
+      -47,
+      956,
+      1003,
+      132
+    ],
+    "pos": [
+      -1680,
+      -3360,
+      0
+    ],
+    "triangles": 30842,
+    "shapes": 3
+  },
+  {
+    "id": "Understory_2_2",
+    "mesh": "MoonGarden\\Understory\\Understory_2_2.nif",
+    "bounds": [
+      -125,
+      -184,
+      -49,
+      885,
+      1004,
+      68
+    ],
+    "pos": [
+      -1680,
+      -2520,
+      0
+    ],
+    "triangles": 43674,
+    "shapes": 4
+  },
+  {
+    "id": "Understory_2_3",
+    "mesh": "MoonGarden\\Understory\\Understory_2_3.nif",
+    "bounds": [
+      -113,
+      -124,
+      -46,
+      827,
+      927,
+      102
+    ],
+    "pos": [
+      -1680,
+      -1680,
+      0
+    ],
+    "triangles": 39145,
+    "shapes": 4
+  },
+  {
+    "id": "Understory_2_4",
+    "mesh": "MoonGarden\\Understory\\Understory_2_4.nif",
+    "bounds": [
+      -108,
+      -182,
+      -46,
+      947,
+      1044,
+      107
+    ],
+    "pos": [
+      -1680,
+      -840,
+      0
+    ],
+    "triangles": 48085,
+    "shapes": 4
+  },
+  {
+    "id": "Understory_2_5",
+    "mesh": "MoonGarden\\Understory\\Understory_2_5.nif",
+    "bounds": [
+      -87,
+      -222,
+      -47,
+      997,
+      930,
+      102
+    ],
+    "pos": [
+      -1680,
+      0,
+      0
+    ],
+    "triangles": 38866,
+    "shapes": 4
+  },
+  {
+    "id": "Understory_2_6",
+    "mesh": "MoonGarden\\Understory\\Understory_2_6.nif",
+    "bounds": [
+      -81,
+      -201,
+      -48,
+      962,
+      1032,
+      75
+    ],
+    "pos": [
+      -1680,
+      840,
+      0
+    ],
+    "triangles": 23694,
+    "shapes": 3
+  },
+  {
+    "id": "Understory_2_7",
+    "mesh": "MoonGarden\\Understory\\Understory_2_7.nif",
+    "bounds": [
+      -82,
+      -139,
+      -47,
+      946,
+      839,
+      68
+    ],
+    "pos": [
+      -1680,
+      1680,
+      0
+    ],
+    "triangles": 19531,
+    "shapes": 3
+  },
+  {
+    "id": "Understory_3_1",
+    "mesh": "MoonGarden\\Understory\\Understory_3_1.nif",
+    "bounds": [
+      -100,
+      153,
+      -48,
+      872,
+      920,
+      102
+    ],
+    "pos": [
+      -840,
+      -3360,
+      0
+    ],
+    "triangles": 21684,
+    "shapes": 3
+  },
+  {
+    "id": "Understory_3_2",
+    "mesh": "MoonGarden\\Understory\\Understory_3_2.nif",
+    "bounds": [
+      -64,
+      -90,
+      -48,
+      714,
+      920,
+      73
+    ],
+    "pos": [
+      -840,
+      -2520,
+      0
+    ],
+    "triangles": 54387,
+    "shapes": 4
+  },
+  {
+    "id": "Understory_3_3",
+    "mesh": "MoonGarden\\Understory\\Understory_3_3.nif",
+    "bounds": [
+      86,
+      -114,
+      -53,
+      714,
+      919,
+      61
+    ],
+    "pos": [
+      -840,
+      -1680,
+      0
+    ],
+    "triangles": 46329,
+    "shapes": 4
+  },
+  {
+    "id": "Understory_3_4",
+    "mesh": "MoonGarden\\Understory\\Understory_3_4.nif",
+    "bounds": [
+      -179,
+      -161,
+      -48,
+      714,
+      966,
+      54
+    ],
+    "pos": [
+      -840,
+      -840,
+      0
+    ],
+    "triangles": 29535,
+    "shapes": 3
+  },
+  {
+    "id": "Understory_3_5",
+    "mesh": "MoonGarden\\Understory\\Understory_3_5.nif",
+    "bounds": [
+      -118,
+      -75,
+      -53,
+      950,
+      971,
+      26
+    ],
+    "pos": [
+      -840,
+      0,
+      0
+    ],
+    "triangles": 26281,
+    "shapes": 3
+  },
+  {
+    "id": "Understory_3_6",
+    "mesh": "MoonGarden\\Understory\\Understory_3_6.nif",
+    "bounds": [
+      -19,
+      -49,
+      -49,
+      1004,
+      958,
+      69
+    ],
+    "pos": [
+      -840,
+      840,
+      0
+    ],
+    "triangles": 15501,
+    "shapes": 3
+  },
+  {
+    "id": "Understory_3_7",
+    "mesh": "MoonGarden\\Understory\\Understory_3_7.nif",
+    "bounds": [
+      -75,
+      -91,
+      -48,
+      965,
+      787,
+      65
+    ],
+    "pos": [
+      -840,
+      1680,
+      0
+    ],
+    "triangles": 13133,
+    "shapes": 3
+  },
+  {
+    "id": "Understory_4_1",
+    "mesh": "MoonGarden\\Understory\\Understory_4_1.nif",
+    "bounds": [
+      29,
+      206,
+      -50,
+      978,
+      972,
+      33
+    ],
+    "pos": [
+      0,
+      -3360,
+      0
+    ],
+    "triangles": 12284,
+    "shapes": 3
+  },
+  {
+    "id": "Understory_4_2",
+    "mesh": "MoonGarden\\Understory\\Understory_4_2.nif",
+    "bounds": [
+      126,
+      -92,
+      -50,
+      980,
+      873,
+      38
+    ],
+    "pos": [
+      0,
+      -2520,
+      0
+    ],
+    "triangles": 29101,
+    "shapes": 3
+  },
+  {
+    "id": "Understory_4_3",
+    "mesh": "MoonGarden\\Understory\\Understory_4_3.nif",
+    "bounds": [
+      126,
+      -161,
+      -49,
+      944,
+      950,
+      61
+    ],
+    "pos": [
+      0,
+      -1680,
+      0
+    ],
+    "triangles": 26143,
+    "shapes": 3
+  },
+  {
+    "id": "Understory_4_4",
+    "mesh": "MoonGarden\\Understory\\Understory_4_4.nif",
+    "bounds": [
+      126,
+      -134,
+      -50,
+      933,
+      910,
+      67
+    ],
+    "pos": [
+      0,
+      -840,
+      0
+    ],
+    "triangles": 44985,
+    "shapes": 4
+  },
+  {
+    "id": "Understory_4_5",
+    "mesh": "MoonGarden\\Understory\\Understory_4_5.nif",
+    "bounds": [
+      -116,
+      -185,
+      -50,
+      812,
+      862,
+      63
+    ],
+    "pos": [
+      0,
+      0,
+      0
+    ],
+    "triangles": 61416,
+    "shapes": 5
+  },
+  {
+    "id": "Understory_4_6",
+    "mesh": "MoonGarden\\Understory\\Understory_4_6.nif",
+    "bounds": [
+      -132,
+      -185,
+      -51,
+      658,
+      989,
+      43
+    ],
+    "pos": [
+      0,
+      840,
+      0
+    ],
+    "triangles": 20971,
+    "shapes": 3
+  },
+  {
+    "id": "Understory_4_7",
+    "mesh": "MoonGarden\\Understory\\Understory_4_7.nif",
+    "bounds": [
+      -49,
+      -166,
+      -50,
+      409,
+      715,
+      33
+    ],
+    "pos": [
+      0,
+      1680,
+      0
+    ],
+    "triangles": 7364,
+    "shapes": 3
+  },
+  {
+    "id": "Understory_5_1",
+    "mesh": "MoonGarden\\Understory\\Understory_5_1.nif",
+    "bounds": [
+      -111,
+      118,
+      -45,
+      1077,
+      952,
+      109
+    ],
+    "pos": [
+      840,
+      -3360,
+      0
+    ],
+    "triangles": 26847,
+    "shapes": 3
+  },
+  {
+    "id": "Understory_5_2",
+    "mesh": "MoonGarden\\Understory\\Understory_5_2.nif",
+    "bounds": [
+      -95,
+      -100,
+      -49,
+      1007,
+      982,
+      95
+    ],
+    "pos": [
+      840,
+      -2520,
+      0
+    ],
+    "triangles": 54574,
+    "shapes": 4
+  },
+  {
+    "id": "Understory_5_3",
+    "mesh": "MoonGarden\\Understory\\Understory_5_3.nif",
+    "bounds": [
+      -143,
+      -104,
+      -48,
+      974,
+      972,
+      95
+    ],
+    "pos": [
+      840,
+      -1680,
+      0
+    ],
+    "triangles": 45095,
+    "shapes": 4
+  },
+  {
+    "id": "Understory_5_4",
+    "mesh": "MoonGarden\\Understory\\Understory_5_4.nif",
+    "bounds": [
+      -61,
+      -116,
+      -50,
+      959,
+      991,
+      90
+    ],
+    "pos": [
+      840,
+      -840,
+      0
+    ],
+    "triangles": 43759,
+    "shapes": 4
+  },
+  {
+    "id": "Understory_5_5",
+    "mesh": "MoonGarden\\Understory\\Understory_5_5.nif",
+    "bounds": [
+      382,
+      -90,
+      -50,
+      1037,
+      999,
+      79
+    ],
+    "pos": [
+      840,
+      0,
+      0
+    ],
+    "triangles": 18512,
+    "shapes": 3
+  },
+  {
+    "id": "Understory_5_6",
+    "mesh": "MoonGarden\\Understory\\Understory_5_6.nif",
+    "bounds": [
+      141,
+      -175,
+      -47,
+      974,
+      882,
+      89
+    ],
+    "pos": [
+      840,
+      840,
+      0
+    ],
+    "triangles": 24474,
+    "shapes": 3
+  },
+  {
+    "id": "Understory_5_7",
+    "mesh": "MoonGarden\\Understory\\Understory_5_7.nif",
+    "bounds": [
+      -30,
+      -156,
+      -47,
+      985,
+      671,
+      83
+    ],
+    "pos": [
+      840,
+      1680,
+      0
+    ],
+    "triangles": 20200,
+    "shapes": 3
+  },
+  {
+    "id": "Understory_6_1",
+    "mesh": "MoonGarden\\Understory\\Understory_6_1.nif",
+    "bounds": [
+      -117,
+      191,
+      13,
+      439,
+      882,
+      125
+    ],
+    "pos": [
+      1680,
+      -3360,
+      0
+    ],
+    "triangles": 6256,
+    "shapes": 3
+  },
+  {
+    "id": "Understory_6_2",
+    "mesh": "MoonGarden\\Understory\\Understory_6_2.nif",
+    "bounds": [
+      -124,
+      -66,
+      10,
+      463,
+      801,
+      73
+    ],
+    "pos": [
+      1680,
+      -2520,
+      0
+    ],
+    "triangles": 8180,
+    "shapes": 3
+  },
+  {
+    "id": "Understory_6_3",
+    "mesh": "MoonGarden\\Understory\\Understory_6_3.nif",
+    "bounds": [
+      -72,
+      -82,
+      -22,
+      365,
+      992,
+      74
+    ],
+    "pos": [
+      1680,
+      -1680,
+      0
+    ],
+    "triangles": 5016,
+    "shapes": 3
+  },
+  {
+    "id": "Understory_6_4",
+    "mesh": "MoonGarden\\Understory\\Understory_6_4.nif",
+    "bounds": [
+      -156,
+      -30,
+      -44,
+      426,
+      933,
+      54
+    ],
+    "pos": [
+      1680,
+      -840,
+      0
+    ],
+    "triangles": 10828,
+    "shapes": 3
+  },
+  {
+    "id": "Understory_6_5",
+    "mesh": "MoonGarden\\Understory\\Understory_6_5.nif",
+    "bounds": [
+      -36,
+      -46,
+      -21,
+      479,
+      916,
+      55
+    ],
+    "pos": [
+      1680,
+      0,
+      0
+    ],
+    "triangles": 7636,
+    "shapes": 3
+  },
+  {
+    "id": "Understory_6_6",
+    "mesh": "MoonGarden\\Understory\\Understory_6_6.nif",
+    "bounds": [
+      -74,
+      -56,
+      27,
+      446,
+      920,
+      107
+    ],
+    "pos": [
+      1680,
+      840,
+      0
+    ],
+    "triangles": 4755,
+    "shapes": 3
+  },
+  {
+    "id": "Understory_6_7",
+    "mesh": "MoonGarden\\Understory\\Understory_6_7.nif",
+    "bounds": [
+      -207,
+      -236,
+      -6,
+      432,
+      596,
+      100
+    ],
+    "pos": [
+      1680,
+      1680,
+      0
+    ],
+    "triangles": 6843,
+    "shapes": 3
+  }
+]

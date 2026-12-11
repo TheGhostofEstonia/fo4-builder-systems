@@ -1,0 +1,47 @@
+[
+  {
+    "seconds": 0.01,
+    "active": []
+  },
+  {
+    "seconds": 1.24,
+    "active": [
+      "M7SmeltCopper",
+      "M7SmeltHeat"
+    ]
+  },
+  {
+    "seconds": 2.13,
+    "active": [
+      "M7SmeltCopper",
+      "M7SmeltHeat",
+      "M7SmeltSparks"
+    ]
+  },
+  {
+    "seconds": 5.29,
+    "active": [
+      "M7SmeltCopper",
+      "M7SmeltHeat",
+      "M7SmeltPour",
+      "M7SmeltSparks"
+    ]
+  },
+  {
+    "seconds": 9.38,
+    "active": [
+      "M7SmeltCopper",
+      "M7SmeltPour"
+    ]
+  },
+  {
+    "seconds": 9.49,
+    "active": [
+      "M7SmeltCopper"
+    ]
+  },
+  {
+    "seconds": 10.18,
+    "active": []
+  }
+]

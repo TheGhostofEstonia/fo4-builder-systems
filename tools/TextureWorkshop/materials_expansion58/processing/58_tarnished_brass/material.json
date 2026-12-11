@@ -1,0 +1,82 @@
+{
+  "id": "58",
+  "proposal_id": 23,
+  "slug": "58_tarnished_brass",
+  "material_key": "tarnished_brass",
+  "material_name": "Tarnished Brass",
+  "family": "metal",
+  "roughness_base": 0.37,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 0.5,
+  "relief_amplitude_m": 0.0002,
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Conductive exposed regions use stronger specular; patina, rust and protective coatings are rougher dielectric layers.",
+    "relief_range_m": 0.0002,
+    "roughness_range": [
+      0.22940000891685486,
+      0.5206511616706848
+    ],
+    "specular_strength_range": [
+      0.22531290352344513,
+      0.8500000238418579
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+  },
+  "runtime_files": [
+    {
+      "file": "58_tarnished_brass_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "6356032763e0e6517255b74b2179ed393499e7faa44663f978992b00160436a0"
+    },
+    {
+      "file": "58_tarnished_brass_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "7305087cbfc87e81015056d086d40f45b7be299626f57398d190894d18e663df"
+    },
+    {
+      "file": "58_tarnished_brass_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "0459036dae074527106b2b122e54d1ce5727e456a33a4dde75d5d68c94084388"
+    }
+  ],
+  "source_sha256": "7ea151b6b2f5ca3aad0b6269c98ea4451797f89c304ff536f8734d4306ece071",
+  "prompt": "Use case: photorealistic-natural. Original hyperrealistic square 2048x2048 game-material BASE COLOR texture: TARNISHED BRASS. Continuous flat brass surface filling image, subdued golden ochre alloy interrupted by uneven dark brown oxidation, old fingerprints and smudges, fine handled abrasion and smoother recently rubbed contact patches, delicate machining lines. Aged retrofuturistic control-panel brass inspired by Fallout 1 and real old machinery. Orthographic material scan, uniform flat neutral diffuse illumination; show material color only, no baked glossy shine, no bright white or yellow glints, environment reflection, directional shadows or lighting gradient. Seamlessly repeatable texture; no buttons, labels, holes, border, text, logos, perspective or collage."
+}

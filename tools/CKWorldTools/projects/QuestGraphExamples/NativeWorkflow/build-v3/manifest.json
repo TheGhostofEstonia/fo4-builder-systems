@@ -1,0 +1,208 @@
+{
+  "schema": 1,
+  "plugin": "CKWTNativeWorkflow.esp",
+  "quest": "CKWTNativeWorkflow",
+  "compiler_run": true,
+  "native_records_created": true,
+  "gameplay_verified": false,
+  "references": [
+    {
+      "master": "CKWTNativeWorkflow.esp",
+      "local_id": "000811",
+      "signature": "ACHR"
+    },
+    {
+      "master": "CKWTNativeWorkflow.esp",
+      "local_id": "000821",
+      "signature": "ACHR"
+    },
+    {
+      "master": "CKWTNativeWorkflow.esp",
+      "local_id": "000823",
+      "signature": "ACHR"
+    },
+    {
+      "master": "CKWTNativeWorkflow.esp",
+      "local_id": "000825",
+      "signature": "ACHR"
+    },
+    {
+      "master": "Fallout4.esm",
+      "local_id": "000014",
+      "signature": "PLYR",
+      "editor_id": "PlayerRef",
+      "engine_singleton": true
+    }
+  ],
+  "contacts": [
+    {
+      "contact": "CKWTElise",
+      "npc": 16779280,
+      "reference": 16779281,
+      "topic": 16779282,
+      "appearance": "encMinutemenFaceF02b",
+      "hair_color": 1699428,
+      "voice": 80605,
+      "anchor": "SanctuaryLocationCenterMarker",
+      "position": [
+        -81704.125,
+        87332.40625,
+        7695.283203125,
+        0.0,
+        -0.0,
+        2.650003671646118
+      ],
+      "dialogues": [
+        {
+          "info": 16779283,
+          "shared_response": 486064,
+          "requires_stage": 20,
+          "stage_on_end": 30,
+          "requires_player_activation": true
+        },
+        {
+          "info": 16779284,
+          "shared_response": 336393,
+          "requires_stage": 40,
+          "stage_on_end": 100,
+          "requires_player_activation": true
+        }
+      ]
+    },
+    {
+      "actor": "CKWTBridgeRaider01",
+      "npc": 16779296,
+      "reference": 16779297,
+      "base": 202810,
+      "anchor": "Min01MinutemanStatueMarker02",
+      "position": [
+        -74784.3046875,
+        81694.8203125,
+        7580.07568359375,
+        0.0,
+        -0.0,
+        5.083189964294434
+      ],
+      "respawn": false
+    },
+    {
+      "actor": "CKWTBridgeRaider02",
+      "npc": 16779298,
+      "reference": 16779299,
+      "base": 202810,
+      "anchor": "Min01MinutemanStatueMarker02",
+      "position": [
+        -74944.3046875,
+        81774.8203125,
+        7580.07568359375,
+        0.0,
+        -0.0,
+        5.083189964294434
+      ],
+      "respawn": false
+    },
+    {
+      "actor": "CKWTBridgeRaider03",
+      "npc": 16779300,
+      "reference": 16779301,
+      "base": 202810,
+      "anchor": "Min01MinutemanStatueMarker02",
+      "position": [
+        -74624.3046875,
+        81614.8203125,
+        7580.07568359375,
+        0.0,
+        -0.0,
+        5.083189964294434
+      ],
+      "respawn": false
+    }
+  ],
+  "events": [
+    {
+      "alias": 0,
+      "event": "OnLocationChange",
+      "requires_stage": 10,
+      "stage": 20
+    }
+  ],
+  "kill_groups": [
+    {
+      "id": "BridgeRaiders",
+      "aliases": [
+        2,
+        3,
+        4
+      ],
+      "requires_stage": 30,
+      "stage": 40
+    }
+  ],
+  "rewards": [
+    {
+      "stage": 100,
+      "requires_stage": 40,
+      "caps": 100,
+      "xp": 100
+    }
+  ],
+  "files": {
+    "Scripts/CKWT_CKWTNativeWorkflo_c7decd68_Q.pex": {
+      "source": "compiled/CKWT_CKWTNativeWorkflo_c7decd68_Q.pex",
+      "sha256": "cc74897765e723fd8d92f7c54fa94ad182f9c0c0765346035cf0569140f52e9c"
+    },
+    "Scripts/Source/User/CKWT_CKWTNativeWorkflo_c7decd68_Q.psc": {
+      "source": "source/CKWT_CKWTNativeWorkflo_c7decd68_Q.psc",
+      "sha256": "aac55b826a2bba86669a8eb867e62a47f2f542f71d55461bf1069b9e9b664c92"
+    },
+    "Scripts/CKWT_CKWTNativeWorkflo_c7decd68_A0.pex": {
+      "source": "compiled/CKWT_CKWTNativeWorkflo_c7decd68_A0.pex",
+      "sha256": "8c6de34981d86d2854d03ff5472cfa27d4a99a331f8c539d33c7e6b532df9a14"
+    },
+    "Scripts/Source/User/CKWT_CKWTNativeWorkflo_c7decd68_A0.psc": {
+      "source": "source/CKWT_CKWTNativeWorkflo_c7decd68_A0.psc",
+      "sha256": "23878557f9254779ba91035281597dedb0435689d082a8134e254054f3d8a664"
+    },
+    "Scripts/CKWT_CKWTNativeWorkflo_c7decd68_A2.pex": {
+      "source": "compiled/CKWT_CKWTNativeWorkflo_c7decd68_A2.pex",
+      "sha256": "779dca48c168b849a89a15885f65ed80bc73a3bb4f9519fbb6fff7dbbd197b54"
+    },
+    "Scripts/Source/User/CKWT_CKWTNativeWorkflo_c7decd68_A2.psc": {
+      "source": "source/CKWT_CKWTNativeWorkflo_c7decd68_A2.psc",
+      "sha256": "10dbc0237b4b8286dd8c7604dda82a660cd3835e93d7ecabafc405584e0cf841"
+    },
+    "Scripts/CKWT_CKWTNativeWorkflo_c7decd68_A3.pex": {
+      "source": "compiled/CKWT_CKWTNativeWorkflo_c7decd68_A3.pex",
+      "sha256": "e4337214a92c5876f4b045c8fb38a7f0f3c7a0b72767db86dbfd8f6102f360c3"
+    },
+    "Scripts/Source/User/CKWT_CKWTNativeWorkflo_c7decd68_A3.psc": {
+      "source": "source/CKWT_CKWTNativeWorkflo_c7decd68_A3.psc",
+      "sha256": "c6dfc0aeec78004af9051b342c93e6ce31971e6be9bcb866bfc559d430a24bad"
+    },
+    "Scripts/CKWT_CKWTNativeWorkflo_c7decd68_A4.pex": {
+      "source": "compiled/CKWT_CKWTNativeWorkflo_c7decd68_A4.pex",
+      "sha256": "4d18484ff03ba1a7a128f8f5c1af4d2b8dc120a623e5056f5ddaaef7238cad6f"
+    },
+    "Scripts/Source/User/CKWT_CKWTNativeWorkflo_c7decd68_A4.psc": {
+      "source": "source/CKWT_CKWTNativeWorkflo_c7decd68_A4.psc",
+      "sha256": "1ffa1fb7c4e880957f1f019709a366dad5c5d93f2d2cd93608c30db9fe633270"
+    },
+    "CKWTNativeWorkflow.esp": {
+      "source": "CKWTNativeWorkflow.esp",
+      "sha256": "012124d7a9d85b73cf9991bcd8131854aabc854717153de3255310732b68c2dc"
+    }
+  },
+  "replace_installed": {
+    "Scripts/CKWT_CKWTNativeWorkflo_c7decd68_Q.pex": "c69bf1bbd4da656bf562f5db4875e350830e5eb6ab05c3cabd18ec45a1fc0cc6",
+    "Scripts/Source/User/CKWT_CKWTNativeWorkflo_c7decd68_Q.psc": "96e3d448761e68d11def99a95be561893bda30f31b539a194d248c82472e535d",
+    "Scripts/CKWT_CKWTNativeWorkflo_c7decd68_A0.pex": "3cc47d9f8c7bd431cf1a9acd76a90d3d3366da446d99d2759e25563eae855195",
+    "Scripts/Source/User/CKWT_CKWTNativeWorkflo_c7decd68_A0.psc": "23878557f9254779ba91035281597dedb0435689d082a8134e254054f3d8a664",
+    "Scripts/CKWT_CKWTNativeWorkflo_c7decd68_A2.pex": null,
+    "Scripts/Source/User/CKWT_CKWTNativeWorkflo_c7decd68_A2.psc": null,
+    "Scripts/CKWT_CKWTNativeWorkflo_c7decd68_A3.pex": null,
+    "Scripts/Source/User/CKWT_CKWTNativeWorkflo_c7decd68_A3.psc": null,
+    "Scripts/CKWT_CKWTNativeWorkflo_c7decd68_A4.pex": null,
+    "Scripts/Source/User/CKWT_CKWTNativeWorkflo_c7decd68_A4.psc": null,
+    "CKWTNativeWorkflow.esp": "20ba3b8be5ca71c198a45a6c900ab97e4cdbc00019b3257c78e5478f726911ed"
+  }
+}

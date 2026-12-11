@@ -1,0 +1,78 @@
+TEXTURE WORKSHOP 2.9.1 - AUTOMATIC HIGH-DETAIL TO LOW-DETAIL BAKE
+
+Texture Lab > Fallout 4 export > High detail to low mesh
+
+1. Put the detailed source and simpler target at the same world position.
+   Their surfaces must correspond. Use Object Mode.
+2. Select the detailed source mesh or meshes, then select the simpler target
+   LAST, making it the active object. The panel shows the target name and count.
+3. Click Bake high to low - Fallout DDS.
+
+The defaults prepare a unique export UV on a copy, evaluate modifiers, freeze
+target triangles, estimate an outward projection cage, check source coverage,
+bake geometric normals, combine existing target normal/bump detail, and write
+a complete versioned Fallout material bundle. The source does not require a
+material or UV. An untextured target receives a neutral material on its copy.
+Original meshes, UVs, materials, brush pixels and selection are preserved.
+Projection cages and new UV layouts account for the mesh's physical dimensions,
+including non-uniform object scale. Applying scale to your originals is not needed.
+
+The high-detail meshes provide GEOMETRY. Colours, roughness, glow and other
+material channels come from the target's current material stack. This keeps
+your Texture Workshop painting while adding sculpted or modelled detail.
+
+OUTPUT
+- Data/Textures/<mod folder>/<asset>/<asset>_n.dds:
+  BC5_UNORM, tangent-space DirectX normal XY, complete mip chain.
+- Diffuse DDS, packed SmoothSpec DDS, and glow DDS when the target emits light.
+- Matching Data/Materials/<mod folder>/<asset>.bgsm.
+- Source PNGs, manifest.json with projection results, baked_mesh.blend and FBX.
+- A separate baked preview beside the target (enabled by default).
+The preview is hidden from rendering to avoid doubling scene geometry. Use the
+automatically exported NIF for the game mesh. New UVs must travel with
+the baked mesh: the new normal map is not compatible with different old UVs.
+
+Game assets are also installed directly under:
+D:\SteamLibrary\steamapps\common\Fallout 4\Data\Textures\000UPT\<asset>
+D:\SteamLibrary\steamapps\common\Fallout 4\Data\Meshes\000UPT\<asset>
+D:\SteamLibrary\steamapps\common\Fallout 4\Data\Materials\000UPT
+BGSM texture references use these matching paths. Game mesh output is NIF;
+FBX and BLEND copies stay in the backup bundle. Custom mod asset subfolders stay inside
+000UPT. Layer-glow and atlas file pickers also start inside Textures\000UPT.
+
+The Bundle backup folder retains a numbered authoring bundle, including source
+PNGs. Replaced game files are copied into its PreviousGameFiles subfolder.
+If the backup folder is blank, the first high-to-low bake uses TextureWorkshopExports
+beside the saved .blend, or in Documents when unsaved. Existing bundles are kept.
+The default asset name is replaced with the active target's name on first use.
+
+CONTROL
+Resolution: 1K, 2K or 4K. New unique game UVs is the automatic default. Disable
+it only when the target already has suitable non-overlapping 0-1 UVs; select
+the UV in the field (blank falls back to the render UV).
+Advanced projection > Projection distance: zero estimates it automatically.
+A positive value uses that world-space distance. Automatic mode can retry with
+a larger cage when rays miss. Only one-texel UV-border gaps immediately beside
+successful hits are repaired; interior gaps fail without publishing a bundle.
+The manifest records the distance, retries, coverage and repaired border count.
+Keep target normal / bump detail uses reoriented normal mapping. Disable it if
+the same detail already exists in the source geometry and would be doubled.
+
+LIMITS
+A normal map changes shading, not silhouette, collision or mesh topology detail.
+Deep undercuts, thin overlapping surfaces and badly matched shapes may need a
+better target, separately baked parts or a manually chosen projection distance.
+A successful hit check cannot identify every wrong-surface intersection; inspect
+the baked preview. Back-facing tangent normals are rejected because BC5 stores
+XY with a reconstructed positive Z in this workflow.
+NIF conversion and static triangle collision are automatic. Collision follows the
+low target mesh. Rigging and Creation Kit records are not generated.
+Fallout visual parity has not been tested in the game.
+
+TECHNICAL REFERENCES
+Blender selected-to-active and cage baking:
+https://docs.blender.org/manual/en/latest/render/cycles/baking.html
+Fallout normal/SmoothSpec BC5 convention:
+https://github.com/yogensia/YogDDSExport
+Reoriented normal mapping mathematics:
+https://blog.selfshadow.com/publications/blending-in-detail/

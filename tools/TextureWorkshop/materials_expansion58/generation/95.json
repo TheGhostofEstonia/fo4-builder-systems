@@ -1,0 +1,14 @@
+{
+  "id": "95",
+  "prompt": "Use case: photorealistic-natural. Original square 2048x2048 game-material BASE COLOR texture: ADHESIVE LABEL GHOSTS on worn muted sage-gray industrial enamel. Several uneven small rectangular outlines from labels removed decades ago, thin translucent yellowed glue films collecting brown grime around edges, patches of slightly cleaner unfaded enamel inside, sparse torn paper flecks and fine scratches. No actual intact labels, writing or symbols. Hyperrealistic late-industrial retrofuturistic decay inspired by Fallout 1. Front orthographic continuous planar material fills image, perfect even neutral diffuse illumination without perspective, directional light, cast shadows, highlights, ambient occlusion or vignette. Seamless edges; varied understated label remnants distributed naturally across surface, no border or frame.",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1fe4e-118c-7283-882e-c6a8db0e08f3\\exec-e9ef7c61-8e14-445d-9ea3-7679787e7a21.png",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "engine": "built-in image_gen",
+  "review": "Inspected: varied thin adhesive rectangles and torn paper traces on sage enamel, no lettering.",
+  "artwork_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials_expansion58\\artwork\\95.png",
+  "sha256": "dfc32f7d128d56ce6d8b75de8dc3f79a240909cf6ef2af6815d16c90287fe9cc",
+  "built_in_tool": true
+}

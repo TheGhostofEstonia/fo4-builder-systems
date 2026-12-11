@@ -1,0 +1,80 @@
+{
+  "id": "29",
+  "slug": "GAZ51_29_Military_Shelter_Red",
+  "family": "coated_metal",
+  "roughness_base": 0.84,
+  "relief_amplitude_m": 0.00045,
+  "physical_tile_size_m": 0.6,
+  "use": "Faded red workshop shelter panels in the reference",
+  "subject": "Faded dusty brick salmon red industrial enamel #a26358 over old steel, subdued uneven chalking, sparse small peeling chips exposing a pale sage green previous coat and brown rust, predominantly red. Small chips, not large isolated panels.",
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "delivered_dimensions": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "prompt": "Use case: photorealistic-natural. Asset: one seamless square 2048x2048 BASE COLOR texture for painting an old military GAZ-51 truck. Faded dusty brick salmon red industrial enamel #a26358 over old steel, subdued uneven chalking, sparse small peeling chips exposing a pale sage green previous coat and brown rust, predominantly red. Small chips, not large isolated panels. Straight-on orthographic close surface scan filling every edge, even flat neutral diffuse illumination. No directional shadows, reflections or baked highlights. No perspective, truck shape, hardware, bolts, panel seams, text, markings, watermarks, borders or collage. Physically plausible fine surface detail with restrained wear. Seamlessly repeatable edges. Color map only.",
+  "map_method": {
+    "method": "Material-aware artistic estimates, not measured PBR or photogrammetry.",
+    "normal_convention": "DirectX tangent normals: X right, Y down; BC5 RG with positive reconstructed Z.",
+    "height_range_m": [
+      -3.902352545992471e-05,
+      4.84592010252527e-06
+    ],
+    "normal_min_z": 0.9990350008010864,
+    "roughness_range": [
+      0.8399999737739563,
+      0.8399999737739563
+    ],
+    "specular_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ]
+  },
+  "runtime_files": [
+    {
+      "file": "gaz51_29_military_shelter_red_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "42ae07ea73f9b0aa02e37e258692ba4a540d1f68d7b20388656b9a97214edc38"
+    },
+    {
+      "file": "gaz51_29_military_shelter_red_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "f989cf39b3dea3606f66b89b0caee815f4d4e9dc9ec3b3a4d20f0a660fa3b049"
+    },
+    {
+      "file": "gaz51_29_military_shelter_red_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "b3cc8a5ade2f0bdacd83aef47c6e5c48297a29be4492ab18a64d9730c4669d15"
+    }
+  ]
+}

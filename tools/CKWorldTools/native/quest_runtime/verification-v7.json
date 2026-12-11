@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "bundle": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\native\\quest_runtime\\bundle-v7",
+  "native_build": "passed MSVC Release x64",
+  "papyrus_compile": "both service scripts passed installed Bethesda compiler",
+  "client_tests": {
+    "command": "python -m unittest discover -s tests -p test_quest_runtime.py",
+    "tests": 9,
+    "result": "passed"
+  },
+  "transport_tests": {
+    "command": "python native/quest_runtime/test_transport.py",
+    "result": "passed",
+    "checks": [
+      "25 sequential real Windows pipe request/response exchanges with ACK and matching IDs",
+      "disposable opt-in and cryptographic test token",
+      "native stage/enemy/contact/delivery scope rejection",
+      "missing Papyrus request timeout without dispatch",
+      "closed token rejection",
+      "atomic quest-registry replacement rejected for active session token",
+      "Actual Message/Revert callback guards: missing/stale heartbeat rejected; opt-in and capabilities cannot promote; generation0 heartbeat opt-in accepted; PreLoad/PreSave/revert revoke tokens irreversibly for initial fallback; subsequent actual NewGame accepted"
+    ],
+    "host": "standalone native test executable; no game engine calls"
+  },
+  "bundle_verification": {
+    "all_6_hashes_match": true,
+    "both_pex_headers_valid": true,
+    "exports": [
+      "F4SEPlugin_Load",
+      "F4SEPlugin_Version"
+    ],
+    "service_quest": "CKWTQuestRuntimeService",
+    "start_game_enabled": true,
+    "player_alias_form": 20,
+    "alias_script": "CKWT_RuntimeService"
+  },
+  "files": {
+    "Scripts/Source/User/CKWT_RuntimeAPI.psc": {
+      "source": "Scripts/Source/User/CKWT_RuntimeAPI.psc",
+      "sha256": "7e98398b8280de2941d043082c6f55bf00c186eaa679ec9488e1de5f13bc0bed"
+    },
+    "Scripts/CKWT_RuntimeAPI.pex": {
+      "source": "Scripts/CKWT_RuntimeAPI.pex",
+      "sha256": "bff5b6ca79dc2b59bbabc89252f36243e2d6e0921ae8e2bc917f7fca514c6b46"
+    },
+    "Scripts/Source/User/CKWT_RuntimeService.psc": {
+      "source": "Scripts/Source/User/CKWT_RuntimeService.psc",
+      "sha256": "cc4a62d662d56903b7cf1e7b6558e1266bf79c37282ead3b53fe28c3c7a39f61"
+    },
+    "Scripts/CKWT_RuntimeService.pex": {
+      "source": "Scripts/CKWT_RuntimeService.pex",
+      "sha256": "195a7a227cbb1e02e75592372e0480457837619915f3de998c7c14d2d701f819"
+    },
+    "CKWTQuestRuntime.esp": {
+      "source": "CKWTQuestRuntime.esp",
+      "sha256": "f1b237d704f63ccf42a7d58ac25e2e5f63b159396174dfd857941ee4364581ee"
+    },
+    "F4SE/Plugins/CKWTQuestRuntime.dll": {
+      "source": "F4SE/Plugins/CKWTQuestRuntime.dll",
+      "sha256": "29f1d364ac31f5325bce5e6b7871abf03386c3d1caa6ec593c1e937029b0f10e"
+    }
+  },
+  "not_run": [
+    "v7 live F4SE loading after reinstall",
+    "v7 live COC bootstrap token acquisition",
+    "gameplay and reward tests"
+  ],
+  "installed_by_this_agent": false,
+  "source_frozen": true,
+  "change": "Support observed main-menu COC initial generation with recent heartbeat and explicit disposable opt-in",
+  "live_evidence_before_fix": "test-output/quest-system-20261201-live/qasmoke-initial.json: root observed live service, generation0, no F4SE NewGame event, actual quest stage0 snapshot"
+}

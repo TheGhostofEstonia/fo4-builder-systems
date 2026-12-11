@@ -1,0 +1,12 @@
+{
+  "id": "86",
+  "prompt": "Use case: photorealistic-natural. Asset: original square 2048x2048 seamless game-material BASE COLOR texture. Subject: naturally eroded chalk stone, soft pale warm off-white and dusty light gray porous limestone, fine powdery granular surfaces, shallow irregular weather-rounded dissolution hollows, faint vertical powder runoff traces, minute dark mineral specks and occasional hairline cracks. Hyperrealistic grounded wasteland rock in subdued Fallout 1 inspired earthy palette, no glow or fantasy elements. Fullframe continuous stone face, no individual boulders, cliffs, landscape, sky or vegetation. Orthographic straight-on planar scan, neutral flat even diffuse lighting with no directional shadows, baked highlights, perspective, vignette, border or text. Both opposing edges tile.",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1fe4d-dd85-79e0-8c07-8d55d483f507\\exec-77a8aefa-697e-40a9-abfe-2a07fd867564.png",
+  "engine": "built-in image_gen",
+  "review": "Visually inspected for material identity, plausible weathering, absence of unrelated objects and fullframe surface composition. Generated imagery rather than a measured scan; some relief shading remains.",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "saved_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials_expansion58\\artwork\\86.png"
+}

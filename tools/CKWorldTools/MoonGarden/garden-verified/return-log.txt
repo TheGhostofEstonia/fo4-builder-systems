@@ -1,0 +1,22 @@
+Moon Garden native runtime 1.0.2
+DMUI page 1 result 0
+garden 1
+local 16:45:48 degrees 274.848 142.904 worldDegrees 274.848 142.904 loaded 1 1 play 1 atlasResult 0 region 0x0 frames 0 sprites 0
+local 16:45:58 degrees 275.877 142.99 worldDegrees 275.877 142.99 loaded 1 1 play 1 atlasResult 0 region 1904x1184 frames 674 sprites 32
+local 16:46:9 degrees 276.902 143.075 worldDegrees 276.902 143.075 loaded 1 1 play 1 atlasResult 0 region 1904x1184 frames 1338 sprites 32
+local 16:46:19 degrees 277.927 143.161 worldDegrees 277.927 143.161 loaded 1 1 play 1 atlasResult 0 region 1904x1184 frames 2032 sprites 32
+local 16:46:29 degrees 278.954 143.246 worldDegrees 278.955 143.246 loaded 1 1 play 1 atlasResult 0 region 1904x1184 frames 2699 sprites 32
+local 16:46:39 degrees 279.982 143.332 worldDegrees 279.982 143.332 loaded 1 1 play 1 atlasResult 0 region 1904x1184 frames 3329 sprites 32
+local 16:46:50 degrees 281.008 143.417 worldDegrees 281.008 143.417 loaded 1 1 play 1 atlasResult 0 region 1904x1184 frames 4020 sprites 32
+local 16:47:0 degrees 282.031 143.503 worldDegrees 282.031 143.503 loaded 1 1 play 1 atlasResult 0 region 1904x1184 frames 4673 sprites 32
+local 16:47:10 degrees 283.058 143.588 worldDegrees 283.058 143.588 loaded 1 1 play 1 atlasResult 0 region 1904x1184 frames 5289 sprites 32
+local 16:47:20 degrees 284.088 143.674 worldDegrees 284.088 143.674 loaded 1 1 play 1 atlasResult 0 region 1904x1184 frames 5925 sprites 32
+local 16:47:31 degrees 285.114 143.76 worldDegrees 285.114 143.76 loaded 1 1 play 1 atlasResult 0 region 1904x1184 frames 6650 sprites 32
+local 16:47:41 degrees 286.149 143.846 worldDegrees 286.149 143.846 loaded 1 1 play 1 atlasResult 0 region 1904x1184 frames 7291 sprites 32
+local 16:47:51 degrees 287.178 143.932 worldDegrees 287.178 143.931 loaded 1 1 play 1 atlasResult 0 region 1904x1184 frames 7969 sprites 32
+local 16:48:2 degrees 288.204 144.017 worldDegrees 288.204 144.017 loaded 1 1 play 1 atlasResult 0 region 1904x1184 frames 8561 sprites 32
+local 16:48:12 degrees 289.228 144.102 worldDegrees 289.228 144.102 loaded 1 1 play 1 atlasResult 0 region 1904x1184 frames 9221 sprites 32
+local 16:48:22 degrees 290.251 144.188 worldDegrees 290.251 144.188 loaded 1 1 play 1 atlasResult 0 region 1904x1184 frames 9882 sprites 32
+garden 0
+garden 1
+local 16:48:26 degrees 290.655 144.221 worldDegrees 290.655 144.221 loaded 1 1 play 1 atlasResult 0 region 1904x1184 frames 9923 sprites 32

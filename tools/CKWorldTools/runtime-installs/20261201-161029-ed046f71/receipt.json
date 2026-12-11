@@ -1,0 +1,48 @@
+{
+  "label": "Quest Workshop runtime bridge",
+  "state": "installed",
+  "files": [
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Scripts\\Source\\User\\CKWT_RuntimeAPI.psc",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\runtime-installs\\20261201-161029-ed046f71\\0.before",
+      "before_sha256": "7e98398b8280de2941d043082c6f55bf00c186eaa679ec9488e1de5f13bc0bed",
+      "after_sha256": "7e98398b8280de2941d043082c6f55bf00c186eaa679ec9488e1de5f13bc0bed"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Scripts\\CKWT_RuntimeAPI.pex",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\runtime-installs\\20261201-161029-ed046f71\\1.before",
+      "before_sha256": "de8f4db2f017bf3b4b8321f4634ac711c0f3bc8a3025e03c462643680bee4ace",
+      "after_sha256": "08ed1b4786eedcdaa5dd9a2e0da08064a725ace9894e1e4fc5f10720585fed9d"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Scripts\\Source\\User\\CKWT_RuntimeService.psc",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\runtime-installs\\20261201-161029-ed046f71\\2.before",
+      "before_sha256": "51dfac191b6aed2c8f7151038628aee1b42ad47aa2f1f6d117561228bc7efad7",
+      "after_sha256": "9eccb9b7544fd7e21a1c50845284b52bc3574c359e60dbf2e84c54c4100420d8"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Scripts\\CKWT_RuntimeService.pex",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\runtime-installs\\20261201-161029-ed046f71\\3.before",
+      "before_sha256": "35d8f860abb2c4aaa2669893bd194d19cd07481269140c55ae83a054e6d07797",
+      "after_sha256": "d699383019c350ea07e7b3d671af0ebeedd21951d5e1f0f4de550e8fe1329bc8"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\CKWTQuestRuntime.esp",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\runtime-installs\\20261201-161029-ed046f71\\4.before",
+      "before_sha256": "f1b237d704f63ccf42a7d58ac25e2e5f63b159396174dfd857941ee4364581ee",
+      "after_sha256": "f1b237d704f63ccf42a7d58ac25e2e5f63b159396174dfd857941ee4364581ee"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\F4SE\\Plugins\\CKWTQuestRuntime.dll",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\runtime-installs\\20261201-161029-ed046f71\\5.before",
+      "before_sha256": "29f1d364ac31f5325bce5e6b7871abf03386c3d1caa6ec593c1e937029b0f10e",
+      "after_sha256": "615813a46181a3c7ce9e5702fd2fe60ab09a88b546dcecbd527970fecb5f8884"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\runtime-install-state.json",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\runtime-installs\\20261201-161029-ed046f71\\6.before",
+      "before_sha256": "d01e115c04657b640d04f66b124cadce492102e0ac163050d8162e659f273a53",
+      "after_sha256": "0242250afbc46a6fb3f4c2634922c0d55a1aa1759551e203c0c6be69af32862e"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "67",
+  "proposal_id": 37,
+  "slug": "67_aged_solder_joints",
+  "material_key": "aged_solder_joints",
+  "material_name": "Aged Solder Joints",
+  "family": "metal",
+  "roughness_base": 0.54,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 0.5,
+  "relief_amplitude_m": 0.003,
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Conductive exposed regions use stronger specular; patina, rust and protective coatings are rougher dielectric layers.",
+    "relief_range_m": 0.003,
+    "roughness_range": [
+      0.33480000495910645,
+      0.8647773265838623
+    ],
+    "specular_strength_range": [
+      0.20000000298023224,
+      0.8500000238418579
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+  },
+  "runtime_files": [
+    {
+      "file": "67_aged_solder_joints_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "b91ebd9997c43d110bdbf25d94253a9639a48516c13560f0af4725e4279424de"
+    },
+    {
+      "file": "67_aged_solder_joints_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "0b2d872aa778cf0a24da429e6e973fe02bf6f238d527e7ea27123919226481ea"
+    },
+    {
+      "file": "67_aged_solder_joints_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "ca891246c1db4ca1220919103e452ccd6c47121fe2d51522c82874bdec396742"
+    }
+  ],
+  "source_sha256": "eabcd3bd25aa278f8d8e0ae5b639ed861105447438807a4f512cf778f98dee8d",
+  "prompt": "Use case: photorealistic-natural. Original hyperrealistic square 2048x2048 game-material BASE COLOR trim texture of AGED SOLDER JOINTS. Flattened continuous dull tin-gray metal backing with four narrow continuous horizontal hand-soldered seam beads, irregular lumpy gray solder with fine crystalline frost and tiny surface pits, amber-brown rosin flux residue hugging the joints, faint black oxidation and tool scratches. Old retrofuturistic electrical workshop material inspired by Fallout 1 and real hand soldering. No circuits, separate objects, wires or background; material covers all edges and seams continue horizontally across boundaries. Flat front orthographic evenly lit neutral diffuse color scan. No bright white glints, reflected environment, directional shadows, perspective, text, border, logo or collage. Emphasize dull gray solder rather than gold weld."
+}

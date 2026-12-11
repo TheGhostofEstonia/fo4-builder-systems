@@ -1,0 +1,141 @@
+{
+  "id": "27",
+  "stencil_file": "27_oil_pool.png",
+  "stencil_name": "Oil leak and pool",
+  "material_key": "oil_pool",
+  "material_name": "Workshop Oil Stained Slab",
+  "substrate": "old engine oil over concrete",
+  "palette": [
+    "#76725F",
+    "#353B31",
+    "#A19375"
+  ],
+  "description": "An irregular dark olive-brown oil pool stain and scattered drips on dry gray workshop concrete; clearly dark wet centers and absorbed feathered margins, no rainbow sheen baked into color.",
+  "resolution": [
+    2048,
+    2048
+  ],
+  "texture_span_m": 0.8,
+  "suggested_relief_range_m": 0.00015,
+  "source_stencil_relief_m": 0,
+  "orientation": "Align with the surface direction; disable random rotation",
+  "surface_mode": "opaque",
+  "alpha_mode": "OPAQUE",
+  "alpha_threshold": 0,
+  "two_sided": false,
+  "tiling_intent": "localized motif on full surface; no seamless claim",
+  "roughness_base": 0.58,
+  "roughness_range": [
+    0.41,
+    0.66
+  ],
+  "specular_base": 0.045,
+  "specular_range": [
+    0.02,
+    0.072
+  ],
+  "emittance_multiplier": 0,
+  "maps": {
+    "basecolor": {
+      "encoding": "sRGB RGB; add linear alpha for cutout",
+      "dds": "BC7_UNORM_SRGB",
+      "runtime_slot": "diffuse"
+    },
+    "normal_dx": {
+      "encoding": "linear tangent-space DirectX; +Y down",
+      "dds": "BC5_UNORM",
+      "runtime_slot": "normal"
+    },
+    "smoothspec": {
+      "encoding": "linear R=scalar specular; G=1-roughness; B unused",
+      "dds": "BC5_UNORM",
+      "runtime_slot": "smoothspec"
+    },
+    "height": {
+      "encoding": "linear normalized grayscale, preferably 16-bit PNG",
+      "role": "authoring only; not assigned to generic runtime displacement"
+    },
+    "roughness": {
+      "encoding": "linear grayscale PNG",
+      "role": "authoring; converted into smoothspec G"
+    },
+    "specular": {
+      "encoding": "linear grayscale PNG",
+      "role": "authoring; packed into smoothspec R"
+    }
+  },
+  "map_design_notes": "Separate material regions where possible. Height follows physical relief, never image brightness alone. Normal uses relief and physical span; tune subtly. Specular/roughness follow substrate and weathering, not just global grayscale. All numeric settings are artistic starting points, not measured BRDF values. Wet oil center roughness 0.12-0.25; absorbed margin 0.55; dry concrete 0.9. Pool height nearly flat. Avoid extra geometry from dark oil color.",
+  "image_prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. An irregular dark olive-brown oil pool stain and scattered drips on dry gray workshop concrete; clearly dark wet centers and absorbed feathered margins, no rainbow sheen baked into color. Palette: #76725F,#353B31,#A19375. Opaque full-coverage material; no transparent background. The distinctive damage or graphic is readable within the material, with ordinary matching substrate reaching image edges. ",
+  "slug": "27_oil_pool",
+  "opacity_mode": "OPAQUE",
+  "prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. An irregular dark olive-brown oil pool stain and scattered drips on dry gray workshop concrete; clearly dark wet centers and absorbed feathered margins, no rainbow sheen baked into color. Palette: #76725F,#353B31,#A19375. Opaque full-coverage material; no transparent background. The distinctive damage or graphic is readable within the material, with ordinary matching substrate reaching image edges. ",
+  "base_roughness": 0.58,
+  "base_specular": 0.045,
+  "relief_amplitude_m": 0.00015,
+  "physical_tile_size_m": 0.8,
+  "family": "oil",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Dark oil forms a thin smooth film; dry concrete remains rough, not a deep hole.",
+    "height_min_m": -1.690734166004404e-06,
+    "height_max_m": 1.7775060769054107e-05,
+    "slope_scale": 1.0,
+    "normal_min_z": 0.9999885559082031,
+    "roughness_range": [
+      0.12699998915195465,
+      0.9005175828933716
+    ],
+    "specular_range": [
+      0.19999998807907104,
+      0.2750000059604645
+    ],
+    "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+    "alpha_coverage_at_128": 1.0,
+    "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+  },
+  "runtime_files": [
+    {
+      "file": "27_oil_pool_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "a9c27c86e191259a64e6d4b2a274c903b88d9991ea97d276b344ed9aeaf774a7"
+    },
+    {
+      "file": "27_oil_pool_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "5b0676bfb2d16673cebe19fb709c9bb8dbcbed61f8cd5ca849b6f85125621ef3"
+    },
+    {
+      "file": "27_oil_pool_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "c1752d8df84eeeb80a436e9d4dff8261407fa126e654a73f9484e22d1fd4fa9d"
+    }
+  ],
+  "source_sha256": "7b531be3ff1c61416c95cfe43eed87388a419c9019225edfe84e78dee9eb722f"
+}

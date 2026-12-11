@@ -1,0 +1,55 @@
+
+Dump of file CreationKit.exe
+
+File Type: EXECUTABLE IMAGE
+
+  0000000140DADA04: 48 8D 4C 24 70     lea         rcx,[rsp+70h]
+  0000000140DADA09: E8 6F E7 2D FF     call        000000014008C17D
+  0000000140DADA0E: 84 C0              test        al,al
+  0000000140DADA10: 74 1A              je          0000000140DADA2C
+  0000000140DADA12: 48 8D 4D 80        lea         rcx,[rbp-80h]
+  0000000140DADA16: E8 62 E7 2D FF     call        000000014008C17D
+  0000000140DADA1B: 84 C0              test        al,al
+  0000000140DADA1D: 74 0D              je          0000000140DADA2C
+  0000000140DADA1F: 48 8D 4D 90        lea         rcx,[rbp-70h]
+  0000000140DADA23: E8 55 E7 2D FF     call        000000014008C17D
+  0000000140DADA28: 84 C0              test        al,al
+  0000000140DADA2A: 75 24              jne         0000000140DADA50
+  0000000140DADA2C: 4C 8D 05 8D E8 1D  lea         r8,[0000000142F8C2C0h] ; float=1.93445e-19
+                    02
+  0000000140DADA33: BA 02 01 00 00     mov         edx,102h
+  0000000140DADA38: 48 8D 0D 01 E8 1D  lea         rcx,[0000000142F8C240h] ; float=1.01562e+21
+                    02
+  0000000140DADA3F: E8 9B 96 2B FF     call        00000001400670DF
+  0000000140DADA44: 0F 1F 40 00        nop         dword ptr [rax]
+  0000000140DADA48: 0F 1F 84 00 00 00  nop         dword ptr [rax+rax+0000000000000000h]
+                    00 00
+  0000000140DADA50: 0F 28 44 24 70     movaps      xmm0,xmmword ptr [rsp+70h]
+  0000000140DADA55: 0F 29 44 24 40     movaps      xmmword ptr [rsp+40h],xmm0
+  0000000140DADA5A: 0F 28 45 80        movaps      xmm0,xmmword ptr [rbp-80h]
+  0000000140DADA5E: 0F 29 44 24 50     movaps      xmmword ptr [rsp+50h],xmm0
+  0000000140DADA63: 0F 28 45 90        movaps      xmm0,xmmword ptr [rbp-70h]
+  0000000140DADA67: 0F 29 44 24 60     movaps      xmmword ptr [rsp+60h],xmm0
+  0000000140DADA6C: 48 8D 54 24 40     lea         rdx,[rsp+40h]
+  0000000140DADA71: 48 8B CB           mov         rcx,rbx
+  0000000140DADA74: E8 2D 2D 2D FF     call        00000001400807A6
+  0000000140DADA79: 41 0F 28 CA        movaps      xmm1,xmm10
+  0000000140DADA7D: 48 8B CB           mov         rcx,rbx
+  0000000140DADA80: F3 0F 59 0D C0 8C  mulss       xmm1,dword ptr [0000000143BD6748h] ; float=0.1
+                    E2 02
+  0000000140DADA88: E8 7D E7 27 FF     call        000000014002C20A
+  0000000140DADA8D: 48 8B 87 C8 00 00  mov         rax,qword ptr [rdi+00000000000000C8h]
+                    00
+  0000000140DADA94: 44 0F 28 84 24 50  movaps      xmm8,xmmword ptr [rsp+0000000000000150h]
+                    01 00 00
+  0000000140DADA9D: 0F 28 BC 24 60 01  movaps      xmm7,xmmword ptr [rsp+0000000000000160h]
+                    00 00
+  0000000140DADAA5: 0F 28 B4 24 70 01  movaps      xmm6,xmmword ptr [rsp+0000000000000170h]
+                    00 00
+  0000000140DADAAD: 48 85 C0           test        rax,rax
+  0000000140DADAB0: 0F 84 0E 01 00 00  je          0000000140DADBC4
+  0000000140DADAB6: 48
+
+  Summary
+
+     2F50000 .text

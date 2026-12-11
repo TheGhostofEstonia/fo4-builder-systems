@@ -1,0 +1,348 @@
+{
+  "label": "Meridian 64",
+  "state": "installed",
+  "files": [
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\UPTW_Meridian64.esp",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "e3f63094429245fd9383810d781f6ebd4df4ceb7aedee19d824bfc68c6bc1aff"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\UPTW_Meridian64_Hall.esp",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "b868ea2e4e5a46e6c905e94257f015cea0d9783d3701e53ce9d4197a3d1601fc"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\Amber_d.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "1819aebfbbd68791998d2c39f9d47cfc70e3ba71931dd005d78b54396b2f426c"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\Amber_g.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "a2221e3be7f42199059f2430bbccf344e7307952e921694e519af0a66a2ab252"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\Amber_n.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "355a4e575902967bcc41dd5a9635613806206478b272611835b3e45519180108"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\Amber_s.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "f8efe544985b1829d8717d54e19051baf3a4f7f94205b174bd808090aaa42e60"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\Bakelite_d.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "5ecb716cf2b38e0a73e78663ef61c1061fc2c97eda9abd6f06dc26a38539a622"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\Bakelite_n.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "18ef4544c4509a9bf060abca36f17ea6296e0ed0065687f4202683a4f3639b7a"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\Bakelite_s.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "09dfc0454eb2ba4e0c978d37bd6c041379b66e2ee2735f9552ac5cc45ef7233e"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\Ivory_d.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "1aeea00fcda413d0e927b2b226f9e3aa3d91af3729f5f3123c2aad9fe7c4e1a5"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\Ivory_n.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "66d7ca9a40a69e9491085c70f7d71d2575c40b079fdf3f2242430194adc49bb4"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\Ivory_s.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "68b3e6826ac7ee2d60d94461467d6dfecf39849cc4c2300a9051c35734fb6134"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\Lagoon_d.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "f9adc740afa4aa9b2d253fe1b7fe9d42cbc505394b8788b2f3fc75044332282a"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\Lagoon_n.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "d545e95b994d4b4245f185fd7e073909fe365ce2ad057848d61a21910d81912b"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\Lagoon_s.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "d3c62ed78da0c3fa4fba26c063b645c109eb646b9d47cdc4583ce36cbc547d7c"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\SatinNickel_d.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "d7d3b64213794a9c40582e6b6a8c27b04caf8db7a1cb2ae0847f7c2bd280d936"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\SatinNickel_n.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "2f148aac30b1361f3018ac0c72354bd3077cf7dd610f6d0f48d6c2dc17fd0189"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\SatinNickel_s.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "3815a128280a0bd200fc37d096185dae8298ac0cc1d1c9c9d0c4f8a62fb3c359"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Sound\\FX\\Meridian64\\CassetteIn.wav",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "7010951ab47754f125be2d6ddd21ab386b2c211371162cad11f1c798ed2650e5"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Sound\\FX\\Meridian64\\CassetteOut.wav",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "8f31e839138851ad17764e89acf09b13d0ed1ddeb9469a2b4707dc16ad6c748b"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Sound\\FX\\Meridian64\\Discharge.wav",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "4cd5ef5fb0691d02f2a8d95975f5da442fba4a51da386a0c14ce0b3a8c016ac7"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Sound\\FX\\Meridian64\\Dry.wav",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "57ca7985464dd51415d74f17e7e6501f5d832c3e04b341fce7df6c50f59b211b"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Sound\\FX\\Meridian64\\Slide.wav",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "9cea90592bce525fc5c82d1016460bc5b4c4c9ce9a9641c1f700155c89fbc567"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\weapons\\Meridian64\\AuroraCarton.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "87471947f62cd2b0dc73652f1f6beed751694bc8ac1b333077a8f739f322fbbb"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\weapons\\Meridian64\\AuroraCase.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "bbac52431deecbc1f176c35b8eff9e6cff38fecd14c9478e0f97302ef34990ac"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\weapons\\Meridian64\\AuroraRound.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "15b2b5a368b2c19b9b9a81db945ed4bdb09e14a023e57740b24baaf363bb97e5"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\weapons\\Meridian64\\Corona.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "272a0f9f3ce525beb041c7e9cb187371d87dfb5db0553cf3d018c7828482ee3f"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\weapons\\Meridian64\\Meridian64.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "94518f65a2e72f8b48fb24206deefe0a3c50243743e5eda97589551dfb32274d"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\AnimTextData\\AnimationFileData\\10526460344041955171.txt",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "295af13cab5894027a16ec439a23b4cf8e3dc309dc1a9f4cdaaadbb06c233601"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\AnimTextData\\AnimationFileData\\7169934516447016107.txt",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "49a11e46008e9649570c7e948f153662d3b1246e94b22642bc158d0613df7f70"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\AnimTextData\\AnimationOffsets\\10526460344041955171.txt",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "38e7fad7efd505ff0adb3e746358c2f7bd2b00351e7f12f3d0f1c780d963c705"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\AnimTextData\\AnimationOffsets\\7169934516447016107.txt",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "5d1b85aa6a7e4a92ed8ec2d6a60573f51beb92d7254517dd6011c7924ed4ba5d"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\AnimTextData\\AnimationSpeedInfo\\10526460344041955171.txt",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "a84c3c32ffd228deee845cc29cdf757c82fa970fd84bd7af2855795d366148ae"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\AnimTextData\\AnimationStanceData\\10526460344041955171.txt",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "33cb48d1e3508f023b9284a3bf393dcdb3e2632dc457ba8c14b3630e37d4594e"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\AnimTextData\\AnimationStanceData\\7169934516447016107.txt",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "a9e08b180d978a59110eb8558feb23fca01631cf5311669c3290273a6c035800"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\AnimTextData\\SyncAnimData\\ResolvedSyncAnimDataUPTW_Meridian64.txt",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "2b7e23a5ac755540a298123eae10833d81cac858e1874ed8add52dd2e4bd17eb"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\actors\\character\\_1stPerson\\Animations\\Meridian64\\WPNFireSingleReady.hkx",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "4c1c81b46ae6a7b6ccb309129ef384fa6c84e3a5949e32f18a6518bda40db90e"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\actors\\character\\_1stPerson\\Animations\\Meridian64\\WPNFireSingleReadyA.hkx",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "4c1c81b46ae6a7b6ccb309129ef384fa6c84e3a5949e32f18a6518bda40db90e"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\actors\\character\\_1stPerson\\Animations\\Meridian64\\WPNFireSingleReadyB.hkx",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "4c1c81b46ae6a7b6ccb309129ef384fa6c84e3a5949e32f18a6518bda40db90e"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\actors\\character\\_1stPerson\\Animations\\Meridian64\\WPNFireSingleSighted.hkx",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "29225077b4b1039cfc775260763c145f977b995d4c734701e45df545f24ddc4f"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\actors\\character\\_1stPerson\\Animations\\Meridian64\\WPNIdleReady.hkx",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "18a11ae6a4dcd37024ae29c7cb6685c0b556c700b846af3559dfc635ea262d0a"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\actors\\character\\_1stPerson\\Animations\\Meridian64\\WPNIdleReadyA.hkx",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "18a11ae6a4dcd37024ae29c7cb6685c0b556c700b846af3559dfc635ea262d0a"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\actors\\character\\_1stPerson\\Animations\\Meridian64\\WPNIdleReadyB.hkx",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "18a11ae6a4dcd37024ae29c7cb6685c0b556c700b846af3559dfc635ea262d0a"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\actors\\character\\_1stPerson\\Animations\\Meridian64\\WPNIdleReadyC.hkx",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "18a11ae6a4dcd37024ae29c7cb6685c0b556c700b846af3559dfc635ea262d0a"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\actors\\character\\_1stPerson\\Animations\\Meridian64\\WPNIdleReadyD.hkx",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "18a11ae6a4dcd37024ae29c7cb6685c0b556c700b846af3559dfc635ea262d0a"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\actors\\character\\_1stPerson\\Animations\\Meridian64\\WPNIdleSighted.hkx",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "49f17c2f22fe6fdb5f6134efa87f5a0d0bd19b448b2254b044aa42232f6bd378"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\actors\\character\\_1stPerson\\Animations\\Meridian64\\WPNReload.hkx",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "7f50a095becfaa33e9323abb27dea02d6d72890cb5e836874df1c4663403b629"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\actors\\character\\Animations\\Weapon\\Meridian64\\WPNFireSingleReadySlave.hkx",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "b6a34bd3eaa6d63c768fcf9034927f46287e246ad0578364619d08311d6b9e6d"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\actors\\character\\Animations\\Weapon\\Meridian64\\WPNReload.hkx",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "24f7967b926e24ece9e1135ca3f08be819dbb4c1e436ad7b226484f002c7c257"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Materials\\weapons\\Meridian64\\Amber.bgsm",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "d84e751454db2c98013bb6d04ae48d68a4bacde28eae6590e48729ccb4d044b7"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Materials\\weapons\\Meridian64\\Bakelite.bgsm",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "55979cba3d3fd8fe713c09f6082155ac79a25d4b2c88f2af27fb7664041c67ba"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Materials\\weapons\\Meridian64\\Ivory.bgsm",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "d18c7fd9c35f75ac3f57e553c19a7e6a201fc524854e78c970fac9da6606448b"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Materials\\weapons\\Meridian64\\Lagoon.bgsm",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "15dc761b375b0c1dbc194175bb51e8457d0cf94335fb02039b34be7d57321ae2"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Materials\\weapons\\Meridian64\\SatinNickel.bgsm",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "cdd19b097d4425792fd6fd69d47c5a66a0ee744241c3f2853b8b8dc7f6f6afb5"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\AnimTextData\\AnimationOffsets\\PersistantSubgraphInfoAndOffsetData.txt",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\Meridian64\\installs\\20261205-135414-30655355\\54.before",
+      "before_sha256": "c821447a6d389cddeb81b2daaf641b9e010958e3c126bc4160f22b8fcdd3bbf2",
+      "after_sha256": "d26c46b76d8439ed272e0995299e003656fecfd41a98a4b35e60161896ad0435"
+    },
+    {
+      "path": "C:\\Users\\taavi\\AppData\\Local\\Fallout4\\Plugins.txt",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\Meridian64\\installs\\20261205-135414-30655355\\55.before",
+      "before_sha256": "3aa5f3d533ed0381a587cf34f89f27b754b6b1d85eeca150ecac9bddbb76e028",
+      "after_sha256": "a1d6e3189f5de276635bffe85e351e2d99e1fefd3f4d5e1d7f03a3a30a0a4eb4"
+    },
+    {
+      "path": "C:\\Users\\taavi\\AppData\\Local\\Fallout4\\loadorder.txt",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\Meridian64\\installs\\20261205-135414-30655355\\56.before",
+      "before_sha256": "77a4ac2ebcad9375b080d0493594dc1b6a293658e181b19b73ef76e7d4087a48",
+      "after_sha256": "6f1890bf1c9979c757e3031553307d2a61d35a33885e8f341d42e8fb2109dc4c"
+    }
+  ]
+}

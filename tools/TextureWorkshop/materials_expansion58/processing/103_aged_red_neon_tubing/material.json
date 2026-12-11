@@ -1,0 +1,94 @@
+{
+  "id": "103",
+  "proposal_id": 176,
+  "slug": "103_aged_red_neon_tubing",
+  "material_key": "aged_red_neon_tubing",
+  "material_name": "Aged Red Neon Tubing",
+  "family": "display",
+  "roughness_base": 0.28,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 0.85,
+  "relief_amplitude_m": 0.006,
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 2.5,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Only colored active phosphor/tube/panel/segments emit; dark housing and inactive traces remain unlit. No bloom baked into glow.",
+    "relief_range_m": 0.006,
+    "roughness_range": [
+      0.2800000011920929,
+      0.3050000071525574
+    ],
+    "specular_strength_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking.",
+    "emissive_coverage": 0.23756861686706543
+  },
+  "runtime_files": [
+    {
+      "file": "103_aged_red_neon_tubing_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "f61d8b22c5ed57bb22f47fd65133b8bb3fedccea9b36d11d9b64d7fb00d3d0f5"
+    },
+    {
+      "file": "103_aged_red_neon_tubing_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "d9e0976b0f0db72e29f944d217646cdee52a628572fbddaea375d6cb2d2eaeb8"
+    },
+    {
+      "file": "103_aged_red_neon_tubing_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "3933500998c7d1046f79a092d2ccb65b21573216ce139443aafad4f20be18fe4"
+    },
+    {
+      "file": "103_aged_red_neon_tubing_g.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "8674c615c2d84ea4d301834fa2ff4619c8ae928504b2e66a56d81b2e6bae3c73"
+    }
+  ],
+  "source_sha256": "527cb8179a93dc75fc670f8ee2080645199e31b1ffe84c5601be491d34f3a14a",
+  "prompt": "Use case: photorealistic-natural. Original square 2048x2048 game-material texture for AGED RED NEON TUBING on a blackened industrial sign backplate. Several evenly spaced horizontal continuous serpentine red glass tubes form parallel lanes joined by neat rounded U bends, repeating modular material pattern with no lettering or symbols. Scarlet-red luminous tube cores are sharply separated from black inactive backplate, darkened tube ends and small dull porcelain clips. Fine grime, weathering and red glass variation. Hyperrealistic grounded Fallout 1-inspired retro-industrial technology. Exact front orthographic view, whole frame occupied by repeatable panel surface, no outside frame. Color and emissive-core information only: NO bloom, NO red cast-light halo on backplate, NO lens glare, NO reflections, NO dramatic shadows, NO vignette, NO perspective, text, logos or borders. Tubes should be continuous coherent glass conduits, not painted stripes."
+}

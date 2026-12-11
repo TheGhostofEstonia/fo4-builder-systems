@@ -1,0 +1,62 @@
+{
+  "asset": "RegressionNeon",
+  "uv": "TW Game UV",
+  "scope": "Evaluated active mesh, all its material slots and visible shader layers",
+  "textures": {
+    "diffuse": "000UPT/RegressionNeon/RegressionNeon_d.dds",
+    "normal": "000UPT/RegressionNeon/RegressionNeon_n.dds",
+    "smoothspec": "000UPT/RegressionNeon/RegressionNeon_s.dds",
+    "glow": "000UPT/RegressionNeon/RegressionNeon_g.dds"
+  },
+  "bgsm": "Data/Materials/000UPT/RegressionNeon.bgsm",
+  "mesh_object": "RegressionNeon | Baked export",
+  "metal_policy": "SPECULAR",
+  "glow_normalization": 3.200000762939453,
+  "emittance_multiplier": 5.600001335144043,
+  "alpha_mode": "CLIP",
+  "alpha_threshold": 100,
+  "resolution": 1024,
+  "nif": {
+    "writer": "PyNifly",
+    "module": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\io_scene_nifly\\pyn\\pynifly.py",
+    "file": "RegressionNeon.nif",
+    "game": "FO4",
+    "root": "BSFadeNode",
+    "shapes": 1,
+    "vertices": 24,
+    "triangles": 12,
+    "material": "materials\\000UPT\\RegressionNeon.bgsm",
+    "textures": {
+      "diffuse": "textures\\000UPT\\RegressionNeon\\RegressionNeon_d.dds",
+      "normal": "textures\\000UPT\\RegressionNeon\\RegressionNeon_n.dds",
+      "smoothspec": "textures\\000UPT\\RegressionNeon\\RegressionNeon_s.dds",
+      "glow": "textures\\000UPT\\RegressionNeon\\RegressionNeon_g.dds"
+    },
+    "coordinate_policy": "World transform baked; native Blender/PyNifly units and orientation",
+    "max_readback_error": {
+      "position": 0.0,
+      "uv": 0.0002294778823852539,
+      "normal": 0.003921627998352051
+    },
+    "verified": true,
+    "collision": false,
+    "scope": "Static render geometry; no collision, rig or animation"
+  },
+  "mesh": "Data/Meshes/000UPT/RegressionNeon/RegressionNeon.nif",
+  "notes": [
+    "NIF, FBX and baked_mesh.blend use the common baked game UV; only NIF is installed in Data/Meshes.",
+    "Static visual mesh only; collision, rigging and CK records are not generated.",
+    "Principled-to-Fallout reflectance is an authoring approximation; inspect in game.",
+    "Glow intensities are baked relatively, then normalized with one BGSM multiplier."
+  ],
+  "installed_files": [
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\nif-export-upgrade\\integration-game\\Data\\Textures\\000UPT\\RegressionNeon\\RegressionNeon_d.DDS",
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\nif-export-upgrade\\integration-game\\Data\\Textures\\000UPT\\RegressionNeon\\RegressionNeon_g.DDS",
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\nif-export-upgrade\\integration-game\\Data\\Textures\\000UPT\\RegressionNeon\\RegressionNeon_n.DDS",
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\nif-export-upgrade\\integration-game\\Data\\Textures\\000UPT\\RegressionNeon\\RegressionNeon_s.DDS",
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\nif-export-upgrade\\integration-game\\Data\\Meshes\\000UPT\\RegressionNeon\\RegressionNeon.nif",
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\nif-export-upgrade\\integration-game\\Data\\Materials\\000UPT\\RegressionNeon.bgsm"
+  ],
+  "game_data_folder": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\nif-export-upgrade\\integration-game\\Data",
+  "archived_authoring_files": []
+}

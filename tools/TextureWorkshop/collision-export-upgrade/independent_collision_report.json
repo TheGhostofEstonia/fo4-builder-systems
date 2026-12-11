@@ -1,0 +1,83 @@
+{
+  "ok": true,
+  "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\000UPT\\001\\001.nif",
+  "sha256": "3386cacd38fe7cbaaa21e05066b4b9a82ec1c9b214aecd7df2ccb836466c8f19",
+  "compared_with": "E:\\000BACKUP\\001_v002\\Data\\Meshes\\000UPT\\001\\001.nif",
+  "render_geometry_uv_normals_materials_unchanged": true,
+  "render_triangles": 84,
+  "collision_triangles": 84,
+  "collision_type": "hknpCompressedMeshShape",
+  "layer": 1,
+  "is_dynamic": false,
+  "root_collision_flags": 0,
+  "body_id": 0,
+  "bsx_havok": true,
+  "reference_bounds": [
+    [
+      -4.999999523162842,
+      -5.0,
+      -0.05000000447034836
+    ],
+    [
+      4.999999523162842,
+      5.0,
+      0.05000000447034836
+    ]
+  ],
+  "collision_bounds": [
+    [
+      -4.999999429602176,
+      -4.9999999510776245,
+      -0.05000000309591996
+    ],
+    [
+      4.9999994143245745,
+      4.99999993529077,
+      0.05000000358130208
+    ]
+  ],
+  "native_mesh_contract": [
+    {
+      "class": "hknpCompressedMeshShape",
+      "relative": 312,
+      "sections": 1,
+      "quads": 84,
+      "top_nodes": 1,
+      "section_nodes": [
+        167
+      ],
+      "key_bits": 8,
+      "max_key": 166,
+      "data_runs": 1,
+      "simd_nodes": 2,
+      "quad_words": 3,
+      "triangle_words": 6
+    }
+  ],
+  "native_material_contract": [
+    {
+      "class": "hknpBSMaterialProperties",
+      "relative": 544,
+      "count": 2,
+      "resolved_array_relative": 576,
+      "native_entry_stride": 24,
+      "property_ids": [
+        62977
+      ]
+    }
+  ],
+  "ray_probes": 289,
+  "open_hole_probes": 25,
+  "solid_probes": 264,
+  "hole_example": {
+    "x": 0.0,
+    "y": 0.0,
+    "solid": false
+  },
+  "solid_example": {
+    "x": -4.7,
+    "y": -4.7,
+    "solid": true
+  },
+  "game_runtime_verified": false
+}

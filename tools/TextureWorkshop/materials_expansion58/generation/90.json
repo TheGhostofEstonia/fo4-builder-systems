@@ -1,0 +1,14 @@
+{
+  "id": "90",
+  "prompt": "Use case: photorealistic-natural. Create original square 2048x2048 game-material base-color scan of CALCIUM DRIP TRAILS on aged charcoal-gray bunker concrete. Pale ivory chalky mineral runoff runs vertically in irregular branching thin streaks, crusty small deposits and faint wet tide boundaries. Restrained concrete pores and dusty aggregate beneath. Hyperrealistic Fallout 1-inspired grounded industrial retrofuturism, believable postapocalyptic age. Flat orthographic straight-on continuous surface fills whole frame under perfectly uniform neutral diffuse lighting. Seamless horizontally and vertically in overall coverage. Only material color, no perspective, cast shadows, baked AO, specular highlights, vignette, borders, text, logos, UI or distinct objects. Mineral film is thin residue, not huge stalactites.",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1fe4e-118c-7283-882e-c6a8db0e08f3\\exec-fb7879f7-3310-4d7a-9cb3-0efc1f0b8199.png",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "engine": "built-in image_gen",
+  "review": "Inspected: subtle pale branching mineral drip trails on concrete, coherent planar diffuse texture.",
+  "artwork_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials_expansion58\\artwork\\90.png",
+  "sha256": "6cbcd430b0dbc1741fa08a1ae19494e00e3f7c794724d421ff324b428e2cb871",
+  "built_in_tool": true
+}

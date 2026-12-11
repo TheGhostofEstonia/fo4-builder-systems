@@ -1,0 +1,55 @@
+{
+  "instance": "191908-01DD84A33220BC8E",
+  "start": {
+    "Copper": 0,
+    "Lead": 0,
+    "Aluminum": 0
+  },
+  "landed-Copper": {
+    "id": "FF000F59",
+    "ore": "Copper",
+    "position": {
+      "x": 360.4219970703125,
+      "y": -898.25732421875,
+      "z": 6.725147724151611
+    }
+  },
+  "landed-Lead": {
+    "id": "FF000F6C",
+    "ore": "Lead",
+    "position": {
+      "x": 45.55657196044922,
+      "y": -880.4678955078125,
+      "z": 4.921842575073242
+    }
+  },
+  "landed-Aluminum": {
+    "id": "FF000F9A",
+    "ore": "Aluminum",
+    "position": {
+      "x": -209.71524047851562,
+      "y": -890.4890747070312,
+      "z": 7.762310028076172
+    }
+  },
+  "after-mining": {
+    "Copper": 0,
+    "Lead": 0,
+    "Aluminum": 0
+  },
+  "took-Copper": {
+    "Copper": 1,
+    "Lead": 0,
+    "Aluminum": 0
+  },
+  "took-Lead": {
+    "Copper": 1,
+    "Lead": 1,
+    "Aluminum": 0
+  },
+  "took-Aluminum": {
+    "Copper": 1,
+    "Lead": 1,
+    "Aluminum": 1
+  }
+}

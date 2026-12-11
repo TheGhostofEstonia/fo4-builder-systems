@@ -1,0 +1,141 @@
+{
+  "id": "13",
+  "stencil_file": "13_chipped_paint.png",
+  "stencil_name": "Chipped paint islands",
+  "material_key": "chipped_paint",
+  "material_name": "Chipped Shelter Enamel",
+  "substrate": "olive enamel paint over steel",
+  "palette": [
+    "#6F7350",
+    "#B2A27B",
+    "#4B4D42"
+  ],
+  "description": "Muted military olive enamel broken into irregular chips, bone primer exposed at thin boundaries, dark steel and orange corrosion at older chips; distinct layered paint thickness.",
+  "resolution": [
+    2048,
+    2048
+  ],
+  "texture_span_m": 0.45,
+  "suggested_relief_range_m": 0.0005,
+  "source_stencil_relief_m": -0.0003,
+  "orientation": "Free rotation",
+  "surface_mode": "opaque",
+  "alpha_mode": "OPAQUE",
+  "alpha_threshold": 0,
+  "two_sided": false,
+  "tiling_intent": "repeatable surface; verify edges before claiming seamless",
+  "roughness_base": 0.65,
+  "roughness_range": [
+    0.48,
+    0.73
+  ],
+  "specular_base": 0.13,
+  "specular_range": [
+    0.059,
+    0.208
+  ],
+  "emittance_multiplier": 0,
+  "maps": {
+    "basecolor": {
+      "encoding": "sRGB RGB; add linear alpha for cutout",
+      "dds": "BC7_UNORM_SRGB",
+      "runtime_slot": "diffuse"
+    },
+    "normal_dx": {
+      "encoding": "linear tangent-space DirectX; +Y down",
+      "dds": "BC5_UNORM",
+      "runtime_slot": "normal"
+    },
+    "smoothspec": {
+      "encoding": "linear R=scalar specular; G=1-roughness; B unused",
+      "dds": "BC5_UNORM",
+      "runtime_slot": "smoothspec"
+    },
+    "height": {
+      "encoding": "linear normalized grayscale, preferably 16-bit PNG",
+      "role": "authoring only; not assigned to generic runtime displacement"
+    },
+    "roughness": {
+      "encoding": "linear grayscale PNG",
+      "role": "authoring; converted into smoothspec G"
+    },
+    "specular": {
+      "encoding": "linear grayscale PNG",
+      "role": "authoring; packed into smoothspec R"
+    }
+  },
+  "map_design_notes": "Separate material regions where possible. Height follows physical relief, never image brightness alone. Normal uses relief and physical span; tune subtly. Specular/roughness follow substrate and weathering, not just global grayscale. All numeric settings are artistic starting points, not measured BRDF values. Intact enamel roughness about 0.5; matte primer about 0.85; exposed steel specular about 0.5; corroded chips 0.05.",
+  "image_prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Muted military olive enamel broken into irregular chips, bone primer exposed at thin boundaries, dark steel and orange corrosion at older chips; distinct layered paint thickness. Palette: #6F7350,#B2A27B,#4B4D42. Opaque full-coverage material; no transparent background. Arrange surface features to repeat naturally at all image boundaries; no central focal object. ",
+  "slug": "13_chipped_paint",
+  "opacity_mode": "OPAQUE",
+  "prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Muted military olive enamel broken into irregular chips, bone primer exposed at thin boundaries, dark steel and orange corrosion at older chips; distinct layered paint thickness. Palette: #6F7350,#B2A27B,#4B4D42. Opaque full-coverage material; no transparent background. Arrange surface features to repeat naturally at all image boundaries; no central focal object. ",
+  "base_roughness": 0.65,
+  "base_specular": 0.13,
+  "relief_amplitude_m": 0.0005,
+  "physical_tile_size_m": 0.45,
+  "family": "metal",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Colored enamel/plaster sits above exposed chips; oxide has fine crust.",
+    "height_min_m": -4.362019808468176e-06,
+    "height_max_m": 0.0003038157301489264,
+    "slope_scale": 1.0,
+    "normal_min_z": 0.9651620984077454,
+    "roughness_range": [
+      0.4825202524662018,
+      0.9599449038505554
+    ],
+    "specular_range": [
+      0.19999998807907104,
+      0.8999999761581421
+    ],
+    "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+    "alpha_coverage_at_128": 1.0,
+    "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+  },
+  "runtime_files": [
+    {
+      "file": "13_chipped_paint_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "1dcf212df1c41c90cfc45b35b377d91b76349a929570ff48c31b893ec083be30"
+    },
+    {
+      "file": "13_chipped_paint_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "f0faeaf8a5c1238cbe45670065ca395e2b7d70589daa118511d955f3c5eccc0a"
+    },
+    {
+      "file": "13_chipped_paint_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "9b7441c6b203f78e7b651da3f214d218b9e06f874e79479c690d0c095cb5f9ac"
+    }
+  ],
+  "source_sha256": "db26581bb6b1d491a9ea914b96931e86935a5a151e06adb3af10d7665889405b"
+}

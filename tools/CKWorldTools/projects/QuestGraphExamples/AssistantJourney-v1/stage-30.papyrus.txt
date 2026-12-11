@@ -1,0 +1,3 @@
+; Quest-context fragment for CKWTAssistantJourney. Review and compile in CK.
+CompleteAllObjectives()
+SetObjectiveDisplayed(50, true)

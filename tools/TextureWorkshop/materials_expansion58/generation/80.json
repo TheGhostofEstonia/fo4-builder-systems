@@ -1,0 +1,12 @@
+{
+  "id": "80",
+  "prompt": "Use case: photorealistic-natural. Asset: square 2048x2048 seamless game-material BASE COLOR texture. Delaminated old plywood face, gray-tan weathered wood grain, irregular peeled and lifted strips of thin veneer revealing alternating crossgrain layers below, dark old adhesive seams, water stains, fine splinters and tiny chips. Hyperrealistic abandoned industrial mid-century material inspired by Fallout 1 earthy retrofuturism. Dense continuous flat sheet fills whole image; no lumber stack, objects, perspective or background. Orthographic directly facing material scan, perfectly even neutral diffuse color illumination, minimal relief shading, no cast shadows or specular highlights. Keep neighboring veneer areas coherent and physically believable. Tileable opposite edges, no text, marks, border or watermark.",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1fe4d-dd85-79e0-8c07-8d55d483f507\\exec-6863ffb0-0b46-49a1-a8b5-b18dba3439c5.png",
+  "engine": "built-in image_gen",
+  "review": "Visually inspected for material identity, physically plausible weathering and fullframe surface composition. Some generated relief shading remains.",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "saved_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials_expansion58\\artwork\\80.png"
+}

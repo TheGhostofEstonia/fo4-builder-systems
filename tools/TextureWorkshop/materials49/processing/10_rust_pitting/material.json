@@ -1,0 +1,141 @@
+{
+  "id": "10",
+  "stencil_file": "10_rust_pitting.png",
+  "stencil_name": "Rust pitting",
+  "material_key": "rust_pitting",
+  "material_name": "Pitted Foundry Steel",
+  "substrate": "oxidized carbon steel",
+  "palette": [
+    "#79462B",
+    "#B27643",
+    "#41443C"
+  ],
+  "description": "Dense oxidized steel with irregular rust pits, dark brown oxide crust, powdery orange ochre microgranules and sparse exposed graphite-gray metal flecks.",
+  "resolution": [
+    2048,
+    2048
+  ],
+  "texture_span_m": 0.3,
+  "suggested_relief_range_m": 0.0012,
+  "source_stencil_relief_m": -0.0006,
+  "orientation": "Free rotation",
+  "surface_mode": "opaque",
+  "alpha_mode": "OPAQUE",
+  "alpha_threshold": 0,
+  "two_sided": false,
+  "tiling_intent": "repeatable surface; verify edges before claiming seamless",
+  "roughness_base": 0.84,
+  "roughness_range": [
+    0.67,
+    0.92
+  ],
+  "specular_base": 0.11,
+  "specular_range": [
+    0.05,
+    0.176
+  ],
+  "emittance_multiplier": 0,
+  "maps": {
+    "basecolor": {
+      "encoding": "sRGB RGB; add linear alpha for cutout",
+      "dds": "BC7_UNORM_SRGB",
+      "runtime_slot": "diffuse"
+    },
+    "normal_dx": {
+      "encoding": "linear tangent-space DirectX; +Y down",
+      "dds": "BC5_UNORM",
+      "runtime_slot": "normal"
+    },
+    "smoothspec": {
+      "encoding": "linear R=scalar specular; G=1-roughness; B unused",
+      "dds": "BC5_UNORM",
+      "runtime_slot": "smoothspec"
+    },
+    "height": {
+      "encoding": "linear normalized grayscale, preferably 16-bit PNG",
+      "role": "authoring only; not assigned to generic runtime displacement"
+    },
+    "roughness": {
+      "encoding": "linear grayscale PNG",
+      "role": "authoring; converted into smoothspec G"
+    },
+    "specular": {
+      "encoding": "linear grayscale PNG",
+      "role": "authoring; packed into smoothspec R"
+    }
+  },
+  "map_design_notes": "Separate material regions where possible. Height follows physical relief, never image brightness alone. Normal uses relief and physical span; tune subtly. Specular/roughness follow substrate and weathering, not just global grayscale. All numeric settings are artistic starting points, not measured BRDF values. Rust is rough and weakly specular; exposed steel islands are smoother and stronger. Avoid treating orange rust as metallic.",
+  "image_prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Dense oxidized steel with irregular rust pits, dark brown oxide crust, powdery orange ochre microgranules and sparse exposed graphite-gray metal flecks. Palette: #79462B,#B27643,#41443C. Opaque full-coverage material; no transparent background. Arrange surface features to repeat naturally at all image boundaries; no central focal object. ",
+  "slug": "10_rust_pitting",
+  "opacity_mode": "OPAQUE",
+  "prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Dense oxidized steel with irregular rust pits, dark brown oxide crust, powdery orange ochre microgranules and sparse exposed graphite-gray metal flecks. Palette: #79462B,#B27643,#41443C. Opaque full-coverage material; no transparent background. Arrange surface features to repeat naturally at all image boundaries; no central focal object. ",
+  "base_roughness": 0.84,
+  "base_specular": 0.11,
+  "relief_amplitude_m": 0.0012,
+  "physical_tile_size_m": 0.3,
+  "family": "metal",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Raised oxide crust and local pits, with fine granular flakes.",
+    "height_min_m": -0.00042528004269115627,
+    "height_max_m": 0.00041480170330032706,
+    "slope_scale": 1.0,
+    "normal_min_z": 0.5287327170372009,
+    "roughness_range": [
+      0.7768202424049377,
+      0.9900000095367432
+    ],
+    "specular_range": [
+      0.19999998807907104,
+      0.8999999761581421
+    ],
+    "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+    "alpha_coverage_at_128": 1.0,
+    "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+  },
+  "runtime_files": [
+    {
+      "file": "10_rust_pitting_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "ea3b498d7bf99652acaf49b7b4005154f36e1faf52d66ea01940251397876bc8"
+    },
+    {
+      "file": "10_rust_pitting_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "97a42d81fcbb3d4bbb20c1ada12f835817493423a6eb2ce2873a4d5e03da3ff8"
+    },
+    {
+      "file": "10_rust_pitting_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "4066f86aa73330c629ef067242c2306d32f9681e16b0e6ba2e6cc6d2d5ae917e"
+    }
+  ],
+  "source_sha256": "5e465f20d5926f2c06bc82e3ed0cfb4e701640553773aababcee6a3db241128e"
+}

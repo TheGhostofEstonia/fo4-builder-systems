@@ -1,0 +1,9 @@
+{
+  "duplicate_erase_isolates_material_and_mask": true,
+  "source_files_not_required_for_erase": true,
+  "original_pixels_preserved": true,
+  "shared_canvas_requires_activation": true,
+  "stale_object_canvas_rejected": true,
+  "copied_material_mask_isolated": true,
+  "twelve_mask_loads_add_one_texture": true
+}

@@ -1,0 +1,82 @@
+{
+  "id": "82",
+  "proposal_id": 87,
+  "slug": "82_rotten_fiberboard",
+  "material_key": "rotten_fiberboard",
+  "material_name": "Rotten Fiberboard",
+  "family": "wood",
+  "roughness_base": 0.94,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 0.65,
+  "relief_amplitude_m": 0.004,
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Locally estimated fibers, checks and weave relief; dark stains are suppressed by local rather than absolute brightness.",
+    "relief_range_m": 0.004,
+    "roughness_range": [
+      0.9319999814033508,
+      0.9900000095367432
+    ],
+    "specular_strength_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+  },
+  "runtime_files": [
+    {
+      "file": "82_rotten_fiberboard_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "479b1af7b09ca79690d01670af4d44ef6217d8552cff4353f4b268bdeebb0c09"
+    },
+    {
+      "file": "82_rotten_fiberboard_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "e3bbe72ffa5020ceae6f6ff7807239039ed8c00ac418ed3c3a705e2c8fa8d48a"
+    },
+    {
+      "file": "82_rotten_fiberboard_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "0ac3bc9888018d574c2c588b3101f7320a861f2bfeaf87d48fd532207c61c9eb"
+    }
+  ],
+  "source_sha256": "009de2eb790c37b0d297b4ad822276ec639fee16dfdaebf73a981faedd17e05b",
+  "prompt": "Use case: photorealistic-natural. Asset: original 2048x2048 seamless game-material BASE COLOR texture. Subject: rotten fiberboard sheet, compacted tiny wood fibers swollen and loosened by repeated damp, tan and gray-brown fibrous surface, soft crumbled patches, ragged shallow divots, muted dark olive fungal discoloration and water tide marks. Fine random fiber grain rather than large wood chips or timber grain. Grounded hyperrealistic post-apocalyptic Fallout 1 inspired industrial material, subdued earthy colors. Continuous flat fullframe surface, orthographic material scan, perfectly even neutral diffuse lighting, no dramatic shadows, specular highlights, perspective, labels or borders. All edges tile seamlessly."
+}

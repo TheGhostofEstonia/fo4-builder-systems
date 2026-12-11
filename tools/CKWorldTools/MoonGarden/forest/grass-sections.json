@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "WoodGrass00",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass00.nif",
+    "bounds": [
+      73,
+      83,
+      176,
+      1145,
+      1147,
+      691
+    ],
+    "tile": 0,
+    "pos": [
+      -4480,
+      -4480,
+      0
+    ],
+    "tufts": 205,
+    "triangles": 24900
+  },
+  {
+    "id": "WoodGrass01",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass01.nif",
+    "bounds": [
+      86,
+      -30,
+      180,
+      1163,
+      1146,
+      745
+    ],
+    "tile": 1,
+    "pos": [
+      -4480,
+      -3360,
+      0
+    ],
+    "tufts": 211,
+    "triangles": 25404
+  },
+  {
+    "id": "WoodGrass02",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass02.nif",
+    "bounds": [
+      81,
+      -24,
+      204,
+      1144,
+      1134,
+      763
+    ],
+    "tile": 2,
+    "pos": [
+      -4480,
+      -2240,
+      0
+    ],
+    "tufts": 181,
+    "triangles": 20352
+  },
+  {
+    "id": "WoodGrass03",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass03.nif",
+    "bounds": [
+      77,
+      -8,
+      274,
+      1141,
+      1162,
+      781
+    ],
+    "tile": 3,
+    "pos": [
+      -4480,
+      -1120,
+      0
+    ],
+    "tufts": 199,
+    "triangles": 25182
+  },
+  {
+    "id": "WoodGrass04",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass04.nif",
+    "bounds": [
+      68,
+      -23,
+      172,
+      1138,
+      1139,
+      846
+    ],
+    "tile": 4,
+    "pos": [
+      -4480,
+      0,
+      0
+    ],
+    "tufts": 182,
+    "triangles": 21858
+  },
+  {
+    "id": "WoodGrass05",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass05.nif",
+    "bounds": [
+      67,
+      -40,
+      125,
+      1163,
+      1137,
+      941
+    ],
+    "tile": 5,
+    "pos": [
+      -4480,
+      1120,
+      0
+    ],
+    "tufts": 217,
+    "triangles": 26834
+  },
+  {
+    "id": "WoodGrass06",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass06.nif",
+    "bounds": [
+      68,
+      -26,
+      130,
+      1160,
+      1138,
+      933
+    ],
+    "tile": 6,
+    "pos": [
+      -4480,
+      2240,
+      0
+    ],
+    "tufts": 200,
+    "triangles": 23736
+  },
+  {
+    "id": "WoodGrass07",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass07.nif",
+    "bounds": [
+      80,
+      -32,
+      208,
+      1149,
+      1079,
+      788
+    ],
+    "tile": 7,
+    "pos": [
+      -4480,
+      3360,
+      0
+    ],
+    "tufts": 200,
+    "triangles": 25614
+  },
+  {
+    "id": "WoodGrass10",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass10.nif",
+    "bounds": [
+      -30,
+      73,
+      92,
+      1148,
+      1168,
+      462
+    ],
+    "tile": 8,
+    "pos": [
+      -3360,
+      -4480,
+      0
+    ],
+    "tufts": 211,
+    "triangles": 25632
+  },
+  {
+    "id": "WoodGrass11",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass11.nif",
+    "bounds": [
+      -31,
+      -34,
+      -14,
+      1145,
+      1135,
+      242
+    ],
+    "tile": 9,
+    "pos": [
+      -3360,
+      -3360,
+      0
+    ],
+    "tufts": 223,
+    "triangles": 26382
+  },
+  {
+    "id": "WoodGrass12",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass12.nif",
+    "bounds": [
+      -39,
+      -10,
+      28,
+      1128,
+      1149,
+      285
+    ],
+    "tile": 10,
+    "pos": [
+      -3360,
+      -2240,
+      0
+    ],
+    "tufts": 235,
+    "triangles": 28398
+  },
+  {
+    "id": "WoodGrass13",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass13.nif",
+    "bounds": [
+      -28,
+      -21,
+      -35,
+      1145,
+      1147,
+      360
+    ],
+    "tile": 11,
+    "pos": [
+      -3360,
+      -1120,
+      0
+    ],
+    "tufts": 188,
+    "triangles": 22254
+  },
+  {
+    "id": "WoodGrass14",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass14.nif",
+    "bounds": [
+      -28,
+      -32,
+      -33,
+      1149,
+      1152,
+      262
+    ],
+    "tile": 12,
+    "pos": [
+      -3360,
+      0,
+      0
+    ],
+    "tufts": 240,
+    "triangles": 29106
+  },
+  {
+    "id": "WoodGrass15",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass15.nif",
+    "bounds": [
+      -32,
+      -46,
+      -9,
+      1155,
+      1150,
+      227
+    ],
+    "tile": 13,
+    "pos": [
+      -3360,
+      1120,
+      0
+    ],
+    "tufts": 222,
+    "triangles": 27324
+  },
+  {
+    "id": "WoodGrass16",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass16.nif",
+    "bounds": [
+      -41,
+      -28,
+      -19,
+      1141,
+      1134,
+      216
+    ],
+    "tile": 14,
+    "pos": [
+      -3360,
+      2240,
+      0
+    ],
+    "tufts": 202,
+    "triangles": 24384
+  },
+  {
+    "id": "WoodGrass17",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass17.nif",
+    "bounds": [
+      -43,
+      -31,
+      107,
+      1143,
+      1079,
+      1005
+    ],
+    "tile": 15,
+    "pos": [
+      -3360,
+      3360,
+      0
+    ],
+    "tufts": 215,
+    "triangles": 26422
+  },
+  {
+    "id": "WoodGrass20",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass20.nif",
+    "bounds": [
+      -35,
+      77,
+      156,
+      1146,
+      1143,
+      812
+    ],
+    "tile": 16,
+    "pos": [
+      -2240,
+      -4480,
+      0
+    ],
+    "tufts": 149,
+    "triangles": 18846
+  },
+  {
+    "id": "WoodGrass21",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass21.nif",
+    "bounds": [
+      -37,
+      -32,
+      -15,
+      1151,
+      1151,
+      238
+    ],
+    "tile": 17,
+    "pos": [
+      -2240,
+      -3360,
+      0
+    ],
+    "tufts": 126,
+    "triangles": 15516
+  },
+  {
+    "id": "WoodGrass22",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass22.nif",
+    "bounds": [
+      -50,
+      -30,
+      -34,
+      777,
+      1156,
+      108
+    ],
+    "tile": 18,
+    "pos": [
+      -2240,
+      -2240,
+      0
+    ],
+    "tufts": 94,
+    "triangles": 12126
+  },
+  {
+    "id": "WoodGrass23",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass23.nif",
+    "bounds": [
+      -23,
+      -13,
+      -29,
+      857,
+      1132,
+      129
+    ],
+    "tile": 19,
+    "pos": [
+      -2240,
+      -1120,
+      0
+    ],
+    "tufts": 95,
+    "triangles": 10716
+  },
+  {
+    "id": "WoodGrass24",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass24.nif",
+    "bounds": [
+      -14,
+      -29,
+      -21,
+      1146,
+      1137,
+      118
+    ],
+    "tile": 20,
+    "pos": [
+      -2240,
+      0,
+      0
+    ],
+    "tufts": 178,
+    "triangles": 20164
+  },
+  {
+    "id": "WoodGrass25",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass25.nif",
+    "bounds": [
+      -21,
+      -41,
+      -41,
+      1153,
+      1151,
+      121
+    ],
+    "tile": 21,
+    "pos": [
+      -2240,
+      1120,
+      0
+    ],
+    "tufts": 207,
+    "triangles": 23870
+  },
+  {
+    "id": "WoodGrass26",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass26.nif",
+    "bounds": [
+      -15,
+      -43,
+      -35,
+      1160,
+      1153,
+      271
+    ],
+    "tile": 22,
+    "pos": [
+      -2240,
+      2240,
+      0
+    ],
+    "tufts": 283,
+    "triangles": 33158
+  },
+  {
+    "id": "WoodGrass27",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass27.nif",
+    "bounds": [
+      -32,
+      -33,
+      113,
+      1160,
+      1073,
+      1121
+    ],
+    "tile": 23,
+    "pos": [
+      -2240,
+      3360,
+      0
+    ],
+    "tufts": 242,
+    "triangles": 27710
+  },
+  {
+    "id": "WoodGrass30",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass30.nif",
+    "bounds": [
+      -20,
+      75,
+      81,
+      1155,
+      1132,
+      839
+    ],
+    "tile": 24,
+    "pos": [
+      -1120,
+      -4480,
+      0
+    ],
+    "tufts": 111,
+    "triangles": 13176
+  },
+  {
+    "id": "WoodGrass31",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass31.nif",
+    "bounds": [
+      -24,
+      -13,
+      -28,
+      1139,
+      876,
+      174
+    ],
+    "tile": 25,
+    "pos": [
+      -1120,
+      -3360,
+      0
+    ],
+    "tufts": 40,
+    "triangles": 4374
+  },
+  {
+    "id": "WoodGrass34",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass34.nif",
+    "bounds": [
+      2,
+      282,
+      -40,
+      1149,
+      1136,
+      47
+    ],
+    "tile": 28,
+    "pos": [
+      -1120,
+      0,
+      0
+    ],
+    "tufts": 83,
+    "triangles": 9898
+  },
+  {
+    "id": "WoodGrass35",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass35.nif",
+    "bounds": [
+      -14,
+      -17,
+      -41,
+      1126,
+      1169,
+      103
+    ],
+    "tile": 29,
+    "pos": [
+      -1120,
+      1120,
+      0
+    ],
+    "tufts": 192,
+    "triangles": 21156
+  },
+  {
+    "id": "WoodGrass36",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass36.nif",
+    "bounds": [
+      -39,
+      -30,
+      -40,
+      1138,
+      1162,
+      256
+    ],
+    "tile": 30,
+    "pos": [
+      -1120,
+      2240,
+      0
+    ],
+    "tufts": 222,
+    "triangles": 25274
+  },
+  {
+    "id": "WoodGrass37",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass37.nif",
+    "bounds": [
+      -30,
+      -24,
+      55,
+      1153,
+      1085,
+      899
+    ],
+    "tile": 31,
+    "pos": [
+      -1120,
+      3360,
+      0
+    ],
+    "tufts": 270,
+    "triangles": 29410
+  },
+  {
+    "id": "WoodGrass40",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass40.nif",
+    "bounds": [
+      -34,
+      75,
+      55,
+      1119,
+      1119,
+      756
+    ],
+    "tile": 32,
+    "pos": [
+      0,
+      -4480,
+      0
+    ],
+    "tufts": 108,
+    "triangles": 12342
+  },
+  {
+    "id": "WoodGrass41",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass41.nif",
+    "bounds": [
+      -23,
+      -2,
+      -26,
+      1124,
+      750,
+      101
+    ],
+    "tile": 33,
+    "pos": [
+      0,
+      -3360,
+      0
+    ],
+    "tufts": 29,
+    "triangles": 3498
+  },
+  {
+    "id": "WoodGrass44",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass44.nif",
+    "bounds": [
+      -15,
+      278,
+      -36,
+      801,
+      1146,
+      62
+    ],
+    "tile": 36,
+    "pos": [
+      0,
+      0,
+      0
+    ],
+    "tufts": 93,
+    "triangles": 9776
+  },
+  {
+    "id": "WoodGrass45",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass45.nif",
+    "bounds": [
+      -26,
+      -16,
+      -41,
+      1150,
+      1163,
+      106
+    ],
+    "tile": 37,
+    "pos": [
+      0,
+      1120,
+      0
+    ],
+    "tufts": 138,
+    "triangles": 15112
+  },
+  {
+    "id": "WoodGrass46",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass46.nif",
+    "bounds": [
+      -20,
+      -8,
+      -40,
+      1138,
+      1155,
+      151
+    ],
+    "tile": 38,
+    "pos": [
+      0,
+      2240,
+      0
+    ],
+    "tufts": 188,
+    "triangles": 21268
+  },
+  {
+    "id": "WoodGrass47",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass47.nif",
+    "bounds": [
+      -54,
+      -18,
+      -33,
+      1146,
+      1080,
+      508
+    ],
+    "tile": 39,
+    "pos": [
+      0,
+      3360,
+      0
+    ],
+    "tufts": 261,
+    "triangles": 28906
+  },
+  {
+    "id": "WoodGrass50",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass50.nif",
+    "bounds": [
+      -17,
+      69,
+      43,
+      1148,
+      1148,
+      741
+    ],
+    "tile": 40,
+    "pos": [
+      1120,
+      -4480,
+      0
+    ],
+    "tufts": 164,
+    "triangles": 19644
+  },
+  {
+    "id": "WoodGrass51",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass51.nif",
+    "bounds": [
+      -6,
+      -37,
+      -20,
+      1149,
+      1102,
+      218
+    ],
+    "tile": 41,
+    "pos": [
+      1120,
+      -3360,
+      0
+    ],
+    "tufts": 127,
+    "triangles": 15258
+  },
+  {
+    "id": "WoodGrass52",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass52.nif",
+    "bounds": [
+      282,
+      -11,
+      -36,
+      1130,
+      1145,
+      125
+    ],
+    "tile": 42,
+    "pos": [
+      1120,
+      -2240,
+      0
+    ],
+    "tufts": 74,
+    "triangles": 8880
+  },
+  {
+    "id": "WoodGrass53",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass53.nif",
+    "bounds": [
+      272,
+      -6,
+      -36,
+      1155,
+      1145,
+      108
+    ],
+    "tile": 43,
+    "pos": [
+      1120,
+      -1120,
+      0
+    ],
+    "tufts": 111,
+    "triangles": 12738
+  },
+  {
+    "id": "WoodGrass54",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass54.nif",
+    "bounds": [
+      175,
+      -23,
+      -40,
+      1144,
+      1142,
+      122
+    ],
+    "tile": 44,
+    "pos": [
+      1120,
+      0,
+      0
+    ],
+    "tufts": 150,
+    "triangles": 17472
+  },
+  {
+    "id": "WoodGrass55",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass55.nif",
+    "bounds": [
+      -24,
+      -32,
+      -36,
+      1141,
+      1122,
+      135
+    ],
+    "tile": 45,
+    "pos": [
+      1120,
+      1120,
+      0
+    ],
+    "tufts": 231,
+    "triangles": 26876
+  },
+  {
+    "id": "WoodGrass56",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass56.nif",
+    "bounds": [
+      -34,
+      -20,
+      -29,
+      1128,
+      1151,
+      150
+    ],
+    "tile": 46,
+    "pos": [
+      1120,
+      2240,
+      0
+    ],
+    "tufts": 301,
+    "triangles": 36118
+  },
+  {
+    "id": "WoodGrass57",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass57.nif",
+    "bounds": [
+      -17,
+      -26,
+      64,
+      1123,
+      1073,
+      661
+    ],
+    "tile": 47,
+    "pos": [
+      1120,
+      3360,
+      0
+    ],
+    "tufts": 241,
+    "triangles": 27160
+  },
+  {
+    "id": "WoodGrass60",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass60.nif",
+    "bounds": [
+      -32,
+      73,
+      192,
+      1151,
+      1132,
+      1066
+    ],
+    "tile": 48,
+    "pos": [
+      2240,
+      -4480,
+      0
+    ],
+    "tufts": 202,
+    "triangles": 25740
+  },
+  {
+    "id": "WoodGrass61",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass61.nif",
+    "bounds": [
+      -31,
+      -38,
+      -20,
+      1134,
+      1153,
+      286
+    ],
+    "tile": 49,
+    "pos": [
+      2240,
+      -3360,
+      0
+    ],
+    "tufts": 216,
+    "triangles": 26496
+  },
+  {
+    "id": "WoodGrass62",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass62.nif",
+    "bounds": [
+      -28,
+      -28,
+      -37,
+      1157,
+      1158,
+      233
+    ],
+    "tile": 50,
+    "pos": [
+      2240,
+      -2240,
+      0
+    ],
+    "tufts": 201,
+    "triangles": 24792
+  },
+  {
+    "id": "WoodGrass63",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass63.nif",
+    "bounds": [
+      -30,
+      -13,
+      -16,
+      1139,
+      1157,
+      219
+    ],
+    "tile": 51,
+    "pos": [
+      2240,
+      -1120,
+      0
+    ],
+    "tufts": 210,
+    "triangles": 25758
+  },
+  {
+    "id": "WoodGrass64",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass64.nif",
+    "bounds": [
+      -32,
+      -29,
+      -7,
+      1159,
+      1147,
+      195
+    ],
+    "tile": 52,
+    "pos": [
+      2240,
+      0,
+      0
+    ],
+    "tufts": 202,
+    "triangles": 23172
+  },
+  {
+    "id": "WoodGrass65",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass65.nif",
+    "bounds": [
+      -29,
+      -35,
+      -31,
+      1133,
+      1136,
+      321
+    ],
+    "tile": 53,
+    "pos": [
+      2240,
+      1120,
+      0
+    ],
+    "tufts": 234,
+    "triangles": 28680
+  },
+  {
+    "id": "WoodGrass66",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass66.nif",
+    "bounds": [
+      -31,
+      -20,
+      1,
+      1134,
+      1151,
+      313
+    ],
+    "tile": 54,
+    "pos": [
+      2240,
+      2240,
+      0
+    ],
+    "tufts": 206,
+    "triangles": 24328
+  },
+  {
+    "id": "WoodGrass67",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass67.nif",
+    "bounds": [
+      -24,
+      -26,
+      114,
+      1143,
+      1087,
+      814
+    ],
+    "tile": 55,
+    "pos": [
+      2240,
+      3360,
+      0
+    ],
+    "tufts": 209,
+    "triangles": 26744
+  },
+  {
+    "id": "WoodGrass70",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass70.nif",
+    "bounds": [
+      -21,
+      81,
+      267,
+      1034,
+      1157,
+      1121
+    ],
+    "tile": 56,
+    "pos": [
+      3360,
+      -4480,
+      0
+    ],
+    "tufts": 173,
+    "triangles": 22542
+  },
+  {
+    "id": "WoodGrass71",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass71.nif",
+    "bounds": [
+      -25,
+      -15,
+      222,
+      1029,
+      1122,
+      986
+    ],
+    "tile": 57,
+    "pos": [
+      3360,
+      -3360,
+      0
+    ],
+    "tufts": 152,
+    "triangles": 17682
+  },
+  {
+    "id": "WoodGrass72",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass72.nif",
+    "bounds": [
+      -13,
+      -34,
+      160,
+      1010,
+      1158,
+      605
+    ],
+    "tile": 58,
+    "pos": [
+      3360,
+      -2240,
+      0
+    ],
+    "tufts": 229,
+    "triangles": 28860
+  },
+  {
+    "id": "WoodGrass73",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass73.nif",
+    "bounds": [
+      -33,
+      -12,
+      94,
+      1010,
+      1149,
+      473
+    ],
+    "tile": 59,
+    "pos": [
+      3360,
+      -1120,
+      0
+    ],
+    "tufts": 160,
+    "triangles": 18648
+  },
+  {
+    "id": "WoodGrass74",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass74.nif",
+    "bounds": [
+      -23,
+      -19,
+      88,
+      1071,
+      1153,
+      891
+    ],
+    "tile": 60,
+    "pos": [
+      3360,
+      0,
+      0
+    ],
+    "tufts": 211,
+    "triangles": 26124
+  },
+  {
+    "id": "WoodGrass75",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass75.nif",
+    "bounds": [
+      -23,
+      -29,
+      166,
+      1077,
+      1150,
+      1104
+    ],
+    "tile": 61,
+    "pos": [
+      3360,
+      1120,
+      0
+    ],
+    "tufts": 202,
+    "triangles": 24660
+  },
+  {
+    "id": "WoodGrass76",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass76.nif",
+    "bounds": [
+      -35,
+      -21,
+      214,
+      1062,
+      1154,
+      1101
+    ],
+    "tile": 62,
+    "pos": [
+      3360,
+      2240,
+      0
+    ],
+    "tufts": 178,
+    "triangles": 21402
+  },
+  {
+    "id": "WoodGrass77",
+    "mesh": "MoonGarden\\Forest\\Grass\\WoodGrass77.nif",
+    "bounds": [
+      -29,
+      -23,
+      238,
+      1067,
+      1079,
+      1005
+    ],
+    "tile": 63,
+    "pos": [
+      3360,
+      3360,
+      0
+    ],
+    "tufts": 182,
+    "triangles": 21900
+  }
+]

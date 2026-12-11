@@ -1,0 +1,396 @@
+{
+  "schema": 1,
+  "plugin": "UPTLastDelivery.esp",
+  "quest": "UPTLastDelivery",
+  "compiler_run": true,
+  "native_records_created": true,
+  "gameplay_verified": false,
+  "references": [
+    {
+      "master": "UPTLastDelivery.esp",
+      "local_id": "000811",
+      "signature": "ACHR"
+    },
+    {
+      "master": "UPTLastDelivery.esp",
+      "local_id": "000815",
+      "signature": "ACHR"
+    },
+    {
+      "master": "UPTLastDelivery.esp",
+      "local_id": "000883",
+      "signature": "REFR"
+    },
+    {
+      "master": "UPTLastDelivery.esp",
+      "local_id": "000885",
+      "signature": "REFR"
+    },
+    {
+      "master": "UPTLastDelivery.esp",
+      "local_id": "000888",
+      "signature": "REFR"
+    },
+    {
+      "master": "UPTLastDelivery.esp",
+      "local_id": "000886",
+      "signature": "MISC"
+    },
+    {
+      "master": "UPTLastDelivery.esp",
+      "local_id": "00088D",
+      "signature": "KEYM"
+    },
+    {
+      "master": "UPTLastDelivery.esp",
+      "local_id": "00088E",
+      "signature": "MISC"
+    },
+    {
+      "master": "UPTLastDelivery.esp",
+      "local_id": "B3DF8F",
+      "signature": "PACK"
+    },
+    {
+      "master": "Fallout4.esm",
+      "local_id": "000014",
+      "signature": "PLYR",
+      "editor_id": "PlayerRef",
+      "engine_singleton": true
+    },
+    {
+      "master": "Fallout4.esm",
+      "local_id": "04BE7A",
+      "signature": "REFR",
+      "editor_id": "SanctuaryLocationCenterMarker"
+    },
+    {
+      "master": "Fallout4.esm",
+      "local_id": "002CB0",
+      "signature": "PACK",
+      "editor_id": "Travel"
+    }
+  ],
+  "contacts": [
+    {
+      "actor": "UPTLDIvo",
+      "npc": 16779280,
+      "reference": 16779281,
+      "base": 202810,
+      "anchor": "SanctuaryLocationCenterMarker",
+      "position": [
+        -81800.125,
+        87716.40625,
+        7703.283203125,
+        0.0,
+        -0.0,
+        2.650003671646118
+      ],
+      "respawn": false
+    },
+    {
+      "actor": "UPTLDWard",
+      "npc": 16779284,
+      "reference": 16779285,
+      "base": 202810,
+      "anchor": "SanctuaryLocationCenterMarker",
+      "position": [
+        -81755.125,
+        87320.40625,
+        7699.283203125,
+        0.0,
+        -0.0,
+        2.650003671646118
+      ],
+      "respawn": false
+    },
+    {
+      "prop": "UPTLDTruckRef",
+      "reference": 16779393,
+      "position": [
+        -81988.125,
+        87522.40625,
+        7700.283203125,
+        0,
+        0,
+        0.0
+      ],
+      "anchor": "SanctuaryLocationCenterMarker"
+    },
+    {
+      "prop": "UPTLDManifestRef",
+      "reference": 16779395,
+      "position": [
+        -81988.125,
+        87638.40625,
+        7784.283203125,
+        0,
+        0,
+        0.24434609527920614
+      ],
+      "anchor": "SanctuaryLocationCenterMarker"
+    },
+    {
+      "prop": "UPTLDGateRef",
+      "reference": 16779397,
+      "position": [
+        -81710.125,
+        87354.40625,
+        7695.283203125,
+        0,
+        0,
+        0.4363323129985824
+      ],
+      "anchor": "SanctuaryLocationCenterMarker"
+    },
+    {
+      "prop": "UPTLDCaseRef",
+      "reference": 16779400,
+      "position": [
+        -81770.125,
+        87722.40625,
+        7700.283203125,
+        0,
+        0,
+        0.5235987755982988
+      ],
+      "anchor": "SanctuaryLocationCenterMarker"
+    },
+    {
+      "prop": "UPTLDGlassA",
+      "reference": 16779402,
+      "position": [
+        -81902.125,
+        87692.40625,
+        7699.283203125,
+        0,
+        0,
+        0.5759586531581288
+      ],
+      "anchor": "SanctuaryLocationCenterMarker"
+    },
+    {
+      "prop": "UPTLDGlassB",
+      "reference": 16779403,
+      "position": [
+        -81866.125,
+        87700.40625,
+        7700.283203125,
+        0,
+        0,
+        1.6580627893946132
+      ],
+      "anchor": "SanctuaryLocationCenterMarker"
+    },
+    {
+      "prop": "UPTLDGlassC",
+      "reference": 16779404,
+      "position": [
+        -81830.125,
+        87707.40625,
+        7700.283203125,
+        0,
+        0,
+        2.897246558310587
+      ],
+      "anchor": "SanctuaryLocationCenterMarker"
+    }
+  ],
+  "events": [],
+  "kill_groups": [],
+  "rewards": [],
+  "patterns": {
+    "deliveries": [
+      {
+        "id": "ClinicStock",
+        "player_alias": 0,
+        "recipient_alias": 2,
+        "item": 16779398,
+        "count": 1,
+        "requires_stage": 30,
+        "ready_stage": 35,
+        "stage": 60
+      }
+    ],
+    "escorts": [
+      {
+        "id": "WalkHome",
+        "alias": 1,
+        "destination": 310906,
+        "requires_stage": 40,
+        "stage": 45,
+        "fail_stage": 44,
+        "timeout_seconds": 150,
+        "arrival_distance": 110,
+        "speed": 0.5
+      }
+    ],
+    "defenses": [],
+    "conversations": [
+      {
+        "id": "Ivo",
+        "alias": 1,
+        "nodes": [
+          {
+            "local_id": 2304,
+            "requires_stage": 10,
+            "title": "Ivo Reed",
+            "text": "Ivo has wrapped his cut hand in a delivery slip. “I sold two bundles three weeks ago. I signed for six so the clinic wouldn't send anyone after me. I nearly had the money to buy them back. Then the axle went.” He pushes the last case toward you. “What do I tell Ward?”",
+            "choices": [
+              {
+                "text": "Give me the case. Ward gets the signed manifest.",
+                "stage": 30
+              },
+              {
+                "text": "Pick it up. You can tell Ward yourself.",
+                "stage": 40
+              }
+            ]
+          },
+          {
+            "local_id": 2305,
+            "requires_stage": 85,
+            "title": "First run of the morning",
+            "text": "Ivo turns the truck keys over in his palm. “Ward counted out my first load herself. She'll count it again when I get back.” He opens his book to a clean page. This time there are two lines for signatures.",
+            "choices": [
+              {
+                "text": "Sign as witness.",
+                "stage": 110
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Ward",
+        "alias": 2,
+        "nodes": [
+          {
+            "local_id": 2306,
+            "requires_stage": 45,
+            "title": "The receiving gate",
+            "text": "Ivo puts the case between his boots. “Four bundles left. I sold the other two.” Ward cuts the seal and counts in silence. “Four,” she says. “The clinic gets all four. Now write down what you just told me.”",
+            "choices": [
+              {
+                "text": "Witness the handover.",
+                "stage": 65
+              }
+            ]
+          },
+          {
+            "local_id": 2307,
+            "requires_stage": 80,
+            "title": "First run of the morning",
+            "text": "Ward has threaded the GAZ keys through her belt. Ivo's name is still on the roster, under unloading. “He'll work off the shortage,” she says. “But he doesn't sign his own receipts anymore.”",
+            "choices": [
+              {
+                "text": "Countersign the clinic ledger.",
+                "stage": 100
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "files": {
+    "Scripts/Start_UPTLDManifest.pex": {
+      "source": "compiled/Start_UPTLDManifest.pex",
+      "sha256": "cc18bf745e7e23555f3e05e761dc95030f925cd29c9b202ffc18bb70a18bdfd1"
+    },
+    "Scripts/Source/User/Start_UPTLDManifest.psc": {
+      "source": "source/Start_UPTLDManifest.psc",
+      "sha256": "c41609c81a12782ad9cb2f3b74c60c6f746dfe7423b572104e0ab84240437c05"
+    },
+    "Scripts/Start_UPTLDGateBoard.pex": {
+      "source": "compiled/Start_UPTLDGateBoard.pex",
+      "sha256": "1a4f2890016a3272674bf289521a198a140b320e3aa4cac8c62e11d31c9d0589"
+    },
+    "Scripts/Source/User/Start_UPTLDGateBoard.psc": {
+      "source": "source/Start_UPTLDGateBoard.psc",
+      "sha256": "d5a2280a687ea512e96902f6142430c9c85abe1f093ed588d2abebe1f0457ba6"
+    },
+    "Scripts/CKWT_UPTLastDelivery_52194a9d_Q.pex": {
+      "source": "compiled/CKWT_UPTLastDelivery_52194a9d_Q.pex",
+      "sha256": "9d19419966ced92183372b617c5cc8657f137ec1bca4948ee1dd446750a64c46"
+    },
+    "Scripts/Source/User/CKWT_UPTLastDelivery_52194a9d_Q.psc": {
+      "source": "source/CKWT_UPTLastDelivery_52194a9d_Q.psc",
+      "sha256": "a44b1c12625dae08384dcbd1f3a251826428c6bae0833f4d564885b936771b87"
+    },
+    "Scripts/CKWT_UPTLastDelivery_52194a9d_I1621.pex": {
+      "source": "compiled/CKWT_UPTLastDelivery_52194a9d_I1621.pex",
+      "sha256": "7ede26c043f69db4267d422258fc7b87df3f29cc8a09f23300fa43be31f4fc18"
+    },
+    "Scripts/Source/User/CKWT_UPTLastDelivery_52194a9d_I1621.psc": {
+      "source": "source/CKWT_UPTLastDelivery_52194a9d_I1621.psc",
+      "sha256": "c1c6fca39bd90c0fb8be90c1903ffcd427d0f126a4858af196b8c170736b6610"
+    },
+    "Scripts/CKWT_UPTLastDelivery_52194a9d_D032c.pex": {
+      "source": "compiled/CKWT_UPTLastDelivery_52194a9d_D032c.pex",
+      "sha256": "3e704b6910829d4a864667b23eaebde6daf8125ca44a09286b8b342c13925f9e"
+    },
+    "Scripts/Source/User/CKWT_UPTLastDelivery_52194a9d_D032c.psc": {
+      "source": "source/CKWT_UPTLastDelivery_52194a9d_D032c.psc",
+      "sha256": "cc28679e303720bfbb083056eb5d8f3299544ce2677fee03312abbd272fd3c97"
+    },
+    "Scripts/CKWT_UPTLastDelivery_52194a9d_E2f4d.pex": {
+      "source": "compiled/CKWT_UPTLastDelivery_52194a9d_E2f4d.pex",
+      "sha256": "cb111049bfdb3d884dfea810a512a594b793a69ada2f810ca313582726370ce9"
+    },
+    "Scripts/Source/User/CKWT_UPTLastDelivery_52194a9d_E2f4d.psc": {
+      "source": "source/CKWT_UPTLastDelivery_52194a9d_E2f4d.psc",
+      "sha256": "a21f588cbc2aac1a1dfdd3d1d09b340a2217ffa1fb608faef9ba53352b1e5807"
+    },
+    "Scripts/CKWT_UPTLastDelivery_52194a9d_C5328.pex": {
+      "source": "compiled/CKWT_UPTLastDelivery_52194a9d_C5328.pex",
+      "sha256": "d3a8d34051b6e7321cbe480137fa5a6cff4d8a521687ead1fcbd6ee1ec16264b"
+    },
+    "Scripts/Source/User/CKWT_UPTLastDelivery_52194a9d_C5328.psc": {
+      "source": "source/CKWT_UPTLastDelivery_52194a9d_C5328.psc",
+      "sha256": "02a9616ba0d5748efd0c2eb54586b608014f929d73706833e031e1f067754254"
+    },
+    "Scripts/CKWT_UPTLastDelivery_52194a9d_Ce028.pex": {
+      "source": "compiled/CKWT_UPTLastDelivery_52194a9d_Ce028.pex",
+      "sha256": "1c8dba61d59e0a2d6f6db358240ee04d408c81f4b33f74fe84b8d6896338be0e"
+    },
+    "Scripts/Source/User/CKWT_UPTLastDelivery_52194a9d_Ce028.psc": {
+      "source": "source/CKWT_UPTLastDelivery_52194a9d_Ce028.psc",
+      "sha256": "4641115c9883e0660fb3219e483d677cd19d3b1d682025c5112d6067d1a548a1"
+    },
+    "UPTLastDelivery.esp": {
+      "source": "UPTLastDelivery.esp",
+      "sha256": "6efce4dba6390f88971373cba76fbb56e670c8a4b40a29dc3753cc3b0d4ab75a"
+    }
+  },
+  "travel_packages": [
+    {
+      "form": 28565391,
+      "editor_id": "CKWTTravel_52194a9d_WalkHome",
+      "alias": 1,
+      "destination": 310906,
+      "requires_stage": 40,
+      "radius": 55,
+      "preferred_speed": 1
+    }
+  ],
+  "replace_installed": {
+    "Scripts/Start_UPTLDManifest.pex": "3c6e50ea6f541746d3b1bc68518c77b7ce43e31604253942b162ac3f3b794f8c",
+    "Scripts/Source/User/Start_UPTLDManifest.psc": "c41609c81a12782ad9cb2f3b74c60c6f746dfe7423b572104e0ab84240437c05",
+    "Scripts/Start_UPTLDGateBoard.pex": "0c6961c90f72d5626fc00fc58d6b0ee632b275df15d3d184619b3bf9db0b0517",
+    "Scripts/Source/User/Start_UPTLDGateBoard.psc": "d5a2280a687ea512e96902f6142430c9c85abe1f093ed588d2abebe1f0457ba6",
+    "Scripts/CKWT_UPTLastDelivery_52194a9d_Q.pex": "61e69f89135df4addda9a7c2fef326e1d44be068a0c3c1d03bfee49bca7f77a6",
+    "Scripts/Source/User/CKWT_UPTLastDelivery_52194a9d_Q.psc": "b222784a71bfe2488b1bff78556938fce413eb0251bdc2351011fa8815efba7a",
+    "Scripts/CKWT_UPTLastDelivery_52194a9d_I1621.pex": "07737a0df62bfa380c76a269cc18dd23e1801220fcdef399a563bb3a83543262",
+    "Scripts/Source/User/CKWT_UPTLastDelivery_52194a9d_I1621.psc": "c1c6fca39bd90c0fb8be90c1903ffcd427d0f126a4858af196b8c170736b6610",
+    "Scripts/CKWT_UPTLastDelivery_52194a9d_D032c.pex": "12ea34dd02b752389920744116a19345b323296c321b34fa349b893e64f57a55",
+    "Scripts/Source/User/CKWT_UPTLastDelivery_52194a9d_D032c.psc": "cc28679e303720bfbb083056eb5d8f3299544ce2677fee03312abbd272fd3c97",
+    "Scripts/CKWT_UPTLastDelivery_52194a9d_E2f4d.pex": "2f26ae817c7aa7948ff7a805ce730a48462c396cd17dfaf6e54d5e69d1421a80",
+    "Scripts/Source/User/CKWT_UPTLastDelivery_52194a9d_E2f4d.psc": "a21f588cbc2aac1a1dfdd3d1d09b340a2217ffa1fb608faef9ba53352b1e5807",
+    "Scripts/CKWT_UPTLastDelivery_52194a9d_C5328.pex": "001c9dd1427f5393bc4c1ce9c30828bfde66046adc03eceb3fcc5bb7cc285945",
+    "Scripts/Source/User/CKWT_UPTLastDelivery_52194a9d_C5328.psc": "02a9616ba0d5748efd0c2eb54586b608014f929d73706833e031e1f067754254",
+    "Scripts/CKWT_UPTLastDelivery_52194a9d_Ce028.pex": "5f712c96c7a061e00262bbbd9a9bd9fd7eafbcf39a06918db7716755ee28259f",
+    "Scripts/Source/User/CKWT_UPTLastDelivery_52194a9d_Ce028.psc": "4641115c9883e0660fb3219e483d677cd19d3b1d682025c5112d6067d1a548a1",
+    "UPTLastDelivery.esp": "6efce4dba6390f88971373cba76fbb56e670c8a4b40a29dc3753cc3b0d4ab75a"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "name": "Native conversation setup",
+  "quest": "CKWTPatternConversation",
+  "requires": [
+    {
+      "path": "/stage",
+      "equals": 0
+    },
+    {
+      "path": "/completed",
+      "equals": false
+    }
+  ],
+  "steps": [
+    {
+      "label": "Travel to Mara",
+      "action": {
+        "kind": "travel_alias",
+        "alias": 1
+      }
+    },
+    {
+      "label": "Start choice quest",
+      "action": {
+        "kind": "set_stage",
+        "stage": 10
+      }
+    },
+    {
+      "label": "Talk objective ready",
+      "wait": [
+        {
+          "path": "/stage",
+          "equals": 10
+        },
+        {
+          "path": "/objectives/10/displayed",
+          "equals": true
+        },
+        {
+          "path": "/aliases/1/filled",
+          "equals": true
+        }
+      ],
+      "timeout": 20
+    }
+  ]
+}

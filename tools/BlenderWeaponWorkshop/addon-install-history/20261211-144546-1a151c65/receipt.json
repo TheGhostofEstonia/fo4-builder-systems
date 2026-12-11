@@ -1,0 +1,42 @@
+{
+  "label": "Install Fallout 4 Weapon Workshop",
+  "state": "installed",
+  "files": [
+    {
+      "path": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\fo4_weapon_workshop\\gun.py",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "2bfe68a1abf724e3bc7a0304c278610221d552b7b7062196a26b4d0005398f8d"
+    },
+    {
+      "path": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\fo4_weapon_workshop\\gun_ui.py",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "f4f813287a5cac7bdd4798b5cadc75b3160df689fa45fada4e0e50797d705004"
+    },
+    {
+      "path": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\fo4_weapon_workshop\\nifpatch.py",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "a1ef07e21835483f4988469cf8228368462ba095c80cb40af07d0923f0b47da6"
+    },
+    {
+      "path": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\fo4_weapon_workshop\\slag_example.py",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "4c0a4275da19e69ae0065657d2e597087bab03c9d7bcce6488ddbbdaaaaac327"
+    },
+    {
+      "path": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\fo4_weapon_workshop\\slag_fx.py",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "2e9042a3866ed8da4fcfee27bb33298b11e237d35211fef98cb67331f80c869b"
+    },
+    {
+      "path": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\fo4_weapon_workshop\\__init__.py",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\addon-install-history\\20261211-144546-1a151c65\\5.before",
+      "before_sha256": "687e18a2ea23e43333de165cb1cc0be6e66cdec4b702fe9d34c2264307fddbd0",
+      "after_sha256": "a0b8dc7cb033e3596f0705da28b96844776500825250c265df70d8c38795e306"
+    }
+  ]
+}

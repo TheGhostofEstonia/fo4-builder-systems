@@ -1,0 +1,2153 @@
+{
+  "pack": "Material detail and post-apocalyptic stencils",
+  "version": 3,
+  "count": 69,
+  "authorship": "Original procedural scalar fields; no third-party texture data",
+  "notes": "Dimension suggestions are artistic starting points, not measured engineering values. Signed relief: negative=recess, positive=raised. Coverage masks are not measured height maps; use low bump strength. Fixed radial falloff keeps stamps isolated; no seamless tiling claim.",
+  "stencils": [
+    {
+      "id": "01",
+      "file": "01_concrete_spall.png",
+      "name": "Concrete spall",
+      "geometry": "Brittle concrete loses irregular connected flakes; exposed aggregate interrupts the fracture boundary.",
+      "footprint_m": "0.15-0.6 m",
+      "suggested_relief_m": -0.008,
+      "orientation": "Free rotation",
+      "seed": 20262129,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black=protected, white=paint",
+      "sha256": "c0349ca76ede72ad50684bbfc63db8260e660f9eb238cdf95e9dbbf602112c68",
+      "qa": {
+        "active_pixels": 137028,
+        "coverage_fraction": 0.13068008422851562,
+        "soft_pixels": 137028,
+        "maximum": 247,
+        "black_border_px": 32,
+        "unique": true
+      },
+      "material": "concrete_spall",
+      "use": "Brittle concrete loses irregular connected flakes; exposed aggregate interrupts the fracture boundary.",
+      "scale_hint": "0.15-0.6 m",
+      "directional": false,
+      "suggested_depth_m": -0.008,
+      "spacing": 18
+    },
+    {
+      "id": "02",
+      "file": "02_asphalt_fissures.png",
+      "name": "Asphalt fissures",
+      "geometry": "A dominant jagged fissure branches into narrower cracks with granular shoulders.",
+      "footprint_m": "0.5-2 m",
+      "suggested_relief_m": -0.006,
+      "orientation": "Align long fissure with surface stress",
+      "seed": 20263138,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black=protected, white=paint",
+      "sha256": "14e81a781e07b9d290642eb8f4f8bf929c9691c823bf8b20de3101e44597c158",
+      "qa": {
+        "active_pixels": 12409,
+        "coverage_fraction": 0.011834144592285156,
+        "soft_pixels": 12363,
+        "maximum": 255,
+        "black_border_px": 32,
+        "unique": true
+      },
+      "material": "asphalt_fissures",
+      "use": "A dominant jagged fissure branches into narrower cracks with granular shoulders.",
+      "scale_hint": "0.5-2 m",
+      "directional": true,
+      "suggested_depth_m": -0.006,
+      "spacing": 10
+    },
+    {
+      "id": "03",
+      "file": "03_plaster_peeling.png",
+      "name": "Plaster peeling",
+      "geometry": "Thin plaster detaches in broad irregular flakes joined by hairline fractures.",
+      "footprint_m": "0.2-0.8 m",
+      "suggested_relief_m": -0.0015,
+      "orientation": "Free rotation",
+      "seed": 20264147,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black=protected, white=paint",
+      "sha256": "467c8f3a2594e53c82d885e03e5d88abd78fe3482452f7b921f137efceb43147",
+      "qa": {
+        "active_pixels": 128598,
+        "coverage_fraction": 0.12264060974121094,
+        "soft_pixels": 127694,
+        "maximum": 255,
+        "black_border_px": 32,
+        "unique": true
+      },
+      "material": "plaster_peeling",
+      "use": "Thin plaster detaches in broad irregular flakes joined by hairline fractures.",
+      "scale_hint": "0.2-0.8 m",
+      "directional": false,
+      "suggested_depth_m": -0.0015,
+      "spacing": 18
+    },
+    {
+      "id": "04",
+      "file": "04_brick_mortar.png",
+      "name": "Brick mortar fractures",
+      "geometry": "Staggered bed and head joints follow masonry bond; small cracks propagate from mortar into brick.",
+      "footprint_m": "1.2-2 m",
+      "suggested_relief_m": -0.004,
+      "orientation": "Keep horizontal joints level; turn off random rotation",
+      "seed": 20265156,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black=protected, white=paint",
+      "sha256": "c9bad1f4ff26f577d337bcb3e3071f0dd90b120bf631546033eb238a29dbbe10",
+      "qa": {
+        "active_pixels": 60533,
+        "coverage_fraction": 0.05772876739501953,
+        "soft_pixels": 26301,
+        "maximum": 255,
+        "black_border_px": 32,
+        "unique": true
+      },
+      "material": "brick_mortar",
+      "use": "Staggered bed and head joints follow masonry bond; small cracks propagate from mortar into brick.",
+      "scale_hint": "1.2-2 m",
+      "directional": true,
+      "suggested_depth_m": -0.004,
+      "spacing": 18
+    },
+    {
+      "id": "05",
+      "file": "05_stone_chips.png",
+      "name": "Stone granular chips",
+      "geometry": "Angular mineral fragments leave varied elongated chips rather than round bubbles.",
+      "footprint_m": "0.1-0.5 m",
+      "suggested_relief_m": -0.003,
+      "orientation": "Free rotation",
+      "seed": 20266165,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black=protected, white=paint",
+      "sha256": "030b5f04bdc3a06124c8740213f06df061e9d066e58bd286f19efcaa1d20fe27",
+      "qa": {
+        "active_pixels": 81530,
+        "coverage_fraction": 0.07775306701660156,
+        "soft_pixels": 81530,
+        "maximum": 254,
+        "black_border_px": 32,
+        "unique": true
+      },
+      "material": "stone_chips",
+      "use": "Angular mineral fragments leave varied elongated chips rather than round bubbles.",
+      "scale_hint": "0.1-0.5 m",
+      "directional": false,
+      "suggested_depth_m": -0.003,
+      "spacing": 18
+    },
+    {
+      "id": "06",
+      "file": "06_limestone_pits.png",
+      "name": "Limestone pits",
+      "geometry": "Dissolution creates clustered small pores and larger irregular connected cavities.",
+      "footprint_m": "0.15-0.5 m",
+      "suggested_relief_m": -0.002,
+      "orientation": "Free rotation",
+      "seed": 20267174,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black=protected, white=paint",
+      "sha256": "cde0245f1e94704f74b75083d5d2369a46c9cd07c6bed5facb804d3fa0c9dd0a",
+      "qa": {
+        "active_pixels": 56852,
+        "coverage_fraction": 0.054218292236328125,
+        "soft_pixels": 56852,
+        "maximum": 254,
+        "black_border_px": 32,
+        "unique": true
+      },
+      "material": "limestone_pits",
+      "use": "Dissolution creates clustered small pores and larger irregular connected cavities.",
+      "scale_hint": "0.15-0.5 m",
+      "directional": false,
+      "suggested_depth_m": -0.002,
+      "spacing": 18
+    },
+    {
+      "id": "07",
+      "file": "07_slate_lamina.png",
+      "name": "Slate lamina splits",
+      "geometry": "Closely spaced subparallel cleavages dominate; occasional cross fractures step between layers.",
+      "footprint_m": "0.2-0.8 m",
+      "suggested_relief_m": -0.002,
+      "orientation": "Align cleavage to visible stone strata",
+      "seed": 20268183,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black=protected, white=paint",
+      "sha256": "d30e40fca8b8b02b279a372f8a2bfeced75a3c15fef49483a2e3225b6f64001b",
+      "qa": {
+        "active_pixels": 39297,
+        "coverage_fraction": 0.037476539611816406,
+        "soft_pixels": 38132,
+        "maximum": 255,
+        "black_border_px": 32,
+        "unique": true
+      },
+      "material": "slate_lamina",
+      "use": "Closely spaced subparallel cleavages dominate; occasional cross fractures step between layers.",
+      "scale_hint": "0.2-0.8 m",
+      "directional": true,
+      "suggested_depth_m": -0.002,
+      "spacing": 10
+    },
+    {
+      "id": "08",
+      "file": "08_wood_splits.png",
+      "name": "Wood longitudinal splits",
+      "geometry": "Drying cracks run along fibres with tapered ends, narrow branches and strong directional coherence.",
+      "footprint_m": "0.15-0.7 m",
+      "suggested_relief_m": -0.002,
+      "orientation": "Align vertical stencil grain to timber; disable random rotation",
+      "seed": 20269192,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black=protected, white=paint",
+      "sha256": "f3db469c892af49207185f7407f2f3d30cdcac3e36fffafdbff803ebb914db31",
+      "qa": {
+        "active_pixels": 36490,
+        "coverage_fraction": 0.03479957580566406,
+        "soft_pixels": 35112,
+        "maximum": 255,
+        "black_border_px": 32,
+        "unique": true
+      },
+      "material": "wood_splits",
+      "use": "Drying cracks run along fibres with tapered ends, narrow branches and strong directional coherence.",
+      "scale_hint": "0.15-0.7 m",
+      "directional": true,
+      "suggested_depth_m": -0.002,
+      "spacing": 10
+    },
+    {
+      "id": "09",
+      "file": "09_endgrain_checks.png",
+      "name": "Endgrain checks",
+      "geometry": "Rings remain concentric while drying checks propagate radially, cutting across annual growth.",
+      "footprint_m": "0.1-0.5 m",
+      "suggested_relief_m": -0.002,
+      "orientation": "Centre on cut end of timber; modest rotation only",
+      "seed": 20270201,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black=protected, white=paint",
+      "sha256": "6b7227f53665b08323e6e9557fa748ba41baf3ac81461780f38c4441c76044e1",
+      "qa": {
+        "active_pixels": 32926,
+        "coverage_fraction": 0.03140068054199219,
+        "soft_pixels": 28122,
+        "maximum": 255,
+        "black_border_px": 32,
+        "unique": true
+      },
+      "material": "endgrain_checks",
+      "use": "Rings remain concentric while drying checks propagate radially, cutting across annual growth.",
+      "scale_hint": "0.1-0.5 m",
+      "directional": true,
+      "suggested_depth_m": -0.002,
+      "spacing": 18
+    },
+    {
+      "id": "10",
+      "file": "10_rust_pitting.png",
+      "name": "Rust pitting",
+      "geometry": "Corrosion pits nucleate in clustered sites, then merge into rough irregular patches.",
+      "footprint_m": "0.05-0.3 m",
+      "suggested_relief_m": -0.0006,
+      "orientation": "Free rotation",
+      "seed": 20271210,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black=protected, white=paint",
+      "sha256": "299928006acedd138d95e1d31e9e6a5db08586f6dcfcbfec2652c2473867122c",
+      "qa": {
+        "active_pixels": 83605,
+        "coverage_fraction": 0.07973194122314453,
+        "soft_pixels": 83270,
+        "maximum": 255,
+        "black_border_px": 32,
+        "unique": true
+      },
+      "material": "rust_pitting",
+      "use": "Corrosion pits nucleate in clustered sites, then merge into rough irregular patches.",
+      "scale_hint": "0.05-0.3 m",
+      "directional": false,
+      "suggested_depth_m": -0.0006,
+      "spacing": 18
+    },
+    {
+      "id": "11",
+      "file": "11_metal_scratches.png",
+      "name": "Brushed metal scratches",
+      "geometry": "Fine parallel scoring follows machining direction, with sparse deeper cross scratches.",
+      "footprint_m": "0.03-0.25 m",
+      "suggested_relief_m": -0.00015,
+      "orientation": "Align brushing direction; disable random rotation",
+      "seed": 20272219,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black=protected, white=paint",
+      "sha256": "4b579c32231e92a456c55209bfde097e11e7663646cd623b61b14b34a3c8553e",
+      "qa": {
+        "active_pixels": 61856,
+        "coverage_fraction": 0.058990478515625,
+        "soft_pixels": 60603,
+        "maximum": 255,
+        "black_border_px": 32,
+        "unique": true
+      },
+      "material": "metal_scratches",
+      "use": "Fine parallel scoring follows machining direction, with sparse deeper cross scratches.",
+      "scale_hint": "0.03-0.25 m",
+      "directional": true,
+      "suggested_depth_m": -0.00015,
+      "spacing": 10
+    },
+    {
+      "id": "12",
+      "file": "12_hammered_dents.png",
+      "name": "Hammered metal dents",
+      "geometry": "Overlapping shallow hammer strikes form irregular rounded facets with roughly similar tool size.",
+      "footprint_m": "0.1-0.4 m",
+      "suggested_relief_m": -0.001,
+      "orientation": "Free rotation; low brush strength",
+      "seed": 20273228,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black=protected, white=paint",
+      "sha256": "d9ad721ec24958514737d5a84486c491568d253afd68ec1bba2f0a8976141f58",
+      "qa": {
+        "active_pixels": 284102,
+        "coverage_fraction": 0.27094078063964844,
+        "soft_pixels": 284102,
+        "maximum": 252,
+        "black_border_px": 32,
+        "unique": true
+      },
+      "material": "hammered_dents",
+      "use": "Overlapping shallow hammer strikes form irregular rounded facets with roughly similar tool size.",
+      "scale_hint": "0.1-0.4 m",
+      "directional": false,
+      "suggested_depth_m": -0.001,
+      "spacing": 18
+    },
+    {
+      "id": "13",
+      "file": "13_chipped_paint.png",
+      "name": "Chipped paint islands",
+      "geometry": "Coating failure produces small jagged islands with fine satellite losses along their boundaries.",
+      "footprint_m": "0.05-0.4 m",
+      "suggested_relief_m": -0.0003,
+      "orientation": "Free rotation",
+      "seed": 20274237,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black=protected, white=paint",
+      "sha256": "f0841c1e1206667041d0bec3946234d9e02ae9ebbde54ee158422db3b94a8a75",
+      "qa": {
+        "active_pixels": 183787,
+        "coverage_fraction": 0.17527294158935547,
+        "soft_pixels": 183767,
+        "maximum": 255,
+        "black_border_px": 32,
+        "unique": true
+      },
+      "material": "chipped_paint",
+      "use": "Coating failure produces small jagged islands with fine satellite losses along their boundaries.",
+      "scale_hint": "0.05-0.4 m",
+      "directional": false,
+      "suggested_depth_m": -0.0003,
+      "spacing": 18
+    },
+    {
+      "id": "14",
+      "file": "14_ceramic_crazing.png",
+      "name": "Ceramic glaze crazing",
+      "geometry": "Thermal mismatch generates a connected polygonal hairline network, with finer secondary cracks.",
+      "footprint_m": "0.05-0.3 m",
+      "suggested_relief_m": -0.00015,
+      "orientation": "Free rotation; apply sparsely",
+      "seed": 20275246,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black=protected, white=paint",
+      "sha256": "7e991f79da90c95f1b27bbc4276a6c07181a8a12d170ec2ed85a73013ee1d895",
+      "qa": {
+        "active_pixels": 44228,
+        "coverage_fraction": 0.042179107666015625,
+        "soft_pixels": 34353,
+        "maximum": 255,
+        "black_border_px": 32,
+        "unique": true
+      },
+      "material": "ceramic_crazing",
+      "use": "Thermal mismatch generates a connected polygonal hairline network, with finer secondary cracks.",
+      "scale_hint": "0.05-0.3 m",
+      "directional": false,
+      "suggested_depth_m": -0.00015,
+      "spacing": 18
+    },
+    {
+      "id": "15",
+      "file": "15_rubber_cracks.png",
+      "name": "Rubber stress cracks",
+      "geometry": "Aging rubber forms repeated directional checking with short transverse links.",
+      "footprint_m": "0.05-0.3 m",
+      "suggested_relief_m": -0.0006,
+      "orientation": "Orient cracks across expected stretch; disable random rotation",
+      "seed": 20276255,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black=protected, white=paint",
+      "sha256": "2ae42afc20d81d11e49973a366535beaf8ac72169708c3682436dfa8c8333531",
+      "qa": {
+        "active_pixels": 36565,
+        "coverage_fraction": 0.03487110137939453,
+        "soft_pixels": 36418,
+        "maximum": 255,
+        "black_border_px": 32,
+        "unique": true
+      },
+      "material": "rubber_cracks",
+      "use": "Aging rubber forms repeated directional checking with short transverse links.",
+      "scale_hint": "0.05-0.3 m",
+      "directional": true,
+      "suggested_depth_m": -0.0006,
+      "spacing": 10
+    },
+    {
+      "id": "16",
+      "file": "16_leather_creases.png",
+      "name": "Leather creases",
+      "geometry": "Unequal elongated cellular creases combine with broader folds across the flexible hide.",
+      "footprint_m": "0.05-0.3 m",
+      "suggested_relief_m": -0.0005,
+      "orientation": "Align broad folds with bending direction",
+      "seed": 20277264,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black=protected, white=paint",
+      "sha256": "90d281cae178e02ed10cce7567fd9fb21c0209913a2169029147abbf6e71b954",
+      "qa": {
+        "active_pixels": 90896,
+        "coverage_fraction": 0.0866851806640625,
+        "soft_pixels": 90896,
+        "maximum": 251,
+        "black_border_px": 32,
+        "unique": true
+      },
+      "material": "leather_creases",
+      "use": "Unequal elongated cellular creases combine with broader folds across the flexible hide.",
+      "scale_hint": "0.05-0.3 m",
+      "directional": true,
+      "suggested_depth_m": -0.0005,
+      "spacing": 18
+    },
+    {
+      "id": "17",
+      "file": "17_fabric_fray.png",
+      "name": "Woven fabric and fray",
+      "geometry": "Alternating warp and weft exposure creates an orthogonal weave; broken fibres extend along thread directions.",
+      "footprint_m": "0.015-0.12 m",
+      "suggested_relief_m": 0.0002,
+      "orientation": "Align with garment or upholstery weave; disable random rotation",
+      "seed": 20278273,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black=protected, white=paint",
+      "sha256": "06d6ba63c771213a5bf65044d8f699f1e70381428d0578b61ceee124a2c4fe64",
+      "qa": {
+        "active_pixels": 75693,
+        "coverage_fraction": 0.07218647003173828,
+        "soft_pixels": 75077,
+        "maximum": 255,
+        "black_border_px": 32,
+        "unique": true
+      },
+      "material": "fabric_fray",
+      "use": "Alternating warp and weft exposure creates an orthogonal weave; broken fibres extend along thread directions.",
+      "scale_hint": "0.015-0.12 m",
+      "directional": true,
+      "suggested_depth_m": 0.0002,
+      "spacing": 10
+    },
+    {
+      "id": "18",
+      "file": "18_soil_clods.png",
+      "name": "Soil clods",
+      "geometry": "Compacted soil separates into irregular clods with fine grains in interstices.",
+      "footprint_m": "0.2-1 m",
+      "suggested_relief_m": 0.004,
+      "orientation": "Free rotation",
+      "seed": 20279282,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black=protected, white=paint",
+      "sha256": "4e73bab5d893085c788409733bef3a15fb1a3949169f3f0922cd14d27e6574d9",
+      "qa": {
+        "active_pixels": 182282,
+        "coverage_fraction": 0.17383766174316406,
+        "soft_pixels": 181134,
+        "maximum": 255,
+        "black_border_px": 32,
+        "unique": true
+      },
+      "material": "soil_clods",
+      "use": "Compacted soil separates into irregular clods with fine grains in interstices.",
+      "scale_hint": "0.2-1 m",
+      "directional": false,
+      "suggested_depth_m": 0.004,
+      "spacing": 18
+    },
+    {
+      "id": "19",
+      "file": "19_moss_colonies.png",
+      "name": "Moss colonies",
+      "geometry": "Growth advances in clustered tufts with small elongated leaves radiating around local centres.",
+      "footprint_m": "0.05-0.5 m",
+      "suggested_relief_m": 0.001,
+      "orientation": "Free rotation; build coverage gradually",
+      "seed": 20280291,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black=protected, white=paint",
+      "sha256": "fc90557060f37d35879794d7b6dcd227e75c290ce68376500c2d0534724f7d8e",
+      "qa": {
+        "active_pixels": 57423,
+        "coverage_fraction": 0.054762840270996094,
+        "soft_pixels": 57259,
+        "maximum": 255,
+        "black_border_px": 32,
+        "unique": true
+      },
+      "material": "moss_colonies",
+      "use": "Growth advances in clustered tufts with small elongated leaves radiating around local centres.",
+      "scale_hint": "0.05-0.5 m",
+      "directional": false,
+      "suggested_depth_m": 0.001,
+      "spacing": 18
+    },
+    {
+      "id": "20",
+      "file": "20_bullet_impact.png",
+      "name": "Bullet impact",
+      "geometry": "Radial cracks and fine chips spread from one compact impact crater.",
+      "footprint_m": "0.08-0.35 m",
+      "scale_hint": "0.08-0.35 m",
+      "suggested_relief_m": -0.004,
+      "suggested_depth_m": -0.004,
+      "orientation": "Free rotation; build up coverage gradually",
+      "directional": false,
+      "spacing": 20,
+      "category": "Damage",
+      "material": "bullet_impact",
+      "use": "Radial cracks and fine chips spread from one compact impact crater.",
+      "seed": 20281301,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black protects, white paints",
+      "sha256": "ed4f277bcebaf355314718975e4c16f2c0ff15554c1fa976ac76a980cebc60a4",
+      "qa": {
+        "active_pixels": 32383,
+        "soft_pixels": 26661,
+        "black_border_px": 32,
+        "maximum": 255
+      }
+    },
+    {
+      "id": "21",
+      "file": "21_pellet_impacts.png",
+      "name": "Pellet impact cluster",
+      "geometry": "A tight irregular group of small rounded pits with short radial checks.",
+      "footprint_m": "0.15-0.5 m",
+      "scale_hint": "0.15-0.5 m",
+      "suggested_relief_m": -0.002,
+      "suggested_depth_m": -0.002,
+      "orientation": "Free rotation; build up coverage gradually",
+      "directional": false,
+      "spacing": 20,
+      "category": "Damage",
+      "material": "pellet_impacts",
+      "use": "A tight irregular group of small rounded pits with short radial checks.",
+      "seed": 20282310,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black protects, white paints",
+      "sha256": "84e37739c42d2c9f85c1f2ca0698a819bcf95b42f12eb2eaa4883165aa115b81",
+      "qa": {
+        "active_pixels": 15343,
+        "soft_pixels": 14457,
+        "black_border_px": 32,
+        "maximum": 255
+      }
+    },
+    {
+      "id": "22",
+      "file": "22_shrapnel_gouges.png",
+      "name": "Shrapnel gouges",
+      "geometry": "Aligned tapered gouges terminate in small angular entry chips.",
+      "footprint_m": "0.2-0.8 m",
+      "scale_hint": "0.2-0.8 m",
+      "suggested_relief_m": -0.003,
+      "suggested_depth_m": -0.003,
+      "orientation": "Align with the surface direction; disable random rotation",
+      "directional": true,
+      "spacing": 20,
+      "category": "Damage",
+      "material": "shrapnel_gouges",
+      "use": "Aligned tapered gouges terminate in small angular entry chips.",
+      "seed": 20283319,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black protects, white paints",
+      "sha256": "8be089f268c06625632c1183b9db24aa7847750ee8ebfbce26a6c63db61cbbc3",
+      "qa": {
+        "active_pixels": 18499,
+        "soft_pixels": 17819,
+        "black_border_px": 32,
+        "maximum": 255
+      }
+    },
+    {
+      "id": "23",
+      "file": "23_blast_soot.png",
+      "name": "Blast soot fan",
+      "geometry": "A dense central deposit thins into radial streaks and dispersed soot.",
+      "footprint_m": "0.4-2 m",
+      "scale_hint": "0.4-2 m",
+      "suggested_relief_m": 0,
+      "suggested_depth_m": 0,
+      "orientation": "Free rotation; build up coverage gradually",
+      "directional": false,
+      "spacing": 20,
+      "category": "Weathering",
+      "material": "blast_soot",
+      "use": "A dense central deposit thins into radial streaks and dispersed soot.",
+      "seed": 20284328,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black protects, white paints",
+      "sha256": "e399454227bb7175ef0e4469747f4022e911cdc2765b04796213c50ce81d7ca6",
+      "qa": {
+        "active_pixels": 543974,
+        "soft_pixels": 530429,
+        "black_border_px": 32,
+        "maximum": 255
+      }
+    },
+    {
+      "id": "24",
+      "file": "24_fire_licks.png",
+      "name": "Fire scorch tongues",
+      "geometry": "Upward tapering tongues follow convection rather than isotropic spots.",
+      "footprint_m": "0.5-2 m",
+      "scale_hint": "0.5-2 m",
+      "suggested_relief_m": 0,
+      "suggested_depth_m": 0,
+      "orientation": "Align with the surface direction; disable random rotation",
+      "directional": true,
+      "spacing": 20,
+      "category": "Weathering",
+      "material": "fire_licks",
+      "use": "Upward tapering tongues follow convection rather than isotropic spots.",
+      "seed": 20285337,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black protects, white paints",
+      "sha256": "25db27682805509631d6620a33ee14075af4c003c13f13b2a1439e1d05a84fef",
+      "qa": {
+        "active_pixels": 133272,
+        "soft_pixels": 133266,
+        "black_border_px": 32,
+        "maximum": 255
+      }
+    },
+    {
+      "id": "25",
+      "file": "25_rust_runoff.png",
+      "name": "Rust runoff drips",
+      "geometry": "Gravity-fed stains start at corrosion sites and narrow into individual drips.",
+      "footprint_m": "0.2-1 m",
+      "scale_hint": "0.2-1 m",
+      "suggested_relief_m": 0,
+      "suggested_depth_m": 0,
+      "orientation": "Align with the surface direction; disable random rotation",
+      "directional": true,
+      "spacing": 20,
+      "category": "Weathering",
+      "material": "rust_runoff",
+      "use": "Gravity-fed stains start at corrosion sites and narrow into individual drips.",
+      "seed": 20286346,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black protects, white paints",
+      "sha256": "3b0573baa3b3c81fe40cb0cd02256e4b982b9c37ca8eb84a2c1443f8a0c784ff",
+      "qa": {
+        "active_pixels": 92765,
+        "soft_pixels": 75473,
+        "black_border_px": 32,
+        "maximum": 255
+      }
+    },
+    {
+      "id": "26",
+      "file": "26_rain_streaks.png",
+      "name": "Rain washed streaks",
+      "geometry": "Many fine near-vertical runnels vary in length and density.",
+      "footprint_m": "0.5-2 m",
+      "scale_hint": "0.5-2 m",
+      "suggested_relief_m": 0,
+      "suggested_depth_m": 0,
+      "orientation": "Align with the surface direction; disable random rotation",
+      "directional": true,
+      "spacing": 20,
+      "category": "Weathering",
+      "material": "rain_streaks",
+      "use": "Many fine near-vertical runnels vary in length and density.",
+      "seed": 20287355,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black protects, white paints",
+      "sha256": "187a8971e3d58bf36d02020d8a0cfcf4d54e1a910a5bb0cccf29e9ea1d4a175c",
+      "qa": {
+        "active_pixels": 75156,
+        "soft_pixels": 75148,
+        "black_border_px": 32,
+        "maximum": 255
+      }
+    },
+    {
+      "id": "27",
+      "file": "27_oil_pool.png",
+      "name": "Oil leak and pool",
+      "geometry": "Narrow leaks join a broad irregular pool at the lower part of the stamp.",
+      "footprint_m": "0.15-0.8 m",
+      "scale_hint": "0.15-0.8 m",
+      "suggested_relief_m": 0,
+      "suggested_depth_m": 0,
+      "orientation": "Align with the surface direction; disable random rotation",
+      "directional": true,
+      "spacing": 20,
+      "category": "Weathering",
+      "material": "oil_pool",
+      "use": "Narrow leaks join a broad irregular pool at the lower part of the stamp.",
+      "seed": 20288364,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black protects, white paints",
+      "sha256": "909d95517ba982f2605161ac7a63b47e40d5fc8c267b418b12567d56cf36ac00",
+      "qa": {
+        "active_pixels": 80174,
+        "soft_pixels": 80069,
+        "black_border_px": 32,
+        "maximum": 255
+      }
+    },
+    {
+      "id": "28",
+      "file": "28_damp_tidelines.png",
+      "name": "Damp tide lines",
+      "geometry": "Successive uneven horizontal deposit fronts mark changing water levels.",
+      "footprint_m": "0.3-1.5 m",
+      "scale_hint": "0.3-1.5 m",
+      "suggested_relief_m": 0,
+      "suggested_depth_m": 0,
+      "orientation": "Align with the surface direction; disable random rotation",
+      "directional": true,
+      "spacing": 20,
+      "category": "Weathering",
+      "material": "damp_tidelines",
+      "use": "Successive uneven horizontal deposit fronts mark changing water levels.",
+      "seed": 20289373,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black protects, white paints",
+      "sha256": "865a04b375f7f72f64978d61ae1f3d9572123f2910029079be61e9a5d92ceec1",
+      "qa": {
+        "active_pixels": 37289,
+        "soft_pixels": 37285,
+        "black_border_px": 32,
+        "maximum": 255
+      }
+    },
+    {
+      "id": "29",
+      "file": "29_salt_dendrites.png",
+      "name": "Salt efflorescence",
+      "geometry": "Fine branching crystal deposits grow in local clusters with granular satellites.",
+      "footprint_m": "0.1-0.6 m",
+      "scale_hint": "0.1-0.6 m",
+      "suggested_relief_m": 0.0002,
+      "suggested_depth_m": 0.0002,
+      "orientation": "Free rotation; build up coverage gradually",
+      "directional": false,
+      "spacing": 20,
+      "category": "Weathering",
+      "material": "salt_dendrites",
+      "use": "Fine branching crystal deposits grow in local clusters with granular satellites.",
+      "seed": 20290382,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black protects, white paints",
+      "sha256": "00cb97666066fba06564c88317e31dbb9d719b060cafdac20cc9b4d5036ad733",
+      "qa": {
+        "active_pixels": 25341,
+        "soft_pixels": 25336,
+        "black_border_px": 32,
+        "maximum": 255
+      }
+    },
+    {
+      "id": "30",
+      "file": "30_flaked_corrosion.png",
+      "name": "Flaked corrosion scales",
+      "geometry": "Overlapping angular oxide scales vary in size and expose patchy losses.",
+      "footprint_m": "0.1-0.5 m",
+      "scale_hint": "0.1-0.5 m",
+      "suggested_relief_m": -0.0006,
+      "suggested_depth_m": -0.0006,
+      "orientation": "Free rotation; build up coverage gradually",
+      "directional": false,
+      "spacing": 20,
+      "category": "Materials",
+      "material": "flaked_corrosion",
+      "use": "Overlapping angular oxide scales vary in size and expose patchy losses.",
+      "seed": 20291391,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black protects, white paints",
+      "sha256": "e79b1ead8f4be47e66fb58a9f283471a9c1ef13d1b483e1438ddb50ab1970233",
+      "qa": {
+        "active_pixels": 76239,
+        "soft_pixels": 76237,
+        "black_border_px": 32,
+        "maximum": 255
+      }
+    },
+    {
+      "id": "31",
+      "file": "31_torn_sheet.png",
+      "name": "Torn sheet metal",
+      "geometry": "Elongated ragged tears produce narrow trailing slits and folded-looking edges.",
+      "footprint_m": "0.15-0.8 m",
+      "scale_hint": "0.15-0.8 m",
+      "suggested_relief_m": -0.002,
+      "suggested_depth_m": -0.002,
+      "orientation": "Align with the surface direction; disable random rotation",
+      "directional": true,
+      "spacing": 20,
+      "category": "Damage",
+      "material": "torn_sheet",
+      "use": "Elongated ragged tears produce narrow trailing slits and folded-looking edges.",
+      "seed": 20292400,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black protects, white paints",
+      "sha256": "c654e5b8661b3b23f8500981a4a28d906005b8f81d871ed92295e73a0599ab42",
+      "qa": {
+        "active_pixels": 27147,
+        "soft_pixels": 7773,
+        "black_border_px": 32,
+        "maximum": 255
+      }
+    },
+    {
+      "id": "32",
+      "file": "32_patch_weld.png",
+      "name": "Welded repair outline",
+      "geometry": "An irregular stitched rectangular seam outlines a salvage repair plate.",
+      "footprint_m": "0.3-1 m",
+      "scale_hint": "0.3-1 m",
+      "suggested_relief_m": 0.001,
+      "suggested_depth_m": 0.001,
+      "orientation": "Align with the surface direction; disable random rotation",
+      "directional": true,
+      "spacing": 20,
+      "category": "Repairs",
+      "material": "patch_weld",
+      "use": "An irregular stitched rectangular seam outlines a salvage repair plate.",
+      "seed": 20293409,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black protects, white paints",
+      "sha256": "639eefd754ca183da8481e7487cf2735e9fd7a77f040df2d0f633558470136ae",
+      "qa": {
+        "active_pixels": 17809,
+        "soft_pixels": 17730,
+        "black_border_px": 32,
+        "maximum": 255
+      }
+    },
+    {
+      "id": "33",
+      "file": "33_rivet_grid.png",
+      "name": "Rivet fastening grid",
+      "geometry": "Regular spaced domed fasteners form reusable rows for industrial panels.",
+      "footprint_m": "0.25-1 m",
+      "scale_hint": "0.25-1 m",
+      "suggested_relief_m": 0.001,
+      "suggested_depth_m": 0.001,
+      "orientation": "Align with the surface direction; disable random rotation",
+      "directional": true,
+      "spacing": 20,
+      "category": "Patterns",
+      "material": "rivet_grid",
+      "use": "Regular spaced domed fasteners form reusable rows for industrial panels.",
+      "seed": 20294418,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black protects, white paints",
+      "sha256": "327d787f3716e7638a007d2af43e4cc92094330292f08639f73cbb880a2d2b9a",
+      "qa": {
+        "active_pixels": 19780,
+        "soft_pixels": 19280,
+        "black_border_px": 32,
+        "maximum": 255
+      }
+    },
+    {
+      "id": "34",
+      "file": "34_weld_bead.png",
+      "name": "Weld bead and spatter",
+      "geometry": "Overlapping short beads form a travelling weld seam with nearby spatter.",
+      "footprint_m": "0.1-0.5 m",
+      "scale_hint": "0.1-0.5 m",
+      "suggested_relief_m": 0.0008,
+      "suggested_depth_m": 0.0008,
+      "orientation": "Align with the surface direction; disable random rotation",
+      "directional": true,
+      "spacing": 20,
+      "category": "Repairs",
+      "material": "weld_bead",
+      "use": "Overlapping short beads form a travelling weld seam with nearby spatter.",
+      "seed": 20295427,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black protects, white paints",
+      "sha256": "4367869ed4f5c8e8a858e46aef80e1892eba9cb34a8ecfebb1f97eeef0e1d3d0",
+      "qa": {
+        "active_pixels": 20466,
+        "soft_pixels": 20186,
+        "black_border_px": 32,
+        "maximum": 255
+      }
+    },
+    {
+      "id": "35",
+      "file": "35_chain_mesh.png",
+      "name": "Diamond wire mesh",
+      "geometry": "Crossing diagonal strands form open diamond fencing or mesh.",
+      "footprint_m": "0.2-1 m",
+      "scale_hint": "0.2-1 m",
+      "suggested_relief_m": 0.0005,
+      "suggested_depth_m": 0.0005,
+      "orientation": "Align with the surface direction; disable random rotation",
+      "directional": true,
+      "spacing": 20,
+      "category": "Patterns",
+      "material": "chain_mesh",
+      "use": "Crossing diagonal strands form open diamond fencing or mesh.",
+      "seed": 20296436,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black protects, white paints",
+      "sha256": "c39193fc4c32ee5f4adac560706d2f50448d0e575d64034e5d17a485a9ee6081",
+      "qa": {
+        "active_pixels": 123465,
+        "soft_pixels": 74112,
+        "black_border_px": 32,
+        "maximum": 255
+      }
+    },
+    {
+      "id": "36",
+      "file": "36_frayed_cables.png",
+      "name": "Frayed cable bundle",
+      "geometry": "Parallel cable jackets separate into fine diverging strands at broken ends.",
+      "footprint_m": "0.1-0.6 m",
+      "scale_hint": "0.1-0.6 m",
+      "suggested_relief_m": 0.0008,
+      "suggested_depth_m": 0.0008,
+      "orientation": "Align with the surface direction; disable random rotation",
+      "directional": true,
+      "spacing": 20,
+      "category": "Materials",
+      "material": "frayed_cables",
+      "use": "Parallel cable jackets separate into fine diverging strands at broken ends.",
+      "seed": 20297445,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black protects, white paints",
+      "sha256": "52739cfd7d31d5c5fc643340012fdf848d7ee4dd31afab93f8d47ebc745e2cc8",
+      "qa": {
+        "active_pixels": 61439,
+        "soft_pixels": 61432,
+        "black_border_px": 32,
+        "maximum": 255
+      }
+    },
+    {
+      "id": "37",
+      "file": "37_metal_corrugation.png",
+      "name": "Sheet metal corrugation",
+      "geometry": "Even rounded parallel ridges create a repeatable industrial panel pattern.",
+      "footprint_m": "0.3-1.5 m",
+      "scale_hint": "0.3-1.5 m",
+      "suggested_relief_m": 0.002,
+      "suggested_depth_m": 0.002,
+      "orientation": "Align with the surface direction; disable random rotation",
+      "directional": true,
+      "spacing": 20,
+      "category": "Patterns",
+      "material": "metal_corrugation",
+      "use": "Even rounded parallel ridges create a repeatable industrial panel pattern.",
+      "seed": 20298454,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black protects, white paints",
+      "sha256": "51ece4beab83f2fb3d1d6548ad75e97ec7ce55656c887a2b4da7396ea1f5bd35",
+      "qa": {
+        "active_pixels": 247270,
+        "soft_pixels": 213560,
+        "black_border_px": 32,
+        "maximum": 255
+      }
+    },
+    {
+      "id": "38",
+      "file": "38_wind_sand.png",
+      "name": "Windblown sand ripples",
+      "geometry": "Undulating near-parallel ridges show a shared wind direction.",
+      "footprint_m": "0.3-1.5 m",
+      "scale_hint": "0.3-1.5 m",
+      "suggested_relief_m": 0.001,
+      "suggested_depth_m": 0.001,
+      "orientation": "Align with the surface direction; disable random rotation",
+      "directional": true,
+      "spacing": 20,
+      "category": "Environment",
+      "material": "wind_sand",
+      "use": "Undulating near-parallel ridges show a shared wind direction.",
+      "seed": 20299463,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black protects, white paints",
+      "sha256": "be2e0ee303d1807897ea4c044a62b3e5c402db2f521e76f4e249795e821f8242",
+      "qa": {
+        "active_pixels": 117580,
+        "soft_pixels": 117569,
+        "black_border_px": 32,
+        "maximum": 255
+      }
+    },
+    {
+      "id": "39",
+      "file": "39_tire_tread.png",
+      "name": "Tire tread impression",
+      "geometry": "Repeated opposed lugs form a chevron wheel track with granular breakup.",
+      "footprint_m": "0.25-0.8 m",
+      "scale_hint": "0.25-0.8 m",
+      "suggested_relief_m": -0.0015,
+      "suggested_depth_m": -0.0015,
+      "orientation": "Align with the surface direction; disable random rotation",
+      "directional": true,
+      "spacing": 20,
+      "category": "Patterns",
+      "material": "tire_tread",
+      "use": "Repeated opposed lugs form a chevron wheel track with granular breakup.",
+      "seed": 20300472,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black protects, white paints",
+      "sha256": "b2a138bbb0461a46e8f7e54dbb7ecea00c89127df835bf2f51f310a67f977005",
+      "qa": {
+        "active_pixels": 112481,
+        "soft_pixels": 112455,
+        "black_border_px": 32,
+        "maximum": 255
+      }
+    },
+    {
+      "id": "40",
+      "file": "40_boot_tread.png",
+      "name": "Worn boot tread",
+      "geometry": "A separated forefoot and heel carry interrupted worn sole blocks.",
+      "footprint_m": "0.22-0.34 m",
+      "scale_hint": "0.22-0.34 m",
+      "suggested_relief_m": -0.0008,
+      "suggested_depth_m": -0.0008,
+      "orientation": "Align with the surface direction; disable random rotation",
+      "directional": true,
+      "spacing": 20,
+      "category": "Patterns",
+      "material": "boot_tread",
+      "use": "A separated forefoot and heel carry interrupted worn sole blocks.",
+      "seed": 20301481,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black protects, white paints",
+      "sha256": "189f17c8c197ebc13c0a0c0d9c302f98b188a59145ce7800e1932efdf20988ea",
+      "qa": {
+        "active_pixels": 43355,
+        "soft_pixels": 17768,
+        "black_border_px": 32,
+        "maximum": 255
+      }
+    },
+    {
+      "id": "41",
+      "file": "41_hazard_stripes.png",
+      "name": "Worn hazard stripes",
+      "geometry": "Parallel diagonal bands retain clear spacing with fine coating variation.",
+      "footprint_m": "0.3-1.5 m",
+      "scale_hint": "0.3-1.5 m",
+      "suggested_relief_m": 0,
+      "suggested_depth_m": 0,
+      "orientation": "Align with the surface direction; disable random rotation",
+      "directional": true,
+      "spacing": 20,
+      "category": "Markings",
+      "material": "hazard_stripes",
+      "use": "Parallel diagonal bands retain clear spacing with fine coating variation.",
+      "seed": 20302490,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black protects, white paints",
+      "sha256": "8a1dc8f25b2a254e6b28c9bffc29fcb6562e5eaf92e6c33d3279ccc0c356f437",
+      "qa": {
+        "active_pixels": 342796,
+        "soft_pixels": 342733,
+        "black_border_px": 32,
+        "maximum": 255
+      }
+    },
+    {
+      "id": "42",
+      "file": "42_biohazard.png",
+      "name": "Biohazard warning",
+      "geometry": "Three outward-open lobes surround a central ring as a generic warning stencil.",
+      "footprint_m": "0.15-0.6 m",
+      "scale_hint": "0.15-0.6 m",
+      "suggested_relief_m": 0,
+      "suggested_depth_m": 0,
+      "orientation": "Align with the surface direction; disable random rotation",
+      "directional": true,
+      "spacing": 20,
+      "category": "Markings",
+      "material": "biohazard",
+      "use": "Three outward-open lobes surround a central ring as a generic warning stencil.",
+      "seed": 20303499,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black protects, white paints",
+      "sha256": "ead84bee3433a9f22bf09e0a522799d3280a8acfc81b329ec63fafb1f5080da9",
+      "qa": {
+        "active_pixels": 63161,
+        "soft_pixels": 5218,
+        "black_border_px": 32,
+        "maximum": 255
+      }
+    },
+    {
+      "id": "43",
+      "file": "43_radiation.png",
+      "name": "Radiation trefoil",
+      "geometry": "Three equal angular sectors surround a separated central disc.",
+      "footprint_m": "0.15-0.6 m",
+      "scale_hint": "0.15-0.6 m",
+      "suggested_relief_m": 0,
+      "suggested_depth_m": 0,
+      "orientation": "Align with the surface direction; disable random rotation",
+      "directional": true,
+      "spacing": 20,
+      "category": "Markings",
+      "material": "radiation",
+      "use": "Three equal angular sectors surround a separated central disc.",
+      "seed": 20304508,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black protects, white paints",
+      "sha256": "d71a9754903544a14eb6da2f4c8886dc8e7f5fddd32d96617861149d133c2967",
+      "qa": {
+        "active_pixels": 99600,
+        "soft_pixels": 4245,
+        "black_border_px": 32,
+        "maximum": 255
+      }
+    },
+    {
+      "id": "44",
+      "file": "44_wayfinding_arrows.png",
+      "name": "Salvage wayfinding arrows",
+      "geometry": "Bold bridged directional arrows form clear reusable painted wayfinding marks.",
+      "footprint_m": "0.2-1 m",
+      "scale_hint": "0.2-1 m",
+      "suggested_relief_m": 0,
+      "suggested_depth_m": 0,
+      "orientation": "Align with the surface direction; disable random rotation",
+      "directional": true,
+      "spacing": 20,
+      "category": "Markings",
+      "material": "wayfinding_arrows",
+      "use": "Bold bridged directional arrows form clear reusable painted wayfinding marks.",
+      "seed": 20305517,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black protects, white paints",
+      "sha256": "f61b051a2f67def6683dd3ff5dc9f46e09cefd8dbb04a765e63451be862c07c8",
+      "qa": {
+        "active_pixels": 97658,
+        "soft_pixels": 3342,
+        "black_border_px": 32,
+        "maximum": 255
+      }
+    },
+    {
+      "id": "45",
+      "file": "45_tally_marks.png",
+      "name": "Scavenger tally marks",
+      "geometry": "Two hand-drawn groups of four strokes and crossing fifth strokes.",
+      "footprint_m": "0.1-0.5 m",
+      "scale_hint": "0.1-0.5 m",
+      "suggested_relief_m": 0,
+      "suggested_depth_m": 0,
+      "orientation": "Align with the surface direction; disable random rotation",
+      "directional": true,
+      "spacing": 20,
+      "category": "Markings",
+      "material": "tally_marks",
+      "use": "Two hand-drawn groups of four strokes and crossing fifth strokes.",
+      "seed": 20306526,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black protects, white paints",
+      "sha256": "3d994489f59ce426038ab1a9e119dd1d120e738711989db38349dd9a957f028c",
+      "qa": {
+        "active_pixels": 24387,
+        "soft_pixels": 21159,
+        "black_border_px": 32,
+        "maximum": 255
+      }
+    },
+    {
+      "id": "46",
+      "file": "46_diamond_tread.png",
+      "name": "Diamond plate tread",
+      "geometry": "Alternating diagonal raised bars form a durable industrial walking surface.",
+      "footprint_m": "0.15-0.6 m",
+      "scale_hint": "0.15-0.6 m",
+      "suggested_relief_m": 0.0007,
+      "suggested_depth_m": 0.0007,
+      "orientation": "Align with the surface direction; disable random rotation",
+      "directional": true,
+      "spacing": 20,
+      "category": "Patterns",
+      "material": "diamond_tread",
+      "use": "Alternating diagonal raised bars form a durable industrial walking surface.",
+      "seed": 20307535,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black protects, white paints",
+      "sha256": "c875eca4d8225b992dc9a64b42e2927a2147957bf235bade4b36a8b3a9727695",
+      "qa": {
+        "active_pixels": 39433,
+        "soft_pixels": 20422,
+        "black_border_px": 32,
+        "maximum": 255
+      }
+    },
+    {
+      "id": "47",
+      "file": "47_repair_tape.png",
+      "name": "Crossed repair tape",
+      "geometry": "Broad crossed strips with uneven edges and subtle creases suggest field repair.",
+      "footprint_m": "0.15-0.7 m",
+      "scale_hint": "0.15-0.7 m",
+      "suggested_relief_m": 0.0002,
+      "suggested_depth_m": 0.0002,
+      "orientation": "Align with the surface direction; disable random rotation",
+      "directional": true,
+      "spacing": 20,
+      "category": "Repairs",
+      "material": "repair_tape",
+      "use": "Broad crossed strips with uneven edges and subtle creases suggest field repair.",
+      "seed": 20308544,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black protects, white paints",
+      "sha256": "b6b65b23bda0f601c321dafcec8413254f4e96351d30bf6d9dde09e868180d71",
+      "qa": {
+        "active_pixels": 78015,
+        "soft_pixels": 77967,
+        "black_border_px": 32,
+        "maximum": 255
+      }
+    },
+    {
+      "id": "48",
+      "file": "48_broken_pavers.png",
+      "name": "Cracked hex pavers",
+      "geometry": "Hexagonal paving joints are interrupted by a few branching structural cracks.",
+      "footprint_m": "0.6-2 m",
+      "scale_hint": "0.6-2 m",
+      "suggested_relief_m": -0.002,
+      "suggested_depth_m": -0.002,
+      "orientation": "Align with the surface direction; disable random rotation",
+      "directional": true,
+      "spacing": 20,
+      "category": "Patterns",
+      "material": "broken_pavers",
+      "use": "Hexagonal paving joints are interrupted by a few branching structural cracks.",
+      "seed": 20309553,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black protects, white paints",
+      "sha256": "e6785f07512728788ece3f23e40d469c65244948b403cfbcfe7092be6e429ba6",
+      "qa": {
+        "active_pixels": 83044,
+        "soft_pixels": 82261,
+        "black_border_px": 32,
+        "maximum": 255
+      }
+    },
+    {
+      "id": "49",
+      "file": "49_root_intrusion.png",
+      "name": "Root intrusion network",
+      "geometry": "Thicker winding roots split into tapered secondary and tertiary branches.",
+      "footprint_m": "0.2-1 m",
+      "scale_hint": "0.2-1 m",
+      "suggested_relief_m": 0.001,
+      "suggested_depth_m": 0.001,
+      "orientation": "Align with the surface direction; disable random rotation",
+      "directional": true,
+      "spacing": 20,
+      "category": "Environment",
+      "material": "root_intrusion",
+      "use": "Thicker winding roots split into tapered secondary and tertiary branches.",
+      "seed": 20310562,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black protects, white paints",
+      "sha256": "4a3bf4863cce079e44ce7e2d8c774b3be9689de49a053d7f29b234212e8f7dcc",
+      "qa": {
+        "active_pixels": 29242,
+        "soft_pixels": 27250,
+        "black_border_px": 32,
+        "maximum": 255
+      }
+    },
+    {
+      "id": "50",
+      "file": "50_rebar_rib_lattice.png",
+      "name": "Ribbed rebar lattice",
+      "geometry": "Crossed reinforcing bars with short diagonal grip ribs and small corrosion breaks.",
+      "footprint_m": "0.25-1 m",
+      "suggested_relief_m": 0.003,
+      "orientation": "Keep aligned with the grain, joint, gravity or display; adjust Mask angle.",
+      "seed": 20311571,
+      "resolution": [
+        2048,
+        2048
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black=protected, white=paint",
+      "sha256": "f4fb84ce7546e6ee739fd516cdadfa193626fc375743173741eed228418384df",
+      "qa": {
+        "active_pixels": 465202,
+        "coverage_fraction": 0.11091279983520508,
+        "soft_pixels": 398369,
+        "maximum": 255,
+        "black_border_px": 64,
+        "unique": true
+      },
+      "material": "rebar_rib_lattice",
+      "use": "Crossed reinforcing bars with short diagonal grip ribs and small corrosion breaks.",
+      "scale_hint": "0.25-1 m",
+      "directional": true,
+      "suggested_depth_m": 0.003,
+      "spacing": 18,
+      "category": "Concrete and structure / materials 52",
+      "matching_material_ids": [
+        "52"
+      ]
+    },
+    {
+      "id": "51",
+      "file": "51_galvanized_spangles.png",
+      "name": "Galvanized zinc spangles",
+      "geometry": "Unequal polygonal zinc crystals with fine directional facets; primarily color and roughness variation.",
+      "footprint_m": "0.05-0.3 m",
+      "suggested_relief_m": 0.0,
+      "orientation": "Free rotation; build coverage with separate stamps.",
+      "seed": 20312580,
+      "resolution": [
+        2048,
+        2048
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black=protected, white=paint",
+      "sha256": "ea5dff20000cf3a0d55ef431908f818e7250f11c58663f34ef76a669f4bbd4fc",
+      "qa": {
+        "active_pixels": 1772582,
+        "coverage_fraction": 0.42261648178100586,
+        "soft_pixels": 1772582,
+        "maximum": 254,
+        "black_border_px": 64,
+        "unique": true
+      },
+      "material": "galvanized_spangles",
+      "use": "Unequal polygonal zinc crystals with fine directional facets; primarily color and roughness variation.",
+      "scale_hint": "0.05-0.3 m",
+      "directional": false,
+      "suggested_depth_m": 0.0,
+      "spacing": 18,
+      "category": "Metal surfaces / materials 56,60,63",
+      "matching_material_ids": [
+        "56",
+        "60",
+        "63"
+      ]
+    },
+    {
+      "id": "52",
+      "file": "52_verdigris_edge_bloom.png",
+      "name": "Verdigris edge bloom",
+      "geometry": "Granular copper patina grows outward from narrow meandering edges and joints.",
+      "footprint_m": "0.05-0.5 m",
+      "suggested_relief_m": 0.0002,
+      "orientation": "Keep aligned with the grain, joint, gravity or display; adjust Mask angle.",
+      "seed": 20313589,
+      "resolution": [
+        2048,
+        2048
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black=protected, white=paint",
+      "sha256": "5660479dcb00f5bd975179de79d951da2c16cb12d66074df41001e49c5d47748",
+      "qa": {
+        "active_pixels": 542024,
+        "coverage_fraction": 0.1292285919189453,
+        "soft_pixels": 542024,
+        "maximum": 250,
+        "black_border_px": 64,
+        "unique": true
+      },
+      "material": "verdigris_edge_bloom",
+      "use": "Granular copper patina grows outward from narrow meandering edges and joints.",
+      "scale_hint": "0.05-0.5 m",
+      "directional": true,
+      "suggested_depth_m": 0.0002,
+      "spacing": 18,
+      "category": "Metal surfaces / materials 57,59,66",
+      "matching_material_ids": [
+        "57",
+        "59",
+        "66"
+      ]
+    },
+    {
+      "id": "53",
+      "file": "53_contact_polish_arcs.png",
+      "name": "Contact polish arcs",
+      "geometry": "Overlapping curved contact-wear bands reveal polished metal; shallow directional scuffs interrupt the arcs.",
+      "footprint_m": "0.05-0.4 m",
+      "suggested_relief_m": -3e-05,
+      "orientation": "Keep aligned with the grain, joint, gravity or display; adjust Mask angle.",
+      "seed": 20314598,
+      "resolution": [
+        2048,
+        2048
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black=protected, white=paint",
+      "sha256": "a1594933b62e8f629e41bebceea9fa7700a370eb2b789d4397e92dd158800d55",
+      "qa": {
+        "active_pixels": 153714,
+        "coverage_fraction": 0.03664827346801758,
+        "soft_pixels": 153714,
+        "maximum": 242,
+        "black_border_px": 64,
+        "unique": true
+      },
+      "material": "contact_polish_arcs",
+      "use": "Overlapping curved contact-wear bands reveal polished metal; shallow directional scuffs interrupt the arcs.",
+      "scale_hint": "0.05-0.4 m",
+      "directional": true,
+      "suggested_depth_m": -3e-05,
+      "spacing": 18,
+      "category": "Metal surfaces / materials 58,59,63,65",
+      "matching_material_ids": [
+        "58",
+        "59",
+        "63",
+        "65"
+      ]
+    },
+    {
+      "id": "54",
+      "file": "54_plating_blisters.png",
+      "name": "Plating blister rims",
+      "geometry": "Raised plating bubbles break into irregular cap rims and nearby detached flakes.",
+      "footprint_m": "0.02-0.25 m",
+      "suggested_relief_m": 0.0004,
+      "orientation": "Free rotation; build coverage with separate stamps.",
+      "seed": 20315607,
+      "resolution": [
+        2048,
+        2048
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black=protected, white=paint",
+      "sha256": "a77c91d78f7d7b37bbf1d826ffa60e8c6a2b8680ee96b1789f9aa08e0ab2d9b5",
+      "qa": {
+        "active_pixels": 443549,
+        "coverage_fraction": 0.10575032234191895,
+        "soft_pixels": 432235,
+        "maximum": 255,
+        "black_border_px": 64,
+        "unique": true
+      },
+      "material": "plating_blisters",
+      "use": "Raised plating bubbles break into irregular cap rims and nearby detached flakes.",
+      "scale_hint": "0.02-0.25 m",
+      "directional": false,
+      "suggested_depth_m": 0.0004,
+      "spacing": 18,
+      "category": "Metal surfaces / materials 60,64",
+      "matching_material_ids": [
+        "60",
+        "64"
+      ]
+    },
+    {
+      "id": "55",
+      "file": "55_brazed_joint_fillet.png",
+      "name": "Brazed joint fillet",
+      "geometry": "A T-shaped capillary fillet with broad wetting shoulders and small solder or braze droplets.",
+      "footprint_m": "0.03-0.3 m",
+      "suggested_relief_m": 0.001,
+      "orientation": "Keep aligned with the grain, joint, gravity or display; adjust Mask angle.",
+      "seed": 20316616,
+      "resolution": [
+        2048,
+        2048
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black=protected, white=paint",
+      "sha256": "ddda0a012fe2c4aa7a92211f865695cbc6627a93ba6a0400a9d100b873c3fcd6",
+      "qa": {
+        "active_pixels": 186391,
+        "coverage_fraction": 0.044439077377319336,
+        "soft_pixels": 186391,
+        "maximum": 254,
+        "black_border_px": 64,
+        "unique": true
+      },
+      "material": "brazed_joint_fillet",
+      "use": "A T-shaped capillary fillet with broad wetting shoulders and small solder or braze droplets.",
+      "scale_hint": "0.03-0.3 m",
+      "directional": true,
+      "suggested_depth_m": 0.001,
+      "spacing": 18,
+      "category": "Metal surfaces / materials 66,67",
+      "matching_material_ids": [
+        "66",
+        "67"
+      ]
+    },
+    {
+      "id": "56",
+      "file": "56_laminate_fiber_tears.png",
+      "name": "Laminate fiber tears",
+      "geometry": "Long brittle veneer or laminate tears end in fine directional paper and wood fibers.",
+      "footprint_m": "0.1-0.7 m",
+      "suggested_relief_m": -0.001,
+      "orientation": "Keep aligned with the grain, joint, gravity or display; adjust Mask angle.",
+      "seed": 20317625,
+      "resolution": [
+        2048,
+        2048
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black=protected, white=paint",
+      "sha256": "123a8ec6ffedc3f6df800691d9d3d33f9b80bf96535b79135a97b0a1bef7e7de",
+      "qa": {
+        "active_pixels": 321072,
+        "coverage_fraction": 0.07654953002929688,
+        "soft_pixels": 321072,
+        "maximum": 245,
+        "black_border_px": 64,
+        "unique": true
+      },
+      "material": "laminate_fiber_tears",
+      "use": "Long brittle veneer or laminate tears end in fine directional paper and wood fibers.",
+      "scale_hint": "0.1-0.7 m",
+      "directional": true,
+      "suggested_depth_m": -0.001,
+      "spacing": 18,
+      "category": "Layered surfaces / materials 55,80,84,106",
+      "matching_material_ids": [
+        "55",
+        "80",
+        "84",
+        "106"
+      ]
+    },
+    {
+      "id": "57",
+      "file": "57_parquet_joint_pattern.png",
+      "name": "Herringbone parquet joints",
+      "geometry": "Interlocking perpendicular parquet strips form a coherent herringbone joint pattern.",
+      "footprint_m": "0.3-1.2 m",
+      "suggested_relief_m": -0.002,
+      "orientation": "Keep aligned with the grain, joint, gravity or display; adjust Mask angle.",
+      "seed": 20318634,
+      "resolution": [
+        2048,
+        2048
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black=protected, white=paint",
+      "sha256": "bbda3ec54efb60f9c009904b05315271b5705d5f096aefc834e3bd5a9d6fe4d8",
+      "qa": {
+        "active_pixels": 303081,
+        "coverage_fraction": 0.07226014137268066,
+        "soft_pixels": 180080,
+        "maximum": 255,
+        "black_border_px": 64,
+        "unique": true
+      },
+      "material": "parquet_joint_pattern",
+      "use": "Interlocking perpendicular parquet strips form a coherent herringbone joint pattern.",
+      "scale_hint": "0.3-1.2 m",
+      "directional": true,
+      "suggested_depth_m": -0.002,
+      "spacing": 18,
+      "category": "Floor patterns / materials 69",
+      "matching_material_ids": [
+        "69"
+      ]
+    },
+    {
+      "id": "58",
+      "file": "58_tar_patch_perimeter.png",
+      "name": "Tar patch perimeter",
+      "geometry": "A broken irregular asphalt-repair perimeter with scattered aggregate at its edge.",
+      "footprint_m": "0.3-1.5 m",
+      "suggested_relief_m": 0.002,
+      "orientation": "Free rotation; build coverage with separate stamps.",
+      "seed": 20319643,
+      "resolution": [
+        2048,
+        2048
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black=protected, white=paint",
+      "sha256": "2ecafd0d10d3899fffdee820eb4fed3002b72f996ad5913f8ae3d90daaed6190",
+      "qa": {
+        "active_pixels": 226413,
+        "coverage_fraction": 0.05398106575012207,
+        "soft_pixels": 226408,
+        "maximum": 255,
+        "black_border_px": 64,
+        "unique": true
+      },
+      "material": "tar_patch_perimeter",
+      "use": "A broken irregular asphalt-repair perimeter with scattered aggregate at its edge.",
+      "scale_hint": "0.3-1.5 m",
+      "directional": false,
+      "suggested_depth_m": 0.002,
+      "spacing": 18,
+      "category": "Floor patterns / materials 71",
+      "matching_material_ids": [
+        "71"
+      ]
+    },
+    {
+      "id": "59",
+      "file": "59_fiber_cement_edge_fray.png",
+      "name": "Fiber-cement edge fray",
+      "geometry": "Fine reinforcing fibers hang from an uneven fractured sheet edge.",
+      "footprint_m": "0.03-0.35 m",
+      "suggested_relief_m": 0.0003,
+      "orientation": "Keep aligned with the grain, joint, gravity or display; adjust Mask angle.",
+      "seed": 20320652,
+      "resolution": [
+        2048,
+        2048
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black=protected, white=paint",
+      "sha256": "28ceec9e0950eceb2040437c9a16ea6c6671456cf44153a844069b4b3fb186e5",
+      "qa": {
+        "active_pixels": 248060,
+        "coverage_fraction": 0.059142112731933594,
+        "soft_pixels": 247730,
+        "maximum": 255,
+        "black_border_px": 64,
+        "unique": true
+      },
+      "material": "fiber_cement_edge_fray",
+      "use": "Fine reinforcing fibers hang from an uneven fractured sheet edge.",
+      "scale_hint": "0.03-0.35 m",
+      "directional": true,
+      "suggested_depth_m": 0.0003,
+      "spacing": 18,
+      "category": "Layered surfaces / materials 72,76",
+      "matching_material_ids": [
+        "72",
+        "76"
+      ]
+    },
+    {
+      "id": "60",
+      "file": "60_conveyor_abrasion_lanes.png",
+      "name": "Conveyor abrasion lanes",
+      "geometry": "Parallel conveyor contact lanes and small directional scuffs reveal worn rubber.",
+      "footprint_m": "0.1-0.8 m",
+      "suggested_relief_m": -0.0003,
+      "orientation": "Keep aligned with the grain, joint, gravity or display; adjust Mask angle.",
+      "seed": 20321661,
+      "resolution": [
+        2048,
+        2048
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black=protected, white=paint",
+      "sha256": "ba40119debd546cae6fa3b167427dd2febc1820f63bb479afc848b33a15fb7ee",
+      "qa": {
+        "active_pixels": 317645,
+        "coverage_fraction": 0.07573246955871582,
+        "soft_pixels": 317645,
+        "maximum": 254,
+        "black_border_px": 64,
+        "unique": true
+      },
+      "material": "conveyor_abrasion_lanes",
+      "use": "Parallel conveyor contact lanes and small directional scuffs reveal worn rubber.",
+      "scale_hint": "0.1-0.8 m",
+      "directional": true,
+      "suggested_depth_m": -0.0003,
+      "spacing": 18,
+      "category": "Rubber and plastic / materials 77,78",
+      "matching_material_ids": [
+        "77",
+        "78"
+      ]
+    },
+    {
+      "id": "61",
+      "file": "61_plastic_stress_whitening.png",
+      "name": "Plastic stress whitening",
+      "geometry": "Fine branched stress-crazing follows a curved strain band; use color or roughness, not deep displacement.",
+      "footprint_m": "0.03-0.4 m",
+      "suggested_relief_m": 0.0,
+      "orientation": "Keep aligned with the grain, joint, gravity or display; adjust Mask angle.",
+      "seed": 20322670,
+      "resolution": [
+        2048,
+        2048
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black=protected, white=paint",
+      "sha256": "240daa715281a501ed0af27d542fc62ecb4e62c23b77b5ff289158ddc98e2371",
+      "qa": {
+        "active_pixels": 312264,
+        "coverage_fraction": 0.07444953918457031,
+        "soft_pixels": 312264,
+        "maximum": 254,
+        "black_border_px": 64,
+        "unique": true
+      },
+      "material": "plastic_stress_whitening",
+      "use": "Fine branched stress-crazing follows a curved strain band; use color or roughness, not deep displacement.",
+      "scale_hint": "0.03-0.4 m",
+      "directional": true,
+      "suggested_depth_m": 0.0,
+      "spacing": 18,
+      "category": "Rubber and plastic / materials 75,79",
+      "matching_material_ids": [
+        "75",
+        "79"
+      ]
+    },
+    {
+      "id": "62",
+      "file": "62_burlap_weave_snags.png",
+      "name": "Burlap weave snags",
+      "geometry": "Over-under woven strands include broken thread ends and loose projecting fibers.",
+      "footprint_m": "0.03-0.3 m",
+      "suggested_relief_m": 0.0004,
+      "orientation": "Keep aligned with the grain, joint, gravity or display; adjust Mask angle.",
+      "seed": 20323679,
+      "resolution": [
+        2048,
+        2048
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black=protected, white=paint",
+      "sha256": "d76b36f304a6af2da0a8af1b6fd389b51a160d43ea574b13a37d8e4294616651",
+      "qa": {
+        "active_pixels": 390876,
+        "coverage_fraction": 0.09319210052490234,
+        "soft_pixels": 387588,
+        "maximum": 255,
+        "black_border_px": 64,
+        "unique": true
+      },
+      "material": "burlap_weave_snags",
+      "use": "Over-under woven strands include broken thread ends and loose projecting fibers.",
+      "scale_hint": "0.03-0.3 m",
+      "directional": true,
+      "suggested_depth_m": 0.0004,
+      "spacing": 18,
+      "category": "Fibers and fabric / materials 83,97",
+      "matching_material_ids": [
+        "83",
+        "97"
+      ]
+    },
+    {
+      "id": "63",
+      "file": "63_cardboard_flute_exposure.png",
+      "name": "Cardboard flute exposure",
+      "geometry": "Parallel cardboard core flutes are revealed within an irregular torn facing-paper window.",
+      "footprint_m": "0.08-0.5 m",
+      "suggested_relief_m": -0.001,
+      "orientation": "Keep aligned with the grain, joint, gravity or display; adjust Mask angle.",
+      "seed": 20324688,
+      "resolution": [
+        2048,
+        2048
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black=protected, white=paint",
+      "sha256": "a015dc607cf823690e8472e02d5761edf46fb87f54471311082bc0ed070ce280",
+      "qa": {
+        "active_pixels": 248714,
+        "coverage_fraction": 0.059298038482666016,
+        "soft_pixels": 248714,
+        "maximum": 242,
+        "black_border_px": 64,
+        "unique": true
+      },
+      "material": "cardboard_flute_exposure",
+      "use": "Parallel cardboard core flutes are revealed within an irregular torn facing-paper window.",
+      "scale_hint": "0.08-0.5 m",
+      "directional": true,
+      "suggested_depth_m": -0.001,
+      "spacing": 18,
+      "category": "Layered surfaces / materials 84,87",
+      "matching_material_ids": [
+        "84",
+        "87"
+      ]
+    },
+    {
+      "id": "64",
+      "file": "64_mycelium_branch_colonies.png",
+      "name": "Mycelium branch colonies",
+      "geometry": "Thin branching fungal hyphae spread from several local colonies over damp wood.",
+      "footprint_m": "0.05-0.5 m",
+      "suggested_relief_m": 0.0002,
+      "orientation": "Free rotation; build coverage with separate stamps.",
+      "seed": 20325697,
+      "resolution": [
+        2048,
+        2048
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black=protected, white=paint",
+      "sha256": "7dbab9c14ddd52c2efdbe224f3fbe4e6d38cb63fb840bde642b8fc06d572f2ac",
+      "qa": {
+        "active_pixels": 82094,
+        "coverage_fraction": 0.019572734832763672,
+        "soft_pixels": 82087,
+        "maximum": 255,
+        "black_border_px": 64,
+        "unique": true
+      },
+      "material": "mycelium_branch_colonies",
+      "use": "Thin branching fungal hyphae spread from several local colonies over damp wood.",
+      "scale_hint": "0.05-0.5 m",
+      "directional": false,
+      "suggested_depth_m": 0.0002,
+      "spacing": 18,
+      "category": "Organic deposits / materials 82,88",
+      "matching_material_ids": [
+        "82",
+        "88"
+      ]
+    },
+    {
+      "id": "65",
+      "file": "65_calcium_drip_deposits.png",
+      "name": "Calcium drip deposits",
+      "geometry": "Gravity-aligned mineral trails taper between uneven calcium beads and accumulated drip tips.",
+      "footprint_m": "0.1-0.8 m",
+      "suggested_relief_m": 0.0005,
+      "orientation": "Keep aligned with the grain, joint, gravity or display; adjust Mask angle.",
+      "seed": 20326706,
+      "resolution": [
+        2048,
+        2048
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black=protected, white=paint",
+      "sha256": "ed03f48a3f10025612a00504862f04a5749e3a0d04f3951e7d4381422f4c500a",
+      "qa": {
+        "active_pixels": 177769,
+        "coverage_fraction": 0.042383432388305664,
+        "soft_pixels": 177769,
+        "maximum": 242,
+        "black_border_px": 64,
+        "unique": true
+      },
+      "material": "calcium_drip_deposits",
+      "use": "Gravity-aligned mineral trails taper between uneven calcium beads and accumulated drip tips.",
+      "scale_hint": "0.1-0.8 m",
+      "directional": true,
+      "suggested_depth_m": 0.0005,
+      "spacing": 18,
+      "category": "Mineral deposits / materials 86,90",
+      "matching_material_ids": [
+        "86",
+        "90"
+      ]
+    },
+    {
+      "id": "66",
+      "file": "66_glass_bubble_inclusions.png",
+      "name": "Glass bubble inclusions",
+      "geometry": "Small dispersed bubble rings and shallow scratches interrupt otherwise intact glass.",
+      "footprint_m": "0.03-0.3 m",
+      "suggested_relief_m": -0.0001,
+      "orientation": "Free rotation; build coverage with separate stamps.",
+      "seed": 20327715,
+      "resolution": [
+        2048,
+        2048
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black=protected, white=paint",
+      "sha256": "5df149d297ba6fa4c2c4b87ebbb9b351b1a7b47525404d8e92104615ff74be17",
+      "qa": {
+        "active_pixels": 55888,
+        "coverage_fraction": 0.013324737548828125,
+        "soft_pixels": 55888,
+        "maximum": 254,
+        "black_border_px": 64,
+        "unique": true
+      },
+      "material": "glass_bubble_inclusions",
+      "use": "Small dispersed bubble rings and shallow scratches interrupt otherwise intact glass.",
+      "scale_hint": "0.03-0.3 m",
+      "directional": false,
+      "suggested_depth_m": -0.0001,
+      "spacing": 18,
+      "category": "Glass and ceramic / materials 54,75,99,100,101",
+      "matching_material_ids": [
+        "54",
+        "75",
+        "99",
+        "100",
+        "101"
+      ]
+    },
+    {
+      "id": "67",
+      "file": "67_crt_scanline_fragments.png",
+      "name": "CRT scanline fragments",
+      "geometry": "Horizontal phosphor scanline fragments include localized gaps and dead-pixel wear.",
+      "footprint_m": "0.1-0.6 m",
+      "suggested_relief_m": 0.0,
+      "orientation": "Keep aligned with the grain, joint, gravity or display; adjust Mask angle.",
+      "seed": 20328724,
+      "resolution": [
+        2048,
+        2048
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black=protected, white=paint",
+      "sha256": "8c87d8f147c209b87a39d0f3c9201b4238fd10716d7d11dfe4b1e2e60b776f2d",
+      "qa": {
+        "active_pixels": 542185,
+        "coverage_fraction": 0.12926697731018066,
+        "soft_pixels": 541475,
+        "maximum": 255,
+        "black_border_px": 64,
+        "unique": true
+      },
+      "material": "crt_scanline_fragments",
+      "use": "Horizontal phosphor scanline fragments include localized gaps and dead-pixel wear.",
+      "scale_hint": "0.1-0.6 m",
+      "directional": true,
+      "suggested_depth_m": 0.0,
+      "spacing": 18,
+      "category": "Luminous patterns / materials 102,104",
+      "matching_material_ids": [
+        "102",
+        "104"
+      ]
+    },
+    {
+      "id": "68",
+      "file": "68_neon_tube_u_bend.png",
+      "name": "Neon tube U-bend",
+      "geometry": "A clean rounded U-shaped tube track with limited phosphor wear; paint an emissive material for glow.",
+      "footprint_m": "0.1-1 m",
+      "suggested_relief_m": 0.0,
+      "orientation": "Keep aligned with the grain, joint, gravity or display; adjust Mask angle.",
+      "seed": 20329733,
+      "resolution": [
+        2048,
+        2048
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black=protected, white=paint",
+      "sha256": "e71299cd4d6a9c76b80a1e660cb0bc7751c3e91172599ed6d26a1457f0cc74b8",
+      "qa": {
+        "active_pixels": 142367,
+        "coverage_fraction": 0.03394293785095215,
+        "soft_pixels": 8251,
+        "maximum": 255,
+        "black_border_px": 64,
+        "unique": true
+      },
+      "material": "neon_tube_u_bend",
+      "use": "A clean rounded U-shaped tube track with limited phosphor wear; paint an emissive material for glow.",
+      "scale_hint": "0.1-1 m",
+      "directional": true,
+      "suggested_depth_m": 0.0,
+      "spacing": 18,
+      "category": "Luminous patterns / materials 103",
+      "matching_material_ids": [
+        "103"
+      ]
+    },
+    {
+      "id": "69",
+      "file": "69_seven_segment_bars.png",
+      "name": "Seven-segment display bars",
+      "geometry": "Seven beveled display bars form a single figure-eight module; use an emissive material and erase unwanted bars.",
+      "footprint_m": "0.03-0.4 m",
+      "suggested_relief_m": 0.0,
+      "orientation": "Keep aligned with the grain, joint, gravity or display; adjust Mask angle.",
+      "seed": 20330742,
+      "resolution": [
+        2048,
+        2048
+      ],
+      "encoding": "8-bit grayscale PNG; opaque scalar coverage; black=protected, white=paint",
+      "sha256": "d771f0c162ae2b4afb33efd828a26616a0ce5623910fdd2dc34dad35a595afca",
+      "qa": {
+        "active_pixels": 304449,
+        "coverage_fraction": 0.0725862979888916,
+        "soft_pixels": 10193,
+        "maximum": 255,
+        "black_border_px": 64,
+        "unique": true
+      },
+      "material": "seven_segment_bars",
+      "use": "Seven beveled display bars form a single figure-eight module; use an emissive material and erase unwanted bars.",
+      "scale_hint": "0.03-0.4 m",
+      "directional": true,
+      "suggested_depth_m": 0.0,
+      "spacing": 18,
+      "category": "Luminous patterns / materials 105",
+      "matching_material_ids": [
+        "105"
+      ]
+    }
+  ]
+}

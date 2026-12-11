@@ -1,0 +1,82 @@
+{
+  "id": "68",
+  "proposal_id": 43,
+  "slug": "68_peeling_factory_epoxy_floor",
+  "material_key": "peeling_factory_epoxy_floor",
+  "material_name": "Peeling Factory Epoxy Floor",
+  "family": "coating",
+  "roughness_base": 0.5,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 1.2,
+  "relief_amplitude_m": 0.002,
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Surviving epoxy or melamine is smoother and slightly above the exposed porous backing.",
+    "relief_range_m": 0.002,
+    "roughness_range": [
+      0.5,
+      0.8949999809265137
+    ],
+    "specular_strength_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+  },
+  "runtime_files": [
+    {
+      "file": "68_peeling_factory_epoxy_floor_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "0f76f039fd58ebfa3d08bac51b7d0971e979072cd0be5fe774b1019765d955c5"
+    },
+    {
+      "file": "68_peeling_factory_epoxy_floor_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "4bfacd00b76bcd49c9aa9f178251a789f2174a9bc40d54f48b321f6dd194dfcc"
+    },
+    {
+      "file": "68_peeling_factory_epoxy_floor_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "c91f775eed931306738484bfa6132d3fb6250857f11b7ce0f9ba8dcef7040a00"
+    }
+  ],
+  "source_sha256": "2f8e22d9f66092f1f996634cd901975b9336c05482fa62df6e2049178cdcf147",
+  "prompt": "Use case: photorealistic-natural. Asset type: original game-material BASE COLOR texture. Create a hyperrealistic worn factory floor: faded desaturated sage-green epoxy resin peeling in irregular thin curled-edged patches from warm grey fine-aggregate concrete; grime, shallow drag scuffs and slightly yellowed exposed primer. Grounded industrial retrofuturism inspired by Fallout 1 and real abandoned factories, without copying assets. Square 2048x2048, perfectly straight-on orthographic surface scan filling all edges, seamlessly repeatable natural distribution. Diffuse color under very even neutral light. No perspective, objects, strong cast shadows, glossy highlights, vignette, text, logos, borders or collage. Rich realistic microtexture, restrained uneven age; coating remains recognizable over about half the area."
+}

@@ -1,0 +1,17 @@
+{
+  "instance": "218064-01DD84B0081BA947",
+  "initial": 48,
+  "afterTwoShots": 46,
+  "afterManualReload": 46,
+  "nextEightShots": [
+    45,
+    44,
+    43,
+    42,
+    41,
+    40,
+    39,
+    38
+  ],
+  "afterEmptyReloadAndShot": 37
+}

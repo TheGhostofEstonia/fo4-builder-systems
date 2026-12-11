@@ -1,0 +1,4 @@
+Ready: creates 14 node(s) and reuses 0 existing node(s).
+New: 4 stage, 3 objective, 7 action.
+Graph after apply: 0 validation error(s), 0 review item(s).
+Apply adds one undo step. Native CK records are unchanged: use the native build checklist (Tools...) to create them.

@@ -1,0 +1,141 @@
+{
+  "id": "33",
+  "stencil_file": "33_rivet_grid.png",
+  "stencil_name": "Rivet fastening grid",
+  "material_key": "rivet_grid",
+  "material_name": "Riveted Shelter Plate",
+  "substrate": "riveted painted steel",
+  "palette": [
+    "#626C54",
+    "#979A7C",
+    "#785A3C"
+  ],
+  "description": "Regular but subtly imperfect industrial grid of squat round rivet heads on old olive steel plate; thin rust rings around fasteners, worn enamel on head crowns.",
+  "resolution": [
+    2048,
+    2048
+  ],
+  "texture_span_m": 1.0,
+  "suggested_relief_range_m": 0.002,
+  "source_stencil_relief_m": 0.001,
+  "orientation": "Align with the surface direction; disable random rotation",
+  "surface_mode": "opaque",
+  "alpha_mode": "OPAQUE",
+  "alpha_threshold": 0,
+  "two_sided": false,
+  "tiling_intent": "repeatable surface; verify edges before claiming seamless",
+  "roughness_base": 0.64,
+  "roughness_range": [
+    0.47,
+    0.72
+  ],
+  "specular_base": 0.19,
+  "specular_range": [
+    0.086,
+    0.304
+  ],
+  "emittance_multiplier": 0,
+  "maps": {
+    "basecolor": {
+      "encoding": "sRGB RGB; add linear alpha for cutout",
+      "dds": "BC7_UNORM_SRGB",
+      "runtime_slot": "diffuse"
+    },
+    "normal_dx": {
+      "encoding": "linear tangent-space DirectX; +Y down",
+      "dds": "BC5_UNORM",
+      "runtime_slot": "normal"
+    },
+    "smoothspec": {
+      "encoding": "linear R=scalar specular; G=1-roughness; B unused",
+      "dds": "BC5_UNORM",
+      "runtime_slot": "smoothspec"
+    },
+    "height": {
+      "encoding": "linear normalized grayscale, preferably 16-bit PNG",
+      "role": "authoring only; not assigned to generic runtime displacement"
+    },
+    "roughness": {
+      "encoding": "linear grayscale PNG",
+      "role": "authoring; converted into smoothspec G"
+    },
+    "specular": {
+      "encoding": "linear grayscale PNG",
+      "role": "authoring; packed into smoothspec R"
+    }
+  },
+  "map_design_notes": "Separate material regions where possible. Height follows physical relief, never image brightness alone. Normal uses relief and physical span; tune subtly. Specular/roughness follow substrate and weathering, not just global grayscale. All numeric settings are artistic starting points, not measured BRDF values.",
+  "image_prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Regular but subtly imperfect industrial grid of squat round rivet heads on old olive steel plate; thin rust rings around fasteners, worn enamel on head crowns. Palette: #626C54,#979A7C,#785A3C. Opaque full-coverage material; no transparent background. Arrange surface features to repeat naturally at all image boundaries; no central focal object. ",
+  "slug": "33_rivet_grid",
+  "opacity_mode": "OPAQUE",
+  "prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Regular but subtly imperfect industrial grid of squat round rivet heads on old olive steel plate; thin rust rings around fasteners, worn enamel on head crowns. Palette: #626C54,#979A7C,#785A3C. Opaque full-coverage material; no transparent background. Arrange surface features to repeat naturally at all image boundaries; no central focal object. ",
+  "base_roughness": 0.64,
+  "base_specular": 0.19,
+  "relief_amplitude_m": 0.002,
+  "physical_tile_size_m": 1.0,
+  "family": "metal",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Raised patch/weld/fastener/tread regions estimated from local exposed-metal regions.",
+    "height_min_m": -1.5547399016213603e-05,
+    "height_max_m": 0.001641176058910787,
+    "slope_scale": 1.0,
+    "normal_min_z": 0.9243101477622986,
+    "roughness_range": [
+      0.48357269167900085,
+      0.7877404689788818
+    ],
+    "specular_range": [
+      0.19999998807907104,
+      0.8999999761581421
+    ],
+    "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+    "alpha_coverage_at_128": 1.0,
+    "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+  },
+  "runtime_files": [
+    {
+      "file": "33_rivet_grid_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "6a0f03763f432c58df00f0c3225e1b95b3994b16886596f8f44d8c197987c1ab"
+    },
+    {
+      "file": "33_rivet_grid_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "5d4099d75bf15907eddbaf6e01e7fb5e16e1d4b4da00751baa59e0e390af9776"
+    },
+    {
+      "file": "33_rivet_grid_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "f901564c8d8333bc7725c69d0346ccaab30902afb2449f3788afe4d8b34823a5"
+    }
+  ],
+  "source_sha256": "0c71970142e3b5cbf91669c355a20522e293e9b6cf0b6f90ee8b02654b5a8caf"
+}

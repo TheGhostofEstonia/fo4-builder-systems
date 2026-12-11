@@ -1,0 +1,24 @@
+{
+  "label": "Install Fallout 4 Weapon Workshop",
+  "state": "installed",
+  "files": [
+    {
+      "path": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\fo4_weapon_workshop\\gun.py",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\addon-install-history\\20261211-171426-1e91f648\\0.before",
+      "before_sha256": "2bfe68a1abf724e3bc7a0304c278610221d552b7b7062196a26b4d0005398f8d",
+      "after_sha256": "0eeca90a5f088298520c73195d70df22c5013335d5adb025837dbb59333cd7ba"
+    },
+    {
+      "path": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\fo4_weapon_workshop\\gun_ui.py",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\addon-install-history\\20261211-171426-1e91f648\\1.before",
+      "before_sha256": "f4f813287a5cac7bdd4798b5cadc75b3160df689fa45fada4e0e50797d705004",
+      "after_sha256": "0b9d67f6984a66dd9d8d789509e223598ab33b3ac319c7e7dd1ad9479115b3cc"
+    },
+    {
+      "path": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\fo4_weapon_workshop\\slag_example.py",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\addon-install-history\\20261211-171426-1e91f648\\2.before",
+      "before_sha256": "3f4cc1ea8e6f5922a71a86e2afa0ab6a46478624f51e3955a271cbab6500938c",
+      "after_sha256": "f3e3b58f7c69145c46e82bd124a4e342fefa47db71d8f46aa1b46611704a7777"
+    }
+  ]
+}

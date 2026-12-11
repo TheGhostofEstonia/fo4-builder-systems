@@ -1,0 +1,178 @@
+{
+  "basis": "FO4_IBL_RADIANCE_SH2_NEGATED_CUBE_RAY_V1",
+  "units": "scene_linear_radiance",
+  "coefficients_rgb": [
+    [
+      0.354490564170463,
+      3.695089145854772e-10,
+      -2.722295336492389e-08,
+      7.432773065824103e-09
+    ],
+    [
+      0.708981128340926,
+      7.390178291709544e-10,
+      -5.444590672984778e-08,
+      1.4865546131648206e-08
+    ],
+    [
+      1.0634722471554203,
+      1.1085273221342448e-09,
+      -8.166890268939382e-08,
+      2.229833082667055e-08
+    ]
+  ],
+  "solid_angle": 12.566370614359275,
+  "samples": 24576,
+  "convolution": "None. Native IBL convolves and evaluates its SH model at shading time.",
+  "source": {
+    "blend": "C:\\Users\\taavi\\source\\fo4-roadmap-work\\UniformProbe.blend",
+    "sha256": "077ba08d2bad81ebb0f1003bec6e96a7bbed717c7a5d74ca9eb3384cc76d1829",
+    "origin_source_units": [
+      0.0,
+      0.0,
+      100.0
+    ],
+    "resolution": 64,
+    "cycles_samples": 64,
+    "device": "OPTIX: NVIDIA GeForce RTX 4060 Laptop GPU",
+    "elapsed_seconds": 2.8101089999981923,
+    "faces": [
+      {
+        "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\lighting_lab\\probes\\bakes\\20261114-180604-18e12f\\probe-faces\\0.exr",
+        "sha256": "4ef6fa97c25792ea968122aeeb11923669a52a4d8a8780110b41adb2610833dc",
+        "camera_rotation_rows": [
+          [
+            -4.371138828673793e-08,
+            -4.371138828673793e-08,
+            -1.0
+          ],
+          [
+            -1.0,
+            1.910685676922942e-15,
+            4.371138828673793e-08
+          ],
+          [
+            0.0,
+            1.0,
+            -4.371138828673793e-08
+          ]
+        ],
+        "color_space": "Linear Rec.709"
+      },
+      {
+        "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\lighting_lab\\probes\\bakes\\20261114-180604-18e12f\\probe-faces\\1.exr",
+        "sha256": "f81040ddcb76ea605731c56f001cf2f8acd1e5d1035cdd90a2125bdfdce6a0a9",
+        "camera_rotation_rows": [
+          [
+            -4.371138828673793e-08,
+            4.371138828673793e-08,
+            1.0
+          ],
+          [
+            1.0,
+            1.910685676922942e-15,
+            4.371138828673793e-08
+          ],
+          [
+            0.0,
+            1.0,
+            -4.371138828673793e-08
+          ]
+        ],
+        "color_space": "Linear Rec.709"
+      },
+      {
+        "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\lighting_lab\\probes\\bakes\\20261114-180604-18e12f\\probe-faces\\2.exr",
+        "sha256": "9a815db75c7b9041dc64e116b0422ed9524897a621cc56abadd3d5095b4290cc",
+        "camera_rotation_rows": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -1.6292068494294654e-07,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            -1.6292068494294654e-07
+          ]
+        ],
+        "color_space": "Linear Rec.709"
+      },
+      {
+        "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\lighting_lab\\probes\\bakes\\20261114-180604-18e12f\\probe-faces\\3.exr",
+        "sha256": "e88a6a05121fab1fddc32744e9f7802018ef032ad671dbda266b12819fe36701",
+        "camera_rotation_rows": [
+          [
+            -1.0,
+            -1.5099580252808664e-07,
+            1.1399865765455465e-14
+          ],
+          [
+            0.0,
+            7.549790126404332e-08,
+            1.0
+          ],
+          [
+            -1.5099580252808664e-07,
+            1.0,
+            -7.549790126404332e-08
+          ]
+        ],
+        "color_space": "Linear Rec.709"
+      },
+      {
+        "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\lighting_lab\\probes\\bakes\\20261114-180604-18e12f\\probe-faces\\4.exr",
+        "sha256": "bb371c156249e4c0bf236912cd8a5d07065df11410bf7ac598a0a1c4c95084be",
+        "camera_rotation_rows": [
+          [
+            -1.0,
+            8.74227694680485e-08,
+            -8.742279078433057e-08
+          ],
+          [
+            8.742277657347586e-08,
+            1.0,
+            -8.74227694680485e-08
+          ],
+          [
+            8.742277657347586e-08,
+            -8.742277657347586e-08,
+            -1.0
+          ]
+        ],
+        "color_space": "Linear Rec.709"
+      },
+      {
+        "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\lighting_lab\\probes\\bakes\\20261114-180604-18e12f\\probe-faces\\5.exr",
+        "sha256": "cf289575d5f90344837586510917d88c176826d26cc547f25613a8e3ae9e947f",
+        "camera_rotation_rows": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "color_space": "Linear Rec.709"
+      }
+    ],
+    "coordinate_contract": "Source Blender world XYZ must match exported FO4 world XYZ.",
+    "energy_calibration": "Uses the authored Blender scene radiance. Native FO4 lamp energy equivalence requires calibration.",
+    "source_file_saved": false
+  },
+  "scope": "One uniform ambient probe for one closed interior cell; no spatial visibility interpolation."
+}

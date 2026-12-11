@@ -1,0 +1,8 @@
+V2
+Actors\FAPDirectControl\Behaviors\FAPDirectControlCore.hkx
+
+1
+FAP_Wave
+0
+1
+WaveClip

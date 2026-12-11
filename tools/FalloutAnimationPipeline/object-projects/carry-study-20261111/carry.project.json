@@ -1,0 +1,47 @@
+{
+  "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\object-projects\\carry-study-20261111\\CarryFloor.blend",
+  "output": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\object-projects\\carry-study-20261111\\build",
+  "body": [
+    "CarryFloor"
+  ],
+  "doors": [],
+  "wheels": [],
+  "car_count": 1,
+  "units_per_meter": 70,
+  "source_units_per_meter": 1,
+  "fps": 30,
+  "route_type": "shuttle",
+  "path_m": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      30,
+      0
+    ]
+  ],
+  "stations_m": [
+    0,
+    30
+  ],
+  "station_dwell_s": [
+    6,
+    6
+  ],
+  "station_doors": [
+    "none",
+    "none"
+  ],
+  "speed_m_s": 3,
+  "max_accel_m_s2": 0.5,
+  "moving_collision": true,
+  "reduce_keys": true,
+  "schedule": {
+    "first_departure": "06:00",
+    "every_minutes": 60,
+    "last_departure": "22:00"
+  }
+}

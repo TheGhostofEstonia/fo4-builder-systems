@@ -1,0 +1,18 @@
+{
+  "outside": {
+    "editorId": null,
+    "formId": 128937,
+    "formIdHex": "0x0001F7A9",
+    "formType": "CELL",
+    "interior": true,
+    "name": "Tunnels"
+  },
+  "returned": {
+    "editorId": null,
+    "formId": 117442560,
+    "formIdHex": "0x07000800",
+    "formType": "CELL",
+    "interior": true,
+    "name": "Garden of the Moon"
+  }
+}

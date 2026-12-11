@@ -1,0 +1,94 @@
+{
+  "Copper-formed": {
+    "metal": "Copper",
+    "position": {
+      "x": -455.0,
+      "y": -1081.0,
+      "z": 74.5999984741211
+    }
+  },
+  "Lead-formed": {
+    "metal": "Lead",
+    "position": {
+      "x": -455.0,
+      "y": -1081.0,
+      "z": 74.5999984741211
+    }
+  },
+  "Aluminum-formed": {
+    "metal": "Aluminum",
+    "position": {
+      "x": -455.0,
+      "y": -1081.0,
+      "z": 74.5999984741211
+    }
+  },
+  "before-save": {
+    "FF000F8B": {
+      "metal": "Copper",
+      "position": {
+        "x": -396.99951171875,
+        "y": -1088.99951171875,
+        "z": 65.80010986328125
+      }
+    },
+    "FF000F9F": {
+      "metal": "Lead",
+      "position": {
+        "x": -397.00213623046875,
+        "y": -1101.0062255859375,
+        "z": 63.953773498535156
+      }
+    },
+    "FF000FA8": {
+      "metal": "Aluminum",
+      "position": {
+        "x": -455.0,
+        "y": -1081.0,
+        "z": 74.5999984741211
+      }
+    }
+  },
+  "save": "Save1_00000000S_UPTAssetTest_000001_20261205103849_1_2",
+  "after-reload": {
+    "FF000F8B": {
+      "metal": "Copper",
+      "position": {
+        "x": -396.99951171875,
+        "y": -1088.99951171875,
+        "z": 65.80010986328125
+      }
+    },
+    "FF000F9F": {
+      "metal": "Lead",
+      "position": {
+        "x": -397.00213623046875,
+        "y": -1101.0086669921875,
+        "z": 63.95979690551758
+      }
+    },
+    "FF000FA8": {
+      "metal": "Aluminum",
+      "position": {
+        "x": -455.0,
+        "y": -1081.0,
+        "z": 74.5999984741211
+      }
+    }
+  },
+  "took-Aluminum": {
+    "Copper": 0,
+    "Lead": 0,
+    "Aluminum": 1
+  },
+  "took-Copper": {
+    "Copper": 1,
+    "Lead": 0,
+    "Aluminum": 1
+  },
+  "took-Lead": {
+    "Copper": 1,
+    "Lead": 1,
+    "Aluminum": 1
+  }
+}

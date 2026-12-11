@@ -1,0 +1,235 @@
+model = "gpt-6.2-sol"
+model_reasoning_effort = "high"
+personality = "pragmatic"
+
+sandbox_mode = "danger-full-access"
+service_tier = "default"
+model_verbosity = "low"
+model_reasoning_summary = "none"
+notify = [ "C:\\Program Files\\WindowsApps\\OpenAI.Codex_26.1209.2770.0_x64__2p2nqsd0c76g0\\app\\resources\\cua_node\\bin\\node_modules\\@oai\\sky\\bin\\windows\\codex-computer-use.exe", "turn-ended" ]
+[projects.'C:\Users\taavi\Documents\New project']
+trust_level = "trusted"
+
+[projects.'c:\users\taavi\documents\codex\2026-08-03\ps-c-blender-mcp-mcp-uv']
+trust_level = "trusted"
+
+[projects.'c:\blender_mcp']
+trust_level = "trusted"
+
+[projects.'c:\users\taavi\.codex\.chatgpt-projects\g-p-6a6ff5266cf08191a24c24b62135b20a']
+trust_level = "trusted"
+
+[projects.'c:\users\taavi\documents\codex\2026-08-09\c']
+trust_level = "trusted"
+
+[projects.'c:\users\taavi\documents\codex\2026-08-11\i']
+trust_level = "trusted"
+
+[projects.'e:\000ueprojects\projectsh']
+trust_level = "trusted"
+
+[projects.'c:\users\taavi\documents\codex\2026-08-14\c']
+trust_level = "trusted"
+
+[projects.'c:\users\taavi\documents\codex\2026-08-30\provide-a-full-breakdown-of-how']
+trust_level = "trusted"
+
+[projects.'c:\users\taavi\documents\codex\2026-09-08\t']
+trust_level = "trusted"
+
+[projects.'c:\users\taavi\documents\codex\2026-09-08\c']
+trust_level = "trusted"
+
+[projects.'E:\000UEProjects\Meshes']
+trust_level = "trusted"
+
+[projects.'E:\000UEProjects']
+trust_level = "trusted"
+
+[projects.'D:\SteamLibrary\steamapps\common\Fallout 4']
+trust_level = "trusted"
+
+[projects.'D:\SteamLibrary\steamapps\common\Fallout 4\Data']
+trust_level = "trusted"
+
+[windows]
+sandbox = "elevated"
+
+[marketplaces.openai-bundled]
+source_type = "local"
+source = '\\?\C:\Users\taavi\.codex\.tmp\bundled-marketplaces\openai-bundled'
+
+[marketplaces.openai-primary-runtime]
+source_type = "local"
+source = '\\?\C:\Users\taavi\.cache\codex-runtimes\codex-primary-runtime\plugins\openai-primary-runtime'
+
+[plugins."visualize@openai-bundled"]
+enabled = true
+
+[plugins."google-calendar@openai-curated"]
+enabled = true
+
+[plugins."slack@openai-curated"]
+enabled = true
+
+[plugins."documents@openai-primary-runtime"]
+enabled = true
+
+[plugins."pdf@openai-primary-runtime"]
+enabled = true
+
+[plugins."spreadsheets@openai-primary-runtime"]
+enabled = true
+
+[plugins."presentations@openai-primary-runtime"]
+enabled = true
+
+[plugins."template-creator@openai-primary-runtime"]
+enabled = true
+
+[plugins."codex-app-tools@openai-bundled"]
+enabled = true
+
+[plugins."browser@openai-bundled"]
+enabled = true
+
+[plugins."unified-computer-use@openai-bundled"]
+enabled = true
+
+[plugins."computer-use@openai-bundled"]
+enabled = true
+
+[plugins."chrome@openai-bundled"]
+enabled = true
+
+[features]
+js_repl = false
+memories = true
+
+[shell_environment_policy.set]
+NODE_REPL_TRUSTED_BROWSER_CLIENT_SHA256S = "8e172ec9f458f2e636fc69a1b8c68c217f6bb8d10c41f70a05a0878b73863701"
+
+[memories]
+generate_memories = true
+use_memories = true
+
+[desktop]
+conversationDetailMode = "STEPS_COMMANDS"
+appearanceTheme = "dark"
+agent-usage-reset-enabled = true
+migratedFollowUpQueueToSteer = true
+followUpQueueMode = "queue"
+
+[desktop.appearanceDarkChromeTheme]
+accent = "#339cff"
+contrast = 10
+ink = "#ffffff"
+opaqueWindows = false
+surface = "#181818"
+
+[desktop.appearanceDarkChromeTheme.fonts]
+
+[desktop.appearanceDarkChromeTheme.semanticColors]
+diffAdded = "#40c977"
+diffRemoved = "#fa423e"
+skill = "#ad7bf9"
+
+[mcp_servers.blender]
+url = "http://localhost:9191"
+enabled = true
+
+[mcp_servers.blender_mcp]
+enabled = true
+url = "http://127.0.0.1:9191/"
+
+[mcp_servers.unreal-mcp]
+enabled = true
+url = "http://127.0.0.1:8000/mcp"
+
+[mcp_servers.node_repl]
+args = []
+command = 'C:\Program Files\WindowsApps\OpenAI.Codex_26.1209.2770.0_x64__2p2nqsd0c76g0\app\resources\cua_node\bin\node_repl.exe'
+env_vars = ["BROWSER_USE_ACCESS_EXECUTOR_ID", "BROWSER_USE_ACCESS_PIPE_PATH", "BROWSER_USE_ACCESS_VERIFYING_IDENTITY", "CODEX_WINDOWS_REGISTERED_CORE"]
+startup_timeout_sec = 120
+
+[mcp_servers.node_repl.env]
+NODE_REPL_NATIVE_PIPE_CONNECT_TIMEOUT_MS = "1000"
+NODE_REPL_NODE_MODULE_DIRS = 'C:\Program Files\WindowsApps\OpenAI.Codex_26.1209.2770.0_x64__2p2nqsd0c76g0\app\resources\cua_node\bin\node_modules'
+NODE_REPL_NODE_PATH = 'C:\Program Files\WindowsApps\OpenAI.Codex_26.1209.2770.0_x64__2p2nqsd0c76g0\app\resources\cua_node\bin\node.exe'
+NODE_REPL_TRUSTED_CODE_PATHS = 'C:\Users\taavi\.codex;C:\Program Files\WindowsApps\OpenAI.Codex_26.1209.2770.0_x64__2p2nqsd0c76g0\app\resources\cua_node\bin\node_modules'
+CODEX_HOME = 'C:\Users\taavi\.codex'
+BROWSER_USE_AVAILABLE_BACKENDS = "chrome,iab,mcpapps"
+BROWSER_USE_TINYSKY_ENABLED = "1"
+NODE_REPL_INSTRUCTIONS_USE_CASE_BROWSER = ""
+NODE_REPL_INSTRUCTIONS_USE_CASE_CHROME = ""
+BROWSER_USE_CODEX_APP_BUILD_FLAVOR = "prod"
+BROWSER_USE_CODEX_APP_VERSION = "26.1209.22210"
+NODE_REPL_TRUSTED_SERVICES = '{"browser":"C:/Users/taavi/.codex/plugins/cache/openai-bundled/browser/26.1209.22210/scripts/browser-service.mjs","sky":"@oai/sky/service"}'
+SKY_CUA_NATIVE_PIPE = "1"
+SKY_CUA_NATIVE_PIPE_DIRECTORY = '\\.\pipe\codex-computer-use-3e999be3-c44b-408a-98bd-1e18ccad768d'
+CODEX_CLI_PATH = 'C:\Program Files\WindowsApps\OpenAI.Codex_26.1209.2770.0_x64__2p2nqsd0c76g0\app\resources\codex.exe'
+NODE_REPL_UNTRUSTED_ENV_ALLOWLIST = "CODEX_WINDOWS_REGISTERED_CORE"
+NODE_REPL_LAZY_TRUSTED_WORKER = "0"
+SKY_ENABLE_AUDIO = "0"
+NODE_REPL_ENABLE_AUDIO = "0"
+NODE_REPL_INSTRUCTIONS_USE_CASE_COMPUTER_USE = ""
+
+[mcp_servers.rea]
+command = "C:\\Program Files\\nodejs\\node.exe"
+args = [ "D:\\PSHAnalysisTools\\rea\\node_modules\\rea-agents\\scripts\\rea.mjs", "mcp" ]
+startup_timeout_sec = 30
+
+[mcp_servers.rea.env]
+GHIDRA_INSTALL_DIR = "D:/PSHAnalysisTools/ghidra_12.1.4_PUBLIC"
+JAVA_HOME = "D:\\PSHAnalysisTools\\jdk-21.0.12.1+1"
+
+[mcp_servers.codegraph]
+command = "codegraph"
+args = ["serve", "--mcp"]
+
+# >>> caveman:native-tables
+[model_providers.caveman]
+name = "Caveman"
+base_url = "http://127.0.0.1:8787/chatgpt"
+wire_api = "responses"
+requires_openai_auth = true
+
+[hooks.state.'C:\Users\taavi\.codex\hooks.json:pre_tool_use:0:0']
+trusted_hash = "sha256:3e734273f4e49cbe3aee1172cf51dee00fb9384569a35840d2db1849c0a309f4"
+
+[hooks.state.'C:\Users\taavi\.codex\hooks.json:pre_tool_use:1:0']
+trusted_hash = "sha256:7e0dd8c4072a03d782afc5b8a040dc401bd5cc787c374583b9ad7d7324fa5005"
+
+[hooks.state.'C:\Users\taavi\.codex\hooks.json:permission_request:0:0']
+trusted_hash = "sha256:7c5d6ef4688bd35b0643dc18fb7e77e36f8fdc747d7b548f83c8a6dbd458394a"
+
+[hooks.state.'C:\Users\taavi\.codex\hooks.json:post_tool_use:0:0']
+trusted_hash = "sha256:ec6bda82b5706d075fa5657438e27939b30de0776ce32cd2404e4da88b66e256"
+
+[hooks.state.'C:\Users\taavi\.codex\hooks.json:pre_compact:0:0']
+trusted_hash = "sha256:ef59eb0b17b754b69f7b160a6bfa52fb9e10a361b7c7407ac61d127914927414"
+
+[hooks.state.'C:\Users\taavi\.codex\hooks.json:post_compact:0:0']
+trusted_hash = "sha256:e71ef568abbc0174b9a4b31d2cdd09e51f2a21ab4870593d8572b82373eeb78c"
+
+[hooks.state.'C:\Users\taavi\.codex\hooks.json:session_start:0:0']
+trusted_hash = "sha256:b5820e70d71e8fc1dab4d0d2048c7c7e009cf10b8378535bf14b3338863108e2"
+
+[hooks.state.'C:\Users\taavi\.codex\hooks.json:session_end:0:0']
+trusted_hash = "sha256:61c27f42d49c2e8ff326fab54e26b43233d1f96e013537b03481847da7f51356"
+
+[hooks.state.'C:\Users\taavi\.codex\hooks.json:user_prompt_submit:0:0']
+trusted_hash = "sha256:701166e02d1230e5f7f4fb5964a2328eba6c77d083419e1bbf057135ce39a2e2"
+
+[hooks.state.'C:\Users\taavi\.codex\hooks.json:subagent_start:0:0']
+trusted_hash = "sha256:5402aed19b5df5d17a6e4f22d81ea022def841b5e47d898eae330f00725b763f"
+
+[hooks.state.'C:\Users\taavi\.codex\hooks.json:subagent_stop:0:0']
+trusted_hash = "sha256:71a2f970fe13dba88f4e3746ade9238e538ef9b49bd256549e30d1095222b292"
+
+[hooks.state.'C:\Users\taavi\.codex\hooks.json:stop:0:0']
+trusted_hash = "sha256:f87dea89bb43d13731deabc52bca6a736d6101a9f63b3772033e2d3ea9792a75"
+
+[mcp_servers.caveman]
+command = "C:\\Users\\taavi\\.caveman\\bin\\caveman-mcp.exe"
+# <<< caveman:native-tables

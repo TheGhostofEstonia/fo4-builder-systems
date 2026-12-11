@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "name": "Native conversation defense postpone route",
+  "quest": "CKWTPatternConversation",
+  "steps": [
+    {
+      "label": "Chosen branch completes only its stages",
+      "wait": [
+        {
+          "path": "/stage",
+          "equals": 130
+        },
+        {
+          "path": "/completed",
+          "equals": true
+        },
+        {
+          "path": "/stages/20",
+          "equals": false
+        },
+        {
+          "path": "/stages/30",
+          "equals": true
+        },
+        {
+          "path": "/stages/110",
+          "equals": false
+        },
+        {
+          "path": "/stages/120",
+          "equals": false
+        },
+        {
+          "path": "/stages/130",
+          "equals": true
+        },
+        {
+          "path": "/stages/100",
+          "equals": false
+        }
+      ],
+      "timeout": 30
+    }
+  ]
+}

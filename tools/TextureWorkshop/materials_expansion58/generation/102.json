@@ -1,0 +1,14 @@
+{
+  "id": "102",
+  "prompt": "Use case: photorealistic-natural. Original 2048x2048 square seamless material texture for an old GREEN CRT PHOSPHOR display face, full-frame flat unwrapped phosphor coating behind dark glass. Dense delicate horizontal green scanlines and fine phosphor grain, uneven green aging with faint diffuse rectangular burn-in ghost zones but no legible lettering, worn tiny dark dead-phosphor specks. Mid-dark desaturated bottle-green inactive surface with distinctly brighter mint-green thin active scanlines. Grounded retrofuturistic Fallout 1-inspired industrial terminal material, hyperrealistic electronic microstructure. Front orthographic plane, uniform exposure across image, no screen bezel, no screen curvature, vignette, perspective, text, symbols, logos, objects, reflections, highlights or shadows. Emissive-color information only, NO bloom or light cast around pixels; luminous cores should be crisp and separate from darker inactive glass. Seamless continuous pattern.",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1fe4e-118c-7283-882e-c6a8db0e08f3\\exec-7f422198-823c-4735-9724-65aebd59d4fe.png",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "engine": "built-in image_gen",
+  "review": "Inspected: fine crisp green CRT scanlines against dark inactive gaps; no text or display frame, no bloom.",
+  "artwork_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials_expansion58\\artwork\\102.png",
+  "sha256": "dd23d51686dc73aeb715e8c94a74a2ddda2f513493dae9467f9525b7792e24c1",
+  "built_in_tool": true
+}

@@ -1,0 +1,68 @@
+{
+  "camera": [
+    566.0,
+    -409.0,
+    -63.0,
+    206.0,
+    39.0
+  ],
+  "instance": "409500-01DD84D8275E358C",
+  "startUptimeMs": 85340828,
+  "endUptimeMs": 85348046,
+  "frames": [
+    {
+      "seconds": 0.531,
+      "phase": [
+        4,
+        -1.0,
+        "natural",
+        85341171
+      ]
+    },
+    {
+      "seconds": 1.234,
+      "phase": [
+        4,
+        -1.0,
+        "natural",
+        85342046
+      ]
+    },
+    {
+      "seconds": 2.156,
+      "phase": [
+        4,
+        -1.0,
+        "natural",
+        85342921
+      ]
+    },
+    {
+      "seconds": 3.265,
+      "phase": [
+        4,
+        -1.0,
+        "natural",
+        85343984
+      ]
+    },
+    {
+      "seconds": 4.703,
+      "phase": [
+        4,
+        -1.0,
+        "natural",
+        85345468
+      ]
+    },
+    {
+      "seconds": 6.39,
+      "phase": [
+        4,
+        -1.0,
+        "natural",
+        85347156
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "105",
+  "prompt": "Use case: photorealistic-natural. Original square 2048x2048 repeatable game-material texture of ORANGE SEGMENTED PLASMA DISPLAY modules on charcoal-black aged industrial glass. Dense orderly four-column by four-row grid of seven-segment figure-eight modules, all seven segments present in each module, with mixed bright amber-orange active segments and faint dark brown inactive segment traces. Mechanically consistent beveled bar geometry, tiny phosphor grain and dead specks within orange segments, fine age scratches and dust on black glass. No words or labels or readable messaging. Grounded hyperrealistic Fallout 1-inspired retrofuturistic instrumentation. Flat exact orthographic front view, full-frame repeating panel surface with no bezel. Emissive-core color must remain sharply bounded. No bloom, halo, lightspill, cast shadow, reflection, glossy highlights, perspective, vignette, border, UI overlay or logo.",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1fe4e-118c-7283-882e-c6a8db0e08f3\\exec-f8af3b20-0f69-4b9d-84d7-6f96f177efe1.png",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "engine": "built-in image_gen",
+  "review": "Inspected: regular 4x4 seven-segment modules alternating active orange and dark inactive faces; crisp emission regions with fine worn glass.",
+  "artwork_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials_expansion58\\artwork\\105.png",
+  "sha256": "df46425124a75ba9402fb45f4b3e3f6acf5473681b88bd2bcff2571676b976b3",
+  "built_in_tool": true
+}

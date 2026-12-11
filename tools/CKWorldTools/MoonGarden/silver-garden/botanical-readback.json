@@ -1,0 +1,122 @@
+[
+  {
+    "species": "AchilleaMillefolium",
+    "form": "07002180",
+    "expectedX": 965.544,
+    "gameX": 965.54
+  },
+  {
+    "species": "AlliumUrsinum",
+    "form": "07002380",
+    "expectedX": 173.633,
+    "gameX": 173.63
+  },
+  {
+    "species": "AnemoneNemorosa",
+    "form": "07002340",
+    "expectedX": -382.574,
+    "gameX": -382.57
+  },
+  {
+    "species": "BellisPerennis",
+    "form": "07002000",
+    "expectedX": 170.651,
+    "gameX": 170.65
+  },
+  {
+    "species": "CentaureaCyanus",
+    "form": "070020C0",
+    "expectedX": -934.224,
+    "gameX": -934.22
+  },
+  {
+    "species": "CentaureaNigra",
+    "form": "07002200",
+    "expectedX": 961.747,
+    "gameX": 961.75
+  },
+  {
+    "species": "DigitalisPurpurea",
+    "form": "07002480",
+    "expectedX": 173.646,
+    "gameX": 173.65
+  },
+  {
+    "species": "DryopterisFilixMas",
+    "form": "070024C0",
+    "expectedX": -411.051,
+    "gameX": -411.05
+  },
+  {
+    "species": "FilipendulaUlmaria",
+    "form": "07002440",
+    "expectedX": -819.6,
+    "gameX": -819.6
+  },
+  {
+    "species": "HyacinthoidesNonScripta",
+    "form": "07002280",
+    "expectedX": 249.076,
+    "gameX": 249.08
+  },
+  {
+    "species": "IrisPseudacorus",
+    "form": "07002400",
+    "expectedX": 812.273,
+    "gameX": 812.27
+  },
+  {
+    "species": "LeucanthemumVulgare",
+    "form": "07002040",
+    "expectedX": -231.966,
+    "gameX": -231.97
+  },
+  {
+    "species": "LotusCorniculatus",
+    "form": "070021C0",
+    "expectedX": -163.752,
+    "gameX": -163.75
+  },
+  {
+    "species": "MyosotisScorpioides",
+    "form": "070023C0",
+    "expectedX": -1029.92,
+    "gameX": -1029.92
+  },
+  {
+    "species": "PapaverRhoeas",
+    "form": "07002080",
+    "expectedX": 900.327,
+    "gameX": 900.33
+  },
+  {
+    "species": "PrimulaVeris",
+    "form": "07002240",
+    "expectedX": -205.882,
+    "gameX": -205.88
+  },
+  {
+    "species": "PrimulaVulgaris",
+    "form": "070022C0",
+    "expectedX": -183.048,
+    "gameX": -183.05
+  },
+  {
+    "species": "RanunculusAcris",
+    "form": "07002140",
+    "expectedX": -527.379,
+    "gameX": -527.38
+  },
+  {
+    "species": "TrifoliumPratense",
+    "form": "07002100",
+    "expectedX": 233.466,
+    "gameX": 233.47
+  },
+  {
+    "species": "ViolaOdorata",
+    "form": "07002300",
+    "expectedX": 254.54,
+    "gameX": 254.54
+  }
+]

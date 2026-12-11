@@ -1,0 +1,141 @@
+{
+  "id": "46",
+  "stencil_file": "46_diamond_tread.png",
+  "stencil_name": "Diamond plate tread",
+  "material_key": "diamond_tread",
+  "material_name": "Worn Industrial Diamond Plate",
+  "substrate": "raised steel safety tread",
+  "palette": [
+    "#677164",
+    "#9C9E89",
+    "#7F5D3D"
+  ],
+  "description": "Repeating industrial raised diamond-lug tread in dull steel, rounded worn crowns, oxidized recesses and restrained old olive paint fragments; consistent engineered lattice.",
+  "resolution": [
+    2048,
+    2048
+  ],
+  "texture_span_m": 0.6,
+  "suggested_relief_range_m": 0.0015,
+  "source_stencil_relief_m": 0.0007,
+  "orientation": "Align with the surface direction; disable random rotation",
+  "surface_mode": "opaque",
+  "alpha_mode": "OPAQUE",
+  "alpha_threshold": 0,
+  "two_sided": false,
+  "tiling_intent": "repeatable surface; verify edges before claiming seamless",
+  "roughness_base": 0.56,
+  "roughness_range": [
+    0.39,
+    0.64
+  ],
+  "specular_base": 0.35,
+  "specular_range": [
+    0.158,
+    0.56
+  ],
+  "emittance_multiplier": 0,
+  "maps": {
+    "basecolor": {
+      "encoding": "sRGB RGB; add linear alpha for cutout",
+      "dds": "BC7_UNORM_SRGB",
+      "runtime_slot": "diffuse"
+    },
+    "normal_dx": {
+      "encoding": "linear tangent-space DirectX; +Y down",
+      "dds": "BC5_UNORM",
+      "runtime_slot": "normal"
+    },
+    "smoothspec": {
+      "encoding": "linear R=scalar specular; G=1-roughness; B unused",
+      "dds": "BC5_UNORM",
+      "runtime_slot": "smoothspec"
+    },
+    "height": {
+      "encoding": "linear normalized grayscale, preferably 16-bit PNG",
+      "role": "authoring only; not assigned to generic runtime displacement"
+    },
+    "roughness": {
+      "encoding": "linear grayscale PNG",
+      "role": "authoring; converted into smoothspec G"
+    },
+    "specular": {
+      "encoding": "linear grayscale PNG",
+      "role": "authoring; packed into smoothspec R"
+    }
+  },
+  "map_design_notes": "Separate material regions where possible. Height follows physical relief, never image brightness alone. Normal uses relief and physical span; tune subtly. Specular/roughness follow substrate and weathering, not just global grayscale. All numeric settings are artistic starting points, not measured BRDF values. Raised tread crowns are smoother and more reflective than dirty recesses. Periodic profile supplies height.",
+  "image_prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Repeating industrial raised diamond-lug tread in dull steel, rounded worn crowns, oxidized recesses and restrained old olive paint fragments; consistent engineered lattice. Palette: #677164,#9C9E89,#7F5D3D. Opaque full-coverage material; no transparent background. Arrange surface features to repeat naturally at all image boundaries; no central focal object. ",
+  "slug": "46_diamond_tread",
+  "opacity_mode": "OPAQUE",
+  "prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Repeating industrial raised diamond-lug tread in dull steel, rounded worn crowns, oxidized recesses and restrained old olive paint fragments; consistent engineered lattice. Palette: #677164,#9C9E89,#7F5D3D. Opaque full-coverage material; no transparent background. Arrange surface features to repeat naturally at all image boundaries; no central focal object. ",
+  "base_roughness": 0.56,
+  "base_specular": 0.35,
+  "relief_amplitude_m": 0.0015,
+  "physical_tile_size_m": 0.6,
+  "family": "metal",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Raised patch/weld/fastener/tread regions estimated from local exposed-metal regions.",
+    "height_min_m": -1.2078261534043122e-05,
+    "height_max_m": 0.0011566763278096914,
+    "slope_scale": 1.0,
+    "normal_min_z": 0.8904829621315002,
+    "roughness_range": [
+      0.4150000214576721,
+      0.6933663487434387
+    ],
+    "specular_range": [
+      0.19999998807907104,
+      0.8999999761581421
+    ],
+    "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+    "alpha_coverage_at_128": 1.0,
+    "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+  },
+  "runtime_files": [
+    {
+      "file": "46_diamond_tread_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "6365c5bdc99f1d3c47c45ca599982410b97f6d770e79c707192a69af73a2b4d6"
+    },
+    {
+      "file": "46_diamond_tread_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "8bd53e69adb2b1626e9bb5c90a81a0b96a4f0d4f47a2068218c9a19ce7d854a4"
+    },
+    {
+      "file": "46_diamond_tread_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "bdaf63d6162701b2e90f686a927f948e1c4f9eb8d97d4022f3410208937551ec"
+    }
+  ],
+  "source_sha256": "973e0e3cd9ecbfc5a2f02643a54dd602d054f5a1dfbe5543aa45bdb260839f81"
+}

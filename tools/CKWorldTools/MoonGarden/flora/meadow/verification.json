@@ -1,0 +1,28 @@
+{
+  "editable_packed_images": 3,
+  "reimported_draws_per_variant": 1,
+  "reimported_triangles": {
+    "BellisPerennis": 10258,
+    "BellisPerennisB": 7950,
+    "LeucanthemumVulgare": 6228,
+    "LeucanthemumVulgareB": 4152,
+    "PapaverRhoeas": 12182,
+    "PapaverRhoeasB": 7674,
+    "CentaureaCyanus": 15270,
+    "CentaureaCyanusB": 9600,
+    "TrifoliumPratense": 17450,
+    "TrifoliumPratenseB": 13960,
+    "RanunculusAcris": 8868,
+    "RanunculusAcrisB": 5912,
+    "AchilleaMillefolium": 27630,
+    "AchilleaMillefoliumB": 18420,
+    "LotusCorniculatus": 7440,
+    "LotusCorniculatusB": 5604,
+    "CentaureaNigra": 25254,
+    "CentaureaNigraB": 15840,
+    "PrimulaVeris": 5526,
+    "PrimulaVerisB": 3684
+  },
+  "collision": "None for small vegetation",
+  "stage_only": true
+}

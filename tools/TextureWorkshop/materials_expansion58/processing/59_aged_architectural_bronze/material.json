@@ -1,0 +1,82 @@
+{
+  "id": "59",
+  "proposal_id": 24,
+  "slug": "59_aged_architectural_bronze",
+  "material_key": "aged_architectural_bronze",
+  "material_name": "Aged Architectural Bronze",
+  "family": "metal",
+  "roughness_base": 0.5,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 0.65,
+  "relief_amplitude_m": 0.0005,
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Conductive exposed regions use stronger specular; patina, rust and protective coatings are rougher dielectric layers.",
+    "relief_range_m": 0.0005,
+    "roughness_range": [
+      0.3100000023841858,
+      0.75
+    ],
+    "specular_strength_range": [
+      0.20000000298023224,
+      0.8500000238418579
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+  },
+  "runtime_files": [
+    {
+      "file": "59_aged_architectural_bronze_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "6c12bbacd8f9535224b12af8d909c5109a915d5f47436100b85f14d3cd190ca0"
+    },
+    {
+      "file": "59_aged_architectural_bronze_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "f045b8779e10e758bb80f0e8358d1e0228b689fa1d19abff20a99cd32106b1da"
+    },
+    {
+      "file": "59_aged_architectural_bronze_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "a51e51ee849f458f7176286070dab2beeec2199d09b0ea121e3d484cf978eccc"
+    }
+  ],
+  "source_sha256": "a0de4c9f6c1d22d4f7324d2827fe18b0e95ef2473b4c72307e3796c6ab982f07",
+  "prompt": "Use case: photorealistic-natural. Original 2048x2048 game-material BASE COLOR texture, hyperrealistic AGED ARCHITECTURAL BRONZE. Continuous solid flat bronze cladding surface, deep muted warm brown patina over bronze, shallow old abrasions revealing restrained dull golden-brown alloy, dark oxidized micropits, small deposits of subdued green verdigris concentrated in hairline scratches and recesses. Fine casting texture. Grounded post-apocalyptic industrial retrofuturism inspired by Fallout 1 and actual aged bronze. Orthographic scan fills all image edges, seamlessly repeatable, no panel perimeter. Even neutral diffuse illumination; no environmental reflections, bright specular glints, directional shadow, lighting gradient, perspective, text, logos, borders, objects or collage."
+}

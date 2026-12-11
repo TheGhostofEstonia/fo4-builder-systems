@@ -1,0 +1,82 @@
+{
+  "id": "60",
+  "proposal_id": 25,
+  "slug": "60_worn_tin_plated_steel",
+  "material_key": "worn_tin_plated_steel",
+  "material_name": "Worn Tin-plated Steel",
+  "family": "metal",
+  "roughness_base": 0.39,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 0.6,
+  "relief_amplitude_m": 0.0003,
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Conductive exposed regions use stronger specular; patina, rust and protective coatings are rougher dielectric layers.",
+    "relief_range_m": 0.0003,
+    "roughness_range": [
+      0.241799995303154,
+      0.7429628968238831
+    ],
+    "specular_strength_range": [
+      0.20000000298023224,
+      0.8500000238418579
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+  },
+  "runtime_files": [
+    {
+      "file": "60_worn_tin_plated_steel_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "81e0015c2e3e5984e87b62fb6065ffe94c4f4e969e8bd742f9fa513db3d8ea83"
+    },
+    {
+      "file": "60_worn_tin_plated_steel_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "64d43073f3d93cd6e71a35fcb04789be11a28d74836afdcad9daf26f5fdc9836"
+    },
+    {
+      "file": "60_worn_tin_plated_steel_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "7a8252d06b16d9ac98df7de3e93b15ed527b30041e7ec45c5361b0d9b40054cf"
+    }
+  ],
+  "source_sha256": "86df02c0ffda2f2cb208b47eed7dd4229aea5f0fe1f85dd81fd3cedfa82a27bb",
+  "prompt": "Use case: photorealistic-natural. Original hyperrealistic 2048x2048 square game-material BASE COLOR scan of WORN TIN-PLATED STEEL. Continuous silvery desaturated pale gray tin sheet worn through in irregular scraped patches to darker cool gray steel, thin abrasions, faint dull oxidation, a few sparse muted brown rust flecks in deep scratches, fine manufacturing grain. Restrained mid-century industrial retrofuturistic wasteland realism inspired by Fallout 1. Planar orthographic view with surface filling every edge and seamless repeat. Flat even neutral diffuse illumination: metallic color without baked reflections, bright highlights or directional shadows. No folds, can outlines, objects, lettering, logos, borders, perspective, lighting gradient or collage."
+}

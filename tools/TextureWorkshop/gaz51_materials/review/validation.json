@@ -1,0 +1,336 @@
+{
+  "materials": [
+    {
+      "material": "GAZ51_01_Blue_Faded",
+      "maps": [
+        "color",
+        "normal_dx",
+        "smoothspec"
+      ],
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "nodes": 23,
+      "alpha_range": [
+        0.9960784912109375,
+        1.0
+      ]
+    },
+    {
+      "material": "GAZ51_02_Blue_Chipped",
+      "maps": [
+        "color",
+        "normal_dx",
+        "smoothspec"
+      ],
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "nodes": 23,
+      "alpha_range": [
+        0.9960784912109375,
+        1.0
+      ]
+    },
+    {
+      "material": "GAZ51_03_Pale_Blue",
+      "maps": [
+        "color",
+        "normal_dx",
+        "smoothspec"
+      ],
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "nodes": 23,
+      "alpha_range": [
+        0.9960784912109375,
+        1.0
+      ]
+    },
+    {
+      "material": "GAZ51_04_Cream_Enamel",
+      "maps": [
+        "color",
+        "normal_dx",
+        "smoothspec"
+      ],
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "nodes": 23,
+      "alpha_range": [
+        0.9960784912109375,
+        1.0
+      ]
+    },
+    {
+      "material": "GAZ51_05_Gray_Primer",
+      "maps": [
+        "color",
+        "normal_dx",
+        "smoothspec"
+      ],
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "nodes": 23,
+      "alpha_range": [
+        0.9960784912109375,
+        1.0
+      ]
+    },
+    {
+      "material": "GAZ51_06_Worn_Steel",
+      "maps": [
+        "color",
+        "normal_dx",
+        "smoothspec"
+      ],
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "nodes": 23,
+      "alpha_range": [
+        0.9960784912109375,
+        1.0
+      ]
+    },
+    {
+      "material": "GAZ51_07_Heavy_Rust",
+      "maps": [
+        "color",
+        "normal_dx",
+        "smoothspec"
+      ],
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "nodes": 23,
+      "alpha_range": [
+        0.9960784912109375,
+        1.0
+      ]
+    },
+    {
+      "material": "GAZ51_08_Black_Chassis",
+      "maps": [
+        "color",
+        "normal_dx",
+        "smoothspec"
+      ],
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "nodes": 23,
+      "alpha_range": [
+        0.9960784912109375,
+        1.0
+      ]
+    },
+    {
+      "material": "GAZ51_09_Brown_Bed_Wood",
+      "maps": [
+        "color",
+        "normal_dx",
+        "smoothspec"
+      ],
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "nodes": 23,
+      "alpha_range": [
+        0.9960784912109375,
+        1.0
+      ]
+    },
+    {
+      "material": "GAZ51_10_Gray_Bed_Wood",
+      "maps": [
+        "color",
+        "normal_dx",
+        "smoothspec"
+      ],
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "nodes": 23,
+      "alpha_range": [
+        0.9960784912109375,
+        1.0
+      ]
+    },
+    {
+      "material": "GAZ51_11_Blue_Bed_Wood",
+      "maps": [
+        "color",
+        "normal_dx",
+        "smoothspec"
+      ],
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "nodes": 23,
+      "alpha_range": [
+        0.9960784912109375,
+        1.0
+      ]
+    },
+    {
+      "material": "GAZ51_12_Tire_Rubber",
+      "maps": [
+        "color",
+        "normal_dx",
+        "smoothspec"
+      ],
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "nodes": 23,
+      "alpha_range": [
+        0.9960784912109375,
+        1.0
+      ]
+    },
+    {
+      "material": "GAZ51_13_Seal_Rubber",
+      "maps": [
+        "color",
+        "normal_dx",
+        "smoothspec"
+      ],
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "nodes": 23,
+      "alpha_range": [
+        0.9960784912109375,
+        1.0
+      ]
+    },
+    {
+      "material": "GAZ51_14_Dusty_Window",
+      "maps": [
+        "color",
+        "normal_dx",
+        "smoothspec"
+      ],
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "nodes": 25,
+      "alpha_range": [
+        0.13333334028720856,
+        0.2039215862751007
+      ]
+    },
+    {
+      "material": "GAZ51_15_Headlamp_Glass",
+      "maps": [
+        "color",
+        "emissive",
+        "normal_dx",
+        "smoothspec"
+      ],
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "nodes": 24,
+      "alpha_range": [
+        0.9960784912109375,
+        1.0
+      ]
+    },
+    {
+      "material": "GAZ51_16_Amber_Lens",
+      "maps": [
+        "color",
+        "emissive",
+        "normal_dx",
+        "smoothspec"
+      ],
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "nodes": 24,
+      "alpha_range": [
+        0.9960784912109375,
+        1.0
+      ]
+    },
+    {
+      "material": "GAZ51_17_Red_Lens",
+      "maps": [
+        "color",
+        "emissive",
+        "normal_dx",
+        "smoothspec"
+      ],
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "nodes": 24,
+      "alpha_range": [
+        0.9960784912109375,
+        1.0
+      ]
+    },
+    {
+      "material": "GAZ51_18_Road_Dust",
+      "maps": [
+        "color",
+        "normal_dx",
+        "smoothspec"
+      ],
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "nodes": 23,
+      "alpha_range": [
+        0.9960784912109375,
+        1.0
+      ]
+    },
+    {
+      "material": "GAZ51_19_Oily_Grime",
+      "maps": [
+        "color",
+        "normal_dx",
+        "smoothspec"
+      ],
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "nodes": 23,
+      "alpha_range": [
+        0.9960784912109375,
+        1.0
+      ]
+    }
+  ],
+  "paint_switch": {
+    "distinct_layer_keys": true,
+    "distinct_masks": true,
+    "source_maps_match": true
+  },
+  "runtime_game_verified": false
+}

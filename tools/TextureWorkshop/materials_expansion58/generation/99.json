@@ -1,0 +1,14 @@
+{
+  "id": "99",
+  "prompt": "Use case: photorealistic-natural. Original square 2048x2048 seamless game-material color/transmittance texture for AGED AMBER BOTTLE GLASS, flattened unwrapped glass material. Uniform warm tobacco-amber brown glass fills entire frame, subtle swirls from old glass manufacture, tiny trapped microbubbles, sparse shallow scratches and lightly clouded scuff patches. Pale neutral backing only to reveal glass coloration; no scene visible through glass. Hyperrealistic aged industrial bottle glass, muted Fallout 1-inspired postapocalyptic retrofuturism. Orthographic perfectly planar material scan under even neutral illumination. No bottles, bottle shapes, labels, seams, liquid, edges, frame, objects, text, reflections, specular highlights, directional lighting, shadows, vignette or perspective. Color and very restrained fine surface structure only, consistent hue and brightness to all edges.",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1fe4e-118c-7283-882e-c6a8db0e08f3\\exec-d3bc6439-9f07-49cc-9047-cd92b0d38c8c.png",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "engine": "built-in image_gen",
+  "review": "Inspected: amber glass color with fine bubbles and scuffs; no scene reflections or bottle-shaped silhouette.",
+  "artwork_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials_expansion58\\artwork\\99.png",
+  "sha256": "b7823980b7ade4f752d296770f99bcf2b1a43a3bdf32382ae7b1a04c13a461dd",
+  "built_in_tool": true
+}

@@ -1,0 +1,12 @@
+{
+  "id": "54",
+  "prompt": "Use case: photorealistic-natural. Original 2048x2048 square game-material BASE COLOR scan: salt-glazed sewer ceramic, the unwrapped flat surface of old brown vitreous stoneware pipes. Continuous edge-to-edge surface, rich muted umber and ochre glaze mottling, tiny orange-peel firing texture, shallow crazing, chalky pale mineral deposits and thin dull sediment traces. No whole pipe or fittings visible, no background, just the flattened ceramic material. Hyperrealistic physically plausible mid-century industrial retrofuturistic decay inspired by Fallout 1. Orthographic, evenly flat neutral diffuse illumination; no baked glossy reflections, no bright white highlights, no directional shadows, perspective, border, text or collage. Seamlessly repeatable and highly detailed.",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1fe4d-add4-74c3-8f7f-4fd52cd4e7c2\\exec-f4e5f1ee-a985-4e39-9322-d3d9b0b27d82.png",
+  "engine": "built-in image_gen",
+  "review": "Inspected continuous brown glaze, fine crazing and pale mineral deposits; no distracting reflections or object outlines.",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "saved_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials_expansion58\\artwork\\54.png"
+}

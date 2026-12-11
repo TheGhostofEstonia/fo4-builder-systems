@@ -1,0 +1,80 @@
+{
+  "id": "20",
+  "slug": "GAZ51_20_Military_Olive_Intact",
+  "family": "coated_metal",
+  "roughness_base": 0.62,
+  "relief_amplitude_m": 0.00012,
+  "physical_tile_size_m": 0.5,
+  "use": "Maintained military cab, fenders and wheels",
+  "subject": "Dull dark olive drab vehicle enamel, brown-green gray olive #545747, fine orange peel paint grain, very sparse tiny scuffs, almost intact utilitarian coating. Not bright green.",
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "delivered_dimensions": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "prompt": "Use case: photorealistic-natural. Asset: one seamless square 2048x2048 BASE COLOR texture for painting an old military GAZ-51 truck. Dull dark olive drab vehicle enamel, brown-green gray olive #545747, fine orange peel paint grain, very sparse tiny scuffs, almost intact utilitarian coating. Not bright green. Straight-on orthographic close surface scan filling every edge, even flat neutral diffuse illumination. No directional shadows, reflections or baked highlights. No perspective, truck shape, hardware, bolts, panel seams, text, markings, watermarks, borders or collage. Physically plausible fine surface detail with restrained wear. Seamlessly repeatable edges. Color map only.",
+  "map_method": {
+    "method": "Material-aware artistic estimates, not measured PBR or photogrammetry.",
+    "normal_convention": "DirectX tangent normals: X right, Y down; BC5 RG with positive reconstructed Z.",
+    "height_range_m": [
+      -4.944464308209717e-06,
+      9.758027772477362e-07
+    ],
+    "normal_min_z": 0.9999784231185913,
+    "roughness_range": [
+      0.6200000047683716,
+      0.6200000047683716
+    ],
+    "specular_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ]
+  },
+  "runtime_files": [
+    {
+      "file": "gaz51_20_military_olive_intact_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "46f485708a797cbbe9c6fad70368eea9f93323e2108dc35e35782290ccd5da01"
+    },
+    {
+      "file": "gaz51_20_military_olive_intact_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "14ecfe5f7c06f9f7fae9de485c396b1ea5d00d1fd2a2448355c535d6d9facb39"
+    },
+    {
+      "file": "gaz51_20_military_olive_intact_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "d16b36f1a867bbdfbf5de38cab45a6ab531551311e301a2f7f51605f01e429c2"
+    }
+  ]
+}

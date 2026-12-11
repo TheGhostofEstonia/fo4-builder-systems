@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "plugin": "CKWTNativeWorkflow.esp",
+  "masters": [
+    "Fallout4.esm"
+  ],
+  "form_id": 16779264,
+  "quest": {
+    "editor_id": "CKWTNativeWorkflow",
+    "title": "Workshop Native Workflow",
+    "priority": 50,
+    "type": 7,
+    "start_game_enabled": false,
+    "run_once": true
+  },
+  "stages": [
+    {
+      "index": 10,
+      "log": "Begin the native integration test.",
+      "start": true,
+      "complete": false,
+      "fail": false
+    },
+    {
+      "index": 20,
+      "log": "The player moved to another location.",
+      "start": false,
+      "complete": false,
+      "fail": false
+    },
+    {
+      "index": 100,
+      "log": "Native workflow complete.",
+      "start": false,
+      "complete": true,
+      "fail": false
+    }
+  ],
+  "objectives": [
+    {
+      "index": 10,
+      "text": "Travel to another location",
+      "targets": [
+        0
+      ]
+    },
+    {
+      "index": 20,
+      "text": "Review the completed event binding",
+      "targets": []
+    }
+  ],
+  "aliases": [
+    {
+      "id": 0,
+      "name": "Player",
+      "fill": {
+        "kind": "reference",
+        "form": 20
+      },
+      "optional": false
+    }
+  ],
+  "fragment_script": {
+    "name": "CKWT_CKWTNativeWorkflo_c7decd68_Q",
+    "properties": [
+      {
+        "name": "Alias_Player",
+        "type": "object",
+        "form": 16779264,
+        "alias": 0
+      }
+    ],
+    "fragments": [
+      {
+        "stage": 10,
+        "index": 0,
+        "name": "Fragment_Stage_0010_Item_00"
+      },
+      {
+        "stage": 20,
+        "index": 0,
+        "name": "Fragment_Stage_0020_Item_00"
+      },
+      {
+        "stage": 100,
+        "index": 0,
+        "name": "Fragment_Stage_0100_Item_00"
+      }
+    ]
+  },
+  "alias_scripts": {
+    "0": [
+      {
+        "name": "CKWT_CKWTNativeWorkflo_c7decd68_A0",
+        "properties": []
+      }
+    ]
+  },
+  "native": {
+    "quest_flags": 256,
+    "stage_flags": {
+      "10": 2,
+      "20": 0,
+      "100": 0
+    },
+    "objective_flags": {
+      "10": 0,
+      "20": 0
+    },
+    "target_flags": [
+      {
+        "objective": 10,
+        "alias": 0,
+        "flags": 0,
+        "keyword": 0
+      }
+    ],
+    "alias_flags": {
+      "0": 0
+    },
+    "extra_subrecords": [],
+    "other_records": [],
+    "base_scripts": [],
+    "delay_time": 0.0,
+    "next_alias_id": 1
+  }
+}

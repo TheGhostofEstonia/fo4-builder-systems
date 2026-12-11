@@ -1,0 +1,30 @@
+{
+  "ProtectedFilesHashVerified": true,
+  "Preserved": [
+    "Current Texture Workshop 2.10.2 installation and installer",
+    "Current saved paint session and recovery copies",
+    "001H high-detail source autosave",
+    "Final Fallout Data assets and named user deliverables",
+    "Project source, conversations and memories",
+    "Active Codex runtime and control state",
+    "Claude Cowork VM and session disks",
+    "Hardlinked game sandboxes and uncertain unpublished outputs"
+  ],
+  "SkippedFiles": [],
+  "Drives": [
+    {
+      "Drive": "C",
+      "BeforeBytes": 8547639296,
+      "AfterBytes": 19169443840,
+      "ReclaimedBytes": 10621804544
+    },
+    {
+      "Drive": "D",
+      "BeforeBytes": 113568796672,
+      "AfterBytes": 126046797824,
+      "ReclaimedBytes": 12478001152
+    }
+  ],
+  "EmptyDirectoriesRemoved": 1115,
+  "FilesDeleted": 31347
+}

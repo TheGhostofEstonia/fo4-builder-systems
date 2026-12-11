@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "name": "Native conversation medical help route",
+  "quest": "CKWTPatternConversation",
+  "steps": [
+    {
+      "label": "Chosen branch completes only its stages",
+      "wait": [
+        {
+          "path": "/stage",
+          "equals": 100
+        },
+        {
+          "path": "/completed",
+          "equals": true
+        },
+        {
+          "path": "/stages/20",
+          "equals": true
+        },
+        {
+          "path": "/stages/30",
+          "equals": false
+        },
+        {
+          "path": "/stages/110",
+          "equals": false
+        },
+        {
+          "path": "/stages/120",
+          "equals": false
+        },
+        {
+          "path": "/stages/130",
+          "equals": false
+        }
+      ],
+      "timeout": 30
+    }
+  ]
+}

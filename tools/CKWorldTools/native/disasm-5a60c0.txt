@@ -1,0 +1,31 @@
+
+Dump of file CreationKit.exe
+
+File Type: EXECUTABLE IMAGE
+
+  00000001405A60C0: 48 89 70 E0        mov         qword ptr [rax-20h],rsi
+  00000001405A60C4: 48 8B F1           mov         rsi,rcx
+  00000001405A60C7: 48 89 78 D8        mov         qword ptr [rax-28h],rdi
+  00000001405A60CB: 41 0F B6 F8        movzx       edi,r8b
+  00000001405A60CF: 4C 89 60 D0        mov         qword ptr [rax-30h],r12
+  00000001405A60D3: 4C 89 68 C8        mov         qword ptr [rax-38h],r13
+  00000001405A60D7: 4C 8B EA           mov         r13,rdx
+  00000001405A60DA: 4C 89 70 C0        mov         qword ptr [rax-40h],r14
+  00000001405A60DE: 4D 8B F1           mov         r14,r9
+  00000001405A60E1: E8 DD 70 AD FF     call        000000014007D1C3
+  00000001405A60E6: 41 0F B7 4D 38     movzx       ecx,word ptr [r13+38h]
+  00000001405A60EB: 4C 8D 25 CE 87 9E  lea         r12,[0000000142F8E8C0h] ; float=2.00997
+                    02
+  00000001405A60F2: 45 33 FF           xor         r15d,r15d
+  00000001405A60F5: 66 89 8D 28 01 00  mov         word ptr [rbp+0000000000000128h],cx
+                    00
+  00000001405A60FC: 41 0F B7 C7        movzx       eax,r15w
+  00000001405A6100: 66 89 85 18 01 00  mov         word ptr [rbp+0000000000000118h],ax
+                    00
+  00000001405A6107: 66 44 3B F9        cmp         r15w,cx
+  00000001405A610B: 0F 83 43 07 00 00  jae         00000001405A6854
+  00000001405A6111: 0F
+
+  Summary
+
+     2F50000 .text

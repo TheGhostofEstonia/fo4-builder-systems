@@ -1,0 +1,96 @@
+Wasteland Material Workshop 49 -- technical specification
+Date: 2026-11-20
+
+Catalog identity
+The catalog matches the installed stencil manifest one-for-one, including all 49
+IDs, filenames, names, orientation hints and original relief suggestions. The
+material designs are original. They are inspired by grounded, aged industrial
+surfaces and the muted earthy retrofuturism requested by the user. These are
+generated artistic materials, not measured material scans or extracted assets.
+
+Runtime maps
+The existing Texture Workshop export contract is retained:
+  _d.dds: BC7_UNORM_SRGB diffuse/base color, optional LINEAR opacity in alpha.
+  _n.dds: BC5_UNORM linear tangent normal, DirectX green convention.
+  _s.dds: BC5_UNORM linear R=specular strength, G=smoothness=1-roughness.
+  _g.dds: BC7_UNORM_SRGB emissive color only where physically justified.
+Generate the full mip chain from 2048 to 1. The normal Z component is reconstructed
+from XY. Validate channel order and format in the exported DDS header.
+
+Primary support for the BGSM texture slots and emittance settings:
+https://github.com/ousnius/Material-Editor/blob/master/MaterialLib/BGSM.cs
+The version-2 path includes diffuse, normal, smoothspec, greyscale, environment,
+glow, inner layer, wrinkles and displacement. Later-version slots in the same
+source must not be assumed to apply to Fallout 4 BGSM version 2.
+
+Primary viewer shader supporting channel interpretation:
+https://github.com/niftools/nifskope/blob/develop/res/shaders/fo4_default.frag
+The shader reads specMap.r as specular and specMap.g as smoothness. Glow color is
+multiplied by emission color/intensity. NifSkope is an implementation reference,
+not proof of complete game shader parity.
+
+DDS encoder/toolchain reference:
+https://github.com/microsoft/DirectXTex
+
+Locally inspected implementation
+C:\Users\taavi\AppData\Roaming\Blender Foundation\Blender\5.2\scripts\addons\texture_workshop\fo4_material.py
+The local exporter writes the fixed Fallout 4 BGSM version-2 layout and exposes
+OPAQUE/CLIP/BLEND, two-sided, emittance, specular and smoothness settings. Its
+FALLOUT_EXPORT_GUIDE.txt documents the same BC7/BC5 map packing listed above.
+
+Authoring maps and physical interpretation
+Keep editable roughness, scalar specular and height PNGs with each material.
+Prefer 16-bit height sources. A grayscale stencil is brush coverage with radial
+falloff, NOT measured height. Do not copy that coverage straight to a height map.
+Base-color luminance is also not height: dark oil can be flat, white salt can be
+raised, and brightly abraded metal can be recessed. Use the per-material design
+and geometry motifs to build relief. Physical span and relief amplitude provide
+artist scale hints, not calibrated measurements.
+
+Generic Fallout 4 BGSM has no direct generic roughness, metallic or AO texture
+slots matching common metal/rough PBR workflows. Convert roughness to smoothness;
+material-region reflectance determines scalar specular. Metallic color is only
+approximated by this scalar workflow. Avoid inventing duplicate runtime channels.
+Height stays an authoring map unless a specific in-game displacement or parallax
+shader path is separately demonstrated. Do not bake strong AO or illumination
+into diffuse. Specialized palette, skin wrinkles, inner-layer and environment
+maps are not generated without a genuine material-specific need.
+
+Opacity and glow
+31 Torn Salvage Sheet and 35 Corroded Security Mesh use CLIP alpha, threshold128,
+two-sided. All other materials are opaque complete surfaces. Alpha holes must
+match the actual image geometry; thresholded color is not a dependable general
+substitute. Cutout cards do not supply edge thickness or correct silhouette from
+all angles; close views may need mesh geometry.
+44 Luminous Shelter Wayfinding has a glow map restricted to mint phosphor arrow
+pigment. Emittance1.5 is an artistic initial value. Glow must be dark on dirt and
+missing paint. No glow for cooled scorch or radiation-warning paint. Glow does
+not create nearby illumination; use Creation Kit lights when required.
+
+Image-generation and delivery QA
+Requested final base map size is2048x2048. Record the generator's actual native
+size separately from delivery size. If artwork is resampled, explicitly disclose
+it; true2K numerical maps do not turn lower-resolution albedo into native2K art.
+Inspect every albedo for accidental directional shading and shape hallucinations.
+Inspect all derived maps in a neutral light setup; verify orientation and the
+sign of convex/concave relief. Check tiled edges before claiming seamlessness;
+localized symbols, damage and repairs are intentionally not all tiling motifs.
+
+Library compatibility
+Use one material folder and a common filename stem per set. Installed scanner
+recognizes _basecolor, _normal_dx, _roughness, _height, _opacity, _emissive and
+_smoothspec, plus DDS shorthand _d/_n/_s/_g. Keep thumbnails, arbitrary preview
+atlases and unrelated metadata maps outside scanned material folders so they do
+not appear as extra material entries. Preserve original work and avoid replacing
+unrelated E:\000EXTRACT assets. New runtime installs, if requested, follow the
+user's existing Data\Textures\000UPT convention, with BGSM paths relative to
+Data\Textures. This task's material library destination is E:\000EXTRACT.
+
+Validation boundary
+The design specification, file dimensions, DDS headers and offline material
+checks establish deliverable structure. They do not establish visual parity or
+performance inside Fallout 4. Distinguish these claims in the delivery report.
+
+Scalar specular calibration: _s R is a lobe-strength mask, not raw dielectric F0. The NifSkope reference uses fixed F0=0.2 and multiplies the lobe by R. Generated maps therefore use an artistic dielectric baseline near0.2 and exposed-metal strength up to0.9. This reference-based calibration is not proof of the game's complete BRDF or Blender parity.
+
+Cutout export:31 and35 use a private Microsoft-signed DirectXTex2026.5.8.1 encoder with --keep-coverage0.5. Default alpha-weighted filtering avoids colored near-transparent fringes. The existing game tools are unchanged. Primary encoder documentation: https://github.com/microsoft/DirectXTex/wiki/texconv . Version/source/hash provenance is retained in the authoring project tools folder.

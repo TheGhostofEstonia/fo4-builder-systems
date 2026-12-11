@@ -1,0 +1,24 @@
+13:51:05.581 [82188] Data loaded
+13:51:05.582 [82188] [Upscaling] Texture memory upgrade limit 7317 -> 6613 MiB; output=1920x1200 render=1129x705 format=28 reserve=704 MiB (automatic=704 extra=0) applied=704 MiB; estimates resident/SR/FG/NR/UI/depth=189/205/0/252/0/0 MiB (automatic cap=2048)
+13:51:05.584 [82188] [13:51:05.584] [82188] [I] Module "Encounter Zone Reset": enabled by message kGameLoaded
+13:51:05.584 [82188] [13:51:05.584] [82188] [I] Module "Input Switch": disabled by message kGameLoaded
+13:51:05.584 [82188] [13:51:05.584] [82188] [I] Module "Load Screen": enabled by message kGameLoaded
+13:51:05.585 [82188] [13:51:05.585] [82188] [I] Module "Moon Rotation": enabled by message kGameLoaded
+13:51:05.585 [82188] [13:51:05.585] [82188] [I] Module "Reference Handle Limit Warning": enabled by message kGameLoaded
+13:51:05.585 [82188] [13:51:05.585] [82188] [I] Module "Save Added Sound Categories": enabled by message kGameLoaded
+13:51:05.585 [82188] [13:51:05.585] [82188] [I] Module "Utility Shader": enabled by message kGameLoaded
+13:51:05.593 [82188] [13:51:05.593] [82188] [I] Module "Encounter Zone Reset": installed by message kGameLoaded
+13:51:05.594 [82188] [13:51:05.594] [82188] [I] HighFPSPhysicsFix has DisableAnimationOnLoadingScreens=false; keeping loading-screen animations.
+13:51:05.594 [82188] [13:51:05.594] [82188] [I] Module "Load Screen": installed by message kGameLoaded
+13:51:05.594 [82188] [13:51:05.594] [82188] [I] Module "Moon Rotation": installed by message kGameLoaded
+13:51:05.594 [82188] [13:51:05.594] [82188] [I] Reference Handle Count (kGameLoaded): 328163. Ratio: 15.6%
+13:51:05.595 [82188] [13:51:05.595] [82188] [I] Module "Reference Handle Limit Warning": installed by message kGameLoaded
+13:51:05.595 [82188] [13:51:05.595] [82188] [I] Module "Save Added Sound Categories": installed by message kGameLoaded
+13:51:05.595 [82188] [13:51:05.595] [82188] [I] Module "Utility Shader": installed by message kGameLoaded
+13:51:05.597 [82188] [13:51:05.597] [82188] [I] Module Summary: 104 installed, 13 disabled, 0 skipped, 0 failed query, 1 failed install (118 total)
+13:51:05.597 [82188] [13:51:05.597] [82188] [I] Addictol Initialized!
+13:51:05.598 [82188] [13:51:05.598] [82188] [I] DearModdingUI: registered carrier menu "Addictol_DearModdingUI_CursorCarrier"
+13:51:05.598 [82188] [13:51:05.598] [82188] [I] [dmui.render.reconciliation] Platform Imgui: renderer state: bound and waiting for Present (swapchain 0x25914d02f60, device 0x1bb86359800, context 0x258fe2f0188, window 0x3309d8)
+13:51:36.721 [82172] [13:51:36.721] [82172] [I] Platform Imgui: active Present execution moved threads (old 79272, new 82172, phase observer, binding 2)
+13:51:41.393 [81132] [Streamline SDK] [13-51-41][streamline][warn][tid:79272][56s:386ms:439us]thread.h:87[getContext] Thread id over 65536 detected, switching to thread map
+13:52:10.240 [82172] [13:52:10.240] [82172] [I] Platform Imgui: active Present execution moved threads (old 79272, new 82172, phase observer, binding 2)

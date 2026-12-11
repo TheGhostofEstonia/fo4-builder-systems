@@ -1,0 +1,25 @@
+{
+  "project": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\route-plans\\TownLine.project.json",
+  "manifest": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\route-plans\\TownLine-build\\object-manifest.json",
+  "plan": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\route-plans\\TownLine-build\\object-plan.json",
+  "plugin": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\route-plans\\TownLine-build\\FAPObj_TownLine.esp",
+  "operations": {
+    "report_json": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\route-plans\\TownLine-build\\operations-report.json",
+    "report_md": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\route-plans\\TownLine-build\\operations-report.md",
+    "route_plan": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\route-plans\\TownLine-build\\route-plan.svg",
+    "timetable_diagram": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\route-plans\\TownLine-build\\timetable-diagram.svg",
+    "speed_profile": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\route-plans\\TownLine-build\\speed-profile.svg"
+  },
+  "errors": [],
+  "warnings": [],
+  "installed": false,
+  "receipt": null,
+  "teleport": {
+    "cell": "FAPtraintest",
+    "x": 8124.4,
+    "y": -40252.0,
+    "z": 87.0,
+    "bat": "TownLine"
+  },
+  "receipts": []
+}

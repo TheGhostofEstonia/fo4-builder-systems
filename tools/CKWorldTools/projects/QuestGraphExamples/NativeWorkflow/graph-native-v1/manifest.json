@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "plugin": "CKWTNativeGraphTest.esp",
+  "quest": "CKWTNativeGraphTest",
+  "compiler_run": true,
+  "native_records_created": true,
+  "gameplay_verified": false,
+  "references": [
+    {
+      "master": "Fallout4.esm",
+      "local_id": "000014",
+      "signature": "PLYR",
+      "editor_id": "PlayerRef",
+      "engine_singleton": true
+    }
+  ],
+  "events": [
+    {
+      "alias": 0,
+      "event": "OnActivate",
+      "requires_stage": 10,
+      "stage": 20,
+      "player_only": true
+    },
+    {
+      "alias": 0,
+      "event": "OnTriggerEnter",
+      "requires_stage": 10,
+      "stage": 20,
+      "player_only": true
+    },
+    {
+      "alias": 0,
+      "event": "OnDeath",
+      "requires_stage": 10,
+      "stage": 20,
+      "player_only": true
+    },
+    {
+      "alias": 0,
+      "event": "OnContainerChanged",
+      "requires_stage": 10,
+      "stage": 20,
+      "player_only": true
+    },
+    {
+      "alias": 0,
+      "event": "OnLocationChange",
+      "requires_stage": 10,
+      "stage": 20,
+      "player_only": false
+    }
+  ],
+  "files": {
+    "Scripts/CKWT_CKWTNativeGraphTe_79d36168_Q.pex": {
+      "source": "compiled/CKWT_CKWTNativeGraphTe_79d36168_Q.pex",
+      "sha256": "52d174f96d736867120c62e2b823f62dfe99d0b0991969e889c9ad832a74cbfd"
+    },
+    "Scripts/Source/User/CKWT_CKWTNativeGraphTe_79d36168_Q.psc": {
+      "source": "source/CKWT_CKWTNativeGraphTe_79d36168_Q.psc",
+      "sha256": "a924c61c1ebccfaf4d7acce0db5bdd7917f5c2347dd3967efd4cd81b4ee6068b"
+    },
+    "Scripts/CKWT_CKWTNativeGraphTe_79d36168_A0.pex": {
+      "source": "compiled/CKWT_CKWTNativeGraphTe_79d36168_A0.pex",
+      "sha256": "d58d4d8fa59871165ad7a304c3e3af1be79bfb1fa47a837a1a3ade023806f283"
+    },
+    "Scripts/Source/User/CKWT_CKWTNativeGraphTe_79d36168_A0.psc": {
+      "source": "source/CKWT_CKWTNativeGraphTe_79d36168_A0.psc",
+      "sha256": "049620ad5648ba6b2d198ad6b84814177f0b4874e4f90dca938acfb14c021172"
+    },
+    "CKWTNativeGraphTest.esp": {
+      "source": "CKWTNativeGraphTest.esp",
+      "sha256": "ca9928d08c7ee6204c2ed90b16c6b239f7241d6d0ced199d59115536b48d45a6"
+    }
+  }
+}

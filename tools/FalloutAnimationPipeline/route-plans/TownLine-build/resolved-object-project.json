@@ -1,0 +1,108 @@
+{
+  "note": "Generated from TownLine.routeplan.json by route_plan.py; edit the plan, not this file.",
+  "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FAPTrainDemo\\UserTrain-original.blend",
+  "output": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\route-plans\\TownLine-build",
+  "body": [
+    "trainbody"
+  ],
+  "doors": [
+    "door"
+  ],
+  "wheels": [
+    "wheel1",
+    "wheel2",
+    "wheel3",
+    "wheel4",
+    "wheel5",
+    "wheel6",
+    "wheel7",
+    "wheel8"
+  ],
+  "car_count": 3,
+  "coupler_gap_m": 1.0,
+  "units_per_meter": 70,
+  "source_units_per_meter": 1,
+  "fps": 30,
+  "path_m": [
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      260.0,
+      0.0,
+      0.0
+    ],
+    [
+      260.0,
+      110.0,
+      0.0
+    ],
+    [
+      120.0,
+      110.0,
+      0.0
+    ],
+    [
+      120.0,
+      200.0,
+      0.0
+    ],
+    [
+      0.0,
+      200.0,
+      0.0
+    ]
+  ],
+  "route_type": "loop",
+  "corner_radius_m": 20.0,
+  "stations_m": [
+    125.7,
+    302.1,
+    621.4
+  ],
+  "station_dwell_s": [
+    20,
+    20,
+    20
+  ],
+  "station_doors": [
+    "left",
+    "left",
+    "left"
+  ],
+  "station_names": [
+    "Depot Road",
+    "Market",
+    "Old Mill"
+  ],
+  "speed_m_s": 12,
+  "max_accel_m_s2": 1.0,
+  "max_lateral_m_s2": 0.8,
+  "trains": 1,
+  "min_headway_m": 20.0,
+  "reduce_keys": true,
+  "track": {},
+  "platforms": {},
+  "lights": {},
+  "signals": {},
+  "crossings": [
+    {
+      "at_m": 418.5,
+      "warning_s": 15,
+      "road_width_m": 6,
+      "flashers": true
+    },
+    {
+      "at_m": 772.8,
+      "warning_s": 15,
+      "road_width_m": 6,
+      "flashers": true
+    }
+  ],
+  "sound_events": true,
+  "moving_collision": false,
+  "door_collision": false,
+  "ground": true
+}

@@ -1,0 +1,188 @@
+{
+  "schema": 1,
+  "cell": "SanctuaryExt",
+  "checkpoint": 10,
+  "intro": [
+    {
+      "activate": "UPTLDGateRef"
+    },
+    {
+      "menu": "one case short"
+    },
+    {
+      "stage": 5
+    },
+    {
+      "activate": "UPTLDManifestRef"
+    },
+    {
+      "menu": "signed BOTH lines"
+    },
+    {
+      "stage": 10
+    }
+  ],
+  "routes": [
+    {
+      "name": "confession",
+      "ending": 110,
+      "steps": [
+        {
+          "activate": "UPTLDIvoRef"
+        },
+        {
+          "menu": "I sold two bundles",
+          "button": "Pick it up. You can tell Ward yourself."
+        },
+        {
+          "stage": 40
+        },
+        {
+          "item": "UPTLDCrate",
+          "owner": "UPTLDIvoRef",
+          "count": 1
+        },
+        {
+          "stage": 45,
+          "timeout": 170
+        },
+        {
+          "observe": [
+            {
+              "path": "/stages/44",
+              "equals": false
+            }
+          ]
+        },
+        {
+          "near": [
+            "UPTLDIvoRef",
+            "UPTLDWardRef"
+          ],
+          "radius": 120
+        },
+        {
+          "near": [
+            "UPTLDWardRef",
+            "UPTLDGateRef"
+          ],
+          "radius": 120
+        },
+        {
+          "activate": "UPTLDWardRef"
+        },
+        {
+          "menu": "Ward cuts the seal"
+        },
+        {
+          "stage": 65
+        },
+        {
+          "stage": 85,
+          "accelerate": true,
+          "timeout": 80
+        },
+        {
+          "activate": "UPTLDIvoRef"
+        },
+        {
+          "menu": "keys over in his palm"
+        },
+        {
+          "stage": 110
+        },
+        {
+          "item": "UPTLDCrate",
+          "owner": "UPTLDWardRef",
+          "count": 1
+        },
+        {
+          "item": "UPTLDCarbon",
+          "owner": "UPTLDWardRef",
+          "count": 1
+        },
+        {
+          "item": "UPTLDKeys",
+          "owner": "Player",
+          "count": 0
+        },
+        {
+          "item": "UPTLDKeys",
+          "owner": "UPTLDIvoRef",
+          "count": 1
+        },
+        {
+          "item": "UPTLDKeys",
+          "owner": "UPTLDWardRef",
+          "count": 0
+        }
+      ]
+    },
+    {
+      "name": "manifest",
+      "ending": 100,
+      "steps": [
+        {
+          "activate": "UPTLDIvoRef"
+        },
+        {
+          "menu": "I sold two bundles",
+          "button": "Give me the case. Ward gets the signed manifest."
+        },
+        {
+          "stage": 35
+        },
+        {
+          "item": "UPTLDCrate",
+          "owner": "Player",
+          "count": 1
+        },
+        {
+          "activate": "UPTLDWardRef"
+        },
+        {
+          "stage": 60
+        },
+        {
+          "stage": 80,
+          "accelerate": true,
+          "timeout": 80
+        },
+        {
+          "activate": "UPTLDWardRef"
+        },
+        {
+          "menu": "threaded the GAZ keys"
+        },
+        {
+          "stage": 100
+        },
+        {
+          "item": "UPTLDCrate",
+          "owner": "UPTLDWardRef",
+          "count": 1
+        },
+        {
+          "item": "UPTLDCarbon",
+          "owner": "UPTLDWardRef",
+          "count": 1
+        },
+        {
+          "item": "UPTLDKeys",
+          "owner": "Player",
+          "count": 0
+        },
+        {
+          "item": "UPTLDKeys",
+          "owner": "UPTLDIvoRef",
+          "count": 0
+        },
+        {
+          "item": "UPTLDKeys",
+          "owner": "UPTLDWardRef",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

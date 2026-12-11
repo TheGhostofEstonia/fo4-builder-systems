@@ -1,0 +1,20 @@
+{
+  "id": "FAPExteriorDemo20261111",
+  "terrain_mode": "heightmap",
+  "project": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\object-projects\\exterior-demo-20261111\\world-project.json",
+  "project_sha256": "761ab8f6d546fb4a416313520ebf0333479c3ac4e3836439417a0a1d9fa17649",
+  "plugin": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\object-projects\\exterior-demo-20261111\\terrain-work\\projects\\FAPExteriorDemo20261111\\staging\\20261111-212412-31523c\\FAPExteriorDemo20261111.esp",
+  "plugin_sha256": "cb80d5554726e87c9df85647de57099fdd3d90d45738d5aa4abd8bb984eb031f",
+  "files": {},
+  "world_form_id": "01000800",
+  "cells": 3,
+  "records": 8,
+  "command": "cow FAPExteriorDemo20261111 1 0",
+  "gameplay_verified": false,
+  "navmesh_generated": false,
+  "placement": "worldspace",
+  "persistent_cells_validated": 1,
+  "inputs": {},
+  "native_land_records": 3,
+  "plan": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\object-projects\\exterior-demo-20261111\\terrain-work\\projects\\FAPExteriorDemo20261111\\staging\\20261111-212412-31523c\\plan.json"
+}

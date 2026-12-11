@@ -1,0 +1,34 @@
+{
+ "label": "ab6-ua-r1",
+ "changes": [],
+ "runs": [
+  {
+   "run": 1,
+   "cell": "sanctuaryext",
+   "launched": "22:28:04",
+   "data_ready_s": 28.97,
+   "command_at_s": 38.08,
+   "coc_to_ingame_s": 6.84,
+   "ce_lines": [
+    "#1 startup: 25.74 s, 0 frames shown, 0 skipped, 0.00 s inside Present, fast task wait on, texture inflate 1 MB in 0.00 s (0 MB by workers), LZ4 archive data 0 MB in 0.00 s, read 1826 MB (0 MB read ahead), string cache off, absent-string filter 1578348 walks skipped (24659 checked, 0 wrong), block lookups 7234006 hinted / 16903 walked (114824 checked, 0 wrong), lines 1339925 from buffer / 3225 by byte, link checks 53432 indexed / 0 walked, form list removals 1115 (48894788 entries compared), shader cache 9 hits / 0 compiled, INI reads 7251 cached / 0 by Windows, 7251 file checks, passes off",
+    "#2 loading_screen: 6.12 s, 24 frames shown, 0 skipped, 0.03 s inside Present, fast task wait on, texture inflate 952 MB in 0.42 s (698 MB by workers), LZ4 archive data 48 MB in 0.02 s, read 1746 MB (752 MB read ahead), string cache off, absent-string filter 17737 walks skipped (276 checked, 0 wrong), block lookups 2309570 hinted / 27880 walked (36658 checked, 0 wrong), lines 0 from buffer / 64 by byte, link checks 162 indexed / 0 walked, form list removals 560 (3776080 entries compared), shader cache 0 hits / 0 compiled, INI reads 0 cached / 0 by Windows, 0 file checks, passes off",
+    "#2 after load: 705 frames in 10.0 s, longest frame 171 ms, shader cache 13 hits / 0 compiled"
+   ],
+   "loading_screen_s": 6.12,
+   "read_mb": 1746,
+   "ce_startup_s": 25.74,
+   "after_longest_frame_ms": 171,
+   "dialogs": [
+    {
+     "title": "F4SE Plugin Loader (0.7.9)",
+     "text": "A mod you have installed contains a DLL plugin that has failed to load correctly. If a new version of Fallout was just released, the plugin needs to be updated. Please check the mod's webpage for updates. This is not a problem with F4SE.\n\nHHS.dll: disabled, incompatible with current version of the game\n\nContinuing to load may result in lost save data or other undesired behavior.\nExit game? (yes highly suggested)",
+     "answered": "No"
+    }
+   ],
+   "missing_saves": [],
+   "rewritten_by_game": [
+    "Upscaling.ini"
+   ]
+  }
+ ]
+}

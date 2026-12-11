@@ -1,0 +1,140 @@
+{
+  "count": 19,
+  "passed": true,
+  "method": "Read-back PNG chunk CRC, decode zlib scanlines, measure pixel invariants; independent of generator arrays",
+  "stencils": [
+    {
+      "file": "01_concrete_spall.png",
+      "decoded_grayscale": true,
+      "black_border": true,
+      "nonempty_antialiased_mask": true,
+      "sha256": "c0349ca76ede72ad50684bbfc63db8260e660f9eb238cdf95e9dbbf602112c68"
+    },
+    {
+      "file": "02_asphalt_fissures.png",
+      "decoded_grayscale": true,
+      "black_border": true,
+      "nonempty_antialiased_mask": true,
+      "sha256": "14e81a781e07b9d290642eb8f4f8bf929c9691c823bf8b20de3101e44597c158"
+    },
+    {
+      "file": "03_plaster_peeling.png",
+      "decoded_grayscale": true,
+      "black_border": true,
+      "nonempty_antialiased_mask": true,
+      "sha256": "467c8f3a2594e53c82d885e03e5d88abd78fe3482452f7b921f137efceb43147"
+    },
+    {
+      "file": "04_brick_mortar.png",
+      "decoded_grayscale": true,
+      "black_border": true,
+      "nonempty_antialiased_mask": true,
+      "sha256": "c9bad1f4ff26f577d337bcb3e3071f0dd90b120bf631546033eb238a29dbbe10"
+    },
+    {
+      "file": "05_stone_chips.png",
+      "decoded_grayscale": true,
+      "black_border": true,
+      "nonempty_antialiased_mask": true,
+      "sha256": "030b5f04bdc3a06124c8740213f06df061e9d066e58bd286f19efcaa1d20fe27"
+    },
+    {
+      "file": "06_limestone_pits.png",
+      "decoded_grayscale": true,
+      "black_border": true,
+      "nonempty_antialiased_mask": true,
+      "sha256": "cde0245f1e94704f74b75083d5d2369a46c9cd07c6bed5facb804d3fa0c9dd0a"
+    },
+    {
+      "file": "07_slate_lamina.png",
+      "decoded_grayscale": true,
+      "black_border": true,
+      "nonempty_antialiased_mask": true,
+      "sha256": "d30e40fca8b8b02b279a372f8a2bfeced75a3c15fef49483a2e3225b6f64001b"
+    },
+    {
+      "file": "08_wood_splits.png",
+      "decoded_grayscale": true,
+      "black_border": true,
+      "nonempty_antialiased_mask": true,
+      "sha256": "f3db469c892af49207185f7407f2f3d30cdcac3e36fffafdbff803ebb914db31"
+    },
+    {
+      "file": "09_endgrain_checks.png",
+      "decoded_grayscale": true,
+      "black_border": true,
+      "nonempty_antialiased_mask": true,
+      "sha256": "6b7227f53665b08323e6e9557fa748ba41baf3ac81461780f38c4441c76044e1"
+    },
+    {
+      "file": "10_rust_pitting.png",
+      "decoded_grayscale": true,
+      "black_border": true,
+      "nonempty_antialiased_mask": true,
+      "sha256": "299928006acedd138d95e1d31e9e6a5db08586f6dcfcbfec2652c2473867122c"
+    },
+    {
+      "file": "11_metal_scratches.png",
+      "decoded_grayscale": true,
+      "black_border": true,
+      "nonempty_antialiased_mask": true,
+      "sha256": "4b579c32231e92a456c55209bfde097e11e7663646cd623b61b14b34a3c8553e"
+    },
+    {
+      "file": "12_hammered_dents.png",
+      "decoded_grayscale": true,
+      "black_border": true,
+      "nonempty_antialiased_mask": true,
+      "sha256": "d9ad721ec24958514737d5a84486c491568d253afd68ec1bba2f0a8976141f58"
+    },
+    {
+      "file": "13_chipped_paint.png",
+      "decoded_grayscale": true,
+      "black_border": true,
+      "nonempty_antialiased_mask": true,
+      "sha256": "f0841c1e1206667041d0bec3946234d9e02ae9ebbde54ee158422db3b94a8a75"
+    },
+    {
+      "file": "14_ceramic_crazing.png",
+      "decoded_grayscale": true,
+      "black_border": true,
+      "nonempty_antialiased_mask": true,
+      "sha256": "7e991f79da90c95f1b27bbc4276a6c07181a8a12d170ec2ed85a73013ee1d895"
+    },
+    {
+      "file": "15_rubber_cracks.png",
+      "decoded_grayscale": true,
+      "black_border": true,
+      "nonempty_antialiased_mask": true,
+      "sha256": "2ae42afc20d81d11e49973a366535beaf8ac72169708c3682436dfa8c8333531"
+    },
+    {
+      "file": "16_leather_creases.png",
+      "decoded_grayscale": true,
+      "black_border": true,
+      "nonempty_antialiased_mask": true,
+      "sha256": "90d281cae178e02ed10cce7567fd9fb21c0209913a2169029147abbf6e71b954"
+    },
+    {
+      "file": "17_fabric_fray.png",
+      "decoded_grayscale": true,
+      "black_border": true,
+      "nonempty_antialiased_mask": true,
+      "sha256": "06d6ba63c771213a5bf65044d8f699f1e70381428d0578b61ceee124a2c4fe64"
+    },
+    {
+      "file": "18_soil_clods.png",
+      "decoded_grayscale": true,
+      "black_border": true,
+      "nonempty_antialiased_mask": true,
+      "sha256": "4e73bab5d893085c788409733bef3a15fb1a3949169f3f0922cd14d27e6574d9"
+    },
+    {
+      "file": "19_moss_colonies.png",
+      "decoded_grayscale": true,
+      "black_border": true,
+      "nonempty_antialiased_mask": true,
+      "sha256": "fc90557060f37d35879794d7b6dcd227e75c290ce68376500c2d0534724f7d8e"
+    }
+  ]
+}

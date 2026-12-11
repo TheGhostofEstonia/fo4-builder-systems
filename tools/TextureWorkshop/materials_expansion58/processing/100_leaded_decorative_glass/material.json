@@ -1,0 +1,82 @@
+{
+  "id": "100",
+  "proposal_id": 166,
+  "slug": "100_leaded_decorative_glass",
+  "material_key": "leaded_decorative_glass",
+  "material_name": "Leaded Decorative Glass",
+  "family": "glass",
+  "roughness_base": 0.25,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 1.0,
+  "relief_amplitude_m": 0.002,
+  "opacity_mode": "BLEND",
+  "two_sided": true,
+  "emittance_multiplier": 0,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Shallow glass imperfections; authoring opacity models transmission without claiming physical refraction. Lead cames stay opaque.",
+    "relief_range_m": 0.002,
+    "roughness_range": [
+      0.23999999463558197,
+      0.7649999856948853
+    ],
+    "specular_strength_range": [
+      0.20000000298023224,
+      0.6499999761581421
+    ],
+    "opacity_range": [
+      0.47999998927116394,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+  },
+  "runtime_files": [
+    {
+      "file": "100_leaded_decorative_glass_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "8f96b6ecb06c7a73746ba15911e088984243b2a60793df5829f1d37a3a6c06d5"
+    },
+    {
+      "file": "100_leaded_decorative_glass_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "85f698d9a56145aca051f233e536031c584878dfc3fc5fb5ec258f80f5117869"
+    },
+    {
+      "file": "100_leaded_decorative_glass_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "1c01be43efcf64d72ee86c5c0e141b309d1c0daf6350c0f0e930113873ff67dc"
+    }
+  ],
+  "source_sha256": "4610c1844f9196991a583fe5acc116f4d6b7db8c479a0f378dea2134fc2e8e34",
+  "prompt": "Use case: photorealistic-natural. Original square 2048x2048 seamless game-material BASE COLOR scan of aged LEADED DECORATIVE GLASS. Repeating Art Deco geometric glass panes, a disciplined grid of small amber rectangles and faded bottle-green diamond insets joined by narrow dark gray oxidized lead strips, worn retrofuturistic industrial public-building window. Hyperrealistic glass microbubbles, slight uneven tint, subtle residue at lead edges; muted Fallout 1-inspired postapocalyptic palette. Flat orthographic front view, repeating pattern fills frame and continues across all edges with no outer window frame. Even neutral illumination with flat neutral backing so no scene is visible behind panes. No strong shadows, specular highlights, reflections, sunbeams, luminous bloom, perspective, vignette, text, logos or border. Colored panes should be unmistakably distinct from opaque dark lead."
+}

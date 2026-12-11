@@ -1,0 +1,82 @@
+{
+  "id": "62",
+  "proposal_id": 28,
+  "slug": "62_faded_anodized_aluminum",
+  "material_key": "faded_anodized_aluminum",
+  "material_name": "Faded Anodized Aluminum",
+  "family": "coated_metal",
+  "roughness_base": 0.48,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 0.6,
+  "relief_amplitude_m": 0.0003,
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Conductive exposed regions use stronger specular; patina, rust and protective coatings are rougher dielectric layers.",
+    "relief_range_m": 0.0003,
+    "roughness_range": [
+      0.3887999951839447,
+      0.5287337303161621
+    ],
+    "specular_strength_range": [
+      0.27335184812545776,
+      0.5250000357627869
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+  },
+  "runtime_files": [
+    {
+      "file": "62_faded_anodized_aluminum_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "4e2f159a7829d7d0a1ecc833612172a80f5de1530943911ae23e63e86e079673"
+    },
+    {
+      "file": "62_faded_anodized_aluminum_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "d6b9ae9f6bd1ff75e06e99924003f0f573b470f37784ee39544c64c3b956a780"
+    },
+    {
+      "file": "62_faded_anodized_aluminum_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "8d0e2f0a6107627e1b615b7dc02f1967e94a91f279ed4d36af9d07429f0013a7"
+    }
+  ],
+  "source_sha256": "6ae157087fdae8d61ef7db54ca75d3d86af2c4de63524ff345cd21dea34adb8b",
+  "prompt": "Use case: photorealistic-natural. Original hyperrealistic square 2048x2048 game-material BASE COLOR scan: FADED ANODIZED ALUMINUM. Continuous finely brushed aluminum sheet with once deep muted petrol-blue anodized finish now irregularly faded and worn, subtle dull silver abrasions exposing underlying aluminum, chalky pale oxidation in tiny scratches, thin machining grain. Believable aged retrofuturistic industrial instrumentation material inspired by Fallout 1, restrained blue-gray and pewter palette. Flat orthographic material scan fills every edge, seamless repeat. Even neutral diffuse color only; no shiny reflections, bright highlights, lighting gradient, directional shadow, panel outlines, screws, lettering, logos, border, perspective or collage."
+}

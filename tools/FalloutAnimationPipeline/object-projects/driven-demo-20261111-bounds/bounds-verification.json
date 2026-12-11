@@ -1,0 +1,21 @@
+{
+  "plugin": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\object-projects\\driven-demo-20261111-bounds\\Data\\FAPDriven_DrivenDemo.esp",
+  "plugin_sha256": "4fa12d4e5912020fe0c1773bf2cc9852d2541e348f7f7b13e64a16326c7f10f2",
+  "model_obnd_units": [
+    -72,
+    -422,
+    9,
+    94,
+    422,
+    229
+  ],
+  "model_sha256": "6c120e63ec25ddf3c3cdfdb5158119f9da629d21b89766eb5a38ed2f8f478b2a",
+  "package": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\object-projects\\driven-demo-20261111-bounds\\package\\package.json",
+  "package_sha256": "9b60ee49637da9d8472b565765cabaee18807eedfd6836a10ee50deca340d511",
+  "package_files_verified": 9,
+  "source_plugin_unchanged": true,
+  "runtime_verified": false,
+  "unoccupied_test_only": true,
+  "boarding_bound": false,
+  "note": "Normal driven_project.stage after composed-parent bounds fix. Prior package remains preserved; this remains an unoccupied controls/marker experiment."
+}

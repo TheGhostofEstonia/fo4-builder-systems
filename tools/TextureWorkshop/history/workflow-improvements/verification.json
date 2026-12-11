@@ -1,0 +1,25 @@
+{
+  "version": [
+    2,
+    6,
+    0
+  ],
+  "renders": {
+    "hue": 0.0803845003247261,
+    "saturation": 0.06443499773740768,
+    "value": 0.03731013461947441,
+    "roughness-minimum": 0.008943147026002407,
+    "normal-strength": 0.0308232344686985,
+    "flip-normal-green": 0.02968852035701275,
+    "height-strength": 0.0036198038142174482,
+    "height-distance": 0.003448965260758996,
+    "edge-detailed": 0.07640878111124039
+  },
+  "old_layer_appearance_and_mask_preserved": true,
+  "edge_black_and_white_endpoints_preserved": true,
+  "file_reload_keeps_mask_controls_and_other_layers": true,
+  "brush_settings_mask_and_canvas_preserved": true,
+  "invalid_brush_mask_is_non_destructive": true,
+  "vertex_blend_uses_shared_transition": true,
+  "save_reopen": true
+}

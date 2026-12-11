@@ -1,0 +1,24 @@
+{
+  "id": "42",
+  "variant": "42_v2",
+  "slug": "42_biohazard",
+  "prompt": "Use case: precise-object-edit. Edit the supplied square worn biohazard enamel texture. Make exactly one small local correction: remove the solid burnt-orange circular disk at the very center of the biohazard symbol and replace that disk with the same unpainted dirty cream enamel texture as its immediately surrounding circular cream gap. The center must be a cream circular negative space, as in a biohazard mark, not an orange filled disk. Preserve every surrounding orange horn and arc, their geometry and position, the warm cream surface, all existing scratches, rust, cracks, chips, muted colors, flat illumination, and square composition. Do not change any other part of the image; do not add a new ring, text, lighting, glow, border, or transparency. Keep fully opaque base-color material artwork. Retain the fine worn enamel grain through the corrected cream circle.",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1f9a8-66ad-75c0-8519-1fdcc17837bc\\exec-ae71e94e-cacb-4a40-bdb9-8963663acdc9.png",
+  "saved_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials49\\artwork\\42_v2.png",
+  "input_image": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials49\\artwork\\42.png",
+  "engine": "built-in image_gen.imagegen",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "native_artwork_unchanged": true,
+  "delivery_resolution": [
+    2048,
+    2048
+  ],
+  "resampling_required": true,
+  "mode": "RGB",
+  "transparent_background_requested": false,
+  "review": "Targeted center correction succeeded: orange center disk replaced by cream negative-space circle. Surrounding orange horns/arcs, distress and surface identity retained; slight global color/detail drift from generative edit.",
+  "sha256": "14641be6092ed28fa8e48322a02eec9fb518001c4543267202243975e4350f39"
+}

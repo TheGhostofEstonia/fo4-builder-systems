@@ -1,0 +1,92 @@
+{
+  "count": 3,
+  "countExact": true,
+  "refs": [
+    {
+      "actor": {
+        "health": {
+          "base": 110.0,
+          "current": 110.0,
+          "permanent": 110.0
+        },
+        "hostileToPlayer": false,
+        "level": 2
+      },
+      "base": {
+        "editorId": "EncMinutemenFaceM01",
+        "formId": 1831086,
+        "formIdHex": "0x001BF0AE",
+        "formType": "NPC_",
+        "name": "Settler"
+      },
+      "editorId": "UPTTestHumanScale",
+      "formId": 117442562,
+      "formIdHex": "0x07000802",
+      "formType": "ACHR",
+      "name": null,
+      "position": {
+        "x": 179.99998474121094,
+        "y": -150.0,
+        "z": 1.6687214156263508e-05
+      }
+    },
+    {
+      "actor": {
+        "health": {
+          "base": 85.0,
+          "current": 85.0,
+          "permanent": 85.0
+        },
+        "level": 1
+      },
+      "base": {
+        "editorId": "Player",
+        "formId": 7,
+        "formIdHex": "0x00000007",
+        "formType": "NPC_",
+        "name": null
+      },
+      "editorId": "playerRef",
+      "formId": 20,
+      "formIdHex": "0x00000014",
+      "formType": "ACHR",
+      "name": null,
+      "position": {
+        "x": 300.6552429199219,
+        "y": -500.65521240234375,
+        "z": 0.0
+      }
+    },
+    {
+      "actor": {
+        "health": {
+          "base": 240.0,
+          "current": 240.0,
+          "permanent": 240.0
+        },
+        "hostileToPlayer": false,
+        "level": 3
+      },
+      "base": {
+        "editorId": "WorkshopBrahmin",
+        "formId": 1133157,
+        "formIdHex": "0x00114A65",
+        "formType": "NPC_",
+        "name": "Brahmin"
+      },
+      "editorId": null,
+      "formId": 4278194078,
+      "formIdHex": "0xFF000F9E",
+      "formType": "ACHR",
+      "name": null,
+      "position": {
+        "x": 250.2071990966797,
+        "y": -430.1029968261719,
+        "z": 14.731947898864746
+      }
+    }
+  ],
+  "returned": 3,
+  "source": "radius",
+  "truncated": false
+}

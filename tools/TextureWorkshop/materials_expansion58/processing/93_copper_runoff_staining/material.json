@@ -1,0 +1,82 @@
+{
+  "id": "93",
+  "proposal_id": 129,
+  "slug": "93_copper_runoff_staining",
+  "material_key": "copper_runoff_staining",
+  "material_name": "Copper-runoff Staining",
+  "family": "stain",
+  "roughness_base": 0.9,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 0.85,
+  "relief_amplitude_m": 0.00015,
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Pigment remains almost flat; only thin residue and substrate microtexture affect normals.",
+    "relief_range_m": 0.00015,
+    "roughness_range": [
+      0.8999999761581421,
+      0.9249999523162842
+    ],
+    "specular_strength_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+  },
+  "runtime_files": [
+    {
+      "file": "93_copper_runoff_staining_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "fb6b5e5903b5d7a15434173b3c6207355bb94674aa5d06e5715ce797a8fbb3f9"
+    },
+    {
+      "file": "93_copper_runoff_staining_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "7c909685dbaa5d510e463d80735343a1f1f0a323c2c58882e0e93a0c5e1e7ac5"
+    },
+    {
+      "file": "93_copper_runoff_staining_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "a9f986ca9c379a2aa92efd193983e7e89103d9c6da79a5956d1f486720157aac"
+    }
+  ],
+  "source_sha256": "9fb0da7b8c4a1f64786c2d0dd32702d7eee1b503993aa7bd9d6467f39c3b1c9e",
+  "prompt": "Use case: photorealistic-natural. Original square 2048x2048 game-material BASE COLOR texture of COPPER RUNOFF STAINING on old pale gray industrial concrete. Natural narrow blue-green verdigris stains streak downward in several irregular branching trails, fading and pooling subtly in porous cement. Fine chalky grains, weathered pale aggregate, muted turquoise and olive-green copper salts. Hyperrealistic restrained postapocalyptic industrial retrofuturism inspired by Fallout 1. Planar straight-on orthographic surface fills every pixel, under completely even neutral diffuse light. Seamless surface distribution. Thin stain pigment not deep carved grooves. No visible copper pipe, isolated object, perspective, cast shadows, AO lighting, specular highlights, vignette, border, text or logo."
+}

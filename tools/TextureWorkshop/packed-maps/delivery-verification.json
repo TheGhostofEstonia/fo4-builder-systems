@@ -1,0 +1,111 @@
+{
+  "version": "2.14.0",
+  "archive": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\texture_workshop-2.14.0.zip",
+  "packaged_files": 186,
+  "changed_files": [
+    "USER_GUIDE.txt",
+    "__init__.py",
+    "bake.py",
+    "blending.py",
+    "core.py",
+    "fo4_export.py",
+    "geometry_bake.py",
+    "glow_export.py",
+    "library.py",
+    "mask_memory.py",
+    "paint_uv.py",
+    "ui.py",
+    "uv_audit.py"
+  ],
+  "packed_map_tests": {
+    "passed": 25,
+    "total": 25
+  },
+  "mask_memory_regression": {
+    "passed": 19,
+    "total": 19
+  },
+  "backup": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\packed-maps\\original-2.13.2",
+  "performance_changed_files": [
+    "bake.py",
+    "core.py",
+    "fo4_export.py",
+    "geometry_bake.py",
+    "glow_export.py",
+    "mask_memory.py",
+    "paint_uv.py",
+    "uv_audit.py"
+  ],
+  "benchmark_4k": {
+    "total_seconds": [
+      18.072,
+      2.317
+    ],
+    "stages": {
+      "scan folder": [
+        0.005,
+        0.006
+      ],
+      "load 4K texture set": [
+        0.352,
+        0.358
+      ],
+      "reload cached texture set": [
+        0.001,
+        0.001
+      ],
+      "build PBR material": [
+        0.006,
+        0.004
+      ],
+      "coverage AUTO on opaque 4K": [
+        13.443,
+        0.08
+      ],
+      "coverage AUTO on alpha 4K": [
+        0.053,
+        0.066
+      ],
+      "stencil DARK from 4K": [
+        0.362,
+        0.254
+      ],
+      "stencil ALPHA from 4K": [
+        0.218,
+        0.216
+      ],
+      "prepare paint UV (25k faces)": [
+        0.516,
+        0.156
+      ],
+      "paint layer 2K canvas": [
+        0.147,
+        0.145
+      ],
+      "update painted layer": [
+        0.049,
+        0.049
+      ],
+      "optimise masks": [
+        2.68,
+        0.908
+      ],
+      "UV audit": [
+        0.21,
+        0.046
+      ],
+      "vertex blend overlay": [
+        0.03,
+        0.028
+      ],
+      "pack workshop images": [
+        0.0,
+        0.0
+      ],
+      "pack workshop images again": [
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

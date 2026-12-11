@@ -1,0 +1,42 @@
+TEXTURE WORKSHOP 2.13 - TEXTURE MEMORY
+
+WHERE THE MEMORY GOES
+Every painted layer owns one coverage mask per material slot. Masks are stored as RGBA images,
+so a 4K mask costs 64 MB of GPU memory and a 2K mask 16 MB, whatever it shows. Source texture
+sets are shared and loaded once. In a weathered 100-part vehicle the masks were about 90 percent
+of all texture memory (3.4 GB masks, 0.36 GB source maps).
+
+OPTIMIZE PAINTED MASKS (Texture Lab > Texture memory)
+For each mask the optimizer:
+- finds the texels its faces can sample (all slots and objects that use it, modifiers included);
+- fills the unused texels from nearby visible ones, so smaller images never bleed across seams;
+- halves the image while linear filtering reproduces it within the tolerance on those texels
+  (99th percentile of the change, measured in 8-bit steps; tighter when Mask levels stretch
+  values or layer opacity is above 1);
+- stores flat masks as a small constant image (Smallest mask, default 32 px);
+- bypasses layers whose mask is empty, so Cycles and EEVEE skip their texture lookups.
+Noisy or sharp masks keep their resolution; nothing is reduced past the tolerance.
+
+Scope: Selected objects measures masks on every object that uses them, not only the selection.
+Keep full-resolution backups (default) stores packed copies with a fake user. They cost file
+space but no GPU memory, and Restore full-resolution masks returns pixels exactly.
+Delete mask backups frees that file space; later restores are then resampled.
+Backups of masks that no longer exist (object or material deleted) are dropped when the file
+is saved; backups still named by a mask are always kept.
+Image pixel changes are not part of Blender's undo; use Restore instead of Ctrl+Z.
+
+PAINTING AFTER OPTIMIZING
+Paint, Erase and Paint existing layer restore the layer's full canvas before the brush starts.
+Rebuilding paint UVs restores the object's masks first, so coverage transfers at full size.
+New slot masks are created at the painting size, not the optimized size.
+
+AUTO CANVAS
+New paint canvas > Auto picks a power-of-two size (256-4096) from the object's surface area and
+paint UV fill to reach Texel size (default 2 mm per pixel). Small parts no longer get 2K masks;
+large panels still get 4K. Fixed 1K/2K/4K choices are unchanged.
+
+OTHER COSTS TO WATCH
+- Box projection on image nodes samples each map three times; prefer UV mapping where seams allow.
+- Cubic mask interpolation costs more than Linear in Cycles; Linear is fine at adequate size.
+- Material Preview keeps its own GPU copy of every texture; switch the viewport to Solid before
+  large GPU renders.

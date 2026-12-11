@@ -1,0 +1,416 @@
+[
+  {
+    "file": "C:\\Users\\taavi\\.codex\\visualizations\\2026\\11\\18\\01a1f070-051a-7ac3-911f-6f7ade05ca87\\bake-freeze\\Recovered Paint Session.blend",
+    "objects": [
+      "Cube"
+    ],
+    "images": [
+      {
+        "name": "Render Result",
+        "path": "",
+        "source": "VIEWER",
+        "packed": false,
+        "packed_count": 0,
+        "workshop_source": null,
+        "paint_mask": false
+      },
+      {
+        "name": "TW | 01_concrete_spall.png",
+        "path": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\texture_workshop\\assets\\stencils\\01_concrete_spall.png",
+        "source": "FILE",
+        "packed": true,
+        "packed_count": 1,
+        "workshop_source": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\texture_workshop\\assets\\stencils\\01_concrete_spall.png",
+        "paint_mask": false
+      },
+      {
+        "name": "TW | Cube orme mask",
+        "path": "",
+        "source": "FILE",
+        "packed": true,
+        "packed_count": 1,
+        "workshop_source": null,
+        "paint_mask": true
+      },
+      {
+        "name": "TW | Cube t_mt00229 mask",
+        "path": "",
+        "source": "FILE",
+        "packed": true,
+        "packed_count": 1,
+        "workshop_source": null,
+        "paint_mask": true
+      },
+      {
+        "name": "TW | Cube t_mt00239_damaged_concrete mask",
+        "path": "",
+        "source": "FILE",
+        "packed": true,
+        "packed_count": 1,
+        "workshop_source": null,
+        "paint_mask": true
+      },
+      {
+        "name": "TW | Cube t_mt00337_concrete_damaged mask",
+        "path": "",
+        "source": "FILE",
+        "packed": true,
+        "packed_count": 1,
+        "workshop_source": null,
+        "paint_mask": true
+      },
+      {
+        "name": "TW | ORME.dds",
+        "path": "E:\\000EXTRACT\\SM_Concrete_07\\Materials\\Concrete_07\\MT00229-Concrete_Damaged\\ORME.dds",
+        "source": "FILE",
+        "packed": true,
+        "packed_count": 1,
+        "workshop_source": "E:\\000EXTRACT\\SM_Concrete_07\\Materials\\Concrete_07\\MT00229-Concrete_Damaged\\ORME.dds",
+        "paint_mask": false
+      },
+      {
+        "name": "TW | T_MT00229_BaseColor.dds",
+        "path": "E:\\000EXTRACT\\SM_Concrete_07\\Materials\\Concrete_07\\MT00229-Concrete_Damaged\\T_MT00229_BaseColor.dds",
+        "source": "FILE",
+        "packed": true,
+        "packed_count": 1,
+        "workshop_source": "E:\\000EXTRACT\\SM_Concrete_07\\Materials\\Concrete_07\\MT00229-Concrete_Damaged\\T_MT00229_BaseColor.dds",
+        "paint_mask": false
+      },
+      {
+        "name": "TW | T_MT00229_Height.dds",
+        "path": "E:\\000EXTRACT\\SM_Concrete_07\\Materials\\Concrete_07\\MT00229-Concrete_Damaged\\T_MT00229_Height.dds",
+        "source": "FILE",
+        "packed": true,
+        "packed_count": 1,
+        "workshop_source": "E:\\000EXTRACT\\SM_Concrete_07\\Materials\\Concrete_07\\MT00229-Concrete_Damaged\\T_MT00229_Height.dds",
+        "paint_mask": false
+      },
+      {
+        "name": "TW | T_MT00229_Normal.dds",
+        "path": "E:\\000EXTRACT\\SM_Concrete_07\\Materials\\Concrete_07\\MT00229-Concrete_Damaged\\T_MT00229_Normal.dds",
+        "source": "FILE",
+        "packed": true,
+        "packed_count": 1,
+        "workshop_source": "E:\\000EXTRACT\\SM_Concrete_07\\Materials\\Concrete_07\\MT00229-Concrete_Damaged\\T_MT00229_Normal.dds",
+        "paint_mask": false
+      },
+      {
+        "name": "TW | T_MT00229_Roughness.dds",
+        "path": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\datafiles\\texture_workshop\\dds-cache\\e040749561b1fa413cc21ae4\\T_MT00229_Roughness.dds",
+        "source": "FILE",
+        "packed": true,
+        "packed_count": 1,
+        "workshop_source": "E:\\000EXTRACT\\SM_Concrete_07\\Materials\\Concrete_07\\MT00229-Concrete_Damaged\\T_MT00229_Roughness.dds",
+        "paint_mask": false
+      },
+      {
+        "name": "TW | T_MT00239-Damaged_Concrete_BaseColor.dds",
+        "path": "E:\\000EXTRACT\\SM_Concrete_07\\Materials\\Concrete_07\\MT00239-Damaged_Concrete\\T_MT00239-Damaged_Concrete_BaseColor.dds",
+        "source": "FILE",
+        "packed": true,
+        "packed_count": 1,
+        "workshop_source": "E:\\000EXTRACT\\SM_Concrete_07\\Materials\\Concrete_07\\MT00239-Damaged_Concrete\\T_MT00239-Damaged_Concrete_BaseColor.dds",
+        "paint_mask": false
+      },
+      {
+        "name": "TW | T_MT00239-Damaged_Concrete_Height.dds",
+        "path": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\datafiles\\texture_workshop\\dds-cache\\556103d9b2452dba086db695\\T_MT00239-Damaged_Concrete_Height.tif",
+        "source": "FILE",
+        "packed": true,
+        "packed_count": 1,
+        "workshop_source": "E:\\000EXTRACT\\SM_Concrete_07\\Materials\\Concrete_07\\MT00239-Damaged_Concrete\\T_MT00239-Damaged_Concrete_Height.dds",
+        "paint_mask": false
+      },
+      {
+        "name": "TW | T_MT00239-Damaged_Concrete_Normal.dds",
+        "path": "E:\\000EXTRACT\\SM_Concrete_07\\Materials\\Concrete_07\\MT00239-Damaged_Concrete\\T_MT00239-Damaged_Concrete_Normal.dds",
+        "source": "FILE",
+        "packed": true,
+        "packed_count": 1,
+        "workshop_source": "E:\\000EXTRACT\\SM_Concrete_07\\Materials\\Concrete_07\\MT00239-Damaged_Concrete\\T_MT00239-Damaged_Concrete_Normal.dds",
+        "paint_mask": false
+      },
+      {
+        "name": "TW | T_MT00239-Damaged_Concrete_Roughness.dds",
+        "path": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\datafiles\\texture_workshop\\dds-cache\\8f6fde0665b16b257382d198\\T_MT00239-Damaged_Concrete_Roughness.dds",
+        "source": "FILE",
+        "packed": true,
+        "packed_count": 1,
+        "workshop_source": "E:\\000EXTRACT\\SM_Concrete_07\\Materials\\Concrete_07\\MT00239-Damaged_Concrete\\T_MT00239-Damaged_Concrete_Roughness.dds",
+        "paint_mask": false
+      },
+      {
+        "name": "TW | T_MT00337-Concrete_Damaged_BaseColor.dds",
+        "path": "E:\\000EXTRACT\\SM_Concrete_07\\Materials\\Concrete_07\\MT00337-Concrete_Damaged\\T_MT00337-Concrete_Damaged_BaseColor.dds",
+        "source": "FILE",
+        "packed": true,
+        "packed_count": 1,
+        "workshop_source": "E:\\000EXTRACT\\SM_Concrete_07\\Materials\\Concrete_07\\MT00337-Concrete_Damaged\\T_MT00337-Concrete_Damaged_BaseColor.dds",
+        "paint_mask": false
+      },
+      {
+        "name": "TW | T_MT00337-Concrete_Damaged_Height.dds",
+        "path": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\datafiles\\texture_workshop\\dds-cache\\40cf31cc5915957741445036\\T_MT00337-Concrete_Damaged_Height.tif",
+        "source": "FILE",
+        "packed": true,
+        "packed_count": 1,
+        "workshop_source": "E:\\000EXTRACT\\SM_Concrete_07\\Materials\\Concrete_07\\MT00337-Concrete_Damaged\\T_MT00337-Concrete_Damaged_Height.dds",
+        "paint_mask": false
+      },
+      {
+        "name": "TW | T_MT00337-Concrete_Damaged_Normal.dds",
+        "path": "E:\\000EXTRACT\\SM_Concrete_07\\Materials\\Concrete_07\\MT00337-Concrete_Damaged\\T_MT00337-Concrete_Damaged_Normal.dds",
+        "source": "FILE",
+        "packed": true,
+        "packed_count": 1,
+        "workshop_source": "E:\\000EXTRACT\\SM_Concrete_07\\Materials\\Concrete_07\\MT00337-Concrete_Damaged\\T_MT00337-Concrete_Damaged_Normal.dds",
+        "paint_mask": false
+      },
+      {
+        "name": "TW | T_MT00337-Concrete_Damaged_Roughness.dds",
+        "path": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\datafiles\\texture_workshop\\dds-cache\\f3a1639f60cb087a7d16dabb\\T_MT00337-Concrete_Damaged_Roughness.dds",
+        "source": "FILE",
+        "packed": true,
+        "packed_count": 1,
+        "workshop_source": "E:\\000EXTRACT\\SM_Concrete_07\\Materials\\Concrete_07\\MT00337-Concrete_Damaged\\T_MT00337-Concrete_Damaged_Roughness.dds",
+        "paint_mask": false
+      },
+      {
+        "name": "Viewer Node",
+        "path": "",
+        "source": "VIEWER",
+        "packed": false,
+        "packed_count": 0,
+        "workshop_source": null,
+        "paint_mask": false
+      }
+    ],
+    "libraries": []
+  },
+  {
+    "file": "C:\\Users\\taavi\\AppData\\Local\\Temp\\quit.blend",
+    "objects": [
+      "Cube"
+    ],
+    "images": [
+      {
+        "name": "Render Result",
+        "path": "",
+        "source": "VIEWER",
+        "packed": false,
+        "packed_count": 0,
+        "workshop_source": null,
+        "paint_mask": false
+      },
+      {
+        "name": "TW | 01_concrete_spall.png",
+        "path": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\texture_workshop\\assets\\stencils\\01_concrete_spall.png",
+        "source": "FILE",
+        "packed": true,
+        "packed_count": 1,
+        "workshop_source": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\texture_workshop\\assets\\stencils\\01_concrete_spall.png",
+        "paint_mask": false
+      },
+      {
+        "name": "TW | Cube orme mask",
+        "path": "",
+        "source": "FILE",
+        "packed": true,
+        "packed_count": 1,
+        "workshop_source": null,
+        "paint_mask": true
+      },
+      {
+        "name": "TW | Cube t_mt00229 mask",
+        "path": "",
+        "source": "FILE",
+        "packed": true,
+        "packed_count": 1,
+        "workshop_source": null,
+        "paint_mask": true
+      },
+      {
+        "name": "TW | Cube t_mt00239_damaged_concrete mask",
+        "path": "",
+        "source": "FILE",
+        "packed": true,
+        "packed_count": 1,
+        "workshop_source": null,
+        "paint_mask": true
+      },
+      {
+        "name": "TW | Cube t_mt00337_concrete_damaged mask",
+        "path": "",
+        "source": "FILE",
+        "packed": true,
+        "packed_count": 1,
+        "workshop_source": null,
+        "paint_mask": true
+      },
+      {
+        "name": "TW | ORME.dds",
+        "path": "E:\\000EXTRACT\\SM_Concrete_07\\Materials\\Concrete_07\\MT00229-Concrete_Damaged\\ORME.dds",
+        "source": "FILE",
+        "packed": true,
+        "packed_count": 1,
+        "workshop_source": "E:\\000EXTRACT\\SM_Concrete_07\\Materials\\Concrete_07\\MT00229-Concrete_Damaged\\ORME.dds",
+        "paint_mask": false
+      },
+      {
+        "name": "TW | T_MT00229_BaseColor.dds",
+        "path": "E:\\000EXTRACT\\SM_Concrete_07\\Materials\\Concrete_07\\MT00229-Concrete_Damaged\\T_MT00229_BaseColor.dds",
+        "source": "FILE",
+        "packed": true,
+        "packed_count": 1,
+        "workshop_source": "E:\\000EXTRACT\\SM_Concrete_07\\Materials\\Concrete_07\\MT00229-Concrete_Damaged\\T_MT00229_BaseColor.dds",
+        "paint_mask": false
+      },
+      {
+        "name": "TW | T_MT00229_Height.dds",
+        "path": "E:\\000EXTRACT\\SM_Concrete_07\\Materials\\Concrete_07\\MT00229-Concrete_Damaged\\T_MT00229_Height.dds",
+        "source": "FILE",
+        "packed": true,
+        "packed_count": 1,
+        "workshop_source": "E:\\000EXTRACT\\SM_Concrete_07\\Materials\\Concrete_07\\MT00229-Concrete_Damaged\\T_MT00229_Height.dds",
+        "paint_mask": false
+      },
+      {
+        "name": "TW | T_MT00229_Normal.dds",
+        "path": "E:\\000EXTRACT\\SM_Concrete_07\\Materials\\Concrete_07\\MT00229-Concrete_Damaged\\T_MT00229_Normal.dds",
+        "source": "FILE",
+        "packed": true,
+        "packed_count": 1,
+        "workshop_source": "E:\\000EXTRACT\\SM_Concrete_07\\Materials\\Concrete_07\\MT00229-Concrete_Damaged\\T_MT00229_Normal.dds",
+        "paint_mask": false
+      },
+      {
+        "name": "TW | T_MT00229_Roughness.dds",
+        "path": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\datafiles\\texture_workshop\\dds-cache\\e040749561b1fa413cc21ae4\\T_MT00229_Roughness.dds",
+        "source": "FILE",
+        "packed": true,
+        "packed_count": 1,
+        "workshop_source": "E:\\000EXTRACT\\SM_Concrete_07\\Materials\\Concrete_07\\MT00229-Concrete_Damaged\\T_MT00229_Roughness.dds",
+        "paint_mask": false
+      },
+      {
+        "name": "TW | T_MT00239-Damaged_Concrete_BaseColor.dds",
+        "path": "E:\\000EXTRACT\\SM_Concrete_07\\Materials\\Concrete_07\\MT00239-Damaged_Concrete\\T_MT00239-Damaged_Concrete_BaseColor.dds",
+        "source": "FILE",
+        "packed": true,
+        "packed_count": 1,
+        "workshop_source": "E:\\000EXTRACT\\SM_Concrete_07\\Materials\\Concrete_07\\MT00239-Damaged_Concrete\\T_MT00239-Damaged_Concrete_BaseColor.dds",
+        "paint_mask": false
+      },
+      {
+        "name": "TW | T_MT00239-Damaged_Concrete_Height.dds",
+        "path": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\datafiles\\texture_workshop\\dds-cache\\556103d9b2452dba086db695\\T_MT00239-Damaged_Concrete_Height.tif",
+        "source": "FILE",
+        "packed": true,
+        "packed_count": 1,
+        "workshop_source": "E:\\000EXTRACT\\SM_Concrete_07\\Materials\\Concrete_07\\MT00239-Damaged_Concrete\\T_MT00239-Damaged_Concrete_Height.dds",
+        "paint_mask": false
+      },
+      {
+        "name": "TW | T_MT00239-Damaged_Concrete_Normal.dds",
+        "path": "E:\\000EXTRACT\\SM_Concrete_07\\Materials\\Concrete_07\\MT00239-Damaged_Concrete\\T_MT00239-Damaged_Concrete_Normal.dds",
+        "source": "FILE",
+        "packed": true,
+        "packed_count": 1,
+        "workshop_source": "E:\\000EXTRACT\\SM_Concrete_07\\Materials\\Concrete_07\\MT00239-Damaged_Concrete\\T_MT00239-Damaged_Concrete_Normal.dds",
+        "paint_mask": false
+      },
+      {
+        "name": "TW | T_MT00239-Damaged_Concrete_Roughness.dds",
+        "path": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\datafiles\\texture_workshop\\dds-cache\\8f6fde0665b16b257382d198\\T_MT00239-Damaged_Concrete_Roughness.dds",
+        "source": "FILE",
+        "packed": true,
+        "packed_count": 1,
+        "workshop_source": "E:\\000EXTRACT\\SM_Concrete_07\\Materials\\Concrete_07\\MT00239-Damaged_Concrete\\T_MT00239-Damaged_Concrete_Roughness.dds",
+        "paint_mask": false
+      },
+      {
+        "name": "TW | T_MT00337-Concrete_Damaged_BaseColor.dds",
+        "path": "E:\\000EXTRACT\\SM_Concrete_07\\Materials\\Concrete_07\\MT00337-Concrete_Damaged\\T_MT00337-Concrete_Damaged_BaseColor.dds",
+        "source": "FILE",
+        "packed": true,
+        "packed_count": 1,
+        "workshop_source": "E:\\000EXTRACT\\SM_Concrete_07\\Materials\\Concrete_07\\MT00337-Concrete_Damaged\\T_MT00337-Concrete_Damaged_BaseColor.dds",
+        "paint_mask": false
+      },
+      {
+        "name": "TW | T_MT00337-Concrete_Damaged_Height.dds",
+        "path": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\datafiles\\texture_workshop\\dds-cache\\40cf31cc5915957741445036\\T_MT00337-Concrete_Damaged_Height.tif",
+        "source": "FILE",
+        "packed": true,
+        "packed_count": 1,
+        "workshop_source": "E:\\000EXTRACT\\SM_Concrete_07\\Materials\\Concrete_07\\MT00337-Concrete_Damaged\\T_MT00337-Concrete_Damaged_Height.dds",
+        "paint_mask": false
+      },
+      {
+        "name": "TW | T_MT00337-Concrete_Damaged_Normal.dds",
+        "path": "E:\\000EXTRACT\\SM_Concrete_07\\Materials\\Concrete_07\\MT00337-Concrete_Damaged\\T_MT00337-Concrete_Damaged_Normal.dds",
+        "source": "FILE",
+        "packed": true,
+        "packed_count": 1,
+        "workshop_source": "E:\\000EXTRACT\\SM_Concrete_07\\Materials\\Concrete_07\\MT00337-Concrete_Damaged\\T_MT00337-Concrete_Damaged_Normal.dds",
+        "paint_mask": false
+      },
+      {
+        "name": "TW | T_MT00337-Concrete_Damaged_Roughness.dds",
+        "path": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\datafiles\\texture_workshop\\dds-cache\\f3a1639f60cb087a7d16dabb\\T_MT00337-Concrete_Damaged_Roughness.dds",
+        "source": "FILE",
+        "packed": true,
+        "packed_count": 1,
+        "workshop_source": "E:\\000EXTRACT\\SM_Concrete_07\\Materials\\Concrete_07\\MT00337-Concrete_Damaged\\T_MT00337-Concrete_Damaged_Roughness.dds",
+        "paint_mask": false
+      },
+      {
+        "name": "Viewer Node",
+        "path": "",
+        "source": "VIEWER",
+        "packed": false,
+        "packed_count": 0,
+        "workshop_source": null,
+        "paint_mask": false
+      }
+    ],
+    "libraries": []
+  },
+  {
+    "file": "C:\\Users\\taavi\\Documents\\TextureWorkshopExports\\001_v001\\baked_mesh.blend",
+    "objects": [
+      "001 | Baked export"
+    ],
+    "images": [
+      {
+        "name": "TW | 001_d.dds",
+        "path": "C:\\Users\\taavi\\Documents\\TextureWorkshopExports\\.tw-export-4ayvxdim\\bundle\\Data\\Textures\\000UPT\\001\\001_d.DDS",
+        "source": "FILE",
+        "packed": true,
+        "packed_count": 1,
+        "workshop_source": "C:\\Users\\taavi\\Documents\\TextureWorkshopExports\\.tw-export-4ayvxdim\\bundle\\Data\\Textures\\000UPT\\001\\001_d.DDS",
+        "paint_mask": false
+      },
+      {
+        "name": "TW | 001_n.dds",
+        "path": "C:\\Users\\taavi\\Documents\\TextureWorkshopExports\\.tw-export-4ayvxdim\\bundle\\Data\\Textures\\000UPT\\001\\001_n.DDS",
+        "source": "FILE",
+        "packed": true,
+        "packed_count": 1,
+        "workshop_source": "C:\\Users\\taavi\\Documents\\TextureWorkshopExports\\.tw-export-4ayvxdim\\bundle\\Data\\Textures\\000UPT\\001\\001_n.DDS",
+        "paint_mask": false
+      },
+      {
+        "name": "TW | 001_s.dds",
+        "path": "C:\\Users\\taavi\\Documents\\TextureWorkshopExports\\.tw-export-4ayvxdim\\bundle\\Data\\Textures\\000UPT\\001\\001_s.DDS",
+        "source": "FILE",
+        "packed": true,
+        "packed_count": 1,
+        "workshop_source": "C:\\Users\\taavi\\Documents\\TextureWorkshopExports\\.tw-export-4ayvxdim\\bundle\\Data\\Textures\\000UPT\\001\\001_s.DDS",
+        "paint_mask": false
+      }
+    ],
+    "libraries": []
+  }
+]

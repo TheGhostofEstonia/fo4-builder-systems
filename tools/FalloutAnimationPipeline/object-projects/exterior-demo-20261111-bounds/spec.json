@@ -1,0 +1,12 @@
+{
+  "data_root": "Data",
+  "files": [
+    "FAPExteriorDemo20261111.esp",
+    "Scripts/FAPExterior_FAPExteriorDemo20261111.pex",
+    "Scripts/Source/User/FAPExterior_FAPExteriorDemo20261111.psc",
+    "Meshes/FAPExterior/FAPExteriorDemo20261111/Car.nif"
+  ],
+  "external_dependencies": [
+    "Fallout4.esm"
+  ]
+}

@@ -1,0 +1,876 @@
+[
+  {
+    "material": "100_leaded_decorative_glass",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 25,
+    "rendered": true,
+    "alpha_mode": "BLEND"
+  },
+  {
+    "material": "101_milk_glass_lamp_diffusers",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "102_green_crt_phosphor",
+    "maps": [
+      "color",
+      "emissive",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 24,
+    "rendered": false,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "103_aged_red_neon_tubing",
+    "maps": [
+      "color",
+      "emissive",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 24,
+    "rendered": true,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "104_cyan_electroluminescent_panels",
+    "maps": [
+      "color",
+      "emissive",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 24,
+    "rendered": false,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "105_orange_segmented_plasma_displays",
+    "maps": [
+      "color",
+      "emissive",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 24,
+    "rendered": true,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "106_chipped_melamine_countertops",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "107_weathered_hemp_rope",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "50_board_formed_concrete",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "51_ribbed_precast_concrete",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": true,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "52_exposed_rebar_concrete",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "53_porous_cinder_block",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "54_salt_glazed_sewer_ceramic",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "55_ruptured_gypsum_wallboard",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "56_weathered_galvanized_steel",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "57_verdigris_copper",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": true,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "58_tarnished_brass",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "59_aged_architectural_bronze",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "60_worn_tin_plated_steel",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "61_rough_cast_iron",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "62_faded_anodized_aluminum",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "63_stained_stainless_steel",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "64_blistered_chrome_plating",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": true,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "65_phosphated_machinery_steel",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "66_brazed_copper_fittings",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "67_aged_solder_joints",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "68_peeling_factory_epoxy_floor",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "69_neglected_parquet_flooring",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "70_railway_ballast",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "71_tar_patched_road_repairs",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": true,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "72_fiber_cement_roofing",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "73_broken_clay_roof_tiles",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "74_gravel_covered_flat_roofing",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "75_yellowed_polycarbonate",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 25,
+    "rendered": false,
+    "alpha_mode": "BLEND"
+  },
+  {
+    "material": "76_weathered_fiberglass_panels",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "77_worn_conveyor_belt_rubber",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "78_spiral_reinforced_hydraulic_hose",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "79_battered_polyethylene_crates",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "80_delaminated_plywood",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "81_charred_oak",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "82_rotten_fiberboard",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "83_burlap_storage_sacks",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": true,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "84_water_warped_cardboard",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "85_iron_rich_sandstone",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "86_eroded_chalk",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "87_river_pebble_sediment",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "88_fungal_timber_growth",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "89_nicotine_tar_film",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "90_calcium_drip_trails",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "91_dried_blood_staining",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "92_acid_etched_damage",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "93_copper_runoff_staining",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "94_fine_ash_deposition",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "95_adhesive_label_ghosts",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "96_ceramic_vacuum_tube_sockets",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": true,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "97_glass_fiber_wire_insulation",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "98_braided_cable_shielding",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false,
+    "alpha_mode": "OPAQUE"
+  },
+  {
+    "material": "99_amber_bottle_glass",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 25,
+    "rendered": true,
+    "alpha_mode": "BLEND"
+  }
+]

@@ -1,0 +1,919 @@
+=== PAGE 1 ===
+ 
+ 
+Fallout 4 Tutorial 
+New Creatures from Scratch 
+Using 3ds MAX and Havok Animation Tool 
+ 
+Part 2/3 
+ 
+By IceStormNG 
+Commission by Velvet Goat 
+ 
+ 
+  
+
+
+=== PAGE 2 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 2: Behaviors and Animations 
+ 
+2 
+ 
+ 
+Table Of Contents 
+ 
+Overview & Requirements .......................................................................................................................3 
+Overview: Behavior Graphs and Fallout 4 ................................................................................................4 
+Fallout 4 Specific Variables .......................................................................................................................5 
+Fallout 4 Specific Events ...........................................................................................................................9 
+Fallout 4 Special Events for Flying creatures ......................................................................................... 10 
+Fallout 4 Specific Generators and Modifiers ......................................................................................... 13 
+Step 1: Project Setup ............................................................................................................................. 17 
+Step 2: Root Behavior ............................................................................................................................ 19 
+Step 3: Core Behavior ............................................................................................................................ 20 
+Step 4: Animations ................................................................................................................................ 21 
+Step5: Exporting and patching files for Fallout 4 .................................................................................. 23 
+ 
+ 
+         
+  
+
+=== PAGE 3 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 2: Behaviors and Animations 
+ 
+3 
+ 
+ 
+Overview 
+This tutorial will guide you through the process of creating a new creature for Fallout 4. This is the 
+second of three parts and aims on creating the behavior and animating your creature. Make sure you 
+completed the first part as you need the exported files to start with the HAT project. 
+You should get yourself familiar with HAT before attempting this tutorial. If you don’t understand 
+how basic operations are done in HAT, consult its documentation. 
+ 
+This tutorial series will require you to have basic knowledge about using 3ds MAX 2013, HCT and the 
+BGS Exporter. It also expects you to know what skeletons are, how bone weighting works, what 
+ragdolls are used for and how to use bones and skin in 3ds MAX. 
+You will also need to edit XML files using a text editor like Notepad++ or similar. 
+ 
+ 
+ 
+ 
+ 
+Requirements 
+The following software is required to follow this part of the tutorial. 
+• 3ds MAX 2013 x64 (you can also use 3ds MAX 2014 or 3ds MAX 2015 for animations) 
+• Havok Content Tools 2014.1-r1 x64 
+• Havok Animation Tool 2014.1-r1 
+• IceStorm’s Havok Behavior Patcher (comes with this tutorial) 
+• HKX Pack CLI (you will need my modified one as the original one cannot encode certain flags 
+correctly) 
+• Recommended: Notepad++, VS Code or Sublime Text for easier editing of XML files.   
+
+=== PAGE 4 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 2: Behaviors and Animations 
+ 
+4 
+ 
+ 
+Overview: Behavior Graphs and Fallout 4 
+In Fallout 4, NPCs are driven by Havok Behavior Graphs. These graphs then call Havok animation files 
+or blend these together to animate the character. 
+Bethesda integrated Havok deeply into the engine and extended it. There are custom nodes from 
+Bethesda and special events and variables that cause the engine to behave differently or trigger 
+certain things in the game. 
+In the following, I will explain a few of those and also certain important custom nodes from 
+Bethesda. The list is not exhaustive but shows the most used ones and the ones you need to create a 
+character. You can always decompile a vanilla HKX file using hkxpack-cli and look at the events if you 
+want to know how Bethesda created a certain behavior that seems “special”. 
+ 
+After that, I will explain how to create the behavior for your creature and how to link it with custom 
+animations. I will also explain how to export the files so the game can read them. 
+ 
+  
+
+=== PAGE 5 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 2: Behaviors and Animations 
+ 
+5 
+ 
+ 
+Fallout 4 Specific Variables 
+First, I will explain some specific variables that integrate into the engine. They can have a big 
+influence about your character behavior, and you might need them to get data from the engine to 
+your graph. 
+ 
+bAimActive (Boolean) Default: 0 
+This variable indicates that the aim of a character is active, and the game engine should supply aim 
+target coordinates to the graph. If your creature uses any form of ranged weapon, you will need this 
+variable. This variable is changed from the Engine and is used together with a set of 
+BSDirectAtModifier to make the character aim in a specific direction. 
+ 
+bAllowRotation (Boolean) Default: 0 
+This variable indicates that your character is allowed to rotate in world space when animation driven 
+(see bAnimationDriven). This variable is supposed to be set by your behavior graph using a 
+BSIsActiveModifier if needed.  
+ 
+bAnimationDriven (Boolean) Default: 0 
+This variable indicates that your creature is now animation driven. Animation driven means, that the 
+character movement is purely controlled by animations. The game will not move your character and 
+the graph can also not supply coordinate updates. This is mostly used for melee attacks (so your 
+character and thrust or jump forward), dodge/evade moves, or jumping. It’s used with a 
+BSIsActiveModifier to gate the drive state for this movement. 
+ 
+bEquipOk (Boolean) Default: 0 
+Indicates that the weapon is successfully equipped. If your character has no ability to sheath the 
+weapon (like turrets, drones, maybe aircrafts, or creatures with claws), you can set this variable to 1 
+as a default and leave it like that. If your creature can swap weapons (like humans or synths) then 
+you should set this variable to true after your equip state and back to false after your unequip or 
+gate it using a BSIsActiveModifier. 
+ 
+  
+
+=== PAGE 6 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 2: Behaviors and Animations 
+ 
+6 
+ 
+ 
+bGraphDriven (Boolean) Default: 1 
+Indicates that your character is driven by the behavior graph. This is the default for most creatures 
+(except floating and flying). This means that the movement speed and inertia is controlled by the 
+graph and its animations and not by the game engine. The game engine will toggle this off 
+automatically after a certain distance to save resources. If you see your creature moves way 
+faster/slower when at a certain distance, check the Movement Type in Creation Kit and adjust the 
+speed values to match the animations. 
+Like bAnimationDriven, this variable is often gated for special movements like melee or 
+dodge/evade. 
+ 
+bManualGraphChange (Boolean) Default: 0 
+This is used together with the event ReevaluateGraphState and the game’s subgraphing. If this is set 
+to true and the event ReevaluateGraphState is called, the game will re-evaluate the whole subgraph 
+system and potentially change the subgraph if conditions are met. This is useful when your creature 
+can use different weapon types (melee + ranged but only one at a time. Like humans) and you have 
+separated those in their own subgraphs, you can call this on equip or unequip to force the game to 
+load the correct behavior graph for the currently equipped weapon.  
+You can also use that to load a special injured behavior if your creature got crippled. This depends on 
+how you want to design your creature and how you want to implement it. 
+ 
+bSupportedDeathAnim (Boolean) Default: 0 or 1 – depends on your creature and graph 
+Set this to true if your creature supports custom death animations (like the drone spinning before 
+crashing). If set to false, your creature will immediately start to ragdoll when it dies. Otherwise, it will 
+first play a death animation and then ragdoll. This variable is usually not changed during runtime, but 
+you can still do that if you see a reason for it. The game evaluates this variable at the time your 
+creature dies. 
+ 
+camerafromx, camerafromy, camerafromz (Float) Default 0.0 
+These 3 variables are used together with a BSDirectAtModifier. These variables are set by the game 
+engine at runtime and are used to feed the coordinates to the BSDirectAtModifier. When you want 
+to use this behavior (very likely), you need those variables. Also, checkout bAimActive. 
+ 
+  
+
+=== PAGE 7 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 2: Behaviors and Animations 
+ 
+7 
+ 
+ 
+iIsInSneak (Integer 32) Default: 0  
+If 1, the character is currently sneaking. Otherwise, 0 and character is not sneaking. 
+ 
+IsAttackReady (Boolean) Default: 0 
+This indicates that your creature is ready to attack now. You should set this variable to true after 
+weapon equip (if any) to notify the game engine that your creature is ready for combat. If this is 0, 
+the event WeaponFire will do nothing as the engine assumes your creature is currently unable to 
+attack. Also, checkout bIsEquipOk. 
+ 
+IsSprinting (Boolean) Default: 0 
+Set to true when your creature enters sprint state. Set back to false when exiting sprint state. 
+ 
+iState (Integer 32) Default: 0  
+A very special variable. iState is used to configure the Movement 
+Type of your creature. For this to work you need multiple iState_ 
+variables to define the constants.  
+For example, my drone has two Movement types. Default and 
+Injured (which slows down the drone a bit). For this, I have the 
+two variables iState_Drone with value of 0 and 
+iState_DroneInjured with a value of 1. In Creation Kit, I created 
+two Movement Types. One with the Identifier Drone and one 
+with the identifier DroneInjured. You notice the naming schema. 
+The part after iState_ is used to find the correct Movement type. 
+The iState variable is then used to set the currently active Movement Type. 
+The other iState_Something variables are considered constants. They’re not changed during runtime 
+and are only used to map your integer value of iState to the Movement Type in CK.  
+You can chage this variable either through Papyrus, gated using a BSiStateTaggingGenerator or 
+directly set through BSAssignVariablesModifier. It doesn’t matter how the variable is changed. The 
+game changes Movement Type immediately after the variable iState was changed. 
+ 
+iSyncTurnState (Integer 32) Default: 1 (Min 0, Max 2) 
+This variable is used to synchronize the turn state of your character in standing position. For this to 
+work, your Idle State machine must contain 3 states. Idle (ID 1), Turn_Right (ID 0), Turn_Left (ID 2). 
+The game will set this variable to let the character turn in-place and sync it if necessary. Use this 
+variable as state sync for the Idle state machine. It’s not required, but you might want to use it 
+anyways. 
+  
+
+
+=== PAGE 8 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 2: Behaviors and Animations 
+ 
+8 
+ 
+ 
+Speed (Float) Default: 0.0 (Min 0.0, Max 1000.0) 
+This variable is passed from the game 
+engine with the current movement 
+speed (as show in the Movement 
+Type window). You can use this to 
+blend between walking and jogging. 
+Or walking/jogging/sprinting 
+animations. This will allow your char 
+to have a fluent transition between 
+those states. Use it in a Blend with 
+parametric blending. 
+ 
+SpeedSmoothed (Float) Default: 0.0 (Min 0.0, Max 1000.0) 
+Same as above but it is a smoothed value. Speed is the raw value which might not be suitable for a 
+smooth acceleration and deceleration. You can use either of them or both depending on how you 
+want. They’re both passed to your graph. 
+ 
+TurnDeltaSmoothed (Float) Default: 0.0 (Min -90.0, Max 90.0) 
+This is the current turn delta while 
+moving. You want to use it in a blend 
+generator to blend between forward 
+and sidwards walking/running. -90 is 
+fully right, while 90.0 is full left turn. 
+So it’s in degress from the straight 
+forward walking line. This value is 
+smoothed. There is also the TurnDelta 
+which is the raw and unsmoothed 
+equivalent, but you shouldn’t use it as 
+it will cause erratic movement of your char. Bethesda also didn’t used it in their graphs, but it does 
+exist if you really need it. 
+ 
+weaponSpeedMult (Float) Default: 1.0 (Min 0.0, Max 100.0) 
+This is the speed modifier of your 
+weapon (it pretty much equals the 
+speed multiplier in the weapon section 
+of CK). This is used to speed up or slow 
+down the weapon fire animation.  Use 
+it as Playback Speed Mutliplier in your 
+weapon fire animation. 
+  
+
+
+=== PAGE 9 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 2: Behaviors and Animations 
+ 
+9 
+ 
+ 
+Fallout 4 Specific Events 
+This is a list of specific events that the game engine reacts to. It explains also what they do and when 
+to use them. This is list not exhaustive. 
+ 
+AddRagdollToWorld 
+Tells the game engine to add the ragdoll mesh of your game to world space. This is usually used 
+when your character dies and goes into fully ragdoll mode. Also see 
+RemoveCharacterControllerFromWorld. 
+ 
+CullBone 
+This event tells the game to cull a bone and everything beneath its hierarchy. Is often used in weapon 
+reload animations to hide the magazine when moving to the “pouch” or hiding the bullets in the mag 
+while taking it out. See UnCullBone for the reverse event. Requires payload with the name of the 
+Bone to cull. 
+ 
+HitFrame 
+This tells the game that this frame is the exact time at when it should run it’s hit calculations and 
+apply damage and enchantments onto the (possible) targets. Also see WeaponSwing and 
+PreHitFrame. This is for melee weapons only. For ranged weapons, see WeaponFire. 
+ 
+PreHitFrame 
+This is sent in the frame before HitFrame. It’s used to tell the game to prepare for HitFrame. This is 
+necessary as it improves performance and also hit accuracy in fast movements. 
+ 
+ReevaluateGraphState 
+Tells the game to re-evaluate the graph state and send events or change subgraphs depending on 
+conditions inside the engine. Usually used to force the game to switch subgraph. See variable 
+bManualGraphChange. 
+ 
+ReloadComplete 
+Tells the game that reload of a ranged weapon is complete now. This causes the ammo counter to 
+reset. Send this when the magazine was fully inserted.  
+ 
+ 
+
+=== PAGE 10 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 2: Behaviors and Animations 
+ 
+10 
+ 
+ 
+RemoveCharacterControllerFromWorld 
+Tells the engine to remove the character controller from the game world. This will remove all control 
+of your character. This event cannot be reverted. If sent, your character is now without controller. 
+This is sent together with AddRagdollToWorld to transition your creature to a full ragdoll when 
+dying. 
+ 
+SoundPlay 
+Tells the game 
+engine to play a 
+specific sound. In 
+HAT, use a string 
+payload to tell 
+the game which 
+sound to play. It 
+always references the editor ID. If you use this keyword in an animation, event and payload are 
+separated by a . (period). For example, SoundPlay.NPCDroneThrusterLPM.  
+ 
+SoundStop 
+Tells the game to stop playing a sound. This is usually used together with looping sounds. For 
+example, for motors, thrusters or also certain weapon sounds like the minigun barrel spin sound. Like 
+SoundPlay it expects a payload to indicate which sound to stop. 
+ 
+StartAnimationDriven 
+Tells the game to now start animation driven. This is usually used in animations like jump attacks 
+right before the jump or any other movement in worldspace. The engine reacts to it and vanilla 
+animations call it, but from my experience it also works perfectly fine without it. I still recommend 
+adding it. 
+ 
+UnCullBone 
+The counterpart to CullBone. This will make a bone visible again after it was culled with CullBone. 
+Requires the bone name as payload. 
+ 
+WeaponDraw 
+Tells the engine to let your creature draw its weapon. This is usually used as an Enter Notify Event of 
+your Equip State. If you fail to send this, the game does not know that your creature equipped its gun 
+and attacks will fail. 
+ 
+
+
+=== PAGE 11 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 2: Behaviors and Animations 
+ 
+11 
+ 
+ 
+WeaponFire 
+Tells the game to fire the current weapon. This is used for ranged weapons only. For melee weapon, 
+see WeaponSwing, HitFrame and PreHitFrame. 
+ 
+WeaponSheathe 
+Tells the game that your creature just sheathed its weapon. It’s the counterpart to WeaponDraw. 
+ 
+WeaponSwing 
+Used for melee weapons. It tells the game that you just started so swing your weapon (or 
+claws/fists). Also see HitFrame and PreHitFrame. For ranged weapons, see WeaponFire. 
+ 
+ 
+ 
+  
+
+=== PAGE 12 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 2: Behaviors and Animations 
+ 
+12 
+ 
+ 
+Fallout 4 Special Events for Flying creatures 
+ 
+FlightPerching 
+This tells the game that your flying creatures is right now mounted on a perch. This is used in-game 
+for the Vertibirds when they’re docked to the Prydwen. 
+ 
+FlightLanded 
+Tells the engine that your creature is landed which marks the creature as immobile until it takes off 
+(unless your flying creature can also walk). 
+ 
+FlightTakeOff 
+Tells the engine your creature starts taking off. FlightCruising is expected right after the takeoff is 
+complete. Make sure that your take off animation lets the creature gain height before you move on 
+to the cruising state. 
+ 
+FlightHovering 
+Tells the engine your creature is now hovering. This will stop moving your creature, but keep it flying 
+in the air. The Vertibirds do that when they drop off BoS soldiers. 
+ 
+FlightCruising 
+Tells the engine that your creature is now in a flying (cruising) state. This will permanently move your 
+creature forward. Keep in mind that your creature is fully engine controlled during flight. The game 
+controls the pitch and roll and the general movement. You can play an animation that adds some 
+movement, so it doesn’t look static. But the motion itself is fully engine controlled. 
+ 
+FlightLanding 
+Tells the engine your creature starts the landing process. FlightLanded is expected shortly afterwards 
+when the landing process is complete. 
+  
+
+=== PAGE 13 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 2: Behaviors and Animations 
+ 
+13 
+ 
+ 
+Fallout 4 Specific Generators and Modifiers 
+A list of some BGS modifier and generators. You have to use my patching tool and placeholder nodes 
+in HAT to get them into your behavior. Read the HBP documentation to learn how to do that. 
+There is a set of example XMLs attached to this documentation for you to check them out. 
+BSBehaviorGraphSwapGenerator (Generator) 
+This generator is the 
+entry point for 
+subgraphing. It should 
+be the default 
+generator inside your 
+root behavior. That 
+way, the game will 
+always attach the 
+correct subgraph here 
+and run it.  See the 
+supplied root behavior example for a sample implementation. 
+ 
+BGSGamebryoSequenceGenerator (Generator) 
+This generator can 
+play NIF (Gamebryo) 
+animations.  
+Set the name of the 
+sequence into 
+pSequence. 
+eBlendModeFunction 
+can be either 
+BMF_PERCENT or 
+BMF_NONE. 
+BMF_PERCENT allows 
+to blend multiple 
+sequences together. 
+eUseTimePercentage 
+can be either NOT_USING_TIME_PERCENTAGE or USING_TIME_PERCENTAGE. Time percentage lets 
+you control the animation by changing the fTimePercent value. This allows you to use the animation 
+as a long set of states instead of an actual animation that plays through. 
+ 
+ 
+ 
+ 
+
+
+=== PAGE 14 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 2: Behaviors and Animations 
+ 
+14 
+ 
+ 
+hkbDampingModifier (Modifier) 
+This is actually a regular Havok 
+modifier, but is deprecated, so you 
+cannot use it directly in HAT. It’s a 
+simple PID controller that lets you 
+smooth values. It is used for things 
+like the barrel heat on the minigun 
+for example. But, of course you can 
+use it however you like. 
+ 
+ 
+ 
+ 
+ 
+BSAssignVariablesModifier (Modifier) 
+This modifier lets you directly set 
+variables. Use this is conjunction with a 
+hkbVariableBindingSet to pass the 
+variables to this modifier. You can 
+either set values to constants or to 
+values of other variables. 
+E.g. floatVariable1 is the variable to set 
+floatValue1 is the value to assign to the 
+variable that is linked to floatVariable1. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+=== PAGE 15 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 2: Behaviors and Animations 
+ 
+15 
+ 
+ 
+BSRagdollContactListenerModifier (Modifier) 
+This modifier can be used in 
+conjunction with death 
+animations. For example, if you 
+have a flying creature and have 
+a crash flight animation. To get 
+notified, when the character 
+actuallly hits something (like the 
+ground, a tree or a building), 
+you can use this modifier during 
+the crash animation. The 
+hkbBoneIndexArray is a list of 
+ragdoll bones that should be 
+checked for collision. The event, 
+is the list of events to send 
+when collision happened. Use this event in your behavior or in papyrus scripts to handle death of 
+your actor (and maybe place an explosion or some other effect). 
+ 
+BSIsActiveModifier (Modifier) 
+This modifier can set one or more 
+boolean variable(s) to true or false. By 
+default it sets the variables to true. If 
+you want them to be set to false, set 
+the corresponding 
+bInvertActive[index] to true. 
+This is often used to dynamically 
+toggle bAnimationDriven or 
+bGraphDriven for certain states, but 
+is not limited to this. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+=== PAGE 16 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 2: Behaviors and Animations 
+ 
+16 
+ 
+ 
+BSiStateTaggingGenerator (Generator) 
+This is a special purpose generator 
+that sets the iState variable to modify 
+the currently used Movement Type. 
+iStateToSetAs defines the value to 
+set iState to. pDefaultGenerator is 
+the child Generator that does the 
+actual work. The 
+BSiStateTaggingGenerator is a proxy 
+generator, like a 
+hkbModifierGenerator. 
+ 
+DynamicAnimationTaggingGenerator (Generator) 
+This Generators allows you 
+to inject animations 
+dynamically into the graph 
+from CK without the need 
+to specifiy them all in the 
+behavior. 
+All poses mods out there 
+use this node of the 
+human race graph. If you 
+want similar behavior for 
+your creatures, use one of 
+this node together with a 
+clip generator. The 
+animation, the clip generator points to, does not really matter as it’s just a placeholder. Consider it as 
+a fallback when the sent animation doesn’t work or exists. So using the default idle animation, like 
+Bethesda used, is a good idea. 
+ 
+  
+
+
+=== PAGE 17 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 2: Behaviors and Animations 
+ 
+17 
+ 
+ 
+Step 1: Project Setup 
+First, you have to create a 
+project and create the necessary 
+files. 
+To get started, launch HAT, and 
+create a new project. 
+Set your location and name the 
+project, for example 
+MyCreatureProject (you will use 
+a more specific name instead, 
+right?). 
+ 
+Click on Configure the new project to configure the export parameters. You can change them later at 
+any time, but it’s a good idea to set it up now. 
+ 
+By default, HAT exports everything 
+into the source tree and creates a 
+subfolder called Export. I personally 
+recommend changing that. Create a 
+folder called Export next to your 
+project directory. Then export there. 
+In this case you would change 
+CharacterAssets\Export\ to  
+..\Export\ CharacterAssets. 
+You will have to change paths for Behaviors, Project, Animations and Characters. The others are not 
+important, but you might want to change them anyways, so they don’t clutter your source tree when 
+exporting. 
+Also, make sure to set the following export configurations. 
+Character Assets  Export Binary Packfile 
+Characters   Export Binary Packfiles, Export XML Tagfiles 
+Animations   Export Binary Packfiles 
+Behaviors   Export Binary Packfiles, Export XML Tagfiles. 
+Project    Export XML Tagfiles 
+This is important. Remember that our version of HAT is 32bit and the output files cannot be read by 
+FO4 as it requires 64bit files. The XML files are platform independent. Use hkxpack-cli to convert 
+them to hkx for FO4. For the behavior, you also need my patching tool as the XML files produced by 
+HAT are in reverse node order. You also need this tool to insert custom nodes via snippets. 
+
+
+=== PAGE 18 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 2: Behaviors and Animations 
+ 
+18 
+ 
+ 
+Now, click ok on the configuration dialog and also on the project setup dialog to create your new 
+empty project. 
+ 
+Now, you need a character. Right-click onto Charcters with the folder icon in the left pane and click 
+on New Character… .Give your character file a name like MyCreatureCharacter (the drone for 
+example is called DroneCharacter), and click Save. 
+ 
+A new dialog will appear. You cannot really configure anything here yet, so just close it for now.  
+Now, open the folder of your project in Windows Explorer, and go to the CharacterAssets folder. 
+Copy the Skeleton.hkt and the Ragdoll.hkt from Part 1 here. Now go back to HAT, go to the Assets 
+tab and click Refresh From Disk. 
+Go back to the 
+Characters tab, and 
+double click on your 
+character. The 
+configuration dialog 
+will appear again. 
+Now set the Skeleton 
+and Ragdoll to your 
+hkt files you added 
+earlier. If your 
+character has no 
+ragdoll, just omit it. 
+ 
+If your character walks on legs, you might want to have FootIK setup. You can also do that inm this 
+dialog on the tab for FootIK. I will not to go into detail here, as you can read about all the values in 
+the HAT documentation, which ships with HAT. 
+Close the dialog when you’re done configuring. 
+ 
+Now, rename the Behavior00.hkb to something more suitable. You will need 2 behaviors at least. The 
+RootBehavior and the CoreBehavior. If you need more, you can add more, but keep in mind that you 
+cannot edit multiple behaviors at the same time in HAT. Also Events don’t sync automatically which is 
+important for the root behavior. The Rootbehavior must contain all events and variables, that all the 
+Core and other child behaviors have together. For most characters, 1 RootBehavior and 1 
+CoreBehavior are the way to go.  
+ 
+  
+
+
+=== PAGE 19 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 2: Behaviors and Animations 
+ 
+19 
+ 
+ 
+Step 2: Root Behavior 
+The RootBehavior is quite simple. It only contains the subgraph entry point, and the Ragdoll state. 
+Optionally also a Unconscious state, but that can also go into the CoreBehavior. This is up to you. 
+Everything else goes into the CoreBehavior. 
+Ideally, create two Projects. One for the RootBehavior, and a second one for the CoreBehavior. You 
+can create one project, setup the character and the behavior name, then close it and copy it 
+somewhere else. Open the copied project and rename the behavior to …CoreBehavior. You can let 
+both projects export into the same output folder. 
+You can also create a second Behavior in the same project and switch between them by editing the 
+Character. Both ways work.  
+  
+
+=== PAGE 20 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 2: Behaviors and Animations 
+ 
+20 
+ 
+ 
+Step 3: Core Behavior 
+Now, you can start creating your actual character behavior. I will not cover how to create a behavior 
+itself, but only cover the parts that are specific to Fallout 4. The basics can easily be learned by 
+reading HAT’s documentation and checking out the sample projects that ship with HAT, or by just 
+trying it out. You can also checkout the sample projects that are shipped with this documentation. 
+ 
+You can use every modifier and generator, that HAT offers. For custom generators and modifiers 
+from Bethesda, see HBP how to patch them in. 
+Just make sure, that Havok Scripts is not fully implemented in Fallout 4. So don’t use it and expect it 
+to work (hint: It won’t work at all and likely crash your game and CK). 
+ 
+A few things to note about events: 
+Melee attack events (the events that trigger a melee attack state/animation) must start with melee 
+(e.g. meleeAttack1, meleeJumpAttackStart,…). Otherwise, the game will not pick them up as melee 
+attacks. 
+ 
+There are some events that the game sends in certain conditions like startWalk and startRun. These 
+are used to differentiate between walking and running state.  
+ 
+The other option is to use the 
+variable Speed or SpeedSmoothed 
+in conjunction with a Parametric 
+Blend Generator to blend between 
+the run and walk animations. This 
+depends on how well you can 
+blend these animations or whether 
+you want distinctive animations. 
+For a robot, the transition between 
+“walk” and “run” might be more 
+fluent compared to humoid or other organic creature. So choose what’s the most appropriate for 
+your type of creature. 
+ 
+Sprinting is done via separate states that are started via sprintStart and existed via sprintStop. Make 
+sure to use a BSIsActiveModifier to set the IsSprinting variable to true while in sprint state. 
+ 
+  
+
+
+=== PAGE 21 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 2: Behaviors and Animations 
+ 
+21 
+ 
+ 
+Step 4: Animations 
+A large part of your behavior is animations. Animations are done in 3ds MAX. You have to export 
+them twice. Once for the game as 64bit HKX, and once for HAT as HKT Tagfile. Put the HKT files into 
+the Animations folder and refresh the folder in HAT to use the animations. You  can find both Export 
+presets in the supplied ExportConfiguration.hko.  
+Make sure to use the same rig as you used when exporting the skeleton in Part 1. Use the txt file you 
+saved there for exporting the animations. 
+HAT can play back the animations and also see and react to annotations placed in them. 
+I will not go into further detail on how do animations in MAX, as this is well documented and known 
+already and is considered a prerequisit for this tutorial. 
+ 
+There are hoever a few things to note regarinds character movement.  
+First, to make sure we’re talking about the same thing, here’s the defintion of Motion when using 
+Havok. 
+Motion defines the movement if your whole character in world space. Moving the arm a bit is not 
+motion. That’s skeleton space animation.  Whenever Havok uses the term Motion, it means: 
+Movement in World Space. 
+ 
+If your charadcter can move, there are three ways movement is handled in the game. 
+Engine-Driven, Graph-Driven, Animation-Driven. Most walking characters use Graph Driven (see 
+bGraphDriven in Variables). Animation Driven is only used for short animations that require to move 
+the character in world space. Like an evade or jump attack animation. 
+Engine Driven is used when the character is farer away or if the character is flying or floating. This is 
+important to keep in mind when it comes to motion. 
+When your character is graph-driven, the movement and also movement speed is derived from your 
+walking animations. This means, that your walking animations need to animate the root node in 
+world space. This means, that in MAX, you have to see your character actually walking around and 
+not “walking” in-place. 
+When Engine-Driven, the motion of your animation file is ignored and only the Movement Type data 
+from Creation Kit is used to define speed. The game engine will then move your character. But you 
+still want movement animation for skeleton space movement. Like for a  floating/flyinge creature, 
+you want some hovering animation and other stuff. Engine-driven means that neither bGraphDriven 
+nor bAnimationDriven are set to true. 
+ 
+ 
+ 
+
+=== PAGE 22 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 2: Behaviors and Animations 
+ 
+22 
+ 
+ 
+Animation driven works the same as graph driven, just that it is usualy used temporary for a single 
+animation. Keep in mind that the Root node never moves up or down. It only moves on the X/Y 
+plane. If you want to make a jump attack, use the COM bone for up/down movement and Root for 
+planar movement. Otherwise, your charatcer will not really jump but only move on the ground. For 
+this, set bAnimationDriven to true using a BSIsActiveModifer as part of your State. 
+  
+
+=== PAGE 23 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 2: Behaviors and Animations 
+ 
+23 
+ 
+ 
+Step 5: Exporting and patching files for Fallout 4 
+When you’re done, or at least have something basic completed in HAT, use the File -> Export All to 
+export your behavior and character data. 
+Now it’s time to set-up the character for Fallout 4 use. This will need some manual work (once) to get 
+the structure ready as some of the data from HAT cannot be used. 
+After the game folder is done, it’s mostly just one click in HBP after exporting the behavior again. 
+ 
+Step 5.1: Folder Setup 
+First, go into Data\Meshes\Actors. Now, create a folder for your creature. For example my drone 
+creature sits in CombatDrone. Your folder name should not contain any spaces as it can cause 
+problems when generating subgraph data. 
+Inside, create the following folders. Make sure to name them correctly or you will encounter issues 
+later. 
+Animations, Behaviors, CharacterAssets and Characters. 
+ 
+Step 5.2: Moving Files to the right folder 
+Your game skeleton files from Part 1 (Skeleton.nif, Skeleton.hkx) go into CharacterAssets. All your 
+game-ready animation files (HKX) go into Animations. Your Root and Core Behavior (and maybe 
+further behaviors if needed) goes into Behaviors. 
+Characters contains the character descriptor file. In the next step, we will prepare that file. This file 
+only needs to be fixed once per creature project. 
+ 
+Step 5.3: Patching Character File 
+The Character descriptor needs 
+some small changes for the 
+game to read it. First, the 
+character controller setup needs 
+to be replaced. Don’t worry 
+about the data, this data is not 
+really needed as the game usest 
+the Character Controller we 
+created in 3ds MAX, which now 
+lives in the Skeleton.nif. 
+Replace the marked content with the content of the supplied CharacterController.xml. 
+ 
+
+
+=== PAGE 24 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 2: Behaviors and Animations 
+ 
+24 
+ 
+ 
+Next, find the hkRootLevelContainer. 
+It should be at the end of the file. 
+Move the whole block like marked in 
+the screenshot to the beginning of 
+the hkSection.  
+This is very important as the game 
+will not read the file otherwise. 
+The list of animation files you will find 
+here does not need to updated. You 
+can do that if you’re it bothers you, 
+but the game will not rely on this list 
+and find the animations by itself. 
+Last part to fix, is the behavior part. As we’re only editing the CoreBehavior, HAT wrote that path in 
+here. But you have to link the Root behavior here. So change that filename to match your Root 
+Behavior. And if you find any filenames that end in .xml in this file, change them to .hkt or .hkx. 
+Otherwise, the game will not 
+load your assets. 
+ 
+The other parts of the files don’t need fixing and you’re done here. Pack the file to hkx using 
+hkxpack-cli. And copy the hkx file to your creature’s Characters folder in your game directory. 
+ 
+Step 5.4: Patching Project File 
+The Project file is the Root level 
+HKX/HKT file. This files contains 
+the basic setup of your 
+characters. There is not much 
+content and therefore not 
+much to fix, but it’s necessary nontheless. 
+You will find the file in the root of your 
+Export directory.  
+Ideally, just replace the file with the supplied 
+CharacterProject.xml and adjust the path to 
+your character file. Save the XML file, pack it 
+to HKX and copy the file into your game 
+folder’s creature folder. 
+This file will also need no further editing 
+afterwards. 
+  
+
+
+=== PAGE 25 ===
+Fallout 4: New Creatures by IceStormNG - Commission by Velvet Goat 
+Part 2: Behaviors and Animations 
+ 
+25 
+ 
+ 
+Now, your project is exported and in a game ready format. You can now make further changes to 
+animations and the beahvior itself. After changing the behavior, just run the HBP tool to patch and 
+pack it and you’re good already. Ideally, configure HAT to point directly to the output of HAT as 
+source file and let it write directly to your game directory. That way, it’s just one click after HAT 
+export and your behavior is already game ready. 
+Animations have to be added or updated manually. You can configure 3ds MAX Havok Exporter to 
+write directly to the game directory. So if you ever have to change an animation, you just have to 
+export again, and your files are already updated in the right place. In HAT, you need to refresh 
+animations manually for HAT to find the changed/added files. 

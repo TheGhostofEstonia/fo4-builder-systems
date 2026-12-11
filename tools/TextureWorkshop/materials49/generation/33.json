@@ -1,0 +1,13 @@
+{
+  "id": "33",
+  "slug": "33_rivet_grid",
+  "prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Regular but subtly imperfect industrial grid of squat round rivet heads on old olive steel plate; thin rust rings around fasteners, worn enamel on head crowns. Palette: #626C54,#979A7C,#785A3C. Opaque full-coverage material; no transparent background. Arrange surface features to repeat naturally at all image boundaries; no central focal object. ",
+  "opacity_mode": "OPAQUE",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1f9aa-6303-7d91-8683-5e961b9d16ff\\exec-cbc1899a-59d9-4eb9-9512-5f0c7032fafd.png",
+  "output_hint": "Generated images are saved to C:\\Users\\taavi\\.codex\\generated_images\\01a1f9aa-6303-7d91-8683-5e961b9d16ff as C:\\Users\\taavi\\.codex\\generated_images\\01a1f9aa-6303-7d91-8683-5e961b9d16ff\\exec-cbc1899a-59d9-4eb9-9512-5f0c7032fafd.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+  "generator": "built-in image_gen",
+  "visual_review": "Regular grid of worn low round rivets and rust halos on olive plate matches intended material.",
+  "output_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials49\\artwork\\33.png",
+  "width": 1254,
+  "height": 1254
+}

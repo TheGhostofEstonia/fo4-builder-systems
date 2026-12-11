@@ -1,0 +1,22 @@
+{
+  "plugin": "RTK_RailwayTrackTest.esp",
+  "sha256": "00c320a41841c3719d344976996683c60bad95987e34cdc140a0fa97457723f3",
+  "masters": [
+    "Fallout4.esm"
+  ],
+  "new_records": 10,
+  "cell_editor_id": "RTKTrackTest01",
+  "cell_form_id": "01000802",
+  "static_editor_id": "RTK_Track_StandardStraight12m",
+  "static_form_id": "01000800",
+  "track_reference": "01000803",
+  "track_position_game_units": [
+    -420,
+    0,
+    44
+  ],
+  "coc_command": "coc RTKTrackTest01",
+  "existing_records_overridden": 0,
+  "runtime_tested": false,
+  "creation_kit_checked": false
+}

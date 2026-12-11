@@ -1,0 +1,42 @@
+{
+  "passed": false,
+  "independentSource": "Hydra scene-node world transform and scale",
+  "sampledNodes": {
+    "GustEastReach petal 01": 480,
+    "GustEastReach petal 05": 480,
+    "GustEastShrine petal 01": 480,
+    "GustEastShrine petal 05": 480,
+    "GustWestEntry petal 01": 480,
+    "GustWestEntry petal 05": 480,
+    "GustWestGrove petal 01": 480,
+    "GustWestGrove petal 05": 480,
+    "West02 petal 01": 480,
+    "West02 petal 07": 480
+  },
+  "observations": {
+    "GustEastReach petal 01": [],
+    "GustEastReach petal 05": [],
+    "GustEastShrine petal 01": [],
+    "GustEastShrine petal 05": [],
+    "GustWestEntry petal 01": [],
+    "GustWestEntry petal 05": [],
+    "GustWestGrove petal 01": [],
+    "GustWestGrove petal 05": []
+  },
+  "naturalGustReplays": {
+    "GustEastReach petal 01": null,
+    "GustEastReach petal 05": null,
+    "GustEastShrine petal 01": null,
+    "GustEastShrine petal 05": null,
+    "GustWestEntry petal 01": null,
+    "GustWestEntry petal 05": null,
+    "GustWestGrove petal 01": null,
+    "GustWestGrove petal 05": null
+  },
+  "normalControlsMovingThroughRelease": {},
+  "nativeGustRows": 431,
+  "nativeModes": [
+    "natural"
+  ],
+  "nativeReleasePhases": {}
+}

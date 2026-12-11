@@ -1,0 +1,96 @@
+{
+  "ok": true,
+  "installed_nif": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\000UPT\\001\\001.nif",
+  "nif_sha256": "164793314f0a6a7a95280e0a5381cacbb77b0859aa49b833b0c3271adf663d35",
+  "source": "E:\\000BACKUP\\001_v002\\baked_mesh.blend",
+  "method": "Independent PyNifly Blender import followed by world-space triangle/corner comparison",
+  "triangles": 84,
+  "source_vertices": 48,
+  "nif_vertices": 88,
+  "source_bounds": [
+    [
+      -4.999999523162842,
+      -5.0,
+      -0.05000000447034836
+    ],
+    [
+      4.999999523162842,
+      5.0,
+      0.05000000447034836
+    ]
+  ],
+  "imported_bounds": [
+    [
+      -4.999999523162842,
+      -5.0,
+      -0.05000000447034836
+    ],
+    [
+      4.999999523162842,
+      5.0,
+      0.05000000447034836
+    ]
+  ],
+  "max_corner_errors": {
+    "position": 0.0,
+    "uv": 0.00023861229419708252,
+    "normal": 0.00393599784001708
+  },
+  "import_hierarchy": [
+    {
+      "name": "001:ROOT",
+      "type": "EMPTY",
+      "parent": null
+    },
+    {
+      "name": "001_1",
+      "type": "MESH",
+      "parent": "001:ROOT"
+    }
+  ],
+  "bgsm_reference": "materials\\000UPT\\001.bgsm",
+  "resolved_bgsm": true,
+  "texture_paths": {
+    "Diffuse": "000UPT/001/001_d.dds",
+    "Normal": "000UPT/001/001_n.dds",
+    "Specular": "000UPT/001/001_s.dds"
+  },
+  "sphere_center": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "sphere_radius": 7.071244239807129,
+  "bounding_sphere_encloses_geometry": true,
+  "imported_images": [
+    {
+      "name": "001_d.dds",
+      "filepath": "d:\\steamlibrary\\steamapps\\common\\fallout 4\\data\\textures\\000upt\\001\\001_d.dds",
+      "size": [
+        2048,
+        2048
+      ],
+      "has_data": true
+    },
+    {
+      "name": "001_s.dds",
+      "filepath": "d:\\steamlibrary\\steamapps\\common\\fallout 4\\data\\textures\\000upt\\001\\001_s.dds",
+      "size": [
+        2048,
+        2048
+      ],
+      "has_data": true
+    },
+    {
+      "name": "001_n.dds",
+      "filepath": "d:\\steamlibrary\\steamapps\\common\\fallout 4\\data\\textures\\000upt\\001\\001_n.dds",
+      "size": [
+        2048,
+        2048
+      ],
+      "has_data": true
+    }
+  ],
+  "collision": false,
+  "runtime_tested": false
+}

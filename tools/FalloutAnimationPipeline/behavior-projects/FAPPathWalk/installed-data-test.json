@@ -1,0 +1,13 @@
+{
+  "session": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\test-sessions\\20261023-155829-0967d35c\\session.json",
+  "host": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FAPCleanGameHost",
+  "installed_data": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data",
+  "profile_restored": true,
+  "path_evidence": {
+    "required": true,
+    "verified": false,
+    "cycles": [],
+    "note": "Measured travel and turn magnitudes compared with the authored motion; reset tolerance 2 units/degrees; two complete cycles required. Does not certify foot contact or collision."
+  },
+  "visual_quality_verified": false
+}

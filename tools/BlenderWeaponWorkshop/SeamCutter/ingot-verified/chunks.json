@@ -1,0 +1,17 @@
+{
+  "instance": "197980-01DD84A3E74F964B",
+  "start": {
+    "Copper": 0,
+    "Lead": 0,
+    "Aluminum": 0
+  },
+  "landed-Copper": {
+    "id": "FF000F4B",
+    "ore": "Copper",
+    "position": {
+      "x": 344.2105407714844,
+      "y": -909.9883422851562,
+      "z": 6.417818546295166
+    }
+  }
+}

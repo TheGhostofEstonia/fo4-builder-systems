@@ -1,0 +1,168 @@
+{
+  "kind": "gust",
+  "contactClock": 4.57684,
+  "camera": [
+    561,
+    -436,
+    -76,
+    209,
+    59
+  ],
+  "startUptimeMs": 84681046,
+  "expectedImpactUptimeMs": 84683042.95,
+  "frames": [
+    {
+      "file": "Blossom-touchdown-00.jpg",
+      "targetAge": -0.8,
+      "stamp": 84682250,
+      "nativeTime": 3.61774,
+      "nativeRadius": 0.0001,
+      "nativeAlpha": 0.0,
+      "telemetryUptimeMs": 84682093
+    },
+    {
+      "file": "Blossom-touchdown-01.jpg",
+      "targetAge": -0.4,
+      "stamp": 84682656,
+      "nativeTime": 4.04545,
+      "nativeRadius": 0.0001,
+      "nativeAlpha": 0.0,
+      "telemetryUptimeMs": 84682515
+    },
+    {
+      "file": "Blossom-touchdown-02.jpg",
+      "targetAge": -0.14,
+      "stamp": 84682906,
+      "nativeTime": 4.25895,
+      "nativeRadius": 0.0001,
+      "nativeAlpha": 0.0,
+      "telemetryUptimeMs": 84682734
+    },
+    {
+      "file": "Blossom-touchdown-03.jpg",
+      "targetAge": 0.02,
+      "stamp": 84683078,
+      "nativeTime": 4.4901,
+      "nativeRadius": 0.0001,
+      "nativeAlpha": 0.0,
+      "telemetryUptimeMs": 84682953
+    },
+    {
+      "file": "Blossom-touchdown-04.jpg",
+      "targetAge": 0.15,
+      "stamp": 84683203,
+      "nativeTime": 4.70001,
+      "nativeRadius": 2.91252,
+      "nativeAlpha": 0.911011,
+      "telemetryUptimeMs": 84683171
+    },
+    {
+      "file": "Blossom-touchdown-05.jpg",
+      "targetAge": 0.28,
+      "stamp": 84683328,
+      "nativeTime": 4.70001,
+      "nativeRadius": 2.91252,
+      "nativeAlpha": 0.911011,
+      "telemetryUptimeMs": 84683171
+    },
+    {
+      "file": "Blossom-touchdown-06.jpg",
+      "targetAge": 0.41,
+      "stamp": 84683453,
+      "nativeTime": 4.91737,
+      "nativeRadius": 5.79652,
+      "nativeAlpha": 0.800213,
+      "telemetryUptimeMs": 84683390
+    },
+    {
+      "file": "Blossom-touchdown-07.jpg",
+      "targetAge": 0.56,
+      "stamp": 84683609,
+      "nativeTime": 4.91737,
+      "nativeRadius": 5.79652,
+      "nativeAlpha": 0.800213,
+      "telemetryUptimeMs": 84683390
+    },
+    {
+      "file": "Blossom-touchdown-08.jpg",
+      "targetAge": 0.72,
+      "stamp": 84683765,
+      "nativeTime": 5.16131,
+      "nativeRadius": 8.42027,
+      "nativeAlpha": 0.598504,
+      "telemetryUptimeMs": 84683625
+    },
+    {
+      "file": "Blossom-touchdown-09.jpg",
+      "targetAge": 0.9,
+      "stamp": 84683953,
+      "nativeTime": 5.36944,
+      "nativeRadius": 10.1464,
+      "nativeAlpha": 0.400154,
+      "telemetryUptimeMs": 84683843
+    },
+    {
+      "file": "Blossom-touchdown-10.jpg",
+      "targetAge": 1.08,
+      "stamp": 84684125,
+      "nativeTime": 5.58247,
+      "nativeRadius": 11.4246,
+      "nativeAlpha": 0.208497,
+      "telemetryUptimeMs": 84684046
+    },
+    {
+      "file": "Blossom-touchdown-11.jpg",
+      "targetAge": 1.26,
+      "stamp": 84684312,
+      "nativeTime": 5.79487,
+      "nativeRadius": 12.207,
+      "nativeAlpha": 0.0637909,
+      "telemetryUptimeMs": 84684265
+    },
+    {
+      "file": "Blossom-touchdown-12.jpg",
+      "targetAge": 1.43,
+      "stamp": 84684484,
+      "nativeTime": 5.99674,
+      "nativeRadius": 12.4951,
+      "nativeAlpha": 0.00118559,
+      "telemetryUptimeMs": 84684468
+    },
+    {
+      "file": "Blossom-touchdown-13.jpg",
+      "targetAge": 1.68,
+      "stamp": 84684734,
+      "nativeTime": 6.23918,
+      "nativeRadius": 0.0001,
+      "nativeAlpha": 0.0,
+      "telemetryUptimeMs": 84684703
+    },
+    {
+      "file": "Blossom-touchdown-14.jpg",
+      "targetAge": 1.98,
+      "stamp": 84685031,
+      "nativeTime": 6.48044,
+      "nativeRadius": 0.0001,
+      "nativeAlpha": 0.0,
+      "telemetryUptimeMs": 84684953
+    },
+    {
+      "file": "Blossom-touchdown-15.jpg",
+      "targetAge": 2.52,
+      "stamp": 84685578,
+      "nativeTime": 6.90546,
+      "nativeRadius": 0.0001,
+      "nativeAlpha": 0.0,
+      "telemetryUptimeMs": 84685375
+    },
+    {
+      "file": "Blossom-touchdown-16.jpg",
+      "targetAge": 3.8,
+      "stamp": 84686843,
+      "nativeTime": 8.28566,
+      "nativeRadius": 0.0001,
+      "nativeAlpha": 0.0,
+      "telemetryUptimeMs": 84686750
+    }
+  ]
+}

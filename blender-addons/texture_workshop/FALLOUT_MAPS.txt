@@ -1,0 +1,90 @@
+FALLOUT 4 MAPS AND NEON PAINTING - TEXTURE WORKSHOP 2.6
+
+STANDARD SURFACE MATERIALS (BGSM)
+Diffuse RGB provides surface colour; its alpha can carry opacity. Normal maps use
+DirectX tangent-space convention, commonly BC5 RG. SmoothSpec packs specular
+strength into red and smoothness into green. It is not a metallic/roughness map.
+Glow RGB defines self-emission colour and pattern, multiplied by Emittance Color
+and Emittance Multiplier when Emit Enabled and Glowmap are enabled.
+
+Fallout-era BGSM files also have greyscale/palette, environment cubemap, inner-layer,
+wrinkle and displacement texture fields. These serve specialized shaders. A slot's
+presence does not establish general-purpose displacement or support on every mesh.
+The addon does not treat a height image as exported geometry or a universal CK slot.
+Fallout-era BGEM effect materials use base, grayscale, environment, normal and
+environment-mask textures. Their effect/blending/falloff controls differ from BGSM.
+Newer Material Editor formats include later-game fields: do not assume every field
+in that editor belongs to Fallout 4.
+
+AUTHORING AND DELIVERY
+Use DDS for game textures. Common choices: BC7 sRGB for diffuse/glow colour and
+BC5 linear for two-channel normals/SmoothSpec. Preserve useful alpha and generate
+mipmaps. Source PNG/TIFF/EXR images remain useful while authoring. File suffixes are
+conventions; the BGSM/BGEM texture paths and flags decide actual use.
+Standalone roughness, metallic, AO and height maps from PBR libraries are authoring
+inputs, not a matching set of ordinary Fallout BGSM texture slots. In particular,
+putting an ORM map into SmoothSpec does not produce the intended material.
+
+IMPLEMENTED IN 2.6
+- Scan groups *_d.dds, *_n.dds, *_s.dds and *_g.dds into a single set. Long emissive,
+  emission, glow, smoothspec and DirectX normal filenames are recognized too.
+- Glow images use colour space; normal and SmoothSpec use Non-Color data.
+- DirectX normals reconstruct positive Z from RG, then invert green for Blender.
+  The original file is untouched. Choose either the OpenGL or DirectX input.
+- SmoothSpec preview separates red specular and green smoothness. Roughness is
+  approximated as 1-G; an explicitly supplied roughness map takes precedence.
+  Blender Principled reflection is not an exact reproduction of Fallout lighting.
+- Painted layers have Glow colour and Glow intensity. With no glow image, the colour
+  supplies solid emission. With an image, colour multiplies it. Intensity 0 is off.
+  The existing coverage mask, opacity and eraser control where glow is visible.
+- Export this layer glow DDS bakes the active layer's colour and coverage to BC7
+  sRGB with mipmaps. The adjacent settings JSON records intensity separately.
+
+NEON WORKFLOW
+1. Select a mesh and paint a material in Texture Lab. For an old layer, click
+   Enable glow controls in Painted material adjustments. Existing paint is retained.
+2. Open Glow / neon. Choose a colour and begin with Glow intensity around 2-10.
+   This is an authoring starting range, not a calibrated Fallout brightness scale.
+3. Paint letters or patterns with a round brush or stencil. Erase cuts dark gaps.
+   Brush coverage changes local brightness. Use separate material layers for regions
+   needing independently adjustable colour or intensity. Use Material Preview or
+   Rendered mode; a halo requires render/compositor bloom, not just emission.
+4. Optional: put an authored glow image into Texture set files / overrides, then
+   Update painted material. Preserve its colours by leaving Glow colour white.
+5. Export this layer glow DDS to a NEW filename ending _g.dds. This bakes only that
+   layer, excluding other layers and their occlusion. Export uses its coverage UV
+   and original mesh faces in the active slot; modifiers are excluded. If other UV
+   maps drive your source materials, all final game maps must be baked to the same
+   UV used by the exported mesh. Unique coverage UVs help avoid accidental overlap.
+6. Put the DDS under your mod's Data/Textures path. In a suitable BGSM, set Glow
+   Texture, enable Emit Enabled and Glowmap, use white Emittance Color (tint is
+   already baked), and set Emittance Multiplier from the settings guide. Existing
+   diffuse, normal and SmoothSpec maps still need correct assignment. The JSON is
+   a guide, not a BGSM file, and this button does not export a mesh or full material.
+7. Check in CK/game and tune brightness there. For neon lighting on nearby walls,
+   place suitable CK lights. A glowing surface alone is not a replacement for them.
+
+FEATURES ADDED IN 2.7 - SEE FALLOUT_EXPORT_GUIDE.txt
+- Full layer-stack baking on one game UV: diffuse/alpha, DirectX normal, SmoothSpec
+  and glow together, with an explicit metallic-to-specular authoring policy.
+- SmoothSpec packing from dedicated specular intensity plus inverted roughness,
+  with separate channel previews and warnings about accidental sRGB conversion.
+- Diffuse-alpha packing and alpha-test preview for grilles, signs and torn fabric.
+- A BGSM-aware export profile for texture paths, flags and multiplier settings.
+- Dedicated palette, cubemap and skin/wrinkle tools when those shader types are needed.
+
+PRIMARY SOURCES CHECKED 2026-11-20
+Material Editor's BGSM reader/writer: version-gated texture slots and emittance fields
+https://github.com/ousnius/Material-Editor/blob/master/MaterialLib/BGSM.cs
+Material Editor's BGEM reader/writer: effect-material texture slots and controls
+https://github.com/ousnius/Material-Editor/blob/master/MaterialLib/BGEM.cs
+NifSkope's Fallout renderer: specular R / smoothness G and colour x multiplier x glow
+https://github.com/niftools/nifskope/blob/develop/res/shaders/fo4_default.frag
+PyNifly shader documentation: material-file and shader-export considerations
+https://github.com/BadDogSkyrim/PyNifly/wiki/Shaders
+Glow-map author's walkthrough: Emit Enabled, Glowmap, Emittance Color and Multiplier
+https://www.nexusmods.com/fallout4/articles/4241
+
+SCOPE OF VERIFICATION
+The 2.7 export guide documents full-stack bake and independent BGSM verification.
+CK/game renderer parity remains unverified.

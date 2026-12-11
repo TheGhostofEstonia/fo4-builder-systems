@@ -1,0 +1,285 @@
+{
+  "repair": "Diffuse gamma preservation and FO4 shader flags",
+  "backup": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\RailwayTrackKitIntegration\\backups\\materials-20261025-024525",
+  "files": [
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\RailwayTrackKit\\ballast_darkmineral_d.DDS",
+      "before_sha256": "75548c24f767744b57392f53368a474e58e7374e60d982eb50764f1bef0d7ac0",
+      "after_sha256": "fb3f70275c8fa0faac2e29292ec87b55d50441ef58505c95dcd733ad7c0f662e"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\RailwayTrackKit\\ballast_greymineral_d.DDS",
+      "before_sha256": "7c03328098f08b64c81fdaec6c6a813f0d3d12dfef2441dfedaa6bb24287aa1e",
+      "after_sha256": "9ddf02f4cff8ae8a9cca984e12a53cc82ff3e55b67a3f944c2aad6bd974e0730"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\RailwayTrackKit\\ballast_lightmineral_d.DDS",
+      "before_sha256": "f58f8d1c2688eea93901e0f0ca35720cb27489465890d2588ca09960f1de99ca",
+      "after_sha256": "0e0c83ba60114c88bb367b32fc6180c5d9948bb8562632c50f82a74d25464ad7"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\RailwayTrackKit\\ballast_warmmineral_d.DDS",
+      "before_sha256": "4227c4e7d833907f50bd196a5c771a88e565a114fbb0267b80252ab19ccd9b6b",
+      "after_sha256": "80fd4bbc03fbbbd6c5d24505fe84fce1cbb9c681a281df5079a028056c719b10"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\RailwayTrackKit\\castmark_concrete_d.DDS",
+      "before_sha256": "eae3c09be8ad919fa9384db92e2d625dfc6691637c3313bbccb455500f4361fb",
+      "after_sha256": "3b2a257e9a535c9fc03290a1415538ce9157bee1466ea0d26d48e9bea3f8f476"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\RailwayTrackKit\\guide_polymer_d.DDS",
+      "before_sha256": "9a606b64f69b3daaf1e20558128d22148f308491634d4f9ab038eeba10d7b2ad",
+      "after_sha256": "c9e0bdc54e0116c6acccd6634d14eaacb5dad941a98456584bd6468469cd0a9d"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\RailwayTrackKit\\pad_elastomer_d.DDS",
+      "before_sha256": "7172086dfba4be69f67bf4870c972221ddc426d938828aba97f13d6bcf1a40ba",
+      "after_sha256": "a3abf5a0324cf739131935939f74d392f6fcbac1c5e6c2871a4011645e46ed7b"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\RailwayTrackKit\\rail_trafficpolished_d.DDS",
+      "before_sha256": "0f27f515e1d002dd62bc06de516a167f815c79c1b63c3d6bae70aa13b7ac508c",
+      "after_sha256": "d74bbda129d87fab864a769cbb46ceb71cecdc77a6fdce6ba91c5ed109a8e30f"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\RailwayTrackKit\\rail_weboxide_d.DDS",
+      "before_sha256": "64d6acb74dcc5f029bf6b9bd7fd7ebe47fc7d7927a7184f5edaf5db2462b8235",
+      "after_sha256": "bb9f150e0d5a1ef8a488f453a747f734e136c40a18d57c3c0b24bd5a4297d0e7"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\RailwayTrackKit\\sleeper_weatheredconcrete_d.DDS",
+      "before_sha256": "3097419ecb3f9ebb6409283af519f6c9449ace902094b61c8ff1db102f3c76f8",
+      "after_sha256": "08d15686055b9789e24667f9feae9a7efaf51bb8a5902255c7b5d651b10e6212"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\Static\\RailwayTrackKit\\RTK_TestFloor.nif",
+      "before_sha256": "7d94d028f1203ec3347e171afff94effaa8969f8264ca5c820091db6da91dcb6",
+      "after_sha256": "77e7956e05a5251f51c87ecb4451ceb673c5874d27be2f87f3666f155db55e88"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\Static\\RailwayTrackKit\\SM_Track_01_StandardStraight_12m.nif",
+      "before_sha256": "5a13bb59a17bd67e9afe76f0e0d18e1ee22a7788c2d50035e5ad9be21d23c033",
+      "after_sha256": "8025c3003edaedb9345fe5fdbd3ca93300bd74101cb79463672febbb00093009"
+    }
+  ],
+  "texture_checks": [
+    {
+      "path": "Textures\\RailwayTrackKit\\rail_trafficpolished_d.dds",
+      "source_mean_rgb": [
+        126.57876968383789,
+        123.66618824005127,
+        123.68351745605469
+      ],
+      "previous_mean_rgb": [
+        186.49643802642822,
+        184.53558254241943,
+        184.54359912872314
+      ],
+      "corrected_mean_rgb": [
+        126.61799621582031,
+        123.70584487915039,
+        123.71538352966309
+      ],
+      "dxgi_format": 98,
+      "mips": 11
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\rail_weboxide_d.dds",
+      "source_mean_rgb": [
+        106.07725238800049,
+        63.38575267791748,
+        41.30710792541504
+      ],
+      "previous_mean_rgb": [
+        171.9665994644165,
+        135.28208541870117,
+        110.09453582763672
+      ],
+      "corrected_mean_rgb": [
+        106.03725528717041,
+        63.40502452850342,
+        41.4459867477417
+      ],
+      "dxgi_format": 98,
+      "mips": 11
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\sleeper_weatheredconcrete_d.dds",
+      "source_mean_rgb": [
+        192.68629932403564,
+        186.73589706420898,
+        178.75577449798584
+      ],
+      "previous_mean_rgb": [
+        225.12567901611328,
+        221.93509769439697,
+        217.62921905517578
+      ],
+      "corrected_mean_rgb": [
+        192.79705715179443,
+        186.87087535858154,
+        178.91287231445312
+      ],
+      "dxgi_format": 98,
+      "mips": 11
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\pad_elastomer_d.dds",
+      "source_mean_rgb": [
+        35.897483825683594,
+        39.24843692779541,
+        37.04707908630371
+      ],
+      "previous_mean_rgb": [
+        105.09337043762207,
+        109.47978782653809,
+        106.61270332336426
+      ],
+      "corrected_mean_rgb": [
+        36.03669452667236,
+        39.36863708496094,
+        37.24180316925049
+      ],
+      "dxgi_format": 98,
+      "mips": 11
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\guide_polymer_d.dds",
+      "source_mean_rgb": [
+        61.86364269256592,
+        57.76185607910156,
+        55.59351825714111
+      ],
+      "previous_mean_rgb": [
+        133.62282371520996,
+        129.33567428588867,
+        127.37278938293457
+      ],
+      "corrected_mean_rgb": [
+        61.81432342529297,
+        57.75644588470459,
+        55.62217426300049
+      ],
+      "dxgi_format": 98,
+      "mips": 11
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\ballast_greymineral_d.dds",
+      "source_mean_rgb": [
+        109.00593757629395,
+        108.30176544189453,
+        107.56721305847168
+      ],
+      "previous_mean_rgb": [
+        171.48410034179688,
+        171.0024528503418,
+        170.74540328979492
+      ],
+      "corrected_mean_rgb": [
+        108.98961639404297,
+        108.38094902038574,
+        107.6627197265625
+      ],
+      "dxgi_format": 98,
+      "mips": 11
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\ballast_lightmineral_d.dds",
+      "source_mean_rgb": [
+        117.05005645751953,
+        115.82530403137207,
+        113.16044330596924
+      ],
+      "previous_mean_rgb": [
+        177.15149116516113,
+        176.3249225616455,
+        174.73966312408447
+      ],
+      "corrected_mean_rgb": [
+        117.04469203948975,
+        115.91445922851562,
+        113.27008056640625
+      ],
+      "dxgi_format": 98,
+      "mips": 11
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\ballast_darkmineral_d.dds",
+      "source_mean_rgb": [
+        89.80246448516846,
+        91.10038375854492,
+        91.69446849822998
+      ],
+      "previous_mean_rgb": [
+        156.90892601013184,
+        157.98272800445557,
+        158.7124309539795
+      ],
+      "corrected_mean_rgb": [
+        89.77375030517578,
+        91.1517972946167,
+        91.76689147949219
+      ],
+      "dxgi_format": 98,
+      "mips": 11
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\ballast_warmmineral_d.dds",
+      "source_mean_rgb": [
+        106.11363220214844,
+        98.28751754760742,
+        88.58067989349365
+      ],
+      "previous_mean_rgb": [
+        169.41960525512695,
+        163.59122943878174,
+        156.19475555419922
+      ],
+      "corrected_mean_rgb": [
+        106.09817695617676,
+        98.35404586791992,
+        88.64819812774658
+      ],
+      "dxgi_format": 98,
+      "mips": 11
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\castmark_concrete_d.dds",
+      "source_mean_rgb": [
+        144.1354465484619,
+        139.5723056793213,
+        131.11079502105713
+      ],
+      "previous_mean_rgb": [
+        197.83481979370117,
+        194.92932891845703,
+        189.52516555786133
+      ],
+      "corrected_mean_rgb": [
+        144.2079849243164,
+        139.64447689056396,
+        131.1658477783203
+      ],
+      "dxgi_format": 98,
+      "mips": 11
+    }
+  ],
+  "nif_checks": [
+    {
+      "path": "Meshes\\Static\\RailwayTrackKit\\RTK_TestFloor.nif",
+      "render_triangles": 12,
+      "collision_triangles": 12,
+      "material_count": 1
+    },
+    {
+      "path": "Meshes\\Static\\RailwayTrackKit\\SM_Track_01_StandardStraight_12m.nif",
+      "render_triangles": 1200090,
+      "collision_triangles": 45812,
+      "material_count": 12
+    }
+  ],
+  "creation_kit_visual_verified": false,
+  "runtime_verified": false,
+  "status": "PASS"
+}

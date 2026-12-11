@@ -1,0 +1,4434 @@
+[
+  {
+    "reach": "West01",
+    "tracks": [
+      {
+        "node": "West01 petal 01",
+        "period": 22.993,
+        "touchdownAt": 2.975,
+        "landing": [
+          -627.679,
+          -2567.757,
+          -40.7
+        ],
+        "lastFloating": [
+          -790.571,
+          -2150.327,
+          -40.789
+        ],
+        "gameUnitsPerSecond": 23.26,
+        "sizeUnits": 3.458,
+        "ripple": {
+          "petal": "West01 petal 01",
+          "node": "West01 petal 01 ripple",
+          "centre": [
+            -627.679,
+            -2567.757,
+            -40.76
+          ],
+          "contactClock": 2.97506,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "West01 petal 02",
+        "period": 22.471,
+        "touchdownAt": 22.09,
+        "landing": [
+          -617.635,
+          -2561.709,
+          -40.7
+        ],
+        "lastFloating": [
+          -740.664,
+          -2211.135,
+          -40.74
+        ],
+        "gameUnitsPerSecond": 20.29,
+        "sizeUnits": 3.226,
+        "ripple": {
+          "petal": "West01 petal 02",
+          "node": "West01 petal 02 ripple",
+          "centre": [
+            -617.635,
+            -2561.709,
+            -40.76
+          ],
+          "contactClock": 22.09032,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "West01 petal 03",
+        "period": 25.875,
+        "touchdownAt": 21.912,
+        "landing": [
+          -513.152,
+          -2624.367,
+          -40.7
+        ],
+        "lastFloating": [
+          -674.4,
+          -2173.548,
+          -40.612
+        ],
+        "gameUnitsPerSecond": 22.22,
+        "sizeUnits": 3.558,
+        "ripple": {
+          "petal": "West01 petal 03",
+          "node": "West01 petal 03 ripple",
+          "centre": [
+            -513.152,
+            -2624.367,
+            -40.76
+          ],
+          "contactClock": 21.91163,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "West01 petal 04",
+        "period": 27.212,
+        "touchdownAt": 18.533,
+        "landing": [
+          -582.522,
+          -2604.439,
+          -40.7
+        ],
+        "lastFloating": [
+          -759.334,
+          -2119.64,
+          -40.61
+        ],
+        "gameUnitsPerSecond": 22.28,
+        "sizeUnits": 3.261,
+        "ripple": {
+          "petal": "West01 petal 04",
+          "node": "West01 petal 04 ripple",
+          "centre": [
+            -582.522,
+            -2604.439,
+            -40.76
+          ],
+          "contactClock": 18.53319,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "West01 petal 05",
+        "period": 23.667,
+        "touchdownAt": 12.98,
+        "landing": [
+          -556.819,
+          -2577.658,
+          -40.7
+        ],
+        "lastFloating": [
+          -728.82,
+          -2109.9,
+          -40.647
+        ],
+        "gameUnitsPerSecond": 24.91,
+        "sizeUnits": 3.249,
+        "ripple": {
+          "petal": "West01 petal 05",
+          "node": "West01 petal 05 ripple",
+          "centre": [
+            -556.819,
+            -2577.658,
+            -40.76
+          ],
+          "contactClock": 12.98041,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "West01 petal 06",
+        "period": 28.048,
+        "touchdownAt": 10.648,
+        "landing": [
+          -562.644,
+          -2564.143,
+          -40.7
+        ],
+        "lastFloating": [
+          -774.503,
+          -1989.028,
+          -40.61
+        ],
+        "gameUnitsPerSecond": 25.31,
+        "sizeUnits": 3.353,
+        "ripple": {
+          "petal": "West01 petal 06",
+          "node": "West01 petal 06 ripple",
+          "centre": [
+            -562.644,
+            -2564.143,
+            -40.76
+          ],
+          "contactClock": 10.64832,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "West01 petal 07",
+        "period": 25.419,
+        "touchdownAt": 6.901,
+        "landing": [
+          -571.552,
+          -2613.587,
+          -40.7
+        ],
+        "lastFloating": [
+          -726.181,
+          -2209.921,
+          -40.782
+        ],
+        "gameUnitsPerSecond": 20.29,
+        "sizeUnits": 3.154,
+        "ripple": {
+          "petal": "West01 petal 07",
+          "node": "West01 petal 07 ripple",
+          "centre": [
+            -571.552,
+            -2613.587,
+            -40.76
+          ],
+          "contactClock": 6.90126,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      }
+    ]
+  },
+  {
+    "reach": "West02",
+    "tracks": [
+      {
+        "node": "West02 petal 01",
+        "period": 27.951,
+        "touchdownAt": 2.835,
+        "landing": [
+          -821.001,
+          -1748.079,
+          -40.7
+        ],
+        "lastFloating": [
+          -805.964,
+          -1172.901,
+          -40.609
+        ],
+        "gameUnitsPerSecond": 24.92,
+        "sizeUnits": 3.261,
+        "ripple": {
+          "petal": "West02 petal 01",
+          "node": "West02 petal 01 ripple",
+          "centre": [
+            -821.001,
+            -1748.079,
+            -40.76
+          ],
+          "contactClock": 2.83521,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "West02 petal 02",
+        "period": 27.983,
+        "touchdownAt": 0.604,
+        "landing": [
+          -819.53,
+          -1735.17,
+          -40.7
+        ],
+        "lastFloating": [
+          -808.184,
+          -1192.278,
+          -40.61
+        ],
+        "gameUnitsPerSecond": 23.68,
+        "sizeUnits": 3.522,
+        "ripple": {
+          "petal": "West02 petal 02",
+          "node": "West02 petal 02 ripple",
+          "centre": [
+            -819.53,
+            -1735.17,
+            -40.76
+          ],
+          "contactClock": 0.60427,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "West02 petal 03",
+        "period": 27.21,
+        "touchdownAt": 25.883,
+        "landing": [
+          -808.959,
+          -1756.12,
+          -40.7
+        ],
+        "lastFloating": [
+          -815.359,
+          -1319.351,
+          -40.659
+        ],
+        "gameUnitsPerSecond": 19.82,
+        "sizeUnits": 3.167,
+        "ripple": {
+          "petal": "West02 petal 03",
+          "node": "West02 petal 03 ripple",
+          "centre": [
+            -808.959,
+            -1756.12,
+            -40.76
+          ],
+          "contactClock": 25.88323,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "West02 petal 04",
+        "period": 23.673,
+        "touchdownAt": 20.859,
+        "landing": [
+          -809.169,
+          -1720.29,
+          -40.7
+        ],
+        "lastFloating": [
+          -823.799,
+          -1340.979,
+          -40.689
+        ],
+        "gameUnitsPerSecond": 20.36,
+        "sizeUnits": 3.443,
+        "ripple": {
+          "petal": "West02 petal 04",
+          "node": "West02 petal 04 ripple",
+          "centre": [
+            -809.169,
+            -1720.29,
+            -40.76
+          ],
+          "contactClock": 20.85902,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "West02 petal 05",
+        "period": 27.077,
+        "touchdownAt": 20.676,
+        "landing": [
+          -799.674,
+          -1768.492,
+          -40.7
+        ],
+        "lastFloating": [
+          -802.802,
+          -1250.156,
+          -40.706
+        ],
+        "gameUnitsPerSecond": 23.48,
+        "sizeUnits": 3.754,
+        "ripple": {
+          "petal": "West02 petal 05",
+          "node": "West02 petal 05 ripple",
+          "centre": [
+            -799.674,
+            -1768.492,
+            -40.76
+          ],
+          "contactClock": 20.67581,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "West02 petal 06",
+        "period": 25.288,
+        "touchdownAt": 18.511,
+        "landing": [
+          -796.793,
+          -1757.231,
+          -40.7
+        ],
+        "lastFloating": [
+          -797.577,
+          -1312.545,
+          -40.753
+        ],
+        "gameUnitsPerSecond": 23.16,
+        "sizeUnits": 3.597,
+        "ripple": {
+          "petal": "West02 petal 06",
+          "node": "West02 petal 06 ripple",
+          "centre": [
+            -796.793,
+            -1757.231,
+            -40.76
+          ],
+          "contactClock": 18.51057,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "West02 petal 07",
+        "period": 25.691,
+        "touchdownAt": 16.265,
+        "landing": [
+          -808.883,
+          -1775.19,
+          -40.7
+        ],
+        "lastFloating": [
+          -822.871,
+          -1301.817,
+          -40.754
+        ],
+        "gameUnitsPerSecond": 23.48,
+        "sizeUnits": 2.956,
+        "ripple": {
+          "petal": "West02 petal 07",
+          "node": "West02 petal 07 ripple",
+          "centre": [
+            -808.883,
+            -1775.19,
+            -40.76
+          ],
+          "contactClock": 16.26504,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "West02 petal 08",
+        "period": 22.977,
+        "touchdownAt": 12.857,
+        "landing": [
+          -801.302,
+          -1727.987,
+          -40.7
+        ],
+        "lastFloating": [
+          -808.599,
+          -1273.837,
+          -40.789
+        ],
+        "gameUnitsPerSecond": 25.8,
+        "sizeUnits": 3.317,
+        "ripple": {
+          "petal": "West02 petal 08",
+          "node": "West02 petal 08 ripple",
+          "centre": [
+            -801.302,
+            -1727.987,
+            -40.76
+          ],
+          "contactClock": 12.85715,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "West02 petal 09",
+        "period": 24.618,
+        "touchdownAt": 11.12,
+        "landing": [
+          -812.719,
+          -1775.218,
+          -40.7
+        ],
+        "lastFloating": [
+          -828.438,
+          -1354.105,
+          -40.79
+        ],
+        "gameUnitsPerSecond": 21.57,
+        "sizeUnits": 3.434,
+        "ripple": {
+          "petal": "West02 petal 09",
+          "node": "West02 petal 09 ripple",
+          "centre": [
+            -812.719,
+            -1775.218,
+            -40.76
+          ],
+          "contactClock": 11.11956,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "West02 petal 10",
+        "period": 26.229,
+        "touchdownAt": 9.286,
+        "landing": [
+          -782.242,
+          -1774.367,
+          -40.7
+        ],
+        "lastFloating": [
+          -789.715,
+          -1295.129,
+          -40.733
+        ],
+        "gameUnitsPerSecond": 22.69,
+        "sizeUnits": 3.631,
+        "ripple": {
+          "petal": "West02 petal 10",
+          "node": "West02 petal 10 ripple",
+          "centre": [
+            -782.242,
+            -1774.367,
+            -40.76
+          ],
+          "contactClock": 9.28568,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "West02 petal 11",
+        "period": 24.207,
+        "touchdownAt": 7.211,
+        "landing": [
+          -810.553,
+          -1757.37,
+          -40.7
+        ],
+        "lastFloating": [
+          -809.025,
+          -1272.954,
+          -40.756
+        ],
+        "gameUnitsPerSecond": 25.35,
+        "sizeUnits": 3.636,
+        "ripple": {
+          "petal": "West02 petal 11",
+          "node": "West02 petal 11 ripple",
+          "centre": [
+            -810.553,
+            -1757.37,
+            -40.76
+          ],
+          "contactClock": 7.21144,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "West02 petal 12",
+        "period": 27.182,
+        "touchdownAt": 5.274,
+        "landing": [
+          -794.593,
+          -1774.422,
+          -40.7
+        ],
+        "lastFloating": [
+          -796.191,
+          -1253.459,
+          -40.609
+        ],
+        "gameUnitsPerSecond": 23.59,
+        "sizeUnits": 3.958,
+        "ripple": {
+          "petal": "West02 petal 12",
+          "node": "West02 petal 12 ripple",
+          "centre": [
+            -794.593,
+            -1774.422,
+            -40.76
+          ],
+          "contactClock": 5.27431,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "West02 petal 13",
+        "period": 26.943,
+        "touchdownAt": 2.624,
+        "landing": [
+          -840.7,
+          -1957.2,
+          -40.7
+        ],
+        "lastFloating": [
+          -827.036,
+          -1807.558,
+          -40.636
+        ],
+        "gameUnitsPerSecond": 24.03,
+        "sizeUnits": 3.388,
+        "ripple": {
+          "petal": "West02 petal 13",
+          "node": "West02 petal 13 ripple",
+          "centre": [
+            -840.7,
+            -1957.2,
+            -40.76
+          ],
+          "contactClock": 2.62434,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        },
+        "eddy": {
+          "pocket": "Entry Bend",
+          "center": [
+            -885.5,
+            -1877.33,
+            -40.7
+          ],
+          "axes": [
+            13.65,
+            16.653
+          ],
+          "approachSec": 3.25,
+          "orbitSec": 14.352,
+          "lapSec": 10.4,
+          "measuredTurns": 1.354,
+          "rotation": "counterclockwise",
+          "exit": [
+            -824.6,
+            -1801.1
+          ],
+          "minDepthM": 0.475
+        }
+      },
+      {
+        "node": "West02 petal 14",
+        "period": 29.564,
+        "touchdownAt": 24.764,
+        "landing": [
+          -830.9,
+          -1966.3,
+          -40.7
+        ],
+        "lastFloating": [
+          -820.038,
+          -1799.372,
+          -40.743
+        ],
+        "gameUnitsPerSecond": 19.65,
+        "sizeUnits": 2.73,
+        "ripple": {
+          "petal": "West02 petal 14",
+          "node": "West02 petal 14 ripple",
+          "centre": [
+            -830.9,
+            -1966.3,
+            -40.76
+          ],
+          "contactClock": 24.76416,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        },
+        "eddy": {
+          "pocket": "Entry Bend",
+          "center": [
+            -884.752,
+            -1879.563,
+            -40.7
+          ],
+          "axes": [
+            15.645,
+            19.791
+          ],
+          "approachSec": 3.48,
+          "orbitSec": 16.398,
+          "lapSec": 11.08,
+          "measuredTurns": 1.473,
+          "rotation": "counterclockwise",
+          "exit": [
+            -818.3,
+            -1794.1
+          ],
+          "minDepthM": 0.455
+        }
+      },
+      {
+        "node": "West02 petal 15",
+        "period": 31.537,
+        "touchdownAt": 17.583,
+        "landing": [
+          -821.1,
+          -1975.4,
+          -40.7
+        ],
+        "lastFloating": [
+          -814.498,
+          -1794.494,
+          -40.713
+        ],
+        "gameUnitsPerSecond": 22.11,
+        "sizeUnits": 3.867,
+        "ripple": {
+          "petal": "West02 petal 15",
+          "node": "West02 petal 15 ripple",
+          "centre": [
+            -821.1,
+            -1975.4,
+            -40.76
+          ],
+          "contactClock": 17.58279,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        },
+        "eddy": {
+          "pocket": "Entry Bend",
+          "center": [
+            -886.852,
+            -1881.666,
+            -40.7
+          ],
+          "axes": [
+            17.64,
+            23.108
+          ],
+          "approachSec": 3.71,
+          "orbitSec": 18.581,
+          "lapSec": 11.76,
+          "measuredTurns": 1.551,
+          "rotation": "counterclockwise",
+          "exit": [
+            -812.0,
+            -1787.1
+          ],
+          "minDepthM": 0.404
+        }
+      },
+      {
+        "node": "West02 petal 16",
+        "period": 34.028,
+        "touchdownAt": 9.894,
+        "landing": [
+          -811.3,
+          -1984.5,
+          -40.7
+        ],
+        "lastFloating": [
+          -806.847,
+          -1784.641,
+          -40.766
+        ],
+        "gameUnitsPerSecond": 22.13,
+        "sizeUnits": 3.181,
+        "ripple": {
+          "petal": "West02 petal 16",
+          "node": "West02 petal 16 ripple",
+          "centre": [
+            -811.3,
+            -1984.5,
+            -40.76
+          ],
+          "contactClock": 9.89421,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        },
+        "eddy": {
+          "pocket": "Entry Bend",
+          "center": [
+            -883.803,
+            -1879.31,
+            -40.7
+          ],
+          "axes": [
+            19.635,
+            26.605
+          ],
+          "approachSec": 3.94,
+          "orbitSec": 20.899,
+          "lapSec": 12.44,
+          "measuredTurns": 1.646,
+          "rotation": "counterclockwise",
+          "exit": [
+            -805.7,
+            -1780.1
+          ],
+          "minDepthM": 0.42
+        }
+      }
+    ]
+  },
+  {
+    "reach": "West03",
+    "tracks": [
+      {
+        "node": "West03 petal 01",
+        "period": 27.758,
+        "touchdownAt": 2.616,
+        "landing": [
+          -739.245,
+          -872.567,
+          -40.7
+        ],
+        "lastFloating": [
+          -539.016,
+          -349.079,
+          -40.653
+        ],
+        "gameUnitsPerSecond": 23.37,
+        "sizeUnits": 3.169,
+        "ripple": {
+          "petal": "West03 petal 01",
+          "node": "West03 petal 01 ripple",
+          "centre": [
+            -739.245,
+            -872.567,
+            -40.76
+          ],
+          "contactClock": 2.61622,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "West03 petal 02",
+        "period": 26.788,
+        "touchdownAt": 25.627,
+        "landing": [
+          -707.861,
+          -848.384,
+          -40.7
+        ],
+        "lastFloating": [
+          -504.451,
+          -326.032,
+          -40.702
+        ],
+        "gameUnitsPerSecond": 24.33,
+        "sizeUnits": 3.42,
+        "ripple": {
+          "petal": "West03 petal 02",
+          "node": "West03 petal 02 ripple",
+          "centre": [
+            -707.861,
+            -848.384,
+            -40.76
+          ],
+          "contactClock": 25.62708,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "West03 petal 03",
+        "period": 22.622,
+        "touchdownAt": 19.71,
+        "landing": [
+          -679.016,
+          -816.302,
+          -40.7
+        ],
+        "lastFloating": [
+          -523.549,
+          -420.601,
+          -40.701
+        ],
+        "gameUnitsPerSecond": 23.78,
+        "sizeUnits": 2.834,
+        "ripple": {
+          "petal": "West03 petal 03",
+          "node": "West03 petal 03 ripple",
+          "centre": [
+            -679.016,
+            -816.302,
+            -40.76
+          ],
+          "contactClock": 19.71003,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "West03 petal 04",
+        "period": 23.958,
+        "touchdownAt": 16.62,
+        "landing": [
+          -721.076,
+          -862.219,
+          -40.7
+        ],
+        "lastFloating": [
+          -557.756,
+          -443.142,
+          -40.79
+        ],
+        "gameUnitsPerSecond": 22.98,
+        "sizeUnits": 3.409,
+        "ripple": {
+          "petal": "West03 petal 04",
+          "node": "West03 petal 04 ripple",
+          "centre": [
+            -721.076,
+            -862.219,
+            -40.76
+          ],
+          "contactClock": 16.62037,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "West03 petal 05",
+        "period": 27.327,
+        "touchdownAt": 14.224,
+        "landing": [
+          -746.659,
+          -828.523,
+          -40.7
+        ],
+        "lastFloating": [
+          -545.519,
+          -314.161,
+          -40.782
+        ],
+        "gameUnitsPerSecond": 23.3,
+        "sizeUnits": 3.153,
+        "ripple": {
+          "petal": "West03 petal 05",
+          "node": "West03 petal 05 ripple",
+          "centre": [
+            -746.659,
+            -828.523,
+            -40.76
+          ],
+          "contactClock": 14.22355,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "West03 petal 06",
+        "period": 23.128,
+        "touchdownAt": 9.675,
+        "landing": [
+          -761.651,
+          -847.5,
+          -40.7
+        ],
+        "lastFloating": [
+          -591.262,
+          -417.807,
+          -40.653
+        ],
+        "gameUnitsPerSecond": 24.41,
+        "sizeUnits": 3.265,
+        "ripple": {
+          "petal": "West03 petal 06",
+          "node": "West03 petal 06 ripple",
+          "centre": [
+            -761.651,
+            -847.5,
+            -40.76
+          ],
+          "contactClock": 9.67462,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "West03 petal 07",
+        "period": 25.001,
+        "touchdownAt": 6.276,
+        "landing": [
+          -716.064,
+          -816.403,
+          -40.7
+        ],
+        "lastFloating": [
+          -541.544,
+          -367.49,
+          -40.679
+        ],
+        "gameUnitsPerSecond": 22.43,
+        "sizeUnits": 3.287,
+        "ripple": {
+          "petal": "West03 petal 07",
+          "node": "West03 petal 07 ripple",
+          "centre": [
+            -716.064,
+            -816.403,
+            -40.76
+          ],
+          "contactClock": 6.27612,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      }
+    ]
+  },
+  {
+    "reach": "West04",
+    "tracks": [
+      {
+        "node": "West04 petal 01",
+        "period": 28.212,
+        "touchdownAt": 3.192,
+        "landing": [
+          -454.425,
+          37.591,
+          -40.7
+        ],
+        "lastFloating": [
+          -440.16,
+          524.4,
+          -40.767
+        ],
+        "gameUnitsPerSecond": 21.43,
+        "sizeUnits": 3.242,
+        "ripple": {
+          "petal": "West04 petal 01",
+          "node": "West04 petal 01 ripple",
+          "centre": [
+            -454.425,
+            37.591,
+            -40.76
+          ],
+          "contactClock": 3.19228,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "West04 petal 02",
+        "period": 23.559,
+        "touchdownAt": 23.237,
+        "landing": [
+          -397.006,
+          93.809,
+          -40.7
+        ],
+        "lastFloating": [
+          -393.613,
+          529.045,
+          -40.759
+        ],
+        "gameUnitsPerSecond": 23.97,
+        "sizeUnits": 3.065,
+        "ripple": {
+          "petal": "West04 petal 02",
+          "node": "West04 petal 02 ripple",
+          "centre": [
+            -397.006,
+            93.809,
+            -40.76
+          ],
+          "contactClock": 23.2372,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "West04 petal 03",
+        "period": 26.736,
+        "touchdownAt": 22.369,
+        "landing": [
+          -393.578,
+          56.332,
+          -40.7
+        ],
+        "lastFloating": [
+          -393.16,
+          561.124,
+          -40.663
+        ],
+        "gameUnitsPerSecond": 24.27,
+        "sizeUnits": 2.71,
+        "ripple": {
+          "petal": "West04 petal 03",
+          "node": "West04 petal 03 ripple",
+          "centre": [
+            -393.578,
+            56.332,
+            -40.76
+          ],
+          "contactClock": 22.3692,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "West04 petal 04",
+        "period": 23.5,
+        "touchdownAt": 17.081,
+        "landing": [
+          -433.57,
+          55.243,
+          -40.7
+        ],
+        "lastFloating": [
+          -429.775,
+          531.302,
+          -40.747
+        ],
+        "gameUnitsPerSecond": 26.92,
+        "sizeUnits": 3.531,
+        "ripple": {
+          "petal": "West04 petal 04",
+          "node": "West04 petal 04 ripple",
+          "centre": [
+            -433.57,
+            55.243,
+            -40.76
+          ],
+          "contactClock": 17.08088,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "West04 petal 05",
+        "period": 27.487,
+        "touchdownAt": 14.628,
+        "landing": [
+          -461.979,
+          53.155,
+          -40.7
+        ],
+        "lastFloating": [
+          -458.446,
+          563.873,
+          -40.724
+        ],
+        "gameUnitsPerSecond": 23.47,
+        "sizeUnits": 2.95,
+        "ripple": {
+          "petal": "West04 petal 05",
+          "node": "West04 petal 05 ripple",
+          "centre": [
+            -461.979,
+            53.155,
+            -40.76
+          ],
+          "contactClock": 14.62845,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "West04 petal 06",
+        "period": 28.485,
+        "touchdownAt": 11.822,
+        "landing": [
+          -402.825,
+          39.507,
+          -40.7
+        ],
+        "lastFloating": [
+          -391.194,
+          525.705,
+          -40.787
+        ],
+        "gameUnitsPerSecond": 21.71,
+        "sizeUnits": 2.809,
+        "ripple": {
+          "petal": "West04 petal 06",
+          "node": "West04 petal 06 ripple",
+          "centre": [
+            -402.825,
+            39.507,
+            -40.76
+          ],
+          "contactClock": 11.82171,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "West04 petal 07",
+        "period": 23.401,
+        "touchdownAt": 6.572,
+        "landing": [
+          -401.502,
+          51.258,
+          -40.7
+        ],
+        "lastFloating": [
+          -393.357,
+          485.873,
+          -40.758
+        ],
+        "gameUnitsPerSecond": 24.25,
+        "sizeUnits": 3.227,
+        "ripple": {
+          "petal": "West04 petal 07",
+          "node": "West04 petal 07 ripple",
+          "centre": [
+            -401.502,
+            51.258,
+            -40.76
+          ],
+          "contactClock": 6.57164,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "West04 petal 08",
+        "period": 26.609,
+        "touchdownAt": 2.311,
+        "landing": [
+          -298.9,
+          202.3,
+          -40.7
+        ],
+        "lastFloating": [
+          -312.35,
+          352.022,
+          -40.782
+        ],
+        "gameUnitsPerSecond": 20.31,
+        "sizeUnits": 3.512,
+        "ripple": {
+          "petal": "West04 petal 08",
+          "node": "West04 petal 08 ripple",
+          "centre": [
+            -298.9,
+            202.3,
+            -40.76
+          ],
+          "contactClock": 2.31058,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        },
+        "eddy": {
+          "pocket": "Shrine Bend",
+          "center": [
+            -247.8,
+            282.17,
+            -40.7
+          ],
+          "axes": [
+            17.745,
+            21.649
+          ],
+          "approachSec": 3.25,
+          "orbitSec": 14.352,
+          "lapSec": 10.4,
+          "measuredTurns": 1.354,
+          "rotation": "clockwise",
+          "exit": [
+            -315.0,
+            358.4
+          ],
+          "minDepthM": 0.264
+        }
+      },
+      {
+        "node": "West04 petal 09",
+        "period": 29.129,
+        "touchdownAt": 24.03,
+        "landing": [
+          -308.7,
+          193.2,
+          -40.7
+        ],
+        "lastFloating": [
+          -319.407,
+          360.216,
+          -40.741
+        ],
+        "gameUnitsPerSecond": 25.9,
+        "sizeUnits": 2.715,
+        "ripple": {
+          "petal": "West04 petal 09",
+          "node": "West04 petal 09 ripple",
+          "centre": [
+            -308.7,
+            193.2,
+            -40.76
+          ],
+          "contactClock": 24.03002,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        },
+        "eddy": {
+          "pocket": "Shrine Bend",
+          "center": [
+            -247.052,
+            279.937,
+            -40.7
+          ],
+          "axes": [
+            20.339,
+            25.728
+          ],
+          "approachSec": 3.48,
+          "orbitSec": 16.398,
+          "lapSec": 11.08,
+          "measuredTurns": 1.473,
+          "rotation": "clockwise",
+          "exit": [
+            -321.3,
+            365.4
+          ],
+          "minDepthM": 0.244
+        }
+      },
+      {
+        "node": "West04 petal 10",
+        "period": 31.385,
+        "touchdownAt": 17.364,
+        "landing": [
+          -318.5,
+          184.1,
+          -40.7
+        ],
+        "lastFloating": [
+          -327.6,
+          372.4,
+          -40.715
+        ],
+        "gameUnitsPerSecond": 23.41,
+        "sizeUnits": 3.81,
+        "ripple": {
+          "petal": "West04 petal 10",
+          "node": "West04 petal 10 ripple",
+          "centre": [
+            -318.5,
+            184.1,
+            -40.76
+          ],
+          "contactClock": 17.3639,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        },
+        "eddy": {
+          "pocket": "Shrine Bend",
+          "center": [
+            -249.152,
+            277.834,
+            -40.7
+          ],
+          "axes": [
+            22.932,
+            30.041
+          ],
+          "approachSec": 3.71,
+          "orbitSec": 18.581,
+          "lapSec": 11.76,
+          "measuredTurns": 1.551,
+          "rotation": "clockwise",
+          "exit": [
+            -327.6,
+            372.4
+          ],
+          "minDepthM": 0.242
+        }
+      },
+      {
+        "node": "West04 petal 11",
+        "period": 34.141,
+        "touchdownAt": 10.028,
+        "landing": [
+          -328.3,
+          175.0,
+          -40.7
+        ],
+        "lastFloating": [
+          -332.543,
+          374.868,
+          -40.789
+        ],
+        "gameUnitsPerSecond": 24.0,
+        "sizeUnits": 3.739,
+        "ripple": {
+          "petal": "West04 petal 11",
+          "node": "West04 petal 11 ripple",
+          "centre": [
+            -328.3,
+            175.0,
+            -40.76
+          ],
+          "contactClock": 10.02821,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        },
+        "eddy": {
+          "pocket": "Shrine Bend",
+          "center": [
+            -246.103,
+            280.19,
+            -40.7
+          ],
+          "axes": [
+            25.526,
+            34.587
+          ],
+          "approachSec": 3.94,
+          "orbitSec": 20.899,
+          "lapSec": 12.44,
+          "measuredTurns": 1.646,
+          "rotation": "clockwise",
+          "exit": [
+            -333.9,
+            379.4
+          ],
+          "minDepthM": 0.206
+        }
+      }
+    ]
+  },
+  {
+    "reach": "West05",
+    "tracks": [
+      {
+        "node": "West05 petal 01",
+        "period": 26.538,
+        "touchdownAt": 3.377,
+        "landing": [
+          -506.985,
+          1031.737,
+          -40.7
+        ],
+        "lastFloating": [
+          -610.172,
+          1579.552,
+          -40.764
+        ],
+        "gameUnitsPerSecond": 26.34,
+        "sizeUnits": 3.476,
+        "ripple": {
+          "petal": "West05 petal 01",
+          "node": "West05 petal 01 ripple",
+          "centre": [
+            -506.985,
+            1031.737,
+            -40.76
+          ],
+          "contactClock": 3.37714,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "West05 petal 02",
+        "period": 24.98,
+        "touchdownAt": 24.751,
+        "landing": [
+          -492.997,
+          1035.953,
+          -40.7
+        ],
+        "lastFloating": [
+          -581.536,
+          1444.823,
+          -40.622
+        ],
+        "gameUnitsPerSecond": 21.3,
+        "sizeUnits": 4.039,
+        "ripple": {
+          "petal": "West05 petal 02",
+          "node": "West05 petal 02 ripple",
+          "centre": [
+            -492.997,
+            1035.953,
+            -40.76
+          ],
+          "contactClock": 24.75084,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "West05 petal 03",
+        "period": 25.057,
+        "touchdownAt": 21.174,
+        "landing": [
+          -528.315,
+          1027.407,
+          -40.7
+        ],
+        "lastFloating": [
+          -629.146,
+          1559.745,
+          -40.625
+        ],
+        "gameUnitsPerSecond": 27.27,
+        "sizeUnits": 3.296,
+        "ripple": {
+          "petal": "West05 petal 03",
+          "node": "West05 petal 03 ripple",
+          "centre": [
+            -528.315,
+            1027.407,
+            -40.76
+          ],
+          "contactClock": 21.17363,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "West05 petal 04",
+        "period": 21.474,
+        "touchdownAt": 15.181,
+        "landing": [
+          -542.339,
+          1017.115,
+          -40.7
+        ],
+        "lastFloating": [
+          -606.864,
+          1354.658,
+          -40.762
+        ],
+        "gameUnitsPerSecond": 20.68,
+        "sizeUnits": 3.541,
+        "ripple": {
+          "petal": "West05 petal 04",
+          "node": "West05 petal 04 ripple",
+          "centre": [
+            -542.339,
+            1017.115,
+            -40.76
+          ],
+          "contactClock": 15.18095,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "West05 petal 05",
+        "period": 26.917,
+        "touchdownAt": 14.882,
+        "landing": [
+          -554.183,
+          1050.087,
+          -40.7
+        ],
+        "lastFloating": [
+          -639.865,
+          1472.506,
+          -40.615
+        ],
+        "gameUnitsPerSecond": 20.0,
+        "sizeUnits": 2.861,
+        "ripple": {
+          "petal": "West05 petal 05",
+          "node": "West05 petal 05 ripple",
+          "centre": [
+            -554.183,
+            1050.087,
+            -40.76
+          ],
+          "contactClock": 14.88163,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "West05 petal 06",
+        "period": 23.916,
+        "touchdownAt": 9.637,
+        "landing": [
+          -503.354,
+          1077.495,
+          -40.7
+        ],
+        "lastFloating": [
+          -593.657,
+          1500.955,
+          -40.699
+        ],
+        "gameUnitsPerSecond": 22.63,
+        "sizeUnits": 3.304,
+        "ripple": {
+          "petal": "West05 petal 06",
+          "node": "West05 petal 06 ripple",
+          "centre": [
+            -503.354,
+            1077.495,
+            -40.76
+          ],
+          "contactClock": 9.637,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "West05 petal 07",
+        "period": 22.695,
+        "touchdownAt": 6.62,
+        "landing": [
+          -529.714,
+          1070.118,
+          -40.7
+        ],
+        "lastFloating": [
+          -610.143,
+          1435.148,
+          -40.642
+        ],
+        "gameUnitsPerSecond": 21.12,
+        "sizeUnits": 3.807,
+        "ripple": {
+          "petal": "West05 petal 07",
+          "node": "West05 petal 07 ripple",
+          "centre": [
+            -529.714,
+            1070.118,
+            -40.76
+          ],
+          "contactClock": 6.61961,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "West05 petal 08",
+        "period": 26.749,
+        "touchdownAt": 2.442,
+        "landing": [
+          -630.7,
+          923.3,
+          -40.7
+        ],
+        "lastFloating": [
+          -614.6,
+          1079.4,
+          -40.618
+        ],
+        "gameUnitsPerSecond": 27.16,
+        "sizeUnits": 3.547,
+        "ripple": {
+          "petal": "West05 petal 08",
+          "node": "West05 petal 08 ripple",
+          "centre": [
+            -630.7,
+            923.3,
+            -40.76
+          ],
+          "contactClock": 2.44207,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        },
+        "eddy": {
+          "pocket": "Fork Mouth",
+          "center": [
+            -681.1,
+            1003.17,
+            -40.7
+          ],
+          "axes": [
+            17.29,
+            21.094
+          ],
+          "approachSec": 3.25,
+          "orbitSec": 14.352,
+          "lapSec": 10.4,
+          "measuredTurns": 1.354,
+          "rotation": "counterclockwise",
+          "exit": [
+            -614.6,
+            1079.4
+          ],
+          "minDepthM": 0.249
+        }
+      },
+      {
+        "node": "West05 petal 09",
+        "period": 29.406,
+        "touchdownAt": 24.498,
+        "landing": [
+          -620.9,
+          914.2,
+          -40.7
+        ],
+        "lastFloating": [
+          -608.3,
+          1086.4,
+          -40.609
+        ],
+        "gameUnitsPerSecond": 23.25,
+        "sizeUnits": 3.761,
+        "ripple": {
+          "petal": "West05 petal 09",
+          "node": "West05 petal 09 ripple",
+          "centre": [
+            -620.9,
+            914.2,
+            -40.76
+          ],
+          "contactClock": 24.49843,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        },
+        "eddy": {
+          "pocket": "Fork Mouth",
+          "center": [
+            -680.352,
+            1000.937,
+            -40.7
+          ],
+          "axes": [
+            19.817,
+            25.069
+          ],
+          "approachSec": 3.48,
+          "orbitSec": 16.398,
+          "lapSec": 11.08,
+          "measuredTurns": 1.473,
+          "rotation": "counterclockwise",
+          "exit": [
+            -608.3,
+            1086.4
+          ],
+          "minDepthM": 0.288
+        }
+      },
+      {
+        "node": "West05 petal 10",
+        "period": 32.109,
+        "touchdownAt": 18.406,
+        "landing": [
+          -611.1,
+          905.1,
+          -40.7
+        ],
+        "lastFloating": [
+          -602.0,
+          1093.4,
+          -40.644
+        ],
+        "gameUnitsPerSecond": 21.08,
+        "sizeUnits": 2.75,
+        "ripple": {
+          "petal": "West05 petal 10",
+          "node": "West05 petal 10 ripple",
+          "centre": [
+            -611.1,
+            905.1,
+            -40.76
+          ],
+          "contactClock": 18.40606,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        },
+        "eddy": {
+          "pocket": "Fork Mouth",
+          "center": [
+            -682.452,
+            998.834,
+            -40.7
+          ],
+          "axes": [
+            22.344,
+            29.271
+          ],
+          "approachSec": 3.71,
+          "orbitSec": 18.581,
+          "lapSec": 11.76,
+          "measuredTurns": 1.551,
+          "rotation": "counterclockwise",
+          "exit": [
+            -602.0,
+            1093.4
+          ],
+          "minDepthM": 0.307
+        }
+      },
+      {
+        "node": "West05 petal 11",
+        "period": 34.437,
+        "touchdownAt": 10.381,
+        "landing": [
+          -601.3,
+          896.0,
+          -40.7
+        ],
+        "lastFloating": [
+          -595.7,
+          1100.4,
+          -40.611
+        ],
+        "gameUnitsPerSecond": 22.95,
+        "sizeUnits": 3.583,
+        "ripple": {
+          "petal": "West05 petal 11",
+          "node": "West05 petal 11 ripple",
+          "centre": [
+            -601.3,
+            896.0,
+            -40.76
+          ],
+          "contactClock": 10.38085,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        },
+        "eddy": {
+          "pocket": "Fork Mouth",
+          "center": [
+            -679.403,
+            1001.19,
+            -40.7
+          ],
+          "axes": [
+            24.871,
+            33.7
+          ],
+          "approachSec": 3.94,
+          "orbitSec": 20.899,
+          "lapSec": 12.44,
+          "measuredTurns": 1.646,
+          "rotation": "counterclockwise",
+          "exit": [
+            -595.7,
+            1100.4
+          ],
+          "minDepthM": 0.358
+        }
+      }
+    ]
+  },
+  {
+    "reach": "West06",
+    "tracks": [
+      {
+        "node": "West06 petal 01",
+        "period": 21.979,
+        "touchdownAt": 3.134,
+        "landing": [
+          -618.181,
+          1914.202,
+          -40.7
+        ],
+        "lastFloating": [
+          -628.737,
+          2313.109,
+          -40.629
+        ],
+        "gameUnitsPerSecond": 23.97,
+        "sizeUnits": 3.495,
+        "ripple": {
+          "petal": "West06 petal 01",
+          "node": "West06 petal 01 ripple",
+          "centre": [
+            -618.181,
+            1914.202,
+            -40.76
+          ],
+          "contactClock": 3.13406,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "West06 petal 02",
+        "period": 28.067,
+        "touchdownAt": 26.548,
+        "landing": [
+          -673.863,
+          1916.749,
+          -40.7
+        ],
+        "lastFloating": [
+          -681.13,
+          2452.306,
+          -40.649
+        ],
+        "gameUnitsPerSecond": 23.39,
+        "sizeUnits": 3.75,
+        "ripple": {
+          "petal": "West06 petal 02",
+          "node": "West06 petal 02 ripple",
+          "centre": [
+            -673.863,
+            1916.749,
+            -40.76
+          ],
+          "contactClock": 26.54775,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "West06 petal 03",
+        "period": 22.49,
+        "touchdownAt": 19.99,
+        "landing": [
+          -653.655,
+          1859.347,
+          -40.7
+        ],
+        "lastFloating": [
+          -667.04,
+          2266.939,
+          -40.616
+        ],
+        "gameUnitsPerSecond": 24.98,
+        "sizeUnits": 3.24,
+        "ripple": {
+          "petal": "West06 petal 03",
+          "node": "West06 petal 03 ripple",
+          "centre": [
+            -653.655,
+            1859.347,
+            -40.76
+          ],
+          "contactClock": 19.98981,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "West06 petal 04",
+        "period": 22.946,
+        "touchdownAt": 16.355,
+        "landing": [
+          -671.828,
+          1921.501,
+          -40.7
+        ],
+        "lastFloating": [
+          -684.621,
+          2287.933,
+          -40.758
+        ],
+        "gameUnitsPerSecond": 20.97,
+        "sizeUnits": 3.959,
+        "ripple": {
+          "petal": "West06 petal 04",
+          "node": "West06 petal 04 ripple",
+          "centre": [
+            -671.828,
+            1921.501,
+            -40.76
+          ],
+          "contactClock": 16.35481,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "West06 petal 05",
+        "period": 24.941,
+        "touchdownAt": 13.781,
+        "landing": [
+          -691.647,
+          1916.885,
+          -40.7
+        ],
+        "lastFloating": [
+          -699.638,
+          2391.562,
+          -40.614
+        ],
+        "gameUnitsPerSecond": 24.72,
+        "sizeUnits": 3.033,
+        "ripple": {
+          "petal": "West06 petal 05",
+          "node": "West06 petal 05 ripple",
+          "centre": [
+            -691.647,
+            1916.885,
+            -40.76
+          ],
+          "contactClock": 13.7808,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "West06 petal 06",
+        "period": 25.816,
+        "touchdownAt": 10.679,
+        "landing": [
+          -686.586,
+          1889.303,
+          -40.7
+        ],
+        "lastFloating": [
+          -691.024,
+          2364.593,
+          -40.768
+        ],
+        "gameUnitsPerSecond": 23.78,
+        "sizeUnits": 3.078,
+        "ripple": {
+          "petal": "West06 petal 06",
+          "node": "West06 petal 06 ripple",
+          "centre": [
+            -686.586,
+            1889.303,
+            -40.76
+          ],
+          "contactClock": 10.6789,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "West06 petal 07",
+        "period": 21.945,
+        "touchdownAt": 5.644,
+        "landing": [
+          -653.401,
+          1870.326,
+          -40.7
+        ],
+        "lastFloating": [
+          -667.255,
+          2220.885,
+          -40.691
+        ],
+        "gameUnitsPerSecond": 20.67,
+        "sizeUnits": 2.953,
+        "ripple": {
+          "petal": "West06 petal 07",
+          "node": "West06 petal 07 ripple",
+          "centre": [
+            -653.401,
+            1870.326,
+            -40.76
+          ],
+          "contactClock": 5.64417,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      }
+    ]
+  },
+  {
+    "reach": "East01",
+    "tracks": [
+      {
+        "node": "East01 petal 01",
+        "period": 25.234,
+        "touchdownAt": 2.904,
+        "landing": [
+          455.27,
+          -2666.957,
+          -40.7
+        ],
+        "lastFloating": [
+          481.945,
+          -2220.213,
+          -40.706
+        ],
+        "gameUnitsPerSecond": 22.37,
+        "sizeUnits": 3.005,
+        "ripple": {
+          "petal": "East01 petal 01",
+          "node": "East01 petal 01 ripple",
+          "centre": [
+            455.27,
+            -2666.957,
+            -40.76
+          ],
+          "contactClock": 2.90407,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "East01 petal 02",
+        "period": 25.037,
+        "touchdownAt": 24.764,
+        "landing": [
+          515.214,
+          -2683.477,
+          -40.7
+        ],
+        "lastFloating": [
+          545.876,
+          -2214.737,
+          -40.761
+        ],
+        "gameUnitsPerSecond": 24.41,
+        "sizeUnits": 3.569,
+        "ripple": {
+          "petal": "East01 petal 02",
+          "node": "East01 petal 02 ripple",
+          "centre": [
+            515.214,
+            -2683.477,
+            -40.76
+          ],
+          "contactClock": 24.76373,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "East01 petal 03",
+        "period": 21.411,
+        "touchdownAt": 18.176,
+        "landing": [
+          432.618,
+          -2639.903,
+          -40.7
+        ],
+        "lastFloating": [
+          447.402,
+          -2307.347,
+          -40.778
+        ],
+        "gameUnitsPerSecond": 20.62,
+        "sizeUnits": 3.21,
+        "ripple": {
+          "petal": "East01 petal 03",
+          "node": "East01 petal 03 ripple",
+          "centre": [
+            432.618,
+            -2639.903,
+            -40.76
+          ],
+          "contactClock": 18.1759,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "East01 petal 04",
+        "period": 25.272,
+        "touchdownAt": 17.297,
+        "landing": [
+          514.917,
+          -2632.541,
+          -40.7
+        ],
+        "lastFloating": [
+          543.726,
+          -2233.544,
+          -40.688
+        ],
+        "gameUnitsPerSecond": 20.11,
+        "sizeUnits": 3.34,
+        "ripple": {
+          "petal": "East01 petal 04",
+          "node": "East01 petal 04 ripple",
+          "centre": [
+            514.917,
+            -2632.541,
+            -40.76
+          ],
+          "contactClock": 17.29711,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "East01 petal 05",
+        "period": 24.562,
+        "touchdownAt": 13.37,
+        "landing": [
+          518.234,
+          -2658.396,
+          -40.7
+        ],
+        "lastFloating": [
+          540.456,
+          -2262.854,
+          -40.767
+        ],
+        "gameUnitsPerSecond": 20.6,
+        "sizeUnits": 3.601,
+        "ripple": {
+          "petal": "East01 petal 05",
+          "node": "East01 petal 05 ripple",
+          "centre": [
+            518.234,
+            -2658.396,
+            -40.76
+          ],
+          "contactClock": 13.37008,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "East01 petal 06",
+        "period": 25.26,
+        "touchdownAt": 10.779,
+        "landing": [
+          472.021,
+          -2680.646,
+          -40.7
+        ],
+        "lastFloating": [
+          491.806,
+          -2163.455,
+          -40.629
+        ],
+        "gameUnitsPerSecond": 26.94,
+        "sizeUnits": 3.033,
+        "ripple": {
+          "petal": "East01 petal 06",
+          "node": "East01 petal 06 ripple",
+          "centre": [
+            472.021,
+            -2680.646,
+            -40.76
+          ],
+          "contactClock": 10.77892,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "East01 petal 07",
+        "period": 25.45,
+        "touchdownAt": 6.967,
+        "landing": [
+          508.15,
+          -2661.493,
+          -40.7
+        ],
+        "lastFloating": [
+          527.91,
+          -2212.289,
+          -40.79
+        ],
+        "gameUnitsPerSecond": 22.46,
+        "sizeUnits": 3.005,
+        "ripple": {
+          "petal": "East01 petal 07",
+          "node": "East01 petal 07 ripple",
+          "centre": [
+            508.15,
+            -2661.493,
+            -40.76
+          ],
+          "contactClock": 6.96687,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      }
+    ]
+  },
+  {
+    "reach": "East02",
+    "tracks": [
+      {
+        "node": "East02 petal 01",
+        "period": 29.104,
+        "touchdownAt": 3.25,
+        "landing": [
+          559.447,
+          -1875.962,
+          -40.7
+        ],
+        "lastFloating": [
+          551.05,
+          -1373.313,
+          -40.615
+        ],
+        "gameUnitsPerSecond": 21.82,
+        "sizeUnits": 2.823,
+        "ripple": {
+          "petal": "East02 petal 01",
+          "node": "East02 petal 01 ripple",
+          "centre": [
+            559.447,
+            -1875.962,
+            -40.76
+          ],
+          "contactClock": 3.24972,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "East02 petal 02",
+        "period": 21.515,
+        "touchdownAt": 21.484,
+        "landing": [
+          537.951,
+          -1908.95,
+          -40.7
+        ],
+        "lastFloating": [
+          540.869,
+          -1571.359,
+          -40.611
+        ],
+        "gameUnitsPerSecond": 20.91,
+        "sizeUnits": 3.424,
+        "ripple": {
+          "petal": "East02 petal 02",
+          "node": "East02 petal 02 ripple",
+          "centre": [
+            537.951,
+            -1908.95,
+            -40.76
+          ],
+          "contactClock": 21.48375,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "East02 petal 03",
+        "period": 24.522,
+        "touchdownAt": 20.438,
+        "landing": [
+          557.945,
+          -1860.737,
+          -40.7
+        ],
+        "lastFloating": [
+          564.032,
+          -1432.637,
+          -40.745
+        ],
+        "gameUnitsPerSecond": 21.93,
+        "sizeUnits": 3.053,
+        "ripple": {
+          "petal": "East02 petal 03",
+          "node": "East02 petal 03 ripple",
+          "centre": [
+            557.945,
+            -1860.737,
+            -40.76
+          ],
+          "contactClock": 20.43841,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "East02 petal 04",
+        "period": 22.622,
+        "touchdownAt": 15.71,
+        "landing": [
+          546.574,
+          -1909.276,
+          -40.7
+        ],
+        "lastFloating": [
+          559.825,
+          -1526.864,
+          -40.646
+        ],
+        "gameUnitsPerSecond": 22.13,
+        "sizeUnits": 2.967,
+        "ripple": {
+          "petal": "East02 petal 04",
+          "node": "East02 petal 04 ripple",
+          "centre": [
+            546.574,
+            -1909.276,
+            -40.76
+          ],
+          "contactClock": 15.70999,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "East02 petal 05",
+        "period": 25.87,
+        "touchdownAt": 14.697,
+        "landing": [
+          483.697,
+          -1884.952,
+          -40.7
+        ],
+        "lastFloating": [
+          474.695,
+          -1352.849,
+          -40.722
+        ],
+        "gameUnitsPerSecond": 26.82,
+        "sizeUnits": 3.274,
+        "ripple": {
+          "petal": "East02 petal 05",
+          "node": "East02 petal 05 ripple",
+          "centre": [
+            483.697,
+            -1884.952,
+            -40.76
+          ],
+          "contactClock": 14.69703,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "East02 petal 06",
+        "period": 29.047,
+        "touchdownAt": 11.809,
+        "landing": [
+          565.482,
+          -1861.133,
+          -40.7
+        ],
+        "lastFloating": [
+          556.098,
+          -1371.037,
+          -40.644
+        ],
+        "gameUnitsPerSecond": 21.03,
+        "sizeUnits": 3.138,
+        "ripple": {
+          "petal": "East02 petal 06",
+          "node": "East02 petal 06 ripple",
+          "centre": [
+            565.482,
+            -1861.133,
+            -40.76
+          ],
+          "contactClock": 11.80877,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "East02 petal 07",
+        "period": 28.782,
+        "touchdownAt": 7.61,
+        "landing": [
+          552.357,
+          -1903.18,
+          -40.7
+        ],
+        "lastFloating": [
+          552.083,
+          -1434.699,
+          -40.745
+        ],
+        "gameUnitsPerSecond": 20.39,
+        "sizeUnits": 3.863,
+        "ripple": {
+          "petal": "East02 petal 07",
+          "node": "East02 petal 07 ripple",
+          "centre": [
+            552.357,
+            -1903.18,
+            -40.76
+          ],
+          "contactClock": 7.60972,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      }
+    ]
+  },
+  {
+    "reach": "East03",
+    "tracks": [
+      {
+        "node": "East03 petal 01",
+        "period": 23.75,
+        "touchdownAt": 2.555,
+        "landing": [
+          588.536,
+          -1113.822,
+          -40.7
+        ],
+        "lastFloating": [
+          676.323,
+          -621.54,
+          -40.753
+        ],
+        "gameUnitsPerSecond": 26.16,
+        "sizeUnits": 2.71,
+        "ripple": {
+          "petal": "East03 petal 01",
+          "node": "East03 petal 01 ripple",
+          "centre": [
+            588.536,
+            -1113.822,
+            -40.76
+          ],
+          "contactClock": 2.55464,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "East03 petal 02",
+        "period": 21.598,
+        "touchdownAt": 21.514,
+        "landing": [
+          541.049,
+          -1148.123,
+          -40.7
+        ],
+        "lastFloating": [
+          586.543,
+          -746.93,
+          -40.79
+        ],
+        "gameUnitsPerSecond": 25.07,
+        "sizeUnits": 3.586,
+        "ripple": {
+          "petal": "East03 petal 02",
+          "node": "East03 petal 02 ripple",
+          "centre": [
+            541.049,
+            -1148.123,
+            -40.76
+          ],
+          "contactClock": 21.51408,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "East03 petal 03",
+        "period": 23.507,
+        "touchdownAt": 19.696,
+        "landing": [
+          536.816,
+          -1139.42,
+          -40.7
+        ],
+        "lastFloating": [
+          608.119,
+          -674.473,
+          -40.615
+        ],
+        "gameUnitsPerSecond": 25.49,
+        "sizeUnits": 3.841,
+        "ripple": {
+          "petal": "East03 petal 03",
+          "node": "East03 petal 03 ripple",
+          "centre": [
+            536.816,
+            -1139.42,
+            -40.76
+          ],
+          "contactClock": 19.6963,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "East03 petal 04",
+        "period": 28.194,
+        "touchdownAt": 18.485,
+        "landing": [
+          571.191,
+          -1141.582,
+          -40.7
+        ],
+        "lastFloating": [
+          654.926,
+          -630.718,
+          -40.758
+        ],
+        "gameUnitsPerSecond": 22.17,
+        "sizeUnits": 3.255,
+        "ripple": {
+          "petal": "East03 petal 04",
+          "node": "East03 petal 04 ripple",
+          "centre": [
+            571.191,
+            -1141.582,
+            -40.76
+          ],
+          "contactClock": 18.48549,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "East03 petal 05",
+        "period": 28.345,
+        "touchdownAt": 14.556,
+        "landing": [
+          550.092,
+          -1126.128,
+          -40.7
+        ],
+        "lastFloating": [
+          641.01,
+          -592.493,
+          -40.613
+        ],
+        "gameUnitsPerSecond": 22.91,
+        "sizeUnits": 3.543,
+        "ripple": {
+          "petal": "East03 petal 05",
+          "node": "East03 petal 05 ripple",
+          "centre": [
+            550.092,
+            -1126.128,
+            -40.76
+          ],
+          "contactClock": 14.55609,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "East03 petal 06",
+        "period": 28.876,
+        "touchdownAt": 11.15,
+        "landing": [
+          572.595,
+          -1117.762,
+          -40.7
+        ],
+        "lastFloating": [
+          643.641,
+          -644.85,
+          -40.791
+        ],
+        "gameUnitsPerSecond": 20.24,
+        "sizeUnits": 3.683,
+        "ripple": {
+          "petal": "East03 petal 06",
+          "node": "East03 petal 06 ripple",
+          "centre": [
+            572.595,
+            -1117.762,
+            -40.76
+          ],
+          "contactClock": 11.15027,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "East03 petal 07",
+        "period": 29.456,
+        "touchdownAt": 7.661,
+        "landing": [
+          552.347,
+          -1138.713,
+          -40.7
+        ],
+        "lastFloating": [
+          651.261,
+          -585.983,
+          -40.701
+        ],
+        "gameUnitsPerSecond": 23.56,
+        "sizeUnits": 3.779,
+        "ripple": {
+          "petal": "East03 petal 07",
+          "node": "East03 petal 07 ripple",
+          "centre": [
+            552.347,
+            -1138.713,
+            -40.76
+          ],
+          "contactClock": 7.66091,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      }
+    ]
+  },
+  {
+    "reach": "East04",
+    "tracks": [
+      {
+        "node": "East04 petal 01",
+        "period": 23.29,
+        "touchdownAt": 2.739,
+        "landing": [
+          757.915,
+          -242.796,
+          -40.7
+        ],
+        "lastFloating": [
+          940.804,
+          149.702,
+          -40.64
+        ],
+        "gameUnitsPerSecond": 21.41,
+        "sizeUnits": 3.416,
+        "ripple": {
+          "petal": "East04 petal 01",
+          "node": "East04 petal 01 ripple",
+          "centre": [
+            757.915,
+            -242.796,
+            -40.76
+          ],
+          "contactClock": 2.73924,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "East04 petal 02",
+        "period": 27.037,
+        "touchdownAt": 26.894,
+        "landing": [
+          734.084,
+          -223.729,
+          -40.7
+        ],
+        "lastFloating": [
+          979.876,
+          343.412,
+          -40.738
+        ],
+        "gameUnitsPerSecond": 27.27,
+        "sizeUnits": 3.303,
+        "ripple": {
+          "petal": "East04 petal 02",
+          "node": "East04 petal 02 ripple",
+          "centre": [
+            734.084,
+            -223.729,
+            -40.76
+          ],
+          "contactClock": 26.8941,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "East04 petal 03",
+        "period": 22.866,
+        "touchdownAt": 19.13,
+        "landing": [
+          768.417,
+          -212.402,
+          -40.7
+        ],
+        "lastFloating": [
+          978.175,
+          239.899,
+          -40.697
+        ],
+        "gameUnitsPerSecond": 25.41,
+        "sizeUnits": 3.458,
+        "ripple": {
+          "petal": "East04 petal 03",
+          "node": "East04 petal 03 ripple",
+          "centre": [
+            768.417,
+            -212.402,
+            -40.76
+          ],
+          "contactClock": 19.12975,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "East04 petal 04",
+        "period": 21.536,
+        "touchdownAt": 15.027,
+        "landing": [
+          785.402,
+          -180.934,
+          -40.7
+        ],
+        "lastFloating": [
+          944.038,
+          153.623,
+          -40.704
+        ],
+        "gameUnitsPerSecond": 20.29,
+        "sizeUnits": 3.459,
+        "ripple": {
+          "petal": "East04 petal 04",
+          "node": "East04 petal 04 ripple",
+          "centre": [
+            785.402,
+            -180.934,
+            -40.76
+          ],
+          "contactClock": 15.02666,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "East04 petal 05",
+        "period": 26.313,
+        "touchdownAt": 14.525,
+        "landing": [
+          753.079,
+          -234.104,
+          -40.7
+        ],
+        "lastFloating": [
+          994.798,
+          308.457,
+          -40.686
+        ],
+        "gameUnitsPerSecond": 26.53,
+        "sizeUnits": 3.357,
+        "ripple": {
+          "petal": "East04 petal 05",
+          "node": "East04 petal 05 ripple",
+          "centre": [
+            753.079,
+            -234.104,
+            -40.76
+          ],
+          "contactClock": 14.52498,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "East04 petal 06",
+        "period": 25.444,
+        "touchdownAt": 10.727,
+        "landing": [
+          753.995,
+          -192.426,
+          -40.7
+        ],
+        "lastFloating": [
+          960.942,
+          263.473,
+          -40.611
+        ],
+        "gameUnitsPerSecond": 23.36,
+        "sizeUnits": 2.811,
+        "ripple": {
+          "petal": "East04 petal 06",
+          "node": "East04 petal 06 ripple",
+          "centre": [
+            753.995,
+            -192.426,
+            -40.76
+          ],
+          "contactClock": 10.72672,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "East04 petal 07",
+        "period": 27.778,
+        "touchdownAt": 7.542,
+        "landing": [
+          788.716,
+          -229.962,
+          -40.7
+        ],
+        "lastFloating": [
+          1021.078,
+          273.371,
+          -40.674
+        ],
+        "gameUnitsPerSecond": 22.89,
+        "sizeUnits": 3.141,
+        "ripple": {
+          "petal": "East04 petal 07",
+          "node": "East04 petal 07 ripple",
+          "centre": [
+            788.716,
+            -229.962,
+            -40.76
+          ],
+          "contactClock": 7.54173,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "East04 petal 08",
+        "period": 26.349,
+        "touchdownAt": 2.066,
+        "landing": [
+          595.0,
+          -527.8,
+          -40.7
+        ],
+        "lastFloating": [
+          608.688,
+          -378.167,
+          -40.609
+        ],
+        "gameUnitsPerSecond": 22.08,
+        "sizeUnits": 2.763,
+        "ripple": {
+          "petal": "East04 petal 08",
+          "node": "East04 petal 08 ripple",
+          "centre": [
+            595.0,
+            -527.8,
+            -40.76
+          ],
+          "contactClock": 2.06624,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        },
+        "eddy": {
+          "pocket": "Cherry Bank",
+          "center": [
+            550.9,
+            -447.93,
+            -40.7
+          ],
+          "axes": [
+            13.195,
+            16.098
+          ],
+          "approachSec": 3.25,
+          "orbitSec": 14.352,
+          "lapSec": 10.4,
+          "measuredTurns": 1.354,
+          "rotation": "counterclockwise",
+          "exit": [
+            611.1,
+            -371.7
+          ],
+          "minDepthM": 0.258
+        }
+      },
+      {
+        "node": "East04 petal 09",
+        "period": 29.273,
+        "touchdownAt": 24.272,
+        "landing": [
+          604.8,
+          -536.9,
+          -40.7
+        ],
+        "lastFloating": [
+          615.678,
+          -369.971,
+          -40.674
+        ],
+        "gameUnitsPerSecond": 22.15,
+        "sizeUnits": 3.957,
+        "ripple": {
+          "petal": "East04 petal 09",
+          "node": "East04 petal 09 ripple",
+          "centre": [
+            604.8,
+            -536.9,
+            -40.76
+          ],
+          "contactClock": 24.27242,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        },
+        "eddy": {
+          "pocket": "Cherry Bank",
+          "center": [
+            551.648,
+            -450.163,
+            -40.7
+          ],
+          "axes": [
+            15.123,
+            19.131
+          ],
+          "approachSec": 3.48,
+          "orbitSec": 16.398,
+          "lapSec": 11.08,
+          "measuredTurns": 1.473,
+          "rotation": "counterclockwise",
+          "exit": [
+            617.4,
+            -364.7
+          ],
+          "minDepthM": 0.253
+        }
+      },
+      {
+        "node": "East04 petal 10",
+        "period": 31.327,
+        "touchdownAt": 17.28,
+        "landing": [
+          614.6,
+          -546.0,
+          -40.7
+        ],
+        "lastFloating": [
+          621.222,
+          -365.082,
+          -40.791
+        ],
+        "gameUnitsPerSecond": 26.34,
+        "sizeUnits": 3.418,
+        "ripple": {
+          "petal": "East04 petal 10",
+          "node": "East04 petal 10 ripple",
+          "centre": [
+            614.6,
+            -546.0,
+            -40.76
+          ],
+          "contactClock": 17.27966,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        },
+        "eddy": {
+          "pocket": "Cherry Bank",
+          "center": [
+            549.548,
+            -452.266,
+            -40.7
+          ],
+          "axes": [
+            17.052,
+            22.338
+          ],
+          "approachSec": 3.71,
+          "orbitSec": 18.581,
+          "lapSec": 11.76,
+          "measuredTurns": 1.551,
+          "rotation": "counterclockwise",
+          "exit": [
+            623.7,
+            -357.7
+          ],
+          "minDepthM": 0.225
+        }
+      },
+      {
+        "node": "East04 petal 11",
+        "period": 34.486,
+        "touchdownAt": 10.44,
+        "landing": [
+          624.4,
+          -555.1,
+          -40.7
+        ],
+        "lastFloating": [
+          630.0,
+          -350.7,
+          -40.727
+        ],
+        "gameUnitsPerSecond": 23.87,
+        "sizeUnits": 3.192,
+        "ripple": {
+          "petal": "East04 petal 11",
+          "node": "East04 petal 11 ripple",
+          "centre": [
+            624.4,
+            -555.1,
+            -40.76
+          ],
+          "contactClock": 10.43972,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        },
+        "eddy": {
+          "pocket": "Cherry Bank",
+          "center": [
+            552.597,
+            -449.91,
+            -40.7
+          ],
+          "axes": [
+            18.98,
+            25.719
+          ],
+          "approachSec": 3.94,
+          "orbitSec": 20.899,
+          "lapSec": 12.44,
+          "measuredTurns": 1.646,
+          "rotation": "counterclockwise",
+          "exit": [
+            630.0,
+            -350.7
+          ],
+          "minDepthM": 0.224
+        }
+      }
+    ]
+  },
+  {
+    "reach": "East05",
+    "tracks": [
+      {
+        "node": "East05 petal 01",
+        "period": 21.637,
+        "touchdownAt": 2.777,
+        "landing": [
+          1093.969,
+          666.349,
+          -40.7
+        ],
+        "lastFloating": [
+          1009.977,
+          1059.422,
+          -40.727
+        ],
+        "gameUnitsPerSecond": 23.62,
+        "sizeUnits": 3.316,
+        "ripple": {
+          "petal": "East05 petal 01",
+          "node": "East05 petal 01 ripple",
+          "centre": [
+            1093.969,
+            666.349,
+            -40.76
+          ],
+          "contactClock": 2.77748,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "East05 petal 02",
+        "period": 24.645,
+        "touchdownAt": 24.481,
+        "landing": [
+          1121.648,
+          692.701,
+          -40.7
+        ],
+        "lastFloating": [
+          1018.932,
+          1089.319,
+          -40.689
+        ],
+        "gameUnitsPerSecond": 21.01,
+        "sizeUnits": 3.103,
+        "ripple": {
+          "petal": "East05 petal 02",
+          "node": "East05 petal 02 ripple",
+          "centre": [
+            1121.648,
+            692.701,
+            -40.76
+          ],
+          "contactClock": 24.48082,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "East05 petal 03",
+        "period": 27.645,
+        "touchdownAt": 22.482,
+        "landing": [
+          1021.97,
+          718.757,
+          -40.7
+        ],
+        "lastFloating": [
+          856.518,
+          1252.494,
+          -40.773
+        ],
+        "gameUnitsPerSecond": 23.71,
+        "sizeUnits": 3.513,
+        "ripple": {
+          "petal": "East05 petal 03",
+          "node": "East05 petal 03 ripple",
+          "centre": [
+            1021.97,
+            718.757,
+            -40.76
+          ],
+          "contactClock": 22.48172,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "East05 petal 04",
+        "period": 27.087,
+        "touchdownAt": 18.135,
+        "landing": [
+          1065.097,
+          731.953,
+          -40.7
+        ],
+        "lastFloating": [
+          914.924,
+          1216.72,
+          -40.79
+        ],
+        "gameUnitsPerSecond": 21.94,
+        "sizeUnits": 3.233,
+        "ripple": {
+          "petal": "East05 petal 04",
+          "node": "East05 petal 04 ripple",
+          "centre": [
+            1065.097,
+            731.953,
+            -40.76
+          ],
+          "contactClock": 18.13508,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "East05 petal 05",
+        "period": 21.945,
+        "touchdownAt": 12.357,
+        "landing": [
+          1038.363,
+          704.312,
+          -40.7
+        ],
+        "lastFloating": [
+          956.961,
+          1041.632,
+          -40.69
+        ],
+        "gameUnitsPerSecond": 20.29,
+        "sizeUnits": 3.631,
+        "ripple": {
+          "petal": "East05 petal 05",
+          "node": "East05 petal 05 ripple",
+          "centre": [
+            1038.363,
+            704.312,
+            -40.76
+          ],
+          "contactClock": 12.35699,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "East05 petal 06",
+        "period": 26.285,
+        "touchdownAt": 10.052,
+        "landing": [
+          1107.078,
+          690.059,
+          -40.7
+        ],
+        "lastFloating": [
+          938.115,
+          1250.1,
+          -40.647
+        ],
+        "gameUnitsPerSecond": 26.27,
+        "sizeUnits": 4.015,
+        "ripple": {
+          "petal": "East05 petal 06",
+          "node": "East05 petal 06 ripple",
+          "centre": [
+            1107.078,
+            690.059,
+            -40.76
+          ],
+          "contactClock": 10.0523,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "East05 petal 07",
+        "period": 21.426,
+        "touchdownAt": 6.07,
+        "landing": [
+          1015.363,
+          701.344,
+          -40.7
+        ],
+        "lastFloating": [
+          917.553,
+          1107.768,
+          -40.743
+        ],
+        "gameUnitsPerSecond": 25.19,
+        "sizeUnits": 3.513,
+        "ripple": {
+          "petal": "East05 petal 07",
+          "node": "East05 petal 07 ripple",
+          "centre": [
+            1015.363,
+            701.344,
+            -40.76
+          ],
+          "contactClock": 6.06983,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      }
+    ]
+  },
+  {
+    "reach": "East06",
+    "tracks": [
+      {
+        "node": "East06 petal 01",
+        "period": 27.538,
+        "touchdownAt": 2.864,
+        "landing": [
+          695.589,
+          1587.273,
+          -40.7
+        ],
+        "lastFloating": [
+          523.276,
+          2186.388,
+          -40.661
+        ],
+        "gameUnitsPerSecond": 27.13,
+        "sizeUnits": 3.271,
+        "ripple": {
+          "petal": "East06 petal 01",
+          "node": "East06 petal 01 ripple",
+          "centre": [
+            695.589,
+            1587.273,
+            -40.76
+          ],
+          "contactClock": 2.86435,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "East06 petal 02",
+        "period": 23.222,
+        "touchdownAt": 0.336,
+        "landing": [
+          718.273,
+          1597.71,
+          -40.7
+        ],
+        "lastFloating": [
+          596.471,
+          1980.075,
+          -40.636
+        ],
+        "gameUnitsPerSecond": 22.13,
+        "sizeUnits": 3.153,
+        "ripple": {
+          "petal": "East06 petal 02",
+          "node": "East06 petal 02 ripple",
+          "centre": [
+            718.273,
+            1597.71,
+            -40.76
+          ],
+          "contactClock": 0.33566,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "East06 petal 03",
+        "period": 29.283,
+        "touchdownAt": 24.212,
+        "landing": [
+          773.575,
+          1625.377,
+          -40.7
+        ],
+        "lastFloating": [
+          616.006,
+          2210.575,
+          -40.612
+        ],
+        "gameUnitsPerSecond": 25.1,
+        "sizeUnits": 3.376,
+        "ripple": {
+          "petal": "East06 petal 03",
+          "node": "East06 petal 03 ripple",
+          "centre": [
+            773.575,
+            1625.377,
+            -40.76
+          ],
+          "contactClock": 24.21214,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "East06 petal 04",
+        "period": 21.267,
+        "touchdownAt": 14.974,
+        "landing": [
+          735.151,
+          1587.334,
+          -40.7
+        ],
+        "lastFloating": [
+          588.717,
+          2000.643,
+          -40.675
+        ],
+        "gameUnitsPerSecond": 25.83,
+        "sizeUnits": 3.897,
+        "ripple": {
+          "petal": "East06 petal 04",
+          "node": "East06 petal 04 ripple",
+          "centre": [
+            735.151,
+            1587.334,
+            -40.76
+          ],
+          "contactClock": 14.97413,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "East06 petal 05",
+        "period": 27.918,
+        "touchdownAt": 15.094,
+        "landing": [
+          709.837,
+          1595.436,
+          -40.7
+        ],
+        "lastFloating": [
+          562.235,
+          2040.739,
+          -40.685
+        ],
+        "gameUnitsPerSecond": 19.87,
+        "sizeUnits": 3.125,
+        "ripple": {
+          "petal": "East06 petal 05",
+          "node": "East06 petal 05 ripple",
+          "centre": [
+            709.837,
+            1595.436,
+            -40.76
+          ],
+          "contactClock": 15.09376,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "East06 petal 06",
+        "period": 24.889,
+        "touchdownAt": 10.359,
+        "landing": [
+          742.993,
+          1577.805,
+          -40.7
+        ],
+        "lastFloating": [
+          593.14,
+          2054.405,
+          -40.711
+        ],
+        "gameUnitsPerSecond": 24.82,
+        "sizeUnits": 3.086,
+        "ripple": {
+          "petal": "East06 petal 06",
+          "node": "East06 petal 06 ripple",
+          "centre": [
+            742.993,
+            1577.805,
+            -40.76
+          ],
+          "contactClock": 10.35937,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "East06 petal 07",
+        "period": 23.525,
+        "touchdownAt": 6.823,
+        "landing": [
+          720.387,
+          1639.255,
+          -40.7
+        ],
+        "lastFloating": [
+          574.755,
+          2104.871,
+          -40.687
+        ],
+        "gameUnitsPerSecond": 26.95,
+        "sizeUnits": 3.65,
+        "ripple": {
+          "petal": "East06 petal 07",
+          "node": "East06 petal 07 ripple",
+          "centre": [
+            720.387,
+            1639.255,
+            -40.76
+          ],
+          "contactClock": 6.82301,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      }
+    ]
+  },
+  {
+    "reach": "South01",
+    "tracks": [
+      {
+        "node": "South01 petal 01",
+        "period": 20.407,
+        "touchdownAt": 2.571,
+        "landing": [
+          -717.425,
+          -1631.127,
+          -40.7
+        ],
+        "lastFloating": [
+          -494.992,
+          -1599.882,
+          -40.75
+        ],
+        "gameUnitsPerSecond": 14.33,
+        "sizeUnits": 3.046,
+        "ripple": {
+          "petal": "South01 petal 01",
+          "node": "South01 petal 01 ripple",
+          "centre": [
+            -717.425,
+            -1631.127,
+            -40.76
+          ],
+          "contactClock": 2.57106,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "South01 petal 02",
+        "period": 21.642,
+        "touchdownAt": 19.683,
+        "landing": [
+          -682.896,
+          -1634.956,
+          -40.7
+        ],
+        "lastFloating": [
+          -415.653,
+          -1579.948,
+          -40.665
+        ],
+        "gameUnitsPerSecond": 16.38,
+        "sizeUnits": 2.79,
+        "ripple": {
+          "petal": "South01 petal 02",
+          "node": "South01 petal 02 ripple",
+          "centre": [
+            -682.896,
+            -1634.956,
+            -40.76
+          ],
+          "contactClock": 19.6831,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "South01 petal 03",
+        "period": 21.555,
+        "touchdownAt": 16.635,
+        "landing": [
+          -709.563,
+          -1613.326,
+          -40.7
+        ],
+        "lastFloating": [
+          -445.055,
+          -1555.592,
+          -40.625
+        ],
+        "gameUnitsPerSecond": 16.94,
+        "sizeUnits": 3.361,
+        "ripple": {
+          "petal": "South01 petal 03",
+          "node": "South01 petal 03 ripple",
+          "centre": [
+            -709.563,
+            -1613.326,
+            -40.76
+          ],
+          "contactClock": 16.63458,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "South01 petal 04",
+        "period": 20.929,
+        "touchdownAt": 11.261,
+        "landing": [
+          -688.055,
+          -1606.443,
+          -40.7
+        ],
+        "lastFloating": [
+          -427.207,
+          -1541.904,
+          -40.697
+        ],
+        "gameUnitsPerSecond": 16.37,
+        "sizeUnits": 4.019,
+        "ripple": {
+          "petal": "South01 petal 04",
+          "node": "South01 petal 04 ripple",
+          "centre": [
+            -688.055,
+            -1606.443,
+            -40.76
+          ],
+          "contactClock": 11.26065,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "South01 petal 05",
+        "period": 22.539,
+        "touchdownAt": 7.41,
+        "landing": [
+          -712.926,
+          -1642.577,
+          -40.7
+        ],
+        "lastFloating": [
+          -449.729,
+          -1600.21,
+          -40.623
+        ],
+        "gameUnitsPerSecond": 15.82,
+        "sizeUnits": 3.92,
+        "ripple": {
+          "petal": "South01 petal 05",
+          "node": "South01 petal 05 ripple",
+          "centre": [
+            -712.926,
+            -1642.577,
+            -40.76
+          ],
+          "contactClock": 7.41014,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      }
+    ]
+  },
+  {
+    "reach": "South02",
+    "tracks": [
+      {
+        "node": "South02 petal 01",
+        "period": 22.66,
+        "touchdownAt": 2.587,
+        "landing": [
+          191.997,
+          -1229.512,
+          -40.7
+        ],
+        "lastFloating": [
+          469.757,
+          -1094.334,
+          -40.631
+        ],
+        "gameUnitsPerSecond": 15.73,
+        "sizeUnits": 3.703,
+        "ripple": {
+          "petal": "South02 petal 01",
+          "node": "South02 petal 01 ripple",
+          "centre": [
+            191.997,
+            -1229.512,
+            -40.76
+          ],
+          "contactClock": 2.58658,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "South02 petal 02",
+        "period": 20.502,
+        "touchdownAt": 19.192,
+        "landing": [
+          187.724,
+          -1199.984,
+          -40.7
+        ],
+        "lastFloating": [
+          412.196,
+          -1089.464,
+          -40.66
+        ],
+        "gameUnitsPerSecond": 14.38,
+        "sizeUnits": 3.66,
+        "ripple": {
+          "petal": "South02 petal 02",
+          "node": "South02 petal 02 ripple",
+          "centre": [
+            187.724,
+            -1199.984,
+            -40.76
+          ],
+          "contactClock": 19.19226,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "South02 petal 03",
+        "period": 21.999,
+        "touchdownAt": 16.053,
+        "landing": [
+          213.335,
+          -1205.242,
+          -40.7
+        ],
+        "lastFloating": [
+          486.091,
+          -1084.944,
+          -40.723
+        ],
+        "gameUnitsPerSecond": 16.71,
+        "sizeUnits": 3.073,
+        "ripple": {
+          "petal": "South02 petal 03",
+          "node": "South02 petal 03 ripple",
+          "centre": [
+            213.335,
+            -1205.242,
+            -40.76
+          ],
+          "contactClock": 16.05324,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "South02 petal 04",
+        "period": 19.392,
+        "touchdownAt": 10.64,
+        "landing": [
+          224.6,
+          -1201.147,
+          -40.7
+        ],
+        "lastFloating": [
+          432.623,
+          -1102.918,
+          -40.789
+        ],
+        "gameUnitsPerSecond": 14.65,
+        "sizeUnits": 3.279,
+        "ripple": {
+          "petal": "South02 petal 04",
+          "node": "South02 petal 04 ripple",
+          "centre": [
+            224.6,
+            -1201.147,
+            -40.76
+          ],
+          "contactClock": 10.64011,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "South02 petal 05",
+        "period": 20.12,
+        "touchdownAt": 7.174,
+        "landing": [
+          231.435,
+          -1202.221,
+          -40.7
+        ],
+        "lastFloating": [
+          465.261,
+          -1095.143,
+          -40.628
+        ],
+        "gameUnitsPerSecond": 16.61,
+        "sizeUnits": 3.055,
+        "ripple": {
+          "petal": "South02 petal 05",
+          "node": "South02 petal 05 ripple",
+          "centre": [
+            231.435,
+            -1202.221,
+            -40.76
+          ],
+          "contactClock": 7.17427,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      }
+    ]
+  },
+  {
+    "reach": "Fork01",
+    "tracks": [
+      {
+        "node": "Fork01 petal 01",
+        "period": 19.332,
+        "touchdownAt": 2.727,
+        "landing": [
+          -700.803,
+          1022.697,
+          -40.7
+        ],
+        "lastFloating": [
+          -499.193,
+          962.32,
+          -40.664
+        ],
+        "gameUnitsPerSecond": 14.35,
+        "sizeUnits": 3.926,
+        "ripple": {
+          "petal": "Fork01 petal 01",
+          "node": "Fork01 petal 01 ripple",
+          "centre": [
+            -700.803,
+            1022.697,
+            -40.76
+          ],
+          "contactClock": 2.72726,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "Fork01 petal 02",
+        "period": 22.305,
+        "touchdownAt": 21.015,
+        "landing": [
+          -714.066,
+          1054.795,
+          -40.7
+        ],
+        "lastFloating": [
+          -437.976,
+          978.171,
+          -40.744
+        ],
+        "gameUnitsPerSecond": 16.59,
+        "sizeUnits": 3.74,
+        "ripple": {
+          "petal": "Fork01 petal 02",
+          "node": "Fork01 petal 02 ripple",
+          "centre": [
+            -714.066,
+            1054.795,
+            -40.76
+          ],
+          "contactClock": 21.01482,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "Fork01 petal 03",
+        "period": 21.089,
+        "touchdownAt": 15.591,
+        "landing": [
+          -731.915,
+          1042.042,
+          -40.7
+        ],
+        "lastFloating": [
+          -475.212,
+          962.095,
+          -40.787
+        ],
+        "gameUnitsPerSecond": 16.11,
+        "sizeUnits": 3.231,
+        "ripple": {
+          "petal": "Fork01 petal 03",
+          "node": "Fork01 petal 03 ripple",
+          "centre": [
+            -731.915,
+            1042.042,
+            -40.76
+          ],
+          "contactClock": 15.59116,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "Fork01 petal 04",
+        "period": 21.914,
+        "touchdownAt": 11.732,
+        "landing": [
+          -722.442,
+          1039.923,
+          -40.7
+        ],
+        "lastFloating": [
+          -439.715,
+          959.177,
+          -40.747
+        ],
+        "gameUnitsPerSecond": 17.22,
+        "sizeUnits": 3.864,
+        "ripple": {
+          "petal": "Fork01 petal 04",
+          "node": "Fork01 petal 04 ripple",
+          "centre": [
+            -722.442,
+            1039.923,
+            -40.76
+          ],
+          "contactClock": 11.73199,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "Fork01 petal 05",
+        "period": 21.676,
+        "touchdownAt": 7.382,
+        "landing": [
+          -689.07,
+          1032.63,
+          -40.7
+        ],
+        "lastFloating": [
+          -437.936,
+          969.061,
+          -40.763
+        ],
+        "gameUnitsPerSecond": 15.59,
+        "sizeUnits": 2.822,
+        "ripple": {
+          "petal": "Fork01 petal 05",
+          "node": "Fork01 petal 05 ripple",
+          "centre": [
+            -689.07,
+            1032.63,
+            -40.76
+          ],
+          "contactClock": 7.3822,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      }
+    ]
+  },
+  {
+    "reach": "Fork02",
+    "tracks": [
+      {
+        "node": "Fork02 petal 01",
+        "period": 21.681,
+        "touchdownAt": 3.336,
+        "landing": [
+          302.366,
+          929.997,
+          -40.7
+        ],
+        "lastFloating": [
+          582.167,
+          957.667,
+          -40.707
+        ],
+        "gameUnitsPerSecond": 17.32,
+        "sizeUnits": 4.045,
+        "ripple": {
+          "petal": "Fork02 petal 01",
+          "node": "Fork02 petal 01 ripple",
+          "centre": [
+            302.366,
+            929.997,
+            -40.76
+          ],
+          "contactClock": 3.33646,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "Fork02 petal 02",
+        "period": 21.23,
+        "touchdownAt": 20.219,
+        "landing": [
+          288.326,
+          915.425,
+          -40.7
+        ],
+        "lastFloating": [
+          538.943,
+          939.673,
+          -40.624
+        ],
+        "gameUnitsPerSecond": 15.97,
+        "sizeUnits": 3.781,
+        "ripple": {
+          "petal": "Fork02 petal 02",
+          "node": "Fork02 petal 02 ripple",
+          "centre": [
+            288.326,
+            915.425,
+            -40.76
+          ],
+          "contactClock": 20.21893,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "Fork02 petal 03",
+        "period": 20.091,
+        "touchdownAt": 15.657,
+        "landing": [
+          241.663,
+          908.605,
+          -40.7
+        ],
+        "lastFloating": [
+          470.43,
+          925.586,
+          -40.609
+        ],
+        "gameUnitsPerSecond": 16.23,
+        "sizeUnits": 3.605,
+        "ripple": {
+          "petal": "Fork02 petal 03",
+          "node": "Fork02 petal 03 ripple",
+          "centre": [
+            241.663,
+            908.605,
+            -40.76
+          ],
+          "contactClock": 15.65746,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "Fork02 petal 04",
+        "period": 21.329,
+        "touchdownAt": 11.869,
+        "landing": [
+          277.017,
+          926.351,
+          -40.7
+        ],
+        "lastFloating": [
+          517.822,
+          942.132,
+          -40.656
+        ],
+        "gameUnitsPerSecond": 15.37,
+        "sizeUnits": 3.237,
+        "ripple": {
+          "petal": "Fork02 petal 04",
+          "node": "Fork02 petal 04 ripple",
+          "centre": [
+            277.017,
+            926.351,
+            -40.76
+          ],
+          "contactClock": 11.86885,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      },
+      {
+        "node": "Fork02 petal 05",
+        "period": 21.162,
+        "touchdownAt": 6.613,
+        "landing": [
+          274.246,
+          926.632,
+          -40.7
+        ],
+        "lastFloating": [
+          537.174,
+          951.783,
+          -40.76
+        ],
+        "gameUnitsPerSecond": 16.43,
+        "sizeUnits": 3.535,
+        "ripple": {
+          "petal": "Fork02 petal 05",
+          "node": "Fork02 petal 05 ripple",
+          "centre": [
+            274.246,
+            926.632,
+            -40.76
+          ],
+          "contactClock": 6.61344,
+          "lifetime": 1.45,
+          "maximumRadius": 12.5,
+          "authoredRadius": 9,
+          "idleOpacity": 0,
+          "clockSource": "petal native interpolator"
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,1010 @@
+{
+  "plugin": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\game_test\\staging\\FAPAnimationLab.esp",
+  "sha256": "cc49e9d04ef50ea4f55f046a0d17019ff8552910e8dfd336556bf298b406412f",
+  "masters": [
+    "Fallout4.esm"
+  ],
+  "coc": "coc FAPAnimationLab",
+  "animation_path": "Actors\\Character\\Animations\\FAPLab\\FAPDemo.hkx",
+  "records": 77,
+  "cell": "01000800",
+  "npc_base": "01000801",
+  "idle": "01000802",
+  "npc_reference": "01000803",
+  "coc_marker": "01000804",
+  "placements": [
+    {
+      "form_id": "01000810",
+      "base": "000491C5",
+      "position": [
+        -768,
+        -768,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "form_id": "01000811",
+      "base": "000491C5",
+      "position": [
+        -768,
+        -768,
+        224
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ]
+    },
+    {
+      "form_id": "01000812",
+      "base": "000491C5",
+      "position": [
+        -768,
+        -256,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "form_id": "01000813",
+      "base": "000491C5",
+      "position": [
+        -768,
+        -256,
+        224
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ]
+    },
+    {
+      "form_id": "01000814",
+      "base": "000491C5",
+      "position": [
+        -768,
+        256,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "form_id": "01000815",
+      "base": "000491C5",
+      "position": [
+        -768,
+        256,
+        224
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ]
+    },
+    {
+      "form_id": "01000816",
+      "base": "000491C5",
+      "position": [
+        -768,
+        768,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "form_id": "01000817",
+      "base": "000491C5",
+      "position": [
+        -768,
+        768,
+        224
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ]
+    },
+    {
+      "form_id": "01000818",
+      "base": "000491C5",
+      "position": [
+        -256,
+        -768,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "form_id": "01000819",
+      "base": "000491C5",
+      "position": [
+        -256,
+        -768,
+        224
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ]
+    },
+    {
+      "form_id": "0100081A",
+      "base": "000491C5",
+      "position": [
+        -256,
+        -256,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "form_id": "0100081B",
+      "base": "000491C5",
+      "position": [
+        -256,
+        -256,
+        224
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ]
+    },
+    {
+      "form_id": "0100081C",
+      "base": "000491C5",
+      "position": [
+        -256,
+        256,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "form_id": "0100081D",
+      "base": "000491C5",
+      "position": [
+        -256,
+        256,
+        224
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ]
+    },
+    {
+      "form_id": "0100081E",
+      "base": "000491C5",
+      "position": [
+        -256,
+        768,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "form_id": "0100081F",
+      "base": "000491C5",
+      "position": [
+        -256,
+        768,
+        224
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ]
+    },
+    {
+      "form_id": "01000820",
+      "base": "000491C5",
+      "position": [
+        256,
+        -768,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "form_id": "01000821",
+      "base": "000491C5",
+      "position": [
+        256,
+        -768,
+        224
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ]
+    },
+    {
+      "form_id": "01000822",
+      "base": "000491C5",
+      "position": [
+        256,
+        -256,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "form_id": "01000823",
+      "base": "000491C5",
+      "position": [
+        256,
+        -256,
+        224
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ]
+    },
+    {
+      "form_id": "01000824",
+      "base": "000491C5",
+      "position": [
+        256,
+        256,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "form_id": "01000825",
+      "base": "000491C5",
+      "position": [
+        256,
+        256,
+        224
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ]
+    },
+    {
+      "form_id": "01000826",
+      "base": "000491C5",
+      "position": [
+        256,
+        768,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "form_id": "01000827",
+      "base": "000491C5",
+      "position": [
+        256,
+        768,
+        224
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ]
+    },
+    {
+      "form_id": "01000828",
+      "base": "000491C5",
+      "position": [
+        768,
+        -768,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "form_id": "01000829",
+      "base": "000491C5",
+      "position": [
+        768,
+        -768,
+        224
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ]
+    },
+    {
+      "form_id": "0100082A",
+      "base": "000491C5",
+      "position": [
+        768,
+        -256,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "form_id": "0100082B",
+      "base": "000491C5",
+      "position": [
+        768,
+        -256,
+        224
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ]
+    },
+    {
+      "form_id": "0100082C",
+      "base": "000491C5",
+      "position": [
+        768,
+        256,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "form_id": "0100082D",
+      "base": "000491C5",
+      "position": [
+        768,
+        256,
+        224
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ]
+    },
+    {
+      "form_id": "0100082E",
+      "base": "000491C5",
+      "position": [
+        768,
+        768,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "form_id": "0100082F",
+      "base": "000491C5",
+      "position": [
+        768,
+        768,
+        224
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ]
+    },
+    {
+      "form_id": "01000830",
+      "base": "0004A5C1",
+      "position": [
+        -896,
+        928,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "form_id": "01000831",
+      "base": "0004A5C1",
+      "position": [
+        -896,
+        -928,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        3.141592653589793
+      ]
+    },
+    {
+      "form_id": "01000832",
+      "base": "0004A5C1",
+      "position": [
+        928,
+        -896,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        -1.5707963267948966
+      ]
+    },
+    {
+      "form_id": "01000833",
+      "base": "0004A5C1",
+      "position": [
+        -928,
+        -896,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        1.5707963267948966
+      ]
+    },
+    {
+      "form_id": "01000834",
+      "base": "0004A5C1",
+      "position": [
+        -640,
+        928,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "form_id": "01000835",
+      "base": "0004A5C1",
+      "position": [
+        -640,
+        -928,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        3.141592653589793
+      ]
+    },
+    {
+      "form_id": "01000836",
+      "base": "0004A5C1",
+      "position": [
+        928,
+        -640,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        -1.5707963267948966
+      ]
+    },
+    {
+      "form_id": "01000837",
+      "base": "0004A5C1",
+      "position": [
+        -928,
+        -640,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        1.5707963267948966
+      ]
+    },
+    {
+      "form_id": "01000838",
+      "base": "0004A5C1",
+      "position": [
+        -384,
+        928,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "form_id": "01000839",
+      "base": "0004A5C1",
+      "position": [
+        -384,
+        -928,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        3.141592653589793
+      ]
+    },
+    {
+      "form_id": "0100083A",
+      "base": "0004A5C1",
+      "position": [
+        928,
+        -384,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        -1.5707963267948966
+      ]
+    },
+    {
+      "form_id": "0100083B",
+      "base": "0004A5C1",
+      "position": [
+        -928,
+        -384,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        1.5707963267948966
+      ]
+    },
+    {
+      "form_id": "0100083C",
+      "base": "0004A5C1",
+      "position": [
+        -128,
+        928,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "form_id": "0100083D",
+      "base": "0004A5C1",
+      "position": [
+        -128,
+        -928,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        3.141592653589793
+      ]
+    },
+    {
+      "form_id": "0100083E",
+      "base": "0004A5C1",
+      "position": [
+        928,
+        -128,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        -1.5707963267948966
+      ]
+    },
+    {
+      "form_id": "0100083F",
+      "base": "0004A5C1",
+      "position": [
+        -928,
+        -128,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        1.5707963267948966
+      ]
+    },
+    {
+      "form_id": "01000840",
+      "base": "0004A5C1",
+      "position": [
+        128,
+        928,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "form_id": "01000841",
+      "base": "0004A5C1",
+      "position": [
+        128,
+        -928,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        3.141592653589793
+      ]
+    },
+    {
+      "form_id": "01000842",
+      "base": "0004A5C1",
+      "position": [
+        928,
+        128,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        -1.5707963267948966
+      ]
+    },
+    {
+      "form_id": "01000843",
+      "base": "0004A5C1",
+      "position": [
+        -928,
+        128,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        1.5707963267948966
+      ]
+    },
+    {
+      "form_id": "01000844",
+      "base": "0004A5C1",
+      "position": [
+        384,
+        928,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "form_id": "01000845",
+      "base": "0004A5C1",
+      "position": [
+        384,
+        -928,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        3.141592653589793
+      ]
+    },
+    {
+      "form_id": "01000846",
+      "base": "0004A5C1",
+      "position": [
+        928,
+        384,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        -1.5707963267948966
+      ]
+    },
+    {
+      "form_id": "01000847",
+      "base": "0004A5C1",
+      "position": [
+        -928,
+        384,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        1.5707963267948966
+      ]
+    },
+    {
+      "form_id": "01000848",
+      "base": "0004A5C1",
+      "position": [
+        640,
+        928,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "form_id": "01000849",
+      "base": "0004A5C1",
+      "position": [
+        640,
+        -928,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        3.141592653589793
+      ]
+    },
+    {
+      "form_id": "0100084A",
+      "base": "0004A5C1",
+      "position": [
+        928,
+        640,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        -1.5707963267948966
+      ]
+    },
+    {
+      "form_id": "0100084B",
+      "base": "0004A5C1",
+      "position": [
+        -928,
+        640,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        1.5707963267948966
+      ]
+    },
+    {
+      "form_id": "0100084C",
+      "base": "0004A5C1",
+      "position": [
+        896,
+        928,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "form_id": "0100084D",
+      "base": "0004A5C1",
+      "position": [
+        896,
+        -928,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        3.141592653589793
+      ]
+    },
+    {
+      "form_id": "0100084E",
+      "base": "0004A5C1",
+      "position": [
+        928,
+        896,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        -1.5707963267948966
+      ]
+    },
+    {
+      "form_id": "0100084F",
+      "base": "0004A5C1",
+      "position": [
+        -928,
+        896,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        1.5707963267948966
+      ]
+    },
+    {
+      "form_id": "01000850",
+      "base": "000517B0",
+      "position": [
+        -512,
+        -512,
+        170
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "form_id": "01000851",
+      "base": "000517B0",
+      "position": [
+        512,
+        -512,
+        170
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "form_id": "01000852",
+      "base": "000517B0",
+      "position": [
+        -512,
+        512,
+        170
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "form_id": "01000853",
+      "base": "000517B0",
+      "position": [
+        512,
+        512,
+        170
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "form_id": "01000854",
+      "base": "000517B0",
+      "position": [
+        0,
+        0,
+        170
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "dancer": {
+    "npc_base": "01000805",
+    "idle": "01000806",
+    "npc_reference": "01000807",
+    "animation_path": "Actors\\Character\\Animations\\FAPLab\\FAPDance.hkx",
+    "script": "FAPLabDancer.pex",
+    "female": true,
+    "position": [
+      170,
+      100,
+      4
+    ],
+    "replay_seconds": 8.0
+  },
+  "preserved_ck_visibility": {
+    "plugin_sha256": "6aeff47543c6e51394ef604f7bc7341df0541467d4dd43d7577903b116c7d0eb",
+    "uvd_sha256": "a62c42121437a8e6b479290bada0cf53c001a832c8be37b0b8f685546486e3f0",
+    "reason": "Identical static geometry and CELL settings; only a dynamic NPC was added"
+  },
+  "script": "FAPLabNPC.pex",
+  "validation": "structural record and subrecord round trip passed; CK and runtime pending",
+  "limitations": [
+    "No navmesh; actor remains on its test stage.",
+    "No runtime playback observation yet.",
+    "The dynamic idle request uses the existing human RaiderRootBehavior event dyn_ActivationLoop.",
+    "PlayIdle success means graph accepted the request; visual correctness requires observing the NPC."
+  ]
+}

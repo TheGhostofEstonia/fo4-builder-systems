@@ -1,0 +1,56 @@
+{
+  "state": "restored",
+  "pid": null,
+  "cell": "UPTAssetTest",
+  "files": [
+    {
+      "path": "C:\\Users\\taavi\\Documents\\My Games\\Fallout4\\Fallout4.ini",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderEffectWorkshop\\Projects\\TestHallCue\\run8\\profile\\20261205-011707-649eb441\\0.before",
+      "before_sha256": "3905daf4e9d4f8beef1017715d5e24b20c8ab1c24a1a16301f4876d9a9922d9d"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Documents\\My Games\\Fallout4\\Fallout4Custom.ini",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderEffectWorkshop\\Projects\\TestHallCue\\run8\\profile\\20261205-011707-649eb441\\1.before",
+      "before_sha256": "115ca01b30416186c4d5d4df635ce56f8dd5eda63031c95151e89ba8c7ec25cf"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Documents\\My Games\\Fallout4\\Fallout4Prefs.ini",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderEffectWorkshop\\Projects\\TestHallCue\\run8\\profile\\20261205-011707-649eb441\\2.before",
+      "before_sha256": "60f2502ebbef70471dc356493880b7160850ed8ba5381b22631bbe14c19929c0"
+    },
+    {
+      "path": "C:\\Users\\taavi\\AppData\\Local\\Fallout4\\Plugins.txt",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderEffectWorkshop\\Projects\\TestHallCue\\run8\\profile\\20261205-011707-649eb441\\3.before",
+      "before_sha256": "4232d9f9d037501a68ebdc298bf20bd96f2ed43829ba469e9b7d9cf78886d213"
+    },
+    {
+      "path": "C:\\Users\\taavi\\AppData\\Local\\Fallout4\\loadorder.txt",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderEffectWorkshop\\Projects\\TestHallCue\\run8\\profile\\20261205-011707-649eb441\\4.before",
+      "before_sha256": "d2e2617597331c4ec64c7023d00c93f2a82312a906d34ca7e4492a0658d47fef"
+    }
+  ],
+  "started": 1796426227.2954578,
+  "journal": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderEffectWorkshop\\Projects\\TestHallCue\\run8\\profile\\20261205-011707-649eb441\\session.json",
+  "runtime_verified": false,
+  "preflight": {
+    "game": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4",
+    "executable_exists": true,
+    "game_version": "1.11.240.0",
+    "running_game_pids": [],
+    "f4se_loader_installed": true,
+    "version_named_address_library_files": [
+      "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\F4SE\\Plugins\\version-1-11-240-0.bin"
+    ],
+    "test_launch": "Fallout4.exe directly; F4SE loader is not invoked",
+    "note": "Version-file inventory is diagnostic, not proof of mod compatibility. The test profile uses only explicitly selected plugins and their masters."
+  },
+  "plugin_selection": "ini-test-files",
+  "plugins": [
+    "Fallout4.esm",
+    "000UPT_AssetTest.esp",
+    "UPTFX_VariationLab.esp",
+    "UPTFX_TestHallCue.esp"
+  ],
+  "settings": "C:\\Users\\taavi\\Documents\\My Games\\Fallout4",
+  "restored_at": 1796426305.613062
+}

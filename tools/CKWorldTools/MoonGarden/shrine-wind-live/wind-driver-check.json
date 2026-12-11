@@ -1,0 +1,100 @@
+{
+  "instance": "370576-01DD84D254CB6FD1",
+  "cell": "0x07000800",
+  "version": "1.2.0",
+  "installedDllSHA256": "9ddc8ee9667d3a395c56aaf85d778882dbbb70dd246359b663a0036fbbfc4a54",
+  "installedEspSHA256": "05735d676a273ddb6bf747bfb829b7d7e59a768e87977ed51379f82e78af2b63",
+  "evidence": "wind-driver-first95s.csv",
+  "evidenceSHA256": "786ddbd2111c5cdcb9fbff0d0685901f9ef2ecbdebf94c2f234ecdc520523732",
+  "visit": 1,
+  "mode": "natural",
+  "activeSeconds": [
+    0.0,
+    94.9189
+  ],
+  "uptimeMs": [
+    82699406,
+    82794328
+  ],
+  "sampleRateHz": 4.583,
+  "expectedRegistrationFromInstalledPlugin": {
+    "cherries": 16,
+    "currents": 16,
+    "gustReaches": 4,
+    "plants": 691,
+    "sprucePivots": 465,
+    "grassPivots": 99,
+    "flowerPivots": 437
+  },
+  "liveLoadedCountsEverySample": {
+    "cherries": 16,
+    "currents": 16,
+    "gustReaches": 4,
+    "plants": 691,
+    "sprucePivots": 465,
+    "grassPivots": 99,
+    "flowerPivots": 437
+  },
+  "plantsByType": {
+    "spruce": 155,
+    "flower": 437,
+    "grass": 99
+  },
+  "windDirectionXY": [
+    [
+      0.841178,
+      0.540758
+    ]
+  ],
+  "events": [
+    {
+      "event": 1,
+      "firstObservedSeconds": 7.10414,
+      "peakEnvelope": 1.0,
+      "peakStrength": 0.95684,
+      "firstObservedBurstSeconds": 8.22116,
+      "calmAfterPeak": true
+    },
+    {
+      "event": 2,
+      "firstObservedSeconds": 42.0959,
+      "peakEnvelope": 0.999919,
+      "peakStrength": 0.992944,
+      "firstObservedBurstSeconds": 43.3262,
+      "calmAfterPeak": true
+    },
+    {
+      "event": 3,
+      "firstObservedSeconds": 84.1755,
+      "peakEnvelope": 0.99992,
+      "peakStrength": 0.928026,
+      "firstObservedBurstSeconds": 85.2303,
+      "calmAfterPeak": true
+    }
+  ],
+  "observedOnsetIntervalsSeconds": [
+    34.992,
+    42.08
+  ],
+  "maxSamplingGapSeconds": 0.348,
+  "nativeUpdateMicroseconds": {
+    "samples": 436,
+    "median": 929.0,
+    "p95": 1746.5,
+    "p99": 2118.8,
+    "max": 2580
+  },
+  "nativeUpdateMicrosecondsAfterFirstSecond": {
+    "samples": 431,
+    "median": 929,
+    "p95": 1718.5,
+    "p99": 2085.5,
+    "max": 2580
+  },
+  "entryFirstSampleMicroseconds": 2111,
+  "rootsUpdatedPerSample": [
+    32,
+    727
+  ],
+  "measurementScope": "Game-thread scenery CPU through scene graph update and probe counting, sampled at the diagnostic rate. Includes discovery on overlapping ticks. Excludes GPU, frame time, logging I/O and work in other systems."
+}

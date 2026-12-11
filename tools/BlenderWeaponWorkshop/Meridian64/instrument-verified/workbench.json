@@ -1,0 +1,13 @@
+{
+  "cell": "UPTAssetTest",
+  "session": "238796-01DD84B65E9D2D3A",
+  "carriedWeapons": [
+    "UPTW_Meridian64"
+  ],
+  "menus": [
+    "CursorMenu",
+    "ExamineMenu",
+    "HUDMenu",
+    "VignetteMenu"
+  ]
+}

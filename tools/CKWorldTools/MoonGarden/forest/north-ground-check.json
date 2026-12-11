@@ -1,0 +1,23 @@
+{
+  "north": {
+    "dryMetreSamples": 6699,
+    "withinOneMetrePct": 99.99,
+    "medianMetres": 0.14,
+    "p95Metres": 0.52,
+    "maximumMetres": 1.03
+  },
+  "middle": {
+    "dryMetreSamples": 1039,
+    "withinOneMetrePct": 100.0,
+    "medianMetres": 0.12,
+    "p95Metres": 0.41,
+    "maximumMetres": 0.95
+  },
+  "centre": {
+    "dryMetreSamples": 387,
+    "withinOneMetrePct": 100.0,
+    "medianMetres": 0.12,
+    "p95Metres": 0.34,
+    "maximumMetres": 0.88
+  }
+}

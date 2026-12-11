@@ -1,0 +1,23 @@
+{
+  "id": "69",
+  "slug": "69_neglected_parquet_flooring",
+  "prompt": "Use case: photorealistic-natural. Original hyperrealistic game-material BASE COLOR texture of neglected 1950s industrial-office parquet flooring. Square 2048x2048 straight-on orthographic planar surface filling every edge, repeating herringbone blocks of narrow medium oak strips, warm brown and desaturated honey timber grain, faded patchy old varnish, blackened narrow joints, damp tide marks and occasional lifted split edges. Dense real wood microstructure and restrained uneven aging; grounded retrofuturistic Fallout 1 industrial palette without copied assets. Diffuse color only with uniform flat neutral illumination, no perspective or room, no cast shadows or reflections, no text or logo or border, no collage. Repeating pattern must align at image edges; keep all blocks physically coherent rather than random disconnected pieces.",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1f070-051a-7ac3-911f-6f7ade05ca87\\exec-725ba9da-394b-4c92-b2a6-ddff1eaeddd4.png",
+  "saved_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials_expansion58\\artwork\\69.png",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "engine": "built-in image_gen.imagegen",
+  "native_artwork_unchanged": true,
+  "mode": "RGB",
+  "alpha_range": null,
+  "transparent_background_requested": false,
+  "review": "Visually inspected for material identity, texture composition and major generation errors.",
+  "delivery_resolution": [
+    2048,
+    2048
+  ],
+  "resampling_required": true,
+  "sha256": "4b86eef1e55dcfc9bfea9317366b6b950eb5374432b340d2e073d8ab32312b37"
+}

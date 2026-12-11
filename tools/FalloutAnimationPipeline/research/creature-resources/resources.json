@@ -1,0 +1,883 @@
+{
+  "source_directory": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial",
+  "files": [
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Files\\CharacterController.xml",
+      "bytes": 794,
+      "sha256": "de86c41f703a11f346685e33bf5e85c69209bd61cdc8722f01e545f1b6eb321b",
+      "xml_root": "hkparam",
+      "havok_classes": [
+        "hkbCharacterControllerSetup",
+        "hkbRigidBodySetup",
+        "hkbShapeSetup"
+      ]
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Files\\CharacterProject.xml",
+      "bytes": 1756,
+      "sha256": "f99f3982b1cf30f10a0f0f85bc148b18de1a38cf8433e82591954751b7274e17",
+      "xml_root": "hkpackfile",
+      "havok_classes": [
+        "hkRootLevelContainer",
+        "hkbProjectData",
+        "hkbProjectStringData"
+      ]
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Files\\ExportConfiguration.hko",
+      "bytes": 22314,
+      "sha256": "bca0efa2a70acbb6a72e505d31feddc5e1f0fa43acacd7ae1e4434a80cd27bc9"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Files\\HavokBehaviorPatcher_1.3.2\\Documentation.pdf",
+      "bytes": 705057,
+      "sha256": "656f27004cc9729404c2bb7beb47b6c502dc525a6ce8f64aa48c935485e5fd96",
+      "pages": 7
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Files\\HavokBehaviorPatcher_1.3.2\\HavokBehaviorPatcher.exe",
+      "bytes": 15530496,
+      "sha256": "eaf88d953296bb16db2177be08202e8c552a07af48ebc614929c7aef73f7cc4c"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Files\\HavokBehaviorPatcher_1.3.2\\Sample\\Sample 1\\Behavior.xml",
+      "bytes": 28413,
+      "sha256": "8513a87bf3564b319a889f8dd9579092916916db5e204e4a419baf9b5958cf09",
+      "xml_root": "hkpackfile",
+      "havok_classes": [
+        "hkRootLevelContainer",
+        "hkbBehaviorGraph",
+        "hkbBehaviorGraphData",
+        "hkbBehaviorGraphStringData",
+        "hkbBlenderGenerator",
+        "hkbBlenderGeneratorChild",
+        "hkbBlendingTransitionEffect",
+        "hkbModifierGenerator",
+        "hkbModifierList",
+        "hkbReferencePoseGenerator",
+        "hkbStateMachine",
+        "hkbStateMachineStateInfo",
+        "hkbStateMachineTransitionInfoArray",
+        "hkbVariableValueSet"
+      ]
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Files\\HavokBehaviorPatcher_1.3.2\\Sample\\Sample 1\\Patches\\LeftBarrelDampeningModifier.xml",
+      "bytes": 3642,
+      "sha256": "fb5a89c3c811691b8185310570c3df7825e7ff37969a57b45cdfc286c3f513e0",
+      "xml_root": "replacement",
+      "havok_classes": [
+        "hkbDampingModifier",
+        "hkbVariableBindingSet"
+      ]
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Files\\HavokBehaviorPatcher_1.3.2\\Sample\\Sample 1\\Patches\\LeftBarrelHeatGenerator.xml",
+      "bytes": 2328,
+      "sha256": "02c6acb62478e7508ff190245e09dab0f240e11b16fa8defa61c17a80e00d2d3",
+      "xml_root": "replacement",
+      "havok_classes": [
+        "BGSGamebryoSequenceGenerator",
+        "hkbVariableBindingSet"
+      ]
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Files\\HavokBehaviorPatcher_1.3.2\\Sample\\Sample 1\\Patches\\LeftCoolStateVariables.xml",
+      "bytes": 4646,
+      "sha256": "645514a92f26fdbe0300cf313ea9907c5cad968d33427c25eff5d3d33ff3484f",
+      "xml_root": "replacement",
+      "havok_classes": [
+        "BSAssignVariablesModifier",
+        "hkbVariableBindingSet"
+      ]
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Files\\HavokBehaviorPatcher_1.3.2\\Sample\\Sample 1\\Patches\\LeftHotStateVariables.xml",
+      "bytes": 4643,
+      "sha256": "4463080c03458d8d3657e77fe9041829c3a2017903aacd17d5dd208a8c29a510",
+      "xml_root": "replacement",
+      "havok_classes": [
+        "BSAssignVariablesModifier",
+        "hkbVariableBindingSet"
+      ]
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Files\\HavokBehaviorPatcher_1.3.2\\Sample\\Sample 1\\Patches\\userData.txt",
+      "bytes": 20,
+      "sha256": "7ad0194686fc4be7b677c02b2a2dee6f0bf0eec9d9921170191a251c377a4ac2"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Files\\HavokBehaviorPatcher_1.3.2\\Sample\\Sample 2\\Behavior.xml",
+      "bytes": 145263,
+      "sha256": "77c139c2efe57a53b820ce55a609618d45fdfe85d8024e304086ff471c8883f8",
+      "xml_root": "hkpackfile",
+      "havok_classes": [
+        "hkRootLevelContainer",
+        "hkbBehaviorGraph",
+        "hkbBehaviorGraphData",
+        "hkbBehaviorGraphStringData",
+        "hkbBlenderGenerator",
+        "hkbBlenderGeneratorChild",
+        "hkbBlendingTransitionEffect",
+        "hkbBoneIndexArray",
+        "hkbBoneWeightArray",
+        "hkbClipGenerator",
+        "hkbClipTriggerArray",
+        "hkbGeneratorTransitionEffect",
+        "hkbModifierGenerator",
+        "hkbModifierList",
+        "hkbPoweredRagdollControlsModifier",
+        "hkbStateMachine",
+        "hkbStateMachineEventPropertyArray",
+        "hkbStateMachineStateInfo",
+        "hkbStateMachineTransitionInfoArray",
+        "hkbStringEventPayload",
+        "hkbVariableBindingSet",
+        "hkbVariableValueSet"
+      ]
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Files\\HavokBehaviorPatcher_1.3.2\\Sample\\Sample 2\\Patches\\AimHeading_DirectAt.xml",
+      "bytes": 11292,
+      "sha256": "fe0ee29d01d27d14df6288d12dd7078b9ce807defa01b0058a4a83064daa7306",
+      "xml_root": "replacement",
+      "havok_classes": [
+        "BSDirectAtModifier",
+        "hkbVariableBindingSet"
+      ]
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Files\\HavokBehaviorPatcher_1.3.2\\Sample\\Sample 2\\Patches\\AimPitch_DirectAt.xml",
+      "bytes": 10684,
+      "sha256": "7e0bf19c9002a5d3cad2ac1b89349f61b3c0de977e7a802eac74e38e239f485b",
+      "xml_root": "replacement",
+      "havok_classes": [
+        "BSDirectAtModifier",
+        "hkbVariableBindingSet"
+      ]
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Files\\HavokBehaviorPatcher_1.3.2\\Sample\\Sample 2\\Patches\\CharacterProperties.xml",
+      "bytes": 2006,
+      "sha256": "4e2aaf99c420dd04a4713f7575dfe915c05dc0cb65f00205c3adf44d8f2400b9",
+      "xml_root": "charactervariables",
+      "havok_classes": [
+        "hkbRoleAttribute"
+      ]
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Files\\HavokBehaviorPatcher_1.3.2\\Sample\\Sample 2\\Patches\\IsAttackReady_IsActive.xml",
+      "bytes": 2277,
+      "sha256": "3ab141a25f7649f7a41fbe54ce41f3bdbe38ed26825381753f829bc39530e5d1",
+      "xml_root": "replacement",
+      "havok_classes": [
+        "BSIsActiveModifier",
+        "hkbVariableBindingSet"
+      ]
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Files\\HavokBehaviorPatcher_1.3.2\\Sample\\Sample 2\\Patches\\SetAimPitchCurrent_AssignVariablesModifier.xml",
+      "bytes": 4818,
+      "sha256": "ee7a556fe6c5014cb204baa978f4ac210f9cb80a199dff23aa4235962cff0a58",
+      "xml_root": "replacement",
+      "havok_classes": [
+        "BSAssignVariablesModifier",
+        "hkbVariableBindingSet"
+      ]
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Files\\HavokBehaviorPatcher_1.3.2\\Sample\\Sample 2\\Patches\\userData.txt",
+      "bytes": 111,
+      "sha256": "81f3526840f4b03444ead57a0d7063167baf13477bb05aee750db185c3daacca"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Files\\HKX Pack\\hkxpack-cli.jar",
+      "bytes": 2963544,
+      "sha256": "36365a615d1635715e7c07a110f1dce051efc6bb0a6897cd5954462c358bc0c4"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Files\\HKX Pack\\hkxpack-core.jar",
+      "bytes": 612496,
+      "sha256": "a1141cd7e6b6abc4e1f656cd25fc6d07e6649d976013b3139356eca5829c89bd"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\New Creatures - 01 Skeleton.pdf",
+      "bytes": 2345595,
+      "sha256": "20e77e089abad341653d77a095ef0ef210b398f2013b5f6518f2e0944408d315",
+      "pages": 29
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\New Creatures - 02 Behaviors.pdf",
+      "bytes": 2119106,
+      "sha256": "fe534e4aa30fe57f86da28b9676068397261a6a57843a90531176dec991fc08f",
+      "pages": 25
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\New Creatures - 03 Integration in CK.pdf",
+      "bytes": 3674290,
+      "sha256": "3becae62d8d3d969d59b06bc3ca5a2b670a5dcbec5bb12d88fd0f808fdf6784e",
+      "pages": 35
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\ExampleRootBehavior.xml",
+      "bytes": 40999,
+      "sha256": "30d8f5b5acedcae1b160b455ca3c6ccb63db140af45477df72288768e38b2d5a",
+      "xml_root": "hkpackfile",
+      "havok_classes": [
+        "BSBehaviorGraphSwapGenerator",
+        "hkRootLevelContainer",
+        "hkbBehaviorGraph",
+        "hkbBehaviorGraphData",
+        "hkbBehaviorGraphStringData",
+        "hkbBlendingTransitionEffect",
+        "hkbBoneIndexArray",
+        "hkbBoneWeightArray",
+        "hkbModifierGenerator",
+        "hkbPoweredRagdollControlsModifier",
+        "hkbReferencePoseGenerator",
+        "hkbStateMachine",
+        "hkbStateMachineEventPropertyArray",
+        "hkbStateMachineStateInfo",
+        "hkbStateMachineTransitionInfoArray",
+        "hkbVariableValueSet"
+      ]
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Seeker Mine\\Export\\Animations\\Explode.hkt",
+      "bytes": 2896,
+      "sha256": "0b3f2b55421c166d53b723a7e18cba99ea0f99e101b541c1f35a6cca8bb9c565"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Seeker Mine\\Export\\Animations\\Forward.hkt",
+      "bytes": 5574,
+      "sha256": "30fc4ac4ccf0100b2967024ebbad645b4bd14f08b2b2690b3efc1dab46805d53"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Seeker Mine\\Export\\Animations\\Forward_Fast.hkt",
+      "bytes": 5574,
+      "sha256": "8ecbfbfb576590d62a0e4c75532932ea5cefa0f6e542bb68c788965194959da7"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Seeker Mine\\Export\\Animations\\Forward_Fast_Left.hkt",
+      "bytes": 5590,
+      "sha256": "720280ac1f9e0271552acfa36833aaccef5eb81af2e7d94e63ceb33c1a1a1c3d"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Seeker Mine\\Export\\Animations\\Forward_Fast_Right.hkt",
+      "bytes": 5590,
+      "sha256": "db11faeab755187327a358508d11a4ba8d021f59e3dae80bcff682f2a5965ed5"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Seeker Mine\\Export\\Animations\\Forward_Left.hkt",
+      "bytes": 5590,
+      "sha256": "2773862375f61fc65aa6883a5e9ca7275718c1785d5cc8affe320eb2d4456e6c"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Seeker Mine\\Export\\Animations\\Forward_Right.hkt",
+      "bytes": 5590,
+      "sha256": "eca605cbda5b1c57d6f7108f38cd5d8970bb9f87f4d765ab285d433f0f9c2a56"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Seeker Mine\\Export\\Animations\\Idle.hkt",
+      "bytes": 2841,
+      "sha256": "d5854caf2cedd4ce524ea60467aa2987e6a4a91ec05eb20d3cf8336f557bed07"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Seeker Mine\\Export\\Animations\\Left.hkt",
+      "bytes": 12075,
+      "sha256": "ff4d4414e912f375eb1c85c36ac8edd1c5d1c995694eb92a8751bd08e6ff878c"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Seeker Mine\\Export\\Animations\\Left_180.hkt",
+      "bytes": 12011,
+      "sha256": "7f2df2bd856a3665a94bd9d7ab85ac74b187568778ca42341ce9971437f863ac"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Seeker Mine\\Export\\Animations\\Right.hkt",
+      "bytes": 3845,
+      "sha256": "5b439533a9cf0c40bc7365b1a7636464d972ed961c3c53d94890f0ff64cfabea"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Seeker Mine\\Export\\Animations\\Right_180.hkt",
+      "bytes": 12011,
+      "sha256": "6fc7cc21ed48e76960ababaa8252ea51393755a7a9c2e1c5e6dc76bbb0a0e3a4"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Seeker Mine\\Export\\Behaviors\\SeekerMineCoreBehavior.hkt",
+      "bytes": 8314,
+      "sha256": "cc63fa5dad22cbceca41bb3ba48867ca32827b98d46f44590551bce57ee4eeab"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Seeker Mine\\Export\\Behaviors\\SeekerMineCoreBehavior.xml",
+      "bytes": 167090,
+      "sha256": "27331b1c41836763749c8ee3d83f56254af38ff97e71b914874e67ca8f31e507",
+      "xml_root": "hkpackfile",
+      "havok_classes": [
+        "hkRootLevelContainer",
+        "hkbBehaviorGraph",
+        "hkbBehaviorGraphData",
+        "hkbBehaviorGraphStringData",
+        "hkbBlenderGenerator",
+        "hkbBlenderGeneratorChild",
+        "hkbBlendingTransitionEffect",
+        "hkbClipGenerator",
+        "hkbClipTriggerArray",
+        "hkbModifierGenerator",
+        "hkbModifierList",
+        "hkbStateMachine",
+        "hkbStateMachineEventPropertyArray",
+        "hkbStateMachineStateInfo",
+        "hkbStateMachineTransitionInfoArray",
+        "hkbStringEventPayload",
+        "hkbVariableBindingSet",
+        "hkbVariableValueSet"
+      ]
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Seeker Mine\\Export\\Behaviors\\SeekerMineRootBehavior.hkt",
+      "bytes": 4698,
+      "sha256": "f9f8237eb71109f3635fab046edaddd173fa0212765919e8974546a71e0ed1c6"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Seeker Mine\\Export\\Behaviors\\SeekerMineRootBehavior.xml",
+      "bytes": 23065,
+      "sha256": "690eefd58d186416b6c6e8dd18ca051d3f5bceb477a9438c0ef9994c0db1ef7c",
+      "xml_root": "hkpackfile",
+      "havok_classes": [
+        "hkRootLevelContainer",
+        "hkbBehaviorGraph",
+        "hkbBehaviorGraphData",
+        "hkbBehaviorGraphStringData",
+        "hkbBlendingTransitionEffect",
+        "hkbBoneIndexArray",
+        "hkbBoneWeightArray",
+        "hkbModifierGenerator",
+        "hkbPoweredRagdollControlsModifier",
+        "hkbReferencePoseGenerator",
+        "hkbStateMachine",
+        "hkbStateMachineEventPropertyArray",
+        "hkbStateMachineStateInfo",
+        "hkbStateMachineTransitionInfoArray",
+        "hkbStringEventPayload",
+        "hkbVariableValueSet"
+      ]
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Seeker Mine\\Export\\CharacterAssets\\Skeleton.hkt",
+      "bytes": 643590,
+      "sha256": "5a023ca5c15d713a92b2171361a9307361d03d44162118204377258e521fd287"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Seeker Mine\\Export\\Characters\\SeekerMineCharacter.hkt",
+      "bytes": 3166,
+      "sha256": "8761b6d238830914250028353e3d06709ee4da3e44cb4fc3783915f4b7d6721d"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Seeker Mine\\Export\\Characters\\SeekerMineCharacter.xml",
+      "bytes": 6228,
+      "sha256": "15425b36f1e56eff3cf319f08fa3de803d740d9121d208efcda13e8a630cfda5",
+      "xml_root": "hkpackfile",
+      "havok_classes": [
+        "hkRootLevelContainer",
+        "hkbCharacterData",
+        "hkbCharacterStringData",
+        "hkbMirroredSkeletonInfo",
+        "hkbVariableValueSet",
+        "hkpCharacterRigidBodyCinfo"
+      ]
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Seeker Mine\\Export\\SeekerMineProject.hkt",
+      "bytes": 997,
+      "sha256": "95e1ffcc20a36cedf9bb4b412ea1422d7e70a6a596d8f082f1ac46cce6fe02f8"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Seeker Mine\\Export\\SeekerMineProject.xml",
+      "bytes": 2455,
+      "sha256": "4f0869816e8252106b259f3600c033ef610e5b58d59c87bd5617b5c57f88d175",
+      "xml_root": "hkpackfile",
+      "havok_classes": [
+        "hkRootLevelContainer",
+        "hkbProjectData",
+        "hkbProjectStringData"
+      ]
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Seeker Mine\\Patches\\Core\\IsAnimationDriven_IsActive.xml",
+      "bytes": 2288,
+      "sha256": "d861de148b5aed97697e2384730e2017b758b10f4b954285a356e68fa38e655f",
+      "xml_root": "replacement",
+      "havok_classes": [
+        "BSIsActiveModifier",
+        "hkbVariableBindingSet"
+      ]
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Seeker Mine\\Patches\\Core\\IsAttackReady_IsActive.xml",
+      "bytes": 2277,
+      "sha256": "3ab141a25f7649f7a41fbe54ce41f3bdbe38ed26825381753f829bc39530e5d1",
+      "xml_root": "replacement",
+      "havok_classes": [
+        "BSIsActiveModifier",
+        "hkbVariableBindingSet"
+      ]
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Seeker Mine\\Patches\\Core\\userData.txt",
+      "bytes": 24,
+      "sha256": "f5816954727ba82eb23f1d627dabb95fea5688f43ed30333a503b2c3f3f3a0ea"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Seeker Mine\\Patches\\Root\\BSBehaviorGraphSwapGenerator.xml",
+      "bytes": 1026,
+      "sha256": "aa5f3a794c8f3d08a5c4d051e397eb033b33684444b18b33edbf63c09966ceb7",
+      "xml_root": "replacement",
+      "havok_classes": [
+        "BSBehaviorGraphSwapGenerator"
+      ]
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Seeker Mine\\SeekerMineCoreBehavior\\Animations\\Explode.hkt",
+      "bytes": 2896,
+      "sha256": "0b3f2b55421c166d53b723a7e18cba99ea0f99e101b541c1f35a6cca8bb9c565"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Seeker Mine\\SeekerMineCoreBehavior\\Animations\\Forward.hkt",
+      "bytes": 5574,
+      "sha256": "30fc4ac4ccf0100b2967024ebbad645b4bd14f08b2b2690b3efc1dab46805d53"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Seeker Mine\\SeekerMineCoreBehavior\\Animations\\Forward_Fast.hkt",
+      "bytes": 5574,
+      "sha256": "8ecbfbfb576590d62a0e4c75532932ea5cefa0f6e542bb68c788965194959da7"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Seeker Mine\\SeekerMineCoreBehavior\\Animations\\Forward_Fast_Left.hkt",
+      "bytes": 5590,
+      "sha256": "720280ac1f9e0271552acfa36833aaccef5eb81af2e7d94e63ceb33c1a1a1c3d"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Seeker Mine\\SeekerMineCoreBehavior\\Animations\\Forward_Fast_Right.hkt",
+      "bytes": 5590,
+      "sha256": "db11faeab755187327a358508d11a4ba8d021f59e3dae80bcff682f2a5965ed5"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Seeker Mine\\SeekerMineCoreBehavior\\Animations\\Forward_Left.hkt",
+      "bytes": 5590,
+      "sha256": "2773862375f61fc65aa6883a5e9ca7275718c1785d5cc8affe320eb2d4456e6c"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Seeker Mine\\SeekerMineCoreBehavior\\Animations\\Forward_Right.hkt",
+      "bytes": 5590,
+      "sha256": "eca605cbda5b1c57d6f7108f38cd5d8970bb9f87f4d765ab285d433f0f9c2a56"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Seeker Mine\\SeekerMineCoreBehavior\\Animations\\Idle.hkt",
+      "bytes": 2841,
+      "sha256": "d5854caf2cedd4ce524ea60467aa2987e6a4a91ec05eb20d3cf8336f557bed07"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Seeker Mine\\SeekerMineCoreBehavior\\Animations\\Left.hkt",
+      "bytes": 12075,
+      "sha256": "ff4d4414e912f375eb1c85c36ac8edd1c5d1c995694eb92a8751bd08e6ff878c"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Seeker Mine\\SeekerMineCoreBehavior\\Animations\\Left_180.hkt",
+      "bytes": 12011,
+      "sha256": "7f2df2bd856a3665a94bd9d7ab85ac74b187568778ca42341ce9971437f863ac"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Seeker Mine\\SeekerMineCoreBehavior\\Animations\\Right.hkt",
+      "bytes": 3845,
+      "sha256": "5b439533a9cf0c40bc7365b1a7636464d972ed961c3c53d94890f0ff64cfabea"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Seeker Mine\\SeekerMineCoreBehavior\\Animations\\Right_180.hkt",
+      "bytes": 12011,
+      "sha256": "6fc7cc21ed48e76960ababaa8252ea51393755a7a9c2e1c5e6dc76bbb0a0e3a4"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Seeker Mine\\SeekerMineCoreBehavior\\Behaviors\\SeekerMineCoreBehavior.hkb",
+      "bytes": 319952,
+      "sha256": "1bb68be311835de393ff3e5914bd5291f9a0e58bb5ee8b6269d781e19c203a15"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Seeker Mine\\SeekerMineCoreBehavior\\CharacterAssets\\Skeleton.hkt",
+      "bytes": 643567,
+      "sha256": "be7ca12963b44f42d9de8353531a0fc1c893d2c02a6988457bf1fc28b9807268"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Seeker Mine\\SeekerMineCoreBehavior\\Characters\\SeekerMineCharacter.hkc",
+      "bytes": 9718,
+      "sha256": "2e4563ff6d7cbe12ff60c47a3286b361a312dd23fbf0f793fa5aafbe205201d8"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Seeker Mine\\SeekerMineCoreBehavior\\SeekerMineProject.hkp",
+      "bytes": 17007,
+      "sha256": "65b3996c3c383451917c8b8dfa176524959f886cfd9dcccfa540debcc1ecb138"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Seeker Mine\\SeekerMineRootBehavior\\Behaviors\\SeekerMineRootBehavior.hkb",
+      "bytes": 40631,
+      "sha256": "74787e59e19b8b9e6299a236f599912fee7f7d5360bc830e46487503213e2b00"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Seeker Mine\\SeekerMineRootBehavior\\CharacterAssets\\Skeleton.hkt",
+      "bytes": 643567,
+      "sha256": "be7ca12963b44f42d9de8353531a0fc1c893d2c02a6988457bf1fc28b9807268"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Seeker Mine\\SeekerMineRootBehavior\\Characters\\SeekerMineCharacter.hkc",
+      "bytes": 9714,
+      "sha256": "0e30c81b5139090afb2712b344f37f5a502314133e969b9693ba2eccea392bd2"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Seeker Mine\\SeekerMineRootBehavior\\SeekerMineProject.hkp",
+      "bytes": 17007,
+      "sha256": "55272f1616fb3a3e79519f1f6b0a0bd70e76f0c80baebc0f8ad693d12ab0ac28"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Sentry Machinegun Turret\\Export\\Animations\\Attack_Auto.hkt",
+      "bytes": 3712,
+      "sha256": "44dc2a7c8cb81c790ad29fdce0de97edeb08c11275a03e79b23e6b624fde427a"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Sentry Machinegun Turret\\Export\\Animations\\Attack_Idle.hkt",
+      "bytes": 3268,
+      "sha256": "b2de02c97e3fe4e68c827a28181f2011c24855adc45f276a35713b128e939fef"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Sentry Machinegun Turret\\Export\\Animations\\Attack_WindDown.hkt",
+      "bytes": 4185,
+      "sha256": "36b4a3d042bad7c2ec884a9b26c61f1e3bb981ff5f8c8fa204e326ee02549856"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Sentry Machinegun Turret\\Export\\Animations\\Attack_WindUp.hkt",
+      "bytes": 4148,
+      "sha256": "2ad976b36f8f4fbe0e7f5ed99c7544936cc0211e269961e983c2db3f513fb466"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Sentry Machinegun Turret\\Export\\Animations\\Critical_Hit.hkt",
+      "bytes": 4241,
+      "sha256": "fab35d42980b0be828a589f2f7cd0215053e855c653d1ffd7542662300b67d00"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Sentry Machinegun Turret\\Export\\Animations\\Idle.hkt",
+      "bytes": 8127,
+      "sha256": "104869c84907cdfe6a4cf4c2cde10ca117a64d75031e37d77cf7008805627dac"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Sentry Machinegun Turret\\Export\\Animations\\Unconscious.hkt",
+      "bytes": 3225,
+      "sha256": "46a8d707b2065b38e86bc6e9ecf0ea48e961c15720ef789285bf2128b9b2b401"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Sentry Machinegun Turret\\Export\\Behaviors\\SentryTurretCoreBehavior.hkt",
+      "bytes": 6409,
+      "sha256": "0671614419f50a54652c0b1f7037b23bfbb9076d73c1279f10576e85a1379590"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Sentry Machinegun Turret\\Export\\Behaviors\\SentryTurretCoreBehavior.xml",
+      "bytes": 74889,
+      "sha256": "fb65276c1d677725e3d1b6330c24bb9cf8bd876b6361ca24bfa0398e5381d423",
+      "xml_root": "hkpackfile",
+      "havok_classes": [
+        "hkRootLevelContainer",
+        "hkbBehaviorGraph",
+        "hkbBehaviorGraphData",
+        "hkbBehaviorGraphStringData",
+        "hkbBlendingTransitionEffect",
+        "hkbClipGenerator",
+        "hkbClipTriggerArray",
+        "hkbModifierGenerator",
+        "hkbModifierList",
+        "hkbStateMachine",
+        "hkbStateMachineEventPropertyArray",
+        "hkbStateMachineStateInfo",
+        "hkbStateMachineTransitionInfoArray",
+        "hkbStringEventPayload",
+        "hkbVariableBindingSet",
+        "hkbVariableValueSet"
+      ]
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Sentry Machinegun Turret\\Export\\Behaviors\\SentryTurretRootBehavior.hkt",
+      "bytes": 6247,
+      "sha256": "1080199b59de78bd7a3ea0223a8713cfe6354254f012ec102d581c71596cd2e4"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Sentry Machinegun Turret\\Export\\Behaviors\\SentryTurretRootBehavior.xml",
+      "bytes": 53835,
+      "sha256": "91bbaf981665d4ba73b885d2c641c96215a366b6e0644ba5f639712c673ac027",
+      "xml_root": "hkpackfile",
+      "havok_classes": [
+        "hkRootLevelContainer",
+        "hkbBehaviorGraph",
+        "hkbBehaviorGraphData",
+        "hkbBehaviorGraphStringData",
+        "hkbBlendingTransitionEffect",
+        "hkbBoneIndexArray",
+        "hkbBoneWeightArray",
+        "hkbClipGenerator",
+        "hkbClipTriggerArray",
+        "hkbModifierGenerator",
+        "hkbPoweredRagdollControlsModifier",
+        "hkbReferencePoseGenerator",
+        "hkbStateMachine",
+        "hkbStateMachineEventPropertyArray",
+        "hkbStateMachineStateInfo",
+        "hkbStateMachineTransitionInfoArray",
+        "hkbVariableValueSet"
+      ]
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Sentry Machinegun Turret\\Export\\CharacterAssets\\Ragdoll.hkt",
+      "bytes": 44183,
+      "sha256": "78e51a4fd23b85bfb075906016cdb10757885fd1ba9850de037def479093efe2"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Sentry Machinegun Turret\\Export\\CharacterAssets\\Ragdoll.xml",
+      "bytes": 207480,
+      "sha256": "978496c6e0d78b743a342e4efb04e0552da5c42faa9952d07b6534018cddc944",
+      "xml_root": "hkpackfile",
+      "havok_classes": [
+        "hkMemoryResourceContainer",
+        "hkMemoryResourceHandle",
+        "hkRootLevelContainer",
+        "hkaAnimationContainer",
+        "hkaRagdollInstance",
+        "hkaSkeleton",
+        "hkaSkeletonMapper",
+        "hkpConstraintInstance",
+        "hkpConvexVerticesShape",
+        "hkpLimitedHingeConstraintData",
+        "hkpListShape",
+        "hkpMoppBvTreeShape",
+        "hkpMoppCode",
+        "hkpPhysicsData",
+        "hkpPhysicsSystem",
+        "hkpPositionConstraintMotor",
+        "hkpRigidBody",
+        "hkpShapeInfo"
+      ]
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Sentry Machinegun Turret\\Export\\CharacterAssets\\Skeleton.hkt",
+      "bytes": 2175262,
+      "sha256": "f2eb1ca834aa220fc74efbbd80881c48b46ca24c08121b34be60bbc6dd04e8ad"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Sentry Machinegun Turret\\Export\\CharacterAssets\\Skeleton.xml",
+      "bytes": 5055787,
+      "sha256": "042fc26528672ab2174c792701dfd6087cbe58454571fcfcad7edaeb92ad9824",
+      "xml_root": "hkpackfile",
+      "havok_classes": [
+        "hkMemoryResourceContainer",
+        "hkRootLevelContainer",
+        "hkaAnimationContainer",
+        "hkaMeshBinding",
+        "hkaSkeleton",
+        "hkxIndexBuffer",
+        "hkxMaterial",
+        "hkxMesh",
+        "hkxMeshSection",
+        "hkxScene",
+        "hkxVertexBuffer"
+      ]
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Sentry Machinegun Turret\\Export\\Characters\\SentryTurretCharacter.hkt",
+      "bytes": 3142,
+      "sha256": "cdf9969ea0b67f2839a4f728891d48e60de15e5684aa0c3e13644e40a1f73628"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Sentry Machinegun Turret\\Export\\Characters\\SentryTurretCharacter.xml",
+      "bytes": 6860,
+      "sha256": "25e360cca6b3632f76443324b51f9dba09a5e3d3ab77cfe782909e231063f49f",
+      "xml_root": "hkpackfile",
+      "havok_classes": [
+        "hkRootLevelContainer",
+        "hkbCharacterData",
+        "hkbCharacterStringData",
+        "hkbMirroredSkeletonInfo",
+        "hkbVariableValueSet",
+        "hkpCharacterRigidBodyCinfo"
+      ]
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Sentry Machinegun Turret\\Export\\SentryTurretProject.hkt",
+      "bytes": 761,
+      "sha256": "2c61c5b2694304ae14809e051c706a20690131bdc303820dfe89fc98097541ed"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Sentry Machinegun Turret\\Export\\SentryTurretProject.xml",
+      "bytes": 1948,
+      "sha256": "e99f34ce5b75a2d6f1439fc28edbacf1aac6960a3aecfa4cadc591f5c274449a",
+      "xml_root": "hkpackfile",
+      "havok_classes": [
+        "hkRootLevelContainer",
+        "hkbProjectData",
+        "hkbProjectStringData"
+      ]
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Sentry Machinegun Turret\\Patches\\Core\\AimHeading_DirectAt.xml",
+      "bytes": 11292,
+      "sha256": "fe0ee29d01d27d14df6288d12dd7078b9ce807defa01b0058a4a83064daa7306",
+      "xml_root": "replacement",
+      "havok_classes": [
+        "BSDirectAtModifier",
+        "hkbVariableBindingSet"
+      ]
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Sentry Machinegun Turret\\Patches\\Core\\AimPitch_DirectAt.xml",
+      "bytes": 10684,
+      "sha256": "7e0bf19c9002a5d3cad2ac1b89349f61b3c0de977e7a802eac74e38e239f485b",
+      "xml_root": "replacement",
+      "havok_classes": [
+        "BSDirectAtModifier",
+        "hkbVariableBindingSet"
+      ]
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Sentry Machinegun Turret\\Patches\\Core\\CharacterProperties.xml",
+      "bytes": 2006,
+      "sha256": "4e2aaf99c420dd04a4713f7575dfe915c05dc0cb65f00205c3adf44d8f2400b9",
+      "xml_root": "charactervariables",
+      "havok_classes": [
+        "hkbRoleAttribute"
+      ]
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Sentry Machinegun Turret\\Patches\\Core\\IsAttackReady_IsActive.xml",
+      "bytes": 2277,
+      "sha256": "3ab141a25f7649f7a41fbe54ce41f3bdbe38ed26825381753f829bc39530e5d1",
+      "xml_root": "replacement",
+      "havok_classes": [
+        "BSIsActiveModifier",
+        "hkbVariableBindingSet"
+      ]
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Sentry Machinegun Turret\\Patches\\Core\\SetAimPitchCurrent_AssignVariablesModifier.xml",
+      "bytes": 4818,
+      "sha256": "ee7a556fe6c5014cb204baa978f4ac210f9cb80a199dff23aa4235962cff0a58",
+      "xml_root": "replacement",
+      "havok_classes": [
+        "BSAssignVariablesModifier",
+        "hkbVariableBindingSet"
+      ]
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Sentry Machinegun Turret\\Patches\\Core\\userData.txt",
+      "bytes": 54,
+      "sha256": "dc878dad5796b4837eaf6ce2971deb94f4842bd3be604c4e7a4bcf84d9a36158"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Sentry Machinegun Turret\\Patches\\Root\\BSBehaviorGraphSwapGenerator.xml",
+      "bytes": 1026,
+      "sha256": "aa5f3a794c8f3d08a5c4d051e397eb033b33684444b18b33edbf63c09966ceb7",
+      "xml_root": "replacement",
+      "havok_classes": [
+        "BSBehaviorGraphSwapGenerator"
+      ]
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Sentry Machinegun Turret\\Patches\\Root\\userData.txt",
+      "bytes": 55,
+      "sha256": "6797d32a987948e9c927b50e4107e4cb641be01eb7e32130f1036446a027cd97"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Sentry Machinegun Turret\\SentryTurretCoreBehavior\\Animations\\Attack_Auto.hkt",
+      "bytes": 3712,
+      "sha256": "44dc2a7c8cb81c790ad29fdce0de97edeb08c11275a03e79b23e6b624fde427a"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Sentry Machinegun Turret\\SentryTurretCoreBehavior\\Animations\\Attack_Idle.hkt",
+      "bytes": 3268,
+      "sha256": "b2de02c97e3fe4e68c827a28181f2011c24855adc45f276a35713b128e939fef"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Sentry Machinegun Turret\\SentryTurretCoreBehavior\\Animations\\Attack_WindDown.hkt",
+      "bytes": 4185,
+      "sha256": "36b4a3d042bad7c2ec884a9b26c61f1e3bb981ff5f8c8fa204e326ee02549856"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Sentry Machinegun Turret\\SentryTurretCoreBehavior\\Animations\\Attack_WindUp.hkt",
+      "bytes": 4148,
+      "sha256": "2ad976b36f8f4fbe0e7f5ed99c7544936cc0211e269961e983c2db3f513fb466"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Sentry Machinegun Turret\\SentryTurretCoreBehavior\\Animations\\Idle.hkt",
+      "bytes": 8127,
+      "sha256": "104869c84907cdfe6a4cf4c2cde10ca117a64d75031e37d77cf7008805627dac"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Sentry Machinegun Turret\\SentryTurretCoreBehavior\\Behaviors\\SentryTurretCoreBehavior.hkb",
+      "bytes": 138520,
+      "sha256": "4f70a48615e3ea9e11876d5474401776669d44a4fe82268dcabaf1de062c0998"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Sentry Machinegun Turret\\SentryTurretCoreBehavior\\CharacterAssets\\Ragdoll.hkt",
+      "bytes": 44183,
+      "sha256": "e27a72958a9a32ea875ad7453021713d3d150e84bd47a45307df1a7cff1e7c3b"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Sentry Machinegun Turret\\SentryTurretCoreBehavior\\CharacterAssets\\Skeleton.hkt",
+      "bytes": 2175211,
+      "sha256": "f0e0b9817f9c84bc65c62191c62c72e6e29529f75bfb8c304842636e8acb7f41"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Sentry Machinegun Turret\\SentryTurretCoreBehavior\\Characters\\SentryTurretCharacter.hkc",
+      "bytes": 11049,
+      "sha256": "a16fa930fbfe9bacd43bed02bdd6cc2a8ab0b7f71a580525aa48149fbc546a27"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Sentry Machinegun Turret\\SentryTurretCoreBehavior\\SentryTurretProject.hkp",
+      "bytes": 17003,
+      "sha256": "43cbacf61da6c17f23d325dee7ff816ee559e57d1e6d8da2b503ad598d654b75"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Sentry Machinegun Turret\\SentryTurretRootBehavior\\Animations\\Critical_Hit.hkt",
+      "bytes": 4241,
+      "sha256": "fab35d42980b0be828a589f2f7cd0215053e855c653d1ffd7542662300b67d00"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Sentry Machinegun Turret\\SentryTurretRootBehavior\\Animations\\Unconscious.hkt",
+      "bytes": 3225,
+      "sha256": "46a8d707b2065b38e86bc6e9ecf0ea48e961c15720ef789285bf2128b9b2b401"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Sentry Machinegun Turret\\SentryTurretRootBehavior\\Behaviors\\SentryTurretRootBehavior.hkb",
+      "bytes": 101789,
+      "sha256": "e640f55597c0cc2b2b553cf0355b4cbf986c3f6d3eb48baa9ba9456e07d8c383"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Sentry Machinegun Turret\\SentryTurretRootBehavior\\CharacterAssets\\Ragdoll.hkt",
+      "bytes": 44183,
+      "sha256": "e27a72958a9a32ea875ad7453021713d3d150e84bd47a45307df1a7cff1e7c3b"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Sentry Machinegun Turret\\SentryTurretRootBehavior\\CharacterAssets\\Skeleton.hkt",
+      "bytes": 2175211,
+      "sha256": "f0e0b9817f9c84bc65c62191c62c72e6e29529f75bfb8c304842636e8acb7f41"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Sentry Machinegun Turret\\SentryTurretRootBehavior\\Characters\\SentryTurretCharacter.hkc",
+      "bytes": 11053,
+      "sha256": "eb633813fecfde7f479d6e7e4ce623591ddee57afd1616561721a6becace8395"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Sentry Machinegun Turret\\SentryTurretRootBehavior\\SentryTurretProject.hkp",
+      "bytes": 17003,
+      "sha256": "50fe1132839c307197323cae9a17e6c49d44ea7f2fb7792c901bd6aa8ba013ae"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Downloads\\Explanation of F4 Object Modifications.pdf",
+      "bytes": 57654,
+      "sha256": "55c6437828a8b6edefca388264cddc7e0ca652bb10bf8125508a9d021a221d4c",
+      "pages": 1
+    }
+  ]
+}

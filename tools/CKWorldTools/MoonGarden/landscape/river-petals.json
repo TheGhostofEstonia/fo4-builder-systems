@@ -1,0 +1,274 @@
+[
+  {
+    "id": "RiverPetalsWest01",
+    "mesh": "MoonGarden\\RiverPetals\\West01.nif",
+    "bounds": [
+      -229,
+      -68,
+      -3,
+      98,
+      629,
+      179
+    ],
+    "pos": [
+      -574.075,
+      -2590,
+      -42.7
+    ]
+  },
+  {
+    "id": "RiverPetalsWest02",
+    "mesh": "MoonGarden\\RiverPetals\\West02.nif",
+    "bounds": [
+      -63,
+      -264,
+      -3,
+      95,
+      604,
+      187
+    ],
+    "pos": [
+      -846.2043,
+      -1750,
+      -42.7
+    ]
+  },
+  {
+    "id": "RiverPetalsWest03",
+    "mesh": "MoonGarden\\RiverPetals\\West03.nif",
+    "bounds": [
+      -59,
+      -64,
+      -3,
+      232,
+      558,
+      188
+    ],
+    "pos": [
+      -722.704,
+      -840,
+      -42.7
+    ]
+  },
+  {
+    "id": "RiverPetalsWest04",
+    "mesh": "MoonGarden\\RiverPetals\\West04.nif",
+    "bounds": [
+      -60,
+      -61,
+      -3,
+      206,
+      527,
+      160
+    ],
+    "pos": [
+      -422.2589,
+      70,
+      -42.7
+    ]
+  },
+  {
+    "id": "RiverPetalsWest05",
+    "mesh": "MoonGarden\\RiverPetals\\West05.nif",
+    "bounds": [
+      -192,
+      -186,
+      -3,
+      63,
+      558,
+      187
+    ],
+    "pos": [
+      -517.1962,
+      1050,
+      -42.7
+    ]
+  },
+  {
+    "id": "RiverPetalsWest06",
+    "mesh": "MoonGarden\\RiverPetals\\West06.nif",
+    "bounds": [
+      -68,
+      -63,
+      -3,
+      60,
+      588,
+      164
+    ],
+    "pos": [
+      -644.0027,
+      1890,
+      -42.7
+    ]
+  },
+  {
+    "id": "RiverPetalsEast01",
+    "mesh": "MoonGarden\\RiverPetals\\East01.nif",
+    "bounds": [
+      -75,
+      -58,
+      -3,
+      64,
+      533,
+      182
+    ],
+    "pos": [
+      487.4559,
+      -2660,
+      -42.7
+    ]
+  },
+  {
+    "id": "RiverPetalsEast02",
+    "mesh": "MoonGarden\\RiverPetals\\East02.nif",
+    "bounds": [
+      -75,
+      -52,
+      -3,
+      72,
+      572,
+      182
+    ],
+    "pos": [
+      538.2229,
+      -1890,
+      -42.7
+    ]
+  },
+  {
+    "id": "RiverPetalsEast03",
+    "mesh": "MoonGarden\\RiverPetals\\East03.nif",
+    "bounds": [
+      -18,
+      -57,
+      -3,
+      153,
+      560,
+      161
+    ],
+    "pos": [
+      533.8393,
+      -1120,
+      -42.7
+    ]
+  },
+  {
+    "id": "RiverPetalsEast04",
+    "mesh": "MoonGarden\\RiverPetals\\East04.nif",
+    "bounds": [
+      -260,
+      -379,
+      -3,
+      248,
+      591,
+      188
+    ],
+    "pos": [
+      787.8132,
+      -210,
+      -42.7
+    ]
+  },
+  {
+    "id": "RiverPetalsEast05",
+    "mesh": "MoonGarden\\RiverPetals\\East05.nif",
+    "bounds": [
+      -228,
+      -61,
+      -3,
+      94,
+      578,
+      173
+    ],
+    "pos": [
+      1068.1046,
+      700,
+      -42.7
+    ]
+  },
+  {
+    "id": "RiverPetalsEast06",
+    "mesh": "MoonGarden\\RiverPetals\\East06.nif",
+    "bounds": [
+      -218,
+      -66,
+      -3,
+      81,
+      628,
+      167
+    ],
+    "pos": [
+      732.0626,
+      1610,
+      -42.7
+    ]
+  },
+  {
+    "id": "RiverPetalsSouth01",
+    "mesh": "MoonGarden\\RiverPetals\\South01.nif",
+    "bounds": [
+      -50,
+      -41,
+      -3,
+      309,
+      92,
+      144
+    ],
+    "pos": [
+      -700.0,
+      -1622.1913,
+      -42.7
+    ]
+  },
+  {
+    "id": "RiverPetalsSouth02",
+    "mesh": "MoonGarden\\RiverPetals\\South02.nif",
+    "bounds": [
+      -63,
+      -53,
+      -3,
+      289,
+      120,
+      181
+    ],
+    "pos": [
+      217.0,
+      -1196.9914,
+      -42.7
+    ]
+  },
+  {
+    "id": "RiverPetalsFork01",
+    "mesh": "MoonGarden\\RiverPetals\\Fork01.nif",
+    "bounds": [
+      -47,
+      -97,
+      -3,
+      300,
+      48,
+      139
+    ],
+    "pos": [
+      -714.0,
+      1044.9536,
+      -42.7
+    ]
+  },
+  {
+    "id": "RiverPetalsFork02",
+    "mesh": "MoonGarden\\RiverPetals\\Fork02.nif",
+    "bounds": [
+      -65,
+      -41,
+      -3,
+      329,
+      38,
+      185
+    ],
+    "pos": [
+      273.0,
+      928.6543,
+      -42.7
+    ]
+  }
+]

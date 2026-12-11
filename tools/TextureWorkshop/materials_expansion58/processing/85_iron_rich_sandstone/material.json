@@ -1,0 +1,82 @@
+{
+  "id": "85",
+  "proposal_id": 103,
+  "slug": "85_iron_rich_sandstone",
+  "material_key": "iron_rich_sandstone",
+  "material_name": "Iron-rich Sandstone",
+  "family": "mineral",
+  "roughness_base": 0.93,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 0.8,
+  "relief_amplitude_m": 0.006,
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Local stone/aggregate crowns above narrow recesses; color hue does not determine height.",
+    "relief_range_m": 0.006,
+    "roughness_range": [
+      0.921999990940094,
+      0.9900000095367432
+    ],
+    "specular_strength_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+  },
+  "runtime_files": [
+    {
+      "file": "85_iron_rich_sandstone_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "713b96eb5caa99b15c66002c7380d87838edb1eec48cc55efed30aa25ddd9a3e"
+    },
+    {
+      "file": "85_iron_rich_sandstone_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "444837622dcc22fdd5858e833edd4be904ec80e87787c19cd609691cf844febc"
+    },
+    {
+      "file": "85_iron_rich_sandstone_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "8262f003bb3a93939d4a677b90dbd3cd99795f632f42bafaa1ed5501420b8a5f"
+    }
+  ],
+  "source_sha256": "98c6d2d7ab63d0db57ea66e3577bc43fb8bc70ff7b2b148636f87024d898ca1d",
+  "prompt": "Use case: photorealistic-natural. Asset: original square 2048x2048 seamless game-material BASE COLOR texture. Subject: weathered iron-rich sandstone, subtle nearly horizontal rusty reddish-brown sedimentary laminations interleaved with dusty ocher and pale sandy bands, fine granular quartz texture, tiny pits and eroded micro-ledges, occasional shallow narrow fractures. Hyperrealistic dry natural wasteland geology, grounded earthy Fallout 1 inspired palette. Close continuous stone face fills the entire square, no separate stones, masonry, landscape, objects or sky. Orthographic planar material scan, perfectly neutral flat diffuse illumination for albedo, no directional lighting, cast shadows, specular highlights, perspective, vignette, text or borders. Opposite edges tile."
+}

@@ -1,0 +1,272 @@
+{
+  "schema": 1,
+  "cell": "SanctuaryExt",
+  "checkpoint": 10,
+  "intro": [
+    {
+      "activate": "UPTFMNoticeRef"
+    },
+    {
+      "stage": 10
+    },
+    {
+      "world": "UPTFMBarrierRef",
+      "enabled": true,
+      "attached": true
+    },
+    {
+      "world": "UPTFMReserveRef",
+      "enabled": false,
+      "attached": false
+    },
+    {
+      "world": "UPTFMCordonRef",
+      "enabled": false,
+      "attached": false
+    },
+    {
+      "activate": "UPTFMSampleRef"
+    },
+    {
+      "observe": [
+        {
+          "path": "/objectives/13/completed",
+          "equals": true
+        },
+        {
+          "path": "/objectives/11/completed",
+          "equals": false
+        },
+        {
+          "path": "/objectives/12/completed",
+          "equals": false
+        }
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "name": "sample-and-log",
+      "ending": 100,
+      "steps": [
+        {
+          "world": "UPTFMBarrierRef",
+          "enabled": true,
+          "attached": true
+        },
+        {
+          "world": "UPTFMReserveRef",
+          "enabled": false,
+          "attached": false
+        },
+        {
+          "world": "UPTFMCordonRef",
+          "enabled": false,
+          "attached": false
+        },
+        {
+          "observe": [
+            {
+              "path": "/objectives/13/completed",
+              "equals": true
+            },
+            {
+              "path": "/objectives/11/completed",
+              "equals": false
+            },
+            {
+              "path": "/objectives/12/completed",
+              "equals": false
+            }
+          ]
+        },
+        {
+          "activate": "UPTFMLogRef"
+        },
+        {
+          "observe": [
+            {
+              "path": "/objectives/12/completed",
+              "equals": true
+            },
+            {
+              "path": "/objectives/13/completed",
+              "equals": true
+            }
+          ]
+        },
+        {
+          "activate": "UPTFMDeskRef"
+        },
+        {
+          "stage": 100
+        },
+        {
+          "world": "UPTFMBarrierRef",
+          "enabled": false,
+          "attached": false
+        },
+        {
+          "world": "UPTFMReserveRef",
+          "enabled": true,
+          "attached": true
+        },
+        {
+          "world": "UPTFMCordonRef",
+          "enabled": false,
+          "attached": false
+        }
+      ]
+    },
+    {
+      "name": "same-sample-twice",
+      "ending": 110,
+      "steps": [
+        {
+          "world": "UPTFMBarrierRef",
+          "enabled": true,
+          "attached": true
+        },
+        {
+          "world": "UPTFMReserveRef",
+          "enabled": false,
+          "attached": false
+        },
+        {
+          "world": "UPTFMCordonRef",
+          "enabled": false,
+          "attached": false
+        },
+        {
+          "observe": [
+            {
+              "path": "/objectives/13/completed",
+              "equals": true
+            },
+            {
+              "path": "/objectives/11/completed",
+              "equals": false
+            },
+            {
+              "path": "/objectives/12/completed",
+              "equals": false
+            }
+          ]
+        },
+        {
+          "activate": "UPTFMSampleRef"
+        },
+        {
+          "observe": [
+            {
+              "path": "/objectives/13/completed",
+              "equals": true
+            },
+            {
+              "path": "/objectives/11/completed",
+              "equals": false
+            },
+            {
+              "path": "/objectives/12/completed",
+              "equals": false
+            }
+          ]
+        },
+        {
+          "activate": "UPTFMDeskRef"
+        },
+        {
+          "stage": 110
+        },
+        {
+          "world": "UPTFMBarrierRef",
+          "enabled": true,
+          "attached": true
+        },
+        {
+          "world": "UPTFMReserveRef",
+          "enabled": false,
+          "attached": false
+        },
+        {
+          "world": "UPTFMCordonRef",
+          "enabled": true,
+          "attached": true
+        }
+      ]
+    },
+    {
+      "name": "sample-and-gauge",
+      "ending": 100,
+      "steps": [
+        {
+          "world": "UPTFMBarrierRef",
+          "enabled": true,
+          "attached": true
+        },
+        {
+          "world": "UPTFMReserveRef",
+          "enabled": false,
+          "attached": false
+        },
+        {
+          "world": "UPTFMCordonRef",
+          "enabled": false,
+          "attached": false
+        },
+        {
+          "observe": [
+            {
+              "path": "/objectives/13/completed",
+              "equals": true
+            },
+            {
+              "path": "/objectives/11/completed",
+              "equals": false
+            },
+            {
+              "path": "/objectives/12/completed",
+              "equals": false
+            }
+          ]
+        },
+        {
+          "activate": "UPTFMGaugeRef"
+        },
+        {
+          "observe": [
+            {
+              "path": "/objectives/11/completed",
+              "equals": true
+            },
+            {
+              "path": "/objectives/13/completed",
+              "equals": true
+            }
+          ]
+        },
+        {
+          "activate": "UPTFMDeskRef"
+        },
+        {
+          "stage": 100
+        },
+        {
+          "world": "UPTFMBarrierRef",
+          "enabled": false,
+          "attached": false
+        },
+        {
+          "world": "UPTFMReserveRef",
+          "enabled": true,
+          "attached": true
+        },
+        {
+          "world": "UPTFMCordonRef",
+          "enabled": false,
+          "attached": false
+        }
+      ]
+    }
+  ]
+}

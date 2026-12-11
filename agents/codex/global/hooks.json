@@ -1,0 +1,124 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "& 'C:/Users/taavi/.caveman/bin/caveman-proxy.exe' native-hook codex --adapter 'C:/Users/taavi/AppData/Roaming/npm/node_modules/@caveman-ai/cli/dist/native-hook-fast.js' --node 'C:/Program Files/nodejs/node.EXE'"
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "& 'C:/Users/taavi/.caveman/bin/caveman-proxy.exe' native-hook codex --adapter 'C:/Users/taavi/AppData/Roaming/npm/node_modules/@caveman-ai/cli/dist/native-hook-fast.js' --node 'C:/Program Files/nodejs/node.EXE'"
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "& 'C:/Users/taavi/.caveman/bin/caveman-proxy.exe' native-hook codex --adapter 'C:/Users/taavi/AppData/Roaming/npm/node_modules/@caveman-ai/cli/dist/native-hook-fast.js' --node 'C:/Program Files/nodejs/node.EXE'"
+          }
+        ]
+      },
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "'C:\\Users\\taavi\\.local\\share\\caveman-blocks\\bin\\caveman-blocks.exe' hook --harness claude",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "PermissionRequest": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "& 'C:/Users/taavi/.caveman/bin/caveman-proxy.exe' native-hook codex --adapter 'C:/Users/taavi/AppData/Roaming/npm/node_modules/@caveman-ai/cli/dist/native-hook-fast.js' --node 'C:/Program Files/nodejs/node.EXE'"
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "& 'C:/Users/taavi/.caveman/bin/caveman-proxy.exe' native-hook codex --adapter 'C:/Users/taavi/AppData/Roaming/npm/node_modules/@caveman-ai/cli/dist/native-hook-fast.js' --node 'C:/Program Files/nodejs/node.EXE'"
+          }
+        ]
+      }
+    ],
+    "PreCompact": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "& 'C:/Users/taavi/.caveman/bin/caveman-proxy.exe' native-hook codex --adapter 'C:/Users/taavi/AppData/Roaming/npm/node_modules/@caveman-ai/cli/dist/native-hook-fast.js' --node 'C:/Program Files/nodejs/node.EXE'"
+          }
+        ]
+      }
+    ],
+    "PostCompact": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "& 'C:/Users/taavi/.caveman/bin/caveman-proxy.exe' native-hook codex --adapter 'C:/Users/taavi/AppData/Roaming/npm/node_modules/@caveman-ai/cli/dist/native-hook-fast.js' --node 'C:/Program Files/nodejs/node.EXE'"
+          }
+        ]
+      }
+    ],
+    "SubagentStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "& 'C:/Users/taavi/.caveman/bin/caveman-proxy.exe' native-hook codex --adapter 'C:/Users/taavi/AppData/Roaming/npm/node_modules/@caveman-ai/cli/dist/native-hook-fast.js' --node 'C:/Program Files/nodejs/node.EXE'"
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "& 'C:/Users/taavi/.caveman/bin/caveman-proxy.exe' native-hook codex --adapter 'C:/Users/taavi/AppData/Roaming/npm/node_modules/@caveman-ai/cli/dist/native-hook-fast.js' --node 'C:/Program Files/nodejs/node.EXE'"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "& 'C:/Users/taavi/.caveman/bin/caveman-proxy.exe' native-hook codex --adapter 'C:/Users/taavi/AppData/Roaming/npm/node_modules/@caveman-ai/cli/dist/native-hook-fast.js' --node 'C:/Program Files/nodejs/node.EXE'"
+          }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "& 'C:/Users/taavi/.caveman/bin/caveman-proxy.exe' native-hook codex --adapter 'C:/Users/taavi/AppData/Roaming/npm/node_modules/@caveman-ai/cli/dist/native-hook-fast.js' --node 'C:/Program Files/nodejs/node.EXE'"
+          }
+        ]
+      }
+    ]
+  }
+}

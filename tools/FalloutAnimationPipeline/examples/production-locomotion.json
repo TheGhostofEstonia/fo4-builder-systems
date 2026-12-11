@@ -1,0 +1,13 @@
+{
+  "kind": "locomotion",
+  "id": "FAPLocomotionDemo",
+  "output": "../test-output/production/locomotion",
+  "clips": {
+    "Idle": "../exports/HandWave.hkx",
+    "Walk": "../exports/HandWave.hkx",
+    "Run": "../exports/HandWave.hkx",
+    "TurnLeft": "../exports/HandWave.hkx",
+    "TurnRight": "../exports/HandWave.hkx"
+  },
+  "note": "Compilation fixture only: replace each role with the matching authored locomotion clip before using this graph."
+}

@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "date": "2026-12-01",
+  "phase": "after all implementations built",
+  "automated": {
+    "ok": true,
+    "tests": [
+      {
+        "pattern": "test_quest_patterns.py",
+        "count": 13,
+        "passed": true
+      },
+      {
+        "pattern": "test_quest_native*.py",
+        "count": 23,
+        "passed": true
+      },
+      {
+        "pattern": "test_quest_contacts.py",
+        "count": 5,
+        "passed": true
+      },
+      {
+        "pattern": "test_quest_encounters.py",
+        "count": 5,
+        "passed": true
+      }
+    ],
+    "test_total": 46,
+    "compiled_scripts": 10,
+    "bundles": [
+      {
+        "kind": "delivery",
+        "bundle": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\QuestGraphExamples\\NativePatterns\\build-delivery-v1",
+        "compiled_scripts": 3,
+        "native_messages": 0,
+        "native_readback_ok": true,
+        "evidence": "validation-delivery-v1.json"
+      },
+      {
+        "kind": "escort",
+        "bundle": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\QuestGraphExamples\\NativePatterns\\build-escort-v1",
+        "compiled_scripts": 2,
+        "native_messages": 0,
+        "native_readback_ok": true,
+        "evidence": "validation-escort-v1.json"
+      },
+      {
+        "kind": "defense",
+        "bundle": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\QuestGraphExamples\\NativePatterns\\build-defense-v1",
+        "compiled_scripts": 3,
+        "native_messages": 0,
+        "native_readback_ok": true,
+        "evidence": "validation-defense-v1.json"
+      },
+      {
+        "kind": "conversation",
+        "bundle": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\QuestGraphExamples\\NativePatterns\\build-conversation-v1",
+        "compiled_scripts": 2,
+        "native_messages": 3,
+        "native_readback_ok": true,
+        "evidence": "validation-conversation-v1.json"
+      }
+    ],
+    "installed_elise_v4_native_verify": true
+  },
+  "gameplay_verified": false,
+  "publication_performed": false,
+  "source_sha256": {
+    "quest_native.py": "eaf07834623d89f103e95f2e5d2c59a1c753166c74fd13ff212e7eebfeba598e",
+    "quest_native_records.py": "4ca799fbf29ca3e81a4ff8a121da9c278c26c112b6a0088639a14ae41f27b23b",
+    "quest_contacts.py": "2ec163dcaed72656330e72e7200795a5e19c7897a98282366bc6bd7056bec554",
+    "quest_encounters.py": "2cd91208b8885f90d5d7e58dd16ea02169a8e23d7fc6d211a6fd43badc972767",
+    "quest_patterns.py": "8e425eef097c2b3f8c9bd5793665cadbdb034efe38beff82b845c6302feabd29",
+    "tests/test_quest_patterns.py": "6426c47139c316aa5c4bd4e0a037a6d7088cce2e9d45d7d7e95ef99a534c70c9",
+    "QUEST_PATTERNS.md": "b993bdcce625b386dc2ff72f4a386315fd97d660e914995651e9e72db30c5a8f",
+    "QUEST_NATIVE.md": "ade3b5f72bea4cb2bd51cae4cf66d10329cc3c9eab8cf3f03c7d6fb69e1c0498",
+    "QUEST_ASSISTANT.md": "a9f4f83a9db99429b2999b28119e5322fc67de84b5588a0e4523af1df514d716"
+  },
+  "limitations": [
+    "Conversation is a native text message menu, not the dialogue wheel or recorded speech.",
+    "Escort follows a short fixed connected-navmesh path, not player-follow AI.",
+    "Gameplay, timed save/load and AI reset behavior remain unverified.",
+    "Enable one example at a time; the Sanctuary placements overlap."
+  ],
+  "evidence_files": [
+    "PLAYTEST.txt",
+    "recipe.schema.json",
+    "vanilla-message-layout-evidence.json",
+    "validation-installed-elise-v4.json"
+  ]
+}

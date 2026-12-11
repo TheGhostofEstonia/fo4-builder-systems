@@ -1,0 +1,58 @@
+TROUBLE ACROSS THE BRIDGE - CKWTNativeWorkflow.esp, revision 4
+
+Use a fresh session or a save from BEFORE this quest started. Saves containing
+the previously completed Run Once quest retain completion and old script state.
+Keep CKWTNativeWorkflow.esp enabled. No load-order index needs to be guessed.
+
+1. For the existing travel test, open the console from the main menu:
+     coc QASmoke
+   Once loaded:
+     setstage CKWTNativeWorkflow 10
+     coc SanctuaryExt
+   getstage CKWTNativeWorkflow should become 20 after the location event.
+   For the already-in-Sanctuary regression check, use a NEW session:
+     coc SanctuaryExt
+     setstage CKWTNativeWorkflow 10
+   This must also reach stage 20 without leaving Sanctuary first.
+   Allow the game to run with the console CLOSED after each setstage or travel.
+
+2. Select Trouble Across the Bridge in the Pip-Boy. Follow the marker to blonde
+   Elise. The quest now activates itself. If Talk to Codsworth is also visible,
+   check the selected vanilla Out of Time quest; it is a separate objective.
+   Deselect that quest if you want to display only the Elise quest markers.
+   Confirm objective 20 belongs to Trouble Across the Bridge and points to
+   Elise near the Sanctuary center. Walking near her should not advance stage.
+   Activate/talk to her. Her voiced raider request should finish at stage 30.
+   Objective: Kill the raiders across Sanctuary's bridge.
+
+3. Cross the bridge towards the Minuteman statue/Red Rocket. Three new raiders
+   are around the statue marker. Kill one, then two: stage must remain 30.
+   Kill the third: stage must become 40 and the marker should return to Elise.
+   The existing dead raider/dog outside Sanctuary are not quest targets.
+
+4. Just before returning to Elise, record:
+     player.getitemcount f
+     player.getav experience
+   Talk to Elise. She says Thank you. Stage becomes 100, the return objective
+   completes, and the quest ends. Caps must increase by exactly 100. XP rises
+   by 100 base XP, adjusted by the game's normal XP modifiers.
+   Record XP after combat but before turning in, to exclude enemy kill XP.
+   Talking again must not award more caps or XP.
+
+Optional edge check in another fresh session: kill all three before accepting
+the assignment. After Elise's request the quest should immediately show Return
+to Elise (stage 40). Save/load after killing one or two should keep progress.
+
+Useful diagnostics:
+  getstage CKWTNativeWorkflow
+  sqv CKWTNativeWorkflow
+  sqs CKWTNativeWorkflow
+Aliases: Player=0, Elise=1, raiders=2/3/4. Forced refs must not be NONE.
+Local reference IDs: Elise 000811; raiders 000821, 000823, 000825.
+Do not force stage 40 or 100 during the functional check: that skips the logic.
+
+Authoring recipe: hunt-bridge-raiders.json
+Full editable blueprint: blueprint-v4.json
+Compiled bundle and native readback: build-v4/
+Earlier CK inspection of unchanged actors/dialogue: build-v3/
+This file is a manual checklist, not a claim that gameplay was tested.

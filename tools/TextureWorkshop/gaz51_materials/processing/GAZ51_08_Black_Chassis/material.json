@@ -1,0 +1,80 @@
+{
+  "id": "8",
+  "slug": "GAZ51_08_Black_Chassis",
+  "family": "coated_metal",
+  "roughness_base": 0.76,
+  "relief_amplitude_m": 0.0004,
+  "physical_tile_size_m": 0.5,
+  "use": "Frame, suspension, black bumper",
+  "subject": "Weathered charcoal black chassis enamel with dry grease stains, irregular tiny scratches exposing dull steel and a little dark brown rust, predominantly black with subtle dense variation.",
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "delivered_dimensions": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "prompt": "Use case: photorealistic-natural. Asset: one seamless square 2048x2048 basecolor texture for painting a vintage GAZ truck. Weathered charcoal black chassis enamel with dry grease stains, irregular tiny scratches exposing dull steel and a little dark brown rust, predominantly black with subtle dense variation. Straight-on orthographic close surface scan, fills every edge, even flat neutral diffuse illumination, no directional shadows, no reflections or baked highlights, no perspective. No objects, truck shape, hardware, bolts, text, watermarks, borders or collage. Physically plausible detailed surface. Seamlessly repeatable edges. Color map only.",
+  "map_method": {
+    "method": "Material-aware artistic estimates, not measured PBR or photogrammetry.",
+    "normal_convention": "DirectX tangent normals: X right, Y down; BC5 RG with positive reconstructed Z.",
+    "height_range_m": [
+      -1.2283950127311982e-05,
+      4.129175067646429e-06
+    ],
+    "normal_min_z": 0.9998650550842285,
+    "roughness_range": [
+      0.7599999904632568,
+      0.8646290898323059
+    ],
+    "specular_range": [
+      0.20000000298023224,
+      0.5776458382606506
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ]
+  },
+  "runtime_files": [
+    {
+      "file": "gaz51_08_black_chassis_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "915d86cfb91e85fc5e03b8f8ff8d71252b0864a8545cf5283b2cc198ccce5f57"
+    },
+    {
+      "file": "gaz51_08_black_chassis_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "de1b22b05725d89122c6d9c7d43637ea2691f4f0f6a03c07ab5abab781db6a96"
+    },
+    {
+      "file": "gaz51_08_black_chassis_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "0efc6f62964af48e3f9578bead6c143303c44730c4195909a0dfdec40d4f0d9f"
+    }
+  ]
+}

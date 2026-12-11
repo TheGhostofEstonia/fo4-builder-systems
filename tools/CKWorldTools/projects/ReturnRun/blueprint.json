@@ -1,0 +1,446 @@
+{
+  "schema": 1,
+  "plugin": "UPTReturnRun.esp",
+  "masters": [
+    "Fallout4.esm"
+  ],
+  "quest": {
+    "editor_id": "UPTReturnRun",
+    "title": "The Return Run",
+    "priority": 75,
+    "type": 7,
+    "start_game_enabled": false,
+    "run_once": true
+  },
+  "aliases": [
+    {
+      "id": 0,
+      "name": "Player",
+      "optional": false,
+      "fill": {
+        "kind": "reference",
+        "form": 20
+      }
+    }
+  ],
+  "props": [
+    {
+      "editor_id": "UPTRRDispatch",
+      "local_id": 2112,
+      "type": "ACTI",
+      "name": "Read the second-run dispatch",
+      "model": "SetDressing\\Construction\\Sawhorse01.nif",
+      "bounds": [
+        -60,
+        -12,
+        0,
+        60,
+        12,
+        48
+      ],
+      "placements": [
+        {
+          "editor_id": "UPTRRDispatchRef",
+          "local_id": 2113,
+          "anchor": 310906,
+          "offset": [
+            210,
+            68,
+            4
+          ],
+          "alias": 1
+        }
+      ],
+      "outcome_start": {
+        "plugin": "UPTLastDelivery.esp",
+        "quest": "UPTLastDelivery",
+        "local_id": 2048,
+        "branches": [
+          {
+            "when_done": 100,
+            "start_stage": 10
+          },
+          {
+            "when_done": 110,
+            "start_stage": 20
+          }
+        ]
+      }
+    },
+    {
+      "editor_id": "UPTRRSealedCase",
+      "local_id": 2114,
+      "type": "ACTI",
+      "name": "Inspect the clinic case seal",
+      "model": "SetDressing\\Suitcase\\Suitcase01.nif",
+      "bounds": [
+        -18,
+        -9,
+        0,
+        18,
+        9,
+        24
+      ],
+      "placements": [
+        {
+          "editor_id": "UPTRRSealedCaseRef",
+          "local_id": 2115,
+          "anchor": 310906,
+          "offset": [
+            300,
+            195,
+            5
+          ],
+          "alias": 2
+        }
+      ]
+    },
+    {
+      "editor_id": "UPTRREmptyCase",
+      "local_id": 2116,
+      "type": "ACTI",
+      "name": "Collect Ivo's empty return crate",
+      "model": "SetDressing\\Suitcase\\Suitcase01.nif",
+      "bounds": [
+        -18,
+        -9,
+        0,
+        18,
+        9,
+        24
+      ],
+      "placements": [
+        {
+          "editor_id": "UPTRREmptyCaseRef",
+          "local_id": 2117,
+          "anchor": 310906,
+          "offset": [
+            120,
+            355,
+            5
+          ],
+          "alias": 3
+        }
+      ]
+    },
+    {
+      "editor_id": "UPTRRTailgate",
+      "local_id": 2118,
+      "type": "ACTI",
+      "name": "Sign the GAZ-51 return tally",
+      "model": "SetDressing\\Construction\\Sawhorse01.nif",
+      "bounds": [
+        -60,
+        -12,
+        0,
+        60,
+        12,
+        48
+      ],
+      "placements": [
+        {
+          "editor_id": "UPTRRTailgateRef",
+          "local_id": 2119,
+          "anchor": 310906,
+          "offset": [
+            -184,
+            472,
+            4
+          ],
+          "alias": 4
+        }
+      ]
+    },
+    {
+      "editor_id": "UPTRRSealSlip",
+      "local_id": 2120,
+      "type": "MISC",
+      "name": "Seal 41 inspection slip",
+      "model": "Props\\Clipboard.nif",
+      "bounds": [
+        -6,
+        -10,
+        -1,
+        6,
+        10,
+        2
+      ],
+      "placements": []
+    },
+    {
+      "editor_id": "UPTRRReturnCase",
+      "local_id": 2122,
+      "type": "MISC",
+      "name": "Empty clinic return crate",
+      "model": "SetDressing\\Suitcase\\Suitcase01.nif",
+      "bounds": [
+        -18,
+        -9,
+        0,
+        18,
+        9,
+        24
+      ],
+      "placements": []
+    },
+    {
+      "editor_id": "UPTRRAuditCopy",
+      "local_id": 2124,
+      "type": "MISC",
+      "name": "Ward's countersigned seal receipt",
+      "model": "Props\\Clipboard.nif",
+      "bounds": [
+        -6,
+        -10,
+        -1,
+        6,
+        10,
+        2
+      ],
+      "placements": []
+    },
+    {
+      "editor_id": "UPTRRRunCopy",
+      "local_id": 2126,
+      "type": "MISC",
+      "name": "Ivo's return-freight voucher",
+      "model": "Props\\Clipboard.nif",
+      "bounds": [
+        -6,
+        -10,
+        -1,
+        6,
+        10,
+        2
+      ],
+      "placements": []
+    },
+    {
+      "editor_id": "UPTRRLoadedCase",
+      "local_id": 2144,
+      "type": "STAT",
+      "model": "SetDressing\\Suitcase\\Suitcase01.nif",
+      "bounds": [
+        -18,
+        -9,
+        0,
+        18,
+        9,
+        24
+      ],
+      "placements": [
+        {
+          "editor_id": "UPTRRLoadedCaseRef",
+          "local_id": 2145,
+          "anchor": 310906,
+          "offset": [
+            -150,
+            290,
+            90
+          ],
+          "yaw": 12,
+          "initially_disabled": true
+        }
+      ]
+    }
+  ],
+  "properties": [
+    {
+      "name": "SealSlip",
+      "type": "Form",
+      "form": 16779336
+    },
+    {
+      "name": "ReturnCase",
+      "type": "Form",
+      "form": 16779338
+    },
+    {
+      "name": "AuditCopy",
+      "type": "Form",
+      "form": 16779340
+    },
+    {
+      "name": "RunCopy",
+      "type": "Form",
+      "form": 16779342
+    },
+    {
+      "name": "Clerk",
+      "type": "ReferenceAlias",
+      "alias": 5
+    },
+    {
+      "name": "Dispatch",
+      "type": "ObjectReference",
+      "form": 16779329
+    },
+    {
+      "name": "Loader",
+      "type": "ReferenceAlias",
+      "alias": 6
+    },
+    {
+      "name": "Tailgate",
+      "type": "ObjectReference",
+      "form": 16779335
+    }
+  ],
+  "events": [
+    {
+      "alias": 2,
+      "requires_stage": 10,
+      "stage": 30,
+      "event": "OnActivate",
+      "player_only": true
+    },
+    {
+      "alias": 3,
+      "requires_stage": 20,
+      "stage": 40,
+      "event": "OnActivate",
+      "player_only": true
+    }
+  ],
+  "stages": [
+    {
+      "index": 10,
+      "log": "Ward opens a new seal register. Nothing leaves her gate until someone checks the case against it.",
+      "code": "Clerk.GetActorRef().SetEssential(true)\nClerk.GetActorRef().MoveTo(Dispatch, 60.0, 0.0, 4.0)\nClerk.GetActorRef().SetRestrained(true)\nSetActive()\nSetObjectiveDisplayed(10)\nDebug.MessageBox(\"Ward's dispatch: I have the truck keys. Case 41 is going out under my seal. Check its number at the clinic, then bring the slip back here for my second signature.\")"
+    },
+    {
+      "index": 20,
+      "log": "Ivo has booked his first paid return load. The clinic still has the empty crate.",
+      "code": "Loader.GetActorRef().SetEssential(true)\nLoader.GetActorRef().MoveTo(Tailgate, 60.0, 0.0, 4.0)\nLoader.GetActorRef().SetRestrained(true)\nSetActive()\nSetObjectiveDisplayed(20)\nDebug.MessageBox(\"Ivo's dispatch: Ward let me keep the keys. I can drive back empty or take a return load. Bring the clinic's empty crate to my tailgate. The freight money goes straight against my debt.\")"
+    },
+    {
+      "index": 30,
+      "log": "The wire is unbroken and the number matches. Ward needs the inspection slip.",
+      "code": "SetObjectiveCompleted(10)\nGame.GetPlayer().AddItem(SealSlip, 1)\nSetObjectiveDisplayed(30)"
+    },
+    {
+      "index": 35,
+      "log": "The signed slip is ready to file."
+    },
+    {
+      "index": 40,
+      "log": "The crate is empty. Ivo has chalked a space for it at the GAZ-51 tailgate.",
+      "code": "SetObjectiveCompleted(20)\nGame.GetPlayer().AddItem(ReturnCase, 1)\nSetObjectiveDisplayed(40)"
+    },
+    {
+      "index": 45,
+      "log": "The empty return crate is ready to load."
+    },
+    {
+      "index": 100,
+      "log": "Ward countersigned my seal check and released the shipment. Both signatures are on my copy.",
+      "code": "Clerk.GetActorRef().SetRestrained(false)\nGame.GetPlayer().AddItem(AuditCopy, 1)\nSetObjectiveCompleted(30)\nCompleteQuest()",
+      "complete": true
+    },
+    {
+      "index": 110,
+      "log": "Ivo took the empty crate on the return run. My voucher records the first freight credit against his debt.",
+      "code": "Loader.GetActorRef().SetRestrained(false)\nGame.GetPlayer().AddItem(RunCopy, 1)\nSetObjectiveCompleted(40)\nCompleteQuest()",
+      "complete": true
+    }
+  ],
+  "objectives": [
+    {
+      "index": 10,
+      "text": "Check seal 41 on Ward's outbound case",
+      "targets": [
+        2
+      ]
+    },
+    {
+      "index": 20,
+      "text": "Collect the empty crate for Ivo's return load",
+      "targets": [
+        3
+      ]
+    },
+    {
+      "index": 30,
+      "text": "Give the inspection slip to the records clerk at Ward's stand",
+      "targets": [
+        5
+      ]
+    },
+    {
+      "index": 40,
+      "text": "Give the crate to the freight loader at the GAZ-51 tailgate",
+      "targets": [
+        6
+      ]
+    }
+  ],
+  "instructions": "Read the second-run dispatch stand at the Sanctuary clinic receiving gate after finishing The Last Delivery.",
+  "actors": [
+    {
+      "editor_id": "UPTRRClerk",
+      "name": "Clinic records clerk",
+      "local_id": 2064,
+      "alias": 5,
+      "base": 202810,
+      "anchor": 310906,
+      "offset": [
+        230,
+        82,
+        4
+      ],
+      "friendly": true
+    },
+    {
+      "editor_id": "UPTRRLoader",
+      "name": "Return freight loader",
+      "local_id": 2068,
+      "alias": 6,
+      "base": 202810,
+      "anchor": 310906,
+      "offset": [
+        -170,
+        462,
+        4
+      ],
+      "friendly": true
+    }
+  ],
+  "deliveries": [
+    {
+      "id": "ClerkHandover",
+      "player_alias": 0,
+      "recipient_alias": 5,
+      "item": 16779336,
+      "count": 1,
+      "requires_stage": 30,
+      "ready_stage": 35,
+      "stage": 100
+    },
+    {
+      "id": "LoaderHandover",
+      "player_alias": 0,
+      "recipient_alias": 6,
+      "item": 16779338,
+      "count": 1,
+      "requires_stage": 40,
+      "ready_stage": 45,
+      "stage": 110
+    }
+  ],
+  "world_changes": [
+    {
+      "stage": 40,
+      "disable": [
+        "UPTRREmptyCaseRef"
+      ],
+      "enable": []
+    },
+    {
+      "stage": 110,
+      "disable": [],
+      "enable": [
+        "UPTRRLoadedCaseRef"
+      ]
+    }
+  ]
+}

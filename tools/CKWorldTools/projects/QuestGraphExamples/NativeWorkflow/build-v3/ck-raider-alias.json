@@ -1,0 +1,707 @@
+[
+  {
+    "id": 5304,
+    "class": "Edit",
+    "text": "CKWTBridgeRaider01"
+  },
+  {
+    "id": 5344,
+    "class": "ComboBox",
+    "text": " NONE "
+  },
+  {
+    "id": 5343,
+    "class": "ComboBox",
+    "text": " NONE "
+  },
+  {
+    "id": 5397,
+    "class": "Button",
+    "text": "Forced",
+    "checked": 0
+  },
+  {
+    "id": 5398,
+    "class": "Button",
+    "text": "Export",
+    "checked": 1
+  },
+  {
+    "id": 6028,
+    "class": "ComboBox",
+    "text": " NONE "
+  },
+  {
+    "id": 5383,
+    "class": "Button",
+    "text": "Reserves Reference",
+    "checked": 0
+  },
+  {
+    "id": 5384,
+    "class": "Button",
+    "text": "Optional",
+    "checked": 0
+  },
+  {
+    "id": 1180,
+    "class": "Button",
+    "text": "Essential",
+    "checked": 0
+  },
+  {
+    "id": 1182,
+    "class": "Button",
+    "text": "Protected",
+    "checked": 0
+  },
+  {
+    "id": 5385,
+    "class": "Button",
+    "text": "Quest Object",
+    "checked": 0
+  },
+  {
+    "id": 5386,
+    "class": "Button",
+    "text": "Allow Reuse in Quest",
+    "checked": 0
+  },
+  {
+    "id": 5387,
+    "class": "Button",
+    "text": "Allow Dead",
+    "checked": 1
+  },
+  {
+    "id": 5388,
+    "class": "Button",
+    "text": "Allow Disabled",
+    "checked": 0
+  },
+  {
+    "id": 5390,
+    "class": "Button",
+    "text": "Allow Reserved",
+    "checked": 0
+  },
+  {
+    "id": 5391,
+    "class": "Button",
+    "text": "Allow Destroyed",
+    "checked": 0
+  },
+  {
+    "id": 5392,
+    "class": "Button",
+    "text": "Uses Stored Text",
+    "checked": 0
+  },
+  {
+    "id": 5389,
+    "class": "Button",
+    "text": "Stores Text",
+    "checked": 0
+  },
+  {
+    "id": 5461,
+    "class": "Button",
+    "text": "Initially Disabled",
+    "checked": 0
+  },
+  {
+    "id": 5466,
+    "class": "Button",
+    "text": "No Pickpocket",
+    "checked": 0
+  },
+  {
+    "id": 5462,
+    "class": "Button",
+    "text": "Clear Name When Removed",
+    "checked": 0
+  },
+  {
+    "id": 1033,
+    "class": "Button",
+    "text": "Specific Reference",
+    "checked": 1
+  },
+  {
+    "id": 1037,
+    "class": "Button",
+    "text": "Unique Actor",
+    "checked": 0
+  },
+  {
+    "id": 1034,
+    "class": "Button",
+    "text": "Location Alias Reference",
+    "checked": 0
+  },
+  {
+    "id": 1038,
+    "class": "Button",
+    "text": "External Alias Ref",
+    "checked": 0
+  },
+  {
+    "id": 1039,
+    "class": "Button",
+    "text": "Create Ref to Object",
+    "checked": 0
+  },
+  {
+    "id": 1035,
+    "class": "Button",
+    "text": "Find Matching Reference",
+    "checked": 0
+  },
+  {
+    "id": 1001,
+    "class": "Button",
+    "text": "Ref: 'CKWTBridgeRaider01Ref' (01000821) to NPC_ 'CKWTBridgeRaider01' (01000820)",
+    "checked": 0
+  },
+  {
+    "id": 5348,
+    "class": "ComboBox",
+    "text": " NONE "
+  },
+  {
+    "id": 5336,
+    "class": "ComboBox",
+    "text": " NONE "
+  },
+  {
+    "id": 5337,
+    "class": "ComboBox",
+    "text": " NONE "
+  },
+  {
+    "id": 5465,
+    "class": "Button",
+    "text": "(Linked)",
+    "checked": 0
+  },
+  {
+    "id": 5345,
+    "class": "ComboBox",
+    "text": " NONE "
+  },
+  {
+    "id": 5346,
+    "class": "ComboBox",
+    "text": " NONE "
+  },
+  {
+    "id": 5464,
+    "class": "Button",
+    "text": "(Temp)",
+    "checked": 0
+  },
+  {
+    "id": 5340,
+    "class": "ComboBox",
+    "text": ""
+  },
+  {
+    "id": 5347,
+    "class": "ComboBox",
+    "text": "Easy"
+  },
+  {
+    "id": 5395,
+    "class": "Button",
+    "text": "At",
+    "checked": 1
+  },
+  {
+    "id": 5396,
+    "class": "Button",
+    "text": "In",
+    "checked": 0
+  },
+  {
+    "id": 5341,
+    "class": "ComboBox",
+    "text": " NONE "
+  },
+  {
+    "id": 5458,
+    "class": "Button",
+    "text": "In Loaded Area",
+    "checked": 0
+  },
+  {
+    "id": 5463,
+    "class": "Button",
+    "text": "Actors Only",
+    "checked": 0
+  },
+  {
+    "id": 5353,
+    "class": "ComboBox",
+    "text": " NONE "
+  },
+  {
+    "id": 5457,
+    "class": "Button",
+    "text": "From Event",
+    "checked": 0
+  },
+  {
+    "id": 5338,
+    "class": "ComboBox",
+    "text": ""
+  },
+  {
+    "id": 5339,
+    "class": "ComboBox",
+    "text": " NONE "
+  },
+  {
+    "id": 5460,
+    "class": "Button",
+    "text": "Near Alias",
+    "checked": 0
+  },
+  {
+    "id": 5349,
+    "class": "ComboBox",
+    "text": " NONE "
+  },
+  {
+    "id": 5350,
+    "class": "ComboBox",
+    "text": "Linked From"
+  },
+  {
+    "id": 5303,
+    "class": "Button",
+    "text": "Match Conditions",
+    "checked": 0
+  },
+  {
+    "id": 6085,
+    "class": "Button",
+    "text": "Add",
+    "checked": 0
+  },
+  {
+    "id": 6086,
+    "class": "Button",
+    "text": "Remove",
+    "checked": 0
+  },
+  {
+    "id": 5405,
+    "class": "Button",
+    "text": "Properties",
+    "checked": 0
+  },
+  {
+    "id": 6088,
+    "class": "SysListView32",
+    "text": "",
+    "rows": [
+      [
+        "CKWT_CKWTNativeWorkflo_c7decd68_A2",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "id": 5351,
+    "class": "ComboBox",
+    "text": ""
+  },
+  {
+    "id": 5352,
+    "class": "ComboBox",
+    "text": ""
+  },
+  {
+    "id": 1002,
+    "class": "Button",
+    "text": "Add",
+    "checked": 0
+  },
+  {
+    "id": 5307,
+    "class": "SysListView32",
+    "text": "",
+    "rows": []
+  },
+  {
+    "id": 5305,
+    "class": "Button",
+    "text": "Fill Type",
+    "checked": 0
+  },
+  {
+    "id": -1,
+    "class": "Button",
+    "text": "",
+    "checked": 0
+  },
+  {
+    "id": 4000,
+    "class": "SysListView32",
+    "text": "",
+    "rows": []
+  },
+  {
+    "id": 4008,
+    "class": "Button",
+    "text": "<<",
+    "checked": 0
+  },
+  {
+    "id": 4009,
+    "class": "Button",
+    "text": ">>",
+    "checked": 0
+  },
+  {
+    "id": 4007,
+    "class": "Button",
+    "text": "New",
+    "checked": 0
+  },
+  {
+    "id": 5301,
+    "class": "SysListView32",
+    "text": "",
+    "rows": []
+  },
+  {
+    "id": 5302,
+    "class": "SysListView32",
+    "text": "",
+    "rows": []
+  },
+  {
+    "id": 5320,
+    "class": "SysListView32",
+    "text": "",
+    "rows": []
+  },
+  {
+    "id": 2035,
+    "class": "SysListView32",
+    "text": "",
+    "rows": []
+  },
+  {
+    "id": 1085,
+    "class": "ComboBox",
+    "text": " NONE "
+  },
+  {
+    "id": 1021,
+    "class": "ComboBox",
+    "text": "10mm"
+  },
+  {
+    "id": 5052,
+    "class": "Edit",
+    "text": "0"
+  },
+  {
+    "id": 4035,
+    "class": "Edit",
+    "text": "100.00"
+  },
+  {
+    "id": 4028,
+    "class": "ComboBox",
+    "text": " NONE "
+  },
+  {
+    "id": 4030,
+    "class": "ComboBox",
+    "text": " NONE "
+  },
+  {
+    "id": 4029,
+    "class": "ComboBox",
+    "text": " NONE "
+  },
+  {
+    "id": 4031,
+    "class": "ComboBox",
+    "text": ""
+  },
+  {
+    "id": 2331,
+    "class": "Button",
+    "text": "Preview Calculated Result",
+    "checked": 0
+  },
+  {
+    "id": 1405,
+    "class": "Edit",
+    "text": "1"
+  },
+  {
+    "id": 5300,
+    "class": "SysListView32",
+    "text": "",
+    "rows": []
+  },
+  {
+    "id": 4008,
+    "class": "Button",
+    "text": "<<",
+    "checked": 0
+  },
+  {
+    "id": 4009,
+    "class": "Button",
+    "text": ">>",
+    "checked": 0
+  },
+  {
+    "id": 5416,
+    "class": "ComboBox",
+    "text": " NONE "
+  },
+  {
+    "id": 5417,
+    "class": "ComboBox",
+    "text": " NONE "
+  },
+  {
+    "id": 5418,
+    "class": "ComboBox",
+    "text": " NONE "
+  },
+  {
+    "id": 5419,
+    "class": "ComboBox",
+    "text": " NONE "
+  },
+  {
+    "id": 1,
+    "class": "Button",
+    "text": "OK",
+    "checked": 0
+  },
+  {
+    "id": 2,
+    "class": "Button",
+    "text": "Cancel",
+    "checked": 0
+  },
+  {
+    "id": -1,
+    "class": "Static",
+    "text": "Event Data"
+  },
+  {
+    "id": -1,
+    "class": "Static",
+    "text": "Alias Spells"
+  },
+  {
+    "id": -1,
+    "class": "Static",
+    "text": "Alias Factions"
+  },
+  {
+    "id": -1,
+    "class": "Static",
+    "text": "Alias Name"
+  },
+  {
+    "id": -1,
+    "class": "Static",
+    "text": "Preview Level"
+  },
+  {
+    "id": -1,
+    "class": "Static",
+    "text": "Count"
+  },
+  {
+    "id": -1,
+    "class": "Static",
+    "text": "NPC"
+  },
+  {
+    "id": -1,
+    "class": "Static",
+    "text": "Global Variable"
+  },
+  {
+    "id": -1,
+    "class": "Static",
+    "text": "Faction"
+  },
+  {
+    "id": -1,
+    "class": "Static",
+    "text": "Required Rank"
+  },
+  {
+    "id": -1,
+    "class": "Button",
+    "text": "Owner",
+    "checked": 0
+  },
+  {
+    "id": -1,
+    "class": "Static",
+    "text": "Health %"
+  },
+  {
+    "id": -1,
+    "class": "Button",
+    "text": "Alias Inventory",
+    "checked": 0
+  },
+  {
+    "id": -1,
+    "class": "Static",
+    "text": "Ref Type"
+  },
+  {
+    "id": 5306,
+    "class": "Button",
+    "text": "Alias Data",
+    "checked": 0
+  },
+  {
+    "id": -1,
+    "class": "Static",
+    "text": "Create"
+  },
+  {
+    "id": -1,
+    "class": "Static",
+    "text": "Alias Keywords"
+  },
+  {
+    "id": -1,
+    "class": "Button",
+    "text": "Scripts",
+    "checked": 0
+  },
+  {
+    "id": -1,
+    "class": "Static",
+    "text": "Papyrus Scripts"
+  },
+  {
+    "id": -1,
+    "class": "Static",
+    "text": "Voice Type(s)"
+  },
+  {
+    "id": -1,
+    "class": "Static",
+    "text": "Display Name"
+  },
+  {
+    "id": -1,
+    "class": "Static",
+    "text": "Alias"
+  },
+  {
+    "id": -1,
+    "class": "Static",
+    "text": "Spectator Override Package List"
+  },
+  {
+    "id": -1,
+    "class": "Static",
+    "text": "Observe Dead Body Override Package List"
+  },
+  {
+    "id": -1,
+    "class": "Static",
+    "text": "Guard Warn Override Package List"
+  },
+  {
+    "id": -1,
+    "class": "Static",
+    "text": "Combat Override Package List"
+  },
+  {
+    "id": -1,
+    "class": "Button",
+    "text": "Alias Package Data",
+    "checked": 0
+  },
+  {
+    "id": -1,
+    "class": "Static",
+    "text": "Level"
+  },
+  {
+    "id": -1,
+    "class": "Static",
+    "text": "Near Type"
+  },
+  {
+    "id": -1,
+    "class": "Button",
+    "text": "Linked Aliases",
+    "checked": 0
+  },
+  {
+    "id": -1,
+    "class": "Static",
+    "text": "Keyword"
+  },
+  {
+    "id": -1,
+    "class": "Static",
+    "text": "Alias"
+  },
+  {
+    "id": -1,
+    "class": "Static",
+    "text": "Additional Death Item"
+  },
+  {
+    "id": -1,
+    "class": "Static",
+    "text": "Force Into Alias On Fill"
+  },
+  {
+    "id": -1,
+    "class": "Static",
+    "text": "Object"
+  },
+  {
+    "id": 5054,
+    "class": "Edit",
+    "text": ""
+  },
+  {
+    "id": -1,
+    "class": "Static",
+    "text": "Closest To"
+  },
+  {
+    "id": 5467,
+    "class": "Button",
+    "text": "Can Apply Data To Non-Aliased Refs",
+    "checked": 0
+  },
+  {
+    "id": 5393,
+    "class": "Button",
+    "text": "Is Companion",
+    "checked": 0
+  },
+  {
+    "id": 5394,
+    "class": "Button",
+    "text": "Optional all Scenes",
+    "checked": 0
+  }
+]

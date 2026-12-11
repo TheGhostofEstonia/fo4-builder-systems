@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "bundle": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\native\\quest_runtime\\bundle-v10",
+  "installed": false,
+  "gameplay_verified": false,
+  "python_runtime_runner_tests": {
+    "passed": 25,
+    "failed": 0
+  },
+  "native_transport_harness": {
+    "passed": true,
+    "real_game_used": false
+  },
+  "manifest_hashes_match": {
+    "Scripts/Source/User/CKWT_RuntimeAPI.psc": true,
+    "Scripts/CKWT_RuntimeAPI.pex": true,
+    "Scripts/Source/User/CKWT_RuntimeService.psc": true,
+    "Scripts/CKWT_RuntimeService.pex": true,
+    "CKWTQuestRuntime.esp": true,
+    "F4SE/Plugins/CKWTQuestRuntime.dll": true
+  },
+  "sources_and_built_dll_match": true,
+  "service_esp_identical_to_v9": true,
+  "installed_files_still_match_v9": {
+    "Scripts/Source/User/CKWT_RuntimeAPI.psc": true,
+    "Scripts/CKWT_RuntimeAPI.pex": true,
+    "Scripts/Source/User/CKWT_RuntimeService.psc": true,
+    "Scripts/CKWT_RuntimeService.pex": true,
+    "CKWTQuestRuntime.esp": true,
+    "F4SE/Plugins/CKWTQuestRuntime.dll": true
+  }
+}

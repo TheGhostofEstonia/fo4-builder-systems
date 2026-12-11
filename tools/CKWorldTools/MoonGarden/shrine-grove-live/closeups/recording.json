@@ -1,0 +1,49 @@
+{
+  "cell": "MoonGarden",
+  "sources": [
+    "Cherry-bough.mp4",
+    "Drifting-petals.mp4"
+  ],
+  "format": "1280 x 720, 24 fps, real time",
+  "sourceSeconds": [
+    [
+      0.75,
+      9.75
+    ],
+    [
+      9.2,
+      14.45
+    ]
+  ],
+  "sourceCropXYWH": [
+    [
+      92,
+      14,
+      1248,
+      702
+    ],
+    [
+      0,
+      256,
+      1144,
+      644
+    ]
+  ],
+  "stillSourceSeconds": [
+    4.08,
+    13.3
+  ],
+  "touchdown": {
+    "node": "West02 petal 11",
+    "secondsFrom": 8.927002,
+    "touchdownBy": 12.098999,
+    "floatUntil": 20.841003,
+    "heightBeforeUnits": 123.570667,
+    "downstreamUnits": 221.62011699999994,
+    "driftUnitsPerSecond": 25.351180004035676,
+    "floatMaxDeviationUnits": 0.0882609999999957
+  },
+  "touchdownInEditedMovieSecondsApprox": 11.9,
+  "upstreamCamera": "Camera faces west. Downstream positive Y moves right.",
+  "verification": "The terminal bough and blossoms are visible against a fixed background. The selected petal descends to contact, flattens at the water height and follows the current. No game frames superimposed."
+}

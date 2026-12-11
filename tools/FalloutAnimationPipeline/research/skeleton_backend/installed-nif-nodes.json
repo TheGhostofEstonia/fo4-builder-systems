@@ -1,0 +1,1047 @@
+{
+  "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\Actors\\character\\characterassets\\skeleton.nif",
+  "game": "FO4",
+  "root": "skeleton.nif",
+  "nodes": [
+    {
+      "name": "skeleton.nif",
+      "parent": null,
+      "type": "NiNode"
+    },
+    {
+      "name": "LLeg_Thigh_Low_OFFSET",
+      "parent": "LLeg_Thigh_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "LLeg_Thigh_FULL_OFFSET",
+      "parent": "Pelvis",
+      "type": "NiNode"
+    },
+    {
+      "name": "COM_Override",
+      "parent": "Root",
+      "type": "NiNode"
+    },
+    {
+      "name": "COM_OR_SUBNODE",
+      "parent": "COM_Override",
+      "type": "NiNode"
+    },
+    {
+      "name": "Root",
+      "parent": "skeleton.nif",
+      "type": "NiNode"
+    },
+    {
+      "name": "COM",
+      "parent": "COM_OR_SUBNODE",
+      "type": "NiNode"
+    },
+    {
+      "name": "Pelvis",
+      "parent": "Pelvis_FULL_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "Pelvis_FULL_OFFSET",
+      "parent": "COM",
+      "type": "NiNode"
+    },
+    {
+      "name": "RButt_OFFSET",
+      "parent": "Pelvis",
+      "type": "NiNode"
+    },
+    {
+      "name": "LLeg_Thigh",
+      "parent": "LLeg_Thigh_FULL_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "LLeg_Calf_FULL_OFFSET",
+      "parent": "LLeg_Thigh",
+      "type": "NiNode"
+    },
+    {
+      "name": "RLeg_Thigh_OFFSET",
+      "parent": "RLeg_Thigh",
+      "type": "NiNode"
+    },
+    {
+      "name": "LLeg_Calf",
+      "parent": "LLeg_Calf_FULL_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "RLeg_Calf_OFFSET",
+      "parent": "RLeg_Calf",
+      "type": "NiNode"
+    },
+    {
+      "name": "LLeg_Foot",
+      "parent": "LLeg_Foot_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "LLeg_Toe1",
+      "parent": "LLeg_Foot",
+      "type": "NiNode"
+    },
+    {
+      "name": "LLeg_Calf_skin",
+      "parent": "LLeg_Calf_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "LLeg_Calf_Low_skin",
+      "parent": "LLeg_Calf_Lower_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "LLeg_Thigh_skin",
+      "parent": "LLeg_Thigh_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "LLeg_Thigh_Low_skin",
+      "parent": "LLeg_Thigh_Low_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "LLeg_Thigh_Fat_skin",
+      "parent": "LLeg_Knee_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "RLeg_Thigh",
+      "parent": "RLeg_Thigh_FULL_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "RLeg_Calf",
+      "parent": "RLeg_Calf_FULL_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "RLeg_Foot",
+      "parent": "RLeg_Foot_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "RLeg_Toe1",
+      "parent": "RLeg_Foot",
+      "type": "NiNode"
+    },
+    {
+      "name": "RLeg_Calf_skin",
+      "parent": "RLeg_Calf_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "RLeg_Calf_Low_skin",
+      "parent": "RLeg_Calf_Lower_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "RLeg_Thigh_skin",
+      "parent": "RLeg_Thigh_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "RLeg_Thigh_Low_skin",
+      "parent": "RLeg_Thigh_Low_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "RLeg_Thigh_Fat_skin",
+      "parent": "RLeg_Knee_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "RLeg_Knee_OFFSET",
+      "parent": "RLeg_Thigh",
+      "type": "NiNode"
+    },
+    {
+      "name": "Pelvis_skin",
+      "parent": "Pelvis",
+      "type": "NiNode"
+    },
+    {
+      "name": "RButtFat_skin",
+      "parent": "RButt_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "LButtFat_skin",
+      "parent": "LButt_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "Pelvis_Rear_skin",
+      "parent": "Pelvis",
+      "type": "NiNode"
+    },
+    {
+      "name": "SPINE1",
+      "parent": "SPINE1_FULL_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "SPINE1_FULL_OFFSET",
+      "parent": "COM",
+      "type": "NiNode"
+    },
+    {
+      "name": "SPINE2",
+      "parent": "SPINE1",
+      "type": "NiNode"
+    },
+    {
+      "name": "Chest",
+      "parent": "SPINE2",
+      "type": "NiNode"
+    },
+    {
+      "name": "LArm_Collarbone_OFFSET",
+      "parent": "Chest",
+      "type": "NiNode"
+    },
+    {
+      "name": "LArm_Collarbone",
+      "parent": "LArm_Collarbone_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "LArm_UpperArm",
+      "parent": "LArm_Collarbone",
+      "type": "NiNode"
+    },
+    {
+      "name": "LArm_ForeArm1",
+      "parent": "LArm_UpperArm",
+      "type": "NiNode"
+    },
+    {
+      "name": "LArm_ForeArm_OFFSET",
+      "parent": "LArm_ForeArm1",
+      "type": "NiNode"
+    },
+    {
+      "name": "LArm_ForeArm2",
+      "parent": "LArm_ForeArm_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "LArm_ForeArm3",
+      "parent": "LArm_ForeArm2",
+      "type": "NiNode"
+    },
+    {
+      "name": "LArm_Hand",
+      "parent": "LArm_Hand_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "LArm_Hand_OFFSET",
+      "parent": "LArm_ForeArm3",
+      "type": "NiNode"
+    },
+    {
+      "name": "LArm_Finger11",
+      "parent": "LArm_Hand",
+      "type": "NiNode"
+    },
+    {
+      "name": "LArm_Finger12",
+      "parent": "LArm_Finger11",
+      "type": "NiNode"
+    },
+    {
+      "name": "LArm_Finger13",
+      "parent": "LArm_Finger12",
+      "type": "NiNode"
+    },
+    {
+      "name": "LArm_Finger21",
+      "parent": "LArm_Hand",
+      "type": "NiNode"
+    },
+    {
+      "name": "LArm_Finger22",
+      "parent": "LArm_Finger21",
+      "type": "NiNode"
+    },
+    {
+      "name": "LArm_Finger23",
+      "parent": "LArm_Finger22",
+      "type": "NiNode"
+    },
+    {
+      "name": "LArm_Finger31",
+      "parent": "LArm_Hand",
+      "type": "NiNode"
+    },
+    {
+      "name": "LArm_Finger32",
+      "parent": "LArm_Finger31",
+      "type": "NiNode"
+    },
+    {
+      "name": "LArm_Finger33",
+      "parent": "LArm_Finger32",
+      "type": "NiNode"
+    },
+    {
+      "name": "LArm_Finger41",
+      "parent": "LArm_Hand",
+      "type": "NiNode"
+    },
+    {
+      "name": "LArm_Finger42",
+      "parent": "LArm_Finger41",
+      "type": "NiNode"
+    },
+    {
+      "name": "LArm_Finger43",
+      "parent": "LArm_Finger42",
+      "type": "NiNode"
+    },
+    {
+      "name": "LArm_Finger51",
+      "parent": "LArm_Hand",
+      "type": "NiNode"
+    },
+    {
+      "name": "LArm_Finger52",
+      "parent": "LArm_Finger51",
+      "type": "NiNode"
+    },
+    {
+      "name": "LArm_Finger53",
+      "parent": "LArm_Finger52",
+      "type": "NiNode"
+    },
+    {
+      "name": "WeaponLeft",
+      "parent": "LArm_Hand",
+      "type": "NiNode"
+    },
+    {
+      "name": "AnimObjectL1",
+      "parent": "LArm_Hand",
+      "type": "NiNode"
+    },
+    {
+      "name": "AnimObjectL3",
+      "parent": "LArm_Hand",
+      "type": "NiNode"
+    },
+    {
+      "name": "AnimObjectL2",
+      "parent": "LArm_Hand",
+      "type": "NiNode"
+    },
+    {
+      "name": "PipboyBone",
+      "parent": "LArm_ForeArm3",
+      "type": "NiNode"
+    },
+    {
+      "name": "LArm_ForeArm3_skin",
+      "parent": "LArm_ForeArm3",
+      "type": "NiNode"
+    },
+    {
+      "name": "LArm_ForeArm2_skin",
+      "parent": "LArm_ForeArm2",
+      "type": "NiNode"
+    },
+    {
+      "name": "LArm_ForeArm1_skin",
+      "parent": "LArm_ForeArm_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "LArm_UpperTwist1",
+      "parent": "LArm_UpperArm",
+      "type": "NiNode"
+    },
+    {
+      "name": "LArm_UpperTwist2",
+      "parent": "LArm_UpperTwist1",
+      "type": "NiNode"
+    },
+    {
+      "name": "LArm_UpperArmBicep_OFFSET",
+      "parent": "LArm_UpperTwist2",
+      "type": "NiNode"
+    },
+    {
+      "name": "LArm_UpperTwist2_skin",
+      "parent": "LArm_UpperArmBicep_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "LArm_UpperFat_skin",
+      "parent": "LArm_UpperArmBicep_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "LArm_UpperTwist1_skin",
+      "parent": "LArm_UpperTwist1",
+      "type": "NiNode"
+    },
+    {
+      "name": "LArm_UpperArm_skin",
+      "parent": "LArm_Elbow_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "LArm_Elbow_OFFSET",
+      "parent": "LArm_UpperArm",
+      "type": "NiNode"
+    },
+    {
+      "name": "LArm_Collarbone_skin",
+      "parent": "LArm_Collarbone",
+      "type": "NiNode"
+    },
+    {
+      "name": "LArm_ShoulderFat_skin",
+      "parent": "LArm_Collarbone",
+      "type": "NiNode"
+    },
+    {
+      "name": "Neck",
+      "parent": "Neck_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "Neck_OFFSET",
+      "parent": "Chest",
+      "type": "NiNode"
+    },
+    {
+      "name": "HEAD",
+      "parent": "Head_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "Head_OFFSET",
+      "parent": "Neck",
+      "type": "NiNode"
+    },
+    {
+      "name": "Head_skin",
+      "parent": "HEAD",
+      "type": "NiNode"
+    },
+    {
+      "name": "Face_skin",
+      "parent": "HEAD",
+      "type": "NiNode"
+    },
+    {
+      "name": "Neck_skin",
+      "parent": "Neck",
+      "type": "NiNode"
+    },
+    {
+      "name": "Neck1_skin",
+      "parent": "Neck",
+      "type": "NiNode"
+    },
+    {
+      "name": "RArm_Collarbone",
+      "parent": "RArm_Collarbone_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "RArm_UpperArm",
+      "parent": "RArm_Collarbone",
+      "type": "NiNode"
+    },
+    {
+      "name": "RArm_ForeArm1",
+      "parent": "RArm_UpperArm",
+      "type": "NiNode"
+    },
+    {
+      "name": "RArm_ForeArm_OFFSET",
+      "parent": "RArm_ForeArm1",
+      "type": "NiNode"
+    },
+    {
+      "name": "RArm_ForeArm2",
+      "parent": "RArm_ForeArm_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "RArm_ForeArm3",
+      "parent": "RArm_ForeArm2",
+      "type": "NiNode"
+    },
+    {
+      "name": "RArm_Hand",
+      "parent": "RArm_Hand_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "RArm_Finger11",
+      "parent": "RArm_Hand",
+      "type": "NiNode"
+    },
+    {
+      "name": "RArm_Finger12",
+      "parent": "RArm_Finger11",
+      "type": "NiNode"
+    },
+    {
+      "name": "RArm_Finger13",
+      "parent": "RArm_Finger12",
+      "type": "NiNode"
+    },
+    {
+      "name": "RArm_Finger21",
+      "parent": "RArm_Hand",
+      "type": "NiNode"
+    },
+    {
+      "name": "RArm_Finger22",
+      "parent": "RArm_Finger21",
+      "type": "NiNode"
+    },
+    {
+      "name": "RArm_Finger23",
+      "parent": "RArm_Finger22",
+      "type": "NiNode"
+    },
+    {
+      "name": "RArm_Finger31",
+      "parent": "RArm_Hand",
+      "type": "NiNode"
+    },
+    {
+      "name": "RArm_Finger32",
+      "parent": "RArm_Finger31",
+      "type": "NiNode"
+    },
+    {
+      "name": "RArm_Finger33",
+      "parent": "RArm_Finger32",
+      "type": "NiNode"
+    },
+    {
+      "name": "RArm_Finger41",
+      "parent": "RArm_Hand",
+      "type": "NiNode"
+    },
+    {
+      "name": "RArm_Finger42",
+      "parent": "RArm_Finger41",
+      "type": "NiNode"
+    },
+    {
+      "name": "RArm_Finger43",
+      "parent": "RArm_Finger42",
+      "type": "NiNode"
+    },
+    {
+      "name": "RArm_Finger51",
+      "parent": "RArm_Hand",
+      "type": "NiNode"
+    },
+    {
+      "name": "RArm_Finger52",
+      "parent": "RArm_Finger51",
+      "type": "NiNode"
+    },
+    {
+      "name": "RArm_Finger53",
+      "parent": "RArm_Finger52",
+      "type": "NiNode"
+    },
+    {
+      "name": "WEAPON",
+      "parent": "RArm_Hand",
+      "type": "NiNode"
+    },
+    {
+      "name": "AnimObjectR1",
+      "parent": "RArm_Hand",
+      "type": "NiNode"
+    },
+    {
+      "name": "AnimObjectR2",
+      "parent": "RArm_Hand",
+      "type": "NiNode"
+    },
+    {
+      "name": "AnimObjectR3",
+      "parent": "RArm_Hand",
+      "type": "NiNode"
+    },
+    {
+      "name": "RArm_ForeArm3_skin",
+      "parent": "RArm_ForeArm3",
+      "type": "NiNode"
+    },
+    {
+      "name": "RArm_ForeArm2_skin",
+      "parent": "RArm_ForeArm2",
+      "type": "NiNode"
+    },
+    {
+      "name": "RArm_ForeArm1_skin",
+      "parent": "RArm_ForeArm_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "RArm_UpperTwist1",
+      "parent": "RArm_UpperArm",
+      "type": "NiNode"
+    },
+    {
+      "name": "RArm_UpperTwist2",
+      "parent": "RArm_UpperTwist1",
+      "type": "NiNode"
+    },
+    {
+      "name": "RArm_UpperArmBicep_OFFSET",
+      "parent": "RArm_UpperTwist2",
+      "type": "NiNode"
+    },
+    {
+      "name": "RArm_UpperTwist2_skin",
+      "parent": "RArm_UpperArmBicep_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "RArm_UpperFat_skin",
+      "parent": "RArm_UpperArmBicep_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "RArm_UpperTwist1_skin",
+      "parent": "RArm_UpperTwist1",
+      "type": "NiNode"
+    },
+    {
+      "name": "RArm_UpperArm_skin",
+      "parent": "RArm_Elbow_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "RArm_Elbow_OFFSET",
+      "parent": "RArm_UpperArm",
+      "type": "NiNode"
+    },
+    {
+      "name": "RArm_Collarbone_skin",
+      "parent": "RArm_Collarbone",
+      "type": "NiNode"
+    },
+    {
+      "name": "RArm_ShoulderFat_skin",
+      "parent": "RArm_Collarbone",
+      "type": "NiNode"
+    },
+    {
+      "name": "L_RibHelper",
+      "parent": "L_RibHelper_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "L_RibHelper_OFFSET",
+      "parent": "Chest",
+      "type": "NiNode"
+    },
+    {
+      "name": "R_RibHelper",
+      "parent": "R_RibHelper_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "Chest_skin",
+      "parent": "Chest",
+      "type": "NiNode"
+    },
+    {
+      "name": "LBreast_skin",
+      "parent": "LBreast_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "LBreast_OFFSET",
+      "parent": "Chest",
+      "type": "NiNode"
+    },
+    {
+      "name": "RBreast_skin",
+      "parent": "RBreast_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "RBreast_OFFSET",
+      "parent": "Chest",
+      "type": "NiNode"
+    },
+    {
+      "name": "Chest_Rear_Skin",
+      "parent": "Chest",
+      "type": "NiNode"
+    },
+    {
+      "name": "Chest_Upper_skin",
+      "parent": "Chest",
+      "type": "NiNode"
+    },
+    {
+      "name": "Neck_Low_skin",
+      "parent": "Chest",
+      "type": "NiNode"
+    },
+    {
+      "name": "Spine2_skin",
+      "parent": "Spine2_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "Spine2_OFFSET",
+      "parent": "SPINE2",
+      "type": "NiNode"
+    },
+    {
+      "name": "UpperBelly_skin",
+      "parent": "SPINE2",
+      "type": "NiNode"
+    },
+    {
+      "name": "Spine2_Rear_skin",
+      "parent": "Spine2_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "Spine1_skin",
+      "parent": "Spine1_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "Spine1_OFFSET",
+      "parent": "SPINE1",
+      "type": "NiNode"
+    },
+    {
+      "name": "Belly_skin",
+      "parent": "Belly_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "Belly_OFFSET",
+      "parent": "SPINE1",
+      "type": "NiNode"
+    },
+    {
+      "name": "Spine1_Rear_skin",
+      "parent": "Spine1_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "Camera",
+      "parent": "Root",
+      "type": "NiNode"
+    },
+    {
+      "name": "Camera Control",
+      "parent": "Root",
+      "type": "NiNode"
+    },
+    {
+      "name": "AnimObjectA",
+      "parent": "Root",
+      "type": "NiNode"
+    },
+    {
+      "name": "AnimObjectB",
+      "parent": "Root",
+      "type": "NiNode"
+    },
+    {
+      "name": "CamTargetParent",
+      "parent": "Root",
+      "type": "NiNode"
+    },
+    {
+      "name": "CamTarget",
+      "parent": "CamTargetParent",
+      "type": "NiNode"
+    },
+    {
+      "name": "CharacterBumper",
+      "parent": "skeleton.nif",
+      "type": "NiNode"
+    },
+    {
+      "name": "LLeg_Thigh_OFFSET",
+      "parent": "LLeg_Thigh",
+      "type": "NiNode"
+    },
+    {
+      "name": "LLeg_Knee_OFFSET",
+      "parent": "LLeg_Thigh",
+      "type": "NiNode"
+    },
+    {
+      "name": "LLeg_Calf_OFFSET",
+      "parent": "LLeg_Calf",
+      "type": "NiNode"
+    },
+    {
+      "name": "RLeg_Calf_Lower_OFFSET",
+      "parent": "RLeg_Calf_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "LLeg_Calf_Lower_OFFSET",
+      "parent": "LLeg_Calf_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "RLeg_Foot_OFFSET",
+      "parent": "RLeg_Calf_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "LLeg_Foot_OFFSET",
+      "parent": "LLeg_Calf_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "LButt_OFFSET",
+      "parent": "Pelvis",
+      "type": "NiNode"
+    },
+    {
+      "name": "RLeg_Thigh_FULL_OFFSET",
+      "parent": "Pelvis",
+      "type": "NiNode"
+    },
+    {
+      "name": "RLeg_Thigh_Low_OFFSET",
+      "parent": "RLeg_Thigh_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "RArm_Collarbone_OFFSET",
+      "parent": "Chest",
+      "type": "NiNode"
+    },
+    {
+      "name": "RArm_Hand_OFFSET",
+      "parent": "RArm_ForeArm3",
+      "type": "NiNode"
+    },
+    {
+      "name": "RLeg_Calf_FULL_OFFSET",
+      "parent": "RLeg_Thigh",
+      "type": "NiNode"
+    },
+    {
+      "name": "R_RibHelper_OFFSET",
+      "parent": "Chest",
+      "type": "NiNode"
+    },
+    {
+      "name": "LBreast_00_3B",
+      "parent": "LBreast_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "LBreast_01_OFFSET",
+      "parent": "LBreast_00_3B",
+      "type": "NiNode"
+    },
+    {
+      "name": "LBreast_01_skin",
+      "parent": "LBreast_01_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "LBreast_02_OFFSET",
+      "parent": "LBreast_01_skin",
+      "type": "NiNode"
+    },
+    {
+      "name": "LBreast_02_skin",
+      "parent": "LBreast_02_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "LBreast_03_OFFSET",
+      "parent": "LBreast_02_skin",
+      "type": "NiNode"
+    },
+    {
+      "name": "LBreast_03_skin",
+      "parent": "LBreast_03_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "RBreast_00_3B",
+      "parent": "RBreast_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "RBreast_01_OFFSET",
+      "parent": "RBreast_00_3B",
+      "type": "NiNode"
+    },
+    {
+      "name": "RBreast_01_skin",
+      "parent": "RBreast_01_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "RBreast_02_OFFSET",
+      "parent": "RBreast_01_skin",
+      "type": "NiNode"
+    },
+    {
+      "name": "RBreast_02_skin",
+      "parent": "RBreast_02_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "RBreast_03_OFFSET",
+      "parent": "RBreast_02_skin",
+      "type": "NiNode"
+    },
+    {
+      "name": "RBreast_03_skin",
+      "parent": "RBreast_03_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "LButt_00_3B",
+      "parent": "LButt_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "LButt_01_OFFSET",
+      "parent": "LButt_00_3B",
+      "type": "NiNode"
+    },
+    {
+      "name": "LButt_01_skin",
+      "parent": "LButt_01_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "LButt_02_OFFSET",
+      "parent": "LButt_01_skin",
+      "type": "NiNode"
+    },
+    {
+      "name": "LButt_02_skin",
+      "parent": "LButt_02_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "LButt_03_OFFSET",
+      "parent": "LButt_02_skin",
+      "type": "NiNode"
+    },
+    {
+      "name": "LButt_03_skin",
+      "parent": "LButt_03_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "RButt_00_3B",
+      "parent": "RButt_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "RButt_01_OFFSET",
+      "parent": "RButt_00_3B",
+      "type": "NiNode"
+    },
+    {
+      "name": "RButt_01_skin",
+      "parent": "RButt_01_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "RButt_02_OFFSET",
+      "parent": "RButt_01_skin",
+      "type": "NiNode"
+    },
+    {
+      "name": "RButt_02_skin",
+      "parent": "RButt_02_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "RButt_03_OFFSET",
+      "parent": "RButt_02_skin",
+      "type": "NiNode"
+    },
+    {
+      "name": "RButt_03_skin",
+      "parent": "RButt_03_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "LLeg_Thigh_00_FR",
+      "parent": "LLeg_Thigh_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "LLeg_Thigh_01_F_OFFSET",
+      "parent": "LLeg_Thigh_00_FR",
+      "type": "NiNode"
+    },
+    {
+      "name": "LLeg_Thigh_01_F_skin",
+      "parent": "LLeg_Thigh_01_F_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "LLeg_Thigh_01_R_OFFSET",
+      "parent": "LLeg_Thigh_00_FR",
+      "type": "NiNode"
+    },
+    {
+      "name": "LLeg_Thigh_01_R_skin",
+      "parent": "LLeg_Thigh_01_R_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "RLeg_Thigh_00_FR",
+      "parent": "RLeg_Thigh_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "RLeg_Thigh_01_F_OFFSET",
+      "parent": "RLeg_Thigh_00_FR",
+      "type": "NiNode"
+    },
+    {
+      "name": "RLeg_Thigh_01_F_skin",
+      "parent": "RLeg_Thigh_01_F_OFFSET",
+      "type": "NiNode"
+    },
+    {
+      "name": "RLeg_Thigh_01_R_OFFSET",
+      "parent": "RLeg_Thigh_00_FR",
+      "type": "NiNode"
+    },
+    {
+      "name": "RLeg_Thigh_01_R_skin",
+      "parent": "RLeg_Thigh_01_R_OFFSET",
+      "type": "NiNode"
+    }
+  ]
+}

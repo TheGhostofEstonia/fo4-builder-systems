@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "name": "CK137-PreVis-shared-extra-rebuild-format-v2",
+  "exact_original_image_sha256": "222fd0aad949e76721d85c922ae508ada6816ba2f3e1fc11647c7239c24c2e13",
+  "rva": 46317658,
+  "file_offset": 46315098,
+  "size": 168,
+  "expected_hex": "8b5d904903dd418b86a8000000448b4c244048894424204c8bc3ba0c000000488b4c2468e84b1e46fd418b86a8000000448b4c24404c8d4302488b4c24684883c1044889442420ba0c000000e8231e46fd418b86a8000000448b4c24404c8d4304488b4c24684883c1084889442420ba0c000000e8fb1d46fd418bbea8000000448b4c24404c8d43068d043f488d1440488b442448488d0c9048897c2420ba0c000000e8cc1d46fd",
+  "replacement_hex": "8b5d904c01eb418bbea80000004c8b5424684c8b5c2448488d047f4d8d1cc34989d8448b4c244089f985c974390fb6950801000084d27507c4c2791300eb04410f100066410fd60266410f3a1642080266410f3a1603034983c20c4983c30c4d01c8ffc975cec5f877909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090",
+  "resume_rva": 46317826,
+  "allowed_scope": "private copied CK137 worker, GeneratePreVisData only; never installed editor/game",
+  "supersedes_failed_spec_sha256": "e8f1f1fc7d126656ba81f8b510487c2c556b4136f973089139f9b99389bac1d4",
+  "old_failure_reason": "old92B region executes only IsDynamicTriShape branch; ordinary generated BSTriShape is converted upstream",
+  "precision_predicate": "native bool [rbp+108], computed by142C2BD80 XNOR of descriptor bits44/54 before any reconstruction",
+  "components": "XYZ float3 output plus bitangentW in auxiliary plane at2*count*12 stride12",
+  "postconditions": "RBX=packedbase+positiongap,RDI=count,R12/R13/R14/R15/RSI/RBP/RSP preserved; only volatile GP/XMM and flags changed",
+  "cpu": {
+    "dll": "C:\\Users\\taavi\\source\\fo4-roadmap-work\\auto-previs-native\\previs_copy_cpu.dll",
+    "sha256": "abcb0e543389f8ce2b78df381566231150b2ce3ae75448b15d4f331bfdaba4a3",
+    "export": "CKW_PreVisCopyCapabilities",
+    "required_mask": 31,
+    "observed_mask": 31
+  },
+  "native_oracle": {
+    "exit_code": 0,
+    "output": "PASS caps=31 cases=26 bit_exact_XYZW_native_gap_planes_registers_canaries_source_unchanged",
+    "cases": 26,
+    "actual_inputs": {
+      "D:\\CKWAutoPrevisWorkers\\precision-repair-20261115-a\\Data\\CKWAutoPrevisCube - Geometry.psg": "aa7309d6ae4c34998cbace00acac5cc9151c481f2a99204488a25e1527d8411c",
+      "D:\\CKWAutoPrevisWorkers\\half-collision-20261115-a\\Data\\CKWAutoPrevisCube - Geometry.psg": "aa37f3b0ca14eb7208e036a15e8a38848d38e66d2b30d733a264a82813b427dd"
+    },
+    "checks": [
+      "bit-exact XYZ and W forfloat32",
+      "finite half16 conversion",
+      "native XNOR full/half semantics",
+      "native fullprecision8byte gap and adjustedstride",
+      "0,1,14,65535 counts",
+      "XYZ and auxiliary-plane canaries",
+      "unmodified other auxiliary components",
+      "caller register postconditions",
+      "packedsource unchanged"
+    ],
+    "not_proven": "Actual patched CK generation still requires root pilot"
+  },
+  "files": {
+    "C:\\Users\\taavi\\source\\fo4-roadmap-work\\auto-previs-native\\previs_shared_rebuild_copy.s": "8f0e1e766c2e596e2616d9dadf15aad21098dcdf60d1c30717985260c00dc908",
+    "C:\\Users\\taavi\\source\\fo4-roadmap-work\\auto-previs-native\\previs_shared_rebuild_copy.bin": "f4e8fbf52892d5b006205a85277e78ddabb59c2431b37a7708eea9d55d104b57",
+    "C:\\Users\\taavi\\source\\fo4-roadmap-work\\auto-previs-native\\previs_rebuild_oracle.s": "2688c0343060e373ded6348682cd19f2acc0cd4af66c3c36cbd725ddfe009201",
+    "C:\\Users\\taavi\\source\\fo4-roadmap-work\\auto-previs-native\\previs_rebuild_oracle.cpp": "dedc37315623b00cd296c3ab4329ad142ad808d4932d89a3a9503cbf357daeb9",
+    "C:\\Users\\taavi\\source\\fo4-roadmap-work\\auto-previs-native\\previs_rebuild_oracle.exe": "b9abe857836dd3be46b4d4f28e746c2b3847f5ae4dedf1b83842137f084daf45",
+    "C:\\Users\\taavi\\source\\fo4-roadmap-work\\auto-previs-native\\previs_copy_cpu.cpp": "135b63fa0c66ba63e36de7fab79cd3541b14b33bc2ee97e9afa808b9e4e68be4",
+    "C:\\Users\\taavi\\source\\fo4-roadmap-work\\auto-previs-native\\previs_copy_cpu.dll": "abcb0e543389f8ce2b78df381566231150b2ce3ae75448b15d4f331bfdaba4a3",
+    "C:\\Users\\taavi\\source\\fo4-roadmap-work\\auto-previs-native\\evidence\\actual-shared-decode-proof.json": "91816779470bfecaa2f6a76e4fbdf51ba9ba3d6a89f93173a9aaadd39eb03c61"
+  },
+  "native_ck_verified": false,
+  "installed": false
+}

@@ -1,0 +1,36 @@
+{
+  "cycle_seconds": 220.36666666666667,
+  "fps": 30,
+  "stops": [
+    {
+      "order": 0,
+      "station": 0,
+      "distance_m": 125.7,
+      "arrive_s": 0.0,
+      "depart_s": 20.0,
+      "dwell_s": 20.0,
+      "doors": "left",
+      "next_leg_s": 34.6
+    },
+    {
+      "order": 1,
+      "station": 1,
+      "distance_m": 302.1,
+      "arrive_s": 54.6,
+      "depart_s": 74.6,
+      "dwell_s": 20.0,
+      "doors": "left",
+      "next_leg_s": 64.03333333333333
+    },
+    {
+      "order": 2,
+      "station": 2,
+      "distance_m": 621.4,
+      "arrive_s": 138.63333333333333,
+      "depart_s": 158.63333333333333,
+      "dwell_s": 20.0,
+      "doors": "left",
+      "next_leg_s": 61.733333333333334
+    }
+  ]
+}

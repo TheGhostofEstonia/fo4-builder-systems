@@ -1,0 +1,3 @@
+BEGIN animated cherry 0x2f00
+OK animated cherry
+BEGIN west current 0x3001

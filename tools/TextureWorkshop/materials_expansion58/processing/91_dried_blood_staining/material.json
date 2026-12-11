@@ -1,0 +1,82 @@
+{
+  "id": "91",
+  "proposal_id": 125,
+  "slug": "91_dried_blood_staining",
+  "material_key": "dried_blood_staining",
+  "material_name": "Dried Blood Staining",
+  "family": "stain",
+  "roughness_base": 0.77,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 0.7,
+  "relief_amplitude_m": 0.0001,
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Pigment remains almost flat; only thin residue and substrate microtexture affect normals.",
+    "relief_range_m": 0.0001,
+    "roughness_range": [
+      0.6909860968589783,
+      0.9350000023841858
+    ],
+    "specular_strength_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+  },
+  "runtime_files": [
+    {
+      "file": "91_dried_blood_staining_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "538808b412d825a3cdc48acbb8cbc8b89822ea6c9e115674d1766efda0e58f10"
+    },
+    {
+      "file": "91_dried_blood_staining_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "c5269da9a52c3c6cbba9df18a815b9c044bd0cde79bfb4bc474f2ad731488c38"
+    },
+    {
+      "file": "91_dried_blood_staining_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "9a16b6cb3ba52b923ffff645fbc9b9cc485199048f1b7dc50fcc5e4fc0d80109"
+    }
+  ],
+  "source_sha256": "af510562f9326c58ef45f55fc0a5da67498eab6f5b06cdab0033c058fd7772f8",
+  "prompt": "Use case: photorealistic-natural. Original game-material base-color texture, 2048x2048 square. Subject: old dried blood stains on dusty worn gray-beige concrete, abstract environmental surface only with no person or body. Irregular dark brown reddish maroon thin residue, scattered small dried specks and rubbed smears, curled microscopic residue boundaries, concrete pores still visible through faded margins. Sparse natural patches across the full surface, subdued grounded Fallout 1-inspired postapocalyptic industrial palette. Orthographic flat front material scan, perfect uniform neutral diffuse illumination. No wet red gore, no puddle reflections, no cast shadows, no AO shading, no perspective, no vignette, no text, border, logos or objects. Continuous surface across image with seamless coverage and realistic microscopic scale."
+}

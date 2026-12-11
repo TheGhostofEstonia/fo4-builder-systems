@@ -1,0 +1,48 @@
+{
+  "Spruce": {
+    "nativeReference": "5902",
+    "imageRegion": [
+      795,
+      445,
+      1170,
+      680
+    ],
+    "rowBand": [
+      500,
+      577
+    ],
+    "validRows": 75,
+    "medianLeftRightEdgeShiftPixels": [
+      7.0,
+      9.0
+    ],
+    "rightwardEdgeFraction": 0.827,
+    "foregroundPixelCounts": [
+      17174,
+      17422
+    ]
+  },
+  "Grass": {
+    "nativeReference": "681C",
+    "imageRegion": [
+      490,
+      510,
+      1035,
+      710
+    ],
+    "rowBand": [
+      535,
+      665
+    ],
+    "validRows": 131,
+    "medianLeftRightEdgeShiftPixels": [
+      205.0,
+      207.0
+    ],
+    "rightwardEdgeFraction": 1.0,
+    "foregroundPixelCounts": [
+      3948,
+      4394
+    ]
+  }
+}

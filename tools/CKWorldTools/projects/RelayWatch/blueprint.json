@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "plugin": "UPTRelayWatch.esp",
+  "masters": [
+    "Fallout4.esm"
+  ],
+  "quest": {
+    "editor_id": "UPTRelayWatch",
+    "title": "Hold the Relay",
+    "priority": 75,
+    "type": 7,
+    "start_game_enabled": false,
+    "run_once": true
+  },
+  "aliases": [
+    {
+      "id": 0,
+      "name": "Player",
+      "optional": false,
+      "fill": {
+        "kind": "reference",
+        "form": 20
+      }
+    }
+  ],
+  "stages": [
+    {
+      "index": 5,
+      "log": "The relay mechanic needs cover to finish the repair.",
+      "code": "SetActive()\nSetObjectiveDisplayed(5)"
+    }
+  ],
+  "objectives": [
+    {
+      "index": 5,
+      "text": "Sound the relay alarm when ready",
+      "targets": [
+        5
+      ]
+    }
+  ],
+  "props": [
+    {
+      "editor_id": "UPTRWNotice",
+      "type": "ACTI",
+      "local_id": 2096,
+      "name": "Read the relay work order",
+      "start_stage": 5,
+      "model": "SetDressing\\Construction\\Sawhorse01.nif",
+      "bounds": [
+        -60,
+        -12,
+        0,
+        60,
+        12,
+        48
+      ],
+      "placements": [
+        {
+          "editor_id": "UPTRWNoticeRef",
+          "local_id": 2097,
+          "alias": 4,
+          "anchor": 310906,
+          "offset": [
+            -350,
+            -240,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "editor_id": "UPTRWAlarm",
+      "type": "ACTI",
+      "local_id": 2098,
+      "name": "Sound the relay alarm",
+      "model": "SetDressing\\Construction\\Sawhorse01.nif",
+      "bounds": [
+        -60,
+        -12,
+        0,
+        60,
+        12,
+        48
+      ],
+      "placements": [
+        {
+          "editor_id": "UPTRWAlarmRef",
+          "local_id": 2099,
+          "alias": 5,
+          "anchor": 310906,
+          "offset": [
+            -350,
+            -140,
+            4
+          ]
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "alias": 5,
+      "event": "OnActivate",
+      "requires_stage": 5,
+      "stage": 10,
+      "player_only": true
+    }
+  ]
+}

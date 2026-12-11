@@ -1,0 +1,29 @@
+{
+  "automated_tests": 31,
+  "compiled_scripts": 5,
+  "installed_asset_hashes_match": true,
+  "native_readback_matches": true,
+  "ck_loaded_plugin": true,
+  "ck_aliases_listed": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "ck_raider_alias_2_reference_resolved": true,
+  "ck_raider_alias_2_allow_dead": true,
+  "ck_raider_alias_2_death_script_attached": true,
+  "ck_assignment_conditions_and_end_stage": [
+    20,
+    30
+  ],
+  "ck_thanks_conditions_and_end_stage": [
+    40,
+    100
+  ],
+  "ck_saved": false,
+  "gameplay_verified": false,
+  "remaining_check": "Manual combat/placement, early kills, save/load, caps and XP rewards; see PLAYTEST-RAIDERS.txt",
+  "receipt": "install-history/20261201-133813-4d6cb1c1/receipt.json"
+}

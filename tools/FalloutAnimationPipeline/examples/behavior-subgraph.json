@@ -1,0 +1,32 @@
+{
+  "id": "FAPSubgraphDemo",
+  "profile": "human_third",
+  "output": "../behavior-projects/FAPSubgraphDemo",
+  "blend_seconds": 0.15,
+  "states": [
+    {
+      "name": "Idle",
+      "animation": "../exports/SubgraphNeutralHCT.hkx",
+      "event": "FAP_Idle",
+      "loop": true,
+      "action": "ActionIdle"
+    },
+    {
+      "name": "Wave",
+      "animation": "../exports/HandWave.hkx",
+      "event": "FAP_Wave",
+      "loop": false,
+      "return_to": "Idle",
+      "action": "ActionActivate"
+    },
+    {
+      "name": "Dance",
+      "animation": "../exports/FAPDance.hkx",
+      "event": "FAP_Dance",
+      "loop": true,
+      "action": "ActionJump"
+    }
+  ],
+  "probe_annotations": false,
+  "probe_triggers": true
+}

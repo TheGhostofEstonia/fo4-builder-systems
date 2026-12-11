@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "archive": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\object-projects\\exterior-demo-20261111\\package\\mod.zip",
+  "archive_sha256": "876fabdeea44ecc16e26fb2178f8d91a9729a92c9cfa8ab872d8bf7608965a79",
+  "files": [
+    {
+      "relative": "FAPExteriorDemo20261111.esp",
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\object-projects\\exterior-demo-20261111\\Data\\FAPExteriorDemo20261111.esp",
+      "sha256": "58fb5f3a678d9b5a730010ea1f26bda79b70e03222bd8e81f573d101276b5c78"
+    },
+    {
+      "relative": "Scripts/FAPExterior_FAPExteriorDemo20261111.pex",
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\object-projects\\exterior-demo-20261111\\Data\\Scripts\\FAPExterior_FAPExteriorDemo20261111.pex",
+      "sha256": "3d790f595d0a8b9524fa2da1f2d1e5935e546f6575c306c25f16096433fa5795"
+    },
+    {
+      "relative": "Scripts/Source/User/FAPExterior_FAPExteriorDemo20261111.psc",
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\object-projects\\exterior-demo-20261111\\Data\\Scripts\\Source\\User\\FAPExterior_FAPExteriorDemo20261111.psc",
+      "sha256": "8bbad05b11c8ec7b3d72eab79a8bbba314fd3aab9dbff92cd9e78d2e8136e132"
+    },
+    {
+      "relative": "Meshes/FAPExterior/FAPExteriorDemo20261111/Car.nif",
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\object-projects\\exterior-demo-20261111\\Data\\Meshes\\FAPExterior\\FAPExteriorDemo20261111\\Car.nif",
+      "sha256": "6c120e63ec25ddf3c3cdfdb5158119f9da629d21b89766eb5a38ed2f8f478b2a"
+    }
+  ],
+  "external_dependencies": [
+    "Fallout4.esm"
+  ],
+  "dependency_scan": "Binary string scan plus ESP masters/models; not exhaustive semantic resolution",
+  "gameplay_verified": false
+}

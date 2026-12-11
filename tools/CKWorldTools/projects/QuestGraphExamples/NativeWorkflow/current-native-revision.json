@@ -1,0 +1,38 @@
+{
+  "blueprint": "blueprint-v4.json",
+  "bundle": "build-v4",
+  "recipe": "hunt-bridge-raiders.json",
+  "plugin": "CKWTNativeWorkflow.esp",
+  "quest": "CKWTNativeWorkflow",
+  "title": "Trouble Across the Bridge",
+  "contact": "Elise",
+  "reference_editor_id": "CKWTEliseRef",
+  "actor_local_id": "000810",
+  "reference_local_id": "000811",
+  "enemy_reference_local_ids": [
+    "000821",
+    "000823",
+    "000825"
+  ],
+  "stages": {
+    "assignment": 20,
+    "kill_raiders": 30,
+    "return_to_elise": 40,
+    "complete": 100
+  },
+  "reward": {
+    "caps": 100,
+    "base_xp": 100
+  },
+  "receipt": "install-history/20261201-141309-dfe16640/receipt.json",
+  "gameplay_verified": true,
+  "playtest": "PLAYTEST-RAIDERS.txt",
+  "validation": "crash-20261201/validation.json",
+  "gameplay_evidence": {
+    "date": "2026-12-01",
+    "outside_sanctuary": "test-output/quest-system-20261201-live/hunt-v7-resume/report.json",
+    "already_inside_sanctuary": "test-output/quest-system-20261201-live/startup-in-sanctuary/report.json",
+    "startup_native_return": "First attempt reported native false; independent stage10 snapshot verified it ran. Continuation never repeated startup. Updated runner also reconciled false-return startup in the inside-Sanctuary live case.",
+    "scope": "Native quest flow and objective/alias/death gates, caps+100, XP increase, five-second repeated-activation reward guard. No save/load or broad mod compatibility claim."
+  }
+}

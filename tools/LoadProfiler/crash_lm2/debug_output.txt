@@ -1,0 +1,29 @@
+23:27:15.117 [179436] Data loaded
+23:27:15.117 [179436] [Upscaling] Texture memory upgrade limit 7317 -> 6613 MiB; output=1920x1200 render=1129x705 format=28 reserve=704 MiB (automatic=704 extra=0) applied=704 MiB; estimates resident/SR/FG/NR/UI/depth=189/205/0/252/0/0 MiB (automatic cap=2048)
+23:27:15.120 [179436] [23:27:15.119] [179436] [I] Module "Encounter Zone Reset": enabled by message kGameLoaded
+23:27:15.120 [179436] [23:27:15.120] [179436] [I] Module "Input Switch": disabled by message kGameLoaded
+23:27:15.120 [179436] [23:27:15.120] [179436] [I] Module "Load Screen": enabled by message kGameLoaded
+23:27:15.120 [179436] [23:27:15.120] [179436] [I] Module "Moon Rotation": enabled by message kGameLoaded
+23:27:15.121 [179436] [23:27:15.120] [179436] [I] Module "Reference Handle Limit Warning": enabled by message kGameLoaded
+23:27:15.121 [179436] [23:27:15.121] [179436] [I] Module "Save Added Sound Categories": enabled by message kGameLoaded
+23:27:15.121 [179436] [23:27:15.121] [179436] [I] Module "Utility Shader": enabled by message kGameLoaded
+23:27:15.132 [179436] [23:27:15.132] [179436] [I] Module "Encounter Zone Reset": installed by message kGameLoaded
+23:27:15.132 [179436] [23:27:15.132] [179436] [I] HighFPSPhysicsFix has DisableAnimationOnLoadingScreens=false; keeping loading-screen animations.
+23:27:15.132 [179436] [23:27:15.132] [179436] [I] Module "Load Screen": installed by message kGameLoaded
+23:27:15.133 [179436] [23:27:15.133] [179436] [I] Module "Moon Rotation": installed by message kGameLoaded
+23:27:15.133 [179436] [23:27:15.133] [179436] [I] Reference Handle Count (kGameLoaded): 327267. Ratio: 15.6%
+23:27:15.133 [179436] [23:27:15.133] [179436] [I] Module "Reference Handle Limit Warning": installed by message kGameLoaded
+23:27:15.133 [179436] [23:27:15.133] [179436] [I] Module "Save Added Sound Categories": installed by message kGameLoaded
+23:27:15.134 [179436] [23:27:15.134] [179436] [I] Module "Utility Shader": installed by message kGameLoaded
+23:27:15.137 [179436] [23:27:15.137] [179436] [I] Module Summary: 104 installed, 13 disabled, 0 skipped, 0 failed query, 1 failed install (118 total)
+23:27:15.137 [179436] [23:27:15.137] [179436] [I] Addictol Initialized!
+23:27:15.138 [179436] [23:27:15.138] [179436] [I] DearModdingUI: registered carrier menu "Addictol_DearModdingUI_CursorCarrier"
+23:27:15.139 [179436] [23:27:15.139] [179436] [I] [dmui.render.reconciliation] Platform Imgui: renderer state: bound and waiting for Present (swapchain 0x29c160078f0, device 0x1ff7ebd82d0, context 0x29bfec05b08, window 0x220fda)
+23:27:26.996 [179336] [23:27:26.996] [179336] [I] Platform Imgui: active Present execution moved threads (old 175244, new 179336, phase observer, binding 2)
+23:27:33.283 [179204] [23:27:33.283] [179204] [I] [cs.feature.skylighting.capture] occluder batch: heap 0 is 128 MiB
+23:27:33.283 [176296] [23:27:33.283] [176296] [I] [cs.feature.skylighting.capture] occluder batch: heap 1 is 128 MiB
+23:27:35.488 [178040] [Streamline SDK] [23-27-35][streamline][warn][tid:175244][44s:237ms:084us]thread.h:87[getContext] Thread id over 65536 detected, switching to thread map
+23:27:36.056 [179204] [Settings] Saved settings from F4SE Menu Framework
+23:27:36.056 [179204] [Menu] DLSS Neural Rendering enabled by hotkey
+23:30:33.085 [176296] [Settings] Saved settings from F4SE Menu Framework
+23:30:33.086 [176296] [Menu] DLSS Neural Rendering enabled by hotkey

@@ -1,0 +1,32 @@
+{
+  "id": "FAPDirectControl",
+  "project": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\examples\\behavior-direct-control.json",
+  "project_sha256": "848632dbc4d7e9e1557df005079620b2401816008e770d2ce0038dee02c19558",
+  "state": "failed",
+  "summary": "[WinError 1393] The disk structure is corrupted and unreadable: 'D:\\\\SteamLibrary\\\\steamapps\\\\common\\\\Fallout 4\\\\Tools\\\\FalloutAnimationPipeline\\\\behavior-projects\\\\FAPDirectControl\\\\latest-test.json.eb306d59b061435999d0f565fb5a0519.tmp' -> 'D:\\\\SteamLibrary\\\\steamapps\\\\common\\\\Fallout 4\\\\Tools\\\\FalloutAnimationPipeline\\\\behavior-projects\\\\FAPDirectControl\\\\latest-test.json'",
+  "steps": {
+    "Convert sources": {
+      "state": "complete",
+      "seconds": 0.14,
+      "detail": "0 FBX clip(s); HKXs validated during build"
+    },
+    "Build graph": {
+      "state": "complete",
+      "seconds": 0.22,
+      "detail": "Reused checked build"
+    },
+    "Stage test actor": {
+      "state": "failed",
+      "detail": "[WinError 1393] The disk structure is corrupted and unreadable: 'D:\\\\SteamLibrary\\\\steamapps\\\\common\\\\Fallout 4\\\\Tools\\\\FalloutAnimationPipeline\\\\behavior-projects\\\\FAPDirectControl\\\\latest-test.json.eb306d59b061435999d0f565fb5a0519.tmp' -> 'D:\\\\SteamLibrary\\\\steamapps\\\\common\\\\Fallout 4\\\\Tools\\\\FalloutAnimationPipeline\\\\behavior-projects\\\\FAPDirectControl\\\\latest-test.json'"
+    }
+  },
+  "artifacts": {
+    "Project": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\examples\\behavior-direct-control.json",
+    "Report JSON": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\behavior-projects\\FAPDirectControl\\runs\\20261022-164334-79711ed2\\report.json",
+    "Build receipt": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\behavior-projects\\FAPDirectControl\\builds\\20261022-163013-c0368f4b\\build.json"
+  },
+  "gameplay_verified": false,
+  "report": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\behavior-projects\\FAPDirectControl\\runs\\20261022-164334-79711ed2\\report.json",
+  "converted": [],
+  "error": "[WinError 1393] The disk structure is corrupted and unreadable: 'D:\\\\SteamLibrary\\\\steamapps\\\\common\\\\Fallout 4\\\\Tools\\\\FalloutAnimationPipeline\\\\behavior-projects\\\\FAPDirectControl\\\\latest-test.json.eb306d59b061435999d0f565fb5a0519.tmp' -> 'D:\\\\SteamLibrary\\\\steamapps\\\\common\\\\Fallout 4\\\\Tools\\\\FalloutAnimationPipeline\\\\behavior-projects\\\\FAPDirectControl\\\\latest-test.json'"
+}

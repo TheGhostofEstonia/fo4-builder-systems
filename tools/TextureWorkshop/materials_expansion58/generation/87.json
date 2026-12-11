@@ -1,0 +1,23 @@
+{
+  "id": "87",
+  "slug": "87_river_pebble_sediment",
+  "prompt": "Use case: photorealistic-natural. Original hyperrealistic game-material base-color texture: compacted RIVER-PEBBLE SEDIMENT. A dense natural mixture of smooth rounded flattened pebbles in muted slate gray, taupe, ochre, dusty brown and occasional dull rust-red stone, half-buried in compacted beige sandy silt with tiny grit and a few dried plant fibers. Pebbles varied from small gravel to a few thumb-sized stones, realistic density, no giant boulders. Grounded worn-earth Fallout 1 industrial wasteland palette inspired by real sediment, not copied game assets. Square2048x2048 orthographic overhead planar material scan fills every edge, repeating seamless distribution. Coloronly, even flat neutral diffuse light; no water, no wet shiny highlights, no directional cast shadows, no perspective, no text, border, logos, collage or props. Rich microstructure without excessive uniform noise.",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1f070-051a-7ac3-911f-6f7ade05ca87\\exec-4b240098-1fc5-4363-bf3a-4917f10b67b3.png",
+  "saved_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials_expansion58\\artwork\\87.png",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "engine": "built-in image_gen.imagegen",
+  "native_artwork_unchanged": true,
+  "mode": "RGB",
+  "alpha_range": null,
+  "transparent_background_requested": false,
+  "review": "Visually inspected for material identity, texture composition and major generation errors.",
+  "delivery_resolution": [
+    2048,
+    2048
+  ],
+  "resampling_required": true,
+  "sha256": "bae2828e9fd82da107ef69fc8f88a741e871ff0da25b12baa2df84c0626c25c0"
+}

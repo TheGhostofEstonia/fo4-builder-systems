@@ -1,0 +1,420 @@
+{
+  "name": "WorkbenchWeaponsRoot",
+  "bones": [
+    "WorkbenchWeaponsRoot",
+    "WorkbenchCollet",
+    "WorkbenchBit",
+    "WorkbenchLever",
+    "WorkbenchSawA",
+    "WorkbenchSawB",
+    "WorkbenchSpindleA",
+    "WorkbenchSpindleB",
+    "WorkbenchSpindleC",
+    "WorkbenchSpindleD",
+    "WorkbenchSpindleE",
+    "WorkbenchSpindleF",
+    "WorkbenchTable",
+    "WorkbenchTableHeight",
+    "WorkbenchTableHeightOffset",
+    "WorkbenchTableHeightTarget",
+    "WorkbenchViceJaw",
+    "WorkbenchViceLever",
+    "WorkbenchWrench"
+  ],
+  "parents": [
+    -1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    13,
+    14,
+    0,
+    16,
+    0
+  ],
+  "reference_pose": [
+    {
+      "translation": [
+        0.0,
+        47.770599365234375,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        0.9999999403953552
+      ],
+      "scale": [
+        0.9999999403953552,
+        0.9999999403953552,
+        0.9999999403953552
+      ]
+    },
+    {
+      "translation": [
+        -24.04317855834961,
+        40.85983657836914,
+        80.01708984375
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "translation": [
+        0.009387969970703125,
+        -0.08428192138671875,
+        -5.318260192871094
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.9999999403953552,
+        0.9999999403953552,
+        0.9999999403953552
+      ]
+    },
+    {
+      "translation": [
+        -32.969669342041016,
+        43.88638687133789,
+        84.78878021240234
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "translation": [
+        33.2492790222168,
+        89.68901062011719,
+        101.9450912475586
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "translation": [
+        48.977542877197266,
+        89.64469909667969,
+        102.16127014160156
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "translation": [
+        -24.033672332763672,
+        81.51954650878906,
+        94.06790161132812
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "translation": [
+        -24.033824920654297,
+        64.67143249511719,
+        92.70516204833984
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "translation": [
+        -30.630773544311523,
+        60.964603424072266,
+        91.6898193359375
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "translation": [
+        -30.67206382751465,
+        81.43257141113281,
+        82.57095336914062
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "translation": [
+        -17.517187118530273,
+        60.964603424072266,
+        91.6898193359375
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "translation": [
+        -17.47589683532715,
+        81.43257141113281,
+        82.57095336914062
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "translation": [
+        -24.033775329589844,
+        41.9178352355957,
+        65.7187271118164
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "translation": [
+        -37.21787643432617,
+        42.008182525634766,
+        65.0514907836914
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "translation": [
+        -1.52587890625e-05,
+        -2.842864990234375,
+        2.1197967529296875
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.9999999403953552,
+        0.9999999403953552,
+        0.9999999403953552
+      ]
+    },
+    {
+      "translation": [
+        -5.372104644775391,
+        1.2336578369140625,
+        1.71807861328125
+      ],
+      "rotation": [
+        0.29352623224258423,
+        -0.6094228625297546,
+        -0.3330058753490448,
+        0.6569270491600037
+      ],
+      "scale": [
+        0.9999998807907104,
+        0.9999998807907104,
+        1.0
+      ]
+    },
+    {
+      "translation": [
+        33.16379165649414,
+        19.115184783935547,
+        68.18933868408203
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "translation": [
+        0.005229949951171875,
+        -3.449005126953125,
+        -2.96148681640625
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.9999999403953552,
+        0.9999999403953552,
+        0.9999999403953552
+      ]
+    },
+    {
+      "translation": [
+        2.3963921070098877,
+        47.975833892822266,
+        57.83504104614258
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "lock_translation": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "float_slots": [],
+  "reference_floats": [],
+  "id": "weapon_workbench",
+  "category": "prop",
+  "label": "Animated weapon workbench (prop)",
+  "reference_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\reference\\weapon_workbench.hkx",
+  "reference_sha256": "f7ed424db8dce38c264ce93bc7cc5f4953b37b8d8f8db003de87c8d22b0a6c69",
+  "mode": "normal; in-place or extracted root motion",
+  "verification": "Imported skeleton validated; no animation conversion or game playback tested",
+  "retargeting": "exact-or-explicit-map"
+}

@@ -1,0 +1,88 @@
+{
+  "probeEpochMs": 83150932,
+  "videoStartMs": 83150890,
+  "endMs": 83243515,
+  "camera": [
+    503,
+    -612,
+    67,
+    279,
+    1
+  ],
+  "instance": "372344-01DD84D3601FEA20",
+  "focusReach": "GustEastReach",
+  "showcase": {
+    "event": 1,
+    "releaseUptime": 83156285,
+    "waterUptime": 83160750,
+    "waterCamera": [
+      566,
+      -409,
+      -63,
+      206,
+      39
+    ],
+    "photos": {
+      "bough": {
+        "gustEvent": 1,
+        "burstSeconds": 0.556251,
+        "uptimeMs": 83156843
+      },
+      "drift": {
+        "gustEvent": 1,
+        "burstSeconds": 1.19509,
+        "uptimeMs": 83157484
+      },
+      "fall": {
+        "gustEvent": 1,
+        "burstSeconds": 1.82232,
+        "uptimeMs": 83158109
+      },
+      "flutter": {
+        "gustEvent": 1,
+        "burstSeconds": 2.48685,
+        "uptimeMs": 83158781
+      },
+      "contact": {
+        "gustEvent": 1,
+        "burstSeconds": 4.67113,
+        "uptimeMs": 83160968
+      },
+      "surface": {
+        "gustEvent": 1,
+        "burstSeconds": 5.29608,
+        "uptimeMs": 83161593
+      },
+      "wake": {
+        "gustEvent": 1,
+        "burstSeconds": 5.99017,
+        "uptimeMs": 83162281
+      },
+      "current": {
+        "gustEvent": 1,
+        "burstSeconds": 6.65768,
+        "uptimeMs": 83162953
+      },
+      "water": {
+        "gustEvent": 1,
+        "burstSeconds": 7.52262,
+        "uptimeMs": 83163812
+      },
+      "float": {
+        "gustEvent": 1,
+        "burstSeconds": 8.37547,
+        "uptimeMs": 83164671
+      },
+      "river": {
+        "gustEvent": 1,
+        "burstSeconds": 9.49461,
+        "uptimeMs": 83165781
+      },
+      "downstream": {
+        "gustEvent": 1,
+        "burstSeconds": 11.6377,
+        "uptimeMs": 83167921
+      }
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "label": "M-7 Seam Cutter",
+  "state": "installed",
+  "files": [
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Scripts\\M7Optics.pex",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\SeamCutter\\installs\\20261205-104122-f7694c1c\\0.before",
+      "before_sha256": "7269d9e3d1f44e4c9493de6b4569367d89a6aa914ef39b16947761bbbcb9dcd7",
+      "after_sha256": "937cc446cf09a9991823d5e57b3bdef198750cc5cb3e459421b5b931cd2ece5c"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Scripts\\M7ThermalController.pex",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\SeamCutter\\installs\\20261205-104122-f7694c1c\\1.before",
+      "before_sha256": "2206f58eaaf7a0bbc39b2e655ba7ff3e5e20707fae66f754fde83240cc6612e2",
+      "after_sha256": "5c8742eb2c0df19785dc2036fae8dbc981c8c301a88f93a20245f3a52f1de4b2"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\M7SeamCutter\\Tongues_d.DDS",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\SeamCutter\\installs\\20261205-104122-f7694c1c\\2.before",
+      "before_sha256": "e9f10f30e5e6c74186223d3e242835e383485b4a2f511eece7300f8d758219ec",
+      "after_sha256": "49352ac663b9de7489a0b8190e0344a5e07b98958321129d3d6da9428dd048f7"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\weapons\\M7SeamCutter\\AluminumDeposit.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\SeamCutter\\installs\\20261205-104122-f7694c1c\\3.before",
+      "before_sha256": "077ebee4ab62d296023e96145ceb27f523222178a57c53b42dd7ce067ac236ab",
+      "after_sha256": "c6f92c67202f2476e1bb6ab1c0b47a5d8473208020dc2ed1e0d0c5ad417d886a"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\weapons\\M7SeamCutter\\CopperDeposit.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\SeamCutter\\installs\\20261205-104122-f7694c1c\\4.before",
+      "before_sha256": "2a5dbbed4cbfae3b1ae30549d4882b85dceb46561f969b5e69fd3acca1574c6c",
+      "after_sha256": "ed81c66ec43312040ee17ce87a68bd11b028619882bb75a81248108993fa429e"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\weapons\\M7SeamCutter\\Cutter.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\SeamCutter\\installs\\20261205-104122-f7694c1c\\5.before",
+      "before_sha256": "15dff7ce78edefd75c128f0981143b49d20c68adc323ec5d6693efaf18961957",
+      "after_sha256": "4ca76cc9e8122668ac961bdc272539a40c3a2dd509720c772dda2e18a84eabd3"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\weapons\\M7SeamCutter\\LeadDeposit.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\SeamCutter\\installs\\20261205-104122-f7694c1c\\6.before",
+      "before_sha256": "e185992e8b2eafff6729250140559f9005b01ec20bb1d72df2a9e92a8c0c3041",
+      "after_sha256": "8a9ca20b46d1411e13205ee140c791c975cfb2cf401c5cb17d7d7e6dbc69a1ed"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\weapons\\M7SeamCutter\\Stream.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\SeamCutter\\installs\\20261205-104122-f7694c1c\\7.before",
+      "before_sha256": "f0a3110b6d4e416b8498721f670c7b796b5994565b8e141ffc01b401923bce00",
+      "after_sha256": "ddaa619dc8f1889666c2324bf2a55ae38d56fc0ed18db5c6a4505495992e3592"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\F4SE\\Plugins\\M7SeamCutter.dll",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\SeamCutter\\installs\\20261205-104122-f7694c1c\\8.before",
+      "before_sha256": "700bc47f5f4296d1408b71095e2c5a7f4d10b7d64e1b80fde35be378f3a34bc2",
+      "after_sha256": "17d9e3df1cfe5e40d212946f543a9b5fab5c1552a0e6eec79cf7cedb71bf34ec"
+    }
+  ]
+}

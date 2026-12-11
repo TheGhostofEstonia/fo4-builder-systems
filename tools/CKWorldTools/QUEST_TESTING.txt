@@ -1,0 +1,239 @@
+QUEST WORKSHOP OBSERVED-STATE TESTS
+
+quest_test.py consumes declarative JSON and records actual runtime snapshots.
+It uses quest_runtime.py; no screenshots, simulated key presses or arbitrary
+console commands are used after the game session and service are ready.
+
+Run from D:\SteamLibrary\steamapps\common\Fallout 4\Tools\CKWorldTools.
+Read native/quest_runtime/README.md for bridge installation/configuration. Register
+the blueprint being tested, launch with F4SE, and enter a fresh disposable game
+session. The bridge independently enforces session/action restrictions. Existing
+saves can be inspected but must not be used for mutation regression tests.
+
+Select the actual quest revision using its current-native-revision.json; the
+NativeWorkflow pointer currently names blueprint-v4.json/build-v4. The runtime
+service has a separate bundle sequence: native/quest_runtime/bundle-v10 is the
+installed service bundle for the ongoing live pass. Its version number is
+not a revision of Elise's quest. Confirm the selected bundle/receipt before
+installation or updates. See the handoff's evidence list for case-by-case live
+results; a service installation does not establish that every quest case passes.
+Runtime v10 installation is recorded in
+  runtime-installs/20261201-161029-ed046f71/receipt.json
+Native reset cleared quest state; the Run Once escort retained its already-run
+restriction and refused restart. The attempted replay report remains an error.
+Replay requires a repeatable quest; that separate behavior is not live verified.
+
+Example for the Elise hunt, after a fresh session starts outside Sanctuary:
+  python quest_test.py --spec projects/QuestGraphExamples/NativeWorkflow/runtime-tests/travel-and-hunt.json --out test-output/hunt-live-001 --allow-actions
+
+For startup already in Sanctuary, enter Sanctuary first in another fresh game:
+  python quest_test.py --spec projects/QuestGraphExamples/NativeWorkflow/runtime-tests/already-in-sanctuary.json --out test-output/startup-live-001 --allow-actions
+
+Output must be a NEW directory. It contains report.json, written atomically after
+each step and on failure. The runner also appends observations.jsonl for every
+successful snapshot, including the initial observation, intermediate wait/hold
+polls, captures and stage-return reconciliation. Each line records step label,
+elapsed_seconds and the full snapshot. This preserves states that occurred before
+a wait's final observation. A run blocked before any snapshot can have no JSONL
+file. Failed reads are not invented as successful observation records.
+Exit 0 means passed, 2 means the run did not pass,
+and 1 means invalid input/output setup. Reports identify live_runtime versus
+test_double evidence. Unit tests using a fake backend are not gameplay tests.
+
+Do not run two mutation suites on the same quest at once. Keep Fallout 4 in the
+foreground and gameplay unpaused: background pausing or an open console/menu can
+stop the Papyrus service heartbeat and produce service_ready:false or a timeout.
+During this live pass, bringing the game window forward with Sky.activate_window
+restored readiness. This is a separate window-management action, not a feature
+of quest_test.py or the runtime bridge. Check capabilities again after restoring
+focus; do not infer missing installation from a paused heartbeat alone.
+Timeout is an error, not proof that an action did not execute. Do not retry a
+mutation blindly; inspect current state and start a fresh test if necessary.
+The runner attempts end_test even after failure. It never saves, deletes saves,
+automatically resets quests, or restores player state. Runtime v10 can perform
+an explicitly authored reset_quest step within the current disposable session.
+End the disposable session without saving.
+
+SPECIFICATION (schema 1)
+
+Required top-level fields: schema, name, quest, steps.
+Optional top-level fields: requires, requires_capabilities.
+requires is a list of assertions checked BEFORE requesting a mutation session.
+The additional optional field requires_capabilities lists feature names:
+  "requires_capabilities": ["experience"]
+Only experience and reward_flags are accepted names. The current bridge exposes
+experience, but private saved reward_flags are unavailable; requesting
+reward_flags therefore blocks the run. Do not list action names here.
+
+Before observing or mutating the quest, the runner requests capabilities and
+requires ok:true and service_ready:true. It checks every action used by the spec
+against the advertised actions, including begin_test/end_test when needed. It
+also requires each named optional capability to be true. Missing capabilities
+or a service that is not ready produce status:blocked, with the capability reply
+retained in report.json. No mutation session is requested in that case.
+
+requires then checks the initial observed snapshot. Use a location-membership
+precondition to distinguish entry paths, for example:
+  {"path":"/locations/127528/player_inside","equals":true}
+The location must be declared by the registered blueprint. IsInLocation includes
+child locations; an arbitrary current-location form ID is not equivalent.
+For live snapshots, ok must be true, quest must match, and generation must stay
+the same throughout the run. Save/load/revert or a new game invalidates the run.
+
+Each step has a label and exactly one of:
+  action: {kind: set_stage, stage: 10}, or kill_alias/travel_alias/activate_alias
+          with alias: integer, or supply_delivery with id: declared pattern ID.
+          Runtime v10 adds reset_quest (no extra arguments) and evaluate_alias
+          with alias: integer.
+          The native bridge provides additional scope and argument validation.
+  assert: assertion list; checks one newly observed snapshot.
+  wait: assertion list; polls until satisfied or timeout (default 20s, max 60s).
+  hold: assertion list plus duration (>0 and <=60s); all observations must satisfy it.
+  capture: unique string name; stores a baseline snapshot for later deltas.
+
+kill_alias in runtime service v9 requires the target actor's 3D to be loaded.
+Load the target area first and, once the quest has filled its aliases, wait for
+the relevant /aliases/{id}/loaded flag to be true. The bridge checks the actual
+resolved actor even for pre-start aliases. An unloaded kill is refused rather
+than acknowledged as test setup. Then independently observe /aliases/{id}/dead;
+an action acknowledgement alone still does not prove death. Earlier pre-kill
+requests on unloaded actors left them alive, which invalidated a defense setup.
+
+wait can retry read-only inspection errors during a cell load until its deadline;
+it never retries an action or accepts a changed quest/session generation. A hold
+requires uninterrupted observation: inspection failure ends the run as an error.
+Polling is sampled evidence, not proof about every instant between snapshots.
+
+Assertions use JSON pointer paths:
+  {"path":"/stage","equals":20}
+  {"path":"/objectives/20/displayed","equals":true}
+  {"path":"/aliases/1/filled","equals":true}
+  {"path":"/aliases/2/loaded","equals":true}
+  {"path":"/player/caps","capture":"before_reward","equals":100}
+  {"path":"/player/experience","capture":"before_reward","min":1}
+
+equals uses type-aware comparison: false is not zero. min/max require finite
+numbers. A capture subtracts the old value at the same path from the new value.
+Missing fields and transport loss never count as successful state assertions.
+Null values cannot satisfy numeric bounds or deltas; comparing equals:null can
+only establish that the field is unavailable, not that gameplay succeeded.
+Declare required optional capabilities before relying on those observations.
+JSON pointer escaping follows ~1 for / and ~0 for ~. Snapshot dictionary indexes
+are strings, such as /aliases/2/dead. List indexes must be canonical nonnegative
+integers: 0, 1, 2, etc. Negative indexes and leading-zero forms are rejected.
+
+Runtime service v9 also reports positions under /player/position/{x,y,z} and
+/aliases/{id}/position/{x,y,z}, plus cell and worldspace on the same owners when
+those native forms are available. These are native game coordinates and runtime
+form IDs. Compare location/worldspace/cell context before interpreting distances;
+a coordinate alone does not establish arrival, collision clearance or a valid
+navigation path. Unfilled or unavailable references cannot provide this evidence.
+
+Runtime v10 adds /stopped and alias current_package/current_scene runtime form
+IDs (null when unavailable/unfilled). evaluate_alias requests ordinary
+EvaluatePackage(false) on a registered quest-owned actor; acknowledgement does
+not prove that a particular package was selected. Observe the package afterward.
+reset_quest calls Stop, waits a bounded interval for IsStopped, then calls Reset
+with session authority checked before mutation. Follow it with independent
+observations; it does not restore items, caps/XP, actor life or position. Full
+saved guard/timer reset requires newly rebuilt OnReset/OnAliasReset handlers;
+older installed v2/v3 examples and Elise v4 do not have those handlers. Escort
+v7 includes rebuilt handlers. Its reset cleared stage/objective/alias state,
+but Run Once preserves the already-run restriction and blocks restart. Manual
+console ResetQuest produced the same result. A repeatable quest is required for
+replay; repeatable replay has not been live tested. Reset does not renew a session.
+
+An action response is recorded as submitted. Only observed-state assert/wait/hold
+steps prove its result. A test ending in an action or capture is incomplete.
+
+A false native stage-setting return has one narrow reconciliation path. When
+kind is set_stage and the response has ok:true with accepted:false, the runner
+takes ONE independent snapshot through the normal live quest/generation checks.
+It continues only if /stages/{requested_stage} is exactly boolean true. A higher
+current stage alone is insufficient. The report retains the original response,
+the reconciliation snapshot and native_return_warning; the action remains
+submitted and later authored assertions must still pass. It never repeats the
+mutation. A missing/false/nonboolean stage-done flag, inspection failure or
+changed generation is an error. False returns from activation or any other
+action remain errors; this rule does not waive transport or ok:false failures.
+
+The runner has no arbitrary expression evaluator, shell execution or console
+escape. Mutation needs allow_actions=true AND an accepted fresh runtime session.
+Maximum 128 steps, 128 checks per observation, and 30 minutes per run.
+
+DELIVERY TEST SETUP
+
+The scoped supply_delivery action adds exactly the item and quantity declared
+by one registered delivery pattern to the player. It adds that quantity even
+when the player already has some; it is not a top-up operation. It does not
+transfer items to the recipient or force a success stage. Neither item form nor
+quantity can be passed by the caller. Example:
+  {"label":"Supply medicine","action":{"kind":"supply_delivery","id":"Medicine"}}
+
+This action still needs --allow-actions, an accepted disposable session and an
+advertised supply_delivery capability. Follow it with an observed inventory or
+stage wait, capture a baseline, activate the recipient, then check real deltas:
+  {"path":"/deliveries/Medicine/player_count","capture":"before","equals":-3}
+  {"path":"/deliveries/Medicine/recipient_count","capture":"before","equals":3}
+The inspection map also includes required. The recipient's dedicated
+reference remains observable after quest completion clears its alias.
+
+Complete example:
+  projects/QuestGraphExamples/NativePatterns/test-delivery.json
+  python quest_test.py --spec projects/QuestGraphExamples/NativePatterns/test-delivery.json --out test-output/delivery-live-NEW --allow-actions
+The companion test-escort.json and test-defense.json cover their declared
+success paths; run each in an appropriate fresh session. These JSON files are
+test specifications, not evidence that the cases have passed.
+
+Current observed evidence is indexed in
+  test-output/quest-system-20261201-final/quest-system-delivery.json
+The fresh defense-loaded-v9 case passed the 30-second variant: both loaded
+attackers were observed dead while stage 10 remained active, the defender stayed
+alive, and timer completion awarded 50 caps and positive XP exactly once during
+the observation window. Earlier defense-v2 setup failure remains in the record.
+Escort-live-v3 and escort-isolated-v4 failed at stage 200 with no success reward.
+Native Travel PACK/ALPC v5 and v6 also failed at stage 200 without reward.
+A read-only native audit identified the schedule defect: version-131 records
+encoded Any month as old-format FF instead of 00, rejecting the package before
+its stage condition. Corrected v7 then PASSED in 18.245 seconds: the generated
+Travel package was current, distance decreased from 140.76 to 74.89, stage 100
+and the completed objective were observed, and one 50-cap/25.75-XP reward held
+without repeats. Its separate reset test cleared state but errored on restart.
+See escort-native-v7/report.json, escort-reset-v7/report.json and
+runtime-package-audit/SCHEDULE_FINDING.md under the live evidence directory.
+Do not infer success from compilation, native readback or a completed quest flag.
+The medical/help and defense/help conversation outcomes were observed, but the
+intended defense/postpone test selected help and did not verify stage 130.
+
+The supplied hunt case checks travel, stage gates after each death, return to
+Elise, completion, exactly 100 caps and positive XP. It then captures after_reward,
+activates Elise again and observes a 5-second no-repeat-payment window: caps must
+remain +100 relative to before_reward, while XP must remain +0 relative to
+after_reward. XP is not required to equal 100 because normal game modifiers can
+change the awarded amount. The case requires the experience capability. It
+activates the actual actor to exercise the existing dialogue binding and never
+forces the success stages. Its scripted kills test death events rather than
+combat balance, shooting controls or the enemy AI experience.
+
+Add cases alongside their blueprint recipes. Use separate fresh cases for
+pre-killed enemies, failure conditions and alternate conversation choices.
+Choice-menu rendering and manual selections remain separate observations unless
+a supported UI driver actually performs them. Never call SetStage at the end
+of a test and describe that as proof that the preceding gameplay worked.
+
+The runner does not launch F4SE, create the initial game session, select message
+choices, operate a four-choice dialogue wheel, play combat, or check animation,
+voice/lip sync, collision and visual appearance. travel_alias is a deliberate
+test teleport; it does not prove a navigable player route. supply_delivery tests
+inventory events/transfer, not item placement or the player's collection route.
+The bridge accepts an F4SE-observed new game or explicitly acknowledged initial
+main-menu COC session with no observed save/load/revert history and a live service
+heartbeat. Saves, including autosaves, invalidate mutation authority. End the
+disposable session without saving; no automatic cleanup restores gameplay state.
+
+FINAL TEST ENVIRONMENT (2026-12-01)
+The disposable game is closed. Selective cleanup disabled Delivery/Conversation/
+Escort, removed only the added Defense list entries, and restored logging/trace
+to 0 in both INIs. Runtime v10, Elise and unrelated current list bytes/order were
+preserved. The evidence index links the completed cleanup receipt and
+final-installed-hashes.json; all four cleanup post-hashes match.

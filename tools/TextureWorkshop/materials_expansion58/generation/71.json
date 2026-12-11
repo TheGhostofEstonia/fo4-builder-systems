@@ -1,0 +1,12 @@
+{
+  "id": "71",
+  "prompt": "Use case: photorealistic-natural. Asset: original seamless 2048x2048 game-material BASE COLOR texture. Subject: tar-patched road repairs across old asphalt; dark charcoal irregular repair patches and thin rounded bitumen seams surrounded by weathered gray aggregate asphalt, embedded stone chips, dusty uneven wear, subtle dull tire abrasion. No markings, no road scene. Hyperrealistic industrial decay inspired by the grounded muted retrofuturistic palette of Fallout 1. Orthographic straight-down flat material scan filling whole square, opposite edges tile. Diffuse color under completely flat neutral even illumination, no directional shadows, ambient occlusion, shiny reflections, perspective, border, text or watermark. Patches must differ by their material color and grain rather than dramatic lighting.",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1fe4d-dd85-79e0-8c07-8d55d483f507\\exec-0b9c3b92-8e5e-44f9-92c6-1e6e5528c8ba.png",
+  "engine": "built-in image_gen",
+  "review": "Visually inspected for identity, flat composition and industrial weathering; generated relief shading remains.",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "saved_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials_expansion58\\artwork\\71.png"
+}

@@ -1,0 +1,99 @@
+{
+  "kind": "defense",
+  "pattern": {
+    "id": "HoldPosition",
+    "controller_alias": 0,
+    "protected_aliases": [
+      1
+    ],
+    "enemy_aliases": [
+      2,
+      3
+    ],
+    "requires_stage": 10,
+    "stage": 100,
+    "fail_stage": 200,
+    "seconds": 15
+  },
+  "actors": [
+    {
+      "editor_id": "CKWTPDefenseDefender",
+      "name": "Defender",
+      "local_id": 2064,
+      "alias": 1,
+      "base": 202810,
+      "anchor": 310906,
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "friendly": true
+    },
+    {
+      "editor_id": "CKWTPDefenseAttackerOne",
+      "name": "Attacker One",
+      "local_id": 2080,
+      "alias": 2,
+      "base": 202810,
+      "anchor": 310906,
+      "offset": [
+        200,
+        -200,
+        0
+      ],
+      "friendly": false
+    },
+    {
+      "editor_id": "CKWTPDefenseAttackerTwo",
+      "name": "Attacker Two",
+      "local_id": 2082,
+      "alias": 3,
+      "base": 202810,
+      "anchor": 310906,
+      "offset": [
+        -200,
+        -200,
+        0
+      ],
+      "friendly": false
+    }
+  ],
+  "stages": [
+    {
+      "index": 10,
+      "log": "Keep the defender alive for fifteen seconds.",
+      "code": "SetObjectiveDisplayed(10)\nSetActive()",
+      "start": true
+    },
+    {
+      "index": 100,
+      "log": "The defender survived.",
+      "code": "SetObjectiveCompleted(10)\nCompleteQuest()",
+      "complete": true
+    },
+    {
+      "index": 200,
+      "log": "The defender was lost.",
+      "code": "SetObjectiveFailed(10)\nStop()",
+      "fail": true
+    }
+  ],
+  "objectives": [
+    {
+      "index": 10,
+      "text": "Keep the defender alive for 15 seconds",
+      "targets": [
+        1
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "stage": 100,
+      "requires_stage": 10,
+      "caps": 50,
+      "xp": 25
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "98",
+  "prompt": "Use case: photorealistic-natural. Original square 2048x2048 seamless game-material BASE COLOR scan of BRAIDED METAL CABLE SHIELDING, flattened and unwrapped. Tight diagonal woven groups of fine dull tinned-copper wires interlace in a mechanically consistent diamond basket braid. Muted pewter-gray metallic color, scattered brown tarnish and grime, small abraded flattened strands, tiny copper exposed in worn patches. Full-frame planar repeating weave; no cylinders, isolated cables, background, shapes, borders or lettering. Hyperrealistic Fallout 1-inspired grounded retro-industrial decay. Perfect orthographic scan, even flat neutral diffuse illumination, color only, no baked metallic highlights, reflection, strong shadows, AO lighting, perspective or vignette. Fine separate parallel filaments remain clear.",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1fe4e-118c-7283-882e-c6a8db0e08f3\\exec-50a03cd5-74dd-4a9d-bf7f-bb86703be079.png",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "engine": "built-in image_gen",
+  "review": "Inspected: consistent diagonal interlaced wire groups, fine filament detail, limited tarnish. Residual crevice shading follows braid.",
+  "artwork_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials_expansion58\\artwork\\98.png",
+  "sha256": "68b4d99b3521dce07f512aa3c40e88296f3f9bda1951afaaaa99a780365ec381",
+  "built_in_tool": true
+}

@@ -1,0 +1,61 @@
+{
+  "plan": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\behavior-projects\\FAPSubgraphDemo\\builds\\20261022-132543-16467cb7\\registration\\plan.json",
+  "plan_sha256": "0b194ccf7056c4770cb476d60625350f253244134cec1b6b5f0f9a89f942eef7",
+  "work": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\behavior-projects\\FAPSubgraphDemo\\builds\\20261022-132543-16467cb7\\ck\\20261022-132707-fa8941",
+  "state": "generated-unreviewed",
+  "executable_sha256": "222fd0aad949e76721d85c922ae508ada6816ba2f3e1fc11647c7239c24c2e13",
+  "command": [
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\behavior-projects\\FAPSubgraphDemo\\builds\\20261022-132543-16467cb7\\ck\\20261022-132707-fa8941\\CreationKit.exe",
+    "-GenerateAnimInfo:FAPSubgraphDemoTest.esp",
+    "Data",
+    "Data",
+    "--speed",
+    "--stance"
+  ],
+  "ck_verified": false,
+  "gameplay_verified": false,
+  "outputs": {
+    "Meshes\\AnimTextData\\AnimationFileData\\2969394646452481973.txt": {
+      "sha256": "daecf5e535aa1d829fb38b74754be98353117d13a4701012aa2a363dcb6392ac",
+      "bytes": 156
+    },
+    "Meshes\\AnimTextData\\AnimationOffsets\\2969394646452481973.txt": {
+      "sha256": "6fd925e095e9b7a8d80e0ba7b7b4e445450c50e076caf4dff4bd719b1df48497",
+      "bytes": 207
+    },
+    "Meshes\\AnimTextData\\AnimationOffsets\\3759991505.txt": {
+      "sha256": "358d9f02b67db2f6ec668624eaae76363ed8613ff0487a6403401502392a3247",
+      "bytes": 69
+    },
+    "Meshes\\AnimTextData\\AnimationOffsets\\PersistantSubgraphInfoAndOffsetData.txt": {
+      "sha256": "476a11a050daa8e23c8eb73c189b4ccc08ea6eb641ac39aa5f3caffd7956c530",
+      "bytes": 8125
+    },
+    "Meshes\\AnimTextData\\AnimationStanceData\\2969394646452481973.txt": {
+      "sha256": "d832d5613a8745d3bd38ec7820d1da97e1bf1ac648850e03e71dfabafe58500f",
+      "bytes": 124
+    },
+    "Meshes\\AnimTextData\\AnimEventInfo\\2573644151.txt": {
+      "sha256": "c43dfe766291683c0c5d83ad442ff7a3db9d46691664c3ab63fed378fff531b3",
+      "bytes": 63
+    },
+    "Meshes\\AnimTextData\\AnimEventInfo\\3418304437.txt": {
+      "sha256": "73c6a2305572e5eb5b2a96d374296383891a64364fe69a9bec557ff7f382b870",
+      "bytes": 63
+    },
+    "Meshes\\AnimTextData\\ClipGeneratorData\\2573644151.txt": {
+      "sha256": "e863871a662679f7445590693f855db0fe589dcd00f47f09c6ec2eaaae10f1e3",
+      "bytes": 65
+    },
+    "Meshes\\AnimTextData\\ClipGeneratorData\\3418304437.txt": {
+      "sha256": "007278839eecb7d802ae4f0550121fd40a604c6e4fdf13fd091ac5f0d47a25b4",
+      "bytes": 99
+    },
+    "Meshes\\AnimTextData\\SyncAnimData\\ResolvedSyncAnimDataFAPSubgraphDemoTest.txt": {
+      "sha256": "e7ada1e4547b937e36de355a5001b1373f4fd169a4a60a7b56838e329aef2935",
+      "bytes": 5
+    }
+  },
+  "pid": 52724,
+  "exit_code": 0
+}

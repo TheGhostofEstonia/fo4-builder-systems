@@ -1,0 +1,188 @@
+{
+  "schema": 1,
+  "cell": "SanctuaryExt",
+  "checkpoint": 0,
+  "history": {
+    "project": "TheLastDelivery",
+    "routes": {
+      "ward-seal-audit": "manifest",
+      "ivo-return-freight": "confession"
+    }
+  },
+  "intro": [
+    {
+      "activate": "UPTRRDispatchRef"
+    },
+    {
+      "menu": "No confirmed assignment"
+    },
+    {
+      "observe": [
+        {
+          "path": "/stage",
+          "equals": 0
+        },
+        {
+          "path": "/running",
+          "equals": false
+        }
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "name": "ward-seal-audit",
+      "ending": 100,
+      "steps": [
+        {
+          "activate": "UPTRRDispatchRef"
+        },
+        {
+          "menu": "Ward's dispatch"
+        },
+        {
+          "stage": 10
+        },
+        {
+          "activate": "UPTRREmptyCaseRef"
+        },
+        {
+          "observe": [
+            {
+              "path": "/stage",
+              "equals": 10
+            },
+            {
+              "path": "/stages/20",
+              "equals": false
+            }
+          ]
+        },
+        {
+          "activate": "UPTRRSealedCaseRef"
+        },
+        {
+          "stage": 35
+        },
+        {
+          "item": "UPTRRSealSlip",
+          "owner": "Player",
+          "count": 1
+        },
+        {
+          "activate": "UPTRRClerkRef"
+        },
+        {
+          "stage": 100
+        },
+        {
+          "item": "UPTRRSealSlip",
+          "owner": "Player",
+          "count": 0
+        },
+        {
+          "item": "UPTRRAuditCopy",
+          "owner": "Player",
+          "count": 1
+        },
+        {
+          "item": "UPTRRRunCopy",
+          "owner": "Player",
+          "count": 0
+        },
+        {
+          "item": "UPTRRSealSlip",
+          "owner": "UPTRRClerkRef",
+          "count": 1
+        },
+        {
+          "world": "UPTRRLoadedCaseRef",
+          "enabled": false,
+          "attached": false
+        },
+        {
+          "world": "UPTRREmptyCaseRef",
+          "enabled": true,
+          "attached": true
+        }
+      ]
+    },
+    {
+      "name": "ivo-return-freight",
+      "ending": 110,
+      "steps": [
+        {
+          "activate": "UPTRRDispatchRef"
+        },
+        {
+          "menu": "Ivo's dispatch"
+        },
+        {
+          "stage": 20
+        },
+        {
+          "activate": "UPTRRSealedCaseRef"
+        },
+        {
+          "observe": [
+            {
+              "path": "/stage",
+              "equals": 20
+            },
+            {
+              "path": "/stages/10",
+              "equals": false
+            }
+          ]
+        },
+        {
+          "activate": "UPTRREmptyCaseRef"
+        },
+        {
+          "stage": 45
+        },
+        {
+          "item": "UPTRRReturnCase",
+          "owner": "Player",
+          "count": 1
+        },
+        {
+          "activate": "UPTRRLoaderRef"
+        },
+        {
+          "stage": 110
+        },
+        {
+          "item": "UPTRRReturnCase",
+          "owner": "Player",
+          "count": 0
+        },
+        {
+          "item": "UPTRRRunCopy",
+          "owner": "Player",
+          "count": 1
+        },
+        {
+          "item": "UPTRRAuditCopy",
+          "owner": "Player",
+          "count": 0
+        },
+        {
+          "item": "UPTRRReturnCase",
+          "owner": "UPTRRLoaderRef",
+          "count": 1
+        },
+        {
+          "world": "UPTRRLoadedCaseRef",
+          "enabled": true,
+          "attached": true
+        },
+        {
+          "world": "UPTRREmptyCaseRef",
+          "enabled": false,
+          "attached": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1046 @@
+{
+  "schema": 1,
+  "plugin": "UPTLastDelivery.esp",
+  "masters": [
+    "Fallout4.esm"
+  ],
+  "form_id": 16779264,
+  "quest": {
+    "editor_id": "UPTLastDelivery",
+    "title": "The Last Delivery",
+    "priority": 75,
+    "type": 7,
+    "start_game_enabled": false,
+    "run_once": true
+  },
+  "stages": [
+    {
+      "index": 5,
+      "log": "The clinic is still waiting for its medicine.",
+      "start": false,
+      "complete": false,
+      "fail": false
+    },
+    {
+      "index": 10,
+      "log": "Ivo signed for a complete delivery. The cargo bed is empty. A line of broken glass leads away from the truck.",
+      "start": false,
+      "complete": false,
+      "fail": false
+    },
+    {
+      "index": 30,
+      "log": "I took the remaining medicine and the carbon copy. Ward will see what Ivo signed.",
+      "start": false,
+      "complete": false,
+      "fail": false
+    },
+    {
+      "index": 35,
+      "log": "Ward is at the receiving gate.",
+      "start": false,
+      "complete": false,
+      "fail": false
+    },
+    {
+      "index": 40,
+      "log": "Ivo agreed to carry the remaining medicine into town and tell Ward himself.",
+      "start": false,
+      "complete": false,
+      "fail": false
+    },
+    {
+      "index": 44,
+      "log": "Ivo set the case down to rest; he asked me to clear the way and meet him at the gate.",
+      "start": false,
+      "complete": false,
+      "fail": false
+    },
+    {
+      "index": 45,
+      "log": "Ivo reached the receiving gate with the last case.",
+      "start": false,
+      "complete": false,
+      "fail": false
+    },
+    {
+      "index": 60,
+      "log": "Ward accepted the medicine and filed the signed manifest. The night shift has until dawn to settle the keys.",
+      "start": false,
+      "complete": false,
+      "fail": false
+    },
+    {
+      "index": 65,
+      "log": "Ward counted the case in front of Ivo. He admitted selling the missing bundles and signed his name again.",
+      "start": false,
+      "complete": false,
+      "fail": false
+    },
+    {
+      "index": 80,
+      "log": "At dawn Ward took responsibility for the medicine route.",
+      "start": false,
+      "complete": false,
+      "fail": false
+    },
+    {
+      "index": 85,
+      "log": "At dawn Ivo reported to the gate for his next run.",
+      "start": false,
+      "complete": false,
+      "fail": false
+    },
+    {
+      "index": 100,
+      "log": "Ward keeps the keys. From now on a second person signs every delivery.",
+      "start": false,
+      "complete": true,
+      "fail": false
+    },
+    {
+      "index": 110,
+      "log": "Ivo keeps the keys. He drives the route under Ward's count and starts paying back the missing stock.",
+      "start": false,
+      "complete": true,
+      "fail": false
+    }
+  ],
+  "objectives": [
+    {
+      "index": 5,
+      "text": "Find the signed manifest in the blue GAZ-51's empty bed",
+      "targets": [
+        3
+      ]
+    },
+    {
+      "index": 10,
+      "text": "Follow the broken glass and speak to the driver",
+      "targets": [
+        1
+      ]
+    },
+    {
+      "index": 35,
+      "text": "Give Ward the case and signed manifest at the clinic gate",
+      "targets": [
+        2
+      ]
+    },
+    {
+      "index": 40,
+      "text": "Walk with Ivo while he carries the medicine to the gate",
+      "targets": [
+        1
+      ]
+    },
+    {
+      "index": 45,
+      "text": "Hear Ivo give his account to Gatekeeper Ward",
+      "targets": [
+        2
+      ]
+    },
+    {
+      "index": 65,
+      "text": "Return to the clinic gate after the next dawn",
+      "targets": [
+        4
+      ]
+    },
+    {
+      "index": 80,
+      "text": "Ask Ward who holds the truck keys",
+      "targets": [
+        2
+      ]
+    },
+    {
+      "index": 85,
+      "text": "Ask Ivo about his next delivery",
+      "targets": [
+        1
+      ]
+    }
+  ],
+  "aliases": [
+    {
+      "id": 0,
+      "name": "Player",
+      "fill": {
+        "kind": "reference",
+        "form": 20
+      },
+      "optional": false
+    },
+    {
+      "id": 1,
+      "name": "UPTLDIvo",
+      "fill": {
+        "kind": "reference",
+        "form": 16779281
+      },
+      "optional": false,
+      "allow_dead": true,
+      "packages": [
+        28565391
+      ]
+    },
+    {
+      "id": 2,
+      "name": "UPTLDWard",
+      "fill": {
+        "kind": "reference",
+        "form": 16779285
+      },
+      "optional": false,
+      "allow_dead": true
+    },
+    {
+      "id": 3,
+      "name": "UPTLDManifestRef",
+      "fill": {
+        "kind": "reference",
+        "form": 16779395
+      },
+      "optional": false
+    },
+    {
+      "id": 4,
+      "name": "UPTLDGateRef",
+      "fill": {
+        "kind": "reference",
+        "form": 16779397
+      },
+      "optional": false
+    },
+    {
+      "id": 5,
+      "name": "UPTLDCaseRef",
+      "fill": {
+        "kind": "reference",
+        "form": 16779400
+      },
+      "optional": false
+    }
+  ],
+  "fragment_script": {
+    "name": "CKWT_UPTLastDelivery_52194a9d_Q",
+    "properties": [
+      {
+        "name": "Driver",
+        "type": "object",
+        "form": 16779264,
+        "alias": 1
+      },
+      {
+        "name": "Keeper",
+        "type": "object",
+        "form": 16779264,
+        "alias": 2
+      },
+      {
+        "name": "GroundCase",
+        "type": "object",
+        "form": 16779400,
+        "alias": -1
+      },
+      {
+        "name": "CaseItem",
+        "type": "object",
+        "form": 16779398,
+        "alias": -1
+      },
+      {
+        "name": "TruckKeys",
+        "type": "object",
+        "form": 16779405,
+        "alias": -1
+      },
+      {
+        "name": "Carbon",
+        "type": "object",
+        "form": 16779406,
+        "alias": -1
+      },
+      {
+        "name": "ReceivingGate",
+        "type": "object",
+        "form": 16779397,
+        "alias": -1
+      }
+    ],
+    "fragments": [
+      {
+        "stage": 5,
+        "index": 0,
+        "name": "Fragment_Stage_0005_Item_00"
+      },
+      {
+        "stage": 10,
+        "index": 0,
+        "name": "Fragment_Stage_0010_Item_00"
+      },
+      {
+        "stage": 30,
+        "index": 0,
+        "name": "Fragment_Stage_0030_Item_00"
+      },
+      {
+        "stage": 35,
+        "index": 0,
+        "name": "Fragment_Stage_0035_Item_00"
+      },
+      {
+        "stage": 40,
+        "index": 0,
+        "name": "Fragment_Stage_0040_Item_00"
+      },
+      {
+        "stage": 44,
+        "index": 0,
+        "name": "Fragment_Stage_0044_Item_00"
+      },
+      {
+        "stage": 45,
+        "index": 0,
+        "name": "Fragment_Stage_0045_Item_00"
+      },
+      {
+        "stage": 60,
+        "index": 0,
+        "name": "Fragment_Stage_0060_Item_00"
+      },
+      {
+        "stage": 65,
+        "index": 0,
+        "name": "Fragment_Stage_0065_Item_00"
+      },
+      {
+        "stage": 80,
+        "index": 0,
+        "name": "Fragment_Stage_0080_Item_00"
+      },
+      {
+        "stage": 85,
+        "index": 0,
+        "name": "Fragment_Stage_0085_Item_00"
+      },
+      {
+        "stage": 100,
+        "index": 0,
+        "name": "Fragment_Stage_0100_Item_00"
+      },
+      {
+        "stage": 110,
+        "index": 0,
+        "name": "Fragment_Stage_0110_Item_00"
+      }
+    ]
+  },
+  "alias_scripts": {
+    "0": [
+      {
+        "name": "CKWT_UPTLastDelivery_52194a9d_I1621",
+        "properties": []
+      }
+    ],
+    "1": [
+      {
+        "name": "CKWT_UPTLastDelivery_52194a9d_E2f4d",
+        "properties": []
+      },
+      {
+        "name": "CKWT_UPTLastDelivery_52194a9d_C5328",
+        "properties": []
+      }
+    ],
+    "2": [
+      {
+        "name": "CKWT_UPTLastDelivery_52194a9d_D032c",
+        "properties": []
+      },
+      {
+        "name": "CKWT_UPTLastDelivery_52194a9d_Ce028",
+        "properties": []
+      }
+    ]
+  },
+  "native": {
+    "quest_flags": 256,
+    "stage_flags": {
+      "5": 0,
+      "10": 0,
+      "30": 0,
+      "35": 0,
+      "40": 0,
+      "44": 0,
+      "45": 0,
+      "60": 0,
+      "65": 0,
+      "80": 0,
+      "85": 0,
+      "100": 0,
+      "110": 0
+    },
+    "objective_flags": {
+      "5": 0,
+      "10": 0,
+      "35": 0,
+      "40": 0,
+      "45": 0,
+      "65": 0,
+      "80": 0,
+      "85": 0
+    },
+    "target_flags": [
+      {
+        "objective": 5,
+        "alias": 3,
+        "flags": 0,
+        "keyword": 0
+      },
+      {
+        "objective": 10,
+        "alias": 1,
+        "flags": 0,
+        "keyword": 0
+      },
+      {
+        "objective": 35,
+        "alias": 2,
+        "flags": 0,
+        "keyword": 0
+      },
+      {
+        "objective": 40,
+        "alias": 1,
+        "flags": 0,
+        "keyword": 0
+      },
+      {
+        "objective": 45,
+        "alias": 2,
+        "flags": 0,
+        "keyword": 0
+      },
+      {
+        "objective": 65,
+        "alias": 4,
+        "flags": 0,
+        "keyword": 0
+      },
+      {
+        "objective": 80,
+        "alias": 2,
+        "flags": 0,
+        "keyword": 0
+      },
+      {
+        "objective": 85,
+        "alias": 1,
+        "flags": 0,
+        "keyword": 0
+      }
+    ],
+    "alias_flags": {
+      "0": 0,
+      "1": 16,
+      "2": 16,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "extra_subrecords": [],
+    "other_records": [
+      "NPC_",
+      "NPC_",
+      "STAT",
+      "STAT",
+      "STAT",
+      "ACTI",
+      "ACTI",
+      "MISC",
+      "MISC",
+      "KEYM",
+      "WRLD",
+      "CELL",
+      "ACHR",
+      "ACHR",
+      "REFR",
+      "REFR",
+      "REFR",
+      "REFR",
+      "REFR",
+      "REFR",
+      "REFR",
+      "MESG",
+      "MESG",
+      "MESG",
+      "MESG",
+      "PACK"
+    ],
+    "base_scripts": [],
+    "delay_time": 0.0,
+    "next_alias_id": 6
+  },
+  "messages": [
+    {
+      "form": 16779520,
+      "buttons": [
+        {
+          "text": "Give me the case. Ward gets the signed manifest.",
+          "conditions": [
+            {
+              "flags": 0,
+              "value": 10.0,
+              "function": 58,
+              "parameter1": 16779264,
+              "parameter2": 0,
+              "run_on": 0,
+              "reference": 0,
+              "unknown": -1
+            }
+          ]
+        },
+        {
+          "text": "Pick it up. You can tell Ward yourself.",
+          "conditions": [
+            {
+              "flags": 0,
+              "value": 10.0,
+              "function": 58,
+              "parameter1": 16779264,
+              "parameter2": 0,
+              "run_on": 0,
+              "reference": 0,
+              "unknown": -1
+            }
+          ]
+        }
+      ],
+      "editor_id": "CKWTMenu_000900_Ivo",
+      "text": "Ivo has wrapped his cut hand in a delivery slip. “I sold two bundles three weeks ago. I signed for six so the clinic wouldn't send anyone after me. I nearly had the money to buy them back. Then the axle went.” He pushes the last case toward you. “What do I tell Ward?”",
+      "title": "Ivo Reed",
+      "icon": 0,
+      "quest": 16779264,
+      "flags": 1
+    },
+    {
+      "form": 16779521,
+      "buttons": [
+        {
+          "text": "Sign as witness.",
+          "conditions": [
+            {
+              "flags": 0,
+              "value": 85.0,
+              "function": 58,
+              "parameter1": 16779264,
+              "parameter2": 0,
+              "run_on": 0,
+              "reference": 0,
+              "unknown": -1
+            }
+          ]
+        }
+      ],
+      "editor_id": "CKWTMenu_000901_Ivo",
+      "text": "Ivo turns the truck keys over in his palm. “Ward counted out my first load herself. She'll count it again when I get back.” He opens his book to a clean page. This time there are two lines for signatures.",
+      "title": "First run of the morning",
+      "icon": 0,
+      "quest": 16779264,
+      "flags": 1
+    },
+    {
+      "form": 16779522,
+      "buttons": [
+        {
+          "text": "Witness the handover.",
+          "conditions": [
+            {
+              "flags": 0,
+              "value": 45.0,
+              "function": 58,
+              "parameter1": 16779264,
+              "parameter2": 0,
+              "run_on": 0,
+              "reference": 0,
+              "unknown": -1
+            }
+          ]
+        }
+      ],
+      "editor_id": "CKWTMenu_000902_Ward",
+      "text": "Ivo puts the case between his boots. “Four bundles left. I sold the other two.” Ward cuts the seal and counts in silence. “Four,” she says. “The clinic gets all four. Now write down what you just told me.”",
+      "title": "The receiving gate",
+      "icon": 0,
+      "quest": 16779264,
+      "flags": 1
+    },
+    {
+      "form": 16779523,
+      "buttons": [
+        {
+          "text": "Countersign the clinic ledger.",
+          "conditions": [
+            {
+              "flags": 0,
+              "value": 80.0,
+              "function": 58,
+              "parameter1": 16779264,
+              "parameter2": 0,
+              "run_on": 0,
+              "reference": 0,
+              "unknown": -1
+            }
+          ]
+        }
+      ],
+      "editor_id": "CKWTMenu_000903_Ward",
+      "text": "Ward has threaded the GAZ keys through her belt. Ivo's name is still on the roster, under unloading. “He'll work off the shortage,” she says. “But he doesn't sign his own receipts anymore.”",
+      "title": "First run of the morning",
+      "icon": 0,
+      "quest": 16779264,
+      "flags": 1
+    }
+  ],
+  "companion_records": [
+    {
+      "signature": "ACHR",
+      "form": 16779281,
+      "flags": 1024,
+      "payload_sha256": "8334bd826eb89044c0f414275a545dae331931fcc626d656fccf908ebda4d904",
+      "groups": [
+        [
+          "57524c44",
+          0
+        ],
+        [
+          "3c000000",
+          1
+        ],
+        [
+          "a28a0100",
+          6
+        ],
+        [
+          "a28a0100",
+          8
+        ]
+      ]
+    },
+    {
+      "signature": "ACHR",
+      "form": 16779285,
+      "flags": 1024,
+      "payload_sha256": "8835fc7a499e3f0d4a6fa8ff0f6b6a6b9daedc155d37ca521c4c36a4f03c6e36",
+      "groups": [
+        [
+          "57524c44",
+          0
+        ],
+        [
+          "3c000000",
+          1
+        ],
+        [
+          "a28a0100",
+          6
+        ],
+        [
+          "a28a0100",
+          8
+        ]
+      ]
+    },
+    {
+      "signature": "ACTI",
+      "form": 16779394,
+      "flags": 0,
+      "payload_sha256": "5bd46c66bdc8b41fc2cd5bfd0c803968eb39206c8af97d8d5c29e72f125af5a3",
+      "groups": [
+        [
+          "41435449",
+          0
+        ]
+      ]
+    },
+    {
+      "signature": "ACTI",
+      "form": 16779396,
+      "flags": 0,
+      "payload_sha256": "6ce3b10d6c9c9bb1c4a82768f360fa41629b98a2920798da136577f8cc14b501",
+      "groups": [
+        [
+          "41435449",
+          0
+        ]
+      ]
+    },
+    {
+      "signature": "CELL",
+      "form": 101026,
+      "flags": 1024,
+      "payload_sha256": "68122f89f1fb6cfecc052b58c6431cf4f22ef000ec0dd8bd49f2669191fb58c7",
+      "groups": [
+        [
+          "57524c44",
+          0
+        ],
+        [
+          "3c000000",
+          1
+        ]
+      ]
+    },
+    {
+      "signature": "KEYM",
+      "form": 16779405,
+      "flags": 0,
+      "payload_sha256": "be0ecaa799f182f101dc5a23378859f0807b4f3aa34980acfa21db3d1ebd5247",
+      "groups": [
+        [
+          "4b45594d",
+          0
+        ]
+      ]
+    },
+    {
+      "signature": "MESG",
+      "form": 16779520,
+      "flags": 0,
+      "payload_sha256": "b8eeedb7cd83c7a6c84155c55aa8647123aa37d31500b830ad0b40abb417cd8a",
+      "groups": [
+        [
+          "4d455347",
+          0
+        ]
+      ]
+    },
+    {
+      "signature": "MESG",
+      "form": 16779521,
+      "flags": 0,
+      "payload_sha256": "fcc28a1e8dd281e19276573139c6e2cccd8eb07bca462875c93e3152f808199e",
+      "groups": [
+        [
+          "4d455347",
+          0
+        ]
+      ]
+    },
+    {
+      "signature": "MESG",
+      "form": 16779522,
+      "flags": 0,
+      "payload_sha256": "660e3b9e82cb02219c3bc724825dc74d4eb6f7c5704ff4c74de57f5355de42b5",
+      "groups": [
+        [
+          "4d455347",
+          0
+        ]
+      ]
+    },
+    {
+      "signature": "MESG",
+      "form": 16779523,
+      "flags": 0,
+      "payload_sha256": "59a7730a31fb738e8390da76a116adecb6e395ebe52a5a8cc4009699d14dd5cc",
+      "groups": [
+        [
+          "4d455347",
+          0
+        ]
+      ]
+    },
+    {
+      "signature": "MISC",
+      "form": 16779398,
+      "flags": 0,
+      "payload_sha256": "b17706117e7d1a0ed473a178c177d042f93c30fd0cda777ecc69d71794650059",
+      "groups": [
+        [
+          "4d495343",
+          0
+        ]
+      ]
+    },
+    {
+      "signature": "MISC",
+      "form": 16779406,
+      "flags": 0,
+      "payload_sha256": "0c06797b83730c5145019886fc347ffc45ad6f91fbfa43488a1ddf94147a0fa4",
+      "groups": [
+        [
+          "4d495343",
+          0
+        ]
+      ]
+    },
+    {
+      "signature": "NPC_",
+      "form": 16779280,
+      "flags": 0,
+      "payload_sha256": "176eae02fc3b856e50d5ca0c081ac278758d136905367cd2c037a3ffa47b04b1",
+      "groups": [
+        [
+          "4e50435f",
+          0
+        ]
+      ]
+    },
+    {
+      "signature": "NPC_",
+      "form": 16779284,
+      "flags": 0,
+      "payload_sha256": "b00e81d45a16a250b4d200c0d2878218fc65a7553dfdea58370ea6686a090946",
+      "groups": [
+        [
+          "4e50435f",
+          0
+        ]
+      ]
+    },
+    {
+      "signature": "PACK",
+      "form": 28565391,
+      "flags": 0,
+      "payload_sha256": "1e57c42f9246258a120029b29eece2f729d1b5fd529e0de90a5a731297033680",
+      "groups": [
+        [
+          "5041434b",
+          0
+        ]
+      ]
+    },
+    {
+      "signature": "REFR",
+      "form": 16779393,
+      "flags": 1024,
+      "payload_sha256": "eb7dfaa4716339a6d274c2b69cfe4743f0761c38db02d87b9cac1d65cb4ec7ca",
+      "groups": [
+        [
+          "57524c44",
+          0
+        ],
+        [
+          "3c000000",
+          1
+        ],
+        [
+          "a28a0100",
+          6
+        ],
+        [
+          "a28a0100",
+          8
+        ]
+      ]
+    },
+    {
+      "signature": "REFR",
+      "form": 16779395,
+      "flags": 1024,
+      "payload_sha256": "62bc1a315f02d9a46857ec781119acfc5470af778e51f2202c4cf86df3cb9907",
+      "groups": [
+        [
+          "57524c44",
+          0
+        ],
+        [
+          "3c000000",
+          1
+        ],
+        [
+          "a28a0100",
+          6
+        ],
+        [
+          "a28a0100",
+          8
+        ]
+      ]
+    },
+    {
+      "signature": "REFR",
+      "form": 16779397,
+      "flags": 1024,
+      "payload_sha256": "5c21ea32e147d81f66db3be9303059698191ae3dbb615ca80e3937b0419b07d1",
+      "groups": [
+        [
+          "57524c44",
+          0
+        ],
+        [
+          "3c000000",
+          1
+        ],
+        [
+          "a28a0100",
+          6
+        ],
+        [
+          "a28a0100",
+          8
+        ]
+      ]
+    },
+    {
+      "signature": "REFR",
+      "form": 16779400,
+      "flags": 1024,
+      "payload_sha256": "ad25caa134a77be5384a1ca2ce0516d739601972db312a32680327af73f88e5c",
+      "groups": [
+        [
+          "57524c44",
+          0
+        ],
+        [
+          "3c000000",
+          1
+        ],
+        [
+          "a28a0100",
+          6
+        ],
+        [
+          "a28a0100",
+          8
+        ]
+      ]
+    },
+    {
+      "signature": "REFR",
+      "form": 16779402,
+      "flags": 1024,
+      "payload_sha256": "4103c4f964ae4750f7861ef19edaaf869d8c4bb6292c60921724f90124fd9107",
+      "groups": [
+        [
+          "57524c44",
+          0
+        ],
+        [
+          "3c000000",
+          1
+        ],
+        [
+          "a28a0100",
+          6
+        ],
+        [
+          "a28a0100",
+          8
+        ]
+      ]
+    },
+    {
+      "signature": "REFR",
+      "form": 16779403,
+      "flags": 1024,
+      "payload_sha256": "0633c312986f0b733865af677d20c0a578369510eb51b57d14cbac8e7a9d8e41",
+      "groups": [
+        [
+          "57524c44",
+          0
+        ],
+        [
+          "3c000000",
+          1
+        ],
+        [
+          "a28a0100",
+          6
+        ],
+        [
+          "a28a0100",
+          8
+        ]
+      ]
+    },
+    {
+      "signature": "REFR",
+      "form": 16779404,
+      "flags": 1024,
+      "payload_sha256": "a1f6ef78d654335bb2ffdb515c237056dc94537d44ef3fc153ef2b3ae9c0eff1",
+      "groups": [
+        [
+          "57524c44",
+          0
+        ],
+        [
+          "3c000000",
+          1
+        ],
+        [
+          "a28a0100",
+          6
+        ],
+        [
+          "a28a0100",
+          8
+        ]
+      ]
+    },
+    {
+      "signature": "STAT",
+      "form": 16779392,
+      "flags": 0,
+      "payload_sha256": "13621a07d6ecae57d442128c39bbaa3322ffe06fd7bce604c0300d424c459d82",
+      "groups": [
+        [
+          "53544154",
+          0
+        ]
+      ]
+    },
+    {
+      "signature": "STAT",
+      "form": 16779399,
+      "flags": 0,
+      "payload_sha256": "02d1ce295e1dcc632d7bcdabfac73c97dbe12e0b39badfb2b002642f5c8d0c5f",
+      "groups": [
+        [
+          "53544154",
+          0
+        ]
+      ]
+    },
+    {
+      "signature": "STAT",
+      "form": 16779401,
+      "flags": 0,
+      "payload_sha256": "d9c9cfa7944e2379256b88bd02d3a985bddfcc30b7cc78f6daffef3327aa6c5c",
+      "groups": [
+        [
+          "53544154",
+          0
+        ]
+      ]
+    },
+    {
+      "signature": "WRLD",
+      "form": 60,
+      "flags": 16384,
+      "payload_sha256": "e606d916a272fd5428ec08068bd18abd639c7b6234103d8178ee938a6f5667a6",
+      "groups": [
+        [
+          "57524c44",
+          0
+        ]
+      ]
+    }
+  ],
+  "travel_packages": [
+    {
+      "form": 28565391,
+      "editor_id": "CKWTTravel_52194a9d_WalkHome",
+      "alias": 1,
+      "destination": 310906,
+      "requires_stage": 40,
+      "radius": 55,
+      "preferred_speed": 1
+    }
+  ]
+}

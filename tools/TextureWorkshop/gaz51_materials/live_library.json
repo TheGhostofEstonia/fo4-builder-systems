@@ -1,0 +1,30 @@
+{
+  "materials": [
+    "gaz51_01_blue_faded",
+    "gaz51_02_blue_chipped",
+    "gaz51_03_pale_blue",
+    "gaz51_04_cream_enamel",
+    "gaz51_05_gray_primer",
+    "gaz51_06_worn_steel",
+    "gaz51_07_heavy_rust",
+    "gaz51_08_black_chassis",
+    "gaz51_09_brown_bed_wood",
+    "gaz51_10_gray_bed_wood",
+    "gaz51_11_blue_bed_wood",
+    "gaz51_12_tire_rubber",
+    "gaz51_13_seal_rubber",
+    "gaz51_14_dusty_window",
+    "gaz51_15_headlamp_glass",
+    "gaz51_16_amber_lens",
+    "gaz51_17_red_lens",
+    "gaz51_18_road_dust",
+    "gaz51_19_oily_grime"
+  ],
+  "folder": "E:\\000EXTRACT",
+  "preserved_scene": {
+    "filepath": "",
+    "objects": 0,
+    "active_object": null,
+    "mode": "OBJECT"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "id": "88",
+  "proposal_id": 116,
+  "slug": "88_fungal_timber_growth",
+  "material_key": "fungal_timber_growth",
+  "material_name": "Fungal Timber Growth",
+  "family": "organic",
+  "roughness_base": 0.89,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 0.7,
+  "relief_amplitude_m": 0.009,
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Locally estimated fibers, checks and weave relief; dark stains are suppressed by local rather than absolute brightness.",
+    "relief_range_m": 0.009,
+    "roughness_range": [
+      0.8819999694824219,
+      0.9749999642372131
+    ],
+    "specular_strength_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+  },
+  "runtime_files": [
+    {
+      "file": "88_fungal_timber_growth_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "a4f8d039155fa4934144d0ff32880769477f844fcadc2c2c82df32d6e09b61c9"
+    },
+    {
+      "file": "88_fungal_timber_growth_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "5e74097db9c4da67f8953038ce8dc047ad013cddcb3332d040492adfb5715be7"
+    },
+    {
+      "file": "88_fungal_timber_growth_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "511c555201e40d36cd28b00394b3c63de75dd6ddaf3787ead3991fad417a84a0"
+    }
+  ],
+  "source_sha256": "99f1bf15672b1d9db75f4264925d4c9b528f3b1f50950425f6243e7ec272c14b",
+  "prompt": "Use case: photorealistic-natural. Original hyperrealistic BASE COLOR game texture of FUNGAL TIMBER GROWTH: worn dark gray-brown horizontal wooden boards with softened grain, fine splitting, irregular ivory and pale ochre mycelium colonies threading through the fibers, small low-profile bracket-fungus growths tucked into seams, subtle gray-green discoloration from moisture. Material fills entire square2048x2048 image, straight-on orthographic planar scan, continuous repeatable pattern. Grounded post-apocalyptic Fallout1-inspired muted natural/industrial realism, believable real fungal growth, not fantasy or luminous. Only color under uniform flat neutral diffuse illumination; minimize cavity shading, no cast shadows, glossy highlights, perspective, scene background, isolated objects, border, text or logos. Fungus stays modest scale and distributed organically, no enormous mushrooms."
+}

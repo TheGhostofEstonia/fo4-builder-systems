@@ -1,0 +1,17 @@
+{
+  "addon_version": "2.11.0",
+  "archive": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\nif-export-upgrade\\texture_workshop-2.11.0.zip",
+  "files": 111,
+  "sha256": "c186a7e3d4a7a1002a60ed5ff193823abd90cbc744d56f0b71c770194fc4ef0c",
+  "installed_nif": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\000UPT\\001\\001.nif",
+  "validation": [
+    "existing_asset_audit.json",
+    "adapter_test_report.json",
+    "publisher_test_report.json",
+    "integration_report.json",
+    "installed_nif_reimport_report.json",
+    "live_reload_report.json"
+  ],
+  "runtime_verified": false,
+  "collision_generated": false
+}

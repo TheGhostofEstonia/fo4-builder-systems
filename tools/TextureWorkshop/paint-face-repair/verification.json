@@ -1,0 +1,24 @@
+{
+  "before": "This mesh contains warped faces that cannot unwrap without stretching. Triangulate the warped faces, then retry.",
+  "after": {
+    "object": "TW UV preparation",
+    "uv": "TW Paint UV",
+    "resolution": [
+      1024,
+      1024
+    ],
+    "scope": "Base mesh; world transform included; modifiers not evaluated",
+    "triangles": 268,
+    "density_area_weighted": 1022.0231518835539,
+    "density_min": 1020.9056644034324,
+    "density_median": 1022.0195080734732,
+    "density_max": 1022.0506672251187,
+    "distortion_max": 1.0023020815117745,
+    "degenerate_faces": [],
+    "outside_0_1_faces": [],
+    "distortion_over_2_faces": [],
+    "mirrored_triangles": 0,
+    "overlap_checked": false
+  },
+  "original_preserved": true
+}

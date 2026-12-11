@@ -1,0 +1,179 @@
+{
+  "ReadOnlyAudit": true,
+  "Candidates": [
+    {
+      "Path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\bake-memory\\partial-textures",
+      "Kind": "directory",
+      "Bytes": 617904044.0,
+      "Reason": "Disposable texture extraction/cache or diagnostic test output; not a user asset or final game Data export",
+      "ReparsePoint": false
+    },
+    {
+      "Path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\bake-memory\\retry\\textures",
+      "Kind": "directory",
+      "Bytes": 2365336880.0,
+      "Reason": "Disposable texture extraction/cache or diagnostic test output; not a user asset or final game Data export",
+      "ReparsePoint": false
+    },
+    {
+      "Path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\bake-memory\\retry\\texture-cache",
+      "Kind": "directory",
+      "Bytes": 933441215.0,
+      "Reason": "Disposable texture extraction/cache or diagnostic test output; not a user asset or final game Data export",
+      "ReparsePoint": false
+    },
+    {
+      "Path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\bake-memory\\JobPathCheck_v001",
+      "Kind": "directory",
+      "Bytes": 8726756.0,
+      "Reason": "Disposable texture extraction/cache or diagnostic test output; not a user asset or final game Data export",
+      "ReparsePoint": false
+    },
+    {
+      "Path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\bake-memory\\smoke-Data",
+      "Kind": "directory",
+      "Bytes": 8659273.0,
+      "Reason": "Disposable texture extraction/cache or diagnostic test output; not a user asset or final game Data export",
+      "ReparsePoint": false
+    },
+    {
+      "Path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\bake-memory\\Tools",
+      "Kind": "directory",
+      "Bytes": 230994.0,
+      "Reason": "Disposable texture extraction/cache or diagnostic test output; not a user asset or final game Data export",
+      "ReparsePoint": false
+    },
+    {
+      "Path": "C:\\Users\\taavi\\Documents\\TextureWorkshopExports\\.tw-export-0rls_eva",
+      "Kind": "directory",
+      "Bytes": null,
+      "Reason": "Disposable texture extraction/cache or diagnostic test output; not a user asset or final game Data export",
+      "ReparsePoint": false
+    },
+    {
+      "Path": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\datafiles\\texture_workshop\\bake-jobs\\20261120-143421-3ntmq06n",
+      "Kind": "directory",
+      "Bytes": 343885669.0,
+      "Reason": "2.10.1 automated success, cancel, error, or hidden-GUI test snapshot of the older14:12 scene; superseded",
+      "ReparsePoint": false
+    },
+    {
+      "Path": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\datafiles\\texture_workshop\\bake-jobs\\20261120-143437-t48wppvj",
+      "Kind": "directory",
+      "Bytes": 343885157.0,
+      "Reason": "2.10.1 automated success, cancel, error, or hidden-GUI test snapshot of the older14:12 scene; superseded",
+      "ReparsePoint": false
+    },
+    {
+      "Path": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\datafiles\\texture_workshop\\bake-jobs\\20261120-143438-ligbkbou",
+      "Kind": "directory",
+      "Bytes": 343887320.0,
+      "Reason": "2.10.1 automated success, cancel, error, or hidden-GUI test snapshot of the older14:12 scene; superseded",
+      "ReparsePoint": false
+    },
+    {
+      "Path": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\datafiles\\texture_workshop\\bake-jobs\\20261120-143551-n2ilyrk3",
+      "Kind": "directory",
+      "Bytes": 343885670.0,
+      "Reason": "2.10.1 automated success, cancel, error, or hidden-GUI test snapshot of the older14:12 scene; superseded",
+      "ReparsePoint": false
+    },
+    {
+      "Path": "C:\\Users\\taavi\\AppData\\Local\\Temp\\86792_autosave.blend",
+      "Kind": "file",
+      "Bytes": 91439022,
+      "Reason": "Older Texture Workshop or paint-workflow demo autosave; remove after parent confirms current scene/recovery preservation",
+      "ReparsePoint": false
+    },
+    {
+      "Path": "C:\\Users\\taavi\\AppData\\Local\\Temp\\Texture Workshop 2.2 Demo_45488_autosave.blend",
+      "Kind": "file",
+      "Bytes": 762617941,
+      "Reason": "Older Texture Workshop or paint-workflow demo autosave; remove after parent confirms current scene/recovery preservation",
+      "ReparsePoint": false
+    },
+    {
+      "Path": "C:\\Users\\taavi\\AppData\\Local\\Temp\\Texture Workshop 2.3 Stencils_45488_autosave.blend",
+      "Kind": "file",
+      "Bytes": 762970484,
+      "Reason": "Older Texture Workshop or paint-workflow demo autosave; remove after parent confirms current scene/recovery preservation",
+      "ReparsePoint": false
+    },
+    {
+      "Path": "C:\\Users\\taavi\\AppData\\Local\\Temp\\Texture_Workshop_Demo_197560_autosave.blend",
+      "Kind": "file",
+      "Bytes": 10703671,
+      "Reason": "Older Texture Workshop or paint-workflow demo autosave; remove after parent confirms current scene/recovery preservation",
+      "ReparsePoint": false
+    },
+    {
+      "Path": "C:\\Users\\taavi\\AppData\\Local\\Temp\\MeshPaintDemo_25952_autosave.blend",
+      "Kind": "file",
+      "Bytes": 299409,
+      "Reason": "Older Texture Workshop or paint-workflow demo autosave; remove after parent confirms current scene/recovery preservation",
+      "ReparsePoint": false
+    },
+    {
+      "Path": "C:\\Users\\taavi\\AppData\\Local\\Temp\\MeshPaintDemo_35432_autosave.blend",
+      "Kind": "file",
+      "Bytes": 6484242,
+      "Reason": "Older Texture Workshop or paint-workflow demo autosave; remove after parent confirms current scene/recovery preservation",
+      "ReparsePoint": false
+    },
+    {
+      "Path": "C:\\Users\\taavi\\AppData\\Local\\Temp\\Building_Paint_Lab_190312_autosave.blend",
+      "Kind": "file",
+      "Bytes": 2609810,
+      "Reason": "Older Texture Workshop or paint-workflow demo autosave; remove after parent confirms current scene/recovery preservation",
+      "ReparsePoint": false
+    },
+    {
+      "Path": "C:\\Users\\taavi\\AppData\\Local\\Temp\\Tile_Atlas_Workshop_Live_2804_autosave.blend",
+      "Kind": "file",
+      "Bytes": 12172936,
+      "Reason": "Older Texture Workshop or paint-workflow demo autosave; remove after parent confirms current scene/recovery preservation",
+      "ReparsePoint": false
+    }
+  ],
+  "PreserveOrReview": [
+    {
+      "Path": "C:\\Users\\taavi\\Documents\\TextureWorkshopExports\\001_v001",
+      "Reason": "Actual user high-to-low export of001H to001 with final game paths; not diagnostic"
+    },
+    {
+      "Path": "C:\\Users\\taavi\\AppData\\Local\\Temp\\Recovered Paint Session_5132_autosave.blend",
+      "Reason": "Newest15:33 live-session autosave; preserve at least latest saved scene plus verified recovery"
+    },
+    {
+      "Path": "C:\\Users\\taavi\\AppData\\Local\\Temp\\35940_autosave.blend",
+      "Reason": "769964385bytes, unnamed old scene. Likely earlier workshop scene but not positively identified; inspect before deleting"
+    },
+    {
+      "Path": "C:\\Users\\taavi\\AppData\\Local\\Temp\\82244_autosave.blend",
+      "Reason": "1029477448bytes,13:54 unnamed scene. Could retain prior high-detail source object; inspect before deleting"
+    },
+    {
+      "Path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\bake-memory\\texture_workshop-2.10.2.zip",
+      "Reason": "Current verified installer"
+    },
+    {
+      "Path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\bake-memory\\Corrected2K_v001",
+      "Reason": "Only completed2K result of failed user snapshot; preserve unless equivalent final user export exists"
+    },
+    {
+      "Path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\bake-memory\\retry\\source.blend",
+      "Reason": "Independent2.366GB copy of failed15:15 source; parent may retire once current saved scene fully verified"
+    },
+    {
+      "Path": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\datafiles\\texture_workshop\\bake-jobs\\20261120-151508-evfvw0lk\\source.blend",
+      "Reason": "Original2.366GB failed source has second hardlink C:\\Users\\taavi\\.codex\\visualizations\\2026\\11\\18\\01a1f070-051a-7ac3-911f-6f7ade05ca87\\bake-memory\\retry\\source.blend; deleting only one does not free its storage"
+    }
+  ],
+  "ConditionalDDSCache": {
+    "Bytes": 1857019686,
+    "Path": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\datafiles\\texture_workshop\\dds-cache",
+    "Condition": "Clear only after parent confirms all retained blend image references are packed or regenerable from original E: source textures"
+  },
+  "TemporaryBlenderDirectories": "blender_a04124, a07000, a26128, a26148, a31048, a34172, a41388, a91732, a97612 are empty. Temp\\blender has one10400byte file and no blend.",
+  "OutsideScope": "Preserve unrelated MossConcrete, RailMetro, Untitled/Unjytdhrtgtitled autosaves and all final Fallout Data exports."
+}

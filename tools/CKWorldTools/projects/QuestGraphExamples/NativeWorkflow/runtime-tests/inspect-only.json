@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "name": "Inspect filled quest aliases",
+  "quest": "CKWTNativeWorkflow",
+  "steps": [
+    {
+      "label": "Elise reference exists",
+      "assert": [
+        {
+          "path": "/aliases/1/filled",
+          "equals": true
+        }
+      ]
+    }
+  ]
+}

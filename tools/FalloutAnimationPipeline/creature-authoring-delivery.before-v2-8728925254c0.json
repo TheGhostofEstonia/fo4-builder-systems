@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "revision": "creature-authoring-v1",
+  "updated_utc": "2026-11-17T20:41:34.739486+00:00",
+  "product": "Fallout 4 creature authoring",
+  "installed": true,
+  "implementation": "Existing Blender/PyNifly/Havok exporters; Python project/record/asset tools; native C++ CK entry; pinned existing Rust CE decoder",
+  "entry_points": {
+    "blender": "3D View sidebar > Fallout > Creature authoring",
+    "creation_kit": "CK WORLD TOOLS > Creature Studio...",
+    "desktop": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\Launch Creature Studio.cmd",
+    "animation_studio": "Creatures tab > Creature Studio"
+  },
+  "guide": {
+    "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\PRODUCTION_TOOLS.md",
+    "sha256": "9b0f2a198ccafcb812bba24ffb40ae43e5aff5849c3d51c4428bd8727f55dfb4"
+  },
+  "studio_guide": {
+    "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\STUDIO_GUIDE.md",
+    "sha256": "9c22922cd7cdac19b72cbef219ac8be0351a75d1fa47d2f24fc5103c0a9372f4"
+  },
+  "addon": {
+    "version": "3.4.0",
+    "path": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\fap_animation_studio\\__init__.py",
+    "sha256": "2c98d30e8a95c1e24e6aa802e887bbfe2849d985c5e8b160c4b956f7315225cf"
+  },
+  "bridge": {
+    "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\CKPEPlugins\\CKWorldTools.dll",
+    "sha256": "de5590ccddcb172bd0616abeef8c4b05cf88c6a284b79b8be93b2439799207fb"
+  },
+  "launcher": {
+    "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\CKWorldTools.exe",
+    "sha256": "451eb7ada57a56de8c345fca18903b0fc6b8cbac34617f068ce9658ba95bd6be"
+  },
+  "archive_decoder": {
+    "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\tools\\CEArchive\\ce.exe",
+    "sha256": "18868dbc794c792112dbd999e69aed742d0a25986845257ae7dcaf8a1c95804e"
+  },
+  "capabilities": [
+    "Selected mesh/rig/Action validation and dirty-scene-preserving saved-copy export",
+    "Explicit exact-donor template in a new scene",
+    "Published skinned NIF, animation skeleton/profile and donor-relative FBXs",
+    "Actual rig hierarchy/rest/skin compatibility checks against archived donor",
+    "Independent Race, Actor, Skin Armor and Armor Addon record chain",
+    "Typed AI/combat/faction/package/voice/body-part/keyword/spell/actor-value attachments",
+    "Materials/textures/morphs/audio/scripts through explicit extra assets",
+    "Transferred animation events, remaining donor clips and checked staged packages",
+    "Stable project ownership and assets-only updates preserving native CK edits",
+    "Current-file/source identities, output/input separation and stale-result/cancellation guards",
+    "Bounded standard BA2 reads plus pinned native CEL4 decode without archive changes"
+  ],
+  "boundaries": [
+    "New physical skeleton/controller/ragdoll generation and arbitrary new anatomy are not implemented.",
+    "Build requires a verified compatible donor rig and single-addon body skin; unsupported combinations are refused.",
+    "New general creature behavior graph metadata and live AI/physics/event/game appearance remain unverified.",
+    "Advanced native CK fields remain editable; donor actor scripts are intentionally not copied.",
+    "External asset scan is conservative rather than exhaustive semantic dependency resolution."
+  ],
+  "example": {
+    "project": {
+      "path": "C:\\Users\\taavi\\source\\fo4-roadmap-work\\creature-authoring-v1\\blender-c4f07edc\\BlockCreature.creature.json",
+      "sha256": "16baebe9411fa908357b1de7d3d6adc866066c9b0472351f996c672af559ff0b"
+    },
+    "blend": {
+      "path": "C:\\Users\\taavi\\source\\fo4-roadmap-work\\creature-authoring-v1\\blender-c4f07edc\\templates\\molerat-authoring.blend",
+      "sha256": "a4769f145ba833ffe5aeabde8c1d9b7f146f89248d4c441109b894dbaa2cfb1a"
+    },
+    "build_report": {
+      "path": "C:\\Users\\taavi\\source\\fo4-roadmap-work\\creature-authoring-v1\\blender-c4f07edc\\build\\builds\\20261117-223604-d36e457a\\creature-build.json",
+      "sha256": "f39712e75b536c84161abf5561afa0e1b8776fe85e2781484b186f3c23b1b422"
+    },
+    "plugin": {
+      "path": "C:\\Users\\taavi\\source\\fo4-roadmap-work\\creature-authoring-v1\\blender-c4f07edc\\build\\builds\\20261117-223604-d36e457a\\Data\\FAPCreature_BlockCreature.esp",
+      "sha256": "b2b36da845fef630e151bf82ca1fa4db094267e84f234136d9e92a90326c5a18"
+    },
+    "package": {
+      "path": "C:\\Users\\taavi\\source\\fo4-roadmap-work\\creature-authoring-v1\\blender-c4f07edc\\build\\builds\\20261117-223604-d36e457a\\package\\package.json",
+      "sha256": "83355080047ba4b97ab2505f1eb95c02d665a845a6b7ed5f29e531eb58496db3"
+    },
+    "handoff": {
+      "path": "C:\\Users\\taavi\\source\\fo4-roadmap-work\\creature-authoring-v1\\blender-c4f07edc\\build\\builds\\20261117-223604-d36e457a\\CK-handoff.html",
+      "sha256": "836137f3ca77d088a5f1f13857d2de0e95e8eca52838f13ce3f032ec05bcecb0"
+    },
+    "bones": 39,
+    "replacement_animations": 2,
+    "package_files": 116,
+    "installed_into_actual_game": false,
+    "enabled_in_game": false
+  },
+  "verification": {
+    "native_build_and_regressions": true,
+    "offline_regressions": 67,
+    "actual_blender_nif_hkx_fbx_readback": true,
+    "actual_two_clip_conversion": true,
+    "serialized_record_chain_readback": true,
+    "exported_model_identity": true,
+    "package_dependency_checks": true,
+    "private_install_and_native_edit_preserving_update": true,
+    "installed_addon_and_bridge_readback": true,
+    "existing_plugins_and_activation_unchanged": true,
+    "live_ck_authoring_tested": false,
+    "gameplay_tested": false
+  },
+  "proofs": {
+    "blender-authoring-proof": {
+      "path": "C:\\Users\\taavi\\source\\fo4-roadmap-work\\creature-authoring-v1\\blender-authoring-proof.json",
+      "sha256": "b436f83ae964dbaad68bcafc4e2d4dea4d339027d5b43ae480384064588b82f4"
+    },
+    "registration-proof": {
+      "path": "C:\\Users\\taavi\\source\\fo4-roadmap-work\\creature-authoring-v1\\registration-proof.json",
+      "sha256": "9ef8af62e9318407b1147818c52f5ee397c7dbec041fce0bfcd5276065759846"
+    },
+    "studio-package-proof": {
+      "path": "C:\\Users\\taavi\\source\\fo4-roadmap-work\\creature-authoring-v1\\studio-package-proof.json",
+      "sha256": "1ebd228787af6b55dce4f0ed7ddd9b0f008ef8cb011ce2e637376652d31455ef"
+    },
+    "regression-proof": {
+      "path": "C:\\Users\\taavi\\source\\fo4-roadmap-work\\creature-authoring-v1\\regression-proof.json",
+      "sha256": "04751ad437bc77ac3e534967b8754b66f75928a22bec26106eb2663b070b028c"
+    },
+    "integration-proof": {
+      "path": "C:\\Users\\taavi\\source\\fo4-roadmap-work\\creature-authoring-v1\\integration-proof.json",
+      "sha256": "d0bf16dba53cdb4ea5514911132d4d3315c5c17e166bb6a727b28d82512232c9"
+    },
+    "private-install-proof": {
+      "path": "C:\\Users\\taavi\\source\\fo4-roadmap-work\\creature-authoring-v1\\private-install-proof.json",
+      "sha256": "0901de61711cdf129ca2038cf343b7ce531236ed5002392abd93c037793c58da"
+    },
+    "native-build-proof": {
+      "path": "C:\\Users\\taavi\\source\\fo4-roadmap-work\\creature-authoring-v1\\native-build-proof.json",
+      "sha256": "0842b6711a85b8128c29fd0a95d26ab419025fc68ad8d1ad74154bd5ce2cc9b4"
+    },
+    "installed-verification": {
+      "path": "C:\\Users\\taavi\\source\\fo4-roadmap-work\\creature-authoring-v1\\installed-verification.json",
+      "sha256": "287c91da75fd45df7ffe685e3c4174f672f4d5f17409c49980d8ee04f7bb0dc9"
+    }
+  },
+  "rollback": {
+    "blender_addon": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\install-history\\20261117-223917-c1e7610a\\receipt.json",
+    "blender_preferences": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\install-history\\20261117-223920-0f7c7034\\receipt.json",
+    "native_bridge": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\install-history\\20261117-223920-49105544\\receipt.json",
+    "archive_helper": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\install-history\\20261117-221901-f16d6dcf\\receipt.json"
+  }
+}

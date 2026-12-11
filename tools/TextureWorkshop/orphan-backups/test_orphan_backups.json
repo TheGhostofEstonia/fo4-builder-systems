@@ -1,0 +1,72 @@
+[
+  {
+    "test": "addon version 2.13.2",
+    "pass": true,
+    "detail": "(2, 13, 2)"
+  },
+  {
+    "test": "save handler registered once",
+    "pass": true,
+    "detail": "1"
+  },
+  {
+    "test": "re-registering keeps one handler",
+    "pass": true,
+    "detail": "1"
+  },
+  {
+    "test": "handler survives file loads",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "test": "both masks optimised with backups",
+    "pass": true,
+    "detail": "((64, 64), (64, 64), ['TW | gone gone mask | full', 'TW | keep keep mask | full'])"
+  },
+  {
+    "test": "no orphans while every mask is used",
+    "pass": true,
+    "detail": "[]"
+  },
+  {
+    "test": "deleted mask has no users",
+    "pass": true,
+    "detail": "0"
+  },
+  {
+    "test": "backup still named by a copy is kept",
+    "pass": true,
+    "detail": "[]"
+  },
+  {
+    "test": "backup of the deleted mask is an orphan",
+    "pass": true,
+    "detail": "['TW | gone gone mask | full']"
+  },
+  {
+    "test": "save drops only the orphan",
+    "pass": true,
+    "detail": "['TW | keep keep mask | full']"
+  },
+  {
+    "test": "reloaded file keeps the live backup",
+    "pass": true,
+    "detail": "['TW | keep keep mask | full']"
+  },
+  {
+    "test": "live mask still restores exactly",
+    "pass": true,
+    "detail": "(1024, 1024)"
+  },
+  {
+    "test": "restore used and removed its backup",
+    "pass": true,
+    "detail": "[]"
+  },
+  {
+    "test": "purge on a clean file is a no-op",
+    "pass": true,
+    "detail": ""
+  }
+]

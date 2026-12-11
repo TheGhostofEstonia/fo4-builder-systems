@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "plugin": "CKWTNativeWorkflow.esp",
+  "quest": "CKWTNativeWorkflow",
+  "compiler_run": true,
+  "native_records_created": true,
+  "gameplay_verified": false,
+  "references": [
+    {
+      "master": "CKWTNativeWorkflow.esp",
+      "local_id": "000800",
+      "signature": "QUST",
+      "editor_id": "CKWTNativeWorkflow"
+    },
+    {
+      "master": "Fallout4.esm",
+      "local_id": "000014",
+      "signature": "PLYR",
+      "editor_id": "PlayerRef",
+      "engine_singleton": true
+    }
+  ],
+  "contacts": [
+    {
+      "contact": "CKWTElise",
+      "npc": 16779280,
+      "reference": 16779281,
+      "topic": 16779282,
+      "info": 16779283,
+      "appearance": "encMinutemenFaceF02b",
+      "hair_color": 1699428,
+      "voice": 80605,
+      "anchor": "SanctuaryLocationCenterMarker",
+      "position": [
+        -81704.125,
+        87332.40625,
+        7695.283203125,
+        0.0,
+        -0.0,
+        2.650003671646118
+      ],
+      "shared_response": 336393,
+      "requires_player_activation": true,
+      "stage_on_end": 100
+    }
+  ],
+  "events": [
+    {
+      "alias": 0,
+      "event": "OnLocationChange",
+      "requires_stage": 10,
+      "stage": 20
+    }
+  ],
+  "files": {
+    "Scripts/CKWT_CKWTNativeWorkflo_c7decd68_Q.pex": {
+      "source": "compiled/CKWT_CKWTNativeWorkflo_c7decd68_Q.pex",
+      "sha256": "c69bf1bbd4da656bf562f5db4875e350830e5eb6ab05c3cabd18ec45a1fc0cc6"
+    },
+    "Scripts/Source/User/CKWT_CKWTNativeWorkflo_c7decd68_Q.psc": {
+      "source": "source/CKWT_CKWTNativeWorkflo_c7decd68_Q.psc",
+      "sha256": "96e3d448761e68d11def99a95be561893bda30f31b539a194d248c82472e535d"
+    },
+    "Scripts/CKWT_CKWTNativeWorkflo_c7decd68_A0.pex": {
+      "source": "compiled/CKWT_CKWTNativeWorkflo_c7decd68_A0.pex",
+      "sha256": "3cc47d9f8c7bd431cf1a9acd76a90d3d3366da446d99d2759e25563eae855195"
+    },
+    "Scripts/Source/User/CKWT_CKWTNativeWorkflo_c7decd68_A0.psc": {
+      "source": "source/CKWT_CKWTNativeWorkflo_c7decd68_A0.psc",
+      "sha256": "23878557f9254779ba91035281597dedb0435689d082a8134e254054f3d8a664"
+    },
+    "CKWTNativeWorkflow.esp": {
+      "source": "CKWTNativeWorkflow.esp",
+      "sha256": "20ba3b8be5ca71c198a45a6c900ab97e4cdbc00019b3257c78e5478f726911ed"
+    }
+  },
+  "replace_installed": {
+    "Scripts/CKWT_CKWTNativeWorkflo_c7decd68_Q.pex": "a1565696098aa8777fec84278ea288ffad0fe07712a343b4a3e17b64969ebf22",
+    "Scripts/Source/User/CKWT_CKWTNativeWorkflo_c7decd68_Q.psc": "96e3d448761e68d11def99a95be561893bda30f31b539a194d248c82472e535d",
+    "Scripts/CKWT_CKWTNativeWorkflo_c7decd68_A0.pex": "a32db00c0cf1c24d3dced049e434e08578e2beafad2bf314316029c7de2c6ded",
+    "Scripts/Source/User/CKWT_CKWTNativeWorkflo_c7decd68_A0.psc": "23878557f9254779ba91035281597dedb0435689d082a8134e254054f3d8a664",
+    "CKWTNativeWorkflow.esp": "33af795ba7bdb5fe9a514ca86094cf60a518baaf141270abf3accedd49cded01"
+  }
+}

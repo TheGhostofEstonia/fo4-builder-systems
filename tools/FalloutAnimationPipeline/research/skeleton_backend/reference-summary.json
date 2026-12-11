@@ -1,0 +1,114 @@
+[
+  {
+    "source": "C:\\Users\\taavi\\Downloads\\Fallout4_AnimationKit_v1-0-5-16694-1-0-5\\Tools\\havok2fbx_release_0.1a\\skeleton.hkx",
+    "output": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\research\\skeleton_backend\\0-skeleton-reference.json",
+    "sha256": "d3d49e494dc95d6c654588909c84056bd1c5fd1348ca6c48b62c9f1ac2948086",
+    "pointer_size": 4,
+    "name": "Root",
+    "count": 95,
+    "roots": [
+      [
+        0,
+        "Root"
+      ]
+    ],
+    "first": [
+      "Root",
+      "COM",
+      "Pelvis",
+      "LLeg_Thigh",
+      "LLeg_Calf",
+      "LLeg_Foot",
+      "RLeg_Thigh",
+      "RLeg_Calf",
+      "RLeg_Foot",
+      "Spine1",
+      "Spine2",
+      "Chest"
+    ]
+  },
+  {
+    "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Tools\\Bodyslide\\res\\skeleton_fo4.hkx",
+    "output": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\research\\skeleton_backend\\1-skeleton_fo4-reference.json",
+    "sha256": "4f0dc1481ac628021cdeb97dea7dfc92f00fda6e0bd0a1b2c53ed42ea3481d1a",
+    "pointer_size": 8,
+    "name": "Root",
+    "count": 128,
+    "roots": [
+      [
+        0,
+        "Root"
+      ]
+    ],
+    "first": [
+      "Root",
+      "COM",
+      "Pelvis",
+      "LLeg_Thigh",
+      "LLeg_Calf",
+      "LLeg_Foot",
+      "RLeg_Thigh",
+      "RLeg_Calf",
+      "RLeg_Foot",
+      "Spine1",
+      "Spine2",
+      "Chest"
+    ]
+  },
+  {
+    "source": "C:\\Users\\taavi\\Downloads\\Blender Animation Rig Human-82537-2-8-0-1774480906\\assets\\skeletons\\H3.hkx",
+    "output": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\research\\skeleton_backend\\2-H3-reference.json",
+    "sha256": "23668245cecc4bff98eb499a82484f370ce859b593a2ca6c09982c2824257b77",
+    "pointer_size": 4,
+    "name": "Root",
+    "count": 95,
+    "roots": [
+      [
+        0,
+        "Root"
+      ]
+    ],
+    "first": [
+      "Root",
+      "COM",
+      "Pelvis",
+      "LLeg_Thigh",
+      "LLeg_Calf",
+      "LLeg_Foot",
+      "RLeg_Thigh",
+      "RLeg_Calf",
+      "RLeg_Foot",
+      "SPINE1",
+      "SPINE2",
+      "Chest"
+    ]
+  },
+  {
+    "source": "C:\\Users\\taavi\\Downloads\\Blender Animation Rig Human-82537-2-8-0-1774480906\\assets\\skeletons\\H1.hkx",
+    "output": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\research\\skeleton_backend\\3-H1-reference.json",
+    "sha256": "bea075be9639991690cfa8196378f5e0fd61d59bfdba1cca42a495a33dbe310a",
+    "pointer_size": 4,
+    "name": "Root",
+    "count": 94,
+    "roots": [
+      [
+        0,
+        "Root"
+      ]
+    ],
+    "first": [
+      "Root",
+      "COM",
+      "Pelvis",
+      "LLeg_Thigh",
+      "LLeg_Calf",
+      "LLeg_Foot",
+      "RLeg_Thigh",
+      "RLeg_Calf",
+      "RLeg_Foot",
+      "SPINE1",
+      "SPINE2",
+      "Chest"
+    ]
+  }
+]

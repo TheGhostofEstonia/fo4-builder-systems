@@ -1,0 +1,10 @@
+{
+  "kind": "interaction",
+  "id": "FAPPairedDemo",
+  "output": "../test-output/production/interaction",
+  "duration": 4,
+  "roles": [
+    {"name": "Leader", "kind": "actor"},
+    {"name": "Partner", "kind": "actor"}
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "88",
+  "slug": "88_fungal_timber_growth",
+  "prompt": "Use case: photorealistic-natural. Original hyperrealistic BASE COLOR game texture of FUNGAL TIMBER GROWTH: worn dark gray-brown horizontal wooden boards with softened grain, fine splitting, irregular ivory and pale ochre mycelium colonies threading through the fibers, small low-profile bracket-fungus growths tucked into seams, subtle gray-green discoloration from moisture. Material fills entire square2048x2048 image, straight-on orthographic planar scan, continuous repeatable pattern. Grounded post-apocalyptic Fallout1-inspired muted natural/industrial realism, believable real fungal growth, not fantasy or luminous. Only color under uniform flat neutral diffuse illumination; minimize cavity shading, no cast shadows, glossy highlights, perspective, scene background, isolated objects, border, text or logos. Fungus stays modest scale and distributed organically, no enormous mushrooms.",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1f070-051a-7ac3-911f-6f7ade05ca87\\exec-5a924b56-35e5-42e4-9b46-e44ed5a806af.png",
+  "saved_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials_expansion58\\artwork\\88.png",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "engine": "built-in image_gen.imagegen",
+  "native_artwork_unchanged": true,
+  "mode": "RGB",
+  "alpha_range": null,
+  "transparent_background_requested": false,
+  "review": "Visually inspected for material identity, texture composition and major generation errors.",
+  "delivery_resolution": [
+    2048,
+    2048
+  ],
+  "resampling_required": true,
+  "sha256": "99f1bf15672b1d9db75f4264925d4c9b528f3b1f50950425f6243e7ec272c14b"
+}

@@ -1,0 +1,141 @@
+{
+  "id": "49",
+  "stencil_file": "49_root_intrusion.png",
+  "stencil_name": "Root intrusion network",
+  "material_key": "root_intrusion",
+  "material_name": "Roots Reclaiming Pavement",
+  "substrate": "woody roots over cracked paving",
+  "palette": [
+    "#7E795D",
+    "#A69370",
+    "#514F39"
+  ],
+  "description": "Thin branching woody roots invading cracks across aged gray concrete, tapered organic branch junctions, bark fibers and dark accumulated soil alongside roots; restrained dead moss traces.",
+  "resolution": [
+    2048,
+    2048
+  ],
+  "texture_span_m": 1.0,
+  "suggested_relief_range_m": 0.003,
+  "source_stencil_relief_m": 0.001,
+  "orientation": "Align with the surface direction; disable random rotation",
+  "surface_mode": "opaque",
+  "alpha_mode": "OPAQUE",
+  "alpha_threshold": 0,
+  "two_sided": false,
+  "tiling_intent": "repeatable surface; verify edges before claiming seamless",
+  "roughness_base": 0.9,
+  "roughness_range": [
+    0.73,
+    0.98
+  ],
+  "specular_base": 0.04,
+  "specular_range": [
+    0.018,
+    0.064
+  ],
+  "emittance_multiplier": 0,
+  "maps": {
+    "basecolor": {
+      "encoding": "sRGB RGB; add linear alpha for cutout",
+      "dds": "BC7_UNORM_SRGB",
+      "runtime_slot": "diffuse"
+    },
+    "normal_dx": {
+      "encoding": "linear tangent-space DirectX; +Y down",
+      "dds": "BC5_UNORM",
+      "runtime_slot": "normal"
+    },
+    "smoothspec": {
+      "encoding": "linear R=scalar specular; G=1-roughness; B unused",
+      "dds": "BC5_UNORM",
+      "runtime_slot": "smoothspec"
+    },
+    "height": {
+      "encoding": "linear normalized grayscale, preferably 16-bit PNG",
+      "role": "authoring only; not assigned to generic runtime displacement"
+    },
+    "roughness": {
+      "encoding": "linear grayscale PNG",
+      "role": "authoring; converted into smoothspec G"
+    },
+    "specular": {
+      "encoding": "linear grayscale PNG",
+      "role": "authoring; packed into smoothspec R"
+    }
+  },
+  "map_design_notes": "Separate material regions where possible. Height follows physical relief, never image brightness alone. Normal uses relief and physical span; tune subtly. Specular/roughness follow substrate and weathering, not just global grayscale. All numeric settings are artistic starting points, not measured BRDF values. Roots are raised with branching taper; black crack/soil pixels must not be mistaken for root height.",
+  "image_prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Thin branching woody roots invading cracks across aged gray concrete, tapered organic branch junctions, bark fibers and dark accumulated soil alongside roots; restrained dead moss traces. Palette: #7E795D,#A69370,#514F39. Opaque full-coverage material; no transparent background. Arrange surface features to repeat naturally at all image boundaries; no central focal object. ",
+  "slug": "49_root_intrusion",
+  "opacity_mode": "OPAQUE",
+  "prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Thin branching woody roots invading cracks across aged gray concrete, tapered organic branch junctions, bark fibers and dark accumulated soil alongside roots; restrained dead moss traces. Palette: #7E795D,#A69370,#514F39. Opaque full-coverage material; no transparent background. Arrange surface features to repeat naturally at all image boundaries; no central focal object. ",
+  "base_roughness": 0.9,
+  "base_specular": 0.04,
+  "relief_amplitude_m": 0.003,
+  "physical_tile_size_m": 1.0,
+  "family": "organic",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Brown root branches are rounded above concrete; surrounding cracks remain recessed.",
+    "height_min_m": -0.0005700579495169222,
+    "height_max_m": 0.0022768990602344275,
+    "slope_scale": 1.0,
+    "normal_min_z": 0.7426354885101318,
+    "roughness_range": [
+      0.8949999809265137,
+      0.9399999976158142
+    ],
+    "specular_range": [
+      0.19999998807907104,
+      0.19999998807907104
+    ],
+    "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+    "alpha_coverage_at_128": 1.0,
+    "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+  },
+  "runtime_files": [
+    {
+      "file": "49_root_intrusion_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "d59920426b1ff54b1b6990544fe91516d8be1be0000a09871cccfe85cc19cfc0"
+    },
+    {
+      "file": "49_root_intrusion_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "233ca00e3e94f66129fa2966ca5b152f3c4442140802f7809b1e6f1b044e422f"
+    },
+    {
+      "file": "49_root_intrusion_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "15d731b1bedf7878768d423c8bbcaba91402157bda4b0db14ea49ccc317bdf67"
+    }
+  ],
+  "source_sha256": "dd4d0531e1c1bcd3cbce40f21a8529290ad44eb03638bcf836bfa819901ee8f4"
+}

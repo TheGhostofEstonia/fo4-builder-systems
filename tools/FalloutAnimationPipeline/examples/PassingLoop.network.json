@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "fps": 10,
+  "clearance_s": 1,
+  "nodes": {
+    "A": [
+      -100,
+      0,
+      0
+    ],
+    "L": [
+      -20,
+      0,
+      0
+    ],
+    "R": [
+      20,
+      0,
+      0
+    ],
+    "B": [
+      100,
+      0,
+      0
+    ]
+  },
+  "edges": {
+    "AL": {
+      "from": "A",
+      "to": "L"
+    },
+    "Upper": {
+      "from": "L",
+      "to": "R",
+      "path_m": [
+        [
+          -20,
+          0,
+          0
+        ],
+        [
+          -12,
+          8,
+          0
+        ],
+        [
+          12,
+          8,
+          0
+        ],
+        [
+          20,
+          0,
+          0
+        ]
+      ]
+    },
+    "Lower": {
+      "from": "L",
+      "to": "R",
+      "path_m": [
+        [
+          -20,
+          0,
+          0
+        ],
+        [
+          -12,
+          -8,
+          0
+        ],
+        [
+          12,
+          -8,
+          0
+        ],
+        [
+          20,
+          0,
+          0
+        ]
+      ]
+    },
+    "RB": {
+      "from": "R",
+      "to": "B"
+    }
+  },
+  "services": [
+    {
+      "id": "East",
+      "route_type": "shuttle",
+      "edges": [
+        "AL",
+        "Upper",
+        "RB"
+      ],
+      "config": {
+        "fps": 10,
+        "stations_m": [
+          0,
+          206.62741699796953
+        ],
+        "station_doors": [
+          "none",
+          "none"
+        ],
+        "dwell_s": 6,
+        "speed_m_s": 8,
+        "max_accel_m_s2": 1
+      }
+    },
+    {
+      "id": "West",
+      "route_type": "shuttle",
+      "edges": [
+        {
+          "edge": "RB",
+          "reverse": true
+        },
+        {
+          "edge": "Lower",
+          "reverse": true
+        },
+        {
+          "edge": "AL",
+          "reverse": true
+        }
+      ],
+      "config": {
+        "fps": 10,
+        "stations_m": [
+          0,
+          206.62741699796953
+        ],
+        "station_doors": [
+          "none",
+          "none"
+        ],
+        "dwell_s": 6,
+        "speed_m_s": 8,
+        "max_accel_m_s2": 1
+      }
+    }
+  ]
+}

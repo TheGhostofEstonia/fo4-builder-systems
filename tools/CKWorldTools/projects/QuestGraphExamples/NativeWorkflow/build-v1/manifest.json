@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "plugin": "CKWTNativeWorkflow.esp",
+  "quest": "CKWTNativeWorkflow",
+  "compiler_run": true,
+  "native_records_created": true,
+  "gameplay_verified": false,
+  "references": [
+    {
+      "master": "Fallout4.esm",
+      "local_id": "000014",
+      "signature": "PLYR",
+      "editor_id": "PlayerRef",
+      "engine_singleton": true
+    }
+  ],
+  "events": [
+    {
+      "alias": 0,
+      "event": "OnLocationChange",
+      "requires_stage": 10,
+      "stage": 20
+    }
+  ],
+  "files": {
+    "Scripts/CKWT_CKWTNativeWorkflo_c7decd68_Q.pex": {
+      "source": "compiled/CKWT_CKWTNativeWorkflo_c7decd68_Q.pex",
+      "sha256": "fcb73bc106f9c980c8f7736da5b4f5d98ff89a1a0df1911783868fbc764402ac"
+    },
+    "Scripts/Source/User/CKWT_CKWTNativeWorkflo_c7decd68_Q.psc": {
+      "source": "source/CKWT_CKWTNativeWorkflo_c7decd68_Q.psc",
+      "sha256": "29a9a070d43813b48b37866cff9c8d991132a0133f502808674e018ea7b0b8b3"
+    },
+    "Scripts/CKWT_CKWTNativeWorkflo_c7decd68_A0.pex": {
+      "source": "compiled/CKWT_CKWTNativeWorkflo_c7decd68_A0.pex",
+      "sha256": "92adf2b6a36361983e0a27dcc05c1360cbc52ed2cf43e4d221870be6a566c362"
+    },
+    "Scripts/Source/User/CKWT_CKWTNativeWorkflo_c7decd68_A0.psc": {
+      "source": "source/CKWT_CKWTNativeWorkflo_c7decd68_A0.psc",
+      "sha256": "cf7181518aee0e8c19c2795c298e461aebc15124034e283d70bb38b28d48ec0e"
+    },
+    "CKWTNativeWorkflow.esp": {
+      "source": "CKWTNativeWorkflow.esp",
+      "sha256": "e0840511e47c50f3374bfcd4c6e93cb3410d3ecdb3ba6c8467b815c5b3db3864"
+    }
+  }
+}

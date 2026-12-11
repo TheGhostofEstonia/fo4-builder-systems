@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "verified_utc": "2026-12-01T10:07:39.568975+00:00",
+  "implementation": [
+    "quest_native.py",
+    "quest_native_records.py",
+    "quest_ck.py"
+  ],
+  "automated_tests": {
+    "command": "python -m unittest discover -s tests -p test_quest_native*.py -v",
+    "passed": 21,
+    "failed": 0
+  },
+  "python_syntax_check": true,
+  "ck_command_help_check": true,
+  "bethesda_compiler": {
+    "version": "2.8.0.4",
+    "successful_scripts": 4,
+    "bundles": [
+      "build-v1",
+      "graph-native-v1"
+    ],
+    "logs": [
+      {
+        "log": "projects\\QuestGraphExamples\\NativeWorkflow\\build-v1\\CKWT_CKWTNativeWorkflo_c7decd68_A0.compiler.log",
+        "pex_sha256": "92adf2b6a36361983e0a27dcc05c1360cbc52ed2cf43e4d221870be6a566c362"
+      },
+      {
+        "log": "projects\\QuestGraphExamples\\NativeWorkflow\\build-v1\\CKWT_CKWTNativeWorkflo_c7decd68_Q.compiler.log",
+        "pex_sha256": "fcb73bc106f9c980c8f7736da5b4f5d98ff89a1a0df1911783868fbc764402ac"
+      },
+      {
+        "log": "projects\\QuestGraphExamples\\NativeWorkflow\\graph-native-v1\\CKWT_CKWTNativeGraphTe_79d36168_A0.compiler.log",
+        "pex_sha256": "d58d4d8fa59871165ad7a304c3e3af1be79bfb1fa47a837a1a3ade023806f283"
+      },
+      {
+        "log": "projects\\QuestGraphExamples\\NativeWorkflow\\graph-native-v1\\CKWT_CKWTNativeGraphTe_79d36168_Q.compiler.log",
+        "pex_sha256": "52d174f96d736867120c62e2b823f62dfe99d0b0991969e889c9ad832a74cbfd"
+      }
+    ]
+  },
+  "graph_workflow": {
+    "graph": "projects\\QuestGraphExamples\\NativeWorkflow\\graph-v1\\workspace.ckquest",
+    "native_bundle": "projects\\QuestGraphExamples\\NativeWorkflow\\graph-native-v1",
+    "five_event_handlers_compiled": true,
+    "published": false
+  },
+  "creation_kit": {
+    "version": "1.11.137.0",
+    "active_plugin": "CKWTNativeWorkflow.esp",
+    "quest": "CKWTNativeWorkflow",
+    "loaded": true,
+    "native_stages_inspected": [
+      10,
+      20,
+      100
+    ],
+    "native_objectives_inspected": [
+      10,
+      20
+    ],
+    "native_alias_inspected": {
+      "id": 0,
+      "name": "Player",
+      "reference": "00000014"
+    },
+    "stage_10_compiled_in_ck": true,
+    "saved_in_ck": true,
+    "reloaded_from_disk_in_ck": true,
+    "reopened_quest_inspected": true,
+    "native_records_preserved": true,
+    "differences": [],
+    "evidence": [
+      "projects\\QuestGraphExamples\\NativeWorkflow\\ck-test\\alias-binding-after-reload.json",
+      "projects\\QuestGraphExamples\\NativeWorkflow\\ck-test\\alias-binding-before-save.json",
+      "projects\\QuestGraphExamples\\NativeWorkflow\\ck-test\\aliases-before-save.json",
+      "projects\\QuestGraphExamples\\NativeWorkflow\\ck-test\\objectives-before-save.json",
+      "projects\\QuestGraphExamples\\NativeWorkflow\\ck-test\\saved-plugin-verification.json",
+      "projects\\QuestGraphExamples\\NativeWorkflow\\ck-test\\stages-after-reload.json",
+      "projects\\QuestGraphExamples\\NativeWorkflow\\ck-test\\stages-before-save.json"
+    ]
+  },
+  "publication_receipt": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\install-history\\20261201-114316-8beb9283\\receipt.json",
+  "installed_files": [
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\CKWTNativeWorkflow.esp",
+      "sha256": "8ac2b8cd33c3e9eb0aeea896de251049c2920171572ade1bfba5def2e0f56ac8",
+      "size": 953,
+      "modified_utc": "2026-12-01T09:58:22.628511+00:00"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Scripts\\CKWT_CKWTNativeWorkflo_c7decd68_A0.pex",
+      "sha256": "92adf2b6a36361983e0a27dcc05c1360cbc52ed2cf43e4d221870be6a566c362",
+      "size": 1081,
+      "modified_utc": "2026-12-01T09:43:16.064875+00:00"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Scripts\\CKWT_CKWTNativeWorkflo_c7decd68_Q.pex",
+      "sha256": "52cf1284f89716d3d17bcd5032e13d3d3ef4bb61bd05ad9046f640b2a58c073f",
+      "size": 762,
+      "modified_utc": "2026-12-01T09:58:01.947660+00:00"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Scripts\\Source\\User\\CKWT_CKWTNativeWorkflo_c7decd68_A0.psc",
+      "sha256": "cf7181518aee0e8c19c2795c298e461aebc15124034e283d70bb38b28d48ec0e",
+      "size": 377,
+      "modified_utc": "2026-12-01T09:43:16.064875+00:00"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Scripts\\Source\\User\\CKWT_CKWTNativeWorkflo_c7decd68_Q.psc",
+      "sha256": "29a9a070d43813b48b37866cff9c8d991132a0133f502808674e018ea7b0b8b3",
+      "size": 824,
+      "modified_utc": "2026-12-01T09:43:16.063613+00:00"
+    }
+  ],
+  "gameplay_verified": false,
+  "limits": [
+    "Creates one quest in a new plugin; existing ESPs are not overwritten.",
+    "Native dialogue, scene, package, condition and Story Manager record creation are outside this version.",
+    "Five alias event types supported; native save/reload verification does not establish in-game event behavior."
+  ]
+}

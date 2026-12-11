@@ -1,0 +1,13 @@
+{
+  "ok": true,
+  "version": [
+    2,
+    11,
+    1
+  ],
+  "scene_and_paint_preserved": true,
+  "writer": {
+    "writer": "PyNifly",
+    "module": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\io_scene_nifly\\pyn\\pynifly.py"
+  }
+}

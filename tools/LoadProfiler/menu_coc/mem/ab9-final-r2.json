@@ -1,0 +1,546 @@
+{
+ "time": "23:00:22",
+ "by_type": {
+  "private": {
+   "committed_mb": 8337,
+   "resident_mb": 4447,
+   "allocations": 1794
+  },
+  "image": {
+   "committed_mb": 786,
+   "resident_mb": 202,
+   "allocations": 188
+  },
+  "mapped": {
+   "committed_mb": 1836,
+   "resident_mb": 640,
+   "allocations": 151
+  }
+ },
+ "private_by_size": [
+  {
+   "size": "0-1 MB",
+   "count": 1439,
+   "committed_mb": 33,
+   "resident_mb": 19
+  },
+  {
+   "size": "1-16 MB",
+   "count": 252,
+   "committed_mb": 1854,
+   "resident_mb": 961
+  },
+  {
+   "size": "16-128 MB",
+   "count": 96,
+   "committed_mb": 2882,
+   "resident_mb": 435
+  },
+  {
+   "size": "128-1048576 MB",
+   "count": 7,
+   "committed_mb": 3568,
+   "resident_mb": 3032
+  }
+ ],
+ "largest_private": [
+  {
+   "base": "0x1f56f6b0000",
+   "name": "",
+   "committed_mb": 2232,
+   "resident_mb": 2079,
+   "regions": 887,
+   "protect": [
+    "0x4"
+   ]
+  },
+  {
+   "base": "0x291cd3c0000",
+   "name": "",
+   "committed_mb": 512,
+   "resident_mb": 512,
+   "regions": 1,
+   "protect": [
+    "0x4"
+   ]
+  },
+  {
+   "base": "0x29291970000",
+   "name": "",
+   "committed_mb": 312,
+   "resident_mb": 312,
+   "regions": 1,
+   "protect": [
+    "0x4"
+   ]
+  },
+  {
+   "base": "0x2927b320000",
+   "name": "",
+   "committed_mb": 128,
+   "resident_mb": 128,
+   "regions": 1,
+   "protect": [
+    "0x4"
+   ]
+  },
+  {
+   "base": "0x2926a740000",
+   "name": "",
+   "committed_mb": 128,
+   "resident_mb": 0,
+   "regions": 1,
+   "protect": [
+    "0x4"
+   ]
+  },
+  {
+   "base": "0x29284300000",
+   "name": "",
+   "committed_mb": 128,
+   "resident_mb": 0,
+   "regions": 1,
+   "protect": [
+    "0x4"
+   ]
+  },
+  {
+   "base": "0x2933e3d0000",
+   "name": "",
+   "committed_mb": 128,
+   "resident_mb": 0,
+   "regions": 1,
+   "protect": [
+    "0x4"
+   ]
+  },
+  {
+   "base": "0x29261370000",
+   "name": "",
+   "committed_mb": 96,
+   "resident_mb": 0,
+   "regions": 1,
+   "protect": [
+    "0x4"
+   ]
+  },
+  {
+   "base": "0x29388f00000",
+   "name": "",
+   "committed_mb": 96,
+   "resident_mb": 0,
+   "regions": 1,
+   "protect": [
+    "0x4"
+   ]
+  },
+  {
+   "base": "0x1f4e5d90000",
+   "name": "",
+   "committed_mb": 85,
+   "resident_mb": 1,
+   "regions": 1,
+   "protect": [
+    "0x4"
+   ]
+  },
+  {
+   "base": "0x292bfb60000",
+   "name": "",
+   "committed_mb": 64,
+   "resident_mb": 64,
+   "regions": 1,
+   "protect": [
+    "0x4"
+   ]
+  },
+  {
+   "base": "0x29234c90000",
+   "name": "",
+   "committed_mb": 64,
+   "resident_mb": 0,
+   "regions": 1,
+   "protect": [
+    "0x4"
+   ]
+  },
+  {
+   "base": "0x293038c0000",
+   "name": "",
+   "committed_mb": 43,
+   "resident_mb": 0,
+   "regions": 1,
+   "protect": [
+    "0x4"
+   ]
+  },
+  {
+   "base": "0x291c7d80000",
+   "name": "",
+   "committed_mb": 36,
+   "resident_mb": 36,
+   "regions": 1,
+   "protect": [
+    "0x4"
+   ]
+  },
+  {
+   "base": "0x293901c0000",
+   "name": "",
+   "committed_mb": 36,
+   "resident_mb": 0,
+   "regions": 1,
+   "protect": [
+    "0x404"
+   ]
+  },
+  {
+   "base": "0x29274400000",
+   "name": "",
+   "committed_mb": 32,
+   "resident_mb": 32,
+   "regions": 1,
+   "protect": [
+    "0x4"
+   ]
+  },
+  {
+   "base": "0x291edfe0000",
+   "name": "",
+   "committed_mb": 32,
+   "resident_mb": 4,
+   "regions": 1,
+   "protect": [
+    "0x404"
+   ]
+  },
+  {
+   "base": "0x291effe0000",
+   "name": "",
+   "committed_mb": 32,
+   "resident_mb": 32,
+   "regions": 1,
+   "protect": [
+    "0x4"
+   ]
+  },
+  {
+   "base": "0x29207490000",
+   "name": "",
+   "committed_mb": 32,
+   "resident_mb": 13,
+   "regions": 1,
+   "protect": [
+    "0x404"
+   ]
+  },
+  {
+   "base": "0x29228490000",
+   "name": "",
+   "committed_mb": 32,
+   "resident_mb": 8,
+   "regions": 1,
+   "protect": [
+    "0x404"
+   ]
+  },
+  {
+   "base": "0x29239490000",
+   "name": "",
+   "committed_mb": 32,
+   "resident_mb": 0,
+   "regions": 1,
+   "protect": [
+    "0x4"
+   ]
+  },
+  {
+   "base": "0x29240a90000",
+   "name": "",
+   "committed_mb": 32,
+   "resident_mb": 31,
+   "regions": 1,
+   "protect": [
+    "0x404"
+   ]
+  },
+  {
+   "base": "0x2924bc70000",
+   "name": "",
+   "committed_mb": 32,
+   "resident_mb": 0,
+   "regions": 1,
+   "protect": [
+    "0x4"
+   ]
+  },
+  {
+   "base": "0x2925f370000",
+   "name": "",
+   "committed_mb": 32,
+   "resident_mb": 0,
+   "regions": 1,
+   "protect": [
+    "0x4"
+   ]
+  },
+  {
+   "base": "0x29267370000",
+   "name": "",
+   "committed_mb": 32,
+   "resident_mb": 0,
+   "regions": 1,
+   "protect": [
+    "0x4"
+   ]
+  }
+ ],
+ "largest_mapped": [
+  {
+   "base": "0x291f2060000",
+   "name": "871aa93876a81807.nvph",
+   "committed_mb": 256,
+   "resident_mb": 160,
+   "regions": 1,
+   "protect": [
+    "0x4"
+   ]
+  },
+  {
+   "base": "0x2916f6c0000",
+   "name": "f4rd-runtime.bin",
+   "committed_mb": 252,
+   "resident_mb": 228,
+   "regions": 1,
+   "protect": [
+    "0x2"
+   ]
+  },
+  {
+   "base": "0x2917f310000",
+   "name": "f4rd-runtime.bin",
+   "committed_mb": 252,
+   "resident_mb": 1,
+   "regions": 1,
+   "protect": [
+    "0x2"
+   ]
+  },
+  {
+   "base": "0x29193b30000",
+   "name": "f4rd-runtime.bin",
+   "committed_mb": 252,
+   "resident_mb": 1,
+   "regions": 1,
+   "protect": [
+    "0x2"
+   ]
+  },
+  {
+   "base": "0x291a3780000",
+   "name": "f4rd-runtime.bin",
+   "committed_mb": 252,
+   "resident_mb": 3,
+   "regions": 1,
+   "protect": [
+    "0x2"
+   ]
+  },
+  {
+   "base": "0x291b33d0000",
+   "name": "f4rd-runtime.bin",
+   "committed_mb": 252,
+   "resident_mb": 1,
+   "regions": 1,
+   "protect": [
+    "0x2"
+   ]
+  },
+  {
+   "base": "0x291cbe10000",
+   "name": "",
+   "committed_mb": 16,
+   "resident_mb": 16,
+   "regions": 1,
+   "protect": [
+    "0x4"
+   ]
+  },
+  {
+   "base": "0x1f4e5380000",
+   "name": "version-1-11-240-0.bin",
+   "committed_mb": 10,
+   "resident_mb": 10,
+   "regions": 1,
+   "protect": [
+    "0x2"
+   ]
+  },
+  {
+   "base": "0x1f56a490000",
+   "name": "version-1-11-240-0.bin",
+   "committed_mb": 10,
+   "resident_mb": 10,
+   "regions": 1,
+   "protect": [
+    "0x2"
+   ]
+  },
+  {
+   "base": "0x1f56ea00000",
+   "name": "version-1-11-240-0.bin",
+   "committed_mb": 10,
+   "resident_mb": 10,
+   "regions": 1,
+   "protect": [
+    "0x2"
+   ]
+  }
+ ],
+ "largest_images": [
+  {
+   "base": "0x7ffb46cb0000",
+   "name": "nvngx_dlssnr.dll",
+   "committed_mb": 158,
+   "resident_mb": 0,
+   "regions": 9,
+   "protect": [
+    "0x2",
+    "0x20",
+    "0x4"
+   ]
+  },
+  {
+   "base": "0x7ffb564a0000",
+   "name": "nvwgf2umx.dll",
+   "committed_mb": 88,
+   "resident_mb": 11,
+   "regions": 45,
+   "protect": [
+    "0x2",
+    "0x20",
+    "0x4"
+   ]
+  },
+  {
+   "base": "0x7ff7b8cb0000",
+   "name": "Fallout4.exe",
+   "committed_mb": 66,
+   "resident_mb": 65,
+   "regions": 60,
+   "protect": [
+    "0x2",
+    "0x20",
+    "0x4"
+   ]
+  },
+  {
+   "base": "0x7ffbac010000",
+   "name": "nvgpucomp64.dll",
+   "committed_mb": 62,
+   "resident_mb": 3,
+   "regions": 20,
+   "protect": [
+    "0x2",
+    "0x20",
+    "0x4"
+   ]
+  },
+  {
+   "base": "0x7ffb52c40000",
+   "name": "nvngx_dlss.dll",
+   "committed_mb": 56,
+   "resident_mb": 22,
+   "regions": 21,
+   "protect": [
+    "0x2",
+    "0x20",
+    "0x4"
+   ]
+  },
+  {
+   "base": "0x7ffc4bbf0000",
+   "name": "amdxx64.dll",
+   "committed_mb": 53,
+   "resident_mb": 5,
+   "regions": 25,
+   "protect": [
+    "0x2",
+    "0x20",
+    "0x4"
+   ]
+  },
+  {
+   "base": "0x7ffb50b00000",
+   "name": "nvcuda64.dll",
+   "committed_mb": 33,
+   "resident_mb": 2,
+   "regions": 23,
+   "protect": [
+    "0x2",
+    "0x20",
+    "0x4"
+   ]
+  },
+  {
+   "base": "0x7ffc49940000",
+   "name": "atidxx64.dll",
+   "committed_mb": 31,
+   "resident_mb": 1,
+   "regions": 17,
+   "protect": [
+    "0x2",
+    "0x20",
+    "0x4"
+   ]
+  },
+  {
+   "base": "0x7ffbd8850000",
+   "name": "steamclient64.dll",
+   "committed_mb": 26,
+   "resident_mb": 4,
+   "regions": 33,
+   "protect": [
+    "0x2",
+    "0x20",
+    "0x4"
+   ]
+  },
+  {
+   "base": "0x7ffb7cfb0000",
+   "name": "Hydra.dll",
+   "committed_mb": 11,
+   "resident_mb": 5,
+   "regions": 9,
+   "protect": [
+    "0x2",
+    "0x20",
+    "0x4"
+   ]
+  },
+  {
+   "base": "0x7ffc5ef60000",
+   "name": "windows.storage.dll",
+   "committed_mb": 9,
+   "resident_mb": 1,
+   "regions": 6,
+   "protect": [
+    "0x2",
+    "0x20",
+    "0x4"
+   ]
+  },
+  {
+   "base": "0x7ffc63b80000",
+   "name": "shell32.dll",
+   "committed_mb": 8,
+   "resident_mb": 1,
+   "regions": 8,
+   "protect": [
+    "0x2",
+    "0x20",
+    "0x4"
+   ]
+  }
+ ]
+}

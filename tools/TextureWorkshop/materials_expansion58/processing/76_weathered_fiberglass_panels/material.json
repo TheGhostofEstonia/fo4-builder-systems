@@ -1,0 +1,82 @@
+{
+  "id": "76",
+  "proposal_id": 65,
+  "slug": "76_weathered_fiberglass_panels",
+  "material_key": "weathered_fiberglass_panels",
+  "material_name": "Weathered Fiberglass Panels",
+  "family": "plastic",
+  "roughness_base": 0.69,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 0.6,
+  "relief_amplitude_m": 0.0007,
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Locally estimated fibers, checks and weave relief; dark stains are suppressed by local rather than absolute brightness.",
+    "relief_range_m": 0.0007,
+    "roughness_range": [
+      0.6819999814033508,
+      0.7749999761581421
+    ],
+    "specular_strength_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+  },
+  "runtime_files": [
+    {
+      "file": "76_weathered_fiberglass_panels_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "6006eeaf8c8bba44983ee2ee58da1fd6b87f9a726e98c9254ccfe370d7bf4e45"
+    },
+    {
+      "file": "76_weathered_fiberglass_panels_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "6e8627332bc53d5117382a8720217e315d2a4cc65d903516063829ece03a72cd"
+    },
+    {
+      "file": "76_weathered_fiberglass_panels_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "afbec3fb03edd283b4d6c06fe3689c005244ca4f2c80f0d72c690b215f80a33e"
+    }
+  ],
+  "source_sha256": "89e519141687e8e73b043210599414cb3f5f761ad55bb957f41907b849a48b41",
+  "prompt": "Use case: photorealistic-natural. Asset: 2048x2048 seamless game-material BASE COLOR texture. Subject: weathered fiberglass reinforced resin panel, faded muted industrial pale sage-gray gelcoat partially eroded to yellowed resin and fine exposed glass fibers; randomly oriented fine white fiber bundles, shallow hairline cracks and small dirty areas. Original hyperrealistic abandoned retrofuturistic mid-century industrial material inspired by Fallout 1. Continuous flat surface fills the whole square, no panel frame or fasteners. Orthographic straight-on material scan, equal detail across frame, perfectly flat neutral diffuse illumination, no reflective highlights, directional shadows, ambient-occlusion shading, perspective, border, lettering or watermark. Seamless opposite edges."
+}

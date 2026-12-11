@@ -1,0 +1,12 @@
+{
+  "id": "74",
+  "prompt": "Use case: photorealistic-natural. Asset: original seamless 2048x2048 game-material BASE COLOR texture. A gravel-covered old industrial flat roof: small pale gray and beige rounded pea gravel tightly scattered over dark charcoal waterproof bituminous membrane, several irregular thin exposed membrane patches, gritty dust and faint moss specks, aged restrained mid-century industrial retrofuturism inspired by Fallout 1. Entire square is the roof surface seen orthographically straight down. No buildings, horizon, fixtures, large rocks or puddles. Photorealistic material scan under perfectly flat neutral diffuse light, no directional shadow, baked highlights, perspective, captions or borders. Consistent detail density with opposite edges tiling.",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1fe4d-dd85-79e0-8c07-8d55d483f507\\exec-c57271f8-34b6-4619-a587-7fc7fdbda854.png",
+  "engine": "built-in image_gen",
+  "review": "Visually inspected for material identity, flat fullframe composition and plausible microstructure. Artwork is not a measured scan.",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "saved_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials_expansion58\\artwork\\74.png"
+}

@@ -1,0 +1,90 @@
+{
+  "reference": "Petal-meets-water-02.jpg",
+  "projectedCenterPx": [
+    967,
+    682
+  ],
+  "projectedMinorMajor": 0.85,
+  "angleSamples": 240,
+  "notes": "Median luminance change along an ellipse; after the crest disappears only water/background noise remains.",
+  "frames": [
+    {
+      "gameFrame": "Petal-meets-water-03.jpg",
+      "secondsAfterContact": 0.02,
+      "strongestCrestRadiusPx": 11,
+      "medianLumaRise": 2.81
+    },
+    {
+      "gameFrame": "Petal-meets-water-04.jpg",
+      "secondsAfterContact": 0.15,
+      "strongestCrestRadiusPx": 41,
+      "medianLumaRise": 109.68
+    },
+    {
+      "gameFrame": "Petal-meets-water-05.jpg",
+      "secondsAfterContact": 0.28,
+      "strongestCrestRadiusPx": 63,
+      "medianLumaRise": 119.93
+    },
+    {
+      "gameFrame": "Petal-meets-water-06.jpg",
+      "secondsAfterContact": 0.41,
+      "strongestCrestRadiusPx": 80,
+      "medianLumaRise": 97.67
+    },
+    {
+      "gameFrame": "Petal-meets-water-07.jpg",
+      "secondsAfterContact": 0.56,
+      "strongestCrestRadiusPx": 102,
+      "medianLumaRise": 89.42
+    },
+    {
+      "gameFrame": "Petal-meets-water-08.jpg",
+      "secondsAfterContact": 0.72,
+      "strongestCrestRadiusPx": 118,
+      "medianLumaRise": 66.87
+    },
+    {
+      "gameFrame": "Petal-meets-water-09.jpg",
+      "secondsAfterContact": 0.9,
+      "strongestCrestRadiusPx": 132,
+      "medianLumaRise": 36.84
+    },
+    {
+      "gameFrame": "Petal-meets-water-10.jpg",
+      "secondsAfterContact": 1.08,
+      "strongestCrestRadiusPx": 143,
+      "medianLumaRise": 15.23
+    },
+    {
+      "gameFrame": "Petal-meets-water-11.jpg",
+      "secondsAfterContact": 1.26,
+      "strongestCrestRadiusPx": 142,
+      "medianLumaRise": 0.68
+    },
+    {
+      "gameFrame": "Petal-meets-water-12.jpg",
+      "secondsAfterContact": 1.43,
+      "strongestCrestRadiusPx": 125,
+      "medianLumaRise": 0.0
+    },
+    {
+      "gameFrame": "Petal-meets-water-13.jpg",
+      "secondsAfterContact": 1.68,
+      "strongestCrestRadiusPx": 178,
+      "medianLumaRise": 0.54
+    },
+    {
+      "gameFrame": "Petal-meets-water-14.jpg",
+      "secondsAfterContact": 1.98,
+      "strongestCrestRadiusPx": 169,
+      "medianLumaRise": 0.6
+    },
+    {
+      "gameFrame": "Petal-meets-water-15.jpg",
+      "secondsAfterContact": 2.52,
+      "strongestCrestRadiusPx": 19,
+      "medianLumaRise": 2.12
+    }
+  ]
+}

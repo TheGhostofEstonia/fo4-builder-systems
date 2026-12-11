@@ -1,0 +1,26 @@
+{
+  "cell": "MoonGarden",
+  "records": 1836,
+  "water_tiles": 21,
+  "mist_refs": 8,
+  "firefly_refs": 10,
+  "lights": 12,
+  "landscape_sections": 16,
+  "bank_plants": 140,
+  "understory_sections": 42,
+  "custom_species": 20,
+  "flower_patches": 735,
+  "reflection_tiles": 21,
+  "reflection_surfaces": 1,
+  "offering_lights": 1,
+  "path_m": 40,
+  "river_petal_reaches": 16,
+  "gust_petal_reaches": 4,
+  "wind_placements": {
+    "spruce": 155,
+    "flower": 437,
+    "grass": 99
+  },
+  "forest_refs": 458,
+  "botanical_lights": 2
+}

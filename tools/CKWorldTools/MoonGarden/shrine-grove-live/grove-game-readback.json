@@ -1,0 +1,122 @@
+[
+  {
+    "specimen": "NorwaySpruceA",
+    "id": 22784,
+    "installedY": 456.722,
+    "gameY": 456.72
+  },
+  {
+    "specimen": "NorwaySpruceA",
+    "id": 22797,
+    "installedY": 2008.685,
+    "gameY": 2008.69
+  },
+  {
+    "specimen": "NorwaySpruceA",
+    "id": 22806,
+    "installedY": 3395.516,
+    "gameY": 3395.52
+  },
+  {
+    "specimen": "NorwaySpruceB",
+    "id": 23040,
+    "installedY": 614.371,
+    "gameY": 614.37
+  },
+  {
+    "specimen": "NorwaySpruceB",
+    "id": 23048,
+    "installedY": 1940.27,
+    "gameY": 1940.27
+  },
+  {
+    "specimen": "NorwaySpruceB",
+    "id": 23069,
+    "installedY": 3570,
+    "gameY": 3570.0
+  },
+  {
+    "specimen": "FlyAgaric",
+    "id": 23296,
+    "installedY": 794.134,
+    "gameY": 794.13
+  },
+  {
+    "specimen": "FlyAgaric",
+    "id": 23301,
+    "installedY": 1558.748,
+    "gameY": 1558.75
+  },
+  {
+    "specimen": "FlyAgaric",
+    "id": 23305,
+    "installedY": 3197.319,
+    "gameY": 3197.32
+  },
+  {
+    "specimen": "Chanterelle",
+    "id": 23425,
+    "installedY": 486.934,
+    "gameY": 486.93
+  },
+  {
+    "specimen": "Chanterelle",
+    "id": 18193,
+    "installedY": 1848.074,
+    "gameY": 1848.07
+  },
+  {
+    "specimen": "Chanterelle",
+    "id": 23436,
+    "installedY": 3361.903,
+    "gameY": 3361.9
+  },
+  {
+    "specimen": "AmethystDeceiver",
+    "id": 23552,
+    "installedY": 507.859,
+    "gameY": 507.86
+  },
+  {
+    "specimen": "AmethystDeceiver",
+    "id": 23557,
+    "installedY": 1743.076,
+    "gameY": 1743.08
+  },
+  {
+    "specimen": "AmethystDeceiver",
+    "id": 23562,
+    "installedY": 3516.005,
+    "gameY": 3516.0
+  },
+  {
+    "specimen": "Moonbell",
+    "id": 23681,
+    "installedY": 589.989,
+    "gameY": 589.99
+  },
+  {
+    "specimen": "Moonbell",
+    "id": 23683,
+    "installedY": 1701.629,
+    "gameY": 1701.63
+  },
+  {
+    "specimen": "Moonbell",
+    "id": 23689,
+    "installedY": 3701.405,
+    "gameY": 3701.41
+  },
+  {
+    "specimen": "StarRosette",
+    "id": 23809,
+    "installedY": 2047.865,
+    "gameY": 2047.86
+  },
+  {
+    "specimen": "StarRosette",
+    "id": 23816,
+    "installedY": 3985.85,
+    "gameY": 3985.85
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "build": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\behavior-projects\\FAPPathWalk\\builds\\20261023-154803-6933d911\\build.json",
+  "build_sha256": "95cb612068bb9290bb8216a82e2f09f9ce5b2675788271c7b074a02ab5978537",
+  "id": "FAPPathWalk",
+  "plugin": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\behavior-projects\\FAPPathWalk\\builds\\20261023-154803-6933d911\\registration\\20261023-154808-8a948f\\FAPPathWalkTest.esp",
+  "plugin_sha256": "94941fa43d548e6ae110cc1a381a33d8645b1297bd4d11a74c859bbadb821e9d",
+  "script": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\behavior-projects\\FAPPathWalk\\builds\\20261023-154803-6933d911\\registration\\20261023-154808-8a948f\\FAPBehaviorProbe.pex",
+  "script_sha256": "8c1efc3a8d24b260d6d9cb107a40f0176c008028b401da96730bcb860f18d164",
+  "source_script_sha256": "4b6fbe8f63ae48fe63e2b9cc624c4affc5c89ffb6db71b70aa8ad0ee8b652374",
+  "source_plugin": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\FAPAnimationLab.esp",
+  "source_sha256": "97e9fed14b5932d395031b42cd46b2f581edb8d69aee5b2b3a4ece8607ed42d9",
+  "masters": [
+    "Fallout4.esm",
+    "FAPAnimationLab.esp"
+  ],
+  "cell": "FAPAnimationLab",
+  "race": "02000800",
+  "actor": "02000801",
+  "reference": "02000802",
+  "position": [
+    -250.0,
+    100.0,
+    4.0
+  ],
+  "schema_source": "https://github.com/TES5Edit/TES5Edit/blob/dev-4.1.6/Core/wbDefinitionsFO4.pas",
+  "ck_verified": false,
+  "gameplay_verified": false,
+  "scope": "Dedicated human test race; no combat, weapon, furniture or full human locomotion support"
+}

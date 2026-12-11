@@ -1,0 +1,91 @@
+{
+  "id": "15",
+  "slug": "GAZ51_15_Headlamp_Glass",
+  "family": "glass",
+  "roughness_base": 0.18,
+  "relief_amplitude_m": 0.0007,
+  "physical_tile_size_m": 0.18,
+  "use": "Separate headlight lens; optional warm glow",
+  "subject": "Vintage clear headlight glass surface, very fine continuous vertically fluted prismatic ribs with delicate horizontal cross scores. Neutral light gray color, flat unlit appearance, no bright reflections, no circular lamp outline or housing. Precisely repeating subtle rib pattern.",
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 1,
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "delivered_dimensions": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "prompt": "Use case: photorealistic-natural. Asset: one seamless square 2048x2048 basecolor texture for painting a vintage GAZ truck. Vintage clear headlight glass surface, very fine continuous vertically fluted prismatic ribs with delicate horizontal cross scores. Neutral light gray color, flat unlit appearance, no bright reflections, no circular lamp outline or housing. Precisely repeating subtle rib pattern. Straight-on orthographic close surface scan, fills every edge, even flat neutral diffuse illumination, no directional shadows, no reflections or baked highlights, no perspective. No objects, truck shape, hardware, bolts, text, watermarks, borders or collage. Physically plausible detailed surface. Seamlessly repeatable edges. Color map only.",
+  "map_method": {
+    "method": "Material-aware artistic estimates, not measured PBR or photogrammetry.",
+    "normal_convention": "DirectX tangent normals: X right, Y down; BC5 RG with positive reconstructed Z.",
+    "height_range_m": [
+      -0.00013566274719778448,
+      0.00014740234473720193
+    ],
+    "normal_min_z": 0.8540747761726379,
+    "roughness_range": [
+      0.18000000715255737,
+      0.25999999046325684
+    ],
+    "specular_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ]
+  },
+  "runtime_files": [
+    {
+      "file": "gaz51_15_headlamp_glass_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "f2456a668d25bc4031cb764bec744c79052eef91463a030f0334715584a0f767"
+    },
+    {
+      "file": "gaz51_15_headlamp_glass_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "054bedf696a3f4fd3d91b4ae4c5774714c3b707a260cb396471454964fbf89c6"
+    },
+    {
+      "file": "gaz51_15_headlamp_glass_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "838b67639381c588292d428e8296678f19f9d32707b38fcc07afd18f267f87e4"
+    },
+    {
+      "file": "gaz51_15_headlamp_glass_g.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "4c4484bc7de0e57674cc8ce584b4c7271f6ccd9fe70adbd19c2145297151feea"
+    }
+  ]
+}

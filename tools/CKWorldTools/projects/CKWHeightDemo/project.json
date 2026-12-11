@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "id": "CKWHeightDemo",
+  "terrain_mode": "heightmap",
+  "units_per_meter": 70,
+  "origin_game_units": [
+    0,
+    0,
+    0
+  ],
+  "placement": "worldspace",
+  "tile_size_m": 16,
+  "section_triangle_limit": 50000,
+  "base": {
+    "kind": "grid",
+    "size_m": [
+      32,
+      32
+    ],
+    "resolution": [
+      32,
+      32
+    ],
+    "thickness_m": 4,
+    "height_range_m": [
+      0,
+      20
+    ]
+  },
+  "landscape": {
+    "cells": [
+      2,
+      2
+    ],
+    "height_range_m": [
+      -8,
+      12
+    ],
+    "heightmap": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWHeightDemo\\hills.png"
+  },
+  "materials": [
+    {
+      "name": "Soil",
+      "color": [
+        0.45,
+        0.38,
+        0.25,
+        1
+      ],
+      "bgsm": "Materials/Landscape/DirtCliffs/DirtCliffSoil01.bgsm",
+      "uv_scale_m": 2
+    }
+  ],
+  "modifiers": []
+}

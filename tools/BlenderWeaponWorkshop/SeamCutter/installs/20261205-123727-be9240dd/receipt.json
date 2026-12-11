@@ -1,0 +1,18 @@
+{
+  "label": "M-7 Seam Cutter",
+  "state": "installed",
+  "files": [
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Scripts\\M7SmelterCue.pex",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\SeamCutter\\installs\\20261205-123727-be9240dd\\0.before",
+      "before_sha256": "0c56d5141ad88db0b16ad05591db590d8d6f375a650975922997d6e2c7e8fe95",
+      "after_sha256": "5ca565402e51631e54f31f7679ed7234064ce54baff9f199050f0583811b3b5e"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\weapons\\M7SeamCutter\\SmelterStove.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\SeamCutter\\installs\\20261205-123727-be9240dd\\1.before",
+      "before_sha256": "3d1c226aba6fed0ac1f704255c4cbd5eda15b220aa736df0456a561294a00d76",
+      "after_sha256": "76f9bced2055bb5d7d527792d2ceab321f9061ed615c10d4004c4d986c2b4721"
+    }
+  ]
+}

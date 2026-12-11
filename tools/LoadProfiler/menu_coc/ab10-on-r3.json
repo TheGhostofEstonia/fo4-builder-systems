@@ -1,0 +1,28 @@
+{
+ "label": "ab10-on-r3",
+ "changes": [],
+ "runs": [
+  {
+   "run": 1,
+   "cell": "sanctuaryext",
+   "launched": "23:46:35",
+   "data_ready_s": 25.58,
+   "command_at_s": 34.69,
+   "coc_to_ingame_s": 6.67,
+   "ce_lines": [
+    "#1 startup: 22.17 s, 0 frames shown, 0 skipped, 0.00 s inside Present, fast task wait on, texture inflate 1 MB in 0.00 s (0 MB by workers), LZ4 archive data 0 MB in 0.00 s, read 1827 MB (0 MB read ahead), string cache off, absent-string filter 1578329 walks skipped (24656 checked, 0 wrong), block lookups 7234007 hinted / 16923 walked (114823 checked, 0 wrong), CRC-32 table on, message waits 0 (0 full), lines 1339925 from buffer / 3225 by byte, link checks 53432 indexed / 0 walked, form list removals 1115 (48894788 entries compared), shader cache 5 hits / 0 compiled, INI reads 7251 cached / 0 by Windows, 7251 file checks, passes off",
+    "#2 loading_screen: 5.97 s, 23 frames shown, 0 skipped, 0.03 s inside Present, fast task wait on, texture inflate 958 MB in 0.40 s (804 MB by workers), LZ4 archive data 48 MB in 0.02 s, read 1757 MB (755 MB read ahead), string cache off, absent-string filter 17632 walks skipped (275 checked, 0 wrong), block lookups 2185625 hinted / 27951 walked (34691 checked, 0 wrong), CRC-32 table on, message waits 4700 (4678 full), lines 0 from buffer / 64 by byte, link checks 162 indexed / 0 walked, form list removals 563 (3796309 entries compared), shader cache 0 hits / 0 compiled, INI reads 0 cached / 0 by Windows, 0 file checks, passes off",
+    "#2 after load: 669 frames in 10.0 s, longest frame 196 ms, shader cache 8 hits / 0 compiled"
+   ],
+   "loading_screen_s": 5.97,
+   "read_mb": 1757,
+   "ce_startup_s": 22.17,
+   "after_longest_frame_ms": 196,
+   "dialogs": [],
+   "missing_saves": [],
+   "rewritten_by_game": [
+    "Upscaling.ini"
+   ]
+  }
+ ]
+}

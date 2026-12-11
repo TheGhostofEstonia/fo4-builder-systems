@@ -1,0 +1,212 @@
+{
+  "schema": 1,
+  "quest": "CKWTNativeWorkflow",
+  "requires": [
+    {
+      "path": "/stage",
+      "equals": 0
+    },
+    {
+      "path": "/completed",
+      "equals": false
+    },
+    {
+      "path": "/locations/127528/player_inside",
+      "equals": false
+    }
+  ],
+  "name": "Outside Sanctuary through complete hunt",
+  "steps": [
+    {
+      "label": "Start outside Sanctuary",
+      "action": {
+        "kind": "set_stage",
+        "stage": 10
+      }
+    },
+    {
+      "label": "Travel objective is active",
+      "wait": [
+        {
+          "path": "/stage",
+          "equals": 10
+        }
+      ],
+      "timeout": 30
+    },
+    {
+      "label": "Travel to Elise",
+      "action": {
+        "kind": "travel_alias",
+        "alias": 1
+      }
+    },
+    {
+      "label": "Arrival shows Elise objective",
+      "wait": [
+        {
+          "path": "/stage",
+          "equals": 20
+        },
+        {
+          "path": "/objectives/20/displayed",
+          "equals": true
+        }
+      ],
+      "timeout": 30
+    },
+    {
+      "label": "Elise is filled",
+      "assert": [
+        {
+          "path": "/aliases/1/filled",
+          "equals": true
+        },
+        {
+          "path": "/objectives/20/displayed",
+          "equals": true
+        }
+      ]
+    },
+    {
+      "label": "Hear Elise assignment",
+      "action": {
+        "kind": "activate_alias",
+        "alias": 1
+      }
+    },
+    {
+      "label": "Assignment begins combat",
+      "wait": [
+        {
+          "path": "/stage",
+          "equals": 30
+        }
+      ],
+      "timeout": 30
+    },
+    {
+      "label": "Kill first marked raider",
+      "action": {
+        "kind": "kill_alias",
+        "alias": 2
+      }
+    },
+    {
+      "label": "Two enemies remain",
+      "hold": [
+        {
+          "path": "/stage",
+          "equals": 30
+        }
+      ],
+      "duration": 2
+    },
+    {
+      "label": "Kill second marked raider",
+      "action": {
+        "kind": "kill_alias",
+        "alias": 3
+      }
+    },
+    {
+      "label": "Final enemy remains",
+      "hold": [
+        {
+          "path": "/stage",
+          "equals": 30
+        }
+      ],
+      "duration": 2
+    },
+    {
+      "label": "Kill last marked raider",
+      "action": {
+        "kind": "kill_alias",
+        "alias": 4
+      }
+    },
+    {
+      "label": "All dead gate advances",
+      "wait": [
+        {
+          "path": "/stage",
+          "equals": 40
+        }
+      ],
+      "timeout": 30
+    },
+    {
+      "label": "Record caps before reward",
+      "capture": "before_reward"
+    },
+    {
+      "label": "Return to Elise",
+      "action": {
+        "kind": "travel_alias",
+        "alias": 1
+      }
+    },
+    {
+      "label": "Hear Elise thanks",
+      "action": {
+        "kind": "activate_alias",
+        "alias": 1
+      }
+    },
+    {
+      "label": "Quest ends and pays exactly once",
+      "wait": [
+        {
+          "path": "/stage",
+          "equals": 100
+        },
+        {
+          "path": "/completed",
+          "equals": true
+        },
+        {
+          "path": "/player/caps",
+          "capture": "before_reward",
+          "equals": 100
+        },
+        {
+          "path": "/player/experience",
+          "capture": "before_reward",
+          "min": 1
+        }
+      ],
+      "timeout": 30
+    },
+    {
+      "label": "Record XP after reward",
+      "capture": "after_reward"
+    },
+    {
+      "label": "Activate again",
+      "action": {
+        "kind": "activate_alias",
+        "alias": 1
+      }
+    },
+    {
+      "label": "No duplicate payment",
+      "hold": [
+        {
+          "path": "/player/caps",
+          "capture": "before_reward",
+          "equals": 100
+        },
+        {
+          "path": "/player/experience",
+          "capture": "after_reward",
+          "equals": 0
+        }
+      ],
+      "duration": 5
+    }
+  ],
+  "requires_capabilities": [
+    "experience"
+  ]
+}

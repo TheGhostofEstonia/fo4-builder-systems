@@ -1,0 +1,36 @@
+14:03:34.557 [85028] Data loaded
+14:03:34.558 [85028] [Upscaling] Texture memory upgrade limit 7317 -> 6869 MiB; output=1920x1200 render=1129x705 format=28 reserve=448 MiB (automatic=448 extra=0) applied=448 MiB; estimates resident/SR/FG/NR/UI/depth=189/205/0/0/0/0 MiB (automatic cap=2048)
+14:03:34.561 [85028] [14:03:34.561] [85028] [I] Module "Encounter Zone Reset": enabled by message kGameLoaded
+14:03:34.561 [85028] [14:03:34.561] [85028] [I] Module "Input Switch": disabled by message kGameLoaded
+14:03:34.562 [85028] [14:03:34.562] [85028] [I] Module "Load Screen": enabled by message kGameLoaded
+14:03:34.562 [85028] [14:03:34.562] [85028] [I] Module "Moon Rotation": enabled by message kGameLoaded
+14:03:34.562 [85028] [14:03:34.562] [85028] [I] Module "Reference Handle Limit Warning": enabled by message kGameLoaded
+14:03:34.562 [85028] [14:03:34.562] [85028] [I] Module "Save Added Sound Categories": enabled by message kGameLoaded
+14:03:34.563 [85028] [14:03:34.562] [85028] [I] Module "Utility Shader": enabled by message kGameLoaded
+14:03:34.578 [85028] [14:03:34.577] [85028] [I] Module "Encounter Zone Reset": installed by message kGameLoaded
+14:03:34.578 [85028] [14:03:34.578] [85028] [I] HighFPSPhysicsFix has DisableAnimationOnLoadingScreens=false; keeping loading-screen animations.
+14:03:34.578 [85028] [14:03:34.578] [85028] [I] Module "Load Screen": installed by message kGameLoaded
+14:03:34.578 [85028] [14:03:34.578] [85028] [I] Module "Moon Rotation": installed by message kGameLoaded
+14:03:34.579 [85028] [14:03:34.579] [85028] [I] Reference Handle Count (kGameLoaded): 328163. Ratio: 15.6%
+14:03:34.579 [85028] [14:03:34.579] [85028] [I] Module "Reference Handle Limit Warning": installed by message kGameLoaded
+14:03:34.579 [85028] [14:03:34.579] [85028] [I] Module "Save Added Sound Categories": installed by message kGameLoaded
+14:03:34.580 [85028] [14:03:34.580] [85028] [I] Module "Utility Shader": installed by message kGameLoaded
+14:03:34.586 [85028] [14:03:34.586] [85028] [I] Module Summary: 104 installed, 13 disabled, 0 skipped, 0 failed query, 1 failed install (118 total)
+14:03:34.586 [85028] [14:03:34.586] [85028] [I] Addictol Initialized!
+14:03:34.586 [85028] [14:03:34.586] [85028] [I] DearModdingUI: registered carrier menu "Addictol_DearModdingUI_CursorCarrier"
+14:03:34.587 [85028] [14:03:34.587] [85028] [I] [dmui.render.reconciliation] Platform Imgui: renderer state: bound and waiting for Present (swapchain 0x227159b2f60, device 0x189d74c08d0, context 0x189d6190078, window 0x1e0a06)
+14:04:49.289 [85984] [14:04:49.288] [85984] [I] Platform Imgui: active Present execution moved threads (old 83172, new 85984, phase observer, binding 2)
+14:04:53.731 [85928] [14:04:53.731] [85928] [I] [cs.feature.skylighting.capture] occluder batch: heap 0 is 128 MiB
+14:04:53.731 [85932] [14:04:53.731] [85932] [I] [cs.feature.skylighting.capture] occluder batch: heap 1 is 128 MiB
+14:04:53.912 [85932] [14:04:53.911] [INFO] C:\Development\Dynamic Terrain Deformation FO4\MultiRuntime-OG-AE-VR\src\Hooks.cpp:539 Depth pre-pass: near terrain is drawn by the G-buffer pass only
+14:04:53.912 [85932] 
+14:04:55.842 [84768] [Streamline SDK] [14-04-55][streamline][warn][tid:83172][103s:990ms:448us]thread.h:87[getContext] Thread id over 65536 detected, switching to thread map
+14:04:56.567 [85984] [14:04:56.567] [INFO] C:\Development\Dynamic Terrain Deformation FO4\MultiRuntime-OG-AE-VR\src\Footsteps.cpp:98 Footsteps: the player's footstep events arrive (FootRight); first-person steps follow them
+14:04:56.568 [85984] 
+14:05:04.115 [85984] [14:05:04.114] [85984] [I] Platform Imgui: active Present execution moved threads (old 83172, new 85984, phase observer, binding 2)
+14:05:12.561 [85984] [14:05:12.561] [85984] [I] Platform Imgui: active Present execution moved threads (old 83172, new 85984, phase observer, binding 2)
+14:06:03.657 [85984] [14:06:03.656] [85984] [I] Platform Imgui: active Present execution moved threads (old 83172, new 85984, phase observer, binding 2)
+14:06:12.669 [85984] [14:06:12.669] [85984] [I] Platform Imgui: active Present execution moved threads (old 83172, new 85984, phase observer, binding 2)
+14:07:02.042 [85984] [14:07:02.042] [INFO] C:\Development\Dynamic Terrain Deformation FO4\MultiRuntime-OG-AE-VR\src\Footsteps.cpp:144 Footsteps: landings arrive (JumpDown from 00000014)
+14:07:02.042 [85984] 
+14:09:20.042 [85924] [14:09:20.042] [85924] [I] [cs.feature.skylighting.capture] occluder batch: heap 2 is 128 MiB

@@ -1,0 +1,24 @@
+{
+  "label": "Install Fallout 4 Effect Workshop",
+  "state": "installed",
+  "files": [
+    {
+      "path": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\fo4_effect_workshop\\cue.py",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "815eb09a3637fa419d7ee85d39b65e1a2a3feefbe140802f4a65c6db21068ec7"
+    },
+    {
+      "path": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\fo4_effect_workshop\\publish.py",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderEffectWorkshop\\addon-install-history\\20261204-234942-6f744466\\1.before",
+      "before_sha256": "ef11c120ace1f3b6e49b0b16f4bd82e36f8517419a51938ab3735f0555fc70b4",
+      "after_sha256": "b973372552ad3a47c2bfaf845e9f9b54a95cf5302aae7d81f816e7aa421da80d"
+    },
+    {
+      "path": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\fo4_effect_workshop\\__init__.py",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderEffectWorkshop\\addon-install-history\\20261204-234942-6f744466\\2.before",
+      "before_sha256": "0826c3d17851ebc621beb71924d161cd3ed65ab4a44eb9c283d3aa692e030447",
+      "after_sha256": "e08a97c893d3181dfd340f70066093755c15142a830ec9e6c9fcb48e52138187"
+    }
+  ]
+}

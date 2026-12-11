@@ -1,0 +1,205 @@
+{
+  "id": "FAPPathWalk",
+  "state": "validated",
+  "config": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\behavior-projects\\FAPPathWalk\\runs\\20261023-154803-00396639\\resolved-project.json",
+  "config_sha256": "f6b77f5e4cd16a3e8b6679b89f8cded8c6f6f060486667fda583ca0dade1e66e",
+  "work": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\behavior-projects\\FAPPathWalk\\builds\\20261023-154803-6933d911",
+  "bundle": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\behavior-projects\\FAPPathWalk\\builds\\20261023-154803-6933d911\\Data\\Meshes\\Actors\\FAPPathWalk",
+  "profile": "human_third",
+  "entry_mode": "linked",
+  "events": [
+    "FAP_Idle",
+    "FAP_WalkPath",
+    "FAP_Entered_Idle",
+    "FAP_Progress_Idle",
+    "FAP_Entered_WalkPath",
+    "FAP_Progress_WalkPath",
+    "_FAP_FINISHED_WalkPath"
+  ],
+  "states": [
+    {
+      "name": "Idle",
+      "animation": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\exports\\SubgraphNeutralHCT.hkx",
+      "event": "FAP_Idle",
+      "loop": true,
+      "action": "ActionIdle",
+      "entered_event": "FAP_Entered_Idle",
+      "motion": "in_place",
+      "progress_event": "FAP_Progress_Idle",
+      "filename": "Animations\\Idle.hkx",
+      "duration": 1.0,
+      "source_sha256": "876980384d635df4467d4b2f43f2dca8979cb5f69ef1e91694fbfb118c66f158",
+      "motion_reference": {
+        "present": false,
+        "displacement": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "distance": 0.0,
+        "yaw_degrees": 0.0,
+        "turn_magnitudes_degrees": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "WalkPath",
+      "animation": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\examples\\PathWalk\\PathWalk.hkx",
+      "event": "FAP_WalkPath",
+      "loop": false,
+      "return_to": "Idle",
+      "reset_actor": true,
+      "motion": "animation_driven",
+      "allow_rotation": true,
+      "action": "ActionActivate",
+      "entered_event": "FAP_Entered_WalkPath",
+      "progress_event": "FAP_Progress_WalkPath",
+      "finished_event": "_FAP_FINISHED_WalkPath",
+      "filename": "Animations\\WalkPath.hkx",
+      "duration": 7.9666666984558105,
+      "source_sha256": "f4079ba6dfc75004dee83294a54ffe23a00f1f1914eae6275b6f74be4de42f21",
+      "motion_reference": {
+        "present": true,
+        "displacement": [
+          210.00001525878906,
+          489.99969482421875,
+          0.0
+        ],
+        "distance": 533.1038429204193,
+        "path_length": 668.2920809032853,
+        "yaw_degrees": 0.0,
+        "turn_magnitudes_degrees": [
+          89.99998884409983,
+          89.99998884409983
+        ]
+      }
+    }
+  ],
+  "variables": {
+    "bGraphDriven": false,
+    "bAnimationDriven": false,
+    "bAllowRotation": false,
+    "bEquipOk": true,
+    "IsAttackReady": false,
+    "Speed": 0.0,
+    "SpeedSmoothed": 0.0,
+    "TurnDeltaSmoothed": 0.0,
+    "iState": 0,
+    "weaponSpeedMult": 1.0
+  },
+  "gameplay_verified": false,
+  "ck_verified": false,
+  "files": {
+    "Meshes\\Actors\\FAPPathWalk\\FAPPathWalkProject.hkx": "6a07d1faca8c96c22c9a477f461f68cbae8683bfc4bf1bb20a3e1ccec1e39cf3",
+    "Meshes\\Actors\\FAPPathWalk\\Animations\\Idle.hkx": "876980384d635df4467d4b2f43f2dca8979cb5f69ef1e91694fbfb118c66f158",
+    "Meshes\\Actors\\FAPPathWalk\\Animations\\WalkPath.hkx": "f4079ba6dfc75004dee83294a54ffe23a00f1f1914eae6275b6f74be4de42f21",
+    "Meshes\\Actors\\FAPPathWalk\\Behaviors\\FAPPathWalkCore.hkx": "59fbee29ec7b6f69f50d733cb5dfca80c5f63b54ecd7ec829cdfc9b4aad73fd6",
+    "Meshes\\Actors\\FAPPathWalk\\Behaviors\\FAPPathWalkRoot.hkx": "d7a287f58cdedae5ee06545febb00073b60025141a54ca64d53ae6b29760f083",
+    "Meshes\\Actors\\FAPPathWalk\\CharacterAssets\\Skeleton.hkx": "ffd2a5d68c47cf998e505bae2af117ccf641fb7107182f0f28ebcedc65f60d96",
+    "Meshes\\Actors\\FAPPathWalk\\Characters\\FAPPathWalkCharacter.hkx": "15963cfad183279d6d9f9aff7509a3ef8af90c5c5a564f4dd82ac3baeeaef293"
+  },
+  "packed": {
+    "Behaviors\\FAPPathWalkCore.hkx": {
+      "bytes": 6016,
+      "sha256": "59fbee29ec7b6f69f50d733cb5dfca80c5f63b54ecd7ec829cdfc9b4aad73fd6",
+      "pointer_size": 8,
+      "version": "hk_2014.1.0-r1",
+      "objects": 20,
+      "classes": {
+        "hkRootLevelContainer": 1,
+        "hkbBehaviorGraphStringData": 1,
+        "hkbVariableValueSet": 1,
+        "hkbBehaviorGraphData": 1,
+        "hkbBlendingTransitionEffect": 1,
+        "hkbClipTriggerArray": 2,
+        "hkbClipGenerator": 2,
+        "hkbStateMachineEventPropertyArray": 2,
+        "hkbStateMachineStateInfo": 2,
+        "hkbStateMachineTransitionInfoArray": 2,
+        "hkbVariableBindingSet": 1,
+        "BSIsActiveModifier": 1,
+        "hkbModifierGenerator": 1,
+        "hkbStateMachine": 1,
+        "hkbBehaviorGraph": 1
+      },
+      "readback_xml": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\behavior-projects\\FAPPathWalk\\builds\\20261023-154803-6933d911\\readback\\FAPPathWalkCore\\FAPPathWalkCore.xml",
+      "semantic_roundtrip": true
+    },
+    "Behaviors\\FAPPathWalkRoot.hkx": {
+      "bytes": 3184,
+      "sha256": "d7a287f58cdedae5ee06545febb00073b60025141a54ca64d53ae6b29760f083",
+      "pointer_size": 8,
+      "version": "hk_2014.1.0-r1",
+      "objects": 8,
+      "classes": {
+        "hkRootLevelContainer": 1,
+        "hkbBehaviorGraphStringData": 1,
+        "hkbVariableValueSet": 1,
+        "hkbBehaviorGraphData": 1,
+        "hkbBehaviorReferenceGenerator": 1,
+        "hkbStateMachineStateInfo": 1,
+        "hkbStateMachine": 1,
+        "hkbBehaviorGraph": 1
+      },
+      "readback_xml": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\behavior-projects\\FAPPathWalk\\builds\\20261023-154803-6933d911\\readback\\FAPPathWalkRoot\\FAPPathWalkRoot.xml",
+      "semantic_roundtrip": true
+    },
+    "Characters\\FAPPathWalkCharacter.hkx": {
+      "bytes": 1744,
+      "sha256": "15963cfad183279d6d9f9aff7509a3ef8af90c5c5a564f4dd82ac3baeeaef293",
+      "pointer_size": 8,
+      "version": "hk_2014.1.0-r1",
+      "objects": 5,
+      "classes": {
+        "hkRootLevelContainer": 1,
+        "hkbMirroredSkeletonInfo": 1,
+        "hkbCharacterStringData": 1,
+        "hkbVariableValueSet": 1,
+        "hkbCharacterData": 1
+      },
+      "readback_xml": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\behavior-projects\\FAPPathWalk\\builds\\20261023-154803-6933d911\\readback\\FAPPathWalkCharacter\\FAPPathWalkCharacter.xml",
+      "semantic_roundtrip": true
+    },
+    "FAPPathWalkProject.hkx": {
+      "bytes": 848,
+      "sha256": "6a07d1faca8c96c22c9a477f461f68cbae8683bfc4bf1bb20a3e1ccec1e39cf3",
+      "pointer_size": 8,
+      "version": "hk_2014.1.0-r1",
+      "objects": 3,
+      "classes": {
+        "hkRootLevelContainer": 1,
+        "hkbProjectStringData": 1,
+        "hkbProjectData": 1
+      },
+      "readback_xml": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\behavior-projects\\FAPPathWalk\\builds\\20261023-154803-6933d911\\readback\\FAPPathWalkProject\\FAPPathWalkProject.xml",
+      "semantic_roundtrip": true
+    }
+  },
+  "linkage": "Explicit hkbBehaviorReferenceGenerator core beneath the root state machine; root events forward into the linked core. Native automatic MT selection is a separate check.",
+  "tools": {
+    "java": {
+      "path": "C:\\Program Files\\Java\\jdk-24\\bin\\java.exe",
+      "sha256": "b0a2ece9efc743df1d01b316640bf6272fac378660193629cfa315e26b66bfa6"
+    },
+    "jar": {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Files\\HKX Pack\\hkxpack-cli.jar",
+      "sha256": "36365a615d1635715e7c07a110f1dce051efc6bb0a6897cd5954462c358bc0c4"
+    },
+    "reader": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderAutoCollision\\reference\\pynifly-29.1.0\\io_scene_nifly\\hkx\\anim_fo4.py",
+      "sha256": "9b46fb0dfe48710f0333ec89a50019d79592063b40844d6175961d8065257d67"
+    }
+  },
+  "templates": {
+    "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\ExampleRootBehavior.xml": "30d8f5b5acedcae1b160b455ca3c6ccb63db140af45477df72288768e38b2d5a",
+    "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Seeker Mine\\Export\\Behaviors\\SeekerMineCoreBehavior.xml": "27331b1c41836763749c8ee3d83f56254af38ff97e71b914874e67ca8f31e507",
+    "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Seeker Mine\\Export\\Characters\\SeekerMineCharacter.xml": "15425b36f1e56eff3cf319f08fa3de803d740d9121d208efcda13e8a630cfda5",
+    "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Files\\CharacterProject.xml": "f99f3982b1cf30f10a0f0f85bc148b18de1a38cf8433e82591954751b7274e17",
+    "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Files\\CharacterController.xml": "de86c41f703a11f346685e33bf5e85c69209bd61cdc8722f01e545f1b6eb321b"
+  },
+  "project_relative": "Actors\\FAPPathWalk\\FAPPathWalkProject.hkx",
+  "root_relative": "Actors\\FAPPathWalk\\Behaviors\\FAPPathWalkRoot.hkx",
+  "core_relative": "Actors\\FAPPathWalk\\Behaviors\\FAPPathWalkCore.hkx"
+}

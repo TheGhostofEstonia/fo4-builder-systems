@@ -1,0 +1,20 @@
+AI-generated leftovers cleanup - 2026-11-20
+Deleted files: 31347
+Removed empty directories: 1115
+
+C: reclaimed approximately 10.62 GB; 19.17 GB free
+D: reclaimed approximately 12.48 GB; 126.05 GB free
+
+Preserved:
+Current Texture Workshop 2.10.2 installation and installer
+Current saved paint session and recovery copies
+001H high-detail source autosave
+Final Fallout Data assets and named user deliverables
+Project source, conversations and memories
+Active Codex runtime and control state
+Claude Cowork VM and session disks
+Hardlinked game sandboxes and uncertain unpublished outputs
+
+Exact deletion manifests: phase1-result.json and phase2-result.json.
+Protected current-work files were checked by SHA-256 before and after deletion.
+Drive-space differences can include concurrent Windows/app writes and filesystem allocation effects.

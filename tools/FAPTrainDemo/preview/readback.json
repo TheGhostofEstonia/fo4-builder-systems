@@ -1,0 +1,60 @@
+{
+  "input": "TrainCar.nif",
+  "animation_actions": [
+    "DoorClose",
+    "DoorOpen",
+    "WheelsFast",
+    "WheelsMedium",
+    "WheelsSlow",
+    "WheelsStop"
+  ],
+  "train_meshes": [
+    "door_Geometry",
+    "trainbody_Geometry",
+    "wheel1_Geometry",
+    "wheel1_RotationMark0",
+    "wheel1_RotationMark1",
+    "wheel2_Geometry",
+    "wheel2_RotationMark0",
+    "wheel2_RotationMark1",
+    "wheel3_Geometry",
+    "wheel3_RotationMark0",
+    "wheel3_RotationMark1",
+    "wheel4_Geometry",
+    "wheel4_RotationMark0",
+    "wheel4_RotationMark1",
+    "wheel5_Geometry",
+    "wheel5_RotationMark0",
+    "wheel5_RotationMark1",
+    "wheel6_Geometry",
+    "wheel6_RotationMark0",
+    "wheel6_RotationMark1",
+    "wheel7_Geometry",
+    "wheel7_RotationMark0",
+    "wheel7_RotationMark1",
+    "wheel8_Geometry",
+    "wheel8_RotationMark0",
+    "wheel8_RotationMark1"
+  ],
+  "checks": [
+    {
+      "name": "closed",
+      "marker": 0,
+      "sequence": "DoorClose",
+      "frame": 37
+    },
+    {
+      "name": "open",
+      "marker": 0,
+      "sequence": "DoorOpen",
+      "frame": 37
+    },
+    {
+      "name": "travelling",
+      "marker": 4,
+      "sequence": "WheelsFast",
+      "frame": 1
+    }
+  ],
+  "runtime_test": false
+}

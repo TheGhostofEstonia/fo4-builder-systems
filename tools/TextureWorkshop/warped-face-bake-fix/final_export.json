@@ -1,0 +1,67 @@
+{
+  "success": true,
+  "bundle": "E:\\000BACKUP\\004_v001",
+  "installed_files": [
+    {
+      "file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\000UPT\\004\\004_d.DDS",
+      "sha256": "cba357f1925b564b95236c43431deb65bb6e8b8420a9a023125924bcf30d3477",
+      "width": 2048,
+      "height": 2048,
+      "mipmaps": 12,
+      "fourcc": "DX10"
+    },
+    {
+      "file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\000UPT\\004\\004_n.DDS",
+      "sha256": "c8c9d7580390427ce5a6512b10d08a53bbed8f3e7536aac1a8cc1c9b8f496e86",
+      "width": 2048,
+      "height": 2048,
+      "mipmaps": 12,
+      "fourcc": "BC5U"
+    },
+    {
+      "file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\000UPT\\004\\004_s.DDS",
+      "sha256": "8502aa12a27533a2a2597cd715c5548f0788fc4b2c0930c463fd4581a4bd8796",
+      "width": 2048,
+      "height": 2048,
+      "mipmaps": 12,
+      "fourcc": "BC5U"
+    },
+    {
+      "file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\000UPT\\004\\004.nif",
+      "sha256": "d568d888f867e4a9c30cc4ef5627d986ab12f814b7216294b79391f9f47a98f0"
+    },
+    {
+      "file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Materials\\000UPT\\004.bgsm",
+      "sha256": "9a42d550619293badca4cda9ff4ae68d03bdcddb8cc4db5c09ac11f2c7c23527"
+    }
+  ],
+  "collision": {
+    "enabled": true,
+    "type": "hknpCompressedMeshShape",
+    "layer": "STATIC",
+    "layer_id": 1,
+    "body_id": 0,
+    "dynamic": false,
+    "source_vertices": 92,
+    "triangles": 176,
+    "skipped_degenerate_or_duplicate_triangles": 0,
+    "bounds": [
+      [
+        -0.15137141638668253,
+        -0.6392455298372078,
+        -0.2446921531757107
+      ],
+      [
+        0.1500000123910226,
+        1.9071502982207764,
+        0.2446920538474326
+      ]
+    ],
+    "havok_scale": 69.99125,
+    "max_vertex_error": 0.00034942320780828595,
+    "sections": 3,
+    "verified": true,
+    "geometry": "Evaluated export triangles; concavity and mesh openings retained",
+    "runtime_verified": false
+  }
+}

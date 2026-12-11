@@ -1,0 +1,14 @@
+BEGIN west current 0x3001
+OK west current
+BEGIN animated cherry 0x2f00
+OK animated cherry
+BEGIN spruce A 0x3200
+OK spruce A
+BEGIN spruce B 0x3201
+OK spruce B
+BEGIN mushrooms 0x3220
+OK mushrooms
+BEGIN moonbells 0x3223
+OK moonbells
+BEGIN grass mesh 0x3280
+OK grass mesh

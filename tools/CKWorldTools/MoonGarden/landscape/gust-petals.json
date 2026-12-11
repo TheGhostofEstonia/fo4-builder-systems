@@ -1,0 +1,82 @@
+[
+  {
+    "id": "GustEastReach",
+    "local": 12416,
+    "ref": 12672,
+    "mesh": "MoonGarden\\RiverPetals\\GustEastReach.nif",
+    "pos": [
+      531.4886,
+      -487.3008,
+      -42.7
+    ],
+    "bounds": [
+      -175,
+      -130,
+      -3,
+      170,
+      362,
+      304
+    ],
+    "sourceCherry": "MoonGardenCherry06"
+  },
+  {
+    "id": "GustEastShrine",
+    "local": 12417,
+    "ref": 12673,
+    "mesh": "MoonGarden\\RiverPetals\\GustEastShrine.nif",
+    "pos": [
+      837.4394,
+      165.8172,
+      -42.7
+    ],
+    "bounds": [
+      -177,
+      -128,
+      -3,
+      110,
+      403,
+      399
+    ],
+    "sourceCherry": "MoonGardenCherry07"
+  },
+  {
+    "id": "GustWestEntry",
+    "local": 12418,
+    "ref": 12674,
+    "mesh": "MoonGarden\\RiverPetals\\GustWestEntry.nif",
+    "pos": [
+      -882.1696,
+      -1995.7493,
+      -42.7
+    ],
+    "bounds": [
+      -186,
+      -137,
+      -3,
+      75,
+      373,
+      308
+    ],
+    "sourceCherry": "MoonGardenCherry12"
+  },
+  {
+    "id": "GustWestGrove",
+    "local": 12419,
+    "ref": 12675,
+    "mesh": "MoonGarden\\RiverPetals\\GustWestGrove.nif",
+    "pos": [
+      -689.1489,
+      1737.9146,
+      -42.7
+    ],
+    "bounds": [
+      -154,
+      -89,
+      -3,
+      76,
+      405,
+      340
+    ],
+    "sourceCherry": "MoonGardenCherry13"
+  }
+]

@@ -1,0 +1,170 @@
+"""Clothing Studio data layer: slots, tri writer, plugin and SPID output, outfits, plugins.txt activation, fitting."""
+from pathlib import Path
+import struct, sys, tempfile, unittest
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import body_data as bd
+import clothing_data as cd
+
+
+def npc(edid, gender, formid=0x2F1E, plugin='Fallout4.esm', outfit=None):
+    return bd.NPC(plugin, formid, edid, gender, '', plugin, outfit)
+
+
+def sub(sig, data):
+    return sig + struct.pack('<H', len(data)) + data
+
+
+class ClothingData(unittest.TestCase):
+    def setUp(self):
+        self.folder = tempfile.TemporaryDirectory(); self.root = Path(self.folder.name)
+        (self.root / 'local').mkdir(); (self.root / 'Data').mkdir()
+
+    def tearDown(self):
+        self.folder.cleanup()
+
+    def test_slots(self):
+        self.assertEqual(cd.parse_slots('33, 36-38;61'), [33, 36, 37, 38, 61])
+        for bad in ('29', '30-62', ' , '): self.assertRaises(ValueError, cd.parse_slots, bad)
+        self.assertEqual(cd.mask([30, 46]), 0x10001)
+        self.assertEqual(cd.style_slots('outfit'), ([33, 41, 42, 43, 44, 45], [33, 36, 37, 38, 39, 40]))
+        self.assertEqual(cd.style_slots('hat'), ([30, 46], [30]))
+        self.assertEqual(cd.style_slots('clothing', ['Torso', 'Left Leg']), ([36, 39], [36, 39]))
+        self.assertEqual(cd.style_slots('clothing', []), ([36], [36]))
+        self.assertEqual(cd.style_slots('custom', custom=[50]), ([50], [50]))
+
+    def test_tri_round_trip(self):
+        path = self.root / 'a.tri'
+        cd.write_tri(path, [('Shirt', {'Breasts': [(0, 0.5, -1.25, 2.0), (7, 0.0, 0.0, -0.001)], 'Butt': [(3, 10.0, 0, 0)]})])
+        self.assertEqual(path.read_bytes()[-2:], b'\0\0')  # empty UV morph section, as BodySlide writes it
+        read = bd.read_tri(path)['Shirt']
+        self.assertEqual(sorted(read), ['Breasts', 'Butt'])
+        for (i, *d), (j, *e) in zip([(0, 0.5, -1.25, 2.0), (7, 0.0, 0.0, -0.001)], read['Breasts']):
+            self.assertEqual(i, j)
+            for a, b in zip(d, e): self.assertAlmostEqual(a, b, delta=1e-3)
+        self.assertAlmostEqual(read['Butt'][0][1], 10.0, places=3)
+
+    def test_kept_outfit_items(self):
+        # outfit (fallout4.esm, 1): hat ARMO slots 30+46, dress ARMO 33+41-45, leveled list of a glove ARMO slot 34
+        index = ({('fallout4.esm', 10): cd.mask([30, 46]), ('fallout4.esm', 11): cd.mask([33, 41]), ('fallout4.esm', 12): cd.mask([34])},
+                 {('fallout4.esm', 1): [('fallout4.esm', 10), ('fallout4.esm', 11), ('fallout4.esm', 20)]},
+                 {('fallout4.esm', 20): [('fallout4.esm', 12)]})
+        piper = npc('CompanionPiper', 1, outfit=('fallout4.esm', 1))
+        self.assertEqual(cd.kept_outfit_items(piper, cd.mask([36]), index), [('fallout4.esm', 10), ('fallout4.esm', 11), ('fallout4.esm', 20)])
+        self.assertEqual(cd.kept_outfit_items(piper, cd.mask([33, 34]), index), [('fallout4.esm', 10)])
+        self.assertEqual(cd.kept_outfit_items(npc('Nobody', 1), cd.mask([33]), index), [])
+
+    def test_plugin_and_distr(self):
+        items = {'Shirt': cd.Item('Shirt', 1, 's.nif', 'clothing', [36], [36], '', (-1, -2, 60, 3, 4, 100))}
+        outfits = [cd.Outfit('Fallout4.esm', 0x2F1E, 'CompanionPiper', ['Shirt'])]
+        ids = {'ARMA:Shirt': 0x800, 'ARMO:Shirt': 0x801, 'OTFT:fallout4.esm|002F1E': 0x802}
+        kept = {('fallout4.esm', 0x2F1E): [('fallout4.esm', 0xA81AF), ('dlccoast.esm', 0x123)]}
+        path = self.root / 'Data' / cd.PLUGIN
+        path.write_bytes(cd.build_plugin(items, outfits, ids, kept, ['Fallout4.esm', 'DLCRobot.esm', 'DLCCoast.esm']))
+        raw = path.read_bytes()
+        self.assertEqual(struct.unpack_from('<I', raw, 8)[0], 0x200)  # light plugin
+        masters, _, records = bd.plugin_records(path, {b'ARMO', b'ARMA', b'OTFT'})
+        self.assertEqual(masters, ['Fallout4.esm', 'DLCCoast.esm'])
+        by_type = {t: (fid, dict(subs)) for t, fid, subs in records}
+        fid, armo = by_type[b'ARMO']
+        self.assertEqual(fid, 0x02000801)
+        self.assertEqual(struct.unpack('<I', armo[b'BOD2'])[0], cd.mask([36]))
+        self.assertEqual(struct.unpack('<I', armo[b'MODL'])[0], 0x02000800)
+        self.assertEqual(armo[b'MOD2'], b'ClothingStudio\\Shirt\\Shirt.nif\0')
+        self.assertEqual(struct.unpack('<6h', armo[b'OBND']), (-1, -2, 60, 3, 4, 100))
+        _, arma = by_type[b'ARMA']
+        self.assertEqual(arma[b'MOD3'], arma[b'MOD2']); self.assertEqual(struct.unpack('<I', arma[b'RNAM'])[0], cd.HUMAN_RACE)
+        _, otft = by_type[b'OTFT']
+        self.assertEqual(list(struct.unpack('<3I', otft[b'INAM'])), [0x02000801, 0x000A81AF, 0x01000123])
+        self.assertEqual(cd.distr_lines(outfits, ids)[-1], 'Outfit = 0x802~ClothingStudio.esp||0x2F1E~Fallout4.esm||||')
+
+    def test_activate(self):
+        local, vortex = self.root / 'local', self.root / 'vortex'
+        text = b'# Automatically generated by Vortex\r\n*Fallout4.esm\r\nOther.esp\r\n'
+        (local / 'plugins.txt').write_bytes(text)
+        for profile, content in (('active', text), ('other', b'# x\r\n*Different.esp\r\n')):
+            (vortex / profile).mkdir(parents=True); (vortex / profile / 'plugins.txt').write_bytes(content)
+            (vortex / profile / 'loadorder.txt').write_bytes(b'# x\r\nFallout4.esm\r\nOther.esp')
+        changed = cd.activate(cd.PLUGIN, local, vortex)
+        self.assertEqual(sorted(p.relative_to(self.root).as_posix() for p in changed),
+                         ['local/plugins.txt', 'vortex/active/loadorder.txt', 'vortex/active/plugins.txt'])
+        self.assertTrue((local / 'plugins.txt').read_bytes().endswith(b'Other.esp\r\n*ClothingStudio.esp\r\n'))
+        self.assertTrue((vortex / 'active/loadorder.txt').read_bytes().endswith(b'Other.esp\r\nClothingStudio.esp\r\n'))
+        self.assertEqual((vortex / 'other/plugins.txt').read_bytes(), b'# x\r\n*Different.esp\r\n')
+        self.assertEqual(cd.activate(cd.PLUGIN, local, vortex), [])  # already enabled
+
+    def test_store_dress_rules(self):
+        store = cd.ClothingStore(self.root / 'Data', self.root / 'local', self.root / 'vortex')
+        store.items['Shirt'] = cd.Item('Shirt', 1, 's.nif', 'clothing', [36], [36])
+        store.items['Dress'] = cd.Item('Dress', 1, 'd.nif', 'outfit', [33, 41, 42, 43, 44, 45], [33, 36, 37, 38, 39, 40])
+        store.items['Hat'] = cd.Item('Hat', 1, 'h.nif', 'hat', [30, 46], [30])
+        piper, nick = npc('CompanionPiper', 1), npc('CompanionNick', 0, 0x2F1F)
+        self.assertRaises(ValueError, store.dress, nick, 'Shirt')
+        self.assertEqual(store.dress(piper, 'Shirt'), []); self.assertEqual(store.dress(piper, 'Hat'), [])
+        self.assertEqual(store.dress(piper, 'Dress'), [])  # [A] slots do not clash with [U] torso
+        store.restyle('Shirt', 'custom', [33])
+        self.assertEqual(store.dress(piper, 'Shirt'), ['Dress'])  # same slot 33: the dress comes off
+        self.assertEqual(store.worn(piper), ['Shirt', 'Hat'])
+        store.undress(piper, 'Hat'); self.assertEqual(store.worn(piper), ['Shirt'])
+        store.delete('Shirt'); self.assertEqual(store.worn(piper), []); self.assertEqual(store.outfits, {})
+        store.dress(piper, 'Hat')
+        self.assertEqual(store.save({}, ['Fallout4.esm']), [])  # no plugins.txt in this Data: nothing to enable
+        again = cd.ClothingStore(self.root / 'Data')
+        self.assertEqual(again.worn(piper), ['Hat']); self.assertEqual(again.ids, store.ids)
+        self.assertIn('Outfit = 0x', (self.root / 'Data' / cd.DISTR).read_text())
+
+
+REAL_BODY = bd.DATA / 'Meshes/Actors/Character/CharacterAssets/FemaleBody.tri'
+
+
+@unittest.skipUnless(REAL_BODY.is_file() and bd.PYNIFLY.is_dir(), 'needs the BodySlide-built female body and pynifly')
+class FitRealBody(unittest.TestCase):
+    def test_unskinned_patch_gets_weights_and_morphs(self):
+        """A patch of the body itself, pushed out 0.5 units, unskinned and moved to game space: it must come back
+        in skin space, weighted to the body's bones, with morph deltas close to the body's."""
+        reference = cd.Reference(1)
+        pn = cd._nifly()
+        from pyn.nifdefs import PynBufferTypes
+        body = max((s for s in reference.nif.shapes if s.has_skin_instance), key=lambda s: len(s.verts))
+        tris = [t for t in body.tris if all(-45 < body.verts[v][2] < -30 and body.verts[v][1] < -5 for v in t)][:400]
+        used = sorted({v for t in tris for v in t}); remap = {v: i for i, v in enumerate(used)}
+        verts = [reference.to_world(tuple(body.verts[v][i] + body.normals[v][i] * 0.5 for i in range(3))) for v in used]
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / 'patch.nif'
+            nif = pn.NifFile(); nif.initialize('FO4', str(path), 'NiNode', 'Scene Root')
+            shape = nif.createShapeFromData('Patch', verts, [tuple(remap[v] for v in t) for t in tris], [tuple(body.uvs[v]) for v in used],
+                                            [tuple(body.normals[v]) for v in used], use_type=PynBufferTypes.BSTriShapeBufType)
+            shape.shader.name = 'Materials\\Test.BGSM'; shape.save_shader_attributes(); nif.save()
+            fitted = cd.fit(path, reference)
+            self.assertIn('game space', fitted.notes[0])
+            f = fitted.shapes[0]
+            self.assertAlmostEqual(f.verts[0][2], body.verts[used[0]][2] + body.normals[used[0]][2] * 0.5, delta=0.05)  # NIF vertices are half floats
+            self.assertTrue(f.bones and all(b in reference.bones for b in f.bones))
+            totals = [0.0] * len(f.verts)
+            for pairs in f.weights.values():
+                for v, w in pairs: totals[v] += w
+            self.assertTrue(all(abs(t - 1) < 1e-6 for t in totals))
+            # morph deltas follow the body vertices the patch was made from (inverse-distance blend of the nearest
+            # body vertices smooths sharp creases a little, so the bound is on the average)
+            got = {(name, v): (dx, dy, dz) for name, deltas in f.morphs.items() for v, dx, dy, dz in deltas}
+            errors = []
+            for i, v in enumerate(used):
+                for name, dx, dy, dz in reference.vertex_morphs[v]:
+                    errors.append(sum(abs(a - b) for a, b in zip(got.get((name, i), (0, 0, 0)), (dx, dy, dz))) / 3)
+            self.assertTrue(errors); self.assertLess(sum(errors) / len(errors), 0.05)
+            # the strongest bone matches the body vertex's strongest bone almost everywhere
+            strongest = {}
+            for bone, pairs in f.weights.items():
+                for v, w in pairs:
+                    if w > strongest.get(v, ('', 0))[1]: strongest[v] = (bone, w)
+            same = sum(strongest[i][0] == max(reference.weights[v], key=lambda bw: bw[1])[0] for i, v in enumerate(used))
+            self.assertGreater(same / len(used), 0.9)
+            out = Path(folder) / 'out.nif'
+            cd.write_tri(out.with_suffix('.tri'), [(f.name, f.morphs)])
+            cd.write_nif(fitted, out, 'ClothingStudio\\Patch\\Patch.tri')
+            check = pn.NifFile(str(out))
+            self.assertEqual([(e.name, e.string_data) for e in check.rootNode.extra_data()], [('BODYTRI', 'ClothingStudio\\Patch\\Patch.tri')])
+            self.assertTrue(check.shapes[0].has_skin_instance); self.assertEqual(len(check.shapes[0].verts), len(verts))
+
+
+if __name__ == '__main__':
+    unittest.main()

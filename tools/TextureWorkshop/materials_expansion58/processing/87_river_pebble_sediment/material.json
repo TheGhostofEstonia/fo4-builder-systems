@@ -1,0 +1,82 @@
+{
+  "id": "87",
+  "proposal_id": 112,
+  "slug": "87_river_pebble_sediment",
+  "material_key": "river_pebble_sediment",
+  "material_name": "River-pebble Sediment",
+  "family": "ground",
+  "roughness_base": 0.8,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 0.85,
+  "relief_amplitude_m": 0.018,
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Local stone/aggregate crowns above narrow recesses; color hue does not determine height.",
+    "relief_range_m": 0.018,
+    "roughness_range": [
+      0.7919999957084656,
+      0.8650000095367432
+    ],
+    "specular_strength_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+  },
+  "runtime_files": [
+    {
+      "file": "87_river_pebble_sediment_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "852b7b774694880a859d446850a0f54324909f05890d4643751911304edd7d05"
+    },
+    {
+      "file": "87_river_pebble_sediment_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "69cc828bd14f08d38060e77cdd3253cde680a926b25f7df9583cb54a2db40452"
+    },
+    {
+      "file": "87_river_pebble_sediment_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "4a7a9d01fe80a1426d3cf3e1d9da8d2c7d7d562d13789e5f05a2b90b80bb1678"
+    }
+  ],
+  "source_sha256": "bae2828e9fd82da107ef69fc8f88a741e871ff0da25b12baa2df84c0626c25c0",
+  "prompt": "Use case: photorealistic-natural. Original hyperrealistic game-material base-color texture: compacted RIVER-PEBBLE SEDIMENT. A dense natural mixture of smooth rounded flattened pebbles in muted slate gray, taupe, ochre, dusty brown and occasional dull rust-red stone, half-buried in compacted beige sandy silt with tiny grit and a few dried plant fibers. Pebbles varied from small gravel to a few thumb-sized stones, realistic density, no giant boulders. Grounded worn-earth Fallout 1 industrial wasteland palette inspired by real sediment, not copied game assets. Square2048x2048 orthographic overhead planar material scan fills every edge, repeating seamless distribution. Coloronly, even flat neutral diffuse light; no water, no wet shiny highlights, no directional cast shadows, no perspective, no text, border, logos, collage or props. Rich microstructure without excessive uniform noise."
+}

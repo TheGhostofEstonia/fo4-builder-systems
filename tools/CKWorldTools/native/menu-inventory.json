@@ -1,0 +1,2797 @@
+[
+  {
+    "resource": 4,
+    "items": [
+      {
+        "text": "Region List Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "New Region",
+            "id": 144,
+            "children": []
+          },
+          {
+            "text": "Delete Region",
+            "id": 145,
+            "children": []
+          },
+          {
+            "text": "",
+            "id": 0,
+            "children": []
+          },
+          {
+            "text": "Create Data Copy",
+            "id": 296,
+            "children": []
+          }
+        ]
+      },
+      {
+        "text": "Display Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "View World Here",
+            "id": 269,
+            "children": []
+          },
+          {
+            "text": "Generate Objects For This Cell",
+            "id": 292,
+            "children": []
+          },
+          {
+            "text": "Generate Canopy Shadow Mask For This Cell",
+            "id": 40446,
+            "children": []
+          },
+          {
+            "text": "",
+            "id": 0,
+            "children": []
+          },
+          {
+            "text": "Clear Last Point",
+            "id": 152,
+            "children": []
+          },
+          {
+            "text": "",
+            "id": 0,
+            "children": []
+          },
+          {
+            "text": "Done",
+            "id": 154,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 161,
+    "items": [
+      {
+        "text": "Tree Popup - On Item",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "Reset Radius To Size",
+            "id": 252,
+            "children": []
+          },
+          {
+            "text": "Delete",
+            "id": 164,
+            "children": []
+          },
+          {
+            "text": "",
+            "id": 0,
+            "children": []
+          },
+          {
+            "text": "Cut",
+            "id": 40463,
+            "children": []
+          },
+          {
+            "text": "Paste",
+            "id": 40464,
+            "children": []
+          }
+        ]
+      },
+      {
+        "text": "Grass Popup - On Item",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "Delete",
+            "id": 40390,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 248,
+    "items": [
+      {
+        "text": "NEW / EDIT / DELETE Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "New",
+            "id": 249,
+            "children": []
+          },
+          {
+            "text": "Edit",
+            "id": 250,
+            "children": []
+          },
+          {
+            "text": "Delete",
+            "id": 251,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 249,
+    "items": [
+      {
+        "text": "NEW / EDIT / DELETE Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "New",
+            "id": 249,
+            "children": []
+          },
+          {
+            "text": "Edit",
+            "id": 250,
+            "children": []
+          },
+          {
+            "text": "Delete",
+            "id": 251,
+            "children": []
+          },
+          {
+            "text": "Copy",
+            "id": 40410,
+            "children": []
+          },
+          {
+            "text": "Paste",
+            "id": 40613,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 267,
+    "items": [
+      {
+        "text": "Render Window",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "Layers",
+            "id": 4294967295,
+            "children": [
+              {
+                "text": "Hide Selected Layers",
+                "id": 41222,
+                "children": []
+              },
+              {
+                "text": "Hide Unselected Layers",
+                "id": 41223,
+                "children": []
+              },
+              {
+                "text": "Select All in Same Layers",
+                "id": 41224,
+                "children": []
+              },
+              {
+                "text": "Make Selected Layer Active",
+                "id": 41225,
+                "children": []
+              },
+              {
+                "text": "Add Selection to Active Layer",
+                "id": 41234,
+                "children": []
+              },
+              {
+                "text": "Show All Layers",
+                "id": 41227,
+                "children": []
+              },
+              {
+                "text": "Freeze Unselected Layers",
+                "id": 41228,
+                "children": []
+              },
+              {
+                "text": "Unfreeze All Layers",
+                "id": 41229,
+                "children": []
+              },
+              {
+                "text": "Select All Loaded References in Active Layer",
+                "id": 41230,
+                "children": []
+              },
+              {
+                "text": "Create New Layer from Selection",
+                "id": 41231,
+                "children": []
+              },
+              {
+                "text": "Group Selected Layers",
+                "id": 41232,
+                "children": []
+              }
+            ]
+          },
+          {
+            "text": "",
+            "id": 0,
+            "children": []
+          },
+          {
+            "text": "LOD",
+            "id": 4294967295,
+            "children": [
+              {
+                "text": "Auto-Assign LOD Filenames",
+                "id": 40825,
+                "children": []
+              },
+              {
+                "text": "Specify LOD Meshes",
+                "id": 292,
+                "children": []
+              },
+              {
+                "text": "Generate LOD Land Texture",
+                "id": 4294967295,
+                "children": [
+                  {
+                    "text": "This LOD Quad",
+                    "id": 40441,
+                    "children": []
+                  },
+                  {
+                    "text": "This Cell",
+                    "id": 40442,
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "text": "Edit Regions Here",
+            "id": 268,
+            "children": []
+          },
+          {
+            "text": "",
+            "id": 0,
+            "children": []
+          },
+          {
+            "text": "Render Window Properties",
+            "id": 293,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 270,
+    "items": [
+      {
+        "text": "New and Delete Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "New",
+            "id": 249,
+            "children": []
+          },
+          {
+            "text": "Delete",
+            "id": 251,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 271,
+    "items": [
+      {
+        "text": "VIEW / EDIT / DELETE Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "View",
+            "id": 249,
+            "children": []
+          },
+          {
+            "text": "Edit",
+            "id": 250,
+            "children": []
+          },
+          {
+            "text": "Delete",
+            "id": 251,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 298,
+    "items": [
+      {
+        "text": "New/Copy/Delete Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "New",
+            "id": 249,
+            "children": []
+          },
+          {
+            "text": "Copy",
+            "id": 40410,
+            "children": []
+          },
+          {
+            "text": "Delete",
+            "id": 251,
+            "children": []
+          },
+          {
+            "text": "Move to Topic/Info Group",
+            "id": 40639,
+            "children": []
+          },
+          {
+            "text": "Replicate to Topic",
+            "id": 40970,
+            "children": []
+          },
+          {
+            "text": "Create Info Stack from Form List",
+            "id": 40973,
+            "children": []
+          },
+          {
+            "text": "Make Shared Info",
+            "id": 41001,
+            "children": []
+          },
+          {
+            "text": "Make Info Group",
+            "id": 41155,
+            "children": []
+          },
+          {
+            "text": "Remove From Info Group",
+            "id": 41157,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 299,
+    "items": [
+      {
+        "text": "Topic Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "New Topic",
+            "id": 40401,
+            "children": []
+          },
+          {
+            "text": "Delete Topic",
+            "id": 40400,
+            "children": []
+          },
+          {
+            "text": "Move to Branch",
+            "id": 40835,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 350,
+    "items": [
+      {
+        "text": "EDIT POPUP",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "Edit",
+            "id": 250,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 358,
+    "items": [
+      {
+        "text": "Ignore/Consider Menu",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "Ignore",
+            "id": 40623,
+            "children": []
+          },
+          {
+            "text": "Consider",
+            "id": 40624,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 407,
+    "items": [
+      {
+        "text": "Scene Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "New Actor",
+            "id": 40812,
+            "children": []
+          },
+          {
+            "text": "Add Phase at End",
+            "id": 40814,
+            "children": []
+          },
+          {
+            "text": "Insert Phase Before",
+            "id": 40855,
+            "children": []
+          },
+          {
+            "text": "New Action",
+            "id": 4294967295,
+            "children": [
+              {
+                "text": "Dialogue",
+                "id": 40818,
+                "children": []
+              },
+              {
+                "text": "NPC Response Dialogue",
+                "id": 40996,
+                "children": []
+              },
+              {
+                "text": "Package",
+                "id": 40819,
+                "children": []
+              },
+              {
+                "text": "Player Dialogue",
+                "id": 40823,
+                "children": []
+              },
+              {
+                "text": "Radio",
+                "id": 40998,
+                "children": []
+              },
+              {
+                "text": "Start Scene",
+                "id": 40824,
+                "children": []
+              },
+              {
+                "text": "Timer",
+                "id": 40820,
+                "children": []
+              }
+            ]
+          },
+          {
+            "text": "Copy Action",
+            "id": 40934,
+            "children": []
+          },
+          {
+            "text": "Copy Track",
+            "id": 41033,
+            "children": []
+          },
+          {
+            "text": "Paste Action(s)",
+            "id": 40933,
+            "children": []
+          },
+          {
+            "text": "Edit",
+            "id": 40821,
+            "children": []
+          },
+          {
+            "text": "Remove",
+            "id": 40822,
+            "children": []
+          },
+          {
+            "text": "Move to Actor",
+            "id": 41059,
+            "children": []
+          },
+          {
+            "text": "Cut Response Dialogue",
+            "id": 41120,
+            "children": []
+          },
+          {
+            "text": "Paste Response Dialogue",
+            "id": 41122,
+            "children": []
+          },
+          {
+            "text": "Split at Phase",
+            "id": 41136,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 414,
+    "items": [
+      {
+        "text": "Navmesh Vertex Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "Preferred Connector",
+            "id": 40831,
+            "children": []
+          },
+          {
+            "text": "Non-Connector",
+            "id": 40832,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 419,
+    "items": [
+      {
+        "text": "&File",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "&Save\tCtrl+S",
+            "id": 3182,
+            "children": []
+          },
+          {
+            "text": "",
+            "id": 0,
+            "children": []
+          },
+          {
+            "text": "E&xit",
+            "id": 40852,
+            "children": []
+          }
+        ]
+      },
+      {
+        "text": "&Edit",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "&Undo\tCtrl+Z",
+            "id": 40841,
+            "children": []
+          },
+          {
+            "text": "&Redo\tCtrl+Shift+Z",
+            "id": 40842,
+            "children": []
+          },
+          {
+            "text": "",
+            "id": 0,
+            "children": []
+          },
+          {
+            "text": "Cu&t\tCtrl+X",
+            "id": 3205,
+            "children": []
+          },
+          {
+            "text": "&Copy\tCtrl+C",
+            "id": 3204,
+            "children": []
+          },
+          {
+            "text": "&Paste\tCtrl+V",
+            "id": 3206,
+            "children": []
+          },
+          {
+            "text": "&Delete\tDel",
+            "id": 40846,
+            "children": []
+          },
+          {
+            "text": "",
+            "id": 0,
+            "children": []
+          },
+          {
+            "text": "Select &All\tCtrl+A",
+            "id": 40847,
+            "children": []
+          },
+          {
+            "text": "",
+            "id": 0,
+            "children": []
+          },
+          {
+            "text": "&Find...\tCtrl+F",
+            "id": 40848,
+            "children": []
+          },
+          {
+            "text": "Find &Next\tF3",
+            "id": 40849,
+            "children": []
+          },
+          {
+            "text": "&Go To...\tCtrl+G",
+            "id": 40850,
+            "children": []
+          }
+        ]
+      },
+      {
+        "text": "&View",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "&Output",
+            "id": 40867,
+            "children": []
+          }
+        ]
+      },
+      {
+        "text": "&Build",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "&Compile\tCtrl+F7",
+            "id": 40854,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 430,
+    "items": [
+      {
+        "text": "Script List Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "&Add Script...",
+            "id": 40856,
+            "children": []
+          },
+          {
+            "text": "",
+            "id": 0,
+            "children": []
+          },
+          {
+            "text": "&Remove Script",
+            "id": 40857,
+            "children": []
+          },
+          {
+            "text": "Remove All &Scripts",
+            "id": 40858,
+            "children": []
+          },
+          {
+            "text": "",
+            "id": 0,
+            "children": []
+          },
+          {
+            "text": "Edit &Properties",
+            "id": 40859,
+            "children": []
+          },
+          {
+            "text": "&Edit Source",
+            "id": 40860,
+            "children": []
+          },
+          {
+            "text": "",
+            "id": 0,
+            "children": []
+          },
+          {
+            "text": "&Open in External Editor",
+            "id": 40863,
+            "children": []
+          },
+          {
+            "text": "Cop&y to Source",
+            "id": 41537,
+            "children": []
+          },
+          {
+            "text": "",
+            "id": 0,
+            "children": []
+          },
+          {
+            "text": "&Check Out",
+            "id": 40865,
+            "children": []
+          },
+          {
+            "text": "Check &In",
+            "id": 40864,
+            "children": []
+          },
+          {
+            "text": "&Undo Check Out",
+            "id": 40866,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 457,
+    "items": [
+      {
+        "text": "Script Manager Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "&New...",
+            "id": 40944,
+            "children": []
+          },
+          {
+            "text": "&Open in External Editor",
+            "id": 40945,
+            "children": []
+          },
+          {
+            "text": "Cop&y to Source",
+            "id": 41538,
+            "children": []
+          },
+          {
+            "text": "Co&mpile",
+            "id": 40951,
+            "children": []
+          },
+          {
+            "text": "R&ename...",
+            "id": 41513,
+            "children": []
+          },
+          {
+            "text": "",
+            "id": 0,
+            "children": []
+          },
+          {
+            "text": "&Refresh All",
+            "id": 40953,
+            "children": []
+          },
+          {
+            "text": "",
+            "id": 0,
+            "children": []
+          },
+          {
+            "text": "U&se Info",
+            "id": 40950,
+            "children": []
+          },
+          {
+            "text": "",
+            "id": 0,
+            "children": []
+          },
+          {
+            "text": "&Check Out",
+            "id": 40946,
+            "children": []
+          },
+          {
+            "text": "Check &In",
+            "id": 40947,
+            "children": []
+          },
+          {
+            "text": "&Undo Check Out",
+            "id": 40948,
+            "children": []
+          },
+          {
+            "text": "&Add to Perforce",
+            "id": 40949,
+            "children": []
+          },
+          {
+            "text": "Mark for &Delete",
+            "id": 41132,
+            "children": []
+          },
+          {
+            "text": "",
+            "id": 0,
+            "children": []
+          },
+          {
+            "text": "Create New Manager &Window",
+            "id": 40952,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 460,
+    "items": [
+      {
+        "text": "Response Dialog Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "View Valid NPCs",
+            "id": 40955,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 473,
+    "items": [
+      {
+        "text": "Copy Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "Copy",
+            "id": 40410,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 476,
+    "items": [
+      {
+        "text": "Compound Sound Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "Add...",
+            "id": 41051,
+            "children": []
+          },
+          {
+            "text": "Remove",
+            "id": 41052,
+            "children": []
+          },
+          {
+            "text": "Edit",
+            "id": 41050,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 482,
+    "items": [
+      {
+        "text": "File",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "New",
+            "id": 41053,
+            "children": []
+          },
+          {
+            "text": "Load",
+            "id": 41054,
+            "children": []
+          },
+          {
+            "text": "Save",
+            "id": 3182,
+            "children": []
+          },
+          {
+            "text": "Save As",
+            "id": 41056,
+            "children": []
+          },
+          {
+            "text": "Delete",
+            "id": 41057,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 483,
+    "items": [
+      {
+        "text": "Script Property List Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "&Edit Value",
+            "id": 41060,
+            "children": []
+          },
+          {
+            "text": "Clear &Value",
+            "id": 41070,
+            "children": []
+          },
+          {
+            "text": "&Revert Value",
+            "id": 41061,
+            "children": []
+          },
+          {
+            "text": "",
+            "id": 0,
+            "children": []
+          },
+          {
+            "text": "&Copy Value",
+            "id": 41138,
+            "children": []
+          },
+          {
+            "text": "&Paste Value",
+            "id": 41139,
+            "children": []
+          },
+          {
+            "text": "",
+            "id": 0,
+            "children": []
+          },
+          {
+            "text": "&Auto-fill Value",
+            "id": 41062,
+            "children": []
+          },
+          {
+            "text": "Auto-&fill All Values",
+            "id": 41063,
+            "children": []
+          },
+          {
+            "text": "",
+            "id": 0,
+            "children": []
+          },
+          {
+            "text": "Add &New Property...",
+            "id": 41064,
+            "children": []
+          },
+          {
+            "text": "",
+            "id": 0,
+            "children": []
+          },
+          {
+            "text": "&Sort Order",
+            "id": 4294967295,
+            "children": [
+              {
+                "text": "&Parents First",
+                "id": 41067,
+                "children": []
+              },
+              {
+                "text": "&Children First",
+                "id": 41068,
+                "children": []
+              },
+              {
+                "text": "&Alphabetical",
+                "id": 41069,
+                "children": []
+              }
+            ]
+          },
+          {
+            "text": "&Group View",
+            "id": 41066,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 486,
+    "items": [
+      {
+        "text": "AutoWeapon Sound Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "Add...",
+            "id": 41074,
+            "children": []
+          },
+          {
+            "text": "Remove",
+            "id": 41075,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 499,
+    "items": [
+      {
+        "text": "Script Property Array Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "&Edit Value",
+            "id": 41147,
+            "children": []
+          },
+          {
+            "text": "&Add Value",
+            "id": 41142,
+            "children": []
+          },
+          {
+            "text": "&Remove Value",
+            "id": 41143,
+            "children": []
+          },
+          {
+            "text": "Duplicate &Value",
+            "id": 41144,
+            "children": []
+          },
+          {
+            "text": "",
+            "id": 0,
+            "children": []
+          },
+          {
+            "text": "&Copy Value",
+            "id": 41140,
+            "children": []
+          },
+          {
+            "text": "&Paste Value",
+            "id": 41141,
+            "children": []
+          },
+          {
+            "text": "",
+            "id": 0,
+            "children": []
+          },
+          {
+            "text": "Move &Up",
+            "id": 41145,
+            "children": []
+          },
+          {
+            "text": "Move &Down",
+            "id": 41146,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 509,
+    "items": [
+      {
+        "text": "NEW / EDIT / DUPLICATE / DELETE Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "New",
+            "id": 249,
+            "children": []
+          },
+          {
+            "text": "Edit",
+            "id": 250,
+            "children": []
+          },
+          {
+            "text": "Duplicate",
+            "id": 248,
+            "children": []
+          },
+          {
+            "text": "Delete",
+            "id": 251,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 517,
+    "items": [
+      {
+        "text": "Betheda.net Authored Mods Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "Edit",
+            "id": 41529,
+            "children": []
+          },
+          {
+            "text": "Open on Betheda.net...",
+            "id": 41530,
+            "children": []
+          },
+          {
+            "text": "",
+            "id": 0,
+            "children": []
+          },
+          {
+            "text": "Delete",
+            "id": 41531,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 525,
+    "items": [
+      {
+        "text": "Betheda.net Creations Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "Upload File",
+            "id": 41547,
+            "children": []
+          },
+          {
+            "text": "Open on Betheda.net...",
+            "id": 41530,
+            "children": []
+          },
+          {
+            "text": "",
+            "id": 0,
+            "children": []
+          },
+          {
+            "text": "Delete",
+            "id": 41531,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 3109,
+    "items": [
+      {
+        "text": "&File",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "&Save",
+            "id": 40146,
+            "children": []
+          },
+          {
+            "text": "Re&Load",
+            "id": 3183,
+            "children": []
+          },
+          {
+            "text": "DeleteAllCells",
+            "id": 40450,
+            "children": []
+          },
+          {
+            "text": "",
+            "id": 0,
+            "children": []
+          },
+          {
+            "text": "Import",
+            "id": 3212,
+            "children": []
+          },
+          {
+            "text": "Export",
+            "id": 3213,
+            "children": []
+          },
+          {
+            "text": "",
+            "id": 0,
+            "children": []
+          },
+          {
+            "text": "Generate LOD",
+            "id": 4294967295,
+            "children": [
+              {
+                "text": "Quick Prototype",
+                "id": 40453,
+                "children": []
+              },
+              {
+                "text": "Full",
+                "id": 3214,
+                "children": []
+              }
+            ]
+          },
+          {
+            "text": "",
+            "id": 0,
+            "children": []
+          },
+          {
+            "text": "E&xit",
+            "id": 3105,
+            "children": []
+          }
+        ]
+      },
+      {
+        "text": "View",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "Show Overlay",
+            "id": 40449,
+            "children": []
+          },
+          {
+            "text": "Gridlines",
+            "id": 40195,
+            "children": []
+          },
+          {
+            "text": "Color Masking",
+            "id": 40383,
+            "children": []
+          },
+          {
+            "text": "",
+            "id": 0,
+            "children": []
+          },
+          {
+            "text": "Overview",
+            "id": 40381,
+            "children": []
+          },
+          {
+            "text": "Regenerate Overview",
+            "id": 40447,
+            "children": []
+          },
+          {
+            "text": "",
+            "id": 0,
+            "children": []
+          }
+        ]
+      },
+      {
+        "text": "Edit",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "Undo",
+            "id": 40143,
+            "children": []
+          },
+          {
+            "text": "&Copy\tCtrl-C",
+            "id": 3204,
+            "children": []
+          },
+          {
+            "text": "Invert Selection",
+            "id": 40407,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 3110,
+    "items": [
+      {
+        "text": "Quest Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "Add Quest",
+            "id": 40401,
+            "children": []
+          },
+          {
+            "text": "Remove Quest",
+            "id": 40400,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 3111,
+    "items": [
+      {
+        "text": "New, Copy, and Delete Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "New",
+            "id": 249,
+            "children": []
+          },
+          {
+            "text": "Duplicate",
+            "id": 40432,
+            "children": []
+          },
+          {
+            "text": "Delete",
+            "id": 40867,
+            "children": []
+          },
+          {
+            "text": "",
+            "id": 0,
+            "children": []
+          },
+          {
+            "text": "Copy Condition",
+            "id": 40433,
+            "children": []
+          },
+          {
+            "text": "Copy All Conditions",
+            "id": 40434,
+            "children": []
+          },
+          {
+            "text": "Paste Conditions",
+            "id": 40435,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 3112,
+    "items": [
+      {
+        "text": "Form Tree Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "Duplicate",
+            "id": 248,
+            "children": []
+          },
+          {
+            "text": "Insert Sibling",
+            "id": 40431,
+            "children": []
+          },
+          {
+            "text": "Insert Child",
+            "id": 40429,
+            "children": []
+          },
+          {
+            "text": "Delete",
+            "id": 251,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 3113,
+    "items": [
+      {
+        "text": "Delete Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "Delete",
+            "id": 251,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 3114,
+    "items": [
+      {
+        "text": "New Duplicate Delete Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "New",
+            "id": 249,
+            "children": []
+          },
+          {
+            "text": "Duplicate",
+            "id": 248,
+            "children": []
+          },
+          {
+            "text": "Delete",
+            "id": 251,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 3115,
+    "items": [
+      {
+        "text": "Replace Delete Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "View Quad",
+            "id": 41165,
+            "children": []
+          },
+          {
+            "text": "Replace",
+            "id": 40499,
+            "children": []
+          },
+          {
+            "text": "Delete",
+            "id": 251,
+            "children": []
+          },
+          {
+            "text": "",
+            "id": 0,
+            "children": []
+          },
+          {
+            "text": "Replace in All Quads",
+            "id": 41163,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 3117,
+    "items": [
+      {
+        "text": "EDIT / DELETE Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "Edit",
+            "id": 250,
+            "children": []
+          },
+          {
+            "text": "Delete",
+            "id": 251,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 3118,
+    "items": [
+      {
+        "text": "New, Copy, Paste, and Delete Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "New",
+            "id": 249,
+            "children": []
+          },
+          {
+            "text": "Copy",
+            "id": 40410,
+            "children": []
+          },
+          {
+            "text": "Paste",
+            "id": 40613,
+            "children": []
+          },
+          {
+            "text": "Delete",
+            "id": 251,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 3119,
+    "items": [
+      {
+        "text": "New Add Delete Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "New",
+            "id": 249,
+            "children": []
+          },
+          {
+            "text": "Add",
+            "id": 40660,
+            "children": []
+          },
+          {
+            "text": "Delete",
+            "id": 251,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 3120,
+    "items": [
+      {
+        "text": "NEW / ADD / EDIT / DELETE Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "New",
+            "id": 249,
+            "children": []
+          },
+          {
+            "text": "Add",
+            "id": 40660,
+            "children": []
+          },
+          {
+            "text": "Edit",
+            "id": 250,
+            "children": []
+          },
+          {
+            "text": "Delete",
+            "id": 251,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 3121,
+    "items": [
+      {
+        "text": "Procedure tree popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "New Branch",
+            "id": 40782,
+            "children": []
+          },
+          {
+            "text": "New Procedure",
+            "id": 40788,
+            "children": []
+          },
+          {
+            "text": "Delete",
+            "id": 251,
+            "children": []
+          },
+          {
+            "text": "Copy",
+            "id": 40927,
+            "children": []
+          },
+          {
+            "text": "Paste",
+            "id": 40928,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 3122,
+    "items": [
+      {
+        "text": "Dummy Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "Dummy",
+            "id": 40794,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 3123,
+    "items": [
+      {
+        "text": "NEW / EDIT / DELETE Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "New Reference Alias",
+            "id": 40795,
+            "children": []
+          },
+          {
+            "text": "New Ref Collection Alias",
+            "id": 41088,
+            "children": []
+          },
+          {
+            "text": "New Location Alias",
+            "id": 40797,
+            "children": []
+          },
+          {
+            "text": "Duplicate",
+            "id": 248,
+            "children": []
+          },
+          {
+            "text": "Edit",
+            "id": 250,
+            "children": []
+          },
+          {
+            "text": "Delete",
+            "id": 251,
+            "children": []
+          },
+          {
+            "text": "Find Use In Conditions",
+            "id": 40965,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 3124,
+    "items": [
+      {
+        "text": "New Duplicate Delete Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "New",
+            "id": 249,
+            "children": []
+          },
+          {
+            "text": "Edit",
+            "id": 250,
+            "children": []
+          },
+          {
+            "text": "Duplicate",
+            "id": 248,
+            "children": []
+          },
+          {
+            "text": "Delete",
+            "id": 251,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 3125,
+    "items": [
+      {
+        "text": "NEW / EDIT / DELETE Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "New",
+            "id": 249,
+            "children": []
+          },
+          {
+            "text": "Edit",
+            "id": 250,
+            "children": []
+          },
+          {
+            "text": "Remove",
+            "id": 251,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 3126,
+    "items": [
+      {
+        "text": "NEW / ADD / EDIT / DELETE Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "New",
+            "id": 249,
+            "children": []
+          },
+          {
+            "text": "Add",
+            "id": 40660,
+            "children": []
+          },
+          {
+            "text": "Edit",
+            "id": 250,
+            "children": []
+          },
+          {
+            "text": "Remove",
+            "id": 251,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 3127,
+    "items": [
+      {
+        "text": "Scene Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "Add Perk",
+            "id": 40870,
+            "children": []
+          },
+          {
+            "text": "Remove Perk",
+            "id": 40871,
+            "children": []
+          },
+          {
+            "text": "Edit Perk",
+            "id": 40872,
+            "children": []
+          },
+          {
+            "text": "Change Perk",
+            "id": 40882,
+            "children": []
+          },
+          {
+            "text": "",
+            "id": 0,
+            "children": []
+          },
+          {
+            "text": "Set Parents Required",
+            "id": 40888,
+            "children": []
+          },
+          {
+            "text": "Set Parents Optional",
+            "id": 40889,
+            "children": []
+          },
+          {
+            "text": "Break Link",
+            "id": 40892,
+            "children": []
+          },
+          {
+            "text": "Set Associated Skill",
+            "id": 40894,
+            "children": []
+          },
+          {
+            "text": "",
+            "id": 0,
+            "children": []
+          },
+          {
+            "text": "Snap to Grid",
+            "id": 40908,
+            "children": []
+          },
+          {
+            "text": "Unsnap to Grid",
+            "id": 40909,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 3128,
+    "items": [
+      {
+        "text": "Form Tree Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "Duplicate",
+            "id": 248,
+            "children": []
+          },
+          {
+            "text": "Insert Sibling",
+            "id": 40431,
+            "children": []
+          },
+          {
+            "text": "Insert Child",
+            "id": 40429,
+            "children": []
+          },
+          {
+            "text": "Delete",
+            "id": 251,
+            "children": []
+          },
+          {
+            "text": "Copy",
+            "id": 40410,
+            "children": []
+          },
+          {
+            "text": "Paste",
+            "id": 40613,
+            "children": []
+          },
+          {
+            "text": "Refresh",
+            "id": 41003,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 3129,
+    "items": [
+      {
+        "text": "New and Delete Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "New",
+            "id": 249,
+            "children": []
+          },
+          {
+            "text": "Delete",
+            "id": 251,
+            "children": []
+          },
+          {
+            "text": "Move to Quest",
+            "id": 40913,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 3130,
+    "items": [
+      {
+        "text": "NEW / ADD / EDIT / DELETE / COPY STACKPopup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "New",
+            "id": 249,
+            "children": []
+          },
+          {
+            "text": "Add",
+            "id": 40660,
+            "children": []
+          },
+          {
+            "text": "Edit",
+            "id": 250,
+            "children": []
+          },
+          {
+            "text": "Delete",
+            "id": 251,
+            "children": []
+          },
+          {
+            "text": "",
+            "id": 0,
+            "children": []
+          },
+          {
+            "text": "Copy Stack",
+            "id": 40437,
+            "children": []
+          },
+          {
+            "text": "Copy Items",
+            "id": 40410,
+            "children": []
+          },
+          {
+            "text": "Paste",
+            "id": 40613,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 3131,
+    "items": [
+      {
+        "text": "New Add Delete Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "New",
+            "id": 249,
+            "children": []
+          },
+          {
+            "text": "Add",
+            "id": 40660,
+            "children": []
+          },
+          {
+            "text": "Delete",
+            "id": 251,
+            "children": []
+          },
+          {
+            "text": "",
+            "id": 0,
+            "children": []
+          },
+          {
+            "text": "Copy Stack",
+            "id": 40915,
+            "children": []
+          },
+          {
+            "text": "Copy Items",
+            "id": 40410,
+            "children": []
+          },
+          {
+            "text": "Paste",
+            "id": 40613,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 3132,
+    "items": [
+      {
+        "text": "New and Delete Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "New",
+            "id": 249,
+            "children": []
+          },
+          {
+            "text": "Delete",
+            "id": 251,
+            "children": []
+          },
+          {
+            "text": "",
+            "id": 0,
+            "children": []
+          },
+          {
+            "text": "Copy Stack",
+            "id": 40915,
+            "children": []
+          },
+          {
+            "text": "Paste Stack",
+            "id": 40917,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 3133,
+    "items": [
+      {
+        "text": "New and Delete Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "New",
+            "id": 249,
+            "children": []
+          },
+          {
+            "text": "Delete",
+            "id": 251,
+            "children": []
+          },
+          {
+            "text": "Copy",
+            "id": 40410,
+            "children": []
+          },
+          {
+            "text": "Paste",
+            "id": 40613,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 3135,
+    "items": [
+      {
+        "text": "NEW / ADD / EDIT / DELETE Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "New",
+            "id": 249,
+            "children": []
+          },
+          {
+            "text": "Add",
+            "id": 40660,
+            "children": []
+          },
+          {
+            "text": "Edit",
+            "id": 250,
+            "children": []
+          },
+          {
+            "text": "Remove",
+            "id": 251,
+            "children": []
+          },
+          {
+            "text": "Duplicate",
+            "id": 248,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 3136,
+    "items": [
+      {
+        "text": "New and Delete Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "New",
+            "id": 249,
+            "children": []
+          },
+          {
+            "text": "Edit",
+            "id": 250,
+            "children": []
+          },
+          {
+            "text": "Delete",
+            "id": 251,
+            "children": []
+          },
+          {
+            "text": "",
+            "id": 0,
+            "children": []
+          },
+          {
+            "text": "Copy Stack",
+            "id": 40915,
+            "children": []
+          },
+          {
+            "text": "Copy Items",
+            "id": 40410,
+            "children": []
+          },
+          {
+            "text": "Paste",
+            "id": 40613,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 3137,
+    "items": [
+      {
+        "text": "LAYER POPUP",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "Edit Layer",
+            "id": 250,
+            "children": []
+          },
+          {
+            "text": "Delete Layer",
+            "id": 251,
+            "children": []
+          },
+          {
+            "text": "Make Active Layer",
+            "id": 41047,
+            "children": []
+          },
+          {
+            "text": "",
+            "id": 0,
+            "children": []
+          },
+          {
+            "text": "Select All Loaded References in Layer",
+            "id": 41020,
+            "children": []
+          },
+          {
+            "text": "Hide All Other Layers",
+            "id": 41026,
+            "children": []
+          },
+          {
+            "text": "Freeze All Other Layers",
+            "id": 41025,
+            "children": []
+          },
+          {
+            "text": "Show All Layers",
+            "id": 41027,
+            "children": []
+          },
+          {
+            "text": "Unfreeze All Layers",
+            "id": 41028,
+            "children": []
+          },
+          {
+            "text": "",
+            "id": 0,
+            "children": []
+          },
+          {
+            "text": "Set Parent Layer",
+            "id": 41167,
+            "children": []
+          },
+          {
+            "text": "Create Child Layer",
+            "id": 41219,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 3138,
+    "items": [
+      {
+        "text": "ModelTextureSwap Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "Set textures",
+            "id": 41039,
+            "children": []
+          },
+          {
+            "text": "Set material",
+            "id": 41041,
+            "children": []
+          },
+          {
+            "text": "Clear",
+            "id": 251,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 3139,
+    "items": [
+      {
+        "text": "NEW / EDIT / DELETE Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "New",
+            "id": 249,
+            "children": []
+          },
+          {
+            "text": "Add",
+            "id": 40660,
+            "children": []
+          },
+          {
+            "text": "Edit",
+            "id": 250,
+            "children": []
+          },
+          {
+            "text": "Delete",
+            "id": 251,
+            "children": []
+          },
+          {
+            "text": "Copy",
+            "id": 40410,
+            "children": []
+          },
+          {
+            "text": "Paste",
+            "id": 40613,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 3140,
+    "items": [
+      {
+        "text": "New Duplicate Delete Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "New",
+            "id": 249,
+            "children": []
+          },
+          {
+            "text": "Duplicate",
+            "id": 248,
+            "children": []
+          },
+          {
+            "text": "Delete",
+            "id": 251,
+            "children": []
+          },
+          {
+            "text": "Copy Settings",
+            "id": 41085,
+            "children": []
+          },
+          {
+            "text": "Paste Settings",
+            "id": 41086,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 3141,
+    "items": [
+      {
+        "text": "Scene Collection Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "Create Scene",
+            "id": 41113,
+            "children": []
+          },
+          {
+            "text": "Add Scene",
+            "id": 41108,
+            "children": []
+          },
+          {
+            "text": "Remove Scene",
+            "id": 41110,
+            "children": []
+          },
+          {
+            "text": "Add Actor",
+            "id": 41117,
+            "children": []
+          },
+          {
+            "text": "Add Phase at End",
+            "id": 41119,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 3142,
+    "items": [
+      {
+        "text": "Material Swap Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "New",
+            "id": 249,
+            "children": []
+          },
+          {
+            "text": "New Wildcard Swap",
+            "id": 41126,
+            "children": []
+          },
+          {
+            "text": "Delete",
+            "id": 251,
+            "children": []
+          },
+          {
+            "text": "Copy",
+            "id": 40410,
+            "children": []
+          },
+          {
+            "text": "Paste",
+            "id": 40613,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 3143,
+    "items": [
+      {
+        "text": "New and Delete Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "New",
+            "id": 249,
+            "children": []
+          },
+          {
+            "text": "Duplicate",
+            "id": 248,
+            "children": []
+          },
+          {
+            "text": "Delete",
+            "id": 251,
+            "children": []
+          },
+          {
+            "text": "Copy",
+            "id": 40410,
+            "children": []
+          },
+          {
+            "text": "Paste",
+            "id": 40613,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 3144,
+    "items": [
+      {
+        "text": "New and Delete Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "New",
+            "id": 249,
+            "children": []
+          },
+          {
+            "text": "Delete",
+            "id": 251,
+            "children": []
+          },
+          {
+            "text": "Remove from Group",
+            "id": 41159,
+            "children": []
+          },
+          {
+            "text": "Copy",
+            "id": 248,
+            "children": []
+          },
+          {
+            "text": "Make Shared Info",
+            "id": 41001,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 3145,
+    "items": [
+      {
+        "text": "New and Delete Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "Add Group",
+            "id": 41176,
+            "children": []
+          },
+          {
+            "text": "Remove Group",
+            "id": 41177,
+            "children": []
+          },
+          {
+            "text": "Add Slider",
+            "id": 41180,
+            "children": []
+          },
+          {
+            "text": "Remove Slider",
+            "id": 41181,
+            "children": []
+          },
+          {
+            "text": "Reset All Sliders",
+            "id": 41186,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 3146,
+    "items": [
+      {
+        "text": "New and Delete Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "New",
+            "id": 249,
+            "children": []
+          },
+          {
+            "text": "Delete",
+            "id": 251,
+            "children": []
+          },
+          {
+            "text": "Select Morph",
+            "id": 41194,
+            "children": []
+          },
+          {
+            "text": "Select Texture",
+            "id": 41195,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 3147,
+    "items": [
+      {
+        "text": "New and Delete Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "New Group",
+            "id": 41212,
+            "children": []
+          },
+          {
+            "text": "New Entry",
+            "id": 41202,
+            "children": []
+          },
+          {
+            "text": "Move to Group",
+            "id": 41263,
+            "children": []
+          },
+          {
+            "text": "Delete",
+            "id": 251,
+            "children": []
+          },
+          {
+            "text": "Copy",
+            "id": 40410,
+            "children": []
+          },
+          {
+            "text": "Paste",
+            "id": 40613,
+            "children": []
+          },
+          {
+            "text": "Move Down",
+            "id": 41194,
+            "children": []
+          },
+          {
+            "text": "Move Up",
+            "id": 41195,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 3148,
+    "items": [
+      {
+        "text": "New and Delete Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "New",
+            "id": 249,
+            "children": []
+          },
+          {
+            "text": "Delete",
+            "id": 251,
+            "children": []
+          },
+          {
+            "text": "Move Up",
+            "id": 41195,
+            "children": []
+          },
+          {
+            "text": "Move Down",
+            "id": 41194,
+            "children": []
+          },
+          {
+            "text": "Make Default",
+            "id": 41207,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 3150,
+    "items": [
+      {
+        "text": "Topic Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "Add",
+            "id": 40660,
+            "children": []
+          },
+          {
+            "text": "Remove",
+            "id": 40851,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 3151,
+    "items": [
+      {
+        "text": "Copy Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "Copy",
+            "id": 40410,
+            "children": []
+          },
+          {
+            "text": "Paste",
+            "id": 40613,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resource": 3152,
+    "items": [
+      {
+        "text": "Version Control Dialog Popup",
+        "id": 4294967295,
+        "children": [
+          {
+            "text": "Use Info",
+            "id": 41532,
+            "children": []
+          },
+          {
+            "text": "Edit",
+            "id": 41534,
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+]

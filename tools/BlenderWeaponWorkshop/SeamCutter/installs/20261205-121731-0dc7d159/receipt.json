@@ -1,0 +1,54 @@
+{
+  "label": "M-7 Seam Cutter",
+  "state": "installed",
+  "files": [
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Scripts\\M7SmelterCue.pex",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\SeamCutter\\installs\\20261205-121731-0dc7d159\\0.before",
+      "before_sha256": "e5faab7aee93feec56ef19779bc407263a3092b2476111f71bbfa64fdcf2bdbf",
+      "after_sha256": "85d5c1e16ba07e598e09e079792cb2afaaa95003619cb32b2096e7da4d1766ff"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\weapons\\M7SeamCutter\\SmeltAluminum.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\SeamCutter\\installs\\20261205-121731-0dc7d159\\1.before",
+      "before_sha256": "f6b00a3c693ed2e5a1235bb44f25457bff2b3226b1b2b7b52a722bb003b19703",
+      "after_sha256": "35450329d8948e0b89c9668d10051f32348f30e4b57abbd6f1fc06a860d29113"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\weapons\\M7SeamCutter\\SmeltCopper.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\SeamCutter\\installs\\20261205-121731-0dc7d159\\2.before",
+      "before_sha256": "849846fc1beaa7bacaba3b7990e788d32303bf3155fd799864e9abd8c169174d",
+      "after_sha256": "48ad8eb84f396fb8d63169f379554541a254b49a12478529fc4931716b597bd3"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\weapons\\M7SeamCutter\\SmelterStove.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\SeamCutter\\installs\\20261205-121731-0dc7d159\\3.before",
+      "before_sha256": "a058f284ddaf9fb14e4a20f75316f8a09b4d8461d4b6d63292c2fe6b8908032e",
+      "after_sha256": "d390a7a2f1fe972a776d9b85ce09295097953bd95d5e510fcd65492be67df387"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\weapons\\M7SeamCutter\\SmeltHeat.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\SeamCutter\\installs\\20261205-121731-0dc7d159\\4.before",
+      "before_sha256": "1c628d535dc3eb207cfa388ccfb71f7af309d4b285d01f6c991a2162965f8c9c",
+      "after_sha256": "f95c05c8a61a3bf670e682a9de5d0cc8e7842be5e97356adcdf86ed76ef2462d"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\weapons\\M7SeamCutter\\SmeltLead.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\SeamCutter\\installs\\20261205-121731-0dc7d159\\5.before",
+      "before_sha256": "be9542433fc8eda04cd850ac4f54097de2a93a204baac02d3dc4b68c6b7e2a7c",
+      "after_sha256": "cc94740da8d659d3b0bfae5c8d4f9da90b99432a90796818292f5bee565e5ecd"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\weapons\\M7SeamCutter\\SmeltPour.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\SeamCutter\\installs\\20261205-121731-0dc7d159\\6.before",
+      "before_sha256": "4f467f5f7d7811cdbc8c7d7b2a9573574c464a2b4aaa2c6f109d4cf45944649c",
+      "after_sha256": "010056a52c800ff1163cde397128da0f3a9f17d9d0e359a5f798e136b9db2a97"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\weapons\\M7SeamCutter\\SmeltSparks.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\SeamCutter\\installs\\20261205-121731-0dc7d159\\7.before",
+      "before_sha256": "26a35adb4771cc0fb163fc0350a026368971d9ef7287e7abe8fde11a0c37f98e",
+      "after_sha256": "67937c1a03156e5a4e2deefed003a42715d96ad02d78290cc56b1101780200a3"
+    }
+  ]
+}

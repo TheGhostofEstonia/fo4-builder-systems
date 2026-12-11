@@ -1,0 +1,338 @@
+TEXTURE WORKSHOP 2.13.2 | Blender 5.x
+
+2.13.2: Mask backups no longer outlive their masks. Deleting a painted object used to leave
+its optimizer backups in the file for good (one troop-truck scene carried 28 of them); saving
+now drops every backup that no remaining mask points to.
+
+2.13.1: Fallout export bundles stay small. baked_mesh.blend now references the bundle's own
+DDS maps (relative paths, so bundles can be moved) instead of packing a second copy; a 4K
+export dropped from about 66 MB to under 3 MB. Maps Blender can only read through its decode
+cache stay packed.
+
+2.13: Texture memory. Painted masks were most of a scene's texture memory (one RGBA image per
+layer per material slot). Texture memory > Optimize painted masks shrinks each mask to the
+smallest size that looks the same on the faces that use it, makes flat masks tiny and bypasses
+empty layers. Backups are kept; painting restores full size. New paint canvas defaults to Auto,
+which sizes masks from surface area (Texel size). See MASK_MEMORY_GUIDE.txt.
+
+2.11.1: Every mesh bake/export now generates static Fallout collision automatically.
+Collision follows the evaluated baked mesh, preserving geometric holes and concave
+surfaces. High-to-low baking uses the low mesh for collision. No extra setup is needed.
+
+2.11: Fallout 4 export now produces the final NIF automatically, with the baked
+BGSM and matching DDS maps. Use Bake + export Fallout NIF + DDS, or the high-to-low
+bake button. Conversion is validated before publishing to Data/Meshes/000UPT.
+Blend/FBX authoring copies stay in Bundle backup folder. Old copies in the game
+mesh folder are backed up before removal. Static meshes and collision are supported;
+rigging and CK records are not generated. See FALLOUT_EXPORT_GUIDE.txt.
+
+2.10.3 FIX: Paint selected material brings the chosen layer to the top by default,
+so a fully painted upper layer cannot silently hide the selected material.
+"Paint above existing layers" controls this behavior. Moving a layer raises ALL
+of its previous strokes, not only new ones. Disable the option to preserve order.
+Paint/Erase buttons in the layer stack and Update painted material keep layer order.
+The Apply panel identifies the active layer and warns when layers remain above it.
+
+2.9.1 FIX: High-to-low projection cages and new UVs respect non-uniform scale.
+Fallout DDS/BGSM and mesh exports are installed under the matching 000UPT
+folders in Fallout 4 Data. Versioned bundles retain copies of replaced files.
+
+NEW IN 2.9
+Fallout 4 export > High detail to low mesh automatically projects detailed
+geometry onto the active simpler target, prepares export UVs and a projection
+cage, then writes a mipmapped BC5 normal DDS, material bundle and baked mesh.
+Select sources first and target last. See HIGH_LOW_BAKE_GUIDE.txt.
+
+NEW IN 2.8
+Surface detail / wear adds a separate detail-paint mask, grain/pores/ridges,
+colour wash, roughness-only variation and optional micro relief. UV quality
+report measures density and distortion without changing UVs.
+See SURFACE_DETAIL_GUIDE.txt. Fallout 4 export from 2.7 remains available.
+
+START IN ONE MINUTE
+Open the 3D View sidebar with N and select the Texture Lab tab.
+Select your building or another mesh. Choose Moss, Roots, Cracks or Vines.
+Click Starters (or choose your folder and Scan folder). Select a preview.
+Click Paint selected material. Left-drag over the model to reveal that material.
+The round brush paints coverage; colour, roughness, normal, height and metallic
+come from the texture set files. Erase selected material reveals the surface below.
+Click Pack textures + save project when finished.
+
+YOUR OWN LIBRARIES
+Each category remembers a separate directory in add-on preferences. Use the
+folder button to browse, or paste a directory. Enable Include subfolders if needed.
+Click Scan folder after changing a path or adding files. Click the small save
+button beside Include subfolders to save Blender preferences and retain paths.
+Empty paths use bundled starters. Source directories and images are never modified.
+Scans run only when requested; scanning very large libraries can take a moment.
+The selected list entry shows its preview and how many maps were detected.
+Texture set files / overrides exposes individual file pickers for every map.
+Choose files manually creates an entry without requiring a scan.
+Folder preferences are global; the selected category/list/overrides belong to the scene.
+Re-scan after reopening a file to rebuild thumbnail previews.
+DDS images are supported. R8 and 16-bit DDS encodings use the installed texconv
+utility to create compatible copies in Blender's Texture Workshop data cache;
+16-bit maps retain their precision as TIFF. Loaded copies are packed in the .blend.
+The original DDS files are never overwritten. Images with no readable pixels
+are rejected before creating a stencil or paint layer.
+
+TEXTURE SET NAMES
+Put one texture set in a folder, for example:
+  stone_wall_basecolor.png
+  stone_wall_roughness.png
+  stone_wall_normalgl.png
+  stone_wall_height.png
+  stone_wall_opacity.png
+  stone_wall_metallic.png
+Albedo/diffuse/color, rough, normal/nor_gl, displacement/bump and alpha/mask
+are also recognized. Standalone images work. Subfolders keep separate sets apart.
+Resolution tokens such as 2K and 4096 are ignored in names; avoid keeping several
+resolutions of the same set together. Duplicate roles keep the first alphabetical
+file and produce a scan note. Review/override those maps before applying.
+DirectX normal names and Fallout *_n.dds use the separate DirectX input. They are
+converted for Blender, including BC5 blue reconstruction. Leave Flip normal green
+off for these automatically decoded inputs. The OpenGL input still accepts maps
+converted manually. Fallout *_s.dds separates red specular and green smoothness;
+*_d.dds is colour and *_g.dds is glow. Emissive/emission/glow names are recognized.
+Packed *_orm/*_arm (AO R, roughness G, metallic B) and *_rma (roughness R,
+metallic G, AO B) maps join their set and drive roughness and metallic through
+their channels; separate roughness/metallic files take precedence. AO is not
+used by the shader. Model-space normal, cubemap, palette and wrinkle maps still
+produce scan notes. UDIMs and animated textures are not supported. See FALLOUT_MAPS.txt.
+
+MATERIAL PAINTING
+PAINT SELECTED MATERIAL: creates or reuses a separate coverage mask for the
+selected library entry. Black reveals the old surface; white reveals the selected
+PBR material. All supplied maps use the same UV mapping and tiling. An opacity
+map, or the colour image alpha when no opacity map is supplied, adds transparency.
+Height uses bump; it does not change the mesh silhouette.
+Each texture set has its own mask. Newly created layers sit above previous layers.
+Re-select a set and click Paint selected material to continue its mask. By default,
+this brings the entire layer, including earlier strokes, above the other layers.
+Disable Paint above existing layers when you intentionally want to paint underneath.
+Layer
+opacity fades the whole PBR layer. Texture tiling changes the source maps without
+rescaling the painted mask. Optional brush masks affect stroke coverage only.
+After changing file overrides, click Update painted material (or Paint selected
+material) to update the existing painted area without losing its mask. Keep the
+library entry name and source folder unchanged when replacing maps in that layer.
+Update painted material also reads a changed file at the same path. Previously
+loaded images used by other materials remain untouched. Repeated updates reuse
+unchanged files. Painted pixels and layer adjustments survive updates.
+New paint canvas controls the resolution of new masks only (Auto: from surface area
+and Texel size, 256-4096 px). Source maps keep their
+original resolution. Brush size, strength and falloff control the painted edge.
+Earlier RGBA/stencil strokes remain in the material and have separate Earlier
+colour paint opacity/erase controls. They cannot reconstruct normal/roughness
+details retroactively; new material painting adds those channels above them.
+
+PAINTED MATERIAL ADJUSTMENTS
+Open Painted material adjustments in Texture Lab. Hue, Saturation and Value adjust
+the selected layer's colour without recolouring its mask or changing source files.
+Roughness minimum/maximum remap the roughness map, allowing a worn surface to match
+its surroundings. Without a roughness file they remap the default 0.5 roughness.
+Normal strength, Flip normal green, Height strength and Height distance control
+surface relief. Height remains bump: no subdivision, silhouette change or geometry
+cost is introduced. Disabled controls indicate that the required map is absent.
+Older painted layers gain these controls when Paint or Update painted material is
+clicked. Neutral defaults preserve their previous appearance and painted pixels.
+Edge breakup in Apply / paint adds texture-shaped variation only along partial
+coverage. It uses the selected height map, or fine noise if no height is supplied.
+Zero disables it. Pure black stays hidden; pure white stays fully painted. Use a
+soft brush or lower strength to leave a transition for breakup to affect.
+
+MATERIAL BRUSH / MASK
+Open Material brush / mask after clicking Paint selected material. Load brush mask
+accepts a grayscale image: white paints, black blocks paint. Use dark-background
+grunge for chipped edges. This is independent of the texture set files and never
+becomes the surface colour. The image's RGB brightness is used; alpha is ignored.
+Round brush disconnects the shape without changing existing strokes.
+View Plane follows the brush. Follow stroke rotates with its direction; Random
+rotation varies stamps. For a fixed projection choose Stencil: Alt + right-drag
+moves it, Alt + Shift + right-drag scales it, Alt + Ctrl + right-drag rotates it.
+Stencil size is also editable in the panel. Hide mask overlay while painting can
+make the material easier to see. F changes radius; Shift F changes strength;
+X swaps reveal/erase colours. Spacing, falloff and pressure switches are exposed.
+Re-selecting materials retains brush size, strength, spacing, falloff and mask.
+Paint and Erase brushes remember their settings separately. The round default is
+still available without any mask image. Only faces in the active material slot
+show this layer, and existing overlapping UVs still repeat paint.
+
+49 MATERIAL DETAIL STENCILS
+The panel contains 49 original 1024-square grayscale masks. The first19 cover: concrete spall,
+asphalt fissures, plaster peeling, brick mortar fractures, granular stone chips,
+limestone pits, slate splits, longitudinal wood splits, endgrain checks, rust pits,
+brushed-metal scratches, hammered dents, chipped paint, ceramic crazing, rubber
+cracks, leather creases, woven fabric/fray, soil clods and moss colonies.
+First click Paint selected material. Choose a stencil thumbnail and click Use
+selected stencil. Your selected PBR set still provides surface colour and detail;
+the stencil controls where it appears. Stencil choice never changes painted pixels
+or resets your current radius, strength, falloff, stroke or rotation settings.
+Use recommended stroke is explicit: it selects Anchored for one click-and-drag
+stamp, resets mask angle and chooses random rotation only for non-directional
+marks. Wood grain, mortar joints and scratches need intentional alignment. Change
+Mask angle in Material brush / mask to match the object's grain or stress direction.
+Use Space for continuous strokes or Stencil mapping for a fixed screen projection.
+Black borders prevent rectangular stamps. These are isolated coverage masks, not
+seamless photographs or calibrated scans. Scale hints are artistic starting points.
+
+PAINTED RELIEF
+Paint or Update an older layer to enable Paint relief under Painted material
+adjustments. Zero is neutral. Negative values recess the stamped mark; positive
+values raise it. Start small, e.g. -0.001 for a fine crack when 1 Blender unit is
+1 metre. Distances use Blender units: adapt them to your project's scale. The
+mask drives bump shading after the selected set's normal and height maps, allowing
+the new stencil shapes to catch light. Coverage and layer opacity fade the effect.
+This adds no geometry and cannot change a silhouette; use modelling/sculpting for
+deep chips. Recommended material footprints/depths appear in assets/stencils/
+STENCIL_GUIDE.txt. These suggestions do not modify your painted material.
+
+PROJECTION AND PAINT OWNERSHIP
+Material brush / mask now exposes Blender's Stroke method, mask angle, visible-
+surface protection, backface rejection, angle falloff and UV seam bleed. Face the
+surface directly to limit stretched screen projection. Protection does not repair
+overlapping UV islands; those will still repeat strokes.
+Paint and Erase selected material both isolate shared material masks before
+editing. Unsaved strokes are preserved when copying a shared image. Switching
+objects or material slots requires activating Paint/Erase for the new target;
+the brush tools reject a stale canvas instead of assigning its stencil there.
+Repeated stencil loads reuse the same owned texture instead of adding duplicates.
+
+SEPARATE SURFACE DECALS
+CLICK SURFACE TO PLACE DECAL: retains color, roughness, OpenGL normal, height,
+metallic and opacity maps on a separate editable decal mesh. Select the target
+mesh, choose width/gap, click the button, then click the target's visible surface.
+Escape or right-click cancels without adding an object. Missed clicks keep waiting.
+The card aligns to the hit normal, is parented to the target, and has a live
+Shrinkwrap modifier. Select it to move/rotate/scale, duplicate or change material.
+Use small decals on curved surfaces; large cards spanning sharp corners/openings
+may need adjustment. This is a surface texture, not modeled roots or vine geometry.
+Select the building again before placing the next decal.
+
+COVERAGE AND TINT FOR SEPARATE DECALS
+These controls affect Click surface to place decal only, never material painting.
+Automatic prefers a separate opacity map, otherwise checks image alpha.
+If no transparency is found it asks you to choose a coverage mode, rather than
+painting an opaque rectangle. Image alpha forces the alpha channel. Opacity file
+uses grayscale coverage. Dark pixels removes a white background; Light pixels
+removes a black background. Dark/Light and opacity-only textures use Mask tint.
+RGBA color textures keep their original colors. Images with subtle or tiny alpha
+features may need explicit Image alpha instead of Automatic.
+For an opaque asphalt/stone decal, choose Image alpha to retain its original
+colours. Light pixels and Dark pixels use the decal tint instead.
+
+PBR BASE MATERIAL
+Apply PBR material creates a material from the selected texture set and replaces
+the active slot. The old material is retained as a datablock, and Ctrl+Z undoes.
+Only faces assigned to that slot change on a multi-material mesh. Color is sRGB;
+glow is sRGB too. Roughness, normal, opacity, metallic, height and SmoothSpec are
+Non-Color. Height uses bump.
+No mesh subdivision or actual displacement is added.
+
+UVS / EXISTING SCENES
+Missing UVs get Smart UV Project automatically. Existing UVs are preserved and
+reused. Overlapping islands repeat paint; unwrap uniquely before localized paint.
+Shared materials are copied before adding layers. Other material slots are not
+changed. Linked library data must first be made local. Apply tools from Object
+Mode or Texture Paint. In the original Building Paint Lab this extends the four
+existing shader stages with independent Moss/Roots/Cracks/Vines paint layers.
+Materials with many scalar mesh masks are packed for EEVEE preview using a
+Geometry Nodes modifier. Original masks and shader nodes remain editable; packed
+values update automatically. Keep the TW | Packed layer masks modifier enabled.
+
+SAVING AND PORTABILITY
+Pack textures + save project packs current add-on images and original lab paint
+canvases into the .blend, then saves it. Unsaved scenes open Save As. Use Save As
+first for a separate experiment. Folder source files are never overwritten.
+Uninstalling the add-on does not remove meshes, shaders, brushes or packed images;
+they remain standard Blender data. The panel and folder shortcuts disappear.
+This is a Blender workflow tool, not a Fallout 4 shader exporter. Bake textures
+and create game-compatible materials separately for engine use.
+
+INSTALL / REMOVE
+Preferences > Add-ons > menu > Install from Disk: choose texture_workshop.zip.
+Enable Texture Workshop. The installed version was tested in Blender 5.2.4 LTS.
+To remove, disable/uninstall Texture Workshop in Preferences > Add-ons.
+
+Included starter textures are original procedurally authored examples. You may
+use and modify them in your projects. No third-party texture packs are included.
+
+POST-APOCALYPTIC EXPANSION (IDS20-49)
+30 new masks cover impacts, blast/fire soot, gravity runoff, oil/damp/salt deposits,
+corrosion, torn metal, welded repairs, rivets, mesh, cable fray, corrugation, sand,
+tracks, industrial patterns, warning markings and roots. The original19 retain
+their IDs and files. Use the same Material detail stencils picker. Material type,
+scale and orientation guidance accompany each entry. See assets/stencils/
+STENCIL_GUIDE_NEW30.txt for individual usage and relief suggestions.
+Signs, soot, stains and oil normally use zero Paint relief. Pattern stamps are
+isolated patches, not seamless tiles. Flat wire/root/tear stamps do not create
+physical openings, actual wire geometry or silhouette changes.
+
+PAINTED LAYER STACK (2.5)
+Painted material layers lists the connected PBR paint layers from top to bottom.
+Paint and Erase resume the row's saved mask even when its library entry was renamed,
+rescanned or lost. Those buttons also show a hidden layer so strokes are visible.
+The eye icon bypasses a layer while retaining its opacity and painted pixels.
+Up/Down changes which layer covers which. The original base shader stays beneath
+all painted layers. Custom/branched shader links disable reordering with an
+explanation; restore the standard chain before using this operation.
+Materials shared by objects are isolated before editing. Click a row's Paint button
+to make it local before changing disabled sliders. The Material adjustments panel
+follows the active painted mask; file overrides still refer to the library entry.
+
+MASK LEVELS (2.5)
+Under Painted material adjustments, black point removes faint coverage and white
+point controls where full coverage is reached. Moving them closer increases
+contrast. Invert mask reverses coverage. These are shader adjustments: no painted
+pixels are overwritten. Start with black0, white1, invert disabled for identity.
+White point should remain greater than black point. Degenerate ranges are guarded
+against division by zero. Edge breakup and signed paint relief use this same mask.
+Mask filtering offers Blender's native image interpolation; Cubic can soften
+stair-stepped edges but cannot add missing image resolution.
+Older layers gain these controls with Enable mask controls. That reads their
+stored images, so the original disk library need not be available.
+
+UNIQUE COVERAGE UVS FOR NEW LAYERS (2.5)
+Enable Unique coverage UV for new layers BEFORE creating a new layer to avoid
+repeated paint on overlapping source UV islands. Workshop creates an owned Smart
+UV map for coverage while source textures, tiling and tangent normals retain the
+original source UV map. Other selected meshes and existing UV coordinates stay
+unchanged. The owned coverage UV is reused on that mesh. Existing painted layers
+keep their current maps even if the option is later enabled: they are never
+re-unwrapped automatically, because that would move existing strokes.
+The option defaults off for compatibility. Review and refine generated UVs before
+painting if the asset needs a particular texel density or seam placement. Do not
+edit a coverage UV after painting unless you intend to remap/rebake its images.
+Smart UV generates distinct base-mesh islands; modifiers that duplicate geometry
+can still repeat those coordinates and need intentional modelling/UV handling.
+
+FACE PROTECTION AND STABILIZED STROKES (2.5)
+Material brush / mask exposes Selected faces only alongside projection protection.
+Enable it and select the intended faces to confine painting. Existing hidden-face,
+backface and grazing-angle controls remain available. Stabilize stroke uses
+Blender's native smoothing for deliberate lines; disable it for quick stippling.
+
+FALLOUT EXPORT (2.7)
+Open the Fallout 4 export panel in Texture Lab. See FALLOUT_EXPORT_GUIDE.txt for
+full stack DDS/BGSM/mesh export, channel packers, alpha previews and specialist profiles.
+
+MAP CONTROLS (2.15)
+Map controls (diffuse / normal / specular / glow) toggles each Fallout map channel
+separately for the selected objects: diffuse tint, normal bump scale, specular and
+smoothness, and added or replacing glow. Values belong to the object, are baked into
+_d, _n, _s and _g on export, and switched-off channels pass through unchanged.
+Control materials (TW Control · ...) store reusable sets of values; Apply copies them
+onto the selection. See MAP_CONTROLS.md for what every colour value does.
+
+PERFORMANCE (2.15.1)
+Panels redraw about five times faster on layered materials, and layer moves and
+visibility toggles respond faster. Fallout export writes the same files as before,
+faster: mesh chunking and collision welding are vectorised, the DDS encodes run in
+parallel, and the companion PyNifly collision writer (bhk_autopack.py, installed
+separately, not inside this ZIP) builds compressed-mesh sections and trees faster.
+
+PERFORMANCE (2.16)
+Fallout export bakes roughness, specular and alpha in one Cycles pass instead of
+three (four bakes per export instead of six), with byte-identical output. The mask
+optimiser keeps a full-resolution backup of a clean mask by copying its stored image
+instead of re-encoding it, so Optimise masks finishes sooner on large stacks.

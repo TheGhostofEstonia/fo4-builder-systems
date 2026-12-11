@@ -1,0 +1,12 @@
+{
+  "id": "56",
+  "prompt": "Use case: photorealistic-natural. Original hyperrealistic game-material BASE COLOR texture of WEATHERED GALVANIZED STEEL, 2048x2048 square. A continuous flat sheet of silvery-gray zinc-coated steel with recognizable irregular zinc spangle crystallites, powdery matte white zinc oxidation in patchy islands, fine scuffs and occasional tiny dark exposed steel pinpoints. Grounded aged industrial retrofuturism inspired by Fallout 1, restrained cool gray palette and dusty beige traces. Orthographic scan, surface fills every edge, seamlessly repeating material, exceptionally fine real-life microdetail. Flat neutral diffuse illumination only: no reflected environment, chrome shine, strong highlights, directional shadows, lighting gradient, perspective, seams, objects, border, text or collage.",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1fe4d-add4-74c3-8f7f-4fd52cd4e7c2\\exec-c06993bb-3132-4486-a3a4-fb610b98d54e.png",
+  "engine": "built-in image_gen",
+  "review": "Inspected zinc spangle pattern, white oxidation islands and fine scuffs. Even illumination without environmental reflections.",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "saved_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials_expansion58\\artwork\\56.png"
+}

@@ -1,0 +1,36 @@
+{
+  "instance": "248484-01DD84BA9443F525",
+  "cell": "UPTAssetTest",
+  "shots": {
+    "Metal": {
+      "targetBase": "000AE52A",
+      "targetRef": "FF000F67",
+      "ammoBefore": 48,
+      "ammoAfter": 47,
+      "healthBefore": null,
+      "healthAfter": null,
+      "frames": 16,
+      "folder": "Metal"
+    },
+    "Concrete": {
+      "targetBase": "001C982B",
+      "targetRef": "FF000F97",
+      "ammoBefore": 47,
+      "ammoAfter": 46,
+      "healthBefore": null,
+      "healthAfter": null,
+      "frames": 16,
+      "folder": "Concrete"
+    },
+    "Flesh": {
+      "targetBase": "00114A65",
+      "targetRef": "FF000FA4",
+      "ammoBefore": 46,
+      "ammoAfter": 45,
+      "healthBefore": 240.0,
+      "healthAfter": 219.63,
+      "frames": 16,
+      "folder": "Flesh"
+    }
+  }
+}

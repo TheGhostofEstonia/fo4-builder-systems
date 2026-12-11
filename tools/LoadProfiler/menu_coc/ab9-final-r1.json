@@ -1,0 +1,36 @@
+{
+ "label": "ab9-final-r1",
+ "changes": [
+  "off=Data/F4SE/Plugins/HHS.dll",
+  "off=Data/F4SE/Plugins/PRKF.dll",
+  "off=Data/F4SE/Plugins/FullBodyFirstPerson.dll",
+  "off=Data/F4SE/Plugins/FO4CloudShadows.dll",
+  "off=Data/F4SE/Plugins/NMN_DeformableTerrain.dll",
+  "off=Data/F4SE/Plugins/AcousticOcclusionRD.dll",
+  "off=Data/F4SE/Plugins/FallrimPriority.dll"
+ ],
+ "runs": [
+  {
+   "run": 1,
+   "cell": "sanctuaryext",
+   "launched": "22:55:34",
+   "data_ready_s": 25.91,
+   "command_at_s": 35.02,
+   "coc_to_ingame_s": 6.3,
+   "ce_lines": [
+    "#1 startup: 22.57 s, 0 frames shown, 0 skipped, 0.00 s inside Present, fast task wait on, texture inflate 1 MB in 0.00 s (0 MB by workers), LZ4 archive data 0 MB in 0.00 s, read 1827 MB (0 MB read ahead), string cache off, absent-string filter 1579948 walks skipped (24684 checked, 0 wrong), block lookups 7234009 hinted / 16920 walked (114824 checked, 0 wrong), lines 1339925 from buffer / 3225 by byte, link checks 53432 indexed / 0 walked, form list removals 1115 (48894788 entries compared), shader cache 5 hits / 0 compiled, INI reads 7251 cached / 0 by Windows, 7251 file checks, passes off",
+    "#2 loading_screen: 5.65 s, 22 frames shown, 0 skipped, 0.03 s inside Present, fast task wait on, texture inflate 987 MB in 0.38 s (826 MB by workers), LZ4 archive data 48 MB in 0.02 s, read 1787 MB (783 MB read ahead), string cache off, absent-string filter 17775 walks skipped (276 checked, 0 wrong), block lookups 2207060 hinted / 28464 walked (35031 checked, 0 wrong), lines 0 from buffer / 64 by byte, link checks 162 indexed / 0 walked, form list removals 560 (3776080 entries compared), shader cache 0 hits / 0 compiled, INI reads 0 cached / 0 by Windows, 0 file checks, passes off",
+    "#2 after load: 706 frames in 10.0 s, longest frame 183 ms, shader cache 8 hits / 0 compiled"
+   ],
+   "loading_screen_s": 5.65,
+   "read_mb": 1787,
+   "ce_startup_s": 22.57,
+   "after_longest_frame_ms": 183,
+   "dialogs": [],
+   "missing_saves": [],
+   "rewritten_by_game": [
+    "Upscaling.ini"
+   ]
+  }
+ ]
+}

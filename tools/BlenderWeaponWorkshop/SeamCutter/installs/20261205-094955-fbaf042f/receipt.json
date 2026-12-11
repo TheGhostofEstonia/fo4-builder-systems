@@ -1,0 +1,180 @@
+{
+  "label": "M-7 Seam Cutter",
+  "state": "installed",
+  "files": [
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\UPTW_M7SeamCutter.esp",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "b51821848b843318bca93ec6980be4a1cb47dc7d4dee9974bc4d2a00d7ea1ce2"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\UPTW_M7SeamCutter_Hall.esp",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "b98b897c4003fd82937fd2641b5f08942b9f31fa2a979cd3ad1a780b85762f09"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Interface\\M7Thermal.swf",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "d5fadfb1581e3ffde0265913db90319f197316f803fcd4a1a7f77616a2322037"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Scripts\\M7ThermalController.pex",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "f6d332bf650b2978d1d92f9feb30c3563521906b32f679d0081ed325f7ec3f90"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Seq\\UPTW_M7SeamCutter.seq",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "7ad7197cbad245a26593877c4bcb0160a94666198d8d601e2bdfaf8bf38b794a"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\M7SeamCutter\\CableRubber_d.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "ca03b1c5cf8ec54330568fa3938418af39d496e804a04848653a2e80e3972902"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\M7SeamCutter\\CableRubber_n.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "a4da49a180d5d9c1074b6cae712d3b8b8a0bc99ba5160fcc599bc59266f96759"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\M7SeamCutter\\CableRubber_s.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "7c03b1a83d8ffe2fd13615d71cfdf6002396bdc653acdd60e35c7a76435ea9d5"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\M7SeamCutter\\EmitterGlass_d.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "0b3ce252fd3d9d8cae6d13e001ee6d1727fe6597beeccd1280fbfdb2a913c674"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\M7SeamCutter\\EmitterGlass_g.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "0b3ce252fd3d9d8cae6d13e001ee6d1727fe6597beeccd1280fbfdb2a913c674"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\M7SeamCutter\\EmitterGlass_n.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "7e92b3acc0b2d6ef16d359fa453f5e27878431f9d84a9455e22bd7f3465f0238"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\M7SeamCutter\\EmitterGlass_s.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "470a5fe38df296d189095c572f05b778a4daf7e1b331b9faa6029ae60f151678"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\M7SeamCutter\\Gunmetal_d.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "ecc42b6ec0124103cfa731417982f1825a32816049c2ea893ee1e22e4661779c"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\M7SeamCutter\\Gunmetal_n.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "566627e0c56bbee0b5e1ec15f3ff857d8f931c3ebc6731dcd79225ac61764102"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\M7SeamCutter\\Gunmetal_s.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "151a59b5c66bd944288e30c6d8ff4ae550da5bba2be057dedb78b2d1bcb8979d"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\M7SeamCutter\\OxideCopper_d.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "fb1fb018fd92dec251111d8a1239fcdbcfd97cd37d5b1131751a6e1d2c4e0e52"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\M7SeamCutter\\OxideCopper_n.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "490035148ac9eb15c8498fdf692ceef77712cf38ee95cf3689d53f0bf28c414e"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\M7SeamCutter\\OxideCopper_s.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "5eaf1b49e3ae578527f666d2a2027cc8e4b60a8302369d40118fded65fbbc5dc"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\M7SeamCutter\\PitYellow_d.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "8214182c5be2d4e6e8b3d4828f2daad1da98a454f7c41b13af2528ca49cbf1b7"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\M7SeamCutter\\PitYellow_n.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "6135c90490c7b25b0db1bcf3b961ce713c4f7ac4ccaaaa09d0d223383885a62e"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\M7SeamCutter\\PitYellow_s.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "19fd733ebec242483a04729a13840670d6722b40935dcc13a3484eed80aff2cd"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\weapons\\M7SeamCutter\\Cutter.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "ed3dc721883ce3de178d0b7ac1ca29c65ccac2236c690fbc6909f6ea9dbddfe1"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Materials\\weapons\\M7SeamCutter\\CableRubber.bgsm",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "0025f3f98356522a370c6a930c894a3ec504ba741e9bc9837a5fd629d5993549"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Materials\\weapons\\M7SeamCutter\\EmitterGlass.bgsm",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "0e423f4aefef995a4fb4ca86030ecda21c4b751fa26871c7db24c897a75ca31d"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Materials\\weapons\\M7SeamCutter\\Gunmetal.bgsm",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "f834d765692901f8ed65720cd6b068ca7676eb21226bf94813ec2f4b1ea49b95"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Materials\\weapons\\M7SeamCutter\\OxideCopper.bgsm",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "e144b31db9287fec196221645596a49c01b4b6be2690385019ef47767c867cc7"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Materials\\weapons\\M7SeamCutter\\PitYellow.bgsm",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "903d83c41ba596462cb292563180290cce958e2072084337851d13e29de5f7bd"
+    },
+    {
+      "path": "C:\\Users\\taavi\\AppData\\Local\\Fallout4\\Plugins.txt",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\SeamCutter\\installs\\20261205-094955-fbaf042f\\27.before",
+      "before_sha256": "258469d3504a6cff35cd2afcd06bea53cb8c4e40a923968573620a526c2b415e",
+      "after_sha256": "3aa5f3d533ed0381a587cf34f89f27b754b6b1d85eeca150ecac9bddbb76e028"
+    },
+    {
+      "path": "C:\\Users\\taavi\\AppData\\Local\\Fallout4\\loadorder.txt",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\SeamCutter\\installs\\20261205-094955-fbaf042f\\28.before",
+      "before_sha256": "f71ab2532391caacff13224ae4b1c2c25194d5fdd5511c3fda42b8466a69ba42",
+      "after_sha256": "3fb9c1dc3184469b48bc0edb7410f2127fe5bd97cb4dc1ccc918f9f3e10d9db5"
+    }
+  ]
+}

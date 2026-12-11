@@ -1,0 +1,456 @@
+{
+  "kind": "conversation",
+  "ok": true,
+  "bundle": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\QuestGraphExamples\\NativePatterns\\build-conversation-v1",
+  "compiled_scripts": 2,
+  "native_messages": 3,
+  "verify": {
+    "ok": true,
+    "plugin": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\QuestGraphExamples\\NativePatterns\\build-conversation-v1\\CKWTPatternConversation.esp",
+    "differences": [],
+    "native_records_preserved": true,
+    "gameplay_verified": false,
+    "actual": {
+      "schema": 1,
+      "plugin": "CKWTPatternConversation.esp",
+      "masters": [
+        "Fallout4.esm"
+      ],
+      "form_id": 16779264,
+      "quest": {
+        "editor_id": "CKWTPatternConversation",
+        "title": "Native Conversation Example",
+        "priority": 80,
+        "type": 7,
+        "start_game_enabled": false,
+        "run_once": true
+      },
+      "stages": [
+        {
+          "index": 10,
+          "log": "Ask Mara what Sanctuary needs.",
+          "start": true,
+          "complete": false,
+          "fail": false
+        },
+        {
+          "index": 20,
+          "log": "Discuss medical supplies.",
+          "start": false,
+          "complete": false,
+          "fail": false
+        },
+        {
+          "index": 30,
+          "log": "Discuss defenses.",
+          "start": false,
+          "complete": false,
+          "fail": false
+        },
+        {
+          "index": 100,
+          "log": "You chose to organize medicine.",
+          "start": false,
+          "complete": true,
+          "fail": false
+        },
+        {
+          "index": 110,
+          "log": "You postponed the medical plan.",
+          "start": false,
+          "complete": true,
+          "fail": false
+        },
+        {
+          "index": 120,
+          "log": "You chose to organize defenses.",
+          "start": false,
+          "complete": true,
+          "fail": false
+        },
+        {
+          "index": 130,
+          "log": "You postponed the defense plan.",
+          "start": false,
+          "complete": true,
+          "fail": false
+        }
+      ],
+      "objectives": [
+        {
+          "index": 10,
+          "text": "Talk to Mara",
+          "targets": [
+            1
+          ]
+        },
+        {
+          "index": 20,
+          "text": "Choose a medical plan",
+          "targets": [
+            1
+          ]
+        },
+        {
+          "index": 30,
+          "text": "Choose a defense plan",
+          "targets": [
+            1
+          ]
+        }
+      ],
+      "aliases": [
+        {
+          "id": 0,
+          "name": "Player",
+          "fill": {
+            "kind": "reference",
+            "form": 20
+          },
+          "optional": false
+        },
+        {
+          "id": 1,
+          "name": "CKWTPConversationMara",
+          "fill": {
+            "kind": "reference",
+            "form": 16779281
+          },
+          "optional": false,
+          "allow_dead": true
+        }
+      ],
+      "fragment_script": {
+        "name": "CKWT_CKWTPatternConver_cde6c928_Q",
+        "properties": [],
+        "fragments": [
+          {
+            "stage": 10,
+            "index": 0,
+            "name": "Fragment_Stage_0010_Item_00"
+          },
+          {
+            "stage": 20,
+            "index": 0,
+            "name": "Fragment_Stage_0020_Item_00"
+          },
+          {
+            "stage": 30,
+            "index": 0,
+            "name": "Fragment_Stage_0030_Item_00"
+          },
+          {
+            "stage": 100,
+            "index": 0,
+            "name": "Fragment_Stage_0100_Item_00"
+          },
+          {
+            "stage": 110,
+            "index": 0,
+            "name": "Fragment_Stage_0110_Item_00"
+          },
+          {
+            "stage": 120,
+            "index": 0,
+            "name": "Fragment_Stage_0120_Item_00"
+          },
+          {
+            "stage": 130,
+            "index": 0,
+            "name": "Fragment_Stage_0130_Item_00"
+          }
+        ]
+      },
+      "alias_scripts": {
+        "1": [
+          {
+            "name": "CKWT_CKWTPatternConver_cde6c928_Cae5e",
+            "properties": []
+          }
+        ]
+      },
+      "native": {
+        "quest_flags": 256,
+        "stage_flags": {
+          "10": 2,
+          "20": 0,
+          "30": 0,
+          "100": 0,
+          "110": 0,
+          "120": 0,
+          "130": 0
+        },
+        "objective_flags": {
+          "10": 0,
+          "20": 0,
+          "30": 0
+        },
+        "target_flags": [
+          {
+            "objective": 10,
+            "alias": 1,
+            "flags": 0,
+            "keyword": 0
+          },
+          {
+            "objective": 20,
+            "alias": 1,
+            "flags": 0,
+            "keyword": 0
+          },
+          {
+            "objective": 30,
+            "alias": 1,
+            "flags": 0,
+            "keyword": 0
+          }
+        ],
+        "alias_flags": {
+          "0": 0,
+          "1": 16
+        },
+        "extra_subrecords": [],
+        "other_records": [
+          "NPC_",
+          "WRLD",
+          "CELL",
+          "ACHR",
+          "MESG",
+          "MESG",
+          "MESG"
+        ],
+        "base_scripts": [],
+        "delay_time": 0.0,
+        "next_alias_id": 2
+      },
+      "messages": [
+        {
+          "form": 16779520,
+          "buttons": [
+            {
+              "text": "Medical supplies",
+              "conditions": [
+                {
+                  "flags": 0,
+                  "value": 10.0,
+                  "function": 58,
+                  "parameter1": 16779264,
+                  "parameter2": 0,
+                  "run_on": 0,
+                  "reference": 0,
+                  "unknown": -1
+                }
+              ]
+            },
+            {
+              "text": "Defenses",
+              "conditions": [
+                {
+                  "flags": 0,
+                  "value": 10.0,
+                  "function": 58,
+                  "parameter1": 16779264,
+                  "parameter2": 0,
+                  "run_on": 0,
+                  "reference": 0,
+                  "unknown": -1
+                }
+              ]
+            }
+          ],
+          "editor_id": "CKWTMenu_000900_MaraChoice",
+          "text": "Sanctuary needs help. What should we focus on?",
+          "title": "Mara",
+          "icon": 0,
+          "quest": 16779264,
+          "flags": 1
+        },
+        {
+          "form": 16779521,
+          "buttons": [
+            {
+              "text": "I will help",
+              "conditions": [
+                {
+                  "flags": 0,
+                  "value": 20.0,
+                  "function": 58,
+                  "parameter1": 16779264,
+                  "parameter2": 0,
+                  "run_on": 0,
+                  "reference": 0,
+                  "unknown": -1
+                }
+              ]
+            },
+            {
+              "text": "I need to think",
+              "conditions": [
+                {
+                  "flags": 0,
+                  "value": 20.0,
+                  "function": 58,
+                  "parameter1": 16779264,
+                  "parameter2": 0,
+                  "run_on": 0,
+                  "reference": 0,
+                  "unknown": -1
+                }
+              ]
+            }
+          ],
+          "editor_id": "CKWTMenu_000901_MaraChoice",
+          "text": "Will you organize the medical supplies?",
+          "title": "Mara",
+          "icon": 0,
+          "quest": 16779264,
+          "flags": 1
+        },
+        {
+          "form": 16779522,
+          "buttons": [
+            {
+              "text": "I will help",
+              "conditions": [
+                {
+                  "flags": 0,
+                  "value": 30.0,
+                  "function": 58,
+                  "parameter1": 16779264,
+                  "parameter2": 0,
+                  "run_on": 0,
+                  "reference": 0,
+                  "unknown": -1
+                }
+              ]
+            },
+            {
+              "text": "I need to think",
+              "conditions": [
+                {
+                  "flags": 0,
+                  "value": 30.0,
+                  "function": 58,
+                  "parameter1": 16779264,
+                  "parameter2": 0,
+                  "run_on": 0,
+                  "reference": 0,
+                  "unknown": -1
+                }
+              ]
+            }
+          ],
+          "editor_id": "CKWTMenu_000902_MaraChoice",
+          "text": "Will you organize the defenses?",
+          "title": "Mara",
+          "icon": 0,
+          "quest": 16779264,
+          "flags": 1
+        }
+      ],
+      "companion_records": [
+        {
+          "signature": "ACHR",
+          "form": 16779281,
+          "flags": 1024,
+          "payload_sha256": "fdc08bf41b16830b6ff41a4ca1b52196aab50788f22de2b7b7fbd90f51a49d6e",
+          "groups": [
+            [
+              "57524c44",
+              0
+            ],
+            [
+              "3c000000",
+              1
+            ],
+            [
+              "a28a0100",
+              6
+            ],
+            [
+              "a28a0100",
+              8
+            ]
+          ]
+        },
+        {
+          "signature": "CELL",
+          "form": 101026,
+          "flags": 1024,
+          "payload_sha256": "68122f89f1fb6cfecc052b58c6431cf4f22ef000ec0dd8bd49f2669191fb58c7",
+          "groups": [
+            [
+              "57524c44",
+              0
+            ],
+            [
+              "3c000000",
+              1
+            ]
+          ]
+        },
+        {
+          "signature": "MESG",
+          "form": 16779520,
+          "flags": 0,
+          "payload_sha256": "aef16d59a64790fb26df40fd2de65707e662af153e45c3bc6908e6a0e41eab13",
+          "groups": [
+            [
+              "4d455347",
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "MESG",
+          "form": 16779521,
+          "flags": 0,
+          "payload_sha256": "837cba352a88ba9027a23ed6ce501972c49466f44b4c5fca708d80736423f35c",
+          "groups": [
+            [
+              "4d455347",
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "MESG",
+          "form": 16779522,
+          "flags": 0,
+          "payload_sha256": "26597f0ea27874611c963aa3aa6fa9253795971c554ca75bf7a64676871b2363",
+          "groups": [
+            [
+              "4d455347",
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "NPC_",
+          "form": 16779280,
+          "flags": 0,
+          "payload_sha256": "77e0aa313745f43ae5f7f0f366065e18b09e0632c9e4d9a2b74ca514ec7ca394",
+          "groups": [
+            [
+              "4e50435f",
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "WRLD",
+          "form": 60,
+          "flags": 16384,
+          "payload_sha256": "e606d916a272fd5428ec08068bd18abd639c7b6234103d8178ee938a6f5667a6",
+          "groups": [
+            [
+              "57524c44",
+              0
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "elapsed_seconds": 13.317
+}

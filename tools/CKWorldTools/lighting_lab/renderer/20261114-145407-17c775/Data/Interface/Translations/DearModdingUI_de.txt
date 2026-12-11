@@ -1,0 +1,356 @@
+$DMUI_Controls_PressButtons	Tasten drücken...
+$DMUI_Controls_PressKeys	Tasten drücken...
+$DMUI_Controls_CheckBinding	Belegung prüfen
+$DMUI_Controls_ReleaseToBind	Loslassen zum Belegen. Esc / B bricht ab.
+$DMUI_Controls_Unbind	Trennen
+$DMUI_Controls_FeedbackUnderLabel	Unter Bezeichnung
+$DMUI_Controls_FeedbackUnderControl	Unter Steuerelement
+$DMUI_Controls_FeedbackStrip	Vollbreite Leiste
+$DMUI_Controls_FeedbackUnderLabelHelp	Feedback unter der Feldbezeichnung und Beschreibung anzeigen.
+$DMUI_Controls_FeedbackUnderControlHelp	Feedback direkt unter dem Steuerelement des Feldes anzeigen.
+$DMUI_Controls_FeedbackStripHelp	Feedback in einer hervorgehobenen Leiste unter dem Feld anzeigen.
+$DMUI_Controls_CopyTarget	Ziel kopieren
+$DMUI_Controls_OpenBackingFile	Physische Backing-Datei öffnen
+$DMUI_Controls_OpenContainingFolder	Physischen Ordner öffnen
+$DMUI_Controls_OpenWithSystemDefault	Mit Systemstandard öffnen
+$DMUI_Controls_OpenWithSelectedApplication	Mit ausgewählter Anwendung öffnen
+$DMUI_Controls_Reset	Zurücksetzen
+$DMUI_Controls_SettingColumn	Einstellung
+$DMUI_Controls_ValueColumn	Wert
+$DMUI_Controls_ResetSettingTooltip	Diese Einstellung auf ihren Standardwert zurücksetzen.
+$DMUI_Controls_AlreadyDefaultTooltip	Diese Einstellung verwendet bereits ihren Standardwert.
+$DMUI_Controller_Confirm	Bestätigen
+$DMUI_Controller_Select	Auswählen
+$DMUI_Controller_Back	Zurück
+$DMUI_Controller_Reset	Zurücksetzen
+$DMUI_Controller_Search	Suchen
+$DMUI_Controller_Adjust	Anpassen
+$DMUI_Controller_Pane	Bereich
+$DMUI_Controller_Page	Seite
+$DMUI_Controller_Cursor	Cursor
+$DMUI_Controller_Scroll	Scrollen
+$DMUI_Controller_Close	Schließen
+$DMUI_Hotkeys_NotSet	Nicht festgelegt
+$DMUI_Hotkeys_InvalidBinding	Ungültige Belegung
+$DMUI_Shell_Close	Schließen
+$DMUI_Shell_StatusDetailsTitle	Statusdetails
+$DMUI_Shell_NavigationRejected	Navigationsanfrage wurde abgelehnt.
+$DMUI_Shell_CloseMenu	Menü schließen
+$DMUI_Shell_PageFailedTitle	{} konnte nicht angezeigt werden
+$DMUI_Shell_PageFailedBody	Der Seiten-Callback des Mods ist fehlgeschlagen und wurde für diese Sitzung deaktiviert. Andere Seiten bleiben verfügbar.
+$DMUI_Shell_ActionFailedTooltip	Aktion nach fehlgeschlagenem Callback deaktiviert.
+$DMUI_Shell_SelectPage	Bitte wählen Sie links eine Seite aus.
+$DMUI_Shell_ErrorFrom	Fehler von {}
+$DMUI_Shell_CopyDetails	Details kopieren
+$DMUI_Shell_Settings	Einstellungen
+$DMUI_Shell_Dismiss	Verwerfen
+$DMUI_Shell_HostFooter	Host: {}
+$DMUI_Shell_ModFooter	Mod: {}
+$DMUI_Shell_VersionFooter	Version: {}.{}
+$DMUI_Shell_DismissStatus	Status verwerfen
+$DMUI_Shell_InterfaceSettings	Schnittstelleneinstellungen
+$DMUI_Status_SeverityInfo	Info
+$DMUI_Status_SeveritySuccess	Erfolg
+$DMUI_Status_SeverityWarning	Warnung
+$DMUI_Status_SeverityError	Fehler
+$DMUI_Status_SeverityUnknown	Unbekannt
+$DMUI_Status_ClientUnavailable	Nicht verfügbar
+$DMUI_Status_ClientReady	Bereit
+$DMUI_Palette_SearchTitle	Mods, Seiten und Aktionen suchen
+$DMUI_Palette_ModKind	Mod
+$DMUI_Palette_ActionsCategory	Aktionen
+$DMUI_Palette_SearchHint	Mods, Seiten und Aktionen suchen...
+$DMUI_Palette_SearchUnavailable	Sucheingabe nicht verfügbar.
+$DMUI_Palette_RecentPages	Letzte Seiten
+$DMUI_Palette_Results	Ergebnisse
+$DMUI_Palette_NoRecentPages	Noch keine letzten Seiten.
+$DMUI_Palette_NoResults	Keine passenden Mods, Seiten oder Aktionen.
+$DMUI_Nav_HealthPage	Integrität
+$DMUI_Nav_SettingsPage	Einstellungen
+$DMUI_Nav_HomePage	Start
+$DMUI_Nav_HealthPageSummary	Detaillierter Status der Host-Subsysteme und registrierten Mods.
+$DMUI_Nav_SettingsPageSummary	Gemeinsame Menüoberfläche, Lesbarkeit und Eingabe konfigurieren.
+$DMUI_Nav_HomePageSummary	Überblick über den Status des gemeinsamen Menü-Hosts.
+$DMUI_Nav_Native	Nativ
+$DMUI_Nav_Bridged	Überbrückt
+$DMUI_Nav_Mods	Mods
+$DMUI_Nav_Pages	Seiten
+$DMUI_Nav_SelectModHint	Mod auswählen, um dessen Seiten zu durchsuchen.
+$DMUI_Nav_AllMods	Alle Mods
+$DMUI_Nav_Host	Host
+$DMUI_Nav_LayoutTwoPane	Zweigeteilt
+$DMUI_Nav_LayoutDrillDown	Hierarchische Navigation
+$DMUI_Nav_LayoutIconRail	Icon-Leiste
+$DMUI_Nav_LayoutTree	Baumstruktur
+$DMUI_Nav_LayoutTwoPaneHelp	Feste Mod-Liste mit den Seiten des ausgewählten Mods beibehalten.
+$DMUI_Nav_LayoutDrillDownHelp	Eine Ebene nach der anderen anzeigen; gut geeignet für viele Mods.
+$DMUI_Nav_LayoutIconRailHelp	Mods über eine kompakte Icon-Leiste durchsuchen.
+$DMUI_Nav_LayoutTreeHelp	Alle Mods und Seiten gleichzeitig durchsuchen.
+$DMUI_Health_StateWaiting	Wartend
+$DMUI_Health_StateProgressing	In Bearbeitung
+$DMUI_Health_StateReady	Bereit
+$DMUI_Health_StateDegraded	Beeinträchtigt
+$DMUI_Health_StateFailed	Fehlgeschlagen
+$DMUI_Health_StateUnknown	Unbekannt
+$DMUI_Health_DeadlineExceeded	(Zeitlimit überschritten)
+$DMUI_Health_ErrorCountOne	{} Fehler
+$DMUI_Health_ErrorCountOther	{} Fehler
+$DMUI_Health_WarningCountOne	{} Warnung
+$DMUI_Health_WarningCountOther	{} Warnungen
+$DMUI_Health_SuccessCountOne	{} Erfolg
+$DMUI_Health_SuccessCountOther	{} Erfolge
+$DMUI_Health_InfoCount	{} Info
+$DMUI_Health_DroppedReportOne	{} weiterer Diagnosebericht wurde nicht gespeichert.
+$DMUI_Health_DroppedReportOther	{} weitere Diagnoseberichte wurden nicht gespeichert.
+$DMUI_Health_ScopeLabel	Bereich: {}
+$DMUI_Health_DurationSeconds	{}s
+$DMUI_Health_DurationMinutes	{}m {}s
+$DMUI_Health_DurationHours	{}h {}m
+$DMUI_Health_RegisteredMods	Registrierte Mods
+$DMUI_Health_BridgedMods	Überbrückte Mods
+$DMUI_Health_SourceMods	{} Mods
+$DMUI_Home_About	DearModdingUI ist ein gemeinsames Einstellungsmenü für Fallout 4. Mods registrieren ihre eigenen Seiten in einer gemeinsamen Oberfläche, anstatt jeweils ein separates Menü mitzuliefern, und Mods, die nie dafür entwickelt wurden, können hier ebenfalls erscheinen.
+$DMUI_Home_FaqOpenQuestion	Wie öffne ich das Menü?
+$DMUI_Home_FaqOpenAnswer	{} drücken, um DearModdingUI zu öffnen oder zu schließen. Sie können diese Taste auf der Einstellungsseite ändern.
+$DMUI_Home_FaqStorageQuestion	Wo werden die Einstellungen gespeichert?
+$DMUI_Home_FaqStorageAnswer	Host-Einstellungen werden in Data/F4SE/Plugins/DearModdingUI.toml gespeichert.
+$DMUI_Home_FaqMissingPageQuestion	Warum fehlt eine Mod-Seite oder ist ausgegraut?
+$DMUI_Home_FaqMissingPageAnswer	Öffnen Sie die Integritätsseite, um zu sehen, ob der Host oder dieser Mod ein Problem gemeldet hat.
+$DMUI_Home_FaqReplaceQuestion	Ersetzt dies das eigene Menü eines Mods?
+$DMUI_Home_FaqReplaceAnswer	Nein. Mods registrieren Seiten und DearModdingUI zeichnet sie in der gemeinsamen Oberfläche.
+$DMUI_Home_HealthNotObserved	Host-Integrität noch nicht beobachtet
+$DMUI_Home_AllReady	Alle Systeme bereit
+$DMUI_Home_SubsystemsAndModsAttention	Host-Subsysteme, die Aufmerksamkeit erfordern: {}; Mods, die Aufmerksamkeit erfordern: {}
+$DMUI_Home_SubsystemsStartingModsAttention	Host-Subsysteme starten: {}; Mods, die Aufmerksamkeit erfordern: {}
+$DMUI_Home_SubsystemsAttention	Host-Subsysteme, die Aufmerksamkeit erfordern: {}
+$DMUI_Home_SubsystemsStarting	Host-Subsysteme starten: {}
+$DMUI_Home_ModsAttention	Mods, die Aufmerksamkeit erfordern: {}
+$DMUI_Pages_SettingsApply	Anwenden
+$DMUI_Pages_SettingsReset	Zurücksetzen
+$DMUI_Pages_SettingsRevert	Verwerfen
+$DMUI_Home_AboutHeader	Über
+$DMUI_Home_OverviewHeader	Überblick
+$DMUI_Count_ModsOne	{} Mod
+$DMUI_Count_ModsOther	{} Mods
+$DMUI_Count_PagesOne	{} Seite
+$DMUI_Count_PagesOther	{} Seiten
+$DMUI_Count_ActionsOne	{} Aktion
+$DMUI_Count_ActionsOther	{} Aktionen
+$DMUI_Home_QuickLinksHeader	Schnelllinks
+$DMUI_Home_FaqHeader	FAQ
+$DMUI_Health_CopyReport	Bericht kopieren
+$DMUI_Health_CopyReportTooltip	Einen Diagnosebericht in die Zwischenablage kopieren.
+$DMUI_Health_HostSubsystemsHeader	Host-Subsysteme
+$DMUI_Health_NoSubsystemObservations	Keine Host-Subsystembeobachtungen verfügbar.
+$DMUI_Health_SubsystemStatus	Status: {} | {} im Zustand
+$DMUI_Health_NoClientMods	Diese Sitzung wurden keine Client-Mods registriert.
+$DMUI_Health_ClientVersion	Version {}.{}
+$DMUI_Health_ClientStatus	Status: {}
+$DMUI_Health_ReportedProblemsHeader	Gemeldete Probleme
+$DMUI_Health_NoDiagnostics	Keine Client-Diagnosen wurden gemeldet.
+$DMUI_Health_SubsystemTypography	Typografie
+$DMUI_Health_SubsystemConfiguration	Konfiguration
+$DMUI_Health_SubsystemGameInput	Spieleingabe
+$DMUI_Health_SubsystemRenderer	Renderer
+$DMUI_Pages_SettingsResetTooltip	Zurücksetzen speichert das Standard-Seitenleistenlayout sofort und lädt andere mitgelieferte Schnittstellenstandards in den Entwurf. Verwenden Sie Anwenden, um diese zu speichern.
+$DMUI_Pages_SettingsRevertTooltip	Verwerfen verwirft ausstehende Schnittstellenbearbeitungen und stellt gespeicherte Einstellungen wieder her. Änderungen am Seitenleistenlayout wurden bereits gespeichert.
+$DMUI_Pages_SettingsApplyTooltip	Anwenden speichert die Host-Einstellungen in DearModdingUI.toml. Änderungen am Seitenleistenlayout werden sofort gespeichert; Vorschau der Darstellung wird live aktualisiert und die Typografie wird bei Bedarf einmal neu aufgebaut.
+$DMUI_Dialog_Working	In Bearbeitung...
+$DMUI_Settings_SettingsSaved	Einstellungen gespeichert.
+$DMUI_Settings_SyncColorAvailable	Diese Spielfarbe in die Akzentvorschau kopieren. Verwenden Sie Anwenden zum Speichern.
+$DMUI_Settings_SyncColorUnavailable	Farbe nicht verfügbar. Erfordert Fallout 4 mit gültigen Spielfarbeinstellungen.
+$DMUI_Settings_SyncFromHud	Vom HUD synchronisieren
+$DMUI_Settings_SyncFromPipboy	Vom Pip-Boy synchronisieren
+$DMUI_Settings_ColorVisionPresets	Farbsehschwäche-freundliche Voreinstellungen
+$DMUI_Settings_DefaultGreen	Standard-Grün
+$DMUI_Settings_AccessibleBlue	Barrierefreies Blau
+$DMUI_Settings_OkabeBlue	Okabe-Ito-Blau, unterscheidbar bei häufigen Farbsehschwächen
+$DMUI_Settings_AccessibleOrange	Barrierefreies Orange
+$DMUI_Settings_OkabeOrange	Okabe-Ito-Orange, unterscheidbar bei häufigen Farbsehschwächen
+$DMUI_Settings_AccessibleSkyBlue	Barrierefreies Himmelblau
+$DMUI_Settings_OkabeSkyBlue	Okabe-Ito-Himmelblau, unterscheidbar bei häufigen Farbsehschwächen
+$DMUI_Settings_AccessibleVermillion	Barrierefreies Vermillion
+$DMUI_Settings_OkabeVermillion	Okabe-Ito-Vermillion, unterscheidbar bei häufigen Farbsehschwächen
+$DMUI_Settings_AccessiblePurple	Barrierefreies Violett
+$DMUI_Settings_OkabePurple	Okabe-Ito-Violett, unterscheidbar bei häufigen Farbsehschwächen
+$DMUI_Settings_FeedbackExampleInfo	Änderungen werden beim erneuten Öffnen des Menüs angewendet.
+$DMUI_Settings_FeedbackExampleWarning	Diese Option kann das Spieltempo beeinflussen.
+$DMUI_Settings_FeedbackExampleError	Minimum darf Maximum nicht überschreiten.
+$DMUI_Settings_FeedbackPreview	Vorschau des Feld-Feedbacks
+$DMUI_Settings_Appearance	Darstellung
+$DMUI_Settings_SidebarLayout	Seitenleistenlayout (sofort gespeichert)
+$DMUI_Settings_AccentColor	Akzentfarbe
+$DMUI_Settings_AccentColorHelp	Färbt Auswahlen, Steuerelemente, Links und jedes Phosphor-Menüsymbol im Farbmodus neu ein.
+$DMUI_Settings_SyncAccent	Akzent mit Spiel synchronisieren
+$DMUI_Settings_SyncAccentHelp	Kopiert einmalig die aktuelle HUD- oder Pip-Boy-Farbe. Verwenden Sie Anwenden zum Speichern oder Verwerfen zum Abbrechen.
+$DMUI_Settings_IconColorMode	Symbolfarbmodus
+$DMUI_Settings_IconColorModeHelp	Farbige Symbole verwenden den obigen Akzent; monochrome Symbole verwenden die aktive Textfarbe.
+$DMUI_Settings_IconModeColored	Farbig (Akzent)
+$DMUI_Settings_IconModeMonochrome	Monochrom (Text)
+$DMUI_Settings_LogoColors	Logofarben
+$DMUI_Settings_LogoColorsHelp	Verwendet die ursprünglichen Logofarben oder den aktuellen Akzent, unabhängig vom Symbolfarbmodus.
+$DMUI_Settings_LogoOriginalColors	Originalfarben
+$DMUI_Settings_LogoAccent	Akzent
+$DMUI_Settings_WindowBackgroundOpacity	Fensterhintergrund-Deckkraft
+$DMUI_Settings_WindowBackgroundOpacityHelp	Erhöht oder verringert die Dunkelheit des Host-Fensters, ohne den Client-Inhalt zu verändern.
+$DMUI_Settings_PaletteBackground	Befehlspalette-Hintergrund
+$DMUI_Settings_PaletteBackgroundHelp	Legt die erhöhte Oberflächenfarbe der Befehlspalette fest.
+$DMUI_Settings_PaletteOpacity	Befehlspalette-Deckkraft
+$DMUI_Settings_PaletteOpacityHelp	Steuert, wie durchscheinend das abgedunkelte Host-Panel durch die Palette sichtbar ist.
+$DMUI_Settings_BackgroundBlur	Hintergrundunschärfe
+$DMUI_Settings_BackgroundBlurHelp	Verwischt das Spiel hinter dem Host-Fenster; Deaktivieren vermeidet die Unschärfe-Durchläufe.
+$DMUI_Settings_BlurStrength	Unschärfestärke
+$DMUI_Settings_BlurStrengthHelp	Passt die Unschärfe-Sample-Streuung pro Frame an, ohne Grafikressourcen neu zuzuweisen.
+$DMUI_Settings_FeedbackPlacement	Platzierung des Feld-Feedbacks
+$DMUI_Settings_FeedbackInfo	Feld-Feedback: Info
+$DMUI_Settings_FeedbackInfoHelp	Farbe nur für informatives Feld-Feedback.
+$DMUI_Settings_FeedbackWarning	Feld-Feedback: Warnung
+$DMUI_Settings_FeedbackWarningHelp	Farbe nur für Warnungs-Feld-Feedback.
+$DMUI_Settings_FeedbackError	Feld-Feedback: Fehler
+$DMUI_Settings_FeedbackErrorHelp	Farbe nur für Fehler-Feld-Feedback.
+$DMUI_Settings_Readability	Lesbarkeit
+$DMUI_Settings_UiScale	UI-Skalierung (Anwenden erforderlich)
+$DMUI_Settings_UiScaleHelp	Multipliziert die auflösungsabhängige Größenbestimmung; Anwenden erstellt die Typografie einmal neu vor dem nächsten Frame.
+$DMUI_Settings_BodyFontFamily	Schriftfamilie (Anwenden erforderlich)
+$DMUI_Settings_BodyFontFamilyHelp	Listet Schriftfamilien-Ordner in Data/F4SE/Plugins/DearModdingUI/Fonts auf; Anwenden erstellt die ausgewählte Familie einmal neu.
+$DMUI_Settings_AppliedThisFrame	Dieser Frame angewendet: {}
+$DMUI_Settings_HotkeyConflictDefault	Konflikt: vorgeschlagener Standard ist bereits zugewiesen.
+$DMUI_Settings_HotkeyConflictOverride	Konflikt: gespeicherte Belegung ist einer anderen Aktion oder dem Menü-Umschalter zugewiesen.
+$DMUI_Settings_HotkeyInvalidOverride	Ungültig: gespeicherte Belegung wird für dieses Eingabegerät nicht erkannt.
+$DMUI_Settings_InputAndBehavior	Eingabe und Verhalten
+$DMUI_Settings_TypingNeedsKeyboard	Tippen erfordert eine Tastatur.
+$DMUI_Settings_MenuToggleController	Menü-Umschalter (Controller)
+$DMUI_Settings_MenuToggleKeyboard	Menü-Umschalter (Tastatur)
+$DMUI_Settings_MenuToggleHelp	Öffnet und schließt das gemeinsame Menü. Anwenden speichert die Belegung für diese Sitzung und zukünftige Starts.
+$DMUI_Settings_FallSoulsMode	FallSouls-Modus
+$DMUI_Settings_FallSoulsModeHelp	Spiel weiterlaufen lassen, während dieses Menü geöffnet ist. Wird beim nächsten Öffnen des Menüs angewendet.
+$DMUI_Settings_ClientHotkeys	Client-Hotkeys
+$DMUI_Settings_ClientHotkeysHelp	Belegungen gehören zu DearModdingUI. Änderungen unten werden sofort gespeichert.
+$DMUI_Settings_NoClientActions	Keine Client-Aktionen oder gespeicherten Überschreibungen.
+$DMUI_Settings_HotkeyColumnAction	Aktion
+$DMUI_Settings_HotkeyColumnKeyboard	Tastatur / Maus
+$DMUI_Settings_HotkeyColumnController	Controller
+$DMUI_Settings_NotRegisteredClearable	Nicht registriert. Gespeicherte Belegungen können gelöscht werden.
+$DMUI_Settings_NotRegisteredInactive	Nicht registriert. Diese gespeicherte Belegung ist inaktiv und kann gelöscht werden.
+$DMUI_Settings_HostFacts	Host-Informationen (schreibgeschützt)
+$DMUI_Settings_HostFactsHelp	Vom DearModdingUI-Host aufgelöste Werte.
+$DMUI_Settings_PixelSize	{} px
+$DMUI_Settings_ResolvedTypographySize	Aufgelöste Typografiegröße
+$DMUI_Settings_ResolvedTypographySizeHelp	Abgeleitet aus der Backbuffer-Höhe und der angewendeten UI-Skalierung an einer Frame-Grenze.
+$DMUI_Settings_EffectiveUiScale	Effektive UI-Skalierung
+$DMUI_Settings_EffectiveUiScaleHelp	Abgeleitet aus Auflösung und [Additional] fMenuUiScale.
+$DMUI_Typography_NoAtlas	Es konnte kein verwendbarer Schriftatlas vorbereitet werden. Prüfen Sie die mitgelieferten Schriftdateien und starten Sie neu.
+$DMUI_Typography_FamilyUnavailable	Die angeforderte Schriftfamilie "{}" war nicht verfügbar; stattdessen wird "{}" verwendet.
+$DMUI_Typography_BodyFontFailed	Die Textschrift für "{}" konnte nicht geladen werden; stattdessen wird "{}" verwendet.
+$DMUI_Typography_MissingRolesOne	Für den mitgelieferten Schriftstil {} wird eine Ersatzschrift verwendet.
+$DMUI_Typography_MissingRolesOther	Für die mitgelieferten Schriftstile {} wird eine Ersatzschrift verwendet.
+$DMUI_Typography_IconsUnavailable	Phosphor-Symbole sind nicht verfügbar; Beschriftungen bleiben reiner Text.
+$DMUI_Typography_NoSystemFallbacks	Es wurden keine System-Ersatzschriften geladen; nicht lateinischer Text wird möglicherweise nicht dargestellt.
+$DMUI_Typography_EmergencyFont	Die integrierte Notfallschrift sorgt dafür, dass Text lesbar bleibt.
+$DMUI_Typography_ReadyOne	Schriftfamilie "{}" mit allen mitgelieferten Schriftstilen, Phosphor-Symbolen und {} System-Ersatzschrift geladen.
+$DMUI_Typography_ReadyOther	Schriftfamilie "{}" mit allen mitgelieferten Schriftstilen, Phosphor-Symbolen und {} System-Ersatzschriften geladen.
+$DMUI_Typography_Rebuilding	Der Schriftatlas wird für die angeforderte Familie neu aufgebaut.
+$DMUI_Input_WaitingForGameData	Wartet darauf, dass die Spieldaten bereit sind.
+$DMUI_Input_Installing	Das Abfangen von {}, {} und {} wird installiert.
+$DMUI_Input_Ready	Das Abfangen von {}, {} und {} ist installiert.
+$DMUI_Input_SingletonUnavailable	Das Singleton von {} ist nicht verfügbar; starten Sie neu, sobald die Spieldaten bereit sind.
+$DMUI_Input_ReceiverOffsetMismatch	Das Receiver-Layout von {} stimmt nicht mit dieser Laufzeit überein; prüfen Sie die Spiel- und Plugin-Versionen.
+$DMUI_Input_VtableUnavailable	Die vtable des Receivers {} ist nicht verfügbar; starten Sie das Spiel neu.
+$DMUI_Input_TargetUnavailable	Das Ziel PerformInputProcessing von {} ist nicht verfügbar; prüfen Sie die Spielversion.
+$DMUI_Input_AlreadyHooked	Der Receiver {} wurde bereits umgeleitet; prüfen Sie, ob ein inkompatibler Eingabe-Hook vorhanden ist.
+$DMUI_Input_PatchFailed	Der Patch des Receivers {} ist fehlgeschlagen; prüfen Sie, ob ein inkompatibler Eingabe-Hook vorhanden ist.
+$DMUI_Input_OriginalTargetLost	Der Hook von {} hat sein ursprüngliches Ziel verloren; starten Sie das Spiel neu.
+$DMUI_Input_InterceptionFailed	Das Abfangen von {} ist fehlgeschlagen.
+$DMUI_Input_InterceptionUnavailable	Das erforderliche Abfangen der Spieleingaben ist nicht verfügbar.
+$DMUI_Renderer_DataMissing	Die Renderer-Daten sind null.
+$DMUI_Renderer_NotInitialized	Die Renderer-Daten sind nicht initialisiert.
+$DMUI_Renderer_WindowObjectMissing	Das aktuelle Renderer-Fenster ist null.
+$DMUI_Renderer_SwapChainMissing	Das aktuelle Renderer-Fenster hat keine Swapchain.
+$DMUI_Renderer_DeviceMissing	Die Renderer-Daten enthalten kein D3D11-Gerät.
+$DMUI_Renderer_ContextMissing	Die Renderer-Daten enthalten keinen D3D11-Gerätekontext.
+$DMUI_Renderer_WindowHandleMissing	Das aktuelle Renderer-Fenster hat kein HWND.
+$DMUI_Renderer_BindingChanged	Die Renderer-Bindung hat sich während der Erfassung geändert.
+$DMUI_Renderer_InvalidBinding	Der Kandidat für die Anbindung ist ungültig.
+$DMUI_Renderer_HookInstallationFailed	Die Renderer-Bindung war gültig, aber die Swapchain-Hooks konnten nicht installiert werden.
+$DMUI_Renderer_BindingValid	Die Renderer-Bindung ist gültig.
+$DMUI_Renderer_WaitingForPresent	Die Renderer-Bindung ist gültig, aber Present wurde noch nicht beobachtet.
+$DMUI_Config_CorrectionWrongType	{}: falscher Werttyp, Standardwert verwendet
+$DMUI_Config_CorrectionReplaced	{} {} wurde durch {} ersetzt
+$DMUI_Config_BindingIgnored	{}.{} wurde ignoriert, da es kein Text war
+$DMUI_Config_MoreCorrectionsOne	und {} weitere Korrektur
+$DMUI_Config_MoreCorrectionsOther	und {} weitere Korrekturen
+$DMUI_Config_CorrectedSummary	Korrigierte Einstellungen werden verwendet: {}. Verwenden Sie auf der Einstellungsseite {}, um die übernommenen Werte zu speichern.
+$DMUI_Config_InspectFailed	{} konnte nicht geprüft werden: {}. Es werden die Standardwerte verwendet; prüfen Sie die Dateiberechtigungen und starten Sie neu.
+$DMUI_Config_Absent	Es werden die Standardwerte verwendet; die Konfigurationsdatei fehlt.
+$DMUI_Config_Loaded	Einstellungen aus {} geladen.
+$DMUI_Config_LoadFailed	{} konnte nicht geladen werden: {}. Es werden die Standardwerte verwendet; korrigieren oder entfernen Sie die Datei und starten Sie neu.
+$DMUI_Config_LoadFailedUnknown	{} konnte nicht geladen werden. Es werden die Standardwerte verwendet; korrigieren oder entfernen Sie die Datei und starten Sie neu.
+$DMUI_Config_EstablishFailed	Die Host-Einstellungen konnten nicht eingerichtet werden: {}. Es werden die Standardwerte verwendet; starten Sie nach der Korrektur der Konfiguration neu.
+$DMUI_Config_EstablishFailedUnknown	Die Host-Einstellungen konnten nicht eingerichtet werden. Es werden die Standardwerte verwendet; starten Sie nach der Korrektur der Konfiguration neu.
+$DMUI_Config_CreateDirectoryFailed	Das Erstellen des Einstellungsverzeichnisses für {} ist fehlgeschlagen: {} (Windows-Fehler {}).
+$DMUI_Config_OpenTemporaryFailed	Das Öffnen der temporären Einstellungsdatei {} ist fehlgeschlagen: {} (Windows-Fehler {}).
+$DMUI_Config_WriteTemporaryFailed	Das Schreiben der temporären Einstellungsdatei {} ist fehlgeschlagen: {} (Windows-Fehler {}).
+$DMUI_Config_FlushTemporaryFailed	Das Leeren der Puffer der temporären Einstellungsdatei {} ist fehlgeschlagen: {} (Windows-Fehler {}).
+$DMUI_Config_CloseTemporaryFailed	Das Schließen der temporären Einstellungsdatei {} ist fehlgeschlagen: {} (Windows-Fehler {}).
+$DMUI_Config_RemoveTemporaryFailed	Das Entfernen der temporären Einstellungsdatei {} ist fehlgeschlagen: {} (Windows-Fehler {}).
+$DMUI_Config_ReplaceFallbackFailed	Das Ersetzen der Einstellungsdatei {} während des Ersatzkopierens zwischen Laufwerken ist fehlgeschlagen: {} (Windows-Fehler {}).
+$DMUI_Config_ReplaceFailed	Das Ersetzen der Einstellungsdatei {} ist fehlgeschlagen: {} (Windows-Fehler {}).
+$DMUI_Config_CrossVolumeAdvice	Windows meldete zuerst ERROR_NOT_SAME_DEVICE (17): {}. Das kann auftreten, wenn ein Mod-Manager die temporäre Datei und die vorhandene Konfiguration unterschiedlichen Laufwerken zuordnet. Prüfen Sie, ob der Überschreibungs- oder Ausgabeort des Mod-Managers beschreibbar ist und genügend freien Speicherplatz hat, und speichern Sie dann erneut.
+$DMUI_Config_Saved	Einstellungen in {} gespeichert.
+$DMUI_Config_SavedByCopy	Einstellungen in {} gespeichert, wobei ersatzweise ein nicht atomares Kopieren zwischen Laufwerken verwendet wurde.
+$DMUI_Config_PersistFailed	Das Speichern von {} ist fehlgeschlagen: {}
+$DMUI_Config_PersistFailedUnknown	Das Speichern von {} ist aus unbekanntem Grund fehlgeschlagen.
+$DMUI_Config_SavedAccepted	Übernommene Einstellungen in {} gespeichert.
+$DMUI_Config_SaveFailedActive	Die Einstellungen bleiben aktiv, aber das letzte Speichern ist fehlgeschlagen: {}
+$DMUI_MCM_General	Allgemein
+$DMUI_MCM_Action	Aktion
+$DMUI_MCM_ButtonNoAction	Diese Schaltfläche hat keine Aktion.
+$DMUI_MCM_SwfOnlyPage	Diese Seite enthält nur nicht dargestellte SWF-Komponenten.
+$DMUI_MCM_None	Keine
+$DMUI_MCM_PageName	Seite {}
+$DMUI_MCM_Unbound	Nicht belegt
+$DMUI_MCM_CannotBind	Kann nicht belegt werden
+$DMUI_MCM_BindingUnavailable	Belegung nicht verfügbar
+$DMUI_MCM_Modifier	Modifikator {}
+$DMUI_MCM_Keycode	Tastencode {}
+$DMUI_MCM_ReasonConditionFalse	Diese Zeile ist durch ihre Bedingung ausgeblendet.
+$DMUI_MCM_ReasonConditionPending	Es wird noch geprüft, ob diese Zeile angezeigt werden soll.
+$DMUI_MCM_ReasonUnsupported	Dieses Steuerelement wird nicht unterstützt.
+$DMUI_MCM_ReasonUndeclaredModSetting	Diese Einstellung ist in der MCM-Datei settings.ini nicht deklariert.
+$DMUI_MCM_ReasonKeybindUnbound	Dieser Hotkey ist in MCM nicht belegt.
+$DMUI_MCM_ReasonKeybindDefinitionMissing	Dieser Hotkey ist in der MCM-Datei keybinds.json des Mods nicht deklariert.
+$DMUI_MCM_ReasonKeybindDefinitionsMissing	Dieser Mod hat keine MCM-Datei keybinds.json, daher können seine Hotkeys nicht belegt werden.
+$DMUI_MCM_ReasonKeybindDefinitionsInvalid	Die MCM-Datei keybinds.json dieses Mods konnte nicht gelesen werden, daher können seine Hotkeys nicht belegt werden.
+$DMUI_MCM_ReasonKeybindBindingsInvalid	Die Tastenbelegungen des Benutzers in MCM konnten nicht gelesen werden.
+$DMUI_MCM_ReasonMcmNotInstalled	Mod Configuration Menu ist nicht installiert.
+$DMUI_MCM_ReasonMcmNotInstalledPage	Mod Configuration Menu ist nicht installiert, daher können Mod-Einstellungen nicht geändert werden.
+$DMUI_MCM_ReasonRuntimeNotReady	Laden Sie einen Spielstand, um diese Einstellungen zu ändern.
+$DMUI_MCM_ReasonValuePending	Warten auf den Wert dieser Einstellung.
+$DMUI_MCM_ReasonValueMissing	Der Wert dieser Einstellung ist nicht verfügbar.
+$DMUI_MCM_ReasonValueFailed	Der Wert dieser Einstellung konnte nicht gelesen werden.
+$DMUI_MCM_ReasonFileChoicesPending	Warten auf die Aktualisierung dieser Dateiliste.
+$DMUI_MCM_ReasonFileChoicesFailed	Diese Dateiliste konnte nicht gelesen werden.
+$DMUI_MCM_ReasonUnsupportedAction	Diese Aktion wird nicht unterstützt.
+$DMUI_MCM_ReasonUnavailable	Diese Einstellung ist nicht verfügbar.
+$DMUI_MCM_LoadingVisibility	Sichtbarkeit der Einstellungen wird geladen...
+$DMUI_MCM_ConditionsNotApplied	Kompatibilität: nicht angewendete Bedingungen: {}. Ein steuerndes Element ist nicht verwendbar oder sein Wert fehlt bzw. konnte nicht gelesen werden; abhängige Inhalte werden angezeigt.
+$DMUI_MCM_ActionFailed	Aktion '{}': {}
+$DMUI_MCM_ExecutionFailed	Ausführung fehlgeschlagen
+$DMUI_MCM_CompatibilitySummary	Kompatibilität: {}.
+$DMUI_MCM_UnsupportedActions	nicht unterstützte Aktionen: {}
+$DMUI_MCM_UndeclaredSettings	nicht deklarierte gespeicherte Einstellungen: {}
+$DMUI_MCM_FileListFailed	Dateien aus dem Pfad '{}' mit der Maske '{}' konnten nicht aufgelistet werden.
+$DMUI_MCM_FileListFailedDetail	Dateien aus dem Pfad '{}' mit der Maske '{}' konnten nicht aufgelistet werden: {}.
+$DMUI_MCM_FilePathMissing	der konfigurierte Pfad fehlt oder ist leer
+$DMUI_SettingsPage_ResetAll	Alle zurücksetzen
+$DMUI_SettingsPage_ResetAllTooltip	Zurücksetzen lädt die Standardwerte aller Einstellungen in den Entwurf. Mit Anwenden speichern.
+$DMUI_SettingsPage_Revert	Verwerfen
+$DMUI_SettingsPage_RevertTooltip	Verwerfen verwirft ausstehende Änderungen und stellt die gespeicherten Einstellungen wieder her.
+$DMUI_SettingsPage_Apply	Anwenden ({})
+$DMUI_SettingsPage_ApplyTooltipOne	Anwenden speichert {} ausstehende Änderung.
+$DMUI_SettingsPage_ApplyTooltipOther	Anwenden speichert {} ausstehende Änderungen.
+$DMUI_SettingsPage_ModifiedOnly	Nur geänderte
+$DMUI_SettingsPage_SearchHint	Einstellungen durchsuchen...
+$DMUI_SettingsPage_UnsupportedControl	Nicht unterstütztes Einstellungssteuerelement.
+$DMUI_SettingsPage_AppliesNow	Wird sofort angewendet.
+$DMUI_SettingsPage_Unavailable	Nicht verfügbar

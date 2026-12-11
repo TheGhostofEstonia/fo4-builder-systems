@@ -1,0 +1,14 @@
+{
+  "probeEpochMs": 82703331,
+  "videoStartMs": 82702593,
+  "endMs": 82795921,
+  "camera": [
+    422,
+    -804,
+    -29,
+    4,
+    10
+  ],
+  "instance": "370576-01DD84D254CB6FD1",
+  "focusReach": "GustEastReach"
+}

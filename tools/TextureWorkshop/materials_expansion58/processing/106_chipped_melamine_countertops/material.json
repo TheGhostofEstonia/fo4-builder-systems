@@ -1,0 +1,82 @@
+{
+  "id": "106",
+  "proposal_id": 184,
+  "slug": "106_chipped_melamine_countertops",
+  "material_key": "chipped_melamine_countertops",
+  "material_name": "Chipped Melamine Countertops",
+  "family": "coating",
+  "roughness_base": 0.43,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 0.85,
+  "relief_amplitude_m": 0.0015,
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Surviving epoxy or melamine is smoother and slightly above the exposed porous backing.",
+    "relief_range_m": 0.0015,
+    "roughness_range": [
+      0.4300000071525574,
+      0.8949999809265137
+    ],
+    "specular_strength_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+  },
+  "runtime_files": [
+    {
+      "file": "106_chipped_melamine_countertops_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "824db31851f7b60b37dbfd9e467d419f7fa8ccf8db0fb762bf74644e8828827f"
+    },
+    {
+      "file": "106_chipped_melamine_countertops_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "cce1052949dff1d11f141b57626dfea93aa8bfc687ec543dfd00742ffd196b96"
+    },
+    {
+      "file": "106_chipped_melamine_countertops_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "6bb39e9178311cf1a6f731b96e942f9639b50fee0463674c33558724179ee239"
+    }
+  ],
+  "source_sha256": "70b38d873bce08ac4a32003619aa5fba1b24176a3651f5ddd191d80c81febd1c",
+  "prompt": "Use case: photorealistic-natural. Original hyperrealistic BASE COLOR game material: chipped late-1950s melamine countertop laminate, muted ivory warm cream with a very faint irregular retro boomerang-and-fleck print in desaturated seafoam and ochre, worn knife scuffs, stains, several small ragged delaminated patches exposing dark compressed particleboard underneath. Pattern subtle not a bold graphic poster. Grounded industrial retrofuturism inspired by Fallout1 and real aged diner/workshop surfaces, not copied assets. Perfect square2048x2048 orthographic top-down flat texture fills all edges, continuously repeatable. Diffuse color only under evenly flat neutral light; no directional shadows, shiny highlights or reflections, no countertop perimeter, room, objects, perspective, text, border, logos or collage. Rich physically plausible microdetail with moderate wear, mostly intact laminate."
+}

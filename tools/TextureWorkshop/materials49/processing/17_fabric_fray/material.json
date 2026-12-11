@@ -1,0 +1,141 @@
+{
+  "id": "17",
+  "stencil_file": "17_fabric_fray.png",
+  "stencil_name": "Woven fabric and fray",
+  "material_key": "fabric_fray",
+  "material_name": "Frayed Civil Defense Canvas",
+  "substrate": "coarse olive woven canvas",
+  "palette": [
+    "#686D49",
+    "#999679",
+    "#B4A989"
+  ],
+  "description": "Coarse faded olive canvas with alternating warp and weft, worn fuzzy raised fibers, small frayed abrasion patches and tan exposed threads; continuous backed textile with no open holes.",
+  "resolution": [
+    2048,
+    2048
+  ],
+  "texture_span_m": 0.12,
+  "suggested_relief_range_m": 0.00035,
+  "source_stencil_relief_m": 0.0002,
+  "orientation": "Align with garment or upholstery weave; disable random rotation",
+  "surface_mode": "opaque",
+  "alpha_mode": "OPAQUE",
+  "alpha_threshold": 0,
+  "two_sided": false,
+  "tiling_intent": "repeatable surface; verify edges before claiming seamless",
+  "roughness_base": 0.93,
+  "roughness_range": [
+    0.76,
+    0.99
+  ],
+  "specular_base": 0.035,
+  "specular_range": [
+    0.016,
+    0.056
+  ],
+  "emittance_multiplier": 0,
+  "maps": {
+    "basecolor": {
+      "encoding": "sRGB RGB; add linear alpha for cutout",
+      "dds": "BC7_UNORM_SRGB",
+      "runtime_slot": "diffuse"
+    },
+    "normal_dx": {
+      "encoding": "linear tangent-space DirectX; +Y down",
+      "dds": "BC5_UNORM",
+      "runtime_slot": "normal"
+    },
+    "smoothspec": {
+      "encoding": "linear R=scalar specular; G=1-roughness; B unused",
+      "dds": "BC5_UNORM",
+      "runtime_slot": "smoothspec"
+    },
+    "height": {
+      "encoding": "linear normalized grayscale, preferably 16-bit PNG",
+      "role": "authoring only; not assigned to generic runtime displacement"
+    },
+    "roughness": {
+      "encoding": "linear grayscale PNG",
+      "role": "authoring; converted into smoothspec G"
+    },
+    "specular": {
+      "encoding": "linear grayscale PNG",
+      "role": "authoring; packed into smoothspec R"
+    }
+  },
+  "map_design_notes": "Separate material regions where possible. Height follows physical relief, never image brightness alone. Normal uses relief and physical span; tune subtly. Specular/roughness follow substrate and weathering, not just global grayscale. All numeric settings are artistic starting points, not measured BRDF values. Backed canvas avoids introducing alpha holes that cannot be justified by the image. Weave height is submillimeter.",
+  "image_prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Coarse faded olive canvas with alternating warp and weft, worn fuzzy raised fibers, small frayed abrasion patches and tan exposed threads; continuous backed textile with no open holes. Palette: #686D49,#999679,#B4A989. Opaque full-coverage material; no transparent background. Arrange surface features to repeat naturally at all image boundaries; no central focal object. ",
+  "slug": "17_fabric_fray",
+  "opacity_mode": "OPAQUE",
+  "prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Coarse faded olive canvas with alternating warp and weft, worn fuzzy raised fibers, small frayed abrasion patches and tan exposed threads; continuous backed textile with no open holes. Palette: #686D49,#999679,#B4A989. Opaque full-coverage material; no transparent background. Arrange surface features to repeat naturally at all image boundaries; no central focal object. ",
+  "base_roughness": 0.93,
+  "base_specular": 0.035,
+  "relief_amplitude_m": 0.00035,
+  "physical_tile_size_m": 0.12,
+  "family": "textile",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Aligned fine fibers or pores with locally detected narrow checks/creases.",
+    "height_min_m": -0.000254844781011343,
+    "height_max_m": 1.3928588487033267e-05,
+    "slope_scale": 1.0,
+    "normal_min_z": 0.5996077656745911,
+    "roughness_range": [
+      0.9050000309944153,
+      0.9900000095367432
+    ],
+    "specular_range": [
+      0.17499999701976776,
+      0.17499999701976776
+    ],
+    "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+    "alpha_coverage_at_128": 1.0,
+    "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+  },
+  "runtime_files": [
+    {
+      "file": "17_fabric_fray_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "594ff1f01f852e1ac9a71e935be539ad57b07b6490ef03536a8668ba524d6aed"
+    },
+    {
+      "file": "17_fabric_fray_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "8f5c4b33297278216f7806bb5c9b29d7398a92a5416fea90224a5870e668e9db"
+    },
+    {
+      "file": "17_fabric_fray_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "47b805eacf162377441b6aee38b1e45715b88134907c42494b68a10a2d809bea"
+    }
+  ],
+  "source_sha256": "3dc4bf30d4460309a1c7f59cfe9cc0bf0374c2ceca62b3b131c2f72d333ff776"
+}

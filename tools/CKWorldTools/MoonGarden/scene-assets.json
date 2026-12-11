@@ -1,0 +1,437 @@
+[
+  {
+    "id": "MoonGardenSky",
+    "local": 2176,
+    "mesh": "MoonGarden\\NightSky.nif",
+    "bounds": [
+      -21010,
+      -21010,
+      -21010,
+      21010,
+      21010,
+      21010
+    ],
+    "refs": [
+      {
+        "id": "MoonGardenSkyRef",
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "local": 2336,
+        "persistent": false
+      }
+    ]
+  },
+  {
+    "id": "MoonGardenFont",
+    "local": 2177,
+    "mesh": "MoonGarden\\Shrine\\Font.nif",
+    "bounds": [
+      -165,
+      -165,
+      -12,
+      165,
+      165,
+      245
+    ],
+    "refs": [
+      {
+        "id": "MoonGardenFontRef",
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "local": 2337,
+        "persistent": false
+      }
+    ]
+  },
+  {
+    "id": "MoonGardenFountainWater",
+    "local": 2178,
+    "mesh": "MoonGarden\\Shrine\\FountainWater.nif",
+    "bounds": [
+      -140,
+      -140,
+      35,
+      140,
+      140,
+      165
+    ],
+    "refs": [
+      {
+        "id": "MoonGardenFountainWaterRef",
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "local": 2338,
+        "persistent": false
+      }
+    ]
+  },
+  {
+    "id": "MoonGardenMinute",
+    "local": 2179,
+    "mesh": "MoonGarden\\Shrine\\Minute.nif",
+    "bounds": [
+      -125,
+      -125,
+      45,
+      125,
+      125,
+      112
+    ],
+    "refs": [
+      {
+        "id": "MoonGardenMinuteRef",
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "local": 2339,
+        "persistent": true
+      }
+    ]
+  },
+  {
+    "id": "MoonGardenHour",
+    "local": 2180,
+    "mesh": "MoonGarden\\Shrine\\Hour.nif",
+    "bounds": [
+      -125,
+      -125,
+      45,
+      125,
+      125,
+      112
+    ],
+    "refs": [
+      {
+        "id": "MoonGardenHourRef",
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "local": 2340,
+        "persistent": true
+      }
+    ]
+  },
+  {
+    "id": "MoonGardenSanctuary",
+    "local": 2182,
+    "mesh": "MoonGarden\\Shrine\\Sanctuary.nif",
+    "bounds": [
+      -186,
+      -139,
+      -2,
+      186,
+      139,
+      238
+    ],
+    "refs": [
+      {
+        "id": "MoonGardenSanctuaryRef",
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ],
+        "local": 2341,
+        "persistent": false
+      }
+    ]
+  },
+  {
+    "id": "MoonGardenCherry",
+    "local": 2181,
+    "mesh": "MoonGarden\\FloweringCherry.nif",
+    "bounds": [
+      -331,
+      -321,
+      -20,
+      309,
+      331,
+      558
+    ],
+    "refs": [
+      {
+        "id": "MoonGardenCherry01",
+        "local": 2368,
+        "pos": [
+          -357.0,
+          -2380,
+          18.464
+        ],
+        "rot": [
+          0,
+          0,
+          2.591
+        ],
+        "scale": 0.983
+      },
+      {
+        "id": "MoonGardenCherry02",
+        "local": 2369,
+        "pos": [
+          882.0,
+          -2170,
+          -7.514
+        ],
+        "rot": [
+          0,
+          0,
+          0.413
+        ],
+        "scale": 0.945
+      },
+      {
+        "id": "MoonGardenCherry03",
+        "local": 2370,
+        "pos": [
+          -357.0,
+          -1715.0,
+          4.147
+        ],
+        "rot": [
+          0,
+          0,
+          -2.428
+        ],
+        "scale": 0.946
+      },
+      {
+        "id": "MoonGardenCherry04",
+        "local": 2371,
+        "pos": [
+          840.0,
+          -1225.0,
+          28.549
+        ],
+        "rot": [
+          0,
+          0,
+          -2.056
+        ],
+        "scale": 0.883
+      },
+      {
+        "id": "MoonGardenCherry05",
+        "local": 2372,
+        "pos": [
+          -350.0,
+          -1015.0,
+          -5.733
+        ],
+        "rot": [
+          0,
+          0,
+          -2.13
+        ],
+        "scale": 0.859
+      },
+      {
+        "id": "MoonGardenCherry06",
+        "local": 2373,
+        "pos": [
+          336.0,
+          -504.0,
+          0.521
+        ],
+        "rot": [
+          0,
+          0,
+          0.336
+        ],
+        "scale": 0.882
+      },
+      {
+        "id": "MoonGardenCherry07",
+        "local": 2374,
+        "pos": [
+          462.0,
+          126.0,
+          3.122
+        ],
+        "rot": [
+          0,
+          0,
+          0.765
+        ],
+        "scale": 0.949
+      },
+      {
+        "id": "MoonGardenCherry08",
+        "local": 2375,
+        "pos": [
+          -1120,
+          140,
+          20.167
+        ],
+        "rot": [
+          0,
+          0,
+          2.556
+        ],
+        "scale": 1.027
+      },
+      {
+        "id": "MoonGardenCherry09",
+        "local": 2376,
+        "pos": [
+          -1099.0,
+          -1120,
+          64.591
+        ],
+        "rot": [
+          0,
+          0,
+          1.701
+        ],
+        "scale": 1.025
+      },
+      {
+        "id": "MoonGardenCherry10",
+        "local": 2377,
+        "pos": [
+          1190,
+          -1680,
+          51.918
+        ],
+        "rot": [
+          0,
+          0,
+          1.583
+        ],
+        "scale": 1.104
+      },
+      {
+        "id": "MoonGardenCherry11",
+        "local": 2378,
+        "pos": [
+          1330,
+          -2590,
+          11.463
+        ],
+        "rot": [
+          0,
+          0,
+          3.121
+        ],
+        "scale": 0.894
+      },
+      {
+        "id": "MoonGardenCherry12",
+        "local": 2379,
+        "pos": [
+          -1190,
+          -2170,
+          -14.647
+        ],
+        "rot": [
+          0,
+          0,
+          -1.282
+        ],
+        "scale": 0.929
+      },
+      {
+        "id": "MoonGardenCherry13",
+        "local": 2380,
+        "pos": [
+          -840,
+          1610,
+          44.965
+        ],
+        "rot": [
+          0,
+          0,
+          -1.805
+        ],
+        "scale": 1.057
+      },
+      {
+        "id": "MoonGardenCherry14",
+        "local": 2381,
+        "pos": [
+          1190,
+          1680,
+          10.751
+        ],
+        "rot": [
+          0,
+          0,
+          2.646
+        ],
+        "scale": 0.867
+      },
+      {
+        "id": "MoonGardenCherry15",
+        "local": 2382,
+        "pos": [
+          1750,
+          280,
+          2.076
+        ],
+        "rot": [
+          0,
+          0,
+          -2.086
+        ],
+        "scale": 1.098
+      },
+      {
+        "id": "MoonGardenCherry16",
+        "local": 2383,
+        "pos": [
+          -1820,
+          -420,
+          31.342
+        ],
+        "rot": [
+          0,
+          0,
+          -2.481
+        ],
+        "scale": 0.872
+      }
+    ]
+  }
+]

@@ -1,0 +1,141 @@
+{
+  "id": "02",
+  "stencil_file": "02_asphalt_fissures.png",
+  "stencil_name": "Asphalt fissures",
+  "material_key": "asphalt_fissures",
+  "material_name": "Abandoned Highway Asphalt",
+  "substrate": "oxidized bitumen and crushed stone",
+  "palette": [
+    "#393A36",
+    "#68695F",
+    "#9B927A"
+  ],
+  "description": "Dry gray-black asphalt with branching stress fissures, varied embedded crushed stones and a few tan dust-filled cracks; aggregate remains irregular rather than pebble circles.",
+  "resolution": [
+    2048,
+    2048
+  ],
+  "texture_span_m": 1.6,
+  "suggested_relief_range_m": 0.007,
+  "source_stencil_relief_m": -0.006,
+  "orientation": "Align long fissure with surface stress",
+  "surface_mode": "opaque",
+  "alpha_mode": "OPAQUE",
+  "alpha_threshold": 0,
+  "two_sided": false,
+  "tiling_intent": "repeatable surface; verify edges before claiming seamless",
+  "roughness_base": 0.94,
+  "roughness_range": [
+    0.77,
+    0.99
+  ],
+  "specular_base": 0.035,
+  "specular_range": [
+    0.016,
+    0.056
+  ],
+  "emittance_multiplier": 0,
+  "maps": {
+    "basecolor": {
+      "encoding": "sRGB RGB; add linear alpha for cutout",
+      "dds": "BC7_UNORM_SRGB",
+      "runtime_slot": "diffuse"
+    },
+    "normal_dx": {
+      "encoding": "linear tangent-space DirectX; +Y down",
+      "dds": "BC5_UNORM",
+      "runtime_slot": "normal"
+    },
+    "smoothspec": {
+      "encoding": "linear R=scalar specular; G=1-roughness; B unused",
+      "dds": "BC5_UNORM",
+      "runtime_slot": "smoothspec"
+    },
+    "height": {
+      "encoding": "linear normalized grayscale, preferably 16-bit PNG",
+      "role": "authoring only; not assigned to generic runtime displacement"
+    },
+    "roughness": {
+      "encoding": "linear grayscale PNG",
+      "role": "authoring; converted into smoothspec G"
+    },
+    "specular": {
+      "encoding": "linear grayscale PNG",
+      "role": "authoring; packed into smoothspec R"
+    }
+  },
+  "map_design_notes": "Separate material regions where possible. Height follows physical relief, never image brightness alone. Normal uses relief and physical span; tune subtly. Specular/roughness follow substrate and weathering, not just global grayscale. All numeric settings are artistic starting points, not measured BRDF values.",
+  "image_prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Dry gray-black asphalt with branching stress fissures, varied embedded crushed stones and a few tan dust-filled cracks; aggregate remains irregular rather than pebble circles. Palette: #393A36,#68695F,#9B927A. Opaque full-coverage material; no transparent background. Arrange surface features to repeat naturally at all image boundaries; no central focal object. ",
+  "slug": "02_asphalt_fissures",
+  "opacity_mode": "OPAQUE",
+  "prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Dry gray-black asphalt with branching stress fissures, varied embedded crushed stones and a few tan dust-filled cracks; aggregate remains irregular rather than pebble circles. Palette: #393A36,#68695F,#9B927A. Opaque full-coverage material; no transparent background. Arrange surface features to repeat naturally at all image boundaries; no central focal object. ",
+  "base_roughness": 0.94,
+  "base_specular": 0.035,
+  "relief_amplitude_m": 0.007,
+  "physical_tile_size_m": 1.6,
+  "family": "mineral",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Fine aggregate relief and locally detected recessed pores; restrained depth.",
+    "height_min_m": -0.0020920108072459698,
+    "height_max_m": 0.00013998756185173988,
+    "slope_scale": 1.0,
+    "normal_min_z": 0.754473865032196,
+    "roughness_range": [
+      0.9350000023841858,
+      0.9800000190734863
+    ],
+    "specular_range": [
+      0.17499999701976776,
+      0.17499999701976776
+    ],
+    "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+    "alpha_coverage_at_128": 1.0,
+    "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+  },
+  "runtime_files": [
+    {
+      "file": "02_asphalt_fissures_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "af2dcf16af57460e61e0d0d2b6c4a4fba3eb5d959b5e1f6450cd6f4d940736f5"
+    },
+    {
+      "file": "02_asphalt_fissures_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "89b89c5be6a9d5b096723113679c4af79d3ec177b544a0c49d483a50c6d2c757"
+    },
+    {
+      "file": "02_asphalt_fissures_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "11608baa78dcd8285d7097bb7fc2a4cf9394df39f0bcb28bd4ad0d92b94e7e53"
+    }
+  ],
+  "source_sha256": "9955e0342693a957aaf0ddb0a01ffc7225889c83c4430bbbc9fb072a5e16ff66"
+}

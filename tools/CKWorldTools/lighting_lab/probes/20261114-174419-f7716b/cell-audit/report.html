@@ -1,0 +1,309 @@
+<!doctype html><meta charset="utf-8"><title>CK Lighting Audit</title><style>body{font:16px system-ui;background:#171b22;color:#e4e9f2;max-width:1100px;margin:32px auto;padding:0 20px}summary{font-size:1.2rem;cursor:pointer}details{background:#222936;padding:18px;margin:12px 0;border-radius:8px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}</style><h1>CK Lighting Audit</h1><p>Read-only authoring report. Sphere overlap is not measured GPU cost.</p><details open><summary>Cell</summary><pre>{
+  &quot;key&quot;: &quot;ckwroomauthoringdemo.esp|000800&quot;,
+  &quot;plugin&quot;: &quot;ckwroomauthoringdemo.esp&quot;,
+  &quot;file_form_id&quot;: &quot;01000800&quot;,
+  &quot;editor_id&quot;: &quot;CKWRoomAuthoringDemo&quot;,
+  &quot;signature&quot;: &quot;CELL&quot;,
+  &quot;deleted&quot;: false,
+  &quot;interior&quot;: true
+}</pre></details><details open><summary>Override Chain</summary><pre>[
+  {
+    &quot;key&quot;: &quot;ckwroomauthoringdemo.esp|000800&quot;,
+    &quot;plugin&quot;: &quot;ckwroomauthoringdemo.esp&quot;,
+    &quot;file_form_id&quot;: &quot;01000800&quot;,
+    &quot;editor_id&quot;: &quot;CKWRoomAuthoringDemo&quot;,
+    &quot;signature&quot;: &quot;CELL&quot;,
+    &quot;deleted&quot;: false
+  }
+]</pre></details><details open><summary>Links</summary><pre>{
+  &quot;LTMP&quot;: {
+    &quot;key&quot;: &quot;fallout4.esm|0300E2&quot;,
+    &quot;chain&quot;: [
+      {
+        &quot;key&quot;: &quot;fallout4.esm|0300E2&quot;,
+        &quot;plugin&quot;: &quot;fallout4.esm&quot;,
+        &quot;file_form_id&quot;: &quot;000300E2&quot;,
+        &quot;editor_id&quot;: &quot;DefaultLightingTemplate&quot;,
+        &quot;signature&quot;: &quot;LGTM&quot;,
+        &quot;deleted&quot;: false
+      }
+    ]
+  },
+  &quot;XCIM&quot;: {
+    &quot;key&quot;: &quot;fallout4.esm|0016C4&quot;,
+    &quot;chain&quot;: [
+      {
+        &quot;key&quot;: &quot;fallout4.esm|0016C4&quot;,
+        &quot;plugin&quot;: &quot;fallout4.esm&quot;,
+        &quot;file_form_id&quot;: &quot;000016C4&quot;,
+        &quot;editor_id&quot;: &quot;DefaultImageSpaceF4&quot;,
+        &quot;signature&quot;: &quot;IMGS&quot;,
+        &quot;deleted&quot;: false
+      }
+    ]
+  },
+  &quot;XGDR&quot;: {
+    &quot;key&quot;: null,
+    &quot;chain&quot;: []
+  },
+  &quot;XCCM&quot;: {
+    &quot;key&quot;: null,
+    &quot;chain&quot;: []
+  }
+}</pre></details><details open><summary>Effective Lighting</summary><pre>{
+  &quot;ambient_rgb&quot;: {
+    &quot;value&quot;: [
+      28,
+      30,
+      34
+    ],
+    &quot;plugin&quot;: &quot;ckwroomauthoringdemo.esp&quot;,
+    &quot;subrecord&quot;: &quot;XCLL&quot;,
+    &quot;inherited&quot;: false,
+    &quot;byte_offset&quot;: 0
+  },
+  &quot;directional_rgb&quot;: {
+    &quot;value&quot;: [
+      80,
+      84,
+      90
+    ],
+    &quot;plugin&quot;: &quot;ckwroomauthoringdemo.esp&quot;,
+    &quot;subrecord&quot;: &quot;XCLL&quot;,
+    &quot;inherited&quot;: false,
+    &quot;byte_offset&quot;: 4
+  },
+  &quot;fog_near_rgb&quot;: {
+    &quot;value&quot;: [
+      75,
+      99,
+      97
+    ],
+    &quot;plugin&quot;: &quot;ckwroomauthoringdemo.esp&quot;,
+    &quot;subrecord&quot;: &quot;XCLL&quot;,
+    &quot;inherited&quot;: false,
+    &quot;byte_offset&quot;: 8
+  },
+  &quot;fog_near&quot;: {
+    &quot;value&quot;: 2000.0,
+    &quot;plugin&quot;: &quot;ckwroomauthoringdemo.esp&quot;,
+    &quot;subrecord&quot;: &quot;XCLL&quot;,
+    &quot;inherited&quot;: false,
+    &quot;byte_offset&quot;: 12
+  },
+  &quot;fog_far&quot;: {
+    &quot;value&quot;: 12000.0,
+    &quot;plugin&quot;: &quot;ckwroomauthoringdemo.esp&quot;,
+    &quot;subrecord&quot;: &quot;XCLL&quot;,
+    &quot;inherited&quot;: false,
+    &quot;byte_offset&quot;: 16
+  },
+  &quot;direction_xy&quot;: {
+    &quot;value&quot;: 0,
+    &quot;plugin&quot;: &quot;fallout4.esm&quot;,
+    &quot;subrecord&quot;: &quot;DATA&quot;,
+    &quot;inherited&quot;: true,
+    &quot;byte_offset&quot;: 20
+  },
+  &quot;direction_z&quot;: {
+    &quot;value&quot;: 90,
+    &quot;plugin&quot;: &quot;fallout4.esm&quot;,
+    &quot;subrecord&quot;: &quot;DATA&quot;,
+    &quot;inherited&quot;: true,
+    &quot;byte_offset&quot;: 24
+  },
+  &quot;directional_fade&quot;: {
+    &quot;value&quot;: 0.0,
+    &quot;plugin&quot;: &quot;fallout4.esm&quot;,
+    &quot;subrecord&quot;: &quot;DATA&quot;,
+    &quot;inherited&quot;: true,
+    &quot;byte_offset&quot;: 28
+  },
+  &quot;fog_clip&quot;: {
+    &quot;value&quot;: 12000.0,
+    &quot;plugin&quot;: &quot;fallout4.esm&quot;,
+    &quot;subrecord&quot;: &quot;DATA&quot;,
+    &quot;inherited&quot;: true,
+    &quot;byte_offset&quot;: 32
+  },
+  &quot;fog_power&quot;: {
+    &quot;value&quot;: 0.699999988079071,
+    &quot;plugin&quot;: &quot;ckwroomauthoringdemo.esp&quot;,
+    &quot;subrecord&quot;: &quot;XCLL&quot;,
+    &quot;inherited&quot;: false,
+    &quot;byte_offset&quot;: 36
+  },
+  &quot;fog_far_rgb&quot;: {
+    &quot;value&quot;: [
+      99,
+      95,
+      75
+    ],
+    &quot;plugin&quot;: &quot;ckwroomauthoringdemo.esp&quot;,
+    &quot;subrecord&quot;: &quot;XCLL&quot;,
+    &quot;inherited&quot;: false,
+    &quot;byte_offset&quot;: 72
+  },
+  &quot;fog_max&quot;: {
+    &quot;value&quot;: 0.699999988079071,
+    &quot;plugin&quot;: &quot;ckwroomauthoringdemo.esp&quot;,
+    &quot;subrecord&quot;: &quot;XCLL&quot;,
+    &quot;inherited&quot;: false,
+    &quot;byte_offset&quot;: 76
+  },
+  &quot;light_fade_begin&quot;: {
+    &quot;value&quot;: 12000.0,
+    &quot;plugin&quot;: &quot;fallout4.esm&quot;,
+    &quot;subrecord&quot;: &quot;DATA&quot;,
+    &quot;inherited&quot;: true,
+    &quot;byte_offset&quot;: 80
+  },
+  &quot;light_fade_end&quot;: {
+    &quot;value&quot;: 13000.0,
+    &quot;plugin&quot;: &quot;fallout4.esm&quot;,
+    &quot;subrecord&quot;: &quot;DATA&quot;,
+    &quot;inherited&quot;: true,
+    &quot;byte_offset&quot;: 84
+  },
+  &quot;directional_ambient&quot;: {
+    &quot;value&quot;: {
+      &quot;axis_rgb&quot;: [
+        [
+          28,
+          30,
+          34
+        ],
+        [
+          28,
+          30,
+          34
+        ],
+        [
+          28,
+          30,
+          34
+        ],
+        [
+          28,
+          30,
+          34
+        ],
+        [
+          28,
+          30,
+          34
+        ],
+        [
+          28,
+          30,
+          34
+        ]
+      ],
+      &quot;specular_rgb&quot;: [
+        0,
+        0,
+        0
+      ],
+      &quot;fresnel&quot;: 1.0
+    },
+    &quot;plugin&quot;: &quot;ckwroomauthoringdemo.esp&quot;,
+    &quot;subrecord&quot;: &quot;XCLL&quot;,
+    &quot;inherited&quot;: false
+  }
+}</pre></details><details open><summary>Lights</summary><pre>[
+  {
+    &quot;key&quot;: &quot;ckwroomauthoringdemo.esp|000845&quot;,
+    &quot;plugin&quot;: &quot;ckwroomauthoringdemo.esp&quot;,
+    &quot;file_form_id&quot;: &quot;01000845&quot;,
+    &quot;editor_id&quot;: &quot;CKWRoomAuthoringDemoKeyLightRef&quot;,
+    &quot;signature&quot;: &quot;REFR&quot;,
+    &quot;deleted&quot;: false,
+    &quot;base&quot;: &quot;ckwroomauthoringdemo.esp|000842&quot;,
+    &quot;transform&quot;: [
+      0.0,
+      100.0,
+      170.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    &quot;initially_disabled&quot;: false,
+    &quot;enable_parent&quot;: null,
+    &quot;base_record&quot;: {
+      &quot;key&quot;: &quot;ckwroomauthoringdemo.esp|000842&quot;,
+      &quot;plugin&quot;: &quot;ckwroomauthoringdemo.esp&quot;,
+      &quot;file_form_id&quot;: &quot;01000842&quot;,
+      &quot;editor_id&quot;: &quot;CKWRoomAuthoringDemoKeyLight&quot;,
+      &quot;signature&quot;: &quot;LIGH&quot;,
+      &quot;deleted&quot;: false
+    },
+    &quot;radius&quot;: 650,
+    &quot;rgb&quot;: [
+      210,
+      230,
+      255
+    ],
+    &quot;light_flags&quot;: &quot;00001001&quot;,
+    &quot;shadow&quot;: true,
+    &quot;spot&quot;: false,
+    &quot;falloff&quot;: 1.0,
+    &quot;fov&quot;: 90.0,
+    &quot;near_clip&quot;: 7.217400074005127,
+    &quot;off_by_default&quot;: false,
+    &quot;base_plugin&quot;: &quot;ckwroomauthoringdemo.esp&quot;,
+    &quot;reference_overrides&quot;: {}
+  },
+  {
+    &quot;key&quot;: &quot;ckwroomauthoringdemo.esp|00084D&quot;,
+    &quot;plugin&quot;: &quot;ckwroomauthoringdemo.esp&quot;,
+    &quot;file_form_id&quot;: &quot;0100084D&quot;,
+    &quot;editor_id&quot;: &quot;CKWRoomAuthoringDemoFillLightRef&quot;,
+    &quot;signature&quot;: &quot;REFR&quot;,
+    &quot;deleted&quot;: false,
+    &quot;base&quot;: &quot;ckwroomauthoringdemo.esp|00084A&quot;,
+    &quot;transform&quot;: [
+      -500.0,
+      100.0,
+      170.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    &quot;initially_disabled&quot;: false,
+    &quot;enable_parent&quot;: null,
+    &quot;base_record&quot;: {
+      &quot;key&quot;: &quot;ckwroomauthoringdemo.esp|00084A&quot;,
+      &quot;plugin&quot;: &quot;ckwroomauthoringdemo.esp&quot;,
+      &quot;file_form_id&quot;: &quot;0100084A&quot;,
+      &quot;editor_id&quot;: &quot;CKWRoomAuthoringDemoFillLight&quot;,
+      &quot;signature&quot;: &quot;LIGH&quot;,
+      &quot;deleted&quot;: false
+    },
+    &quot;radius&quot;: 650,
+    &quot;rgb&quot;: [
+      255,
+      205,
+      160
+    ],
+    &quot;light_flags&quot;: &quot;00000001&quot;,
+    &quot;shadow&quot;: false,
+    &quot;spot&quot;: false,
+    &quot;falloff&quot;: 1.0,
+    &quot;fov&quot;: 90.0,
+    &quot;near_clip&quot;: 7.217400074005127,
+    &quot;off_by_default&quot;: false,
+    &quot;base_plugin&quot;: &quot;ckwroomauthoringdemo.esp&quot;,
+    &quot;reference_overrides&quot;: {}
+  }
+]</pre></details><details open><summary>Sphere Overlap Pairs</summary><pre>[
+  [
+    &quot;ckwroomauthoringdemo.esp|000845&quot;,
+    &quot;ckwroomauthoringdemo.esp|00084D&quot;
+  ]
+]</pre></details><details open><summary>Findings</summary><pre>[]</pre></details><details open><summary>Assets</summary><pre>[]</pre></details><details open><summary>Limits</summary><pre>[
+  &quot;Unsaved CK edits are not on disk.&quot;,
+  &quot;Overlap is an authoring proxy, not GPU time, cone intersection, occlusion or runtime light activation.&quot;,
+  &quot;Record IDs are canonical owner-plugin/local-ID pairs, not runtime load slots.&quot;,
+  &quot;Active order includes installed vanilla DLC/CCC files, enabled plugins and their declared masters.&quot;,
+  &quot;Exterior weather/region selection and runtime image-space modifiers are not inferred from the CELL.&quot;
+]</pre></details>

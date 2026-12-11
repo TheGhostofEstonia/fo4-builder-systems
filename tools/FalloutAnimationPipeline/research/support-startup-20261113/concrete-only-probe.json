@@ -1,0 +1,26 @@
+{
+  "archive": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\DLCworkshop01 - Main.ba2",
+  "member": "meshes/dlc02/setdressing/workshop/concretewalls/workshopconcretemidfloor01foundation.nif",
+  "sha256": "21711f165bbc07eca70d6e2940e235f58dab62001a2aebd3142e4307538e4de8",
+  "padded_render_bounds": [
+    -130,
+    -130,
+    -226,
+    130,
+    130,
+    2
+  ],
+  "top_units": 0,
+  "thickness_units": 224,
+  "stand_height": 5,
+  "spawn_height": 133,
+  "native_collision": "bhkNPCollisionObject; unmodified vanilla foundation",
+  "study": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\object-projects\\carry-study-20261111\\build\\carry-package-BlockFixed13\\study.json",
+  "texture_archives": {
+    "textures/interiors/building/bldconcretewall01_s.dds": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Fallout4 - Textures1.ba2",
+    "textures/interiors/building/bldconcretewall01_n.dds": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Fallout4 - Textures1.ba2",
+    "textures/DLC02/SetDressing/DLC02ConcreteWalls02_n.dds": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\DLCworkshop01 - Textures.ba2",
+    "textures/DLC02/SetDressing/DLC02ConcreteWalls02_s.dds": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\DLCworkshop01 - Textures.ba2"
+  },
+  "runtime_verified": false
+}

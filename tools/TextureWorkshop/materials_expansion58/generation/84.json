@@ -1,0 +1,12 @@
+{
+  "id": "84",
+  "prompt": "Use case: photorealistic-natural. Asset: original square 2048x2048 seamless game-material BASE COLOR texture. Subject: water-warped corrugated cardboard sheet, papery tan-brown liner with rippled water damage, dark irregular tide stains, soft crushed creases, irregular torn liner patches exposing dense narrow parallel corrugated kraft-paper flutes underneath; fibrous fuzzy edges and dry dirt. Flat material surface for abandoned storage packaging in grounded Fallout 1 inspired retrofuturistic industrial world. Fullframe sheet with no box object, tape, printed writing or labels. Straight-on orthographic material scan; flat uniform neutral diffuse illumination, no directional shadows, specular highlights, perspective, vignette or border. Tileable across opposite edges.",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1fe4d-dd85-79e0-8c07-8d55d483f507\\exec-740b1040-29aa-48fd-b72a-d0d871aa01ff.png",
+  "engine": "built-in image_gen",
+  "review": "Visually inspected for material identity, plausible weathering, absence of unrelated objects and fullframe surface composition. Generated imagery rather than a measured scan; some relief shading remains.",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "saved_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials_expansion58\\artwork\\84.png"
+}

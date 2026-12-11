@@ -1,0 +1,143 @@
+MATERIAL GEOMETRY STENCILS - 19 ORIGINAL BRUSH MASKS
+
+Usage: white reveals paint or relief, black protects the surface. These are
+scalar geometric coverage stamps, not photographs, albedo maps or measured scans.
+Use in Texture Workshop Material brush / mask. Each PNG is 1024 square,
+8-bit grayscale, opaque, with antialiased features and a zero-valued border.
+Each footprint fades before the image border for isolated stamping. Not seamless.
+
+Start around 0.25-0.6 strength and build in several strokes. A soft footprint
+gives natural transitions, while narrow cracks need a larger on-screen brush.
+View Plane and random angle suit isotropic chips/pits. Directional masks need
+an aligned fixed angle or Stencil projection. Do not random-rotate brick bond,
+wood grain, woven threads or machining marks unless the object requires it.
+
+Relief suggestions below are signed artistic starting points for real-world
+metre-scale objects: negative means recessed, positive raised. Coverage itself
+is non-negative; use a separate relief sign control to choose dents or buildup.
+Keep depth small and inspect under oblique lighting. Bump does not change a
+silhouette. These masks do not require or add mesh subdivision.
+
+AUTHORSHIP / USE: Original procedural assets created for this workflow. No
+third-party texture data. You may use, modify and redistribute the masks and
+their generator in personal or commercial projects without attribution.
+No extra permission or paid asset download is required.
+
+REPRODUCTION: run generate_stencils.py with Blender 5.2 bundled python.exe.
+NumPy is the only dependency. A unique fixed seed is recorded per stencil.
+The manifest contains geometry analysis, scale/orientation hints and SHA256.
+The companion create_contact_sheet.ps1 uses installed .NET System.Drawing.
+
+01 Concrete spall | 01_concrete_spall.png
+Geometry: Brittle concrete loses irregular connected flakes; exposed aggregate interrupts the fracture boundary.
+Footprint: 0.15-0.6 m | Relief starting point: -0.008 m
+Orientation: Free rotation
+Spacing starting point: 18% | Directional: False
+
+02 Asphalt fissures | 02_asphalt_fissures.png
+Geometry: A dominant jagged fissure branches into narrower cracks with granular shoulders.
+Footprint: 0.5-2 m | Relief starting point: -0.006 m
+Orientation: Align long fissure with surface stress
+Spacing starting point: 10% | Directional: True
+
+03 Plaster peeling | 03_plaster_peeling.png
+Geometry: Thin plaster detaches in broad irregular flakes joined by hairline fractures.
+Footprint: 0.2-0.8 m | Relief starting point: -0.0015 m
+Orientation: Free rotation
+Spacing starting point: 18% | Directional: False
+
+04 Brick mortar fractures | 04_brick_mortar.png
+Geometry: Staggered bed and head joints follow masonry bond; small cracks propagate from mortar into brick.
+Footprint: 1.2-2 m | Relief starting point: -0.004 m
+Orientation: Keep horizontal joints level; turn off random rotation
+Spacing starting point: 18% | Directional: True
+
+05 Stone granular chips | 05_stone_chips.png
+Geometry: Angular mineral fragments leave varied elongated chips rather than round bubbles.
+Footprint: 0.1-0.5 m | Relief starting point: -0.003 m
+Orientation: Free rotation
+Spacing starting point: 18% | Directional: False
+
+06 Limestone pits | 06_limestone_pits.png
+Geometry: Dissolution creates clustered small pores and larger irregular connected cavities.
+Footprint: 0.15-0.5 m | Relief starting point: -0.002 m
+Orientation: Free rotation
+Spacing starting point: 18% | Directional: False
+
+07 Slate lamina splits | 07_slate_lamina.png
+Geometry: Closely spaced subparallel cleavages dominate; occasional cross fractures step between layers.
+Footprint: 0.2-0.8 m | Relief starting point: -0.002 m
+Orientation: Align cleavage to visible stone strata
+Spacing starting point: 10% | Directional: True
+
+08 Wood longitudinal splits | 08_wood_splits.png
+Geometry: Drying cracks run along fibres with tapered ends, narrow branches and strong directional coherence.
+Footprint: 0.15-0.7 m | Relief starting point: -0.002 m
+Orientation: Align vertical stencil grain to timber; disable random rotation
+Spacing starting point: 10% | Directional: True
+
+09 Endgrain checks | 09_endgrain_checks.png
+Geometry: Rings remain concentric while drying checks propagate radially, cutting across annual growth.
+Footprint: 0.1-0.5 m | Relief starting point: -0.002 m
+Orientation: Centre on cut end of timber; modest rotation only
+Spacing starting point: 18% | Directional: True
+
+10 Rust pitting | 10_rust_pitting.png
+Geometry: Corrosion pits nucleate in clustered sites, then merge into rough irregular patches.
+Footprint: 0.05-0.3 m | Relief starting point: -0.0006 m
+Orientation: Free rotation
+Spacing starting point: 18% | Directional: False
+
+11 Brushed metal scratches | 11_metal_scratches.png
+Geometry: Fine parallel scoring follows machining direction, with sparse deeper cross scratches.
+Footprint: 0.03-0.25 m | Relief starting point: -0.00015 m
+Orientation: Align brushing direction; disable random rotation
+Spacing starting point: 10% | Directional: True
+
+12 Hammered metal dents | 12_hammered_dents.png
+Geometry: Overlapping shallow hammer strikes form irregular rounded facets with roughly similar tool size.
+Footprint: 0.1-0.4 m | Relief starting point: -0.001 m
+Orientation: Free rotation; low brush strength
+Spacing starting point: 18% | Directional: False
+
+13 Chipped paint islands | 13_chipped_paint.png
+Geometry: Coating failure produces small jagged islands with fine satellite losses along their boundaries.
+Footprint: 0.05-0.4 m | Relief starting point: -0.0003 m
+Orientation: Free rotation
+Spacing starting point: 18% | Directional: False
+
+14 Ceramic glaze crazing | 14_ceramic_crazing.png
+Geometry: Thermal mismatch generates a connected polygonal hairline network, with finer secondary cracks.
+Footprint: 0.05-0.3 m | Relief starting point: -0.00015 m
+Orientation: Free rotation; apply sparsely
+Spacing starting point: 18% | Directional: False
+
+15 Rubber stress cracks | 15_rubber_cracks.png
+Geometry: Aging rubber forms repeated directional checking with short transverse links.
+Footprint: 0.05-0.3 m | Relief starting point: -0.0006 m
+Orientation: Orient cracks across expected stretch; disable random rotation
+Spacing starting point: 10% | Directional: True
+
+16 Leather creases | 16_leather_creases.png
+Geometry: Unequal elongated cellular creases combine with broader folds across the flexible hide.
+Footprint: 0.05-0.3 m | Relief starting point: -0.0005 m
+Orientation: Align broad folds with bending direction
+Spacing starting point: 18% | Directional: True
+
+17 Woven fabric and fray | 17_fabric_fray.png
+Geometry: Alternating warp and weft exposure creates an orthogonal weave; broken fibres extend along thread directions.
+Footprint: 0.015-0.12 m | Relief starting point: 0.0002 m
+Orientation: Align with garment or upholstery weave; disable random rotation
+Spacing starting point: 10% | Directional: True
+
+18 Soil clods | 18_soil_clods.png
+Geometry: Compacted soil separates into irregular clods with fine grains in interstices.
+Footprint: 0.2-1 m | Relief starting point: 0.004 m
+Orientation: Free rotation
+Spacing starting point: 18% | Directional: False
+
+19 Moss colonies | 19_moss_colonies.png
+Geometry: Growth advances in clustered tufts with small elongated leaves radiating around local centres.
+Footprint: 0.05-0.5 m | Relief starting point: 0.001 m
+Orientation: Free rotation; build coverage gradually
+Spacing starting point: 18% | Directional: False

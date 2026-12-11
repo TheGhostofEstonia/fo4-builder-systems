@@ -1,0 +1,141 @@
+{
+  "id": "34",
+  "stencil_file": "34_weld_bead.png",
+  "stencil_name": "Weld bead and spatter",
+  "material_key": "weld_bead",
+  "material_name": "Workshop Weld Seam",
+  "substrate": "welded bare carbon steel",
+  "palette": [
+    "#60685E",
+    "#929887",
+    "#786947"
+  ],
+  "description": "A gently irregular vertical stacked-dime weld bead joining dull gray steel, tiny rounded spatter droplets and restrained straw-blue temper discoloration; no intense chrome reflections.",
+  "resolution": [
+    2048,
+    2048
+  ],
+  "texture_span_m": 0.5,
+  "suggested_relief_range_m": 0.0015,
+  "source_stencil_relief_m": 0.0008,
+  "orientation": "Align with the surface direction; disable random rotation",
+  "surface_mode": "opaque",
+  "alpha_mode": "OPAQUE",
+  "alpha_threshold": 0,
+  "two_sided": false,
+  "tiling_intent": "repeatable surface; verify edges before claiming seamless",
+  "roughness_base": 0.53,
+  "roughness_range": [
+    0.36,
+    0.61
+  ],
+  "specular_base": 0.42,
+  "specular_range": [
+    0.189,
+    0.672
+  ],
+  "emittance_multiplier": 0,
+  "maps": {
+    "basecolor": {
+      "encoding": "sRGB RGB; add linear alpha for cutout",
+      "dds": "BC7_UNORM_SRGB",
+      "runtime_slot": "diffuse"
+    },
+    "normal_dx": {
+      "encoding": "linear tangent-space DirectX; +Y down",
+      "dds": "BC5_UNORM",
+      "runtime_slot": "normal"
+    },
+    "smoothspec": {
+      "encoding": "linear R=scalar specular; G=1-roughness; B unused",
+      "dds": "BC5_UNORM",
+      "runtime_slot": "smoothspec"
+    },
+    "height": {
+      "encoding": "linear normalized grayscale, preferably 16-bit PNG",
+      "role": "authoring only; not assigned to generic runtime displacement"
+    },
+    "roughness": {
+      "encoding": "linear grayscale PNG",
+      "role": "authoring; converted into smoothspec G"
+    },
+    "specular": {
+      "encoding": "linear grayscale PNG",
+      "role": "authoring; packed into smoothspec R"
+    }
+  },
+  "map_design_notes": "Separate material regions where possible. Height follows physical relief, never image brightness alone. Normal uses relief and physical span; tune subtly. Specular/roughness follow substrate and weathering, not just global grayscale. All numeric settings are artistic starting points, not measured BRDF values.",
+  "image_prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. A gently irregular vertical stacked-dime weld bead joining dull gray steel, tiny rounded spatter droplets and restrained straw-blue temper discoloration; no intense chrome reflections. Palette: #60685E,#929887,#786947. Opaque full-coverage material; no transparent background. Arrange surface features to repeat naturally at all image boundaries; no central focal object. ",
+  "slug": "34_weld_bead",
+  "opacity_mode": "OPAQUE",
+  "prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. A gently irregular vertical stacked-dime weld bead joining dull gray steel, tiny rounded spatter droplets and restrained straw-blue temper discoloration; no intense chrome reflections. Palette: #60685E,#929887,#786947. Opaque full-coverage material; no transparent background. Arrange surface features to repeat naturally at all image boundaries; no central focal object. ",
+  "base_roughness": 0.53,
+  "base_specular": 0.42,
+  "relief_amplitude_m": 0.0015,
+  "physical_tile_size_m": 0.5,
+  "family": "metal",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Raised patch/weld/fastener/tread regions estimated from local exposed-metal regions.",
+    "height_min_m": -1.1249279850744642e-05,
+    "height_max_m": 0.0010324999457225204,
+    "slope_scale": 1.0,
+    "normal_min_z": 0.8632068634033203,
+    "roughness_range": [
+      0.39249998331069946,
+      0.6278931498527527
+    ],
+    "specular_range": [
+      0.19999998807907104,
+      0.8999999761581421
+    ],
+    "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+    "alpha_coverage_at_128": 1.0,
+    "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+  },
+  "runtime_files": [
+    {
+      "file": "34_weld_bead_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "01c6cd845d007be22b25403c130ae966cd38af2aa9758541b3b52a8b8dbf0445"
+    },
+    {
+      "file": "34_weld_bead_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "aaf04b4f126d3c84aafb095f3404b534be42e4cb7eb31fa751a937bebb2fe7e4"
+    },
+    {
+      "file": "34_weld_bead_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "c21f420df5aa18f518bdbb013f262c8573f07eceb1c55e64c4de903bf2ec96eb"
+    }
+  ],
+  "source_sha256": "88734be1a6c4d82d47d926477cb229363d8104ee3ea1f7103cef0903ccce518f"
+}

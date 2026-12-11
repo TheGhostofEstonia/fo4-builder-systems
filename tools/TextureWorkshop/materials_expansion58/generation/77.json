@@ -1,0 +1,12 @@
+{
+  "id": "77",
+  "prompt": "Use case: photorealistic-natural. Asset: original square 2048x2048 seamless game-material BASE COLOR texture. Subject: flat worn conveyor-belt rubber surface, muted dark charcoal industrial rubber, fine dense longitudinal abrasion from top to bottom, patches rubbed smoother and gray, shallow cuts, tiny localized tan fabric reinforcement peeking through scuffs, ingrained mineral dust and dry age cracking. Hyperrealistic rugged mid-century industrial retrofuturism inspired by Fallout 1. Full square continuous rubber surface, no conveyor machinery, no belt edges or product photograph. Orthographic flat material scan with evenly neutral diffuse color illumination, no shadows, reflective highlights, perspective, border or text. Physically plausible subtle microstructure, seamless opposite edges.",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1fe4d-dd85-79e0-8c07-8d55d483f507\\exec-e9869d3e-408c-4724-83ed-d8c2cbd32d48.png",
+  "engine": "built-in image_gen",
+  "review": "Visually inspected for material identity and fullframe unwrapped surface composition. Some generated ridge shading remains.",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "saved_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials_expansion58\\artwork\\77.png"
+}

@@ -1,0 +1,20 @@
+{
+  "subject": "River",
+  "source": "Hydra GetNodeWorldTransform in the running Fallout 4 scene",
+  "samplesByNode": {
+    "West02 petal 01": 79,
+    "West02 petal 02": 79,
+    "West02 petal 03": 79,
+    "West02 petal 04": 79,
+    "West02 petal 05": 79,
+    "West02 petal 06": 79,
+    "West02 petal 07": 79,
+    "West02 petal 08": 79,
+    "West02 petal 09": 79,
+    "West02 petal 10": 79,
+    "West02 petal 11": 79,
+    "West02 petal 12": 79
+  },
+  "observedLandings": [],
+  "passed": false
+}

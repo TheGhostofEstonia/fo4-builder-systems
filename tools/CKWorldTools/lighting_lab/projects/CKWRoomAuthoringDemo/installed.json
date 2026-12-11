@@ -1,0 +1,14 @@
+{
+  "plan": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\lighting_lab\\projects\\CKWRoomAuthoringDemo\\builds\\20261114-173450-12ba9e\\plan.json",
+  "files": {
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\CKWRoomAuthoringDemo.esp": "3e1fbf03982852db95c202407d10351713bc88c7436b1b87943a74e76eeb343d",
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Scripts\\CKWRoomAuthoringDemoFixtureSwitch.pex": "26393764dca435c0221fefe51303af391841962387bb982b651334a3bbe11828",
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Scripts\\CKWRoomAuthoringDemoLightCue.pex": "e09353ce8c7c1792f3127ffd6b4452f584a1dd485a154ca64a907098b6e3c83b",
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Scripts\\Source\\User\\CKWRoomAuthoringDemoFixtureSwitch.psc": "d9897950172ea20b4a00b5d9515c4f2e4b9a1b01ba25eb27f6b6e63971fca6da",
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Scripts\\Source\\User\\CKWRoomAuthoringDemoLightCue.psc": "f3903f3e4bf9eb03d9c7fe488df562627e0ceecb24d1b2c791d64e227aff016c",
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\CKWorldTools\\LightingProjects\\CKWRoomAuthoringDemo\\Fill.nif": "badd1714e3b1d5f6e990cf22e0321d8b7f80517315144cec0c597282891b0542",
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\CKWorldTools\\LightingProjects\\CKWRoomAuthoringDemo\\Key.nif": "6e3557a0c1a2bc8a1a7ead2fa9dbcc4aa7e7de804787d3fefb7beae7f7c946fb",
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Materials\\CKWorldTools\\LightingProjects\\CKWRoomAuthoringDemo\\Fill.bgsm": "9601248f2c91dd36d665964f0212e9b0e31ee01027f4d6a919dd04d364435a86",
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Materials\\CKWorldTools\\LightingProjects\\CKWRoomAuthoringDemo\\Key.bgsm": "a853f4e0324fafbbd4e98fe8af2b36811f33924c2977434c63420945921b216d"
+  }
+}

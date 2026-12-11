@@ -1,0 +1,14 @@
+{
+  "plan": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWBlendDemo\\staging\\20261026-230121-ee98ff\\plan.json",
+  "files": {
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\CKWBlendDemo.esp": "b00a6b642de2e49ffe838d9f1666be02ee1ebe5890007c1eee68dbd8a1b3d939",
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\CKWorldTools\\CKWBlendDemo\\Section_m1_m1.nif": "73455e363afb725221bfb069d4a762578817b612f05c916168113b17bb88dbfe",
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\CKWorldTools\\CKWBlendDemo\\Section_m1_0.nif": "ee611fbdaf3d74fb362494429793b5c2aadc72efe387eff9bad77062f5fbe898",
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\CKWorldTools\\CKWBlendDemo\\Section_m1_1.nif": "0a331e5b140cb40e415725b751384d9ee90f78f85647b55e042dc0c592600b78",
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\CKWorldTools\\CKWBlendDemo\\Section_0_m1.nif": "89e3d9e6151540921d90c4bf91696785d54e49c5ce2a92ed953d44c7ea1afef5",
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\CKWorldTools\\CKWBlendDemo\\Section_0_0.nif": "1899c219f6566fb80426cb5e09f2d277219ea8094dc447395b455266cac77f46",
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\CKWorldTools\\CKWBlendDemo\\Section_0_1.nif": "ed1e2a042f2ae67c330059e1b578e0bc335b4b829d2afd6a53cd2b8a0b2842d1",
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\CKWorldTools\\CKWBlendDemo\\Section_1_m1.nif": "56f7fbf787fd89895e32a194224e71178ce9acf47dad719ed16aac6fc8c4a76e",
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\CKWorldTools\\CKWBlendDemo\\Section_1_0.nif": "0275d861b14ce86f05cef193e48427c3e092093271cce3ff8d81c1b5223f7cd6"
+  }
+}

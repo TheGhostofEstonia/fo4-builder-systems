@@ -1,0 +1,26 @@
+[
+  {
+    "id": "NorwaySpruceAWind",
+    "mesh": "MoonGarden\\Forest\\NorwaySpruceAWind.nif",
+    "bounds": [
+      -360,
+      -298,
+      -68,
+      317,
+      316,
+      1060
+    ]
+  },
+  {
+    "id": "NorwaySpruceBWind",
+    "mesh": "MoonGarden\\Forest\\NorwaySpruceBWind.nif",
+    "bounds": [
+      -228,
+      -223,
+      -16,
+      225,
+      254,
+      871
+    ]
+  }
+]

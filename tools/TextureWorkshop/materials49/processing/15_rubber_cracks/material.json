@@ -1,0 +1,141 @@
+{
+  "id": "15",
+  "stencil_file": "15_rubber_cracks.png",
+  "stencil_name": "Rubber stress cracks",
+  "material_key": "rubber_cracks",
+  "material_name": "Cracked Cable Rubber",
+  "substrate": "oxidized black natural rubber",
+  "palette": [
+    "#363B34",
+    "#555A4E",
+    "#7B7C68"
+  ],
+  "description": "Aged charcoal rubber with fine crosswise stress cracks and longer sparse splits, matte bloom and dusty gray wear; black areas retain surface detail.",
+  "resolution": [
+    2048,
+    2048
+  ],
+  "texture_span_m": 0.35,
+  "suggested_relief_range_m": 0.0009,
+  "source_stencil_relief_m": -0.0006,
+  "orientation": "Orient cracks across expected stretch; disable random rotation",
+  "surface_mode": "opaque",
+  "alpha_mode": "OPAQUE",
+  "alpha_threshold": 0,
+  "two_sided": false,
+  "tiling_intent": "repeatable surface; verify edges before claiming seamless",
+  "roughness_base": 0.87,
+  "roughness_range": [
+    0.7,
+    0.95
+  ],
+  "specular_base": 0.035,
+  "specular_range": [
+    0.016,
+    0.056
+  ],
+  "emittance_multiplier": 0,
+  "maps": {
+    "basecolor": {
+      "encoding": "sRGB RGB; add linear alpha for cutout",
+      "dds": "BC7_UNORM_SRGB",
+      "runtime_slot": "diffuse"
+    },
+    "normal_dx": {
+      "encoding": "linear tangent-space DirectX; +Y down",
+      "dds": "BC5_UNORM",
+      "runtime_slot": "normal"
+    },
+    "smoothspec": {
+      "encoding": "linear R=scalar specular; G=1-roughness; B unused",
+      "dds": "BC5_UNORM",
+      "runtime_slot": "smoothspec"
+    },
+    "height": {
+      "encoding": "linear normalized grayscale, preferably 16-bit PNG",
+      "role": "authoring only; not assigned to generic runtime displacement"
+    },
+    "roughness": {
+      "encoding": "linear grayscale PNG",
+      "role": "authoring; converted into smoothspec G"
+    },
+    "specular": {
+      "encoding": "linear grayscale PNG",
+      "role": "authoring; packed into smoothspec R"
+    }
+  },
+  "map_design_notes": "Separate material regions where possible. Height follows physical relief, never image brightness alone. Normal uses relief and physical span; tune subtly. Specular/roughness follow substrate and weathering, not just global grayscale. All numeric settings are artistic starting points, not measured BRDF values.",
+  "image_prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Aged charcoal rubber with fine crosswise stress cracks and longer sparse splits, matte bloom and dusty gray wear; black areas retain surface detail. Palette: #363B34,#555A4E,#7B7C68. Opaque full-coverage material; no transparent background. Arrange surface features to repeat naturally at all image boundaries; no central focal object. ",
+  "slug": "15_rubber_cracks",
+  "opacity_mode": "OPAQUE",
+  "prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Aged charcoal rubber with fine crosswise stress cracks and longer sparse splits, matte bloom and dusty gray wear; black areas retain surface detail. Palette: #363B34,#555A4E,#7B7C68. Opaque full-coverage material; no transparent background. Arrange surface features to repeat naturally at all image boundaries; no central focal object. ",
+  "base_roughness": 0.87,
+  "base_specular": 0.035,
+  "relief_amplitude_m": 0.0009,
+  "physical_tile_size_m": 0.35,
+  "family": "rubber",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Aligned fine fibers or pores with locally detected narrow checks/creases.",
+    "height_min_m": -0.00041773339034989476,
+    "height_max_m": 3.4922806662507355e-05,
+    "slope_scale": 1.0,
+    "normal_min_z": 0.7846086621284485,
+    "roughness_range": [
+      0.8450000286102295,
+      0.9474565386772156
+    ],
+    "specular_range": [
+      0.17499999701976776,
+      0.17499999701976776
+    ],
+    "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+    "alpha_coverage_at_128": 1.0,
+    "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+  },
+  "runtime_files": [
+    {
+      "file": "15_rubber_cracks_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "7999187a63a88300012988d89a23540efe0dac3eec22ed149064133e0db79d29"
+    },
+    {
+      "file": "15_rubber_cracks_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "71f64974b887a71236d506c2d08af6edb24df601693e8e0055d85be1d364c75f"
+    },
+    {
+      "file": "15_rubber_cracks_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "4e1bad14562331c8b784f95c425dfc78cd920205e7ec4fe885e5bf1365349694"
+    }
+  ],
+  "source_sha256": "42e99a0306720c114d88aea5832183806b1f1bd79ed9b130b1566fab2d824142"
+}

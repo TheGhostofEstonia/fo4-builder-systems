@@ -1,0 +1,94 @@
+{
+  "id": "104",
+  "proposal_id": 177,
+  "slug": "104_cyan_electroluminescent_panels",
+  "material_key": "cyan_electroluminescent_panels",
+  "material_name": "Cyan Electroluminescent Panels",
+  "family": "display",
+  "roughness_base": 0.38,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 0.9,
+  "relief_amplitude_m": 0.00015,
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 1.5,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Only colored active phosphor/tube/panel/segments emit; dark housing and inactive traces remain unlit. No bloom baked into glow.",
+    "relief_range_m": 0.00015,
+    "roughness_range": [
+      0.3799999952316284,
+      0.4050000011920929
+    ],
+    "specular_strength_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking.",
+    "emissive_coverage": 0.9981546401977539
+  },
+  "runtime_files": [
+    {
+      "file": "104_cyan_electroluminescent_panels_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "6a0a18101986ec2cb930e7301167dbb3e649b39de6ca8be77935bde31348b821"
+    },
+    {
+      "file": "104_cyan_electroluminescent_panels_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "7b8f8faa6a5d7038e6280eb28d69be315ca16c90ef3575409135e16a51c38bf2"
+    },
+    {
+      "file": "104_cyan_electroluminescent_panels_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "fa60e01949ec007875a9dcfc7b5412a66d611f71d66ff38ca37b75abf9933a8d"
+    },
+    {
+      "file": "104_cyan_electroluminescent_panels_g.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "579c4da4bfd2576be2668c456453e9d79bf5ebce46506490e34555e861ca13b2"
+    }
+  ],
+  "source_sha256": "4c70116074ec637a33aaacd01949217a7620d3320d285573abdbd96e5673099c",
+  "prompt": "Use case: photorealistic-natural. Original square 2048x2048 seamless game-material texture for AGED CYAN ELECTROLUMINESCENT PANEL sheet. Full-frame flat continuous cyan phosphor polymer surface, muted blue-green emission-color with tiny dense fine mottled phosphor grain, subtle thin horizontal laminated manufacturing traces, irregular small gray-brown failed dark patches and scattered black dead-phosphor flecks, faint scratches and grime. Grounded Fallout 1-inspired industrial retrofuturistic panel, hyperrealistic material details. Front orthographic texture scan with consistent exposure and brightness across edges; no frame, display bezel, lettering, symbols, diagram, scene, separate objects or perspective. Active cyan surface clearly distinguished from dark unlit damaged spots. NO bloom, light spill, reflections, specular highlights, cast shadows, lighting gradient, vignette or border. No large central hotspot. Continuous repeating material not product photo."
+}

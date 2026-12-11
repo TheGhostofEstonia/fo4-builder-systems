@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "backup": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\RailwayTrackKitIntegration\\backups\\own-emittance-20261025-095017",
+  "cause": "Missing FO4 OWN_EMIT flag made static surfaces use external emittance",
+  "native_ck_before_warning_count": 322,
+  "native_ck_after_warning_count": 0,
+  "native_ck_visual_checked": true,
+  "game_runtime_checked": false,
+  "files": [
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\Static\\RailwayTrackKit\\RTK_TestFloor.nif",
+      "before_sha256": "77e7956e05a5251f51c87ecb4451ceb673c5874d27be2f87f3666f155db55e88",
+      "after_sha256": "ab54fab9ca9a5b7fd8b93dc988bbc48261047091d9daee763b1c08546541007c",
+      "render_triangles": 12,
+      "collision_bytes_unchanged": true
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\Static\\RailwayTrackKit\\SM_Track_01_StandardStraight_12m.nif",
+      "before_sha256": "8025c3003edaedb9345fe5fdbd3ca93300bd74101cb79463672febbb00093009",
+      "after_sha256": "f733654dcd813a9f8f8ff936d44d8a6f242b1d332f3f7e7670e1742400181a89",
+      "render_triangles": 1200090,
+      "collision_bytes_unchanged": true
+    }
+  ],
+  "native_test_assets_match_installed_hashes": true
+}

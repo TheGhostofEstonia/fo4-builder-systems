@@ -1,0 +1,91 @@
+{
+  "id": "17",
+  "slug": "GAZ51_17_Red_Lens",
+  "family": "glass",
+  "roughness_base": 0.25,
+  "relief_amplitude_m": 0.0005,
+  "physical_tile_size_m": 0.12,
+  "use": "Tail/brake lenses; optional red glow",
+  "subject": "Vintage dark red translucent tail lamp lens material with regular small molded square prismatic facets, deep ruby crimson red, slight fine scratches, no lamp outline, no housing, flat evenly lit color without glow or reflections.",
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 1,
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "delivered_dimensions": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "prompt": "Use case: photorealistic-natural. Asset: one seamless square 2048x2048 basecolor texture for painting a vintage GAZ truck. Vintage dark red translucent tail lamp lens material with regular small molded square prismatic facets, deep ruby crimson red, slight fine scratches, no lamp outline, no housing, flat evenly lit color without glow or reflections. Straight-on orthographic close surface scan, fills every edge, even flat neutral diffuse illumination, no directional shadows, no reflections or baked highlights, no perspective. No objects, truck shape, hardware, bolts, text, watermarks, borders or collage. Physically plausible detailed surface. Seamlessly repeatable edges. Color map only.",
+  "map_method": {
+    "method": "Material-aware artistic estimates, not measured PBR or photogrammetry.",
+    "normal_convention": "DirectX tangent normals: X right, Y down; BC5 RG with positive reconstructed Z.",
+    "height_range_m": [
+      -2.5314471713500097e-05,
+      7.915848982520401e-05
+    ],
+    "normal_min_z": 0.9537145495414734,
+    "roughness_range": [
+      0.25,
+      0.26065292954444885
+    ],
+    "specular_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ]
+  },
+  "runtime_files": [
+    {
+      "file": "gaz51_17_red_lens_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "51e8666ce7fce5e9414a494792168d89362288ef105bf01310a3bf7c56ae6690"
+    },
+    {
+      "file": "gaz51_17_red_lens_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "e6d05c2f9769839d0b248532dbc1565e7ac14e7b93f7699003ef6bc8e1936d81"
+    },
+    {
+      "file": "gaz51_17_red_lens_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "b6f8f28ce82e5de6871ef3d3efa680310e520a046aeae6661a5cdc85d336b170"
+    },
+    {
+      "file": "gaz51_17_red_lens_g.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "51e8666ce7fce5e9414a494792168d89362288ef105bf01310a3bf7c56ae6690"
+    }
+  ]
+}

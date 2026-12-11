@@ -1,0 +1,308 @@
+{
+  "ReadOnlyAudit": true,
+  "Candidates": [
+    {
+      "Path": "C:\\Users\\taavi\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\Cache",
+      "Kind": "directory",
+      "Bytes": 276739148.0,
+      "Files": 1594,
+      "Reason": "Regenerable closed-Claude browser/shader cache or diagnostic log; not settings/session/user asset storage",
+      "Condition": "Verify no Claude process has started before cleanup"
+    },
+    {
+      "Path": "C:\\Users\\taavi\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\Code Cache",
+      "Kind": "directory",
+      "Bytes": 207061351.0,
+      "Files": 19414,
+      "Reason": "Regenerable closed-Claude browser/shader cache or diagnostic log; not settings/session/user asset storage",
+      "Condition": "Verify no Claude process has started before cleanup"
+    },
+    {
+      "Path": "C:\\Users\\taavi\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\DawnGraphiteCache",
+      "Kind": "directory",
+      "Bytes": 557424.0,
+      "Files": 5,
+      "Reason": "Regenerable closed-Claude browser/shader cache or diagnostic log; not settings/session/user asset storage",
+      "Condition": "Verify no Claude process has started before cleanup"
+    },
+    {
+      "Path": "C:\\Users\\taavi\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\DawnWebGPUCache",
+      "Kind": "directory",
+      "Bytes": 557424.0,
+      "Files": 5,
+      "Reason": "Regenerable closed-Claude browser/shader cache or diagnostic log; not settings/session/user asset storage",
+      "Condition": "Verify no Claude process has started before cleanup"
+    },
+    {
+      "Path": "C:\\Users\\taavi\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\GPUCache",
+      "Kind": "directory",
+      "Bytes": 5837168.0,
+      "Files": 5,
+      "Reason": "Regenerable closed-Claude browser/shader cache or diagnostic log; not settings/session/user asset storage",
+      "Condition": "Verify no Claude process has started before cleanup"
+    },
+    {
+      "Path": "C:\\Users\\taavi\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\GrShaderCache",
+      "Kind": "directory",
+      "Bytes": 5947692.0,
+      "Files": 64,
+      "Reason": "Regenerable closed-Claude browser/shader cache or diagnostic log; not settings/session/user asset storage",
+      "Condition": "Verify no Claude process has started before cleanup"
+    },
+    {
+      "Path": "C:\\Users\\taavi\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\ShaderCache",
+      "Kind": "directory",
+      "Bytes": 557424.0,
+      "Files": 5,
+      "Reason": "Regenerable closed-Claude browser/shader cache or diagnostic log; not settings/session/user asset storage",
+      "Condition": "Verify no Claude process has started before cleanup"
+    },
+    {
+      "Path": "C:\\Users\\taavi\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\logs",
+      "Kind": "directory",
+      "Bytes": 3384007.0,
+      "Files": 7,
+      "Reason": "Regenerable closed-Claude browser/shader cache or diagnostic log; not settings/session/user asset storage",
+      "Condition": "Verify no Claude process has started before cleanup"
+    },
+    {
+      "Path": "C:\\Users\\taavi\\AppData\\Local\\Claude\\logs",
+      "Kind": "directory",
+      "Bytes": 19251068.0,
+      "Files": 9,
+      "Reason": "Regenerable closed-Claude browser/shader cache or diagnostic log; not settings/session/user asset storage",
+      "Condition": "Verify no Claude process has started before cleanup"
+    },
+    {
+      "Path": "C:\\Users\\taavi\\.claude\\telemetry",
+      "Kind": "directory",
+      "Bytes": 260957.0,
+      "Files": 2,
+      "Reason": "Regenerable closed-Claude browser/shader cache or diagnostic log; not settings/session/user asset storage",
+      "Condition": "Verify no Claude process has started before cleanup"
+    },
+    {
+      "Path": "C:\\Users\\taavi\\AppData\\Local\\Temp\\claude\\5b73f3d7c34226d0\\db4f45ea-41f1-4983-b1f0-a8ac2f659552\\scratchpad\\after\\test_quest_graph_buildout.obj",
+      "Kind": "file",
+      "Bytes": 2711503,
+      "Reason": "Verified Windows COFF compiler intermediate in Claude temporary diagnostic build; not a Wavefront mesh",
+      "Condition": "No active Claude compilation"
+    },
+    {
+      "Path": "C:\\Users\\taavi\\AppData\\Local\\Temp\\claude\\5b73f3d7c34226d0\\db4f45ea-41f1-4983-b1f0-a8ac2f659552\\scratchpad\\after\\test_quest_graph_coverage.obj",
+      "Kind": "file",
+      "Bytes": 2593656,
+      "Reason": "Verified Windows COFF compiler intermediate in Claude temporary diagnostic build; not a Wavefront mesh",
+      "Condition": "No active Claude compilation"
+    },
+    {
+      "Path": "C:\\Users\\taavi\\AppData\\Local\\Temp\\claude\\5b73f3d7c34226d0\\db4f45ea-41f1-4983-b1f0-a8ac2f659552\\scratchpad\\after\\test_quest_graph_preflight.obj",
+      "Kind": "file",
+      "Bytes": 2578534,
+      "Reason": "Verified Windows COFF compiler intermediate in Claude temporary diagnostic build; not a Wavefront mesh",
+      "Condition": "No active Claude compilation"
+    },
+    {
+      "Path": "C:\\Users\\taavi\\AppData\\Local\\Temp\\claude\\5b73f3d7c34226d0\\db4f45ea-41f1-4983-b1f0-a8ac2f659552\\scratchpad\\after\\test_quest_graph_ui.obj",
+      "Kind": "file",
+      "Bytes": 9385330,
+      "Reason": "Verified Windows COFF compiler intermediate in Claude temporary diagnostic build; not a Wavefront mesh",
+      "Condition": "No active Claude compilation"
+    },
+    {
+      "Path": "C:\\Users\\taavi\\AppData\\Local\\Temp\\claude\\5b73f3d7c34226d0\\db4f45ea-41f1-4983-b1f0-a8ac2f659552\\scratchpad\\after\\test_quest_graph_walkthrough.obj",
+      "Kind": "file",
+      "Bytes": 2035827,
+      "Reason": "Verified Windows COFF compiler intermediate in Claude temporary diagnostic build; not a Wavefront mesh",
+      "Condition": "No active Claude compilation"
+    },
+    {
+      "Path": "C:\\Users\\taavi\\AppData\\Local\\Temp\\claude\\5b73f3d7c34226d0\\db4f45ea-41f1-4983-b1f0-a8ac2f659552\\scratchpad\\after\\test_quest_graph.obj",
+      "Kind": "file",
+      "Bytes": 1552228,
+      "Reason": "Verified Windows COFF compiler intermediate in Claude temporary diagnostic build; not a Wavefront mesh",
+      "Condition": "No active Claude compilation"
+    },
+    {
+      "Path": "C:\\Users\\taavi\\AppData\\Local\\Temp\\claude\\5b73f3d7c34226d0\\db4f45ea-41f1-4983-b1f0-a8ac2f659552\\scratchpad\\after2\\test_quest_graph_buildout.obj",
+      "Kind": "file",
+      "Bytes": 2713012,
+      "Reason": "Verified Windows COFF compiler intermediate in Claude temporary diagnostic build; not a Wavefront mesh",
+      "Condition": "No active Claude compilation"
+    },
+    {
+      "Path": "C:\\Users\\taavi\\AppData\\Local\\Temp\\claude\\5b73f3d7c34226d0\\db4f45ea-41f1-4983-b1f0-a8ac2f659552\\scratchpad\\after2\\test_quest_graph_ui.obj",
+      "Kind": "file",
+      "Bytes": 9403015,
+      "Reason": "Verified Windows COFF compiler intermediate in Claude temporary diagnostic build; not a Wavefront mesh",
+      "Condition": "No active Claude compilation"
+    },
+    {
+      "Path": "C:\\Users\\taavi\\AppData\\Local\\Temp\\claude\\5b73f3d7c34226d0\\db4f45ea-41f1-4983-b1f0-a8ac2f659552\\scratchpad\\after2\\test_quest_graph_walkthrough.obj",
+      "Kind": "file",
+      "Bytes": 2036963,
+      "Reason": "Verified Windows COFF compiler intermediate in Claude temporary diagnostic build; not a Wavefront mesh",
+      "Condition": "No active Claude compilation"
+    },
+    {
+      "Path": "C:\\Users\\taavi\\AppData\\Local\\Temp\\claude\\5b73f3d7c34226d0\\db4f45ea-41f1-4983-b1f0-a8ac2f659552\\scratchpad\\baseline\\test_quest_bindings.obj",
+      "Kind": "file",
+      "Bytes": 369032,
+      "Reason": "Verified Windows COFF compiler intermediate in Claude temporary diagnostic build; not a Wavefront mesh",
+      "Condition": "No active Claude compilation"
+    },
+    {
+      "Path": "C:\\Users\\taavi\\AppData\\Local\\Temp\\claude\\5b73f3d7c34226d0\\db4f45ea-41f1-4983-b1f0-a8ac2f659552\\scratchpad\\baseline\\test_quest_cards.obj",
+      "Kind": "file",
+      "Bytes": 224256,
+      "Reason": "Verified Windows COFF compiler intermediate in Claude temporary diagnostic build; not a Wavefront mesh",
+      "Condition": "No active Claude compilation"
+    },
+    {
+      "Path": "C:\\Users\\taavi\\AppData\\Local\\Temp\\claude\\5b73f3d7c34226d0\\db4f45ea-41f1-4983-b1f0-a8ac2f659552\\scratchpad\\baseline\\test_quest_graph_changes_ui.obj",
+      "Kind": "file",
+      "Bytes": 3308474,
+      "Reason": "Verified Windows COFF compiler intermediate in Claude temporary diagnostic build; not a Wavefront mesh",
+      "Condition": "No active Claude compilation"
+    },
+    {
+      "Path": "C:\\Users\\taavi\\AppData\\Local\\Temp\\claude\\5b73f3d7c34226d0\\db4f45ea-41f1-4983-b1f0-a8ac2f659552\\scratchpad\\baseline\\test_quest_graph_changes.obj",
+      "Kind": "file",
+      "Bytes": 3024793,
+      "Reason": "Verified Windows COFF compiler intermediate in Claude temporary diagnostic build; not a Wavefront mesh",
+      "Condition": "No active Claude compilation"
+    },
+    {
+      "Path": "C:\\Users\\taavi\\AppData\\Local\\Temp\\claude\\5b73f3d7c34226d0\\db4f45ea-41f1-4983-b1f0-a8ac2f659552\\scratchpad\\baseline\\test_quest_graph_coverage_ui.obj",
+      "Kind": "file",
+      "Bytes": 1823191,
+      "Reason": "Verified Windows COFF compiler intermediate in Claude temporary diagnostic build; not a Wavefront mesh",
+      "Condition": "No active Claude compilation"
+    },
+    {
+      "Path": "C:\\Users\\taavi\\AppData\\Local\\Temp\\claude\\5b73f3d7c34226d0\\db4f45ea-41f1-4983-b1f0-a8ac2f659552\\scratchpad\\baseline\\test_quest_graph_coverage.obj",
+      "Kind": "file",
+      "Bytes": 2498975,
+      "Reason": "Verified Windows COFF compiler intermediate in Claude temporary diagnostic build; not a Wavefront mesh",
+      "Condition": "No active Claude compilation"
+    },
+    {
+      "Path": "C:\\Users\\taavi\\AppData\\Local\\Temp\\claude\\5b73f3d7c34226d0\\db4f45ea-41f1-4983-b1f0-a8ac2f659552\\scratchpad\\baseline\\test_quest_graph_editing_ui.obj",
+      "Kind": "file",
+      "Bytes": 2205175,
+      "Reason": "Verified Windows COFF compiler intermediate in Claude temporary diagnostic build; not a Wavefront mesh",
+      "Condition": "No active Claude compilation"
+    },
+    {
+      "Path": "C:\\Users\\taavi\\AppData\\Local\\Temp\\claude\\5b73f3d7c34226d0\\db4f45ea-41f1-4983-b1f0-a8ac2f659552\\scratchpad\\baseline\\test_quest_graph_editing.obj",
+      "Kind": "file",
+      "Bytes": 3506147,
+      "Reason": "Verified Windows COFF compiler intermediate in Claude temporary diagnostic build; not a Wavefront mesh",
+      "Condition": "No active Claude compilation"
+    },
+    {
+      "Path": "C:\\Users\\taavi\\AppData\\Local\\Temp\\claude\\5b73f3d7c34226d0\\db4f45ea-41f1-4983-b1f0-a8ac2f659552\\scratchpad\\baseline\\test_quest_graph_preflight.obj",
+      "Kind": "file",
+      "Bytes": 2513393,
+      "Reason": "Verified Windows COFF compiler intermediate in Claude temporary diagnostic build; not a Wavefront mesh",
+      "Condition": "No active Claude compilation"
+    },
+    {
+      "Path": "C:\\Users\\taavi\\AppData\\Local\\Temp\\claude\\5b73f3d7c34226d0\\db4f45ea-41f1-4983-b1f0-a8ac2f659552\\scratchpad\\baseline\\test_quest_graph_reconcile.obj",
+      "Kind": "file",
+      "Bytes": 647970,
+      "Reason": "Verified Windows COFF compiler intermediate in Claude temporary diagnostic build; not a Wavefront mesh",
+      "Condition": "No active Claude compilation"
+    },
+    {
+      "Path": "C:\\Users\\taavi\\AppData\\Local\\Temp\\claude\\5b73f3d7c34226d0\\db4f45ea-41f1-4983-b1f0-a8ac2f659552\\scratchpad\\baseline\\test_quest_graph_ui.obj",
+      "Kind": "file",
+      "Bytes": 8484504,
+      "Reason": "Verified Windows COFF compiler intermediate in Claude temporary diagnostic build; not a Wavefront mesh",
+      "Condition": "No active Claude compilation"
+    },
+    {
+      "Path": "C:\\Users\\taavi\\AppData\\Local\\Temp\\claude\\5b73f3d7c34226d0\\db4f45ea-41f1-4983-b1f0-a8ac2f659552\\scratchpad\\baseline\\test_quest_graph_walkthrough_ui.obj",
+      "Kind": "file",
+      "Bytes": 2060857,
+      "Reason": "Verified Windows COFF compiler intermediate in Claude temporary diagnostic build; not a Wavefront mesh",
+      "Condition": "No active Claude compilation"
+    },
+    {
+      "Path": "C:\\Users\\taavi\\AppData\\Local\\Temp\\claude\\5b73f3d7c34226d0\\db4f45ea-41f1-4983-b1f0-a8ac2f659552\\scratchpad\\baseline\\test_quest_graph_walkthrough.obj",
+      "Kind": "file",
+      "Bytes": 1922540,
+      "Reason": "Verified Windows COFF compiler intermediate in Claude temporary diagnostic build; not a Wavefront mesh",
+      "Condition": "No active Claude compilation"
+    },
+    {
+      "Path": "C:\\Users\\taavi\\AppData\\Local\\Temp\\claude\\5b73f3d7c34226d0\\db4f45ea-41f1-4983-b1f0-a8ac2f659552\\scratchpad\\baseline\\test_quest_graph.obj",
+      "Kind": "file",
+      "Bytes": 1486862,
+      "Reason": "Verified Windows COFF compiler intermediate in Claude temporary diagnostic build; not a Wavefront mesh",
+      "Condition": "No active Claude compilation"
+    },
+    {
+      "Path": "C:\\Users\\taavi\\AppData\\Local\\Temp\\claude\\5b73f3d7c34226d0\\db4f45ea-41f1-4983-b1f0-a8ac2f659552\\scratchpad\\baseline\\test_quest_workbench.obj",
+      "Kind": "file",
+      "Bytes": 9039102,
+      "Reason": "Verified Windows COFF compiler intermediate in Claude temporary diagnostic build; not a Wavefront mesh",
+      "Condition": "No active Claude compilation"
+    },
+    {
+      "Path": "C:\\Users\\taavi\\AppData\\Local\\Temp\\claude\\5b73f3d7c34226d0\\db4f45ea-41f1-4983-b1f0-a8ac2f659552\\scratchpad\\outline-proof\\outline_proof.obj",
+      "Kind": "file",
+      "Bytes": 2860647,
+      "Reason": "Verified Windows COFF compiler intermediate in Claude temporary diagnostic build; not a Wavefront mesh",
+      "Condition": "No active Claude compilation"
+    },
+    {
+      "Path": "C:\\Users\\taavi\\AppData\\Local\\Temp\\claude\\5b73f3d7c34226d0\\db4f45ea-41f1-4983-b1f0-a8ac2f659552\\scratchpad\\papyrus-proof\\quest_graph_codegen_fixture.obj",
+      "Kind": "file",
+      "Bytes": 1544436,
+      "Reason": "Verified Windows COFF compiler intermediate in Claude temporary diagnostic build; not a Wavefront mesh",
+      "Condition": "No active Claude compilation"
+    }
+  ],
+  "Preserve": [
+    {
+      "Reason": "Conversation history",
+      "Path": "C:\\Users\\taavi\\.claude\\projects"
+    },
+    {
+      "Reason": "User-edit rollback history",
+      "Path": "C:\\Users\\taavi\\.claude\\file-history"
+    },
+    {
+      "Reason": "Current Cowork runtime and session disks; includes unique sessiondata.vhdx",
+      "Path": "C:\\Users\\taavi\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\vm_bundles",
+      "Bytes": 11563051030
+    },
+    {
+      "Reason": "Only7MB and can contain unique user output",
+      "Path": "C:\\Users\\taavi\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces"
+    },
+    {
+      "Reason": "Preserve active SQLite/WAL, history, memories, credentials, plugin/runtime data; temp/plugin catalog currently used",
+      "Path": "C:\\Users\\taavi\\.codex"
+    },
+    {
+      "Reason": "Active ChatGPT application; defer cache cleanup until closed; no need to interrupt current task",
+      "Path": "C:\\Users\\taavi\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0"
+    },
+    {
+      "Reason": "Current native browser hosts and runtimes",
+      "Path": "C:\\Users\\taavi\\AppData\\Local\\OpenAI\\Codex"
+    }
+  ],
+  "ClaudeRunning": false,
+  "CodexRunning": true,
+  "COFFIntermediateCount": 26,
+  "COFFIntermediateBytes": 82530422,
+  "Notes": [
+    "No source files were changed, moved or deleted.",
+    "UV archive cache61MB excluded because some installed environments may use symlinked cached package files.",
+    "Temp codex-artifact-session folders contain only63byte ready markers; negligible and may belong to active sessions.",
+    "Do not delete entire Claude-Data or .codex directories. No credential contents were inspected."
+  ]
+}

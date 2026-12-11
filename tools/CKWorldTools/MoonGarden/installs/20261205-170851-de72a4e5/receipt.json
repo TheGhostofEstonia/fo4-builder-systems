@@ -1,0 +1,324 @@
+{
+  "label": "Moon Garden",
+  "state": "installed",
+  "files": [
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\MoonGarden.esp",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-170851-de72a4e5\\0.before",
+      "before_sha256": "df25cc3d87ef62d30e15f27771974052c3211273d94325f6d41d402e6d8e17ee",
+      "after_sha256": "25e78a40b9ae7917430ddfb33de3d6520f9a05df080f0c5f717d06936dc2a805"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\MoonGarden\\LunarSilk.dds",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-170851-de72a4e5\\1.before",
+      "before_sha256": "9aae349a73339f4369997834a953729dd0123ff919cdc87017754b78878a3fc2",
+      "after_sha256": "6cea3bb0972aeaf16665316d14da390004de1d52f76ef1a09d2d63fd1936daf2"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\MoonGarden\\MoonReflection.dds",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-170851-de72a4e5\\2.before",
+      "before_sha256": "f8db4f7dde81dc463b43c5829b2dbce29d8cd6a6b67a51cc3d424d9adf70505c",
+      "after_sha256": "a7c0d541f73f895908d838f1e77106a067b65acafda784519d8b8cec7e352822"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\MoonGarden\\StreamMirror.dds",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-170851-de72a4e5\\3.before",
+      "before_sha256": "a2d53ce70424d42dadbb31df7b422dd3b3147199180bd5116e4dfa5ccd3e1987",
+      "after_sha256": "b89d3ca93ed8163ddc41ce7a193d2dc1381d640c11a19124885963f7f04e7ed1"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\MoonGarden\\Flora\\MeadowBotanicals_d.dds",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-170851-de72a4e5\\4.before",
+      "before_sha256": "a0f10956e92fea126414464f8d6e16b9be78f84a67acd54551a29585bfae531b",
+      "after_sha256": "962a92489634973884aa29317eb864be68363694ffa62e0fdab79b403b2f2ec6"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\MoonGarden\\Flora\\MeadowBotanicals_n.dds",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-170851-de72a4e5\\5.before",
+      "before_sha256": "058e807f22cf1d9f0d76568b3b0c5dded527531cdef8d292c1cb0b8ca8cc1d65",
+      "after_sha256": "cc7e3e401d2036a03b71022d0a84c61828f7c13081224c8e79226f3cf35fbbc4"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\MoonGarden\\Flora\\MeadowBotanicals_s.dds",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-170851-de72a4e5\\6.before",
+      "before_sha256": "ef352b9eb62f5b1ea0a0f1db439a6483319c421b21c9993dca4b91bf5ed2f279",
+      "after_sha256": "0caf8b8f12b4f3273db0e0754e328b4e98a43f6c00d7685d7b9103f88e12c9ff"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\MoonGarden\\Ironwork\\ChasedSilver_d.dds",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-170851-de72a4e5\\7.before",
+      "before_sha256": "2e067412100f66d3760866bdec5aca54a54b224fdee0f2f3a1e2802bdb150dd2",
+      "after_sha256": "334fab9ae4028d127c587a40b19842f07db21e1ec3dab542d21245f01cee7d9f"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\MoonGarden\\Ironwork\\ChimneyGlass_d.dds",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "c1c45ad7b321a6e2aee733e780d81cdfa8aea8f62d3c7ae064f0f70f966ae296"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\MoonGarden\\Ironwork\\ChimneyGlass_n.dds",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "9505948ce5452f0fe4bca143b25e53e3be4edb643bb54ecca43da9d90404f8ba"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\MoonGarden\\Ironwork\\ChimneyGlass_s.dds",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "a8fe66c17fb4073103e0c89a08c87d028fe99ae27edfbe7d6d314352135c5f25"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\MoonGarden\\Ironwork\\HammeredRoof_d.dds",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "274c1097c0e53830d8df497ccae2a25839f80af8a92ae2bb0646c4d71232c16f"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\MoonGarden\\Ironwork\\HammeredRoof_n.dds",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "e1de87606bac4e448fbd94da39cb8c580b2cc07d9c7f5b764de3995eb95b7ac1"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\MoonGarden\\Ironwork\\HammeredRoof_s.dds",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "88967d1afc3504719d6ec6125a25e9eb658b53c01b304e7a5246e0e68032230b"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\MoonGarden\\Ironwork\\Mantle_d.dds",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-170851-de72a4e5\\14.before",
+      "before_sha256": "49db678fabbbc1aa37ee4c729193f496cd3320d34ee1a08fe25fd8d68ad04843",
+      "after_sha256": "8ab395f51847f33b0db0212a1ba0090fc9347110ceb62561a14fc70df1b6cb3c"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\MoonGarden\\Ironwork\\Mantle_g.dds",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-170851-de72a4e5\\15.before",
+      "before_sha256": "49db678fabbbc1aa37ee4c729193f496cd3320d34ee1a08fe25fd8d68ad04843",
+      "after_sha256": "7484565205c17a46d346589ade9e70c221737c88c110d9a54977ccd7dbeaceda"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\MoonGarden\\Ironwork\\Mantle_n.dds",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-170851-de72a4e5\\16.before",
+      "before_sha256": "19b307db5c86058bf10fd8e17a2cab9b5d548befc630b33c0f1508f251d88288",
+      "after_sha256": "1c9428f9fbaddbfaa6827ff6db26ef99c73067afa88b1cb75d38e50fae6a9c3a"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\MoonGarden\\Ironwork\\Mantle_s.dds",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-170851-de72a4e5\\17.before",
+      "before_sha256": "b282e024bac612dab563f02433192b06e8c27dc4a1dd2f2312037ace4242923e",
+      "after_sha256": "8392663a0c8164c76a0bd254b6238185115adb3fb0e328c5341f6028aa90a3ea"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\MoonGarden\\Ironwork\\Opal_d.dds",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-170851-de72a4e5\\18.before",
+      "before_sha256": "2b14d389a5a2e762825745f7e978a41e26c15975ef8b2b79c9a8009f36780f89",
+      "after_sha256": "a0f8a131205db728f7d8ea3385db8282855bbc032995d6eccdd944963d48adf2"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\MoonGarden\\Ironwork\\Opal_n.dds",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-170851-de72a4e5\\19.before",
+      "before_sha256": "61b2862b7d39897091b8e0743a0d91b6d68e46789469f6eb429740bafc224dbe",
+      "after_sha256": "cdacdd28319b126613f5e89b527ea752b35cf716e38d992f1cbbc1265881f404"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\MoonGarden\\Ironwork\\PromenadeInlay_d.dds",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-170851-de72a4e5\\20.before",
+      "before_sha256": "74b4512d3874a42db22a0ea81d6f38282d53d657fc9c06dc9ecf3087e7ad2d70",
+      "after_sha256": "020be3d4758bbf18cba497678e184830ff69190e6e35a7ac721bbbdbc334e623"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\MoonGarden\\Ironwork\\PromenadeInlay_n.dds",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-170851-de72a4e5\\21.before",
+      "before_sha256": "ed7e4971bd45498f2c11031fa549c61d902f5f9a62951856d0c1bf3560d07920",
+      "after_sha256": "abaea2cd951e7945c93428015bc0bd8db4b0fe7d0daad13fc6cfdd1471a6dcb0"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\MoonGarden\\Ironwork\\PromenadeInlay_s.dds",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-170851-de72a4e5\\22.before",
+      "before_sha256": "4dadb0e4bdc5c50db45ff71dd2c461daeefbfc213080e1129c05f775e575da25",
+      "after_sha256": "72281d31f636abb50ecfd3b0877d1a88b476b7b88cb0968423e93e65f6269a6e"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\MoonGarden\\Ironwork\\SeedGlass_d.dds",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-170851-de72a4e5\\23.before",
+      "before_sha256": "d28fc5036e5cb5e0bf0b0a3caf886fb53c5c0f462cf86a1c76df6503dea457ca",
+      "after_sha256": "40b4814985d7b2424bb5b0f3bae245d178f80e0f275defd2d5368a8c59e7a0f3"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\MoonGarden\\Ironwork\\SeedGlass_n.dds",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-170851-de72a4e5\\24.before",
+      "before_sha256": "bd8d78d41bf198bf0b6909988ab1ac09685d1d23196c7d535568e93ccb770861",
+      "after_sha256": "62b5b5d3afc10712ca8a7d8fca2bab6c299ad85dc0e14d709ac72b9d524d9bde"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\MoonGarden\\Ironwork\\SeedGlass_s.dds",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-170851-de72a4e5\\25.before",
+      "before_sha256": "64bb721f3031aa569323aa004549168394a5e4a70d8f4a8036ccd2a795e5ab67",
+      "after_sha256": "bdff9c88b350fa28c9650e0a7a8c046d9f09c3272a095f26ab9f3e6406e5fada"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\PathLantern.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-170851-de72a4e5\\26.before",
+      "before_sha256": "3b83aad5e6ceeed757ab8fa42f8b23b65ab177dd2e9b2e913b32ef89af81bf34",
+      "after_sha256": "1e3b5b213aa7b96fc8294cd348299ee66fa1cca1f541053b3b0e19118c8f652f"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Flora\\AchilleaMillefolium.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-170851-de72a4e5\\27.before",
+      "before_sha256": "937b8028d055a6387e12f58edc2cdbcdac6e47512c1adf06e8ac3a17706b1b6f",
+      "after_sha256": "61505634a4e15b17d5f7060aee3c9fa680f8cb5a6656a0c9d266c30903934924"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Flora\\AchilleaMillefoliumB.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-170851-de72a4e5\\28.before",
+      "before_sha256": "d37a0c86d22790de9a67ffcb1dc45d50c2ad357a4ded3c8789f14be544e9c6f8",
+      "after_sha256": "8c93d1981d5e1877b1a434cff33e47e443852a721c3887b91a627821b5099042"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Flora\\AlliumUrsinum.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-170851-de72a4e5\\29.before",
+      "before_sha256": "287a8969bf4bfeb1a647958c18b814a8bfae78237c93616300f015fc71eb0b5a",
+      "after_sha256": "ce11ff0dafb2d4282de489261de5a7f506a80f312d18807c13b0598cd32cacea"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Flora\\AnemoneNemorosa.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-170851-de72a4e5\\30.before",
+      "before_sha256": "e9a1646a3891f6b671f575192677d21fd7649695412ffbb3afed9e479027ce69",
+      "after_sha256": "cf33b8daa20697fad158153cd603e0d1c528f71711a5dc872e00f8de00546e90"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Flora\\DigitalisPurpurea.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-170851-de72a4e5\\31.before",
+      "before_sha256": "574faa010afc1441e3936b0b66667cd6e69695245d1174c182e8b587563f0837",
+      "after_sha256": "0c73ba81047413ade8c3bcf36bd6170f9cdea01c164f3a90622b3986f4c33bdc"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Flora\\DryopterisFilixMas.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-170851-de72a4e5\\32.before",
+      "before_sha256": "46b0ce55c71fa3cbf54da72c9d1fbc1c02bbe8ac6a117e3ed09d719290431d50",
+      "after_sha256": "c97212a9d65889577280314dc04c5ed5c671e48215f64020175fc50e69a0747c"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Flora\\FilipendulaUlmaria.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-170851-de72a4e5\\33.before",
+      "before_sha256": "47fd210fb327b7843224176107143af92b2e471c9de297389c9f1163f012dcdc",
+      "after_sha256": "88d238853e4f70b3b2c7c761075949b5b5376128bf50a9636d88b8741680dc8f"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Flora\\HyacinthoidesNonScripta.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-170851-de72a4e5\\34.before",
+      "before_sha256": "03ef42071fd36ace7a4c2f1d62ef230e61c18ae22a36a1edee727b4b9ded9ffc",
+      "after_sha256": "3749d7867ebc8b94950908b369832c1c54c4cd50bd546a9235539eeb41fc5f45"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Flora\\IrisPseudacorus.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-170851-de72a4e5\\35.before",
+      "before_sha256": "f87253f60900b7592044c55919130fc6cea596e54022a6fa8d956db9b0f3022a",
+      "after_sha256": "7b23f9045b50fe230590afafefa4363c708fad158e74845154500f9737081c00"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Flora\\MyosotisScorpioides.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-170851-de72a4e5\\36.before",
+      "before_sha256": "6e77e1fea3f1db123a227fc025f0cf4db9d72cbadd4abb5e858944772ff49575",
+      "after_sha256": "5d174dae203d8b9228382cdb11ef32cdcbbccd365a29bf1ce9490a8da1be940f"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Flora\\PapaverRhoeas.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-170851-de72a4e5\\37.before",
+      "before_sha256": "b44ef434f97daeaac697c75ffba1680cfcdb028c3f7fb9430f87ebda412c8723",
+      "after_sha256": "11aee12e28a20f2d1e7fbe74e8a3ea9386b2026f6615b2cf55024550272acba8"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Flora\\PapaverRhoeasB.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-170851-de72a4e5\\38.before",
+      "before_sha256": "2bb57e0dd4a5f287fe082827052b8dfc4fd2eed268513a196ca7314478f1812c",
+      "after_sha256": "446b23875deb570e724ce7720ce61c8eac53f99daefd394617d5716942c5f919"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Flora\\PrimulaVeris.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-170851-de72a4e5\\39.before",
+      "before_sha256": "364e7086197e414a49715d04746d32ccab17f1cdfda0ae19413f36566fcac7ef",
+      "after_sha256": "6adeb92c80b659df985b3f048455d8b01c162e71d20892b31f1d064b6dc7ace7"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Flora\\PrimulaVerisB.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-170851-de72a4e5\\40.before",
+      "before_sha256": "8dc409d234914fde5e36c7d51c7ce4a92649cf2d8a84c55642cca40a265d7ef3",
+      "after_sha256": "0d64a054306c97a513bfeb2d07c3f260564e53d11cba9fe636b8a6b618c65509"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Flora\\PrimulaVulgaris.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-170851-de72a4e5\\41.before",
+      "before_sha256": "6631ca3fb14dbbd95af23698a3a71323c66dc2ff827ca965ea9a676384266946",
+      "after_sha256": "e8ab821e04681c37a18f22d8bdaec0a3bd08f57e78e95e080faf34754f78e3d6"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Flora\\RanunculusAcris.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-170851-de72a4e5\\42.before",
+      "before_sha256": "2e993b51e750443f2f07a8ced90fdc70870a2ec135f11e7e26bcb3a2a7496b9e",
+      "after_sha256": "8832eb37e37a1e71598d55f38b35c452069fa29961bd62400055dcd69478787f"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Flora\\RanunculusAcrisB.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-170851-de72a4e5\\43.before",
+      "before_sha256": "075ff9a9abad28e55b794cf6f52fbb5942e66cb841347417ece73c208f30e0d1",
+      "after_sha256": "660cadf722beaa313db0b4ab3617a65d3b0b47ea88997d2baa7720772f4b6680"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Flora\\TrifoliumPratense.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-170851-de72a4e5\\44.before",
+      "before_sha256": "151326b1972208d50f2c976830c36fa6ba4575d50a57a5cfdc316d84df8390c1",
+      "after_sha256": "335b8378978cd13e88142140c60c2937397db0cf33f6c70cb9dc8caf6dc41302"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Flora\\TrifoliumPratenseB.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-170851-de72a4e5\\45.before",
+      "before_sha256": "0af67d5ed3c86caa0ffa1a255401b4ece3f976f01579e6653c9769e2a951b3bd",
+      "after_sha256": "38ad8a9c92cb9b7b16193028652c3996f845a8d80f5050841e5fd066775ae3cf"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Flora\\ViolaOdorata.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-170851-de72a4e5\\46.before",
+      "before_sha256": "1f36de66cfafc52acae8da9726ff0764489c3653e8af1d96b6617c3d4bc9c0f8",
+      "after_sha256": "1b2282d20128d2eaf957da4c1d43689ac6bba0e3a4729ecc69243bc7ee82b46f"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Materials\\MoonGarden\\Ironwork\\ChimneyGlass.bgsm",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "1e8ff99264341e6cdd3930a0c7d064789399d879859deb7ebbdd095b98934875"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Materials\\MoonGarden\\Ironwork\\HammeredRoof.bgsm",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "c6c432944396882f5082a2ebfa78fa055a0c4e3ecf797e88bef1cece6d87a805"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Materials\\MoonGarden\\Ironwork\\Mantle.bgsm",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-170851-de72a4e5\\49.before",
+      "before_sha256": "dc22542f549cfa85cfe48228c71d2708fc3771f7ee15d8d20897c699d7a4644e",
+      "after_sha256": "0b2a1e646982fde1200c4171514beed476da209d156b2f8afddaba7a24fd11f2"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Materials\\MoonGarden\\Ironwork\\Opal.bgsm",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-170851-de72a4e5\\50.before",
+      "before_sha256": "77561b3ea69bc6a436207a60ee3a11ac8f142d9ca44232eeeb289fd62ab252ac",
+      "after_sha256": "a41edb2026a2ecedcf4055f4b971bcfe51055deeddc66e5456f649a33675bf03"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Materials\\MoonGarden\\Ironwork\\SeedGlass.bgsm",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-170851-de72a4e5\\51.before",
+      "before_sha256": "1be296ab42c24a97c07df29b5db6882bc2ec709828dd419180a4d2915adf2195",
+      "after_sha256": "9c8e818fd261a427dddd22a349b1643f18e212e1f8f75367ebece0e3e07b7cb5"
+    },
+    {
+      "path": "C:\\Users\\taavi\\AppData\\Local\\Fallout4\\loadorder.txt",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-170851-de72a4e5\\52.before",
+      "before_sha256": "4519bac25c1a1f9eab6dcfbfc572b89f217635568b726c8d965c8c606aa6d15e",
+      "after_sha256": "55589465a7bba61520deca3bad8bfc9f1b8b1707fb514253ccb650426c914d5c"
+    }
+  ]
+}

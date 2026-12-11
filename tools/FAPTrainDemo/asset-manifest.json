@@ -1,0 +1,81 @@
+{
+  "source": "UserTrain-original.blend",
+  "source_meshes": [
+    "trainbody",
+    "door",
+    "wheel2",
+    "wheel1",
+    "wheel3",
+    "wheel4",
+    "wheel5",
+    "wheel6",
+    "wheel7",
+    "wheel8"
+  ],
+  "units_per_meter": 70.0,
+  "radius_m": 100.0,
+  "station_arcs_m": [
+    0.0,
+    50.0,
+    100.0,
+    150.0,
+    200.0,
+    250.0,
+    300.0,
+    350.0,
+    400.0,
+    450.0,
+    500.0,
+    550.0,
+    600.0
+  ],
+  "leg_lengths_m": [
+    50.0,
+    50.0,
+    50.0,
+    50.0,
+    50.0,
+    50.0,
+    50.0,
+    50.0,
+    50.0,
+    50.0,
+    50.0,
+    50.0,
+    28.31853071795865
+  ],
+  "duration_seconds": 225.43333333333334,
+  "fps": 30,
+  "frames": 6764,
+  "station_dwell_seconds": 6.0,
+  "door_slide_m": 1.05,
+  "peak_speed_m_s": 8.0,
+  "wheel_turns_per_lap": 294,
+  "wheel_speed_error_fraction": -0.0003999999999998449,
+  "train_lift_units": 143.08042907714844,
+  "platform_top_units": 83.23042907714844,
+  "animations": [
+    "DoorOpen",
+    "DoorClose",
+    "WheelsSlow",
+    "WheelsMedium",
+    "WheelsFast",
+    "WheelsStop"
+  ],
+  "wheel_speeds_m_s": {
+    "WheelsSlow": 2.4,
+    "WheelsMedium": 4.8,
+    "WheelsFast": 8.0
+  },
+  "waypoints": 101,
+  "animation_method": "Train car is its own reference moved by Papyrus TranslateToRef along route markers; NIF sequences animate door and wheels",
+  "collision": "Train car: compressed mesh of the body shell (interior and doorway open) on ANIMSTATIC layer, switched to keyframed motion at runtime. Station platforms and restart control: static.",
+  "nifs": {
+    "CircularTrack.nif": 231336,
+    "RestartControl.nif": 3306,
+    "Station.nif": 4292,
+    "Train.nif": 40174,
+    "TrainCar.nif": 55972,
+    "TrainRouteDemo.nif": 1720247
+  }
+}

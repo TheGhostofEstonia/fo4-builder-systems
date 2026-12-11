@@ -1,0 +1,11 @@
+{
+  "tiles": 42,
+  "shapes": 138,
+  "vertices": 2136730,
+  "triangles": 978528,
+  "min_pavement_clearance_m": 1.799,
+  "min_shrine_clearance_m": 4.29,
+  "maximum_bounding_sphere_error_units": 0.0001,
+  "custom_species": 20,
+  "flower_reference_count": 553
+}

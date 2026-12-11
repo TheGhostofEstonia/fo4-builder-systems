@@ -1,0 +1,14 @@
+# Carrying collision readback - 11 November 2026
+
+Evidence: `comparison.json` in this folder; source NIFs were read through the installed PyNifly/Havok decoder. No game files were edited by this diagnosis.
+
+- Generated CarryFloor: one CompressedMesh, 8 vertices and 12 triangles, decoded size 2.8 x 7 x 0.25 m, local floor top 17.5 game units. Collision object is on FAPObjectMotion, flags 128 (SYNC_ON_UPDATE), body index 0, AnimStatic layer 2, dynamic/keyframed motion index 0 with inverse mass zero.
+- Vanilla PowerLiftMiniCart01 Cart01: the same flags 128, layer 2 and keyframed motion-Cinfo layout. Its system also contains a second static body for Gantry01. The generated motion-Cinfo differs in its replaced centre of mass, as intended. Default material restitution differs slightly (.3984375 versus .400390625); friction is .5 in both. No obvious layer/mass/filter mismatch was found.
+- Hierarchy differs: generated FAPObjectMotion has NiNode flags 0 with no node NiTransformController; vanilla Cart01 has flags 14 and a NiTransformController. Generated root BSX is 3; vanilla root is 43, including complex/editor-marker bits. Blindly copying BSX43 would be inappropriate because bit32 is an editor-marker flag. The hierarchy difference is a hypothesis for investigation, not a proven cause.
+- The existing TrainCar.nif has a root collision object, flags 0, layer 2, static motion index 2147483647, no motion Cinfo. Its geometry/model already contains the old train door and wheel sequences. It provides a useful independent reference-moving contact test without recooking the new nested keyframed body.
+
+Parent-archived game log: `test-output/remaining-carry-tests/auto-a-relaunched.log`. Status lines show OnInit/OnLoad 3D true, player placement and accepted Loop animation. The first paired sample already has rider Z=-100.000114 (the catch floor), while reference origin is Z0 and deck top should be Z17.5. This is initial support failure or a collision/placement state issue before the recorded ride, rather than positive carrying evidence. Later movement/reset/manual activations make the whole file unsuitable as one continuous no-input measurement. Do not report a validated 30-second physics failure or success from mixed runs.
+
+Real Papyrus emits the mode as `Baked` because string interning may share case with a property name; the analyzer now normalizes this field. It reports an initial height below platform origin and rejects that as a positive carrying candidate even if later relative positions remain steady.
+
+Next independent candidate is staged at `object-projects/carry-study-20261111/build/carry-package-CarryStaticRef/package/package.json`, selected case CarryStaticRefReference. It uses the old root-static TrainCar NIF, empty ParkedSequence and the new startup quest. No existing runtime artifact was overwritten. Another engine test requires the parent/user to choose it after the current game closes.

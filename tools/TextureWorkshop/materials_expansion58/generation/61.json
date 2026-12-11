@@ -1,0 +1,12 @@
+{
+  "id": "61",
+  "prompt": "Use case: photorealistic-natural. Original hyperrealistic 2048x2048 square game-material BASE COLOR scan of ROUGH CAST IRON. Continuous near-charcoal dark iron casting with fine irregular sand-cast foundry grain, shallow tiny pores, restrained brown-black oxide mottling, rubbed dark gray contact patches and one very faint narrow casting parting trace. Heavy old mid-century industrial machinery surface, retrofuturistic wasteland mood inspired by Fallout 1 without scene lighting. Orthographic edge-to-edge surface scan, seamless edges, even flat neutral diffuse illumination. No extreme orange rust, metallic glare, white highlights, reflected scenery, large cracks, bolts, objects, borders, text, perspective or collage. Rich readable microtexture despite dark material.",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1fe4d-add4-74c3-8f7f-4fd52cd4e7c2\\exec-4a1850bb-121b-4836-921f-73cff2b00e66.png",
+  "engine": "built-in image_gen",
+  "review": "Inspected dark cast iron grain and subtle oxide; readable microtexture, faint horizontal casting trace.",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "saved_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials_expansion58\\artwork\\61.png"
+}

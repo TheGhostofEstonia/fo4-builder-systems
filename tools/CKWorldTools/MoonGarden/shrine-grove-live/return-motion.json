@@ -1,0 +1,93 @@
+{
+  "Cherry": {
+    "subject": "Cherry",
+    "source": "Hydra GetNodeWorldTransform in the running Fallout 4 scene",
+    "samplesByNode": {
+      "Trunk_Wood": 50,
+      "Bough02": 50,
+      "Spray02": 50,
+      "Spray02_Blossoms": 50
+    },
+    "mostRepeatedPoseFraction": {
+      "Bough02": 0.02,
+      "Spray02": 0.02,
+      "Spray02_Blossoms": 0.02
+    },
+    "blossomVertex": 712,
+    "tipTravelUnits": 38.027,
+    "trunkTravelUnits": 0.0,
+    "positionMeasurement": "world XYZ",
+    "worldRotationRowRange": {
+      "Trunk_Wood": 0.0,
+      "Bough02": 0.05767,
+      "Spray02": 0.12509,
+      "Spray02_Blossoms": 0.12509
+    },
+    "passed": true
+  },
+  "River": {
+    "subject": "River",
+    "source": "Hydra GetNodeWorldTransform in the running Fallout 4 scene",
+    "samplesByNode": {
+      "West02 petal 01": 46,
+      "West02 petal 02": 46,
+      "West02 petal 03": 46,
+      "West02 petal 04": 46,
+      "West02 petal 05": 46,
+      "West02 petal 06": 46,
+      "West02 petal 07": 46,
+      "West02 petal 08": 46,
+      "West02 petal 09": 46,
+      "West02 petal 10": 46,
+      "West02 petal 11": 46,
+      "West02 petal 12": 46
+    },
+    "mostRepeatedPoseFraction": {
+      "West02 petal 01": 0.022,
+      "West02 petal 02": 0.022,
+      "West02 petal 03": 0.022,
+      "West02 petal 04": 0.043,
+      "West02 petal 05": 0.022,
+      "West02 petal 06": 0.065,
+      "West02 petal 07": 0.043,
+      "West02 petal 08": 0.022,
+      "West02 petal 09": 0.022,
+      "West02 petal 10": 0.022,
+      "West02 petal 11": 0.022,
+      "West02 petal 12": 0.022
+    },
+    "observedLandings": [
+      {
+        "node": "West02 petal 06",
+        "secondsFrom": 3.35202,
+        "touchdownBy": 7.31601,
+        "floatUntil": 9.401001,
+        "heightBeforeUnits": 119.638599,
+        "downstreamUnits": 47.93054200000006,
+        "driftUnitsPerSecond": 22.988368774733342,
+        "floatMaxDeviationUnits": 0.35137900000000144
+      },
+      {
+        "node": "West02 petal 08",
+        "secondsFrom": 0.037994,
+        "touchdownBy": 1.684998,
+        "floatUntil": 9.401001,
+        "heightBeforeUnits": 65.68884200000001,
+        "downstreamUnits": 199.60790999999995,
+        "driftUnitsPerSecond": 25.869340641780457,
+        "floatMaxDeviationUnits": 0.09022099999999966
+      },
+      {
+        "node": "West02 petal 07",
+        "secondsFrom": 1.684998,
+        "touchdownBy": 5.222015,
+        "floatUntil": 9.401001,
+        "heightBeforeUnits": 161.701144,
+        "downstreamUnits": 98.94860900000003,
+        "driftUnitsPerSecond": 23.677659843799432,
+        "floatMaxDeviationUnits": 0.08807099999999934
+      }
+    ],
+    "passed": true
+  }
+}

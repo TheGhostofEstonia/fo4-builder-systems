@@ -1,0 +1,82 @@
+{
+  "id": "97",
+  "proposal_id": 152,
+  "slug": "97_glass_fiber_wire_insulation",
+  "material_key": "glass_fiber_wire_insulation",
+  "material_name": "Glass-fiber Wire Insulation",
+  "family": "textile",
+  "roughness_base": 0.9,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 0.35,
+  "relief_amplitude_m": 0.0013,
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Locally estimated fibers, checks and weave relief; dark stains are suppressed by local rather than absolute brightness.",
+    "relief_range_m": 0.0013,
+    "roughness_range": [
+      0.8919999599456787,
+      0.98499995470047
+    ],
+    "specular_strength_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+  },
+  "runtime_files": [
+    {
+      "file": "97_glass_fiber_wire_insulation_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "67b657773e703a539b84ced9d4813bc957906fb9723b504a23d2c05395a25ddc"
+    },
+    {
+      "file": "97_glass_fiber_wire_insulation_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "e1a42ae58944c2f08ebcd1d780f49f46fc83557c0471a6d8696367c38f50ebb1"
+    },
+    {
+      "file": "97_glass_fiber_wire_insulation_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "e07a8b76d88eebe6f78fb82a430a65b7e3ec0f4e82a875a9638667b359a59212"
+    }
+  ],
+  "source_sha256": "0657042f8def3c188db01d735ec9a506a4a31db1f8f719c270d1c4093cd9cab4",
+  "prompt": "Use case: photorealistic-natural. Original square 2048x2048 seamless game-material BASE COLOR scan of aged GLASS-FIBER WIRE INSULATION. Full-frame flattened unwrapped insulation surface: tightly woven diagonal herringbone glass-fiber yarn in muted ivory beige, subtle tan heat tint and frayed fine pale filaments, occasional darker dirt embedded between strands. Continuous woven fabric fills image; no actual wires, cylinders, cables, background, metal or isolated objects. Hyperrealistic microscopic fibrous structure, grounded Fallout 1-inspired industrial retrofuturism and believable aged electrical insulation. Orthographic planar scan with perfectly even neutral diffuse light. No cast shadows, AO shading, specular highlights, bloom, perspective, vignette, text, logos, borders. Fine textile weave should remain physically consistent and tile across all sides."
+}

@@ -1,0 +1,30 @@
+{
+  "label": "Moon Garden",
+  "state": "installed",
+  "files": [
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\MoonGarden.esp",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-163512-cfe2e413\\0.before",
+      "before_sha256": "f24c1e59c9efba3a9c950fab4445c50e45a362d05b9740ee10e654745380555d",
+      "after_sha256": "404a60bf24c81e92e22449de2f4d869b66cfd60f6a544770e8578c5d649acf6f"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Shrine\\Font.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-163512-cfe2e413\\1.before",
+      "before_sha256": "669fe0979c6e4659f5420c1bbfbb6acd354fea6d64ddc203b41971d85834dc7f",
+      "after_sha256": "365c258aafc1cb21c84a4b0a1ca0446b93c385617e8be4d9595e076bfb0b7ed9"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Shrine\\Sanctuary.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "286be84ffb6623bfd75dc9daf2f788f72c864f6cf8871634d3c84281ddc926bd"
+    },
+    {
+      "path": "C:\\Users\\taavi\\AppData\\Local\\Fallout4\\loadorder.txt",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-163512-cfe2e413\\3.before",
+      "before_sha256": "4519bac25c1a1f9eab6dcfbfc572b89f217635568b726c8d965c8c606aa6d15e",
+      "after_sha256": "55589465a7bba61520deca3bad8bfc9f1b8b1707fb514253ccb650426c914d5c"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+
+Dump of file CreationKit.exe
+
+File Type: EXECUTABLE IMAGE
+
+  0000000140D6CAAB: 48 89 B4 24 20 01  mov         qword ptr [rsp+0000000000000120h],rsi
+                    00 00
+  0000000140D6CAB3: 4C 89 A4 24 28 01  mov         qword ptr [rsp+0000000000000128h],r12
+                    00 00
+  0000000140D6CABB: 41 BC 01 00 00 00  mov         r12d,1
+  0000000140D6CAC1: 0F 29 BC 24 D0 00  movaps      xmmword ptr [rsp+00000000000000D0h],xmm7
+                    00 00
+  0000000140D6CAC9: F3 0F 2C C6        cvttss2si   eax,xmm6
+  0000000140D6CACD: 66 0F 6E C0        movd        xmm0,eax
+  0000000140D6CAD1: 0F 5B C0           cvtdq2ps    xmm0,xmm0
+  0000000140D6CAD4: F3 0F 5C F0        subss       xmm6,xmm0
+  0000000140D6CAD8: 0F 2F 35 BD 6C 22  comiss      xmm6,dword ptr [0000000142F9379Ch] ; float=0.5
+                    02
+  0000000140D6CADF: 0F 93 C1           setae       cl
+  0000000140D6CAE2: 66 03 C8           add         cx,ax
+  0000000140D6CAE5: B8 E8 03 00 00     mov         eax,3E8h
+  0000000140D6CAEA: 66 3B C8           cmp         cx,ax
+  0000000140D6CAED: 76 05              jbe         0000000140D6CAF4
+  0000000140D6CAEF: 0F B7 C8           movzx       ecx,ax
+  0000000140D6CAF2: EB 0A              jmp         0000000140D6CAFE
+  0000000140D6CAF4: 66 41 3B CC        cmp         cx,r12w
+  0000000140D6CAF8: 73 04              jae         0000000140D6CAFE
+  0000000140D6CAFA: 41 0F B7 CC        movzx       ecx,r12w
+  0000000140D6CAFE: 66 89 8B 18 01 00  mov         word ptr [rbx+0000000000000118h],cx
+                    00
+  0000000140D6CB05: 48 8B CB           mov         rcx,rbx
+  0000000140D6CB08: E8 71 E3 2F FF     call        000000014006AE7E
+  0000000140D6CB0D: 48 8B 03           mov         rax,qword ptr [rbx]
+  0000000140D6CB10: 48 8B CB           mov         rcx,rbx
+  0000000140D6CB13: 0F 28 F8           movaps      xmm7,xmm0
+  0000000140D6CB16: FF 90 58 05 00 00  call        qword ptr [rax+0000000000000558h]
+  0000000140D6CB1C: 48 8B F0           mov         rsi,rax
+  0000000140D6CB1F: 48 85 C0           test        rax,rax
+  0000000140D6CB22: 0F 84 F1 01 00 00  je          0000000140D6CD19
+  0000000140D6CB28: F3 0F 10 35 F0 F5  movss       xmm6,dword ptr [0000000142F8C120h] ; float=nan
+                    21 02
+  0000000140D6CB30: 0F 28 CF           movaps      xmm1,xmm7
+  0000000140D6CB33: 0F 54 CE           andps       xmm1,xmm6
+  0000000140D6CB36: F3 0F 11 48 6C     movss       dword ptr [rax+6Ch],xmm1
+  0000000140D6CB3B: 40 38 2D 9E 75 FC  cmp         byte ptr [0000000143D340E0h],bpl
+                    02
+  0000000140D6CB42: 0F 84 83 00 00 00  je          0000000140D6CBCB
+  0000000140D6CB48: 48 8B 0F           mov         rcx,qword ptr [rdi]
+  0000000140D6CB4B: 80 79 26 22        cmp         byte ptr [rcx+26h],22h
+  0000000140D6CB4F: 75 7A              jne         0000000140D6CBCB
+  0000000140D6CB51: 48 8B 00           mov         rax,qword ptr [rax]
+  0000000140D6CB54: 48 8B CE           mov         rcx,rsi
+  0000000140D6CB57: 4C
+
+  Summary
+
+     2F50000 .text

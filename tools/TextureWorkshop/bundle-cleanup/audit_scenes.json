@@ -1,0 +1,177 @@
+[
+ {
+  "file": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\CraneTruck\\Before_Crane_Weathering.blend",
+  "images": 274,
+  "packed_mb": 44.15,
+  "objects": 117,
+  "purge_removes": {},
+  "packed_mb_after_purge": 44.15,
+  "size_mb": 53.64
+ },
+ {
+  "file": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\CraneTruck\\Truck_CraneTruck_Weathered.blend",
+  "images": 427,
+  "packed_mb": 310.55,
+  "objects": 117,
+  "purge_removes": {},
+  "packed_mb_after_purge": 310.55,
+  "size_mb": 281.45
+ },
+ {
+  "file": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\DumpTruck\\Before_Dump_Weathering.blend",
+  "images": 451,
+  "packed_mb": 146.18,
+  "objects": 119,
+  "purge_removes": {
+   "images": 177,
+   "node_groups": 164
+  },
+  "packed_mb_after_purge": 44.15,
+  "size_mb": 131.92
+ },
+ {
+  "file": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\DumpTruck\\Truck_DumpTruck_Weathered.blend",
+  "images": 415,
+  "packed_mb": 317.37,
+  "objects": 119,
+  "purge_removes": {},
+  "packed_mb_after_purge": 317.37,
+  "size_mb": 283.04
+ },
+ {
+  "file": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\FuelTanker\\Before_Tanker_Weathering.blend",
+  "images": 329,
+  "packed_mb": 95.17,
+  "objects": 126,
+  "purge_removes": {
+   "images": 55,
+   "node_groups": 49
+  },
+  "packed_mb_after_purge": 44.15,
+  "size_mb": 80.0
+ },
+ {
+  "file": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\FuelTanker\\Truck_FuelTanker_Weathered.blend",
+  "images": 451,
+  "packed_mb": 146.18,
+  "objects": 126,
+  "purge_removes": {
+   "images": 1
+  },
+  "packed_mb_after_purge": 140.85,
+  "size_mb": 132.8
+ },
+ {
+  "file": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\GarbageTruck\\Before_Garbage_Weathering.blend",
+  "images": 580,
+  "packed_mb": 353.49,
+  "objects": 117,
+  "purge_removes": {
+   "images": 306,
+   "node_groups": 278
+  },
+  "packed_mb_after_purge": 44.15,
+  "size_mb": 312.62
+ },
+ {
+  "file": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\GarbageTruck\\Truck_GarbageTruck_Weathered.blend",
+  "images": 459,
+  "packed_mb": 344.2,
+  "objects": 117,
+  "purge_removes": {
+   "images": 9
+  },
+  "packed_mb_after_purge": 296.2,
+  "size_mb": 299.8
+ },
+ {
+  "file": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\LoggingTrailer\\Before_Trailer_Weathering.blend",
+  "images": 313,
+  "packed_mb": 53.86,
+  "objects": 107,
+  "purge_removes": {
+   "images": 40,
+   "node_groups": 40
+  },
+  "packed_mb_after_purge": 44.08,
+  "size_mb": 59.2
+ },
+ {
+  "file": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\LoggingTrailer\\Truck_Logging_Rebuilt.blend",
+  "images": 331,
+  "packed_mb": 95.73,
+  "objects": 108,
+  "purge_removes": {
+   "materials": 1,
+   "images": 5,
+   "node_groups": 2
+  },
+  "packed_mb_after_purge": 79.17,
+  "size_mb": 80.07
+ },
+ {
+  "file": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\LoggingTrailer\\Truck_Logging_Weathered.blend",
+  "images": 325,
+  "packed_mb": 63.73,
+  "objects": 108,
+  "purge_removes": {},
+  "packed_mb_after_purge": 63.73,
+  "size_mb": 66.95
+ },
+ {
+  "file": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\Truck_PostApocalyptic.blend",
+  "images": 313,
+  "packed_mb": 53.86,
+  "objects": 104,
+  "purge_removes": {},
+  "packed_mb_after_purge": 53.86,
+  "size_mb": 58.95
+ },
+ {
+  "file": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\Truck_before_weathering.blend",
+  "images": 3,
+  "packed_mb": 0.0,
+  "objects": 104,
+  "purge_removes": {
+   "materials": 1
+  },
+  "packed_mb_after_purge": 0.0,
+  "size_mb": 0.85
+ },
+ {
+  "file": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\Truck_prepared.blend",
+  "images": 3,
+  "packed_mb": 0.0,
+  "objects": 104,
+  "purge_removes": {},
+  "packed_mb_after_purge": 0.0,
+  "size_mb": 1.51
+ },
+ {
+  "file": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\Truck_ready_to_paint.blend",
+  "images": 3,
+  "packed_mb": 0.0,
+  "objects": 104,
+  "purge_removes": {},
+  "packed_mb_after_purge": 0.0,
+  "size_mb": 8.15
+ },
+ {
+  "file": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\Truck_repaired.blend",
+  "images": 3,
+  "packed_mb": 0.0,
+  "objects": 104,
+  "purge_removes": {},
+  "packed_mb_after_purge": 0.0,
+  "size_mb": 2.26
+ },
+ {
+  "file": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\Truck_trial.blend",
+  "images": 3,
+  "packed_mb": 0.0,
+  "objects": 104,
+  "purge_removes": {},
+  "packed_mb_after_purge": 0.0,
+  "size_mb": 2.24
+ }
+]

@@ -1,0 +1,12 @@
+{
+  "label": "Meridian 64",
+  "state": "installed",
+  "files": [
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\UPTW_Meridian64.esp",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\Meridian64\\installs\\20261205-140152-bd100e49\\0.before",
+      "before_sha256": "e3f63094429245fd9383810d781f6ebd4df4ceb7aedee19d824bfc68c6bc1aff",
+      "after_sha256": "42fc55f0dfa0510d2c57442e4e6e009824c1f1dedc3b075f16f0b20c7fac0c78"
+    }
+  ]
+}

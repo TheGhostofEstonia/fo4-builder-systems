@@ -1,0 +1,141 @@
+{
+  "id": "22",
+  "stencil_file": "22_shrapnel_gouges.png",
+  "stencil_name": "Shrapnel gouges",
+  "material_key": "shrapnel_gouges",
+  "material_name": "Gouged Bunker Steel",
+  "substrate": "gouged painted steel",
+  "palette": [
+    "#6C7261",
+    "#A4A48B",
+    "#59422F"
+  ],
+  "description": "Long tapered oblique shrapnel gouges in olive-gray steel paint; bright but unlit bare steel in gouges, raised torn lips and small corroded flakes along the cuts.",
+  "resolution": [
+    2048,
+    2048
+  ],
+  "texture_span_m": 0.8,
+  "suggested_relief_range_m": 0.004,
+  "source_stencil_relief_m": -0.003,
+  "orientation": "Align with the surface direction; disable random rotation",
+  "surface_mode": "opaque",
+  "alpha_mode": "OPAQUE",
+  "alpha_threshold": 0,
+  "two_sided": false,
+  "tiling_intent": "repeatable surface; verify edges before claiming seamless",
+  "roughness_base": 0.64,
+  "roughness_range": [
+    0.47,
+    0.72
+  ],
+  "specular_base": 0.2,
+  "specular_range": [
+    0.09,
+    0.32
+  ],
+  "emittance_multiplier": 0,
+  "maps": {
+    "basecolor": {
+      "encoding": "sRGB RGB; add linear alpha for cutout",
+      "dds": "BC7_UNORM_SRGB",
+      "runtime_slot": "diffuse"
+    },
+    "normal_dx": {
+      "encoding": "linear tangent-space DirectX; +Y down",
+      "dds": "BC5_UNORM",
+      "runtime_slot": "normal"
+    },
+    "smoothspec": {
+      "encoding": "linear R=scalar specular; G=1-roughness; B unused",
+      "dds": "BC5_UNORM",
+      "runtime_slot": "smoothspec"
+    },
+    "height": {
+      "encoding": "linear normalized grayscale, preferably 16-bit PNG",
+      "role": "authoring only; not assigned to generic runtime displacement"
+    },
+    "roughness": {
+      "encoding": "linear grayscale PNG",
+      "role": "authoring; converted into smoothspec G"
+    },
+    "specular": {
+      "encoding": "linear grayscale PNG",
+      "role": "authoring; packed into smoothspec R"
+    }
+  },
+  "map_design_notes": "Separate material regions where possible. Height follows physical relief, never image brightness alone. Normal uses relief and physical span; tune subtly. Specular/roughness follow substrate and weathering, not just global grayscale. All numeric settings are artistic starting points, not measured BRDF values.",
+  "image_prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Long tapered oblique shrapnel gouges in olive-gray steel paint; bright but unlit bare steel in gouges, raised torn lips and small corroded flakes along the cuts. Palette: #6C7261,#A4A48B,#59422F. Opaque full-coverage material; no transparent background. Arrange surface features to repeat naturally at all image boundaries; no central focal object. ",
+  "slug": "22_shrapnel_gouges",
+  "opacity_mode": "OPAQUE",
+  "prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Long tapered oblique shrapnel gouges in olive-gray steel paint; bright but unlit bare steel in gouges, raised torn lips and small corroded flakes along the cuts. Palette: #6C7261,#A4A48B,#59422F. Opaque full-coverage material; no transparent background. Arrange surface features to repeat naturally at all image boundaries; no central focal object. ",
+  "base_roughness": 0.64,
+  "base_specular": 0.2,
+  "relief_amplitude_m": 0.004,
+  "physical_tile_size_m": 0.8,
+  "family": "metal",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Desaturated exposed-metal gouges are recessed; corrosion remains shallow.",
+    "height_min_m": -0.002736789872869849,
+    "height_max_m": 0.0006453101523220539,
+    "slope_scale": 1.0,
+    "normal_min_z": 0.6095964312553406,
+    "roughness_range": [
+      0.4749999940395355,
+      0.7991674542427063
+    ],
+    "specular_range": [
+      0.19999998807907104,
+      0.8999999761581421
+    ],
+    "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+    "alpha_coverage_at_128": 1.0,
+    "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+  },
+  "runtime_files": [
+    {
+      "file": "22_shrapnel_gouges_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "21233688c276a4c3bc69e7edb9090040d5878b18ee0fa3ffd907a3bc92bdd48f"
+    },
+    {
+      "file": "22_shrapnel_gouges_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "58cb40428c6f136ffa6427bc754290e191be0f78ab8e8ac445cca020fc7059c4"
+    },
+    {
+      "file": "22_shrapnel_gouges_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "631bb8beab662229b5b365f58c6e217457b1ae5194974808ff9a7a0a886f78d0"
+    }
+  ],
+  "source_sha256": "ea32ba24ac5e5ac15d8c62821e72340e627c62b5af5fe767ebc3dd9388739815"
+}

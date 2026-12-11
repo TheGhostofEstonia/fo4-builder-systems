@@ -1,0 +1,82 @@
+{
+  "id": "65",
+  "proposal_id": 32,
+  "slug": "65_phosphated_machinery_steel",
+  "material_key": "phosphated_machinery_steel",
+  "material_name": "Phosphated Machinery Steel",
+  "family": "coated_metal",
+  "roughness_base": 0.63,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 0.5,
+  "relief_amplitude_m": 0.0003,
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Conductive exposed regions use stronger specular; patina, rust and protective coatings are rougher dielectric layers.",
+    "relief_range_m": 0.0003,
+    "roughness_range": [
+      0.5650201439857483,
+      0.6250697374343872
+    ],
+    "specular_strength_range": [
+      0.2670615613460541,
+      0.37642914056777954
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+  },
+  "runtime_files": [
+    {
+      "file": "65_phosphated_machinery_steel_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "d30da5b962a841bd3ad7249dbc755b0b30017c697270f762833d3a75938ba9e4"
+    },
+    {
+      "file": "65_phosphated_machinery_steel_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "c0b2816f5ebb69a34177e0695fad384feb41fb43e3310e8ef2976f6d263d338d"
+    },
+    {
+      "file": "65_phosphated_machinery_steel_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "4aca597347fc5bea2c2ee9d64f9792381e9dfaf60ff86187481fccea06b85dcc"
+    }
+  ],
+  "source_sha256": "a9ca3ad984965a535a7270495e5172a999f07d313d61d646ebf58639af43e7ba",
+  "prompt": "Use case: photorealistic-natural. Original hyperrealistic 2048x2048 square game-material BASE COLOR scan: PHOSPHATED MACHINERY STEEL. Uniformly continuous dark charcoal-gray phosphate conversion coating with fine crystalline matte grain, subtle blackened oil handling smears, gently burnished dull steel contact patches and sparse fine scratches. Industrial mid-century machinery, retrofuturistic Fallout 1-inspired wasteland realism. Muted graphite and warm oily gray colors; no orange rust carpet. Orthographic edge-to-edge material scan, seamless repeat, flat neutral diffuse illumination. Only color, no baked reflection, bright shine or directional shadow, no gradient, objects, joints, bolts, labels, logos, borders, perspective or collage."
+}

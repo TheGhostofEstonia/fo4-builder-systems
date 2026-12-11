@@ -1,0 +1,47 @@
+{
+  "newPoints": 30615,
+  "restoredCores": 8646,
+  "entryPatchNewPoints": 3951,
+  "entryPatchDegrees": "azimuth -37 to 37, elevation 0 to 38",
+  "newGaussianSigmaTexels": [
+    0.46,
+    0.76
+  ],
+  "seed": 81475,
+  "dome": [
+    8192,
+    4096,
+    14
+  ],
+  "cube": [
+    1024,
+    1024,
+    11
+  ],
+  "cubeSourceMeanError": [
+    1.6539243062337239,
+    1.7187029520670574,
+    1.6610660552978516,
+    1.5718361536661785,
+    1.677085240681966,
+    0.9046510060628256
+  ],
+  "cubeOrientationMeanError": [
+    0.003472010294596354,
+    0.0026934941609700522,
+    0.0018030802408854167,
+    0.0013411839803059895,
+    0.0024379094441731772,
+    0.0
+  ],
+  "comparisonTexelCrop": [
+    4250,
+    1240,
+    5150,
+    1730
+  ],
+  "entryNewPointsMeasuredInDDS": 3907,
+  "entryMedianNewPeakGainSRGB": 94.68,
+  "domeMipCountReadBack": 14,
+  "northCubeToDecodedDomeMedianRadianceErrorOf255": 1.393
+}

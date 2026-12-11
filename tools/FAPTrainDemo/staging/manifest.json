@@ -1,0 +1,168 @@
+{
+  "plugin": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FAPTrainDemo\\staging\\FAPTrainDemo.esp",
+  "sha256": "e3a42614b5dc81c997371ba38fcde94429ec0e60b178eb9d994f3554b3d90e56",
+  "master_plugin_sha256": "97e9fed14b5932d395031b42cd46b2f581edb8d69aee5b2b3a4ece8607ed42d9",
+  "masters": [
+    "Fallout4.esm",
+    "FAPAnimationLab.esp"
+  ],
+  "cell": "01000FEE",
+  "coc": "coc FAPtraintest",
+  "train_reference": "02000801",
+  "center_units": [
+    -65.0,
+    5000.0,
+    0
+  ],
+  "records": 136,
+  "station_placements": [
+    {
+      "station": 1,
+      "arc_m": 0.0,
+      "form_id": "02000810",
+      "position": [
+        6935.0,
+        5000.0,
+        0
+      ],
+      "rotation_z": -0.0
+    },
+    {
+      "station": 2,
+      "arc_m": 50.0,
+      "form_id": "02000812",
+      "position": [
+        6078.077933232609,
+        8355.978770229422,
+        0
+      ],
+      "rotation_z": -0.5
+    },
+    {
+      "station": 3,
+      "arc_m": 100.0,
+      "form_id": "02000814",
+      "position": [
+        3717.1161410769782,
+        10890.296893655275,
+        0
+      ],
+      "rotation_z": -1.0
+    },
+    {
+      "station": 4,
+      "arc_m": 150.0,
+      "form_id": "02000816",
+      "position": [
+        430.16041167392035,
+        11982.464906228382,
+        0
+      ],
+      "rotation_z": -1.5
+    },
+    {
+      "station": 5,
+      "arc_m": 200.0,
+      "form_id": "02000818",
+      "position": [
+        -2978.027855829997,
+        11365.081987779773,
+        0
+      ],
+      "rotation_z": -2.0
+    },
+    {
+      "station": 6,
+      "arc_m": 250.0,
+      "form_id": "0200081A",
+      "position": [
+        -5673.005308828536,
+        9189.305008727695,
+        0
+      ],
+      "rotation_z": -2.5
+    },
+    {
+      "station": 7,
+      "arc_m": 300.0,
+      "form_id": "0200081C",
+      "position": [
+        -6994.947476203118,
+        5987.840056419071,
+        0
+      ],
+      "rotation_z": -3.0
+    },
+    {
+      "station": 8,
+      "arc_m": 350.0,
+      "form_id": "0200081E",
+      "position": [
+        -6620.196811035575,
+        2544.517406172661,
+        0
+      ],
+      "rotation_z": -3.5
+    },
+    {
+      "station": 9,
+      "arc_m": 400.0,
+      "form_id": "02000820",
+      "position": [
+        -4640.505346045284,
+        -297.61746715549725,
+        0
+      ],
+      "rotation_z": -4.0
+    },
+    {
+      "station": 10,
+      "arc_m": 450.0,
+      "form_id": "02000822",
+      "position": [
+        -1540.5705960154578,
+        -1842.7108236556787,
+        0
+      ],
+      "rotation_z": -4.5
+    },
+    {
+      "station": 11,
+      "arc_m": 500.0,
+      "form_id": "02000824",
+      "position": [
+        1920.6352982425838,
+        -1712.4699226419689,
+        0
+      ],
+      "rotation_z": -5.0
+    },
+    {
+      "station": 12,
+      "arc_m": 550.0,
+      "form_id": "02000826",
+      "position": [
+        4895.68842003882,
+        61.21772100725684,
+        0
+      ],
+      "rotation_z": -5.5
+    },
+    {
+      "station": 13,
+      "arc_m": 600.0,
+      "form_id": "02000828",
+      "position": [
+        6656.192006552562,
+        3044.091512607519,
+        0
+      ],
+      "rotation_z": -6.0
+    }
+  ],
+  "original_floor_references_preserved": true,
+  "existing_master_plugin_modified": false,
+  "route_markers": 101,
+  "method": "Train car reference moved by Papyrus TranslateToRef along linked route markers; NIF sequences for door and wheels",
+  "runtime_playback_verified": false
+}

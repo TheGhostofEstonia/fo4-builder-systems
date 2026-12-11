@@ -1,0 +1,80 @@
+{
+  "id": "3",
+  "slug": "GAZ51_03_Pale_Blue",
+  "family": "coated_metal",
+  "roughness_base": 0.57,
+  "relief_amplitude_m": 0.00012,
+  "physical_tile_size_m": 0.5,
+  "use": "Alternate pale blue panels",
+  "subject": "Pale powder blue enamel #82a9b8 on vintage truck steel, subtle chalking, sparse small scratches and very few rust freckles. Mostly continuous intact paint.",
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "delivered_dimensions": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "prompt": "Use case: photorealistic-natural. Asset: one seamless square 2048x2048 basecolor texture for painting a vintage GAZ truck. Pale powder blue enamel #82a9b8 on vintage truck steel, subtle chalking, sparse small scratches and very few rust freckles. Mostly continuous intact paint. Straight-on orthographic close surface scan, fills every edge, even flat neutral diffuse illumination, no directional shadows, no reflections or baked highlights, no perspective. No objects, truck shape, hardware, bolts, text, watermarks, borders or collage. Physically plausible detailed surface. Seamlessly repeatable edges. Color map only.",
+  "map_method": {
+    "method": "Material-aware artistic estimates, not measured PBR or photogrammetry.",
+    "normal_convention": "DirectX tangent normals: X right, Y down; BC5 RG with positive reconstructed Z.",
+    "height_range_m": [
+      -1.2381738088151906e-05,
+      6.612658012272732e-07
+    ],
+    "normal_min_z": 0.9998780488967896,
+    "roughness_range": [
+      0.5699999928474426,
+      0.5699999928474426
+    ],
+    "specular_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ]
+  },
+  "runtime_files": [
+    {
+      "file": "gaz51_03_pale_blue_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "480f6e361803b088fa500b77e4fd2c0ed5fca24187b1041158ae46e1ca4c5afb"
+    },
+    {
+      "file": "gaz51_03_pale_blue_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "224414e81781c94ae3b5e39f4718e0dc9a4cb00f82d9bb8bcd5c633f09bb2e99"
+    },
+    {
+      "file": "gaz51_03_pale_blue_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "03a76620b6895f2df1b8bbc7f3cc8bb8649dd1266d821ba18ec604f462cee28f"
+    }
+  ]
+}

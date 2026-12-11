@@ -1,0 +1,42 @@
+{
+  "name": "SingleBoneSkeleton",
+  "bones": [
+    "x_bone01"
+  ],
+  "parents": [
+    -1
+  ],
+  "reference_pose": [
+    {
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        0.9999999403953552
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "lock_translation": [
+    false
+  ],
+  "float_slots": [],
+  "reference_floats": [],
+  "id": "animated_prop",
+  "category": "prop",
+  "label": "Animated Prop",
+  "reference_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\reference\\animated_prop.hkx",
+  "reference_sha256": "67ec9d9e1df811d96b8ededf2a6d8e9bade5511543d1d0a03800a543fc21fcab",
+  "mode": "normal; in-place or extracted root motion",
+  "verification": "Imported skeleton validated; no animation conversion or game playback tested",
+  "retargeting": "exact-or-explicit-map"
+}

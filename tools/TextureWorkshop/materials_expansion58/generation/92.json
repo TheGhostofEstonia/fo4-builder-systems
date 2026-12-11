@@ -1,0 +1,14 @@
+{
+  "id": "92",
+  "prompt": "Use case: photorealistic-natural. Original 2048x2048 square tileable game-material BASE COLOR scan. Subject: ACID-ETCHED DAMAGE on old industrial steel. Cold dull gray steel has irregular matte bleached chemical reaction patches, dense tiny etched pinprick pits, ragged branching reaction boundaries, limited brown oxidized contamination and thin fine machining marks. Believable hyperrealistic microscopic material detail, restrained muted Fallout 1-inspired industrial retrofuturism. Full image continuous flat material, front orthographic scan, neutral perfectly even diffuse illumination. Color only: no specular reflections, highlights, strong shadows, AO shading, lighting gradients, perspective, objects, text, border or vignette. Chemical discoloration is mostly flat, physical pits remain small.",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1fe4e-118c-7283-882e-c6a8db0e08f3\\exec-2ed65bfd-4354-4627-aa1b-556654bf8c35.png",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "engine": "built-in image_gen",
+  "review": "Inspected: etched steel reaction regions and fine pits clearly differentiated from surviving steel.",
+  "artwork_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials_expansion58\\artwork\\92.png",
+  "sha256": "3d5103a83e66aba1f0b479a474c8ba83e316729b957c10ad7d9a0f5bfe50d7c8",
+  "built_in_tool": true
+}

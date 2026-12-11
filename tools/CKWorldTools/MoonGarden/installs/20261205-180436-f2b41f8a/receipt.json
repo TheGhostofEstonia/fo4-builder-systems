@@ -1,0 +1,576 @@
+{
+  "label": "Moon Garden",
+  "state": "installed",
+  "files": [
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\MoonGarden.esp",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-180436-f2b41f8a\\0.before",
+      "before_sha256": "283a37c358a0bebc1c87f5764f944cc325fa12a3d1fc4be033d38ca30b67d70d",
+      "after_sha256": "05735d676a273ddb6bf747bfb829b7d7e59a768e87977ed51379f82e78af2b63"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Forest\\NorwaySpruceAWind.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "1084a2e0019ccdd028155a5123794385b43e6a2be866f64f0b0085d6337cf0e0"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Forest\\NorwaySpruceBWind.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "820070a850825fb13e34b0b6f6b4edea2708b1bef0948a909cb1ac245c6eb528"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\RiverPetals\\GustEastReach.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "2ff1b7efd88a0360e36eb87ed53ac2491e050843fd90e50050ec259caf51cf21"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\RiverPetals\\GustEastShrine.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "3a771b82e6412d6efb7744cf0400a97dee3555b7dd3893200a671c8be89c325b"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\RiverPetals\\GustWestEntry.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "bf6acaf872ced3fee1d8b1c798e420d4ba078da34643305a954be66a9dc1e4ae"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\RiverPetals\\GustWestGrove.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "540fd84ced338aedfaf9aa39d31f942c50ab74217c51c0f0c09deb7815d29d61"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\AchilleaMillefolium.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "6ddc3042dc27ddf88c5ddc29c46dd8b45823b3fc88b43814d544b6dad6cf66c8"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\AchilleaMillefoliumB.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "3dc5b5403aff8d27655f4721d0b27e4f0346e86343dc308c4cb446204d1c0037"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\AlliumUrsinum.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "cba9741a9c48c1a4bf0ab305c422cd38c38b1005c7784cfb3c1d2363f00fab8e"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\AnemoneNemorosa.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "9845070ab2df63148c7ad74ac622ddff591fbc393ba183873eff9c0919857891"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\BellisPerennis.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "caca8d8d20c65e94a18d16a71fbff214250656b05dfbb4d550a05c460663f8cd"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\BellisPerennisB.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "33e0d45ac62bde0b001525d2426c2b54c1b428417c14d0adb58792083559621c"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\CentaureaCyanus.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "3cc23f6ea5067779e08cbc41c12e1c6ce8f7e3857471ad330a9bb7078125604f"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\CentaureaCyanusB.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "4fc61b81f5cc7fd5794a55a04e9bcf14c4b1aebde94b9d64e6c4b0fa3c976241"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\CentaureaNigra.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "0334bf1673cdfda0f63751182e32d1e7342a7820269a5bf2200b748e1da0f070"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\CentaureaNigraB.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "937ddd8fb31e6cd42be23ac4962108b6e0f576c71dd2d59c9be1abf543e85082"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\DigitalisPurpurea.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "c2304d6233a48fb7ae658282c01cd8be62ebec928d1262afabddf0d7cfea0f20"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\DryopterisFilixMas.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "b1dce1629a5bdb94e17bb6f587ddae2eab1091eb99782eb22620b9ad886e902a"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\FilipendulaUlmaria.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "8b9de432d6d2cbbf3cadeadf69da751ff0105c7974b996d45e2dd5bff87b17b0"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\HyacinthoidesNonScripta.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "abb3e70bd326b7e85334ffad5fdcb4992cf9b8c641aa43b3d2cd942edba8a3aa"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\IrisPseudacorus.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "e88f90494c5480c254bd632fa65810650379e08b3989a5e360dc85f4bb51c1b7"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\LeucanthemumVulgare.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "a09188e4140e72d8363a53f75d3909022683792d2c74f82e7616c1c899493e61"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\LeucanthemumVulgareB.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "098a4fa88db0f3e0c3dc62f9b34dbfff00ebe2e8180d1ce690ed0d8e81c1bdd7"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\LotusCorniculatus.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "e160986adf07575de0356b1dde526ddff9b6b63e07fd2b79e0e1f2d6ef69529d"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\LotusCorniculatusB.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "8b6944551409d19f6a74e39a143eb782577c8a7612b8a3d4622e8eca565d0f50"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\Moonbell.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "4f48ee87e735afa0167b7812ca9bccb260e09cdfbf0fb21ed70930455474b520"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\MyosotisScorpioides.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "158d322336e1a27f6050cb8b4395c62c274ea5dc0711c27e0f41975feb6bfa02"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\PapaverRhoeas.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "2db560a58432f80a896204e41a6a87843cf808293d726f1e83ca1897c4cc614b"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\PapaverRhoeasB.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "6ff49a8d1ca4b35b10d28e5f9c56f4a71b89f4dd9707b47bc04124fdbaf99819"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\PreWarGrassClump01.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "9db9e3370aa3852a031d492c1f1d201c7d36c237eaa969733ab27279966dd69f"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\PreWarGrassClump02.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "fbefe5970cfe7358572cdc6231c81572637bfdb90976eb9c0ff4434a46da4ebe"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\PrimulaVeris.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "00842ea3cb0d84d225277429e3494692328d34954ccb23647c8bd56592771f9b"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\PrimulaVerisB.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "2d524459dafe6a232403b517f986b645a27082e3fd21644565e6d57fd9c8392a"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\PrimulaVulgaris.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "d8dd209fe5f20461b9da7288a2b88eb7c53f6ad8ac8ea340f078dc211c0a23b6"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\RanunculusAcris.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "cfbe3e3b3b6444bd386d154927869bb2b5d44f0ccc7f9f47c21f133d087371dc"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\RanunculusAcrisB.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "78c7c66b21665e1f43f7a5fe1893b7bf71217424e197200057743e45e1ecd0af"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\StarRosette.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "52dab8ca930a2d31c4bf530d4665f4466196a885bb0410f410af0a474e88d618"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\TreeFern01.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "8aade21b573d424c60e60704e855f8655837af688a253e614c7a0f7bfa9a7e25"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\TreeFern02.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "506c73128bd3ac59e6052c51530e5e43f228aef2648b43d95b1ea4df398b0deb"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\TrifoliumPratense.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "2a53474b26beef6fba79a18a0db3c13cd57942eff083c37400db6d0c800ed306"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\TrifoliumPratenseB.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "a6b7141611f4e83d8e89d06c440e164302ab7d1fc4e30504a9640641b80a6f65"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\Understory_1_5.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "c8968ca8f4657de6a2e60245b43f37cb9374d138796d77ee18d1ac759f8ce26c"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\Understory_1_6.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "d1d402276d5f663893995183c1d218836896f43e72682eb2d6bf6f9618e6d658"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\Understory_1_7.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "a878bf79ef29eab84aa83ba970169a964a817b2e10804fc2b76c0ea2d2619232"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\Understory_2_5.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "c9d42c3f45da58d641050350fd7939f31feef5396f35061aba0f5f0237d36cbf"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\Understory_2_6.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "e8db26f42547fe5e1f4f5f4a1f43b738695d618837053fe11495fde8127ebea7"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\Understory_2_7.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "53c000cad9f82c6d23ebe51e15cad7b3aac25a531462a7a1239bf90580906270"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\Understory_3_5.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "5a07a5f0ae8b3c04c2a48daf28e0f49a1e934cb71321158f9669c4e2db9ce3c8"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\Understory_3_6.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "7d2cb1ed76c426b29e5df26896ded8b3b8218d78dce2d6dde2e15cbbe7b981a8"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\Understory_3_7.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "1471a0af0492ce82f9c21c549109e8440a4ffc636579915c43b5b9cef43da75e"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\Understory_4_5.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "b6602ad1d7d0be8f9ef95e6d0f25b9375b74c17a0e248369e9ae8fd4db893533"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\Understory_4_6.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "ce3c28799316fb3054e006e460a04b2b790acc6d1e88359dd90f407278a9c9e2"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\Understory_4_7.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "c9f8d62f490849e16334288f8e09e199149fe130532219757ac18dc13dcf0e79"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\Understory_5_5.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "e1357f3f3b12c52f8e9e032aa3ead1f6b5ebde69abea1fa6add0e3e8e5b641a6"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\Understory_5_6.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "696f955bcdc73b37acaeaef929428f2deac732a5c691e9a2d3ff7238de9c796d"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\Understory_5_7.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "e61b65f6070dcfacd05e29648885ab83500ab9beab5405afdd9265592e3b91b6"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\Understory_6_5.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "f5304d47415ee1269c26d080412f44239090d0ecc805ff37b67eb6d773399fa0"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\Understory_6_6.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "329d2ea014c97512cde46e9cd2f9ee1bbdf633f9547eea0469f83d2ae5207322"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\Understory_6_7.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "b22bbc91fbc42192c52a109fce943498506fec2688ea2a6764ec5986667bc1bc"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\ViolaOdorata.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "d3f761ad6bf644b7db8133b10d941b4d39e0ee17340d3009efd0580b04be3cb7"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\WoodGrass04.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "aedade6614a45bbe6e0c3f55b191a240ac041bc1d176165d9716ee6ac87690db"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\WoodGrass05.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "91da3b4e3868be840ccfbcf2c0f23bd65c7a6b846e635f56d5959186b5929c78"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\WoodGrass06.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "fd2404962ca70cd52990b7de91aaba04f75a671fa925a45957367ca791d724b5"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\WoodGrass07.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "8cb5036529dfdf34a0c859af7fe7c75f6d23e06823d208ebdfb9a3ed3cb0916d"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\WoodGrass14.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "5feb73bb455544c58520210f6dd089afd84647388eb10291119f5c0c0c64f785"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\WoodGrass15.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "b3340fe7d9bdf681d6be25701a0339364fc80135358c43e414f40ef1a2880763"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\WoodGrass16.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "e44fa6ea6585ff7610871b5a8b373905774f29a0f6748b44e97610465c37b4f9"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\WoodGrass17.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "bd3a9d60c61db5e889f0f03732d8505885203fbdbf0f91c308e264bc37dab6d8"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\WoodGrass24.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "9ee7ef3c69b3f0892265bf13ea3a234e6c886db80abd9b709e2adcb60d1724b2"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\WoodGrass25.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "242a1a59c8a99365052228204d7b0a062665d9807d61c37663e4c96573a829c8"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\WoodGrass26.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "b1132cff5de5b799863e60f9dbef91857619853130d19c62a6fa62a38080dda2"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\WoodGrass27.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "096e3bcda95ac5d8c750e681d3ca1ac2fc8232be61a2665ef0e95722e4773d56"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\WoodGrass34.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "b3b119895ebf229e472eb6148db9c760190e59cb9a833592d172d716d81d3c39"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\WoodGrass35.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "7816ce7120d61fbe96d36af60a1774f827739ba9991050d60f652932edbdf4aa"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\WoodGrass36.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "ec23070d4b6e9659aa10e9efaadcfc9babfe194ed872ebdf003e23217bad5fc2"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\WoodGrass37.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "3873a3cad2aa449bed905007ffb8adcef658b76990b1bd1026bd31cb824f235e"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\WoodGrass44.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "9bd61ed60c1f18bb2620a6914cb83069fdddf3e348c992a23c51b3a3fd8a53f1"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\WoodGrass45.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "829853d3adb7a76d7a5753e3a15216c54d97a7a9aa6944cc7f733a1f7220c810"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\WoodGrass46.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "28041417322b6d22c67944cc3ac71c236c28a899e71f2bebd10a6e5fa0f87603"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\WoodGrass47.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "74f24461441956a1e5edf6cf35c2978e460cc6b0f444488354c2c2545d9f8ee5"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\WoodGrass54.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "44f0f32574c9bb5d47cefd3877abd183c99cb05a9bcddab669dc26c4dc82aad5"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\WoodGrass55.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "c9420aec0a8f38334b996c9efcdd91272d8b31247bb796e958ffae6d3ec96c53"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\WoodGrass56.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "f2e193adb5e2646e67201371ddc203593f33c7a4b6b818eb84bda8f5057e1cb2"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\WoodGrass57.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "d45e4ee67991de7b3016085a1af8aabbc69b1382b76cd5a456d1d0f77d80ca32"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\WoodGrass64.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "10616e93a6b388a28e83987906898f3c7e9316390a5925aed0a8eb6dcd540ca0"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\WoodGrass65.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "20a2fe732727867c1f7821b61f8f2d531586effad2b02b3a6bca07f846e04929"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\WoodGrass66.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "d97f7c8e1fd3dfc24b410a85e868d7f1669537db64aec52623534f604f372e6d"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\WoodGrass67.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "5663fa1efe79e81cec586c766739a8aeff8fc649e5210e29f4ff46934d3244c7"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\WoodGrass74.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "b1b11a9edf9bb5b17225e6602ae7b30ec32339f5d428013ad2134bdacb5dfb5e"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\WoodGrass75.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "6e5a6820d07269a7afc7b3e0763bcdb1e1fcee80db8c82635a3229406d4c6ac0"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\WoodGrass76.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "796cbf5dd7cc38d93ae7efd0fb433e9ee8ee9ca2a7dbc48a83adc7fbdf9a9f2f"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\Wind\\WoodGrass77.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "54511ce267ada14a0e2a56f67eef494b30c9c941471ab4b1ed7ee8ab10d15a65"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\F4SE\\Plugins\\MoonGardenRuntime.dll",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-180436-f2b41f8a\\93.before",
+      "before_sha256": "5470d647ed184bf864e1f0de7f66f04b3f29ef1404e02700a350fbad94120fe6",
+      "after_sha256": "9ddc8ee9667d3a395c56aaf85d778882dbbb70dd246359b663a0036fbbfc4a54"
+    },
+    {
+      "path": "C:\\Users\\taavi\\AppData\\Local\\Fallout4\\loadorder.txt",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-180436-f2b41f8a\\94.before",
+      "before_sha256": "4519bac25c1a1f9eab6dcfbfc572b89f217635568b726c8d965c8c606aa6d15e",
+      "after_sha256": "55589465a7bba61520deca3bad8bfc9f1b8b1707fb514253ccb650426c914d5c"
+    }
+  ]
+}

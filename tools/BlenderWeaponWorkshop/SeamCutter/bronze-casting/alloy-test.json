@@ -1,0 +1,38 @@
+{
+  "before": {
+    "c_Copper_scrap": 1,
+    "c_Aluminum_scrap": 1,
+    "M7AluminumBronzeIngot": 0
+  },
+  "after-recipe": {
+    "c_Copper_scrap": 0,
+    "c_Aluminum_scrap": 0,
+    "M7AluminumBronzeIngot": 0
+  },
+  "effects": [
+    "M7SmeltAluminumBronze",
+    "M7SmeltHeat",
+    "M7SmeltPour",
+    "M7SmeltSparks"
+  ],
+  "in-cup": {
+    "FF001547": {
+      "x": -455.0,
+      "y": -1081.0,
+      "z": 74.5999984741211
+    }
+  },
+  "after-reload": {
+    "FF001547": {
+      "x": -455.0,
+      "y": -1081.0,
+      "z": 74.5999984741211
+    }
+  },
+  "after-pickup": {
+    "c_Copper_scrap": 0,
+    "c_Aluminum_scrap": 0,
+    "M7AluminumBronzeIngot": 1
+  },
+  "save": "Save2_00000000S_UPTAssetTest_000003_20261205104521_1_2"
+}

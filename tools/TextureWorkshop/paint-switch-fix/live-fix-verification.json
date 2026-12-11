@@ -1,0 +1,47 @@
+{
+  "backup": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\paint-switch-fix\\BeforePaintOrderFix.blend",
+  "before": {
+    "file": "",
+    "object": 1448378395400,
+    "mesh": 1447961337992,
+    "masks": {
+      "TW | Cube 01_concrete_spall mask": "32ce307f7f0fa27186a445a1c302c8ed8e2992a0ed26e8fc954417dae5937dcf",
+      "TW | Cube 02_asphalt_fissures mask": "69ff0054efb2c4235e62705fc6d7726a6a3d1a469a2335712288e57199c220fe",
+      "TW | Cube 05_stone_chips mask": "ca26866932f9cdb1402b5b060d64cc90862fc3219f5977c9141b980459b38602",
+      "TW | Cube 07_slate_lamina mask": "54f5ec62ac62fe9c90cedac43e2a65da187744f2b5956f47fdfd223316a191f6",
+      "TW | Cube t_mt00239_damaged_concrete mask": "32ce307f7f0fa27186a445a1c302c8ed8e2992a0ed26e8fc954417dae5937dcf"
+    },
+    "stack": [
+      "01_concrete_spall",
+      "07_slate_lamina",
+      "05_stone_chips",
+      "02_asphalt_fissures",
+      "t_mt00239_damaged_concrete"
+    ]
+  },
+  "after": {
+    "file": "",
+    "object": 1448378395400,
+    "mesh": 1447961337992,
+    "masks": {
+      "TW | Cube 01_concrete_spall mask": "32ce307f7f0fa27186a445a1c302c8ed8e2992a0ed26e8fc954417dae5937dcf",
+      "TW | Cube 02_asphalt_fissures mask": "69ff0054efb2c4235e62705fc6d7726a6a3d1a469a2335712288e57199c220fe",
+      "TW | Cube 05_stone_chips mask": "ca26866932f9cdb1402b5b060d64cc90862fc3219f5977c9141b980459b38602",
+      "TW | Cube 07_slate_lamina mask": "54f5ec62ac62fe9c90cedac43e2a65da187744f2b5956f47fdfd223316a191f6",
+      "TW | Cube t_mt00239_damaged_concrete mask": "32ce307f7f0fa27186a445a1c302c8ed8e2992a0ed26e8fc954417dae5937dcf"
+    },
+    "stack": [
+      "02_asphalt_fissures",
+      "01_concrete_spall",
+      "07_slate_lamina",
+      "05_stone_chips",
+      "t_mt00239_damaged_concrete"
+    ],
+    "canvas": "TW | Cube 02_asphalt_fissures mask"
+  },
+  "version": [
+    2,
+    10,
+    3
+  ]
+}

@@ -1,0 +1,905 @@
+{
+ "pid": 212940,
+ "t0_wall": 1795729665.8439877,
+ "launch_wall": 1795729665.7382185,
+ "stop_t": 63.06073499999184,
+ "samples": 23030,
+ "stopped_by": "stop text seen at 63.1s",
+ "modules": [
+  {
+   "base": 140699673952256,
+   "size": 69574656,
+   "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Fallout4.exe"
+  },
+  {
+   "base": 140703586123776,
+   "size": 2539520,
+   "path": "C:\\WINDOWS\\SYSTEM32\\ntdll.dll"
+  },
+  {
+   "base": 140703561351168,
+   "size": 831488,
+   "path": "C:\\WINDOWS\\System32\\KERNEL32.DLL"
+  },
+  {
+   "base": 140703540445184,
+   "size": 4231168,
+   "path": "C:\\WINDOWS\\System32\\KERNELBASE.dll"
+  },
+  {
+   "base": 140703479103488,
+   "size": 651264,
+   "path": "C:\\WINDOWS\\SYSTEM32\\apphelp.dll"
+  },
+  {
+   "base": 140703559909376,
+   "size": 524288,
+   "path": "C:\\WINDOWS\\System32\\WS2_32.dll"
+  },
+  {
+   "base": 140703538216960,
+   "size": 1359872,
+   "path": "C:\\WINDOWS\\System32\\ucrtbase.dll"
+  },
+  {
+   "base": 140737150844928,
+   "size": 311296,
+   "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\steam_api64.dll"
+  },
+  {
+   "base": 140703578652672,
+   "size": 1146880,
+   "path": "C:\\WINDOWS\\System32\\RPCRT4.dll"
+  },
+  {
+   "base": 140703560499200,
+   "size": 770048,
+   "path": "C:\\WINDOWS\\System32\\ADVAPI32.dll"
+  },
+  {
+   "base": 140703580422144,
+   "size": 466944,
+   "path": "C:\\WINDOWS\\System32\\WLDAP32.dll"
+  },
+  {
+   "base": 140703552503808,
+   "size": 692224,
+   "path": "C:\\WINDOWS\\System32\\msvcrt.dll"
+  },
+  {
+   "base": 140703546540032,
+   "size": 1564672,
+   "path": "C:\\WINDOWS\\System32\\CRYPT32.dll"
+  },
+  {
+   "base": 140703553224704,
+   "size": 688128,
+   "path": "C:\\WINDOWS\\System32\\sechost.dll"
+  },
+  {
+   "base": 140703550144512,
+   "size": 1957888,
+   "path": "C:\\WINDOWS\\System32\\USER32.dll"
+  },
+  {
+   "base": 140703563710464,
+   "size": 8060928,
+   "path": "C:\\WINDOWS\\System32\\SHELL32.dll"
+  },
+  {
+   "base": 140703548964864,
+   "size": 159744,
+   "path": "C:\\WINDOWS\\System32\\win32u.dll"
+  },
+  {
+   "base": 140703549161472,
+   "size": 176128,
+   "path": "C:\\WINDOWS\\System32\\GDI32.dll"
+  },
+  {
+   "base": 140703537496064,
+   "size": 667648,
+   "path": "C:\\WINDOWS\\System32\\msvcp_win.dll"
+  },
+  {
+   "base": 140703545294848,
+   "size": 1216512,
+   "path": "C:\\WINDOWS\\System32\\gdi32full.dll"
+  },
+  {
+   "base": 140703580946432,
+   "size": 1675264,
+   "path": "C:\\WINDOWS\\System32\\ole32.dll"
+  },
+  {
+   "base": 140703571836928,
+   "size": 3821568,
+   "path": "C:\\WINDOWS\\System32\\combase.dll"
+  },
+  {
+   "base": 140737144356864,
+   "size": 512000,
+   "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\X3DAudio1_7.dll"
+  },
+  {
+   "base": 140737137737728,
+   "size": 569344,
+   "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\bink2w64.dll"
+  },
+  {
+   "base": 4194304,
+   "size": 122880,
+   "path": "C:\\WINDOWS\\SYSTEM32\\XINPUT1_3.dll"
+  },
+  {
+   "base": 140703511347200,
+   "size": 208896,
+   "path": "C:\\WINDOWS\\SYSTEM32\\IPHLPAPI.DLL"
+  },
+  {
+   "base": 140703554011136,
+   "size": 4747264,
+   "path": "C:\\WINDOWS\\System32\\SETUPAPI.dll"
+  },
+  {
+   "base": 140736810844160,
+   "size": 421888,
+   "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\WINHTTP.dll"
+  },
+  {
+   "base": 140737332051968,
+   "size": 643072,
+   "path": "C:\\WINDOWS\\SYSTEM32\\MSVCP140.dll"
+  },
+  {
+   "base": 140736807632896,
+   "size": 1331200,
+   "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\flexRelease_x64.dll"
+  },
+  {
+   "base": 140737138655232,
+   "size": 380928,
+   "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\flexExtRelease_x64.dll"
+  },
+  {
+   "base": 140703575703552,
+   "size": 892928,
+   "path": "C:\\WINDOWS\\System32\\OLEAUT32.dll"
+  },
+  {
+   "base": 140736802783232,
+   "size": 573440,
+   "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\GFSDK_SSAO_D3D11.win64.dll"
+  },
+  {
+   "base": 140703269257216,
+   "size": 65536,
+   "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\nvToolsExt64_1.dll"
+  },
+  {
+   "base": 140737331068928,
+   "size": 180224,
+   "path": "C:\\WINDOWS\\SYSTEM32\\VCRUNTIME140.dll"
+  },
+  {
+   "base": 140703457869824,
+   "size": 2486272,
+   "path": "C:\\WINDOWS\\SYSTEM32\\d3d11.dll"
+  },
+  {
+   "base": 140737131905024,
+   "size": 368640,
+   "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\GFSDK_GodraysLib.x64.dll"
+  },
+  {
+   "base": 140703488212992,
+   "size": 1323008,
+   "path": "C:\\WINDOWS\\SYSTEM32\\dxgi.dll"
+  },
+  {
+   "base": 140703314083840,
+   "size": 221184,
+   "path": "C:\\WINDOWS\\SYSTEM32\\WINMM.dll"
+  },
+  {
+   "base": 140736803766272,
+   "size": 380928,
+   "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\cudart64_75.dll"
+  },
+  {
+   "base": 140703334858752,
+   "size": 49152,
+   "path": "C:\\WINDOWS\\SYSTEM32\\VCRUNTIME140_1.dll"
+  },
+  {
+   "base": 140736037126144,
+   "size": 1163264,
+   "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\CKPE.dll"
+  },
+  {
+   "base": 140703515475968,
+   "size": 385024,
+   "path": "C:\\WINDOWS\\SYSTEM32\\powrprof.dll"
+  },
+  {
+   "base": 140703391744000,
+   "size": 1191936,
+   "path": "C:\\Windows\\System32\\WINHTTP.DLL"
+  },
+  {
+   "base": 140736782401536,
+   "size": 684032,
+   "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\MSVCP110.dll"
+  },
+  {
+   "base": 140736036208640,
+   "size": 868352,
+   "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\MSVCR110.dll"
+  },
+  {
+   "base": 140703579963392,
+   "size": 425984,
+   "path": "C:\\WINDOWS\\System32\\SHLWAPI.dll"
+  },
+  {
+   "base": 140703355633664,
+   "size": 32768,
+   "path": "C:\\WINDOWS\\SYSTEM32\\MSIMG32.dll"
+  },
+  {
+   "base": 140703272796160,
+   "size": 2691072,
+   "path": "C:\\WINDOWS\\WinSxS\\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.26100.9818_none_3e071914e3359bdd\\COMCTL32.dll"
+  },
+  {
+   "base": 140703275548672,
+   "size": 1994752,
+   "path": "C:\\WINDOWS\\WinSxS\\amd64_microsoft.windows.gdiplus_6595b64144ccf1df_1.1.26100.9974_none_6ef868b23dc24782\\gdiplus.dll"
+  },
+  {
+   "base": 140737312260096,
+   "size": 106496,
+   "path": "C:\\WINDOWS\\SYSTEM32\\NETAPI32.dll"
+  },
+  {
+   "base": 140703372279808,
+   "size": 45056,
+   "path": "C:\\WINDOWS\\SYSTEM32\\VERSION.dll"
+  },
+  {
+   "base": 140703510626304,
+   "size": 110592,
+   "path": "C:\\WINDOWS\\SYSTEM32\\SAMCLI.DLL"
+  },
+  {
+   "base": 140703510036480,
+   "size": 53248,
+   "path": "C:\\WINDOWS\\SYSTEM32\\NETUTILS.DLL"
+  },
+  {
+   "base": 140703584878592,
+   "size": 200704,
+   "path": "C:\\WINDOWS\\System32\\IMM32.DLL"
+  },
+  {
+   "base": 1765343232,
+   "size": 36864,
+   "path": "C:\\WINDOWS\\system32\\x3daudio1_7.dll"
+  },
+  {
+   "base": 140703515344896,
+   "size": 86016,
+   "path": "C:\\WINDOWS\\SYSTEM32\\UMPDC.dll"
+  },
+  {
+   "base": 140736033652736,
+   "size": 913408,
+   "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\f4se_1_11_240.dll"
+  },
+  {
+   "base": 140703497781248,
+   "size": 9175040,
+   "path": "C:\\WINDOWS\\SYSTEM32\\windows.storage.dll"
+  },
+  {
+   "base": 140703487164416,
+   "size": 696320,
+   "path": "C:\\WINDOWS\\system32\\uxtheme.dll"
+  },
+  {
+   "base": 140703582650368,
+   "size": 1015808,
+   "path": "C:\\WINDOWS\\System32\\SHCORE.dll"
+  },
+  {
+   "base": 140703536513024,
+   "size": 167936,
+   "path": "C:\\WINDOWS\\SYSTEM32\\profapi.dll"
+  },
+  {
+   "base": 140703562203136,
+   "size": 1425408,
+   "path": "C:\\WINDOWS\\System32\\MSCTF.dll"
+  },
+  {
+   "base": 140735568216064,
+   "size": 27185152,
+   "path": "C:\\Program Files (x86)\\Steam\\steamclient64.dll"
+  },
+  {
+   "base": 140703585665024,
+   "size": 131072,
+   "path": "C:\\WINDOWS\\System32\\imagehlp.dll"
+  },
+  {
+   "base": 140703553945600,
+   "size": 32768,
+   "path": "C:\\WINDOWS\\System32\\PSAPI.DLL"
+  },
+  {
+   "base": 140703536316416,
+   "size": 172032,
+   "path": "C:\\WINDOWS\\SYSTEM32\\bcrypt.dll"
+  },
+  {
+   "base": 140735889670144,
+   "size": 536576,
+   "path": "C:\\Program Files (x86)\\Steam\\vstdlib_s64.dll"
+  },
+  {
+   "base": 140735890259968,
+   "size": 3194880,
+   "path": "C:\\Program Files (x86)\\Steam\\tier0_s64.dll"
+  },
+  {
+   "base": 140703524388864,
+   "size": 438272,
+   "path": "C:\\WINDOWS\\SYSTEM32\\MSWSOCK.dll"
+  },
+  {
+   "base": 140703478775808,
+   "size": 53248,
+   "path": "C:\\WINDOWS\\SYSTEM32\\Secur32.dll"
+  },
+  {
+   "base": 140703533760512,
+   "size": 335872,
+   "path": "C:\\WINDOWS\\SYSTEM32\\cfgmgr32.DLL"
+  },
+  {
+   "base": 140703521243136,
+   "size": 303104,
+   "path": "C:\\WINDOWS\\SYSTEM32\\SSPICLI.DLL"
+  },
+  {
+   "base": 140703539658752,
+   "size": 704512,
+   "path": "C:\\WINDOWS\\System32\\bcryptprimitives.dll"
+  },
+  {
+   "base": 140735978733568,
+   "size": 1187840,
+   "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\F4SE\\Plugins\\f4ee.dll"
+  },
+  {
+   "base": 140735637749760,
+   "size": 1060864,
+   "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\F4SE\\Plugins\\AcousticOcclusionRD.dll"
+  },
+  {
+   "base": 140736829587456,
+   "size": 319488,
+   "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\F4SE\\Plugins\\AmmoRemover.dll"
+  },
+  {
+   "base": 140735636832256,
+   "size": 864256,
+   "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\F4SE\\Plugins\\BakaFramework.dll"
+  },
+  {
+   "base": 140735635587072,
+   "size": 1204224,
+   "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\F4SE\\Plugins\\CERemake.dll"
+  },
+  {
+   "base": 140703447908352,
+   "size": 4714496,
+   "path": "C:\\WINDOWS\\SYSTEM32\\d3dcompiler_47.dll"
+  },
+  {
+   "base": 140703527469056,
+   "size": 110592,
+   "path": "C:\\WINDOWS\\SYSTEM32\\cryptsp.dll"
+  },
+  {
+   "base": 140735634276352,
+   "size": 1290240,
+   "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\F4SE\\Plugins\\CommonwealthBallisticsRD.dll"
+  },
+  {
+   "base": 140735618940928,
+   "size": 3510272,
+   "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\F4SE\\Plugins\\F4SEMenuFramework.dll"
+  },
+  {
+   "base": 140736098140160,
+   "size": 647168,
+   "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\F4SE\\Plugins\\F4z-Ro-D'oh.dll"
+  },
+  {
+   "base": 140737297842176,
+   "size": 262144,
+   "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\F4SE\\Plugins\\FallrimPriority.dll"
+  },
+  {
+   "base": 140703527600128,
+   "size": 49152,
+   "path": "C:\\WINDOWS\\SYSTEM32\\CRYPTBASE.DLL"
+  },
+  {
+   "base": 140735632703488,
+   "size": 1540096,
+   "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\F4SE\\Plugins\\FastDecompress.dll"
+  },
+  {
+   "base": 140735617499136,
+   "size": 1433600,
+   "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\F4SE\\Plugins\\FO4CloudShadows.dll"
+  },
+  {
+   "base": 140735562186752,
+   "size": 90112,
+   "path": "C:\\WINDOWS\\SYSTEM32\\MSVCP140_ATOMIC_WAIT.dll"
+  },
+  {
+   "base": 140735370756096,
+   "size": 4919296,
+   "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\F4SE\\Plugins\\FO4CommunityShaders.dll"
+  },
+  {
+   "base": 140736586711040,
+   "size": 143360,
+   "path": "C:\\WINDOWS\\SYSTEM32\\d3d12.dll"
+  },
+  {
+   "base": 140735615401984,
+   "size": 1392640,
+   "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\F4SE\\Plugins\\FullBodyFirstPerson.dll"
+  },
+  {
+   "base": 140735597707264,
+   "size": 1785856,
+   "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\F4SE\\Plugins\\HighFPSPhysicsFix.dll"
+  },
+  {
+   "base": 140733863624704,
+   "size": 11849728,
+   "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\F4SE\\Plugins\\Hydra.dll"
+  },
+  {
+   "base": 140736105414656,
+   "size": 577536,
+   "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\F4SE\\Plugins\\mcm.dll"
+  },
+  {
+   "base": 140735595741184,
+   "size": 1904640,
+   "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\F4SE\\Plugins\\NMN_DeformableTerrain.dll"
+  },
+  {
+   "base": 140735368986624,
+   "size": 1732608,
+   "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\F4SE\\Plugins\\po3_SpellPerkItemDistributorF4.dll"
+  },
+  {
+   "base": 2878923407360,
+   "size": 507904,
+   "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\F4SE\\Plugins\\PRKF.dll"
+  },
+  {
+   "base": 140735252922368,
+   "size": 1712128,
+   "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\F4SE\\Plugins\\RobCo_Patcher.dll"
+  },
+  {
+   "base": 140735186010112,
+   "size": 1798144,
+   "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\F4SE\\Plugins\\Silhouette.dll"
+  },
+  {
+   "base": 140735184306176,
+   "size": 1671168,
+   "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\F4SE\\Plugins\\Upscaling.dll"
+  },
+  {
+   "base": 140735935545344,
+   "size": 663552,
+   "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\F4SE\\Plugins\\Upscaling\\Streamline\\sl.interposer.dll"
+  },
+  {
+   "base": 140703358386176,
+   "size": 2408448,
+   "path": "C:\\WINDOWS\\SYSTEM32\\dbghelp.dll"
+  },
+  {
+   "base": 140703437422592,
+   "size": 241664,
+   "path": "C:\\WINDOWS\\SYSTEM32\\dbgcore.DLL"
+  },
+  {
+   "base": 140736616136704,
+   "size": 274432,
+   "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\F4SE\\Plugins\\wsfw_identifier.dll"
+  },
+  {
+   "base": 140735978274816,
+   "size": 417792,
+   "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\F4SE\\Plugins\\XDI.dll"
+  },
+  {
+   "base": 140703518359552,
+   "size": 110592,
+   "path": "C:\\WINDOWS\\SYSTEM32\\kernel.appcore.dll"
+  },
+  {
+   "base": 140735182340096,
+   "size": 1912832,
+   "path": "C:\\Program Files (x86)\\Steam\\gameoverlayrenderer64.dll"
+  },
+  {
+   "base": 140737357938688,
+   "size": 1335296,
+   "path": "C:\\WINDOWS\\SYSTEM32\\textinputframework.dll"
+  },
+  {
+   "base": 140703475695616,
+   "size": 1232896,
+   "path": "C:\\WINDOWS\\SYSTEM32\\CoreMessaging.dll"
+  },
+  {
+   "base": 140703258836992,
+   "size": 3067904,
+   "path": "C:\\WINDOWS\\SYSTEM32\\CoreUIComponents.dll"
+  },
+  {
+   "base": 140703420317696,
+   "size": 1482752,
+   "path": "C:\\WINDOWS\\SYSTEM32\\wintypes.dll"
+  },
+  {
+   "base": 140703490572288,
+   "size": 303104,
+   "path": "C:\\WINDOWS\\SYSTEM32\\dxcore.dll"
+  },
+  {
+   "base": 140703429296128,
+   "size": 389120,
+   "path": "C:\\WINDOWS\\SYSTEM32\\directxdatabasehelper.dll"
+  },
+  {
+   "base": 140703527993344,
+   "size": 77824,
+   "path": "C:\\WINDOWS\\SYSTEM32\\msasn1.dll"
+  },
+  {
+   "base": 140703372017664,
+   "size": 241664,
+   "path": "C:\\WINDOWS\\SYSTEM32\\cryptnet.dll"
+  },
+  {
+   "base": 140703528517632,
+   "size": 458752,
+   "path": "C:\\WINDOWS\\SYSTEM32\\wldp.dll"
+  },
+  {
+   "base": 140703370444800,
+   "size": 1552384,
+   "path": "C:\\WINDOWS\\SYSTEM32\\drvstore.dll"
+  },
+  {
+   "base": 140703533498368,
+   "size": 192512,
+   "path": "C:\\WINDOWS\\SYSTEM32\\devobj.dll"
+  },
+  {
+   "base": 140703544705024,
+   "size": 536576,
+   "path": "C:\\WINDOWS\\System32\\wintrust.dll"
+  },
+  {
+   "base": 140703517704192,
+   "size": 233472,
+   "path": "C:\\WINDOWS\\system32\\rsaenh.dll"
+  },
+  {
+   "base": 140735180505088,
+   "size": 1798144,
+   "path": "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\nvlt.inf_amd64_f3b9de25efb01929\\nvppex.dll"
+  },
+  {
+   "base": 140735614550016,
+   "size": 802816,
+   "path": "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\nvlt.inf_amd64_f3b9de25efb01929\\nvldumdx.dll"
+  },
+  {
+   "base": 140735057756160,
+   "size": 64569344,
+   "path": "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\nvlt.inf_amd64_f3b9de25efb01929\\nvgpucomp64.dll"
+  },
+  {
+   "base": 140703339970560,
+   "size": 3551232,
+   "path": "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\nvlt.inf_amd64_f3b9de25efb01929\\Display.NvContainer\\NvMessageBus.dll"
+  },
+  {
+   "base": 140735564349440,
+   "size": 909312,
+   "path": "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\nvlt.inf_amd64_f3b9de25efb01929\\NvMemMapStoragex.dll"
+  },
+  {
+   "base": 140733771087872,
+   "size": 92491776,
+   "path": "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\nvlt.inf_amd64_f3b9de25efb01929\\nvwgf2umx.dll"
+  },
+  {
+   "base": 140703307661312,
+   "size": 5791744,
+   "path": "C:\\WINDOWS\\SYSTEM32\\nvapi64.dll"
+  },
+  {
+   "base": 140703524847616,
+   "size": 151552,
+   "path": "C:\\WINDOWS\\SYSTEM32\\gpapi.dll"
+  },
+  {
+   "base": 140703489982464,
+   "size": 57344,
+   "path": "C:\\WINDOWS\\SYSTEM32\\WINNSI.DLL"
+  },
+  {
+   "base": 140703585599488,
+   "size": 40960,
+   "path": "C:\\WINDOWS\\System32\\NSI.dll"
+  },
+  {
+   "base": 140735251939328,
+   "size": 925696,
+   "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\F4SE\\Plugins\\Upscaling\\Streamline\\sl.common.dll"
+  },
+  {
+   "base": 140735614091264,
+   "size": 430080,
+   "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\F4SE\\Plugins\\Upscaling\\Streamline\\sl.dlss.dll"
+  },
+  {
+   "base": 140735174868992,
+   "size": 1531904,
+   "path": "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\nvlt.inf_amd64_f3b9de25efb01929\\_nvngx.dll"
+  },
+  {
+   "base": 140703277907968,
+   "size": 90112,
+   "path": "C:\\WINDOWS\\SYSTEM32\\DEVRTL.dll"
+  },
+  {
+   "base": 140703334662144,
+   "size": 126976,
+   "path": "C:\\WINDOWS\\SYSTEM32\\SPINF.dll"
+  },
+  {
+   "base": 140703519604736,
+   "size": 221184,
+   "path": "C:\\WINDOWS\\SYSTEM32\\ntmarta.dll"
+  },
+  {
+   "base": 140733711974400,
+   "size": 59068416,
+   "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\F4SE\\Plugins\\Upscaling\\Streamline\\nvngx_dlss.dll"
+  },
+  {
+   "base": 140733704372224,
+   "size": 7565312,
+   "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\F4SE\\Plugins\\Upscaling\\Streamline\\nvngx_dlssg.dll"
+  },
+  {
+   "base": 140735472664576,
+   "size": 638976,
+   "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\F4SE\\Plugins\\Upscaling\\Streamline\\sl.dlss_g.dll"
+  },
+  {
+   "base": 140735125127168,
+   "size": 1159168,
+   "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\F4SE\\Plugins\\Upscaling\\Streamline\\sl.nis.dll"
+  },
+  {
+   "base": 140735353192448,
+   "size": 360448,
+   "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\F4SE\\Plugins\\Upscaling\\Streamline\\sl.pcl.dll"
+  },
+  {
+   "base": 140735180111872,
+   "size": 389120,
+   "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\F4SE\\Plugins\\Upscaling\\Streamline\\sl.reflex.dll"
+  },
+  {
+   "base": 140735176441856,
+   "size": 3477504,
+   "path": "C:\\WINDOWS\\SYSTEM32\\D3D12Core.dll"
+  },
+  {
+   "base": 140735126306816,
+   "size": 913408,
+   "path": "C:\\WINDOWS\\SYSTEM32\\D3DSCache.dll"
+  },
+  {
+   "base": 140703525044224,
+   "size": 212992,
+   "path": "C:\\WINDOWS\\SYSTEM32\\USERENV.dll"
+  },
+  {
+   "base": 140735047729152,
+   "size": 4177920,
+   "path": "C:\\WINDOWS\\SYSTEM32\\nvcuda.dll"
+  },
+  {
+   "base": 140733619634176,
+   "size": 34803712,
+   "path": "C:\\WINDOWS\\system32\\DriverStore\\FileRepository\\nvlt.inf_amd64_f3b9de25efb01929\\nvcuda64.dll"
+  },
+  {
+   "base": 140735174213632,
+   "size": 618496,
+   "path": "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\nvlt.inf_amd64_f3b9de25efb01929\\nvdxgdmal64.dll"
+  },
+  {
+   "base": 140733426958336,
+   "size": 165945344,
+   "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\F4SE\\Plugins\\Upscaling\\Streamline\\nvngx_dlssnr.dll"
+  },
+  {
+   "base": 140703254708224,
+   "size": 1814528,
+   "path": "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\u0392165.inf_amd64_b08c9bd79510e493\\B391835\\aticfx64.dll"
+  },
+  {
+   "base": 140703199002624,
+   "size": 55656448,
+   "path": "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\u0392165.inf_amd64_b08c9bd79510e493\\B391835\\amdxx64.dll"
+  },
+  {
+   "base": 140703165054976,
+   "size": 32952320,
+   "path": "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\u0392165.inf_amd64_b08c9bd79510e493\\B391835\\atidxx64.dll"
+  },
+  {
+   "base": 140703162761216,
+   "size": 217088,
+   "path": "C:\\WINDOWS\\SYSTEM32\\amdihk64.dll"
+  },
+  {
+   "base": 140703468552192,
+   "size": 2310144,
+   "path": "C:\\WINDOWS\\SYSTEM32\\dcomp.dll"
+  },
+  {
+   "base": 140703452692480,
+   "size": 106496,
+   "path": "C:\\WINDOWS\\SYSTEM32\\Microsoft.Internal.WarpPal.dll"
+  },
+  {
+   "base": 140703489720320,
+   "size": 188416,
+   "path": "C:\\WINDOWS\\SYSTEM32\\dwmapi.dll"
+  },
+  {
+   "base": 140703549358080,
+   "size": 716800,
+   "path": "C:\\WINDOWS\\System32\\clbcatq.dll"
+  },
+  {
+   "base": 140703400591360,
+   "size": 630784,
+   "path": "C:\\WINDOWS\\System32\\MMDevApi.dll"
+  },
+  {
+   "base": 140703142510592,
+   "size": 1785856,
+   "path": "C:\\WINDOWS\\SYSTEM32\\AUDIOSES.DLL"
+  },
+  {
+   "base": 140737463189504,
+   "size": 1421312,
+   "path": "C:\\Windows\\System32\\Windows.UI.dll"
+  },
+  {
+   "base": 140735123554304,
+   "size": 569344,
+   "path": "C:\\WINDOWS\\SYSTEM32\\XAudio2_7.dll"
+  },
+  {
+   "base": 140703494045696,
+   "size": 81920,
+   "path": "C:\\WINDOWS\\SYSTEM32\\resourcepolicyclient.dll"
+  },
+  {
+   "base": 140703393644544,
+   "size": 45056,
+   "path": "C:\\WINDOWS\\SYSTEM32\\avrt.dll"
+  },
+  {
+   "base": 140703407472640,
+   "size": 151552,
+   "path": "C:\\WINDOWS\\SYSTEM32\\dhcpcsvc.DLL"
+  },
+  {
+   "base": 140735567560704,
+   "size": 606208,
+   "path": "C:\\WINDOWS\\SYSTEM32\\DSOUND.DLL"
+  },
+  {
+   "base": 140737270448128,
+   "size": 200704,
+   "path": "C:\\WINDOWS\\SYSTEM32\\winmmbase.dll"
+  },
+  {
+   "base": 140735566774272,
+   "size": 745472,
+   "path": "C:\\WINDOWS\\SYSTEM32\\ResampleDmo.DLL"
+  },
+  {
+   "base": 140735566643200,
+   "size": 57344,
+   "path": "C:\\WINDOWS\\SYSTEM32\\msdmo.dll"
+  },
+  {
+   "base": 140737202094080,
+   "size": 876544,
+   "path": "C:\\WINDOWS\\SYSTEM32\\webio.dll"
+  },
+  {
+   "base": 140703512002560,
+   "size": 1359872,
+   "path": "C:\\WINDOWS\\SYSTEM32\\DNSAPI.dll"
+  },
+  {
+   "base": 140703522160640,
+   "size": 53248,
+   "path": "C:\\WINDOWS\\SYSTEM32\\DSPARSE.dll"
+  },
+  {
+   "base": 140703390105600,
+   "size": 45056,
+   "path": "C:\\Windows\\System32\\rasadhlp.dll"
+  },
+  {
+   "base": 140703414091776,
+   "size": 548864,
+   "path": "C:\\WINDOWS\\System32\\fwpuclnt.dll"
+  },
+  {
+   "base": 140703516459008,
+   "size": 831488,
+   "path": "C:\\WINDOWS\\system32\\schannel.DLL"
+  },
+  {
+   "base": 140703529893888,
+   "size": 196608,
+   "path": "C:\\WINDOWS\\SYSTEM32\\ncrypt.dll"
+  },
+  {
+   "base": 140703529566208,
+   "size": 258048,
+   "path": "C:\\WINDOWS\\SYSTEM32\\NTASN1.dll"
+  },
+  {
+   "base": 140703353274368,
+   "size": 294912,
+   "path": "C:\\WINDOWS\\system32\\ncryptsslp.dll"
+  },
+  {
+   "base": 140703534284800,
+   "size": 40960,
+   "path": "C:\\WINDOWS\\SYSTEM32\\DPAPI.DLL"
+  }
+ ]
+}

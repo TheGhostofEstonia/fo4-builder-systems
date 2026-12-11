@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "name": "CK137-PreVis-shared-position-format",
+  "exact_original_image_sha256": "222fd0aad949e76721d85c922ae508ada6816ba2f3e1fc11647c7239c24c2e13",
+  "rva": 18336966,
+  "file_offset": 18334406,
+  "size": 92,
+  "expected_hex": "83e33c48897c2420448bcb4d8bc6ba0c000000488bc8488bf0e8ea11f1fe4d8d460248897c2420488d4e04448bcbba0c000000e8d011f1fe4c8b85000100004c8d76084983c00448897c2420448bcbba0c000000498bcee8ac11f1fe",
+  "replacement_hex": "4889c683e33c4989c24d89f389f985c97437490fbaa750010000367207c4c2791303eb0df3410f7e0366410f3a2243080266410fd60266410f3a164208024983c20c4901dbffc975c94c8d7608c5f877909090909090909090909090",
+  "resume_rva": 18337058,
+  "allowed_scope": "private copied CK137 worker, GeneratePreVisData only; never installed editor/game",
+  "cpu": {
+    "dll": "C:\\Users\\taavi\\source\\fo4-roadmap-work\\auto-previs-native\\previs_copy_cpu.dll",
+    "sha256": "abcb0e543389f8ce2b78df381566231150b2ce3ae75448b15d4f331bfdaba4a3",
+    "export": "CKW_PreVisCopyCapabilities",
+    "required_mask": 31,
+    "observed_mask": 31
+  },
+  "native_oracle": {
+    "exit_code": 0,
+    "output": "PASS caps=31 cases=24 bit_exact_xyz_and_registers_and_canaries",
+    "cases": 24,
+    "checks": [
+      "float32 bit-exact xyz",
+      "finite half16 conversion",
+      "0,1,14,65535 vertex counts",
+      "input strides8/12/20/28",
+      "RSI/RBX/RDI/R14 postconditions",
+      "output prefix/suffix canaries"
+    ],
+    "not_proven": "Actual patched CK generation must be observed by root"
+  },
+  "files": {
+    "C:\\Users\\taavi\\source\\fo4-roadmap-work\\auto-previs-native\\previs_shared_copy.s": "aac30ef69a0181133a4358e182888d4fbc57f725be8f2035ebf4a9893766773a",
+    "C:\\Users\\taavi\\source\\fo4-roadmap-work\\auto-previs-native\\previs_shared_copy.bin": "c4c6544586cb9cca6f8d0eb39ff6f71d3baa66272d601766f3a0603e32773c5f",
+    "C:\\Users\\taavi\\source\\fo4-roadmap-work\\auto-previs-native\\previs_copy_oracle.s": "bddff768881f8bf2e7d5ff69633f2388e32475b1d7b29339409da9e0ae577f5e",
+    "C:\\Users\\taavi\\source\\fo4-roadmap-work\\auto-previs-native\\previs_copy_oracle.cpp": "00b0d633682220e59818dd8501fda368483c4f4d1d1d10d1cbd3d416d3332515",
+    "C:\\Users\\taavi\\source\\fo4-roadmap-work\\auto-previs-native\\previs_copy_oracle.exe": "bde56e3f4f61083bfdfff59f1d2e8382eb5e09fedddeef03410fdd7871523bea",
+    "C:\\Users\\taavi\\source\\fo4-roadmap-work\\auto-previs-native\\previs_copy_cpu.cpp": "135b63fa0c66ba63e36de7fab79cd3541b14b33bc2ee97e9afa808b9e4e68be4",
+    "C:\\Users\\taavi\\source\\fo4-roadmap-work\\auto-previs-native\\previs_copy_cpu.dll": "abcb0e543389f8ce2b78df381566231150b2ce3ae75448b15d4f331bfdaba4a3"
+  },
+  "native_ck_verified": false,
+  "installed": false
+}

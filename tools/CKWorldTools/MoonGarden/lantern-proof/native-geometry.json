@@ -1,0 +1,69 @@
+{
+  "source": "native staged PathLantern.nif with the authored packed material previews",
+  "roof_triangles": 1560,
+  "tested_eave_to_vent_pairs": 1638,
+  "min_shell_thickness_metres": 0.010298371315002441,
+  "max_shell_thickness_metres": 0.10386276245117188,
+  "materials": {
+    "Silver": {
+      "diffuse": "MoonGarden/Ironwork/ChasedSilver_d.dds",
+      "z_write": true,
+      "two_sided": false,
+      "environment_mapping": true,
+      "environment_mask_scale": 1.0,
+      "blend0": 0,
+      "emit": false,
+      "emit_mult": 0.0
+    },
+    "Mantle": {
+      "diffuse": "MoonGarden/Ironwork/Mantle_d.dds",
+      "z_write": true,
+      "two_sided": false,
+      "environment_mapping": false,
+      "environment_mask_scale": 1.0,
+      "blend0": 0,
+      "emit": true,
+      "emit_mult": 0.699999988079071
+    },
+    "ClearGlass": {
+      "diffuse": "MoonGarden/Ironwork/ChimneyGlass_d.dds",
+      "z_write": false,
+      "two_sided": true,
+      "environment_mapping": true,
+      "environment_mask_scale": 0.1599999964237213,
+      "blend0": 1,
+      "emit": false,
+      "emit_mult": 0.0
+    },
+    "SeedGlass": {
+      "diffuse": "MoonGarden/Ironwork/SeedGlass_d.dds",
+      "z_write": false,
+      "two_sided": true,
+      "environment_mapping": true,
+      "environment_mask_scale": 0.3199999928474426,
+      "blend0": 1,
+      "emit": false,
+      "emit_mult": 0.0
+    },
+    "Opal": {
+      "diffuse": "MoonGarden/Ironwork/Opal_d.dds",
+      "z_write": false,
+      "two_sided": true,
+      "environment_mapping": true,
+      "environment_mask_scale": 0.1899999976158142,
+      "blend0": 1,
+      "emit": false,
+      "emit_mult": 0.0
+    },
+    "Roof": {
+      "diffuse": "MoonGarden/Ironwork/HammeredRoof_d.dds",
+      "z_write": true,
+      "two_sided": true,
+      "environment_mapping": false,
+      "environment_mask_scale": 1.0,
+      "blend0": 0,
+      "emit": false,
+      "emit_mult": 0.0
+    }
+  }
+}

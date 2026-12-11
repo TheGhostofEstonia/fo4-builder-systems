@@ -1,0 +1,588 @@
+{
+  "file": "",
+  "dirty": true,
+  "mode": "PAINT_TEXTURE",
+  "object": "Cube",
+  "addon_version": [
+    2,
+    10,
+    2
+  ],
+  "paint_mode": "IMAGE",
+  "canvas": {
+    "name": "TW | Cube 02_asphalt_fissures mask",
+    "size": [
+      2048,
+      2048
+    ],
+    "dirty": true,
+    "source": "FILE",
+    "path": "",
+    "sample_min": 0.0,
+    "sample_max": 1.0,
+    "sample_mean": 0.8283949922551983,
+    "nonzero": 3433,
+    "white": 3312
+  },
+  "active_slot": 0,
+  "uvs": [
+    {
+      "name": "UVMap",
+      "active": false,
+      "render": true
+    },
+    {
+      "name": "TW Paint UV",
+      "active": true,
+      "render": false
+    }
+  ],
+  "brush": {
+    "name": "TW | Paint material",
+    "size": "998",
+    "strength": "1.0",
+    "color": "<Color (r=1.0000, g=1.0000, b=1.0000)>",
+    "secondary_color": "<Color (r=0.0000, g=0.0000, b=0.0000)>",
+    "blend": "MIX",
+    "texture": "None",
+    "mask_texture": "<bpy_struct, ImageTexture(\"TW | Brush mask\") at 0x000001513A036B08>",
+    "stroke_method": "SPACE",
+    "use_pressure_strength": "True",
+    "use_pressure_size": "False",
+    "use_alpha": "False"
+  },
+  "unified": {
+    "use_unified_color": "False",
+    "use_unified_strength": "False",
+    "use_unified_size": "False"
+  },
+  "materials": [
+    {
+      "slot": 0,
+      "name": "TW | Cube",
+      "faces": 6,
+      "active_node": "TW | 02_asphalt_fissures mask",
+      "paint_active_slot": 0,
+      "paint_images": [],
+      "layers": [
+        {
+          "key": "4384e0ce8aa37d973358",
+          "mask": {
+            "name": "TW | Cube 07_slate_lamina mask",
+            "size": [
+              2048,
+              2048
+            ],
+            "dirty": true,
+            "source": "FILE",
+            "path": "",
+            "sample_min": 0.0,
+            "sample_max": 0.8666667342185974,
+            "sample_mean": 0.6180559166168678,
+            "nonzero": 3383,
+            "white": 0
+          },
+          "uv": "TW Paint UV",
+          "opacity": 1.0,
+          "mix_muted": false,
+          "surface": "TW | 07_slate_lamina PBR",
+          "controls": {
+            "Hue": "0.5",
+            "Saturation": "1.0",
+            "Value": "1.0",
+            "Roughness minimum": "0.0",
+            "Roughness maximum": "1.0",
+            "Normal strength": "1.0",
+            "Flip normal green": "False",
+            "Height strength": "1.0",
+            "Height distance": "0.02500000037252903",
+            "Edge breakup": "0.0",
+            "Paint relief": "0.0",
+            "Mask black point": "0.0",
+            "Mask white point": "1.0",
+            "Invert mask": "False",
+            "Glow intensity": "0.0",
+            "Glow colour": "<bpy_float[4], NodeSocketColor.default_value>",
+            "Detail mask": "1.0",
+            "Detail pattern": "0.0",
+            "Detail scale": "20.0",
+            "Detail angle": "0.0",
+            "Detail seed": "0.0",
+            "Detail distortion": "0.0",
+            "Colour variation": "0.0",
+            "Colour wash": "0.0",
+            "Roughness variation": "0.0",
+            "Roughness offset": "0.0",
+            "Micro relief": "0.0",
+            "Detail stretch": "<bpy_float[3], NodeSocketVector.default_value>"
+          },
+          "maps": [
+            {
+              "node": "Color",
+              "image": "TW | 07_slate_lamina_d.dds",
+              "size": [
+                2048,
+                2048
+              ]
+            },
+            {
+              "node": "Smoothspec",
+              "image": "TW | 07_slate_lamina_s.dds",
+              "size": [
+                2048,
+                2048
+              ]
+            },
+            {
+              "node": "Normal_Dx",
+              "image": "TW | 07_slate_lamina_n.dds",
+              "size": [
+                2048,
+                2048
+              ]
+            }
+          ],
+          "mix_inputs": [
+            [
+              "TW | 07_slate_lamina coverage:Value"
+            ],
+            [
+              "TW | 05_stone_chips mix:Shader"
+            ],
+            [
+              "TW | 07_slate_lamina surface:Surface"
+            ]
+          ],
+          "mix_outputs": [
+            "TW | 01_concrete_spall mix:Shader"
+          ]
+        },
+        {
+          "key": "adf9ab79f539dacfab89",
+          "mask": {
+            "name": "TW | Cube t_mt00239_damaged_concrete mask",
+            "size": [
+              2048,
+              2048
+            ],
+            "dirty": true,
+            "source": "FILE",
+            "path": "",
+            "sample_min": 0.0,
+            "sample_max": 1.0,
+            "sample_mean": 0.838134765625,
+            "nonzero": 3433,
+            "white": 3433
+          },
+          "uv": "TW Paint UV",
+          "opacity": 1.0,
+          "mix_muted": false,
+          "surface": "TW | t_mt00239_damaged_concrete PBR",
+          "controls": {
+            "Hue": "0.5",
+            "Saturation": "1.0",
+            "Value": "1.0",
+            "Roughness minimum": "0.0",
+            "Roughness maximum": "1.0",
+            "Normal strength": "1.0",
+            "Flip normal green": "False",
+            "Height strength": "1.0",
+            "Height distance": "0.02500000037252903",
+            "Edge breakup": "0.0",
+            "Paint relief": "0.0",
+            "Mask black point": "0.0",
+            "Mask white point": "1.0",
+            "Invert mask": "False",
+            "Glow intensity": "0.0",
+            "Glow colour": "<bpy_float[4], NodeSocketColor.default_value>",
+            "Detail mask": "1.0",
+            "Detail pattern": "0.0",
+            "Detail scale": "20.0",
+            "Detail angle": "0.0",
+            "Detail seed": "0.0",
+            "Detail distortion": "0.0",
+            "Colour variation": "0.0",
+            "Colour wash": "0.0",
+            "Roughness variation": "0.0",
+            "Roughness offset": "0.0",
+            "Micro relief": "0.0",
+            "Detail stretch": "<bpy_float[3], NodeSocketVector.default_value>"
+          },
+          "maps": [
+            {
+              "node": "Color",
+              "image": "TW | T_MT00239-Damaged_Concrete_BaseColor.dds",
+              "size": [
+                8192,
+                8192
+              ]
+            },
+            {
+              "node": "Roughness",
+              "image": "TW | T_MT00239-Damaged_Concrete_Roughness.dds",
+              "size": [
+                8192,
+                8192
+              ]
+            },
+            {
+              "node": "Normal",
+              "image": "TW | T_MT00239-Damaged_Concrete_Normal.dds",
+              "size": [
+                8192,
+                8192
+              ]
+            },
+            {
+              "node": "Height",
+              "image": "TW | T_MT00239-Damaged_Concrete_Height.dds",
+              "size": [
+                8192,
+                8192
+              ]
+            }
+          ],
+          "mix_inputs": [
+            [
+              "TW | t_mt00239_damaged_concrete coverage:Value"
+            ],
+            [
+              "Principled BSDF:BSDF"
+            ],
+            [
+              "TW | t_mt00239_damaged_concrete surface:Surface"
+            ]
+          ],
+          "mix_outputs": [
+            "TW | 02_asphalt_fissures mix:Shader"
+          ]
+        },
+        {
+          "key": "e2d604ccea27ab1217b9",
+          "mask": {
+            "name": "TW | Cube 05_stone_chips mask",
+            "size": [
+              2048,
+              2048
+            ],
+            "dirty": true,
+            "source": "FILE",
+            "path": "",
+            "sample_min": 0.0,
+            "sample_max": 0.9960784912109375,
+            "sample_mean": 0.7860658433437493,
+            "nonzero": 3433,
+            "white": 738
+          },
+          "uv": "TW Paint UV",
+          "opacity": 1.0,
+          "mix_muted": false,
+          "surface": "TW | 05_stone_chips PBR.001",
+          "controls": {
+            "Hue": "0.5",
+            "Saturation": "1.0",
+            "Value": "1.0",
+            "Roughness minimum": "0.0",
+            "Roughness maximum": "1.0",
+            "Normal strength": "1.0",
+            "Flip normal green": "False",
+            "Height strength": "1.0",
+            "Height distance": "0.02500000037252903",
+            "Edge breakup": "0.0",
+            "Paint relief": "0.0",
+            "Mask black point": "0.0",
+            "Mask white point": "1.0",
+            "Invert mask": "False",
+            "Glow intensity": "0.0",
+            "Glow colour": "<bpy_float[4], NodeSocketColor.default_value>",
+            "Detail mask": "1.0",
+            "Detail pattern": "0.0",
+            "Detail scale": "20.0",
+            "Detail angle": "0.0",
+            "Detail seed": "0.0",
+            "Detail distortion": "0.0",
+            "Colour variation": "0.0",
+            "Colour wash": "0.0",
+            "Roughness variation": "0.0",
+            "Roughness offset": "0.0",
+            "Micro relief": "0.0",
+            "Detail stretch": "<bpy_float[3], NodeSocketVector.default_value>"
+          },
+          "maps": [
+            {
+              "node": "Color",
+              "image": "TW | 05_stone_chips_d.dds",
+              "size": [
+                2048,
+                2048
+              ]
+            },
+            {
+              "node": "Smoothspec",
+              "image": "TW | 05_stone_chips_s.dds",
+              "size": [
+                2048,
+                2048
+              ]
+            },
+            {
+              "node": "Normal_Dx",
+              "image": "TW | 05_stone_chips_n.dds",
+              "size": [
+                2048,
+                2048
+              ]
+            }
+          ],
+          "mix_inputs": [
+            [
+              "TW | 05_stone_chips coverage:Value"
+            ],
+            [
+              "TW | 02_asphalt_fissures mix:Shader"
+            ],
+            [
+              "TW | 05_stone_chips surface:Surface"
+            ]
+          ],
+          "mix_outputs": [
+            "TW | 07_slate_lamina mix:Shader"
+          ]
+        },
+        {
+          "key": "fc4dfc4d7499c841a4b0",
+          "mask": {
+            "name": "TW | Cube 01_concrete_spall mask",
+            "size": [
+              2048,
+              2048
+            ],
+            "dirty": true,
+            "source": "FILE",
+            "path": "",
+            "sample_min": 0.0,
+            "sample_max": 1.0,
+            "sample_mean": 0.838134765625,
+            "nonzero": 3433,
+            "white": 3433
+          },
+          "uv": "TW Paint UV",
+          "opacity": 1.0,
+          "mix_muted": false,
+          "surface": "TW | 01_concrete_spall PBR",
+          "controls": {
+            "Hue": "0.5",
+            "Saturation": "1.0",
+            "Value": "1.0",
+            "Roughness minimum": "0.0",
+            "Roughness maximum": "1.0",
+            "Normal strength": "1.0",
+            "Flip normal green": "False",
+            "Height strength": "1.0",
+            "Height distance": "0.02500000037252903",
+            "Edge breakup": "0.0",
+            "Paint relief": "0.0",
+            "Mask black point": "0.0",
+            "Mask white point": "1.0",
+            "Invert mask": "False",
+            "Glow intensity": "0.0",
+            "Glow colour": "<bpy_float[4], NodeSocketColor.default_value>",
+            "Detail mask": "1.0",
+            "Detail pattern": "0.0",
+            "Detail scale": "20.0",
+            "Detail angle": "0.0",
+            "Detail seed": "0.0",
+            "Detail distortion": "0.0",
+            "Colour variation": "0.0",
+            "Colour wash": "0.0",
+            "Roughness variation": "0.0",
+            "Roughness offset": "0.0",
+            "Micro relief": "0.0",
+            "Detail stretch": "<bpy_float[3], NodeSocketVector.default_value>"
+          },
+          "maps": [
+            {
+              "node": "Color",
+              "image": "TW | 01_concrete_spall_d.dds",
+              "size": [
+                2048,
+                2048
+              ]
+            },
+            {
+              "node": "Smoothspec",
+              "image": "TW | 01_concrete_spall_s.dds",
+              "size": [
+                2048,
+                2048
+              ]
+            },
+            {
+              "node": "Normal_Dx",
+              "image": "TW | 01_concrete_spall_n.dds",
+              "size": [
+                2048,
+                2048
+              ]
+            }
+          ],
+          "mix_inputs": [
+            [
+              "TW | 01_concrete_spall coverage:Value"
+            ],
+            [
+              "TW | 07_slate_lamina mix:Shader"
+            ],
+            [
+              "TW | 01_concrete_spall surface:Surface"
+            ]
+          ],
+          "mix_outputs": [
+            "Material Output:Surface"
+          ]
+        },
+        {
+          "key": "1cee8e2a9545a501f6ec",
+          "mask": {
+            "name": "TW | Cube 02_asphalt_fissures mask",
+            "size": [
+              2048,
+              2048
+            ],
+            "dirty": true,
+            "source": "FILE",
+            "path": "",
+            "sample_min": 0.0,
+            "sample_max": 1.0,
+            "sample_mean": 0.8283949922551983,
+            "nonzero": 3433,
+            "white": 3312
+          },
+          "uv": "TW Paint UV",
+          "opacity": 1.0,
+          "mix_muted": false,
+          "surface": "TW | 02_asphalt_fissures PBR.001",
+          "controls": {
+            "Hue": "0.5",
+            "Saturation": "1.0",
+            "Value": "1.0",
+            "Roughness minimum": "0.0",
+            "Roughness maximum": "1.0",
+            "Normal strength": "1.0",
+            "Flip normal green": "False",
+            "Height strength": "1.0",
+            "Height distance": "0.02500000037252903",
+            "Edge breakup": "0.0",
+            "Paint relief": "0.0",
+            "Mask black point": "0.0",
+            "Mask white point": "1.0",
+            "Invert mask": "False",
+            "Glow intensity": "0.0",
+            "Glow colour": "<bpy_float[4], NodeSocketColor.default_value>",
+            "Detail mask": "1.0",
+            "Detail pattern": "0.0",
+            "Detail scale": "20.0",
+            "Detail angle": "0.0",
+            "Detail seed": "0.0",
+            "Detail distortion": "0.0",
+            "Colour variation": "0.0",
+            "Colour wash": "0.0",
+            "Roughness variation": "0.0",
+            "Roughness offset": "0.0",
+            "Micro relief": "0.0",
+            "Detail stretch": "<bpy_float[3], NodeSocketVector.default_value>"
+          },
+          "maps": [
+            {
+              "node": "Color",
+              "image": "TW | 02_asphalt_fissures_d.dds",
+              "size": [
+                2048,
+                2048
+              ]
+            },
+            {
+              "node": "Smoothspec",
+              "image": "TW | 02_asphalt_fissures_s.dds",
+              "size": [
+                2048,
+                2048
+              ]
+            },
+            {
+              "node": "Normal_Dx",
+              "image": "TW | 02_asphalt_fissures_n.dds",
+              "size": [
+                2048,
+                2048
+              ]
+            }
+          ],
+          "mix_inputs": [
+            [
+              "TW | 02_asphalt_fissures coverage:Value"
+            ],
+            [
+              "TW | t_mt00239_damaged_concrete mix:Shader"
+            ],
+            [
+              "TW | 02_asphalt_fissures surface:Surface"
+            ]
+          ],
+          "mix_outputs": [
+            "TW | 05_stone_chips mix:Shader"
+          ]
+        }
+      ],
+      "stack": [
+        {
+          "key": "fc4dfc4d7499c841a4b0",
+          "name": "01_concrete_spall"
+        },
+        {
+          "key": "4384e0ce8aa37d973358",
+          "name": "07_slate_lamina"
+        },
+        {
+          "key": "e2d604ccea27ab1217b9",
+          "name": "05_stone_chips"
+        },
+        {
+          "key": "1cee8e2a9545a501f6ec",
+          "name": "02_asphalt_fissures"
+        },
+        {
+          "key": "adf9ab79f539dacfab89",
+          "name": "t_mt00239_damaged_concrete"
+        }
+      ]
+    }
+  ],
+  "brush_mask": {
+    "mapping": "VIEW_PLANE",
+    "image": {
+      "name": "TW | 01_concrete_spall.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "dirty": false,
+      "source": "FILE",
+      "path": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\texture_workshop\\assets\\stencils\\01_concrete_spall.png"
+    },
+    "alpha": false
+  },
+  "selected_item": {
+    "name": "02_asphalt_fissures",
+    "source_folder": "02_asphalt_fissures",
+    "color": "E:\\000EXTRACT\\UPT_RetroWasteland49\\Textures\\000UPT\\RetroWasteland49\\02_asphalt_fissures\\02_asphalt_fissures_d.dds",
+    "roughness": "",
+    "normal": "",
+    "height": "",
+    "opacity": "",
+    "metallic": "",
+    "emissive": "",
+    "smoothspec": "E:\\000EXTRACT\\UPT_RetroWasteland49\\Textures\\000UPT\\RetroWasteland49\\02_asphalt_fissures\\02_asphalt_fissures_s.dds",
+    "normal_dx": "E:\\000EXTRACT\\UPT_RetroWasteland49\\Textures\\000UPT\\RetroWasteland49\\02_asphalt_fissures\\02_asphalt_fissures_n.dds"
+  }
+}

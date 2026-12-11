@@ -1,0 +1,12 @@
+{
+  "id": "66",
+  "prompt": "Use case: photorealistic-natural. Original hyperrealistic square 2048x2048 game-material BASE COLOR trim texture of BRAZED COPPER FITTINGS, shown as a flattened unwrapped copper surface. Warm brown copper with several parallel narrow continuous horizontal golden brass brazing seams, gently irregular hand-brazed bead edges, dark heat tint around joints, sparse pale flux residue, fine tool scratches and subtle oxide patina. The copper surface fills every pixel, no separate pipes, no isolated objects or background. Practical texture intended to wrap pipe collars and repair plates. Industrial retrofuturistic decay inspired by Fallout 1, muted reddish-brown, ochre and dark gray palette. Flat orthographic neutral diffuse scan, no bright baked glints, environment reflection, directional shadows, perspective, labels, logos, borders or collage. Horizontal seams repeat continuously across both side edges.",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1fe4d-add4-74c3-8f7f-4fd52cd4e7c2\\exec-7fe075c1-6c8e-4448-99f5-5aa66f478765.png",
+  "engine": "built-in image_gen",
+  "review": "Inspected continuous horizontal golden brazing beads on copper with heat tint/flux. Trim layout suitable for collars; bead has local baked form cues.",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "saved_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials_expansion58\\artwork\\66.png"
+}

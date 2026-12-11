@@ -1,0 +1,417 @@
+[
+  {
+    "RelativePath": "after-upgrade.png",
+    "Length": 19828,
+    "SHA256": "E4E8178F597DBFD9C1B31D114D4C1181FF160BC049AB56361E4C7FBA3F140D82"
+  },
+  {
+    "RelativePath": "before-upgrade.png",
+    "Length": 19828,
+    "SHA256": "D2D1B9FE8CE6E7B4E9F46DC385F821719A8D6C64E1A44D18A63B6B7DF6402A86"
+  },
+  {
+    "RelativePath": "dds-regression.log",
+    "Length": 983,
+    "SHA256": "0272FA84ACE628C474BF08570C6DAC6AD8AAB4E7B4E1C41BB1539DAA54B503A5"
+  },
+  {
+    "RelativePath": "demo-setup.json",
+    "Length": 563,
+    "SHA256": "DCFA493211A79A88FCAFA9CF43F7AFDAA44B231A62EBD4C606723E3C917168A2"
+  },
+  {
+    "RelativePath": "edge-detailed.png",
+    "Length": 25017,
+    "SHA256": "C0640341A6E70CED00A0972A7B4CA0252C12E7F9654302D4A72FE14283A593AA"
+  },
+  {
+    "RelativePath": "edge-endpoint-0.png",
+    "Length": 18355,
+    "SHA256": "A24B8B062875B4ABB5DFDAF2DA97A0BFE832057DB576A63D8D1B409F54E8EE87"
+  },
+  {
+    "RelativePath": "edge-endpoint-1.png",
+    "Length": 23819,
+    "SHA256": "247F0D80B86B0481D900BE6903F36EAB1665E5FFA6883B62F18A7737DFC214B7"
+  },
+  {
+    "RelativePath": "edge-endpoint-detailed-0.png",
+    "Length": 18355,
+    "SHA256": "A24B8B062875B4ABB5DFDAF2DA97A0BFE832057DB576A63D8D1B409F54E8EE87"
+  },
+  {
+    "RelativePath": "edge-endpoint-detailed-1.png",
+    "Length": 23819,
+    "SHA256": "D6E562F49923A1E7CE408CDB7E194D553DBE15777630D150AFC7E2F4340244E9"
+  },
+  {
+    "RelativePath": "edge-soft.png",
+    "Length": 19643,
+    "SHA256": "270E1A7B3F0AB97DACAEC1F8DC69EC1B524809097DF4235974FBDA3D454142F6"
+  },
+  {
+    "RelativePath": "flip-normal-green.png",
+    "Length": 21703,
+    "SHA256": "127419C0F2D9901EE13567A76E0D3EBCC0D98DC4DD379AA60155E1AEE10D6D48"
+  },
+  {
+    "RelativePath": "grunge.png",
+    "Length": 437,
+    "SHA256": "A2AC7483C32BF2B12271D0969AF0E679399DFFC61A103A755E64A3EC64FA1939"
+  },
+  {
+    "RelativePath": "height-distance.png",
+    "Length": 22888,
+    "SHA256": "72FCE7B66F5EC46D7CC183949B5A1A4728D530E6574BA84F2E025DA4E0A6679E"
+  },
+  {
+    "RelativePath": "height-strength.png",
+    "Length": 21740,
+    "SHA256": "22AFBC5604522B392C59E0CAEBAA99CDD8D25CFFAD10DA7860EB620D2A7B52AA"
+  },
+  {
+    "RelativePath": "hue.png",
+    "Length": 19491,
+    "SHA256": "1D7129D7715CA21ECA80A1FD1A788C1C1CBA1D18E19A466162BF955C32EEE0E6"
+  },
+  {
+    "RelativePath": "installed-sha256.json",
+    "Length": 857,
+    "SHA256": "982F111EEE76B0FC42223FAF7F983ECCEB9EC73374FC737301E8521265C1F8A5"
+  },
+  {
+    "RelativePath": "live-verification.json",
+    "Length": 223,
+    "SHA256": "A134012F3D45C2384E395A6AB20409CEC40BAB23F5FB1B486F678DE43EA40C78"
+  },
+  {
+    "RelativePath": "normal-direction.png",
+    "Length": 381,
+    "SHA256": "ACDA4A83EDF803456AFA7969951BEA454A0037A5BD88FFCA37ED8DEB626ED496"
+  },
+  {
+    "RelativePath": "normal-height-baseline.png",
+    "Length": 22283,
+    "SHA256": "D9E7A76881CDB78C1BD314625AE506C0632C243C71CF5BF96A77C11D09AEF8D1"
+  },
+  {
+    "RelativePath": "normal-strength.png",
+    "Length": 21281,
+    "SHA256": "24015FA0ECCD81881EDE4D059E876BF45F60DAB632FDB2CC2E21B2B04DB23C52"
+  },
+  {
+    "RelativePath": "reload-colour.png",
+    "Length": 380,
+    "SHA256": "D5D361FE5B53B96C304776CF340020D89EB4489DE5FFA0FDD081D18A8346D7E6"
+  },
+  {
+    "RelativePath": "roughness-minimum.png",
+    "Length": 18551,
+    "SHA256": "B5EB7E52D63086F7A207EC42B6F48B7EB2C720CBB528BD5E72D4E4DECD6D1467"
+  },
+  {
+    "RelativePath": "saturation.png",
+    "Length": 15764,
+    "SHA256": "E43BF31A9DFB29D96AB387C292B0B04078D1A3DEDEA0F6385070DFA691C75E11"
+  },
+  {
+    "RelativePath": "setup_demo.py",
+    "Length": 1939,
+    "SHA256": "5EE7BA148F1482A9908A4458282751E2CE1164FD8C8D95C57416249553D5AC8F"
+  },
+  {
+    "RelativePath": "Texture Workshop 2.2 Demo.blend",
+    "Length": 762585209,
+    "SHA256": "B279035D021CAAD8F643AE9018F64DAEB384B4604062D03077D4909B31866B4C"
+  },
+  {
+    "RelativePath": "Texture Workshop 2.2 Demo.blend1",
+    "Length": 762562854,
+    "SHA256": "7C561819398066543A6CC2106F2E992E1E353A432A176BD475E1C13D01A88FCC"
+  },
+  {
+    "RelativePath": "texture_workshop-2.2.0.zip",
+    "Length": 8148087,
+    "SHA256": "5FECFB480149041D6C08A20770DBCE5EB4DAFA987CE91A35449F2F0D9AAEDFC1"
+  },
+  {
+    "RelativePath": "value.png",
+    "Length": 19525,
+    "SHA256": "AEFCED3A476406213CB09735C3E57E280C20C71534F386E1C4B7738CB4B980D0"
+  },
+  {
+    "RelativePath": "verification.json",
+    "Length": 792,
+    "SHA256": "06DB22DBDCE5FD23F18B134F9E937EF422CF8820404124E50D0A3F778192FCE3"
+  },
+  {
+    "RelativePath": "verified-workflow.blend",
+    "Length": 769915812,
+    "SHA256": "571B614EE787B481AC75880113EEA791815FB3BA605F76720FD60DC45794FB73"
+  },
+  {
+    "RelativePath": "verified-workflow.blend1",
+    "Length": 769915166,
+    "SHA256": "493819209E2B864409FB1366876C30D5388EA2162B06DAA8351A5D969939F55A"
+  },
+  {
+    "RelativePath": "verify_saved_demo.py",
+    "Length": 1843,
+    "SHA256": "9A35299AE623EDCDA3FAC6001711C5FA697C12C1C2D3F278CF03FF38DD8FF90B"
+  },
+  {
+    "RelativePath": "verify-saved-demo.log",
+    "Length": 482,
+    "SHA256": "784A2D39646BCB3D2A6A4BBF41A8C49D70C35C564F606FF85476C4FC0723AC32"
+  },
+  {
+    "RelativePath": "verify.log",
+    "Length": 4020,
+    "SHA256": "A12E01EAB8C6126D8163D61EE96B8A8302527EAD3DEA7645525D3DFB06C0CB89"
+  },
+  {
+    "RelativePath": "verify.py",
+    "Length": 8021,
+    "SHA256": "311587102EDB60C0ABA2E65DF6A5ECE285B419454A5735498D5DF6A93C0B1804"
+  },
+  {
+    "RelativePath": "VIDEO_ANALYSIS.txt",
+    "Length": 5555,
+    "SHA256": "8045989BB104E62C8BD080D8C40F021CA22F586F9C399D2E1499C0ABD103CC7E"
+  },
+  {
+    "RelativePath": "addon-before\\__init__.py",
+    "Length": 552,
+    "SHA256": "3B943ED4D193B1313FBC40EA377A8DB79080D7285868BE7C0703DCC2DA5E5999"
+  },
+  {
+    "RelativePath": "addon-before\\ATLAS_GUIDE.txt",
+    "Length": 7647,
+    "SHA256": "C6300F2483DC323329482AE9DF33C45380CC9D4F44BB070C27010766FAD8A270"
+  },
+  {
+    "RelativePath": "addon-before\\atlas_ui.py",
+    "Length": 21438,
+    "SHA256": "2D8D922CDD9B8B25EB0542AFF354048445958315F09025CE250074D2F08E8D86"
+  },
+  {
+    "RelativePath": "addon-before\\atlas.py",
+    "Length": 18233,
+    "SHA256": "7FFA3F55E247BC5194C87AF08263C1C674EB119053FD2F2C150CCE8F3336673F"
+  },
+  {
+    "RelativePath": "addon-before\\attributes.py",
+    "Length": 4466,
+    "SHA256": "08A85882A1834139F5872B469DAAC26BF03FFE174CEC4C0A4B418F69A52C1E88"
+  },
+  {
+    "RelativePath": "addon-before\\blending.py",
+    "Length": 9937,
+    "SHA256": "6D494BEBEE1D0836BB04387D065786B193C4C2FEA0817647E8DE8BA1EE0E1481"
+  },
+  {
+    "RelativePath": "addon-before\\core.py",
+    "Length": 18877,
+    "SHA256": "08E79001AFC43E988EFE4BE081F65343268D16F50D0118658368D8FF125CFBAA"
+  },
+  {
+    "RelativePath": "addon-before\\image_io.py",
+    "Length": 2608,
+    "SHA256": "000AEDCF8F6A11304FF0EE9D7E8A443FDC730E96506E094D7BD5F5214CFA8112"
+  },
+  {
+    "RelativePath": "addon-before\\library.py",
+    "Length": 2458,
+    "SHA256": "EBDE98AB0B5A0818F360A27939F2E5CA88D05CFEE9CBAC85565EF796252CB331"
+  },
+  {
+    "RelativePath": "addon-before\\material_paint.py",
+    "Length": 5912,
+    "SHA256": "4A611AFC3E781368E2CAA2A1E15C6572E1897295B5DB304B5A55AAD27A10C840"
+  },
+  {
+    "RelativePath": "addon-before\\ui.py",
+    "Length": 22051,
+    "SHA256": "8BB840E79DD95A15501B3674B8BC554FEF3D847AFC5B4983BF104BA9248AF144"
+  },
+  {
+    "RelativePath": "addon-before\\USER_GUIDE.txt",
+    "Length": 7653,
+    "SHA256": "B9921CF843D0B61D2609BA17855FF20ADC6559A8B2586FD6EBA9C9E91AD1DA36"
+  },
+  {
+    "RelativePath": "addon-before\\assets\\cracks\\cracks_basecolor.png",
+    "Length": 541802,
+    "SHA256": "F062821423FF546EE1889DBE2DCD53A8EC204297F02EBFCA3A33F43660835326"
+  },
+  {
+    "RelativePath": "addon-before\\assets\\cracks\\cracks_height.png",
+    "Length": 39248,
+    "SHA256": "7F95055693EF36237D44FAD56AE90B035D81D6D4A52194402439E9B69BBCE291"
+  },
+  {
+    "RelativePath": "addon-before\\assets\\cracks\\cracks_normalgl.png",
+    "Length": 62537,
+    "SHA256": "A71B7B1483A75FD5D7B3A98AE0A3DCBAD6E26475AFCB90912A33950390611ED1"
+  },
+  {
+    "RelativePath": "addon-before\\assets\\cracks\\cracks_opacity.png",
+    "Length": 40234,
+    "SHA256": "8E06F5F375886BFD374FBD5A1E5078E071A788FFEE4FDB678D7F70A6658FA503"
+  },
+  {
+    "RelativePath": "addon-before\\assets\\cracks\\cracks_roughness.png",
+    "Length": 258313,
+    "SHA256": "3AF5F7E29C6AFBBC974ECF908494BA52743C94C919FEA25B300AC18CE9CF8307"
+  },
+  {
+    "RelativePath": "addon-before\\assets\\custom\\custom_basecolor.png",
+    "Length": 159849,
+    "SHA256": "C384634C89EFD7CB76FCE499B5C436C7F720DBF6E62654BE95552F5CDA5F3C9E"
+  },
+  {
+    "RelativePath": "addon-before\\assets\\custom\\custom_height.png",
+    "Length": 591190,
+    "SHA256": "582D540BDD22EAC949899EDC8F7D9A1C092F6155E6B4F609C65F547E60E6C198"
+  },
+  {
+    "RelativePath": "addon-before\\assets\\custom\\custom_normalgl.png",
+    "Length": 1376083,
+    "SHA256": "3E62891FE7E42FE406F5BAE32D48FEAE7F82628F6CE223860AE6DB8FF478073E"
+  },
+  {
+    "RelativePath": "addon-before\\assets\\custom\\custom_opacity.png",
+    "Length": 12040,
+    "SHA256": "4409223D4BF7C7ECC886221BFF078DA62698884181134C7D6D4D8671452D551B"
+  },
+  {
+    "RelativePath": "addon-before\\assets\\custom\\custom_roughness.png",
+    "Length": 258313,
+    "SHA256": "3AF5F7E29C6AFBBC974ECF908494BA52743C94C919FEA25B300AC18CE9CF8307"
+  },
+  {
+    "RelativePath": "addon-before\\assets\\moss\\moss_basecolor.png",
+    "Length": 647695,
+    "SHA256": "1B860290D5CE43B07471C135140E3A2E9E6A2E46E381B7AE4B975117EAD0EB67"
+  },
+  {
+    "RelativePath": "addon-before\\assets\\moss\\moss_height.png",
+    "Length": 381205,
+    "SHA256": "B148E3342F95AEAAF85D591218D2A159887CF9433D2116CD699753F2984DE829"
+  },
+  {
+    "RelativePath": "addon-before\\assets\\moss\\moss_normalgl.png",
+    "Length": 866359,
+    "SHA256": "77B59DE6DBDF9B8D48C7FE287DDE5A6C58A120FCFC616AA88E4C32DDA6743665"
+  },
+  {
+    "RelativePath": "addon-before\\assets\\moss\\moss_opacity.png",
+    "Length": 262957,
+    "SHA256": "78A4CE1C9D774FBE37830CA6F6C0719B24D54E052BB6F2D577BE72E77A83C255"
+  },
+  {
+    "RelativePath": "addon-before\\assets\\moss\\moss_roughness.png",
+    "Length": 258313,
+    "SHA256": "3AF5F7E29C6AFBBC974ECF908494BA52743C94C919FEA25B300AC18CE9CF8307"
+  },
+  {
+    "RelativePath": "addon-before\\assets\\roots\\roots_basecolor.png",
+    "Length": 479602,
+    "SHA256": "46F2829CE64D88BF39174AA9AF4A218DF44877BA7F582CD5CA2A27038F9997B6"
+  },
+  {
+    "RelativePath": "addon-before\\assets\\roots\\roots_height.png",
+    "Length": 145234,
+    "SHA256": "7766ED802C38F55035A32F295D48F218B9EF16BF80F8D74081738893CA884DED"
+  },
+  {
+    "RelativePath": "addon-before\\assets\\roots\\roots_normalgl.png",
+    "Length": 295331,
+    "SHA256": "593B5E1AC346B09A1B053B20DF5F8D8A03E7CBA9EADCF72D27CDF70A9C920F5A"
+  },
+  {
+    "RelativePath": "addon-before\\assets\\roots\\roots_opacity.png",
+    "Length": 75403,
+    "SHA256": "786F16EC3772F21DB3F4493A0783BFE6FE485406759190C2223DBDDB9606CCA3"
+  },
+  {
+    "RelativePath": "addon-before\\assets\\roots\\roots_roughness.png",
+    "Length": 258313,
+    "SHA256": "3AF5F7E29C6AFBBC974ECF908494BA52743C94C919FEA25B300AC18CE9CF8307"
+  },
+  {
+    "RelativePath": "addon-before\\assets\\vines\\vines_basecolor.png",
+    "Length": 475275,
+    "SHA256": "B3D337DD5D451572F376549A62B621F90B5F112D6E0D871FE35DFCD71647A315"
+  },
+  {
+    "RelativePath": "addon-before\\assets\\vines\\vines_height.png",
+    "Length": 139387,
+    "SHA256": "DD7497C0B641C0C85F3CF5564D14E253844C8B0412DB564F2F62CB1C40D21836"
+  },
+  {
+    "RelativePath": "addon-before\\assets\\vines\\vines_normalgl.png",
+    "Length": 228299,
+    "SHA256": "6D84B0B6C068493B755AD14715311B664D36603CA93BC88A0BCB3E39E929A09E"
+  },
+  {
+    "RelativePath": "addon-before\\assets\\vines\\vines_opacity.png",
+    "Length": 77765,
+    "SHA256": "C0F943238A8DC1EB42368983AF6F9A09600AE2CC0B88D68B38319CA9F28554E6"
+  },
+  {
+    "RelativePath": "addon-before\\assets\\vines\\vines_roughness.png",
+    "Length": 258313,
+    "SHA256": "3AF5F7E29C6AFBBC974ECF908494BA52743C94C919FEA25B300AC18CE9CF8307"
+  },
+  {
+    "RelativePath": "addon-before\\__pycache__\\__init__.cpython-313.pyc",
+    "Length": 1102,
+    "SHA256": "F95EF0FD141EBE8F425FFE6B6F3CAA37153CD980828A664F641A1FE124E2C23C"
+  },
+  {
+    "RelativePath": "addon-before\\__pycache__\\atlas_ui.cpython-313.pyc",
+    "Length": 35294,
+    "SHA256": "A5DB5D23902B467CEA7AD8CB16C41972CE687803C55DDE3D74A92E5FE556BAE7"
+  },
+  {
+    "RelativePath": "addon-before\\__pycache__\\atlas.cpython-313.pyc",
+    "Length": 36605,
+    "SHA256": "0A6D0C20583BD92AB5D9BAA44464740CC9ABDBEDB14E4056A963DF0CA1940CB6"
+  },
+  {
+    "RelativePath": "addon-before\\__pycache__\\attributes.cpython-313.pyc",
+    "Length": 7611,
+    "SHA256": "439712412005B3D8FEA80D37DE10D32FC52A58E16C8DD3112FE78CC240247276"
+  },
+  {
+    "RelativePath": "addon-before\\__pycache__\\blending.cpython-313.pyc",
+    "Length": 16714,
+    "SHA256": "DCDCD4863114DB7A5F38E94436843D999F78A450F238AD8FFAD93E8529BB45BC"
+  },
+  {
+    "RelativePath": "addon-before\\__pycache__\\core.cpython-313.pyc",
+    "Length": 35585,
+    "SHA256": "8248FB0B125193DD9E27F39CEE74A659FA7B5550E6CF470C4C510FF0515583B1"
+  },
+  {
+    "RelativePath": "addon-before\\__pycache__\\image_io.cpython-313.pyc",
+    "Length": 4551,
+    "SHA256": "31587D0A2836BAE80E80F681C107CEB3D2C7974DBCB996964828FB83B83F8807"
+  },
+  {
+    "RelativePath": "addon-before\\__pycache__\\library.cpython-313.pyc",
+    "Length": 4326,
+    "SHA256": "FE834F852CC207C37A648190734CBFF34F6B9EF722F9E1BA2168E9AE1C6AA04A"
+  },
+  {
+    "RelativePath": "addon-before\\__pycache__\\material_paint.cpython-313.pyc",
+    "Length": 11810,
+    "SHA256": "7BFC4D8196FEF4D82AB35C96B15AAB37832F7B92C86A92216D7768C485470202"
+  },
+  {
+    "RelativePath": "addon-before\\__pycache__\\ui.cpython-313.pyc",
+    "Length": 41010,
+    "SHA256": "AAFE5AB3AF734A4CF3BAD3E8E8C5FB19A897495DC1CB2DD69438001BC9DDF884"
+  }
+]

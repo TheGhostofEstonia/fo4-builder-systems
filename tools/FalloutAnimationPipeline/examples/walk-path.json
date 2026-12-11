@@ -1,0 +1,8 @@
+{
+  "output": "../examples/PathWalk",
+  "points_m": [[0, 0], [0, 4], [3, 4], [3, 7]],
+  "corner_radius_m": 0.6,
+  "speed_m_s": 1.3,
+  "units_per_meter": 70,
+  "fps": 30
+}

@@ -1,0 +1,141 @@
+{
+  "id": "06",
+  "stencil_file": "06_limestone_pits.png",
+  "stencil_name": "Limestone pits",
+  "material_key": "limestone_pits",
+  "material_name": "Pitted Courthouse Limestone",
+  "substrate": "porous weathered limestone",
+  "palette": [
+    "#B5AC91",
+    "#D1C6A8",
+    "#807D6B"
+  ],
+  "description": "Pale warm limestone with irregular rounded dissolution pits, faint fossil flecks and mineral speckle; shallow cavity rims without large unrelated cracks.",
+  "resolution": [
+    2048,
+    2048
+  ],
+  "texture_span_m": 0.5,
+  "suggested_relief_range_m": 0.003,
+  "source_stencil_relief_m": -0.002,
+  "orientation": "Free rotation",
+  "surface_mode": "opaque",
+  "alpha_mode": "OPAQUE",
+  "alpha_threshold": 0,
+  "two_sided": false,
+  "tiling_intent": "repeatable surface; verify edges before claiming seamless",
+  "roughness_base": 0.89,
+  "roughness_range": [
+    0.72,
+    0.97
+  ],
+  "specular_base": 0.04,
+  "specular_range": [
+    0.018,
+    0.064
+  ],
+  "emittance_multiplier": 0,
+  "maps": {
+    "basecolor": {
+      "encoding": "sRGB RGB; add linear alpha for cutout",
+      "dds": "BC7_UNORM_SRGB",
+      "runtime_slot": "diffuse"
+    },
+    "normal_dx": {
+      "encoding": "linear tangent-space DirectX; +Y down",
+      "dds": "BC5_UNORM",
+      "runtime_slot": "normal"
+    },
+    "smoothspec": {
+      "encoding": "linear R=scalar specular; G=1-roughness; B unused",
+      "dds": "BC5_UNORM",
+      "runtime_slot": "smoothspec"
+    },
+    "height": {
+      "encoding": "linear normalized grayscale, preferably 16-bit PNG",
+      "role": "authoring only; not assigned to generic runtime displacement"
+    },
+    "roughness": {
+      "encoding": "linear grayscale PNG",
+      "role": "authoring; converted into smoothspec G"
+    },
+    "specular": {
+      "encoding": "linear grayscale PNG",
+      "role": "authoring; packed into smoothspec R"
+    }
+  },
+  "map_design_notes": "Separate material regions where possible. Height follows physical relief, never image brightness alone. Normal uses relief and physical span; tune subtly. Specular/roughness follow substrate and weathering, not just global grayscale. All numeric settings are artistic starting points, not measured BRDF values.",
+  "image_prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Pale warm limestone with irregular rounded dissolution pits, faint fossil flecks and mineral speckle; shallow cavity rims without large unrelated cracks. Palette: #B5AC91,#D1C6A8,#807D6B. Opaque full-coverage material; no transparent background. Arrange surface features to repeat naturally at all image boundaries; no central focal object. ",
+  "slug": "06_limestone_pits",
+  "opacity_mode": "OPAQUE",
+  "prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Pale warm limestone with irregular rounded dissolution pits, faint fossil flecks and mineral speckle; shallow cavity rims without large unrelated cracks. Palette: #B5AC91,#D1C6A8,#807D6B. Opaque full-coverage material; no transparent background. Arrange surface features to repeat naturally at all image boundaries; no central focal object. ",
+  "base_roughness": 0.89,
+  "base_specular": 0.04,
+  "relief_amplitude_m": 0.003,
+  "physical_tile_size_m": 0.5,
+  "family": "mineral",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Fine aggregate relief and locally detected recessed pores; restrained depth.",
+    "height_min_m": -0.0008983607403934002,
+    "height_max_m": 5.956430686637759e-05,
+    "slope_scale": 1.0,
+    "normal_min_z": 0.6301968097686768,
+    "roughness_range": [
+      0.8849999904632568,
+      0.9300000071525574
+    ],
+    "specular_range": [
+      0.19999998807907104,
+      0.19999998807907104
+    ],
+    "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+    "alpha_coverage_at_128": 1.0,
+    "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+  },
+  "runtime_files": [
+    {
+      "file": "06_limestone_pits_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "9855a16fd622433725ac86ad4426b350b2159568c060cbc2df22ce5814dec11c"
+    },
+    {
+      "file": "06_limestone_pits_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "0883881461da36aa5a79dd809d48c65a5c0641827d2d507d2a2f63db9f45c6ab"
+    },
+    {
+      "file": "06_limestone_pits_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "7343ed0e0e5bdae873515ead98301aa98637a80b8b82d2ee10ee8770f0ce2a67"
+    }
+  ],
+  "source_sha256": "3df1a57846b6687c6562eae409029e6035def34671f62c998712bb50079e59c5"
+}

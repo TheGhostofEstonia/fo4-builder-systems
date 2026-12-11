@@ -1,0 +1,174 @@
+{
+  "label": "Meridian 64",
+  "state": "installed",
+  "files": [
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\UPTW_Meridian64.esp",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\Meridian64\\installs\\20261205-142806-362a3e70\\0.before",
+      "before_sha256": "bd85530701fa298366c868e0647f199fff975927f7a45be5035798b9216c5581",
+      "after_sha256": "5523b52cf89412dd3e9fbfc091ff05d2e25a713a8709302b85d9f47d11b80285"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\AuroraPulse.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "f4a746922a46ae127e983599f3dd5f961741f570ca5339e8488f518b4e326ddc"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\Casting_d.DDS",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\Meridian64\\installs\\20261205-142806-362a3e70\\2.before",
+      "before_sha256": "cef893e0edd0034e965e8a4d09f094b4451e1f174fdf51187355dc188f91b7bf",
+      "after_sha256": "5588f43dd07e6624eff6cd91b8812396ee2b6fc5029441b2131149d9534f011f"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\Casting_n.DDS",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\Meridian64\\installs\\20261205-142806-362a3e70\\3.before",
+      "before_sha256": "6f445a7d7ccde73a80a275eb4054142f46358c41396a4e0e2da0d94122f1c512",
+      "after_sha256": "25868286adc40abb4d37508dbd759ea70fb3c1c219aec9ba723b12380becaae0"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\Casting_s.DDS",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\Meridian64\\installs\\20261205-142806-362a3e70\\4.before",
+      "before_sha256": "04bac8d1785672787212eb317930b5f6ddfb120515e2fb3de37655565e9d1946",
+      "after_sha256": "3c2c9347596b4fff0bfd94dcf44ca19d03ec54f615d9ddf94637515bf191c68d"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\CoronaFace.DDS",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\Meridian64\\installs\\20261205-142806-362a3e70\\5.before",
+      "before_sha256": "e1e2d015967c896726e5c9e669c3ebbb4ac7c7087ed92f98eb1952bf377086b1",
+      "after_sha256": "4cfcef8700d20784921b3c974b1ec6490a9556f5e9c9f3ff4dcbc2dd8290584b"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\CoronaJet.DDS",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\Meridian64\\installs\\20261205-142806-362a3e70\\6.before",
+      "before_sha256": "ae1598c877d41a3b631477984eb808c4fcfb7a2cfb8134bc18fdee4031c8c780",
+      "after_sha256": "2a4d367bd1f047d90e12e656b421170f96e266f58643a89a6d533a96ca5a99bf"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\FusionVeins.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "e4a41c97090f4e0540e3ef2c1eadd0d052ac46866a030f82320b1d23a9af4102"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\MoltenPool.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "69f0edf56e126acbeee70109bfeca554bbb01e74b1493f6a3ca8991612d3008d"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\Nickel_d.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "964d79abe33563954206f789f50d53c4a42edc4132c5c157fe2e87527535115f"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\Nickel_n.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "d87e08063c9aa77a8d64dccf90e1c316eaa5af4e0075ef861dac7de506ae4e50"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\Nickel_s.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "e3311408b80a475b4a2f4127c916eaa67a5a4e3815e89bae77a0c259698911b4"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\OpticalQuartz_d.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "a3a62c2150d324ae49755d32bee63a4c918c57938f28f85a5655c7ce03f25538"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\OpticalQuartz_g.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "3725b453d612b37547b66e03efa15a624e28f3b4fb3d4bd4839f45ef653a4750"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\OpticalQuartz_n.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "cacb51f4e671120737c5580c1c8d8638e5351706277461074a9c095f85769571"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\OpticalQuartz_s.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "541c208a80a1ae8e519373a49860cdc9d5704f386a42637b297c6ed0fd8aa33a"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\Phenolic_d.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "a9961ee88dccdcd3c4c0d6fa336b2aff0cc431af5509e66f7a61b58b0a7776bb"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\Phenolic_n.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "b3da91fde5386b9a15ab56a8c95a10be4afbb50201af8bd5d966c0c44c6dbf58"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\Phenolic_s.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "5cdc82bdbbb0788a890af4d94319a55741bb065142ae0e840c633aefc0217cf2"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\VitrifiedScar.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "b7db5cfefc1d96e5a32ad65af3c8bfded256240066ec98dd6c2103a21aff9d3f"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\weapons\\Meridian64\\AuroraCarton.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\Meridian64\\installs\\20261205-142806-362a3e70\\20.before",
+      "before_sha256": "87471947f62cd2b0dc73652f1f6beed751694bc8ac1b333077a8f739f322fbbb",
+      "after_sha256": "5dca1823b32b86248aaa389b5756bba9550cee5ba5c2275356d8505907db3d6d"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\weapons\\Meridian64\\AuroraContact.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "e47572147259bc38e05c1ee61585232152abc1e6ec93b48fe16cc73c54d33a02"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\weapons\\Meridian64\\AuroraPulse.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "4b78b54b4333b405b1e3e6c2af457d8389ab42a5049986d420add40e150cd0eb"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\weapons\\Meridian64\\Meridian64.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\Meridian64\\installs\\20261205-142806-362a3e70\\23.before",
+      "before_sha256": "e3a15e9845d3910408c91008d04618bdc351f5a510aa7138a625e51c568346e3",
+      "after_sha256": "e693a2cba44d84cc64f428504b5d43c0ed456f4af993801199bd524cb131d9d8"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Materials\\weapons\\Meridian64\\Nickel.bgsm",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "b9d8bbb5cdfe00398e588d9713493aed2190a52d054ce02fba5021de1299fc6c"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Materials\\weapons\\Meridian64\\OpticalQuartz.bgsm",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "f40316de67bf697428441ab65a8e4b1c817994bd239c921828f7f07e6de7bedd"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Materials\\weapons\\Meridian64\\Phenolic.bgsm",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "78f33c91bc716d6c7fc7514af23b0ed83697eb9eb8a64a84d25305629294465a"
+    },
+    {
+      "path": "C:\\Users\\taavi\\AppData\\Local\\Fallout4\\loadorder.txt",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\Meridian64\\installs\\20261205-142806-362a3e70\\27.before",
+      "before_sha256": "c227da8b5ef2cdfbf237520a73e4350b07259816bf36269bc1f47dd2a446ce3b",
+      "after_sha256": "6f1890bf1c9979c757e3031553307d2a61d35a33885e8f341d42e8fb2109dc4c"
+    }
+  ]
+}

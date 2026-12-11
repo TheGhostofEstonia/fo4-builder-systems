@@ -1,0 +1,3 @@
+; Quest-context fragment for CKWTNativeGraphTest. Review and compile in CK.
+SetObjectiveCompleted(10, true)
+SetObjectiveDisplayed(20, true)

@@ -1,0 +1,23 @@
+{
+  "format": "BC7_UNORM_SRGB",
+  "dxgi": 99,
+  "decoded_mips_each": 12,
+  "threshold": 128,
+  "chain_mesh_35": {
+    "before_at32_percent": 0,
+    "at16_percent": 21.484,
+    "at64_percent": 21.558,
+    "at128_percent": 22.076,
+    "base_percent": 22.033,
+    "at32_percent": 35.645,
+    "before_at16_percent": 0,
+    "at8_percent": 23.438
+  },
+  "torn_sheet_31": {
+    "at16_percent": 92.19,
+    "at128_percent": 91.78,
+    "base_percent": 91.66,
+    "at32_percent": 92.19
+  },
+  "limitation": "Coverage quantizes at very small mip sizes; tiny1px/2px levels cannot preserve exact area."
+}

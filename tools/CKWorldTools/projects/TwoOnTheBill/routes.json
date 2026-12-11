@@ -1,0 +1,168 @@
+{
+  "schema": 1,
+  "cell": "SanctuaryExt",
+  "checkpoint": 0,
+  "history": {
+    "project": "ReturnRun",
+    "routes": {
+      "night-release": "ward-seal-audit",
+      "market-booking": "ivo-return-freight"
+    }
+  },
+  "intro": [
+    {
+      "activate": "UPTTBRosterRef"
+    },
+    {
+      "menu": "No confirmed assignment"
+    },
+    {
+      "observe": [
+        {
+          "path": "/stage",
+          "equals": 0
+        }
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "name": "night-release",
+      "ending": 100,
+      "steps": [
+        {
+          "activate": "UPTTBRosterRef"
+        },
+        {
+          "stage": 10
+        },
+        {
+          "talk": "Ward"
+        },
+        {
+          "menu": "Ward turns the GAZ keys around her finger. \"Seal 41 came back with your signature and mine. Now I can let the night shift release medicine without waking me. Will you and Ivo check the first lot?\"",
+          "button": "Take the two-signature release job."
+        },
+        {
+          "stage": 30
+        },
+        {
+          "talk": "Ivo"
+        },
+        {
+          "menu": "Ivo taps the blank second line. \"Ward has the keys. You checked her seal, so she trusts the number. I packed these bottles. Read me the lot off the case and I'll put my own name to it.\"",
+          "button": "Check the lot on the clinic case."
+        },
+        {
+          "stage": 50
+        },
+        {
+          "activate": "UPTTBCargoRef"
+        },
+        {
+          "observe": [
+            {
+              "path": "/stage",
+              "equals": 50
+            }
+          ]
+        },
+        {
+          "activate": "UPTTBMedicineRef"
+        },
+        {
+          "stage": 70
+        },
+        {
+          "talk": "Ward"
+        },
+        {
+          "menu": "Ward checks Ivo's lot number against yours. \"Same lot. Two people who actually saw it. If anyone asks in the night, show them this release.\"",
+          "button": "File the stock release."
+        },
+        {
+          "stage": 100
+        },
+        {
+          "item": "UPTTBRelease",
+          "owner": "Player",
+          "count": 1
+        },
+        {
+          "item": "UPTTBBerth",
+          "owner": "Player",
+          "count": 0
+        }
+      ]
+    },
+    {
+      "name": "market-booking",
+      "ending": 110,
+      "steps": [
+        {
+          "activate": "UPTTBRosterRef"
+        },
+        {
+          "stage": 20
+        },
+        {
+          "talk": "Ivo"
+        },
+        {
+          "menu": "Ivo lays the GAZ keys beside your freight voucher. \"That empty case you brought back paid the first inch of my debt. The market wants the whole bed tomorrow. Help me write a contract that leaves room for the clinic?\"",
+          "button": "Take the market freight contract."
+        },
+        {
+          "stage": 40
+        },
+        {
+          "talk": "Ward"
+        },
+        {
+          "menu": "Ward measures a space with her hands. \"I left Ivo the keys, and you got his first crate home. He can sell the rest of the bed. Mark one berth for medicine before I put my name on his contract.\"",
+          "button": "Reserve the clinic berth."
+        },
+        {
+          "stage": 60
+        },
+        {
+          "activate": "UPTTBMedicineRef"
+        },
+        {
+          "observe": [
+            {
+              "path": "/stage",
+              "equals": 60
+            }
+          ]
+        },
+        {
+          "activate": "UPTTBCargoRef"
+        },
+        {
+          "stage": 80
+        },
+        {
+          "talk": "Ivo"
+        },
+        {
+          "menu": "Ivo crosses one berth off the market's copy. \"One space they haven't bought. If Ward has medicine to send, she can send it. Here, keep the signed copy.\"",
+          "button": "Countersign the freight contract."
+        },
+        {
+          "stage": 110
+        },
+        {
+          "item": "UPTTBRelease",
+          "owner": "Player",
+          "count": 0
+        },
+        {
+          "item": "UPTTBBerth",
+          "owner": "Player",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

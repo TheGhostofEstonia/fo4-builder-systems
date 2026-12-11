@@ -1,0 +1,34 @@
+[
+ {
+  "file": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\DumpTruck\\Before_Dump_Weathering.blend",
+  "before_mb": 131.92,
+  "status": "cleaned",
+  "externalised": 0,
+  "purged": 341,
+  "after_mb": 52.06
+ },
+ {
+  "file": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\FuelTanker\\Before_Tanker_Weathering.blend",
+  "before_mb": 80.0,
+  "status": "cleaned",
+  "externalised": 0,
+  "purged": 104,
+  "after_mb": 51.51
+ },
+ {
+  "file": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\GarbageTruck\\Before_Garbage_Weathering.blend",
+  "before_mb": 312.62,
+  "status": "cleaned",
+  "externalised": 0,
+  "purged": 584,
+  "after_mb": 53.25
+ },
+ {
+  "file": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\LoggingTrailer\\Truck_Logging_Rebuilt.blend",
+  "before_mb": 80.07,
+  "status": "cleaned",
+  "externalised": 0,
+  "purged": 8,
+  "after_mb": 74.01
+ }
+]

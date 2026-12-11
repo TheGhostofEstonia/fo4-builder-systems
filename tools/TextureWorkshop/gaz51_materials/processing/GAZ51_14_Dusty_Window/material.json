@@ -1,0 +1,80 @@
+{
+  "id": "14",
+  "slug": "GAZ51_14_Dusty_Window",
+  "family": "glass",
+  "roughness_base": 0.14,
+  "relief_amplitude_m": 2.5e-05,
+  "physical_tile_size_m": 0.5,
+  "use": "Separate window material with alpha blending",
+  "subject": "Very subtle dirt-only appearance for old clear vehicle window glass: neutral pale gray with faint dusty deposits and extremely fine scratches, nearly uniform translucent-looking base tone, no reflections, scenery, highlights, frame or cracks.",
+  "opacity_mode": "BLEND",
+  "two_sided": true,
+  "emittance_multiplier": 0,
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "delivered_dimensions": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "prompt": "Use case: photorealistic-natural. Asset: one seamless square 2048x2048 basecolor texture for painting a vintage GAZ truck. Very subtle dirt-only appearance for old clear vehicle window glass: neutral pale gray with faint dusty deposits and extremely fine scratches, nearly uniform translucent-looking base tone, no reflections, scenery, highlights, frame or cracks. Straight-on orthographic close surface scan, fills every edge, even flat neutral diffuse illumination, no directional shadows, no reflections or baked highlights, no perspective. No objects, truck shape, hardware, bolts, text, watermarks, borders or collage. Physically plausible detailed surface. Seamlessly repeatable edges. Color map only.",
+  "map_method": {
+    "method": "Material-aware artistic estimates, not measured PBR or photogrammetry.",
+    "normal_convention": "DirectX tangent normals: X right, Y down; BC5 RG with positive reconstructed Z.",
+    "height_range_m": [
+      -5.399858764576493e-07,
+      4.0404962931006594e-08
+    ],
+    "normal_min_z": 0.9999997615814209,
+    "roughness_range": [
+      0.1410374641418457,
+      0.19326701760292053
+    ],
+    "specular_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      0.13412784039974213,
+      0.21483245491981506
+    ]
+  },
+  "runtime_files": [
+    {
+      "file": "gaz51_14_dusty_window_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "b2bb9229c218756be5a018a24f41598a9b121489e216fd8e7766c640464ba0ad"
+    },
+    {
+      "file": "gaz51_14_dusty_window_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "6241a5fbdf726a3f1a9915e72b38c8ea965aa475caa7a09237004b20eee2f85a"
+    },
+    {
+      "file": "gaz51_14_dusty_window_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "58037fbf17f5050514efb9270f07accae3b7bbaefc7bd83108df5d8eb445d3d5"
+    }
+  ]
+}

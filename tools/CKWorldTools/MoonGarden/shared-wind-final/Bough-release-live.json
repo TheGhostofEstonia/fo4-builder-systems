@@ -1,0 +1,103 @@
+{
+  "camera": [
+    479,
+    -679,
+    38,
+    322,
+    0
+  ],
+  "duration": 7.0,
+  "stills": [
+    {
+      "frame": "Bough-release-044",
+      "event": 4,
+      "phase": 0.298505,
+      "uptimeMs": 83264640
+    },
+    {
+      "frame": "Bough-release-070",
+      "event": 4,
+      "phase": 0.75327,
+      "uptimeMs": 83265093
+    },
+    {
+      "frame": "Bough-release-095",
+      "event": 4,
+      "phase": 0.965008,
+      "uptimeMs": 83265296
+    },
+    {
+      "frame": "Bough-release-120",
+      "event": 4,
+      "phase": 1.17733,
+      "uptimeMs": 83265515
+    },
+    {
+      "frame": "Bough-release-145",
+      "event": 4,
+      "phase": 1.41813,
+      "uptimeMs": 83265750
+    },
+    {
+      "frame": "Bough-release-170",
+      "event": 4,
+      "phase": 1.63043,
+      "uptimeMs": 83265968
+    },
+    {
+      "frame": "Bough-release-195",
+      "event": 4,
+      "phase": 1.87035,
+      "uptimeMs": 83266203
+    },
+    {
+      "frame": "Bough-release-220",
+      "event": 4,
+      "phase": 2.08207,
+      "uptimeMs": 83266421
+    },
+    {
+      "frame": "Bough-release-245",
+      "event": 4,
+      "phase": 2.50668,
+      "uptimeMs": 83266843
+    },
+    {
+      "frame": "Bough-release-275",
+      "event": 4,
+      "phase": 2.71814,
+      "uptimeMs": 83267062
+    },
+    {
+      "frame": "Bough-release-300",
+      "event": 4,
+      "phase": 2.95976,
+      "uptimeMs": 83267296
+    },
+    {
+      "frame": "Bough-release-340",
+      "event": 4,
+      "phase": 3.38602,
+      "uptimeMs": 83267718
+    },
+    {
+      "frame": "Bough-release-390",
+      "event": 4,
+      "phase": 3.87025,
+      "uptimeMs": 83268203
+    },
+    {
+      "frame": "Bough-release-434",
+      "event": 4,
+      "phase": 4.29717,
+      "uptimeMs": 83268640
+    },
+    {
+      "frame": "Bough-release-484",
+      "event": 4,
+      "phase": 5.02456,
+      "uptimeMs": 83269359
+    }
+  ],
+  "event": 4
+}

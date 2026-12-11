@@ -1,0 +1,66 @@
+{
+  "label": "Moon Garden",
+  "state": "installed",
+  "files": [
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\MoonGarden.esp",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-164245-de7fcc5f\\0.before",
+      "before_sha256": "927eafdfbbedf0d6246235f948347d4835f04869725681691e6463458d2a19a9",
+      "after_sha256": "a6d8cb3f7b542be4ec5243c5f5d500632ca433a96c064ecabcede6f1efc8c263"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\MoonGarden\\LunarSilk.dds",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-164245-de7fcc5f\\1.before",
+      "before_sha256": "c92271d8ab58315a52546ac1f001c428d4af2dec2cfd79471fb71cfb286f085f",
+      "after_sha256": "908731324eff80e4b2876772cd33974c85be38c0e45e5ba27973f3da8238c26a"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\MoonGarden\\MirrorBase.dds",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "f5a09177b12c1889f37396fe5340afc6addd27166c7509cc9573c6678651c718"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\MoonGarden\\MirrorMask.dds",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "64f7d57a5ed73a5ca8f39a5721f5e8e9e9fa288158a7c324324572c39f1dd294"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\MoonGarden\\MoonReflection.dds",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-164245-de7fcc5f\\4.before",
+      "before_sha256": "2a86abe423161931c9482c04a4501f29cc8fd85dac4bfbdb144ac5d207ffb54e",
+      "after_sha256": "b4d881d5803499a9266b9432444e7f720d16494787144a081d49324b057eb9d9"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\MoonGarden\\StreamMirror.dds",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "5bdc8a84bf923df119978794d018c7040e3bf1a009ebe12bf0b234f3e3e7e5d8"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\MoonGarden\\WaterRipple.dds",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "d323415f53c840a060cb657295b1a38d7d8b028b9f9adf9a38212e13603fb7b3"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\MoonGarden\\StreamReflection.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "9ed15a19987adcb94fa59e36eda5f2c45ba26fa84a76711430bc28bab78ae426"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\F4SE\\Plugins\\MoonGardenRuntime.dll",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "77342f2672519f2a5a661504cf67502378a497206c562c37400e9c7c0262f0bd"
+    },
+    {
+      "path": "C:\\Users\\taavi\\AppData\\Local\\Fallout4\\loadorder.txt",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\MoonGarden\\installs\\20261205-164245-de7fcc5f\\9.before",
+      "before_sha256": "4519bac25c1a1f9eab6dcfbfc572b89f217635568b726c8d965c8c606aa6d15e",
+      "after_sha256": "55589465a7bba61520deca3bad8bfc9f1b8b1707fb514253ccb650426c914d5c"
+    }
+  ]
+}

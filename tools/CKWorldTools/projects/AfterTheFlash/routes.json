@@ -1,0 +1,242 @@
+{
+  "schema": 1,
+  "cell": "UPTAssetTest",
+  "checkpoint": 10,
+  "intro": [
+    {
+      "activate": "UPTAFInspectionRef"
+    },
+    {
+      "stage": 10
+    },
+    {
+      "observe": [
+        {
+          "path": "/objectives/10/displayed",
+          "equals": true
+        }
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "name": "controlled-shutdown",
+      "ending": 100,
+      "steps": [
+        {
+          "use_alias": "IgnitionConsole"
+        },
+        {
+          "use_alias": "FireShutoff"
+        },
+        {
+          "stage": 20
+        },
+        {
+          "observe": [
+            {
+              "path": "/stage",
+              "equals": 20
+            },
+            {
+              "path": "/stages/30",
+              "equals": false
+            },
+            {
+              "path": "/objectives/10/completed",
+              "equals": true
+            },
+            {
+              "path": "/objectives/20/displayed",
+              "equals": true
+            },
+            {
+              "path": "/objectives/30/displayed",
+              "equals": false
+            }
+          ]
+        },
+        {
+          "reload_stage": 20
+        },
+        {
+          "observe": [
+            {
+              "path": "/stage",
+              "equals": 20
+            },
+            {
+              "path": "/stages/30",
+              "equals": false
+            },
+            {
+              "path": "/objectives/10/completed",
+              "equals": true
+            },
+            {
+              "path": "/objectives/20/displayed",
+              "equals": true
+            },
+            {
+              "path": "/objectives/30/displayed",
+              "equals": false
+            }
+          ]
+        },
+        {
+          "activate": "UPTAFCaseRef"
+        },
+        {
+          "observe": [
+            {
+              "path": "/stage",
+              "equals": 20
+            },
+            {
+              "path": "/stages/30",
+              "equals": false
+            },
+            {
+              "path": "/objectives/10/completed",
+              "equals": true
+            },
+            {
+              "path": "/objectives/20/displayed",
+              "equals": true
+            },
+            {
+              "path": "/objectives/30/displayed",
+              "equals": false
+            }
+          ]
+        },
+        {
+          "activate": "UPTAFGaugeRef"
+        },
+        {
+          "stage": 100
+        },
+        {
+          "observe": [
+            {
+              "path": "/objectives/20/completed",
+              "equals": true
+            },
+            {
+              "path": "/stages/30",
+              "equals": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "blowout-inspection",
+      "ending": 110,
+      "steps": [
+        {
+          "use_alias": "IgnitionConsole"
+        },
+        {
+          "stage": 30
+        },
+        {
+          "observe": [
+            {
+              "path": "/stage",
+              "equals": 30
+            },
+            {
+              "path": "/stages/20",
+              "equals": false
+            },
+            {
+              "path": "/objectives/10/completed",
+              "equals": true
+            },
+            {
+              "path": "/objectives/30/displayed",
+              "equals": true
+            },
+            {
+              "path": "/objectives/20/displayed",
+              "equals": false
+            }
+          ]
+        },
+        {
+          "reload_stage": 30
+        },
+        {
+          "observe": [
+            {
+              "path": "/stage",
+              "equals": 30
+            },
+            {
+              "path": "/stages/20",
+              "equals": false
+            },
+            {
+              "path": "/objectives/10/completed",
+              "equals": true
+            },
+            {
+              "path": "/objectives/30/displayed",
+              "equals": true
+            },
+            {
+              "path": "/objectives/20/displayed",
+              "equals": false
+            }
+          ]
+        },
+        {
+          "activate": "UPTAFGaugeRef"
+        },
+        {
+          "observe": [
+            {
+              "path": "/stage",
+              "equals": 30
+            },
+            {
+              "path": "/stages/20",
+              "equals": false
+            },
+            {
+              "path": "/objectives/10/completed",
+              "equals": true
+            },
+            {
+              "path": "/objectives/30/displayed",
+              "equals": true
+            },
+            {
+              "path": "/objectives/20/displayed",
+              "equals": false
+            }
+          ]
+        },
+        {
+          "activate": "UPTAFCaseRef"
+        },
+        {
+          "stage": 110
+        },
+        {
+          "observe": [
+            {
+              "path": "/objectives/30/completed",
+              "equals": true
+            },
+            {
+              "path": "/stages/20",
+              "equals": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

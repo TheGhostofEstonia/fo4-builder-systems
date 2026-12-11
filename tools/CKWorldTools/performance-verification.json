@@ -1,0 +1,315 @@
+{
+  "created": "2026-10-27T00:05:19.689879+02:00",
+  "version": 2,
+  "status": "desktop_automation_interaction_isolated_smooth_workflow_verified",
+  "native_dll_sha256": "5bae9c0111a528c516eb7ea0847546b1889849941ce07c8f4359ef88a3909cb5",
+  "launcher_sha256": "600cace8e5f35b0e677ed8fd09cd52f50e12b6a6ea4e2692961a32552dc87a49",
+  "runtime_bridge": {
+    "pid": 14148,
+    "bridge_plugin_version": 2,
+    "scale_clamp_hundredths": 10000,
+    "scale_patch_active": true
+  },
+  "checks": {
+    "python_tests_passed": 15,
+    "scale_guard_test_passed": true,
+    "bridge_lifecycle_test_passed": true,
+    "idle_repeated_discovery_scans": 0,
+    "foreign_thread_controls_rejected": true,
+    "bootstrap_retry_event_test_passed": true,
+    "launcher_owned_workspace_test_passed": true,
+    "detached_manual_diagnostic_smoke_test_passed": true,
+    "launcher_live_attach_exit_code": 0,
+    "loaded_idle_30_seconds": {
+      "samples": 115,
+      "failed_pings": 0,
+      "maximum_ping_ms": 0.0,
+      "duration_s": 29.922
+    },
+    "probe_snapshot_self_test_passed": true,
+    "probe_self_test_capture_us": [
+      51.9,
+      51.8,
+      52.8,
+      61.0,
+      45.9
+    ]
+  },
+  "changes": [
+    "Replaced 500ms UI polling with deferred dialog events",
+    "Added same-thread and spinner-class guards",
+    "Retained CRT thread notifications with /MT",
+    "Serialized bootstrap and retained event safely",
+    "Launcher waits for workspace and serializes starts",
+    "Disabled duplicate per-line CKPE file logging",
+    "Launcher recognizes CKPE owned top-level panes as well as docked children; cold-start timeout extended"
+  ],
+  "rejected_experiments": [
+    "Screenshots alone did not eliminate UIA stalls",
+    "Disabling dark theme did not eliminate UIA stalls; restored original theme",
+    "Controlled UiaDisconnectAllProviders attempt timed out; not integrated into launcher or bridge"
+  ],
+  "remaining": "Specific external desktop-helper/Windows accessibility compatibility defect remains unpatched. Smooth user-operated workflow is verified with World Tools enabled and helper absent; native chooser/scale save-reopen and in-game terrain validation remain separate feature checks.",
+  "preserved": {
+    "animation_lab_unchanged": true,
+    "dark_theme_restored": true
+  },
+  "performance_samples": {
+    "baseline-master-load": {
+      "duration_s": 149.765,
+      "all_samples": {
+        "samples": 566,
+        "timeouts": 563,
+        "responsive_p95_ms": 125.0,
+        "responsive_max_ms": 125.0
+      },
+      "last_30_seconds": {
+        "samples": 116,
+        "timeouts": 116,
+        "responsive_p95_ms": null,
+        "responsive_max_ms": null
+      },
+      "sampled_stalls": 14,
+      "uiautomationcore_stacks": 5,
+      "file_io_stacks": 6
+    },
+    "baseline-plugin-load": {
+      "duration_s": 179.75,
+      "all_samples": {
+        "samples": 535,
+        "timeouts": 175,
+        "responsive_p95_ms": 109.0,
+        "responsive_max_ms": 172.0
+      },
+      "last_30_seconds": {
+        "samples": 86,
+        "timeouts": 32,
+        "responsive_p95_ms": 157.0,
+        "responsive_max_ms": 172.0
+      },
+      "sampled_stalls": 17,
+      "uiautomationcore_stacks": 14,
+      "file_io_stacks": 1
+    },
+    "baseline-startup": {
+      "duration_s": 44.844,
+      "all_samples": {
+        "samples": 177,
+        "timeouts": 165,
+        "responsive_p95_ms": 15.0,
+        "responsive_max_ms": 15.0
+      },
+      "last_30_seconds": {
+        "samples": 118,
+        "timeouts": 106,
+        "responsive_p95_ms": 15.0,
+        "responsive_max_ms": 15.0
+      },
+      "sampled_stalls": 4,
+      "uiautomationcore_stacks": 0,
+      "file_io_stacks": 3
+    },
+    "native-theme-master-load": {
+      "duration_s": 149.922,
+      "all_samples": {
+        "samples": 568,
+        "timeouts": 566,
+        "responsive_p95_ms": 31.0,
+        "responsive_max_ms": 31.0
+      },
+      "last_30_seconds": {
+        "samples": 117,
+        "timeouts": 117,
+        "responsive_p95_ms": null,
+        "responsive_max_ms": null
+      },
+      "sampled_stalls": 14,
+      "uiautomationcore_stacks": 11,
+      "file_io_stacks": 0
+    },
+    "screenshot-only-master-load": {
+      "duration_s": 149.969,
+      "all_samples": {
+        "samples": 565,
+        "timeouts": 564,
+        "responsive_p95_ms": 32.0,
+        "responsive_max_ms": 32.0
+      },
+      "last_30_seconds": {
+        "samples": 116,
+        "timeouts": 116,
+        "responsive_p95_ms": null,
+        "responsive_max_ms": null
+      },
+      "sampled_stalls": 14,
+      "uiautomationcore_stacks": 7,
+      "file_io_stacks": 2
+    },
+    "screenshot-only-startup": {
+      "duration_s": 34.891,
+      "all_samples": {
+        "samples": 134,
+        "timeouts": 0,
+        "responsive_p95_ms": 0.0,
+        "responsive_max_ms": 16.0
+      },
+      "last_30_seconds": {
+        "samples": 115,
+        "timeouts": 0,
+        "responsive_p95_ms": 0.0,
+        "responsive_max_ms": 16.0
+      },
+      "sampled_stalls": 0,
+      "uiautomationcore_stacks": 0,
+      "file_io_stacks": 0
+    }
+  },
+  "updated": "2026-10-27T14:55:12.614213+02:00",
+  "fresh_retest": {
+    "editor_pid": 20376,
+    "connected_clients": [
+      {
+        "pid": 14844,
+        "name": "codex-computer-use.exe"
+      }
+    ],
+    "connection_snapshot_hresult": 0,
+    "full_accessibility_tree_requested": false,
+    "settled_15_second_capture_failures": 0,
+    "stall_reproduced_before_plugin_load": true,
+    "native_ping_error_confirmed": 1460,
+    "etw_start": "access denied; no settings changed",
+    "loaded_editor_title": "CKWMeshDemo.esp",
+    "loaded_editor_responsiveness_capture": "diagnostics/manual-input-observation.csv",
+    "manual_input_user_answer": "Data search works; severe worldspace dropdown stutter starts after the generated worldspaces load",
+    "corrected_editor_pid": 19356,
+    "launcher_cold_start_completed": true,
+    "corrected_plugins_user_result": "Still stutters severely; user also reports stutter immediately after CK opens",
+    "corrected_editor_state": "closed; Application Hang 1002 at 09:55:42"
+  },
+  "latest_install_receipt": "install-history/20261027-093202-8cab6fdf/receipt.json",
+  "live_launcher_diagnostics": {
+    "version": 2,
+    "pid": 20376,
+    "polling_timer": false,
+    "initial_scans": 1,
+    "deferred_events": 0,
+    "dialog_scans": 3,
+    "scale_expansions": 0,
+    "world_hooks": 0
+  },
+  "dropdown_capture": {
+    "created": "2026-10-27T09:48:56.966373+02:00",
+    "duration_s": 299.891,
+    "samples": 1067,
+    "failed_pings": 699,
+    "stack_samples": 142,
+    "ui_automation_stacks": 87,
+    "file_io_stacks": 0,
+    "visibility_field": "unavailable in this first capture: GetComboBoxInfo failed, but null was recorded as closed; do not use this column as an open/closed split",
+    "scope": "Capture includes human reproduction and later attempted screenshot-based inspection; exact call attribution is unresolved",
+    "user_report": "Data search works; severe dropdown stutter starts after test worldspaces load"
+  },
+  "pending_plugin_repair": {
+    "created": "2026-10-27T09:47:38.449559+02:00",
+    "status": "installed_awaiting_fresh_editor_test",
+    "fix": "Set the world-level persistent CELL record flag 0x400",
+    "tests_passed": 15,
+    "projects": [
+      {
+        "id": "CKWHeightDemo",
+        "target": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\CKWHeightDemo.esp",
+        "before_sha256": "74251f6e8a5206d4c8d33797b710bee61408998227f11d40b9d14d2d97681e08",
+        "after_sha256": "0833ee4860b9c1079857e621e67ee4a4d7091077f7638cfd8bdff0fb41dc2974",
+        "plan": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWHeightDemo\\staging\\20261027-094738-76b510\\plan.json",
+        "changes": [
+          {
+            "offset": 464,
+            "before": 0,
+            "after": 4
+          }
+        ],
+        "persistent_cell": "0x1000801",
+        "validated_worlds": 1,
+        "installation": {
+          "receipt": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\install-history\\20261027-095107-9c35939f\\receipt.json",
+          "command": "cow CKWHeightDemo 0 0",
+          "gameplay_verified": false
+        },
+        "installed_hash_verified": true
+      },
+      {
+        "id": "CKWMeshDemo",
+        "target": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\CKWMeshDemo.esp",
+        "before_sha256": "23c0965dd9c3e55a93a42b75ecff981bf495cc0ba80aa380dd14bc9fc5f7db7f",
+        "after_sha256": "0565e563d8b9136b06f38b02974dd00981498a42b43314152777818e301b6201",
+        "plan": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWMeshDemo\\staging\\20261027-094739-3e15eb\\plan.json",
+        "changes": [
+          {
+            "offset": 3924,
+            "before": 0,
+            "after": 4
+          }
+        ],
+        "persistent_cell": "0x1000801",
+        "validated_worlds": 1,
+        "installation": {
+          "receipt": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\install-history\\20261027-095107-32b0b101\\receipt.json",
+          "command": "cow CKWMeshDemo 0 0",
+          "gameplay_verified": false
+        },
+        "installed_hash_verified": true
+      }
+    ],
+    "installed_at": "2026-10-27T09:51:07.745304+02:00"
+  },
+  "standalone_isolation_script": "manual_isolation.py",
+  "standalone_isolation_validation": "syntax and process-state preflight passed; actual helper-free comparison requires user to quit Codex",
+  "isolation_baseline": {
+    "created": "2026-10-27T14:46:38.855161+02:00",
+    "source": "Tools\\CKWorldTools\\diagnostics\\isolated-20261027-143423-23d6d2\\result.json",
+    "baseline_user_result": "smooth",
+    "helper_absent_at_baseline_checks": true,
+    "bridge_phase_executed": false,
+    "editor_exit_code": 0,
+    "limitation": "Only baseline completed; response count includes startup/loading, not a frame-rate measurement."
+  },
+  "isolation_conclusion": {
+    "created": "2026-10-27T14:55:12.614213+02:00",
+    "status": "smooth_manual_workflow_verified_with_worldtools_and_codex_open",
+    "baseline": {
+      "created": "2026-10-27T14:46:38.855161+02:00",
+      "source": "Tools\\CKWorldTools\\diagnostics\\isolated-20261027-143423-23d6d2\\result.json",
+      "baseline_user_result": "smooth",
+      "helper_absent_at_baseline_checks": true,
+      "bridge_phase_executed": false,
+      "editor_exit_code": 0,
+      "limitation": "Only baseline completed; response count includes startup/loading, not a frame-rate measurement."
+    },
+    "worldtools_live_snapshot": {
+      "CapturedAt": "2026-10-27T14:51:09.5877676+02:00",
+      "EditorPID": 78484,
+      "MainWindowTitle": "Creation Kit Fallout 4 [v1.11.137.0] 64-bit",
+      "BridgeLoaded": true,
+      "UIAutomationCoreLoaded": false,
+      "ComputerUseHelpers": [],
+      "Method": "Process metadata only; no desktop-control or accessibility requests"
+    },
+    "worldtools_user_confirmation": {
+      "CapturedAt": "2026-10-27T14:55:11.9105819+02:00",
+      "Editors": [],
+      "Helpers": [],
+      "UserResult": "Still smooth",
+      "LastLiveEvidence": "isolated-worldtools-live-evidence.json",
+      "Note": "The tested editor has closed; retained live module snapshot predates this final state check."
+    },
+    "comparison_scope": "Follow-up is a separate fresh CK session because the baseline editor closed; not a same-process A/B test. The retained live snapshot predates the final confirmation; editor has now closed.",
+    "assessment": "Strong evidence for a desktop-automation/accessibility interaction. The earlier periodic stack collector was also an observer-overhead confounder. The exact underlying compatibility defect is not identified.",
+    "stable_workflow": "Use normal World Tools launcher and file/CLI pipeline operations. Keep the computer-use helper stopped while CK is in use; Codex text/tool work can remain open as in the successful follow-up.",
+    "response_capture": {
+      "samples": 1282,
+      "duration_s": 339.734,
+      "limitation": "Includes startup/plugin load. Response pings do not certify dropdown frame rate."
+    }
+  }
+}

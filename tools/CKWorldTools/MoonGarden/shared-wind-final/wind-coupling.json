@@ -1,0 +1,21 @@
+{
+  "Cherry": {
+    "node": "Bough02",
+    "localReference": 2374,
+    "samples": 251,
+    "calmSamples": 209,
+    "crestSamples": 13,
+    "crestMinusCalmDownwind": 0.04722,
+    "correlationWithSharedStrength": 0.9234
+  },
+  "Flower": {
+    "node": "WindFlower01",
+    "localReference": 23681,
+    "samples": 251,
+    "calmSamples": 209,
+    "crestSamples": 12,
+    "crestMinusCalmDownwind": 3.42199,
+    "correlationWithSharedStrength": 0.9935
+  },
+  "passed": true
+}

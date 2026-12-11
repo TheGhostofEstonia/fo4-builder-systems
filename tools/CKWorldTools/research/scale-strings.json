@@ -1,0 +1,1994 @@
+{
+  "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\CreationKit.exe",
+  "sha256": "222fd0aad949e76721d85c922ae508ada6816ba2f3e1fc11647c7239c24c2e13",
+  "strings": [
+    {
+      "offset": "0x2f8e4b8",
+      "text": "bhkConvert:: HK2NINS() - Conversion assumes uniform scale."
+    },
+    {
+      "offset": "0x2f8e950",
+      "text": "Bad scale coming from bone %s on animation %s"
+    },
+    {
+      "offset": "0x2f8e9f8",
+      "text": "Bad scale in root motion on animation %s"
+    },
+    {
+      "offset": "0x2f94430",
+      "text": "Scale"
+    },
+    {
+      "offset": "0x2fa2cf0",
+      "text": "We currently only support the hknpShapeTypes capsule and scaled convex for dismemberment pre-calculations. %s on \"%s\" is using something else (%u)."
+    },
+    {
+      "offset": "0x2fac148",
+      "text": "iLootJoyLvlsPerTierScaledOffset"
+    },
+    {
+      "offset": "0x2fbe1c0",
+      "text": "Output scales for all references to selected objects?"
+    },
+    {
+      "offset": "0x2fbe200",
+      "text": "ReferenceScales.txt"
+    },
+    {
+      "offset": "0x2fc0cd8",
+      "text": "fMouseScale:General"
+    },
+    {
+      "offset": "0x2fc0cf0",
+      "text": "fMinMouseScale:General"
+    },
+    {
+      "offset": "0x2fc1d50",
+      "text": "Scale a light's fade distance"
+    },
+    {
+      "offset": "0x2fc1da0",
+      "text": "Scale a light's FOV"
+    },
+    {
+      "offset": "0x2fc1e40",
+      "text": "Scale a reference"
+    },
+    {
+      "offset": "0x2fc1fe8",
+      "text": "Enter scale manipulation mode"
+    },
+    {
+      "offset": "0x2fc2010",
+      "text": "HKFunc_SetManipulationModeScale"
+    },
+    {
+      "offset": "0x2fc3720",
+      "text": "Scale brush"
+    },
+    {
+      "offset": "0x2fc3730",
+      "text": "HKFunc_ScaleBrush"
+    },
+    {
+      "offset": "0x2fc63b8",
+      "text": "fPrimitiveScaleFactor:General"
+    },
+    {
+      "offset": "0x2fc7388",
+      "text": "Reset scale"
+    },
+    {
+      "offset": "0x2fc7398",
+      "text": "HKFunc_ResetReferenceScale"
+    },
+    {
+      "offset": "0x2fc8ad8",
+      "text": "Meshes\\ScaleGizmo.NIF"
+    },
+    {
+      "offset": "0x2fdf881",
+      "text": " Scaleform"
+    },
+    {
+      "offset": "0x30047d0",
+      "text": "TimeScale"
+    },
+    {
+      "offset": "0x3016e64",
+      "text": "fScale"
+    },
+    {
+      "offset": "0x3018c20",
+      "text": " Scale %.1f"
+    },
+    {
+      "offset": "0x3018eb8",
+      "text": "Scaled Convex Shape"
+    },
+    {
+      "offset": "0x3019078",
+      "text": "Instance Scale"
+    },
+    {
+      "offset": "0x3021e98",
+      "text": "Mod Player Explosion Scale"
+    },
+    {
+      "offset": "0x3032af0",
+      "text": "Actors with this keyword will scale their custom character controller shape."
+    },
+    {
+      "offset": "0x3032b50",
+      "text": "ScaleCustomCharController_DO"
+    },
+    {
+      "offset": "0x3036de8",
+      "text": "getbonebasescales"
+    },
+    {
+      "offset": "0x3036e00",
+      "text": "putbonebasescales"
+    },
+    {
+      "offset": "0x303b380",
+      "text": "Invalid chunk -- BSMS_ID hit when not reading base scales or modifiers."
+    },
+    {
+      "offset": "0x303cb20",
+      "text": "Meshes\\Actors\\Character\\CharacterAssets\\%sBoneScales%s%s.txt"
+    },
+    {
+      "offset": "0x30464b8",
+      "text": "Keyword: Scale Actor To 1.0"
+    },
+    {
+      "offset": "0x3046b20",
+      "text": "Keyword - Armor Material Dragonscale"
+    },
+    {
+      "offset": "0x3046db8",
+      "text": "Keyword - Armor Material Scaled"
+    },
+    {
+      "offset": "0x3061fa0",
+      "text": "SetSSRRayStepScale"
+    },
+    {
+      "offset": "0x3061fc0",
+      "text": "Set ray step scale of Screen Space Reflections : default 8"
+    },
+    {
+      "offset": "0x30636a8",
+      "text": "GetScale"
+    },
+    {
+      "offset": "0x3065780",
+      "text": "SetScale"
+    },
+    {
+      "offset": "0x3065790",
+      "text": "Set the scale of an object"
+    },
+    {
+      "offset": "0x30657b0",
+      "text": "ModScale"
+    },
+    {
+      "offset": "0x30657c0",
+      "text": "Modify the scale of an object"
+    },
+    {
+      "offset": "0x307f700",
+      "text": "%s has a scale of 0.  Change it in the editor."
+    },
+    {
+      "offset": "0x307f7f8",
+      "text": "Invalid scale found on BSModelDB copy of file '%s' (%08X)"
+    },
+    {
+      "offset": "0x307f840",
+      "text": "Invalid scale found on BSModelDB copy of file '%s'"
+    },
+    {
+      "offset": "0x30821e8",
+      "text": "fPropModScaleArmofWeight"
+    },
+    {
+      "offset": "0x3082238",
+      "text": "fPropModScaleArmouiValue"
+    },
+    {
+      "offset": "0x3082288",
+      "text": "fPropModScaleArmouiHealth"
+    },
+    {
+      "offset": "0x30822d8",
+      "text": "fPropModScaleArmousRating"
+    },
+    {
+      "offset": "0x3082328",
+      "text": "fPropModScaleArmousIndex"
+    },
+    {
+      "offset": "0x3082378",
+      "text": "fPropModScaleArmofColorRemappingIndex"
+    },
+    {
+      "offset": "0x308a500",
+      "text": "fPropModScaleWeapfSpeed"
+    },
+    {
+      "offset": "0x308a548",
+      "text": "fPropModScaleWeapfReloadSpeed"
+    },
+    {
+      "offset": "0x308a598",
+      "text": "fPropModScaleWeapfReach"
+    },
+    {
+      "offset": "0x308a5d8",
+      "text": "fPropModScaleWeapfMinRange"
+    },
+    {
+      "offset": "0x308a618",
+      "text": "fPropModScaleWeapfMaxRange"
+    },
+    {
+      "offset": "0x308a660",
+      "text": "fPropModScaleWeapfAttackDelaySec"
+    },
+    {
+      "offset": "0x308a6d0",
+      "text": "fPropModScaleWeapfDamageToWeaponMult"
+    },
+    {
+      "offset": "0x308a750",
+      "text": "fPropModScaleWeapfOutOfRangeDamageMult"
+    },
+    {
+      "offset": "0x308a7a8",
+      "text": "fPropModScaleWeapfSecondaryDamage"
+    },
+    {
+      "offset": "0x308a800",
+      "text": "fPropModScaleWeapfCriticalChargeBonus"
+    },
+    {
+      "offset": "0x308a868",
+      "text": "fPropModScaleWeapeHitBehavior"
+    },
+    {
+      "offset": "0x308a8b8",
+      "text": "fPropModScaleWeapusRank"
+    },
+    {
+      "offset": "0x308a918",
+      "text": "fPropModScaleWeapusAmmoCapacity"
+    },
+    {
+      "offset": "0x308a970",
+      "text": "fPropModScaleWeapfCriticalDamageMult"
+    },
+    {
+      "offset": "0x308a9c8",
+      "text": "fPropModScaleWeapeType"
+    },
+    {
+      "offset": "0x308aa28",
+      "text": "fPropModScaleWeapusAttackDamage"
+    },
+    {
+      "offset": "0x308aa70",
+      "text": "fPropModScaleWeapuiValue"
+    },
+    {
+      "offset": "0x308aab0",
+      "text": "fPropModScaleWeapfWeight"
+    },
+    {
+      "offset": "0x308ab00",
+      "text": "fPropModScaleWeapfAimModelMinConeDegrees"
+    },
+    {
+      "offset": "0x308ab68",
+      "text": "fPropModScaleWeapfAimModelMaxConeDegrees"
+    },
+    {
+      "offset": "0x308abd8",
+      "text": "fPropModScaleWeapfAimModelConeIncreasePerShot"
+    },
+    {
+      "offset": "0x308ac48",
+      "text": "fPropModScaleWeapfAimModelConeDecreasePerSec"
+    },
+    {
+      "offset": "0x308acb8",
+      "text": "fPropModScaleWeapuAimModelConeDecreaseDelayMs"
+    },
+    {
+      "offset": "0x308ad28",
+      "text": "fPropModScaleWeapfAimModelConeSneakMultiplier"
+    },
+    {
+      "offset": "0x308ada0",
+      "text": "fPropModScaleWeapfAimModelRecoilDiminishSpringForce"
+    },
+    {
+      "offset": "0x308ae20",
+      "text": "fPropModScaleWeapfAimModelRecoilDiminishSightsMult"
+    },
+    {
+      "offset": "0x308ae98",
+      "text": "fPropModScaleWeapfAimModelRecoilMaxDegPerShot"
+    },
+    {
+      "offset": "0x308af08",
+      "text": "fPropModScaleWeapfAimModelRecoilMinDegPerShot"
+    },
+    {
+      "offset": "0x308af70",
+      "text": "fPropModScaleWeapfAimModelRecoilHipMult"
+    },
+    {
+      "offset": "0x308afd8",
+      "text": "fPropModScaleWeapuAimModelRecoilShotsForRunaway"
+    },
+    {
+      "offset": "0x308b048",
+      "text": "fPropModScaleWeapfAimModelRecoilArcDeg"
+    },
+    {
+      "offset": "0x308b0b0",
+      "text": "fPropModScaleWeapfAimModelRecoilArcRotateDeg"
+    },
+    {
+      "offset": "0x308b128",
+      "text": "fPropModScaleWeapfAimModelConeIronSightsMultiplier"
+    },
+    {
+      "offset": "0x308b198",
+      "text": "fPropModScaleWeapfAimModelBaseStability"
+    },
+    {
+      "offset": "0x308b1f8",
+      "text": "fPropModScaleWeapfFOVMult"
+    },
+    {
+      "offset": "0x308b240",
+      "text": "fPropModScaleWeapfFireSeconds"
+    },
+    {
+      "offset": "0x308b2a0",
+      "text": "fPropModScaleWeapfSightedTransitionSeconds"
+    },
+    {
+      "offset": "0x308b318",
+      "text": "fPropModScaleWeapcNumProjectiles"
+    },
+    {
+      "offset": "0x308b378",
+      "text": "fPropModScaleWeappAttackSound"
+    },
+    {
+      "offset": "0x308b3e0",
+      "text": "fPropModScaleWeappAttackSound2D"
+    },
+    {
+      "offset": "0x308b440",
+      "text": "fPropModScaleWeappAttackLoop"
+    },
+    {
+      "offset": "0x308b4a8",
+      "text": "fPropModScaleWeappAttackFailSound"
+    },
+    {
+      "offset": "0x308b500",
+      "text": "fPropModScaleWeappIdleSound"
+    },
+    {
+      "offset": "0x308b560",
+      "text": "fPropModScaleWeappEquipSound"
+    },
+    {
+      "offset": "0x308b5c0",
+      "text": "fPropModScaleWeappUnEquipSound"
+    },
+    {
+      "offset": "0x308b628",
+      "text": "fPropModScaleWeappFastEquipSound"
+    },
+    {
+      "offset": "0x308b678",
+      "text": "fPropModScaleWeappImpactDataSet"
+    },
+    {
+      "offset": "0x308b720",
+      "text": "fPropModScaleWeappAmmo"
+    },
+    {
+      "offset": "0x308b780",
+      "text": "fPropModScaleWeappNPCAddAmmoList"
+    },
+    {
+      "offset": "0x308b7d8",
+      "text": "fPropModScaleWeappEquipSlot"
+    },
+    {
+      "offset": "0x308b830",
+      "text": "fPropModScaleWeappEffect"
+    },
+    {
+      "offset": "0x308b878",
+      "text": "fPropModScaleWeapeSoundLevel"
+    },
+    {
+      "offset": "0x308b8f0",
+      "text": "fPropModScaleWeapfSoundLevelMult"
+    },
+    {
+      "offset": "0x308b940",
+      "text": "fPropModScaleWeapcAccuracyBonus"
+    },
+    {
+      "offset": "0x308b9a8",
+      "text": "fPropModScaleWeapfAttackSeconds"
+    },
+    {
+      "offset": "0x308ba00",
+      "text": "fPropModScaleWeapfAttackActionPointCost"
+    },
+    {
+      "offset": "0x308ba58",
+      "text": "fPropModScaleWeapfFullPowerSeconds"
+    },
+    {
+      "offset": "0x308bab0",
+      "text": "fPropModScaleWeapfMinPowerPerShot"
+    },
+    {
+      "offset": "0x308bb10",
+      "text": "fPropModScaleWeapeStaggerValue"
+    },
+    {
+      "offset": "0x308bb68",
+      "text": "fPropModScaleWeapfColorRemappingIndex"
+    },
+    {
+      "offset": "0x3097f30",
+      "text": "Cannot scale"
+    },
+    {
+      "offset": "0x30a0570",
+      "text": "Scale mismatch"
+    },
+    {
+      "offset": "0x30a2650",
+      "text": "The reference's scale"
+    },
+    {
+      "offset": "0x30a4358",
+      "text": "fWaterCurrentMarkerScale:General"
+    },
+    {
+      "offset": "0x30a471b",
+      "text": "Scale"
+    },
+    {
+      "offset": "0x30a6768",
+      "text": "FogColorScales"
+    },
+    {
+      "offset": "0x30b4620",
+      "text": "fSunMinimumGlareScale"
+    },
+    {
+      "offset": "0x30b46d8",
+      "text": "fSunShadowScale"
+    },
+    {
+      "offset": "0x30b6c20",
+      "text": "fFurnitureScaleAnimDurationNPC"
+    },
+    {
+      "offset": "0x30b6c48",
+      "text": "fFurnitureScaleAnimDurationPlayer"
+    },
+    {
+      "offset": "0x30b8d80",
+      "text": "fBribeScale"
+    },
+    {
+      "offset": "0x30bed28",
+      "text": "fCombatChargingTargetMovedRepathScale"
+    },
+    {
+      "offset": "0x30ca5b8",
+      "text": "fBloodSplatterFlareOffsetScale"
+    },
+    {
+      "offset": "0x30cb288",
+      "text": "fCombatDamageScale"
+    },
+    {
+      "offset": "0x30d0ef8",
+      "text": "fProjectileCollisionImpulseScale"
+    },
+    {
+      "offset": "0x30d1248",
+      "text": "fWeaponClutterKnockBipedScale"
+    },
+    {
+      "offset": "0x30d2ec0",
+      "text": "iPersuasionBribeScale"
+    },
+    {
+      "offset": "0x30d2f20",
+      "text": "iPersuasionDemandScale"
+    },
+    {
+      "offset": "0x30d3448",
+      "text": "fSplashScale1"
+    },
+    {
+      "offset": "0x30d3458",
+      "text": "fSplashScale2"
+    },
+    {
+      "offset": "0x30d3468",
+      "text": "fSplashScale3"
+    },
+    {
+      "offset": "0x30d35a8",
+      "text": "fClothingJewelryScale"
+    },
+    {
+      "offset": "0x30d35d8",
+      "text": "fClothingClassScale"
+    },
+    {
+      "offset": "0x30d35f0",
+      "text": "fClothingArmorScale"
+    },
+    {
+      "offset": "0x30d4158",
+      "text": "fConeProjectileWaterScaleMult"
+    },
+    {
+      "offset": "0x30d41a0",
+      "text": "fGameplayImpulseScale"
+    },
+    {
+      "offset": "0x30d45d0",
+      "text": "fZKeyMaxForceScaleHigh"
+    },
+    {
+      "offset": "0x30d45f0",
+      "text": "fZKeyMaxForceScaleLow"
+    },
+    {
+      "offset": "0x30d46b8",
+      "text": "fZKeyComplexHelperScale"
+    },
+    {
+      "offset": "0x30d5bb0",
+      "text": "fEnchantingSkillCostScale"
+    },
+    {
+      "offset": "0x30d6290",
+      "text": "fMagicAreaScale"
+    },
+    {
+      "offset": "0x30d62a8",
+      "text": "fMagicAreaScaleMax"
+    },
+    {
+      "offset": "0x30d62c0",
+      "text": "fMagicAreaScaleMin"
+    },
+    {
+      "offset": "0x30d62f8",
+      "text": "fMagicCloudLifeScale"
+    },
+    {
+      "offset": "0x30d6318",
+      "text": "fMagicCloudSpeedScale"
+    },
+    {
+      "offset": "0x30d6338",
+      "text": "fMagicCloudSizeScale"
+    },
+    {
+      "offset": "0x30d6e68",
+      "text": "fMagicCostScale"
+    },
+    {
+      "offset": "0x30d6e80",
+      "text": "fMagicSkillCostScale"
+    },
+    {
+      "offset": "0x30d6ea0",
+      "text": "fMagicPCSkillCostScale"
+    },
+    {
+      "offset": "0x30d7d48",
+      "text": "fLoadingWheelScale"
+    },
+    {
+      "offset": "0x30e4d28",
+      "text": "fLidsFollowingEyesScale"
+    },
+    {
+      "offset": "0x30e9030",
+      "text": "fWeaponBloodAlphaToRGBScale"
+    },
+    {
+      "offset": "0x31049c0",
+      "text": "fPrecutOverlapPadScale:NavMeshGeneration"
+    },
+    {
+      "offset": "0x3112878",
+      "text": "Use Scale Conversion"
+    },
+    {
+      "offset": "0x3112890",
+      "text": "ScaleConversion"
+    },
+    {
+      "offset": "0x31128a0",
+      "text": "Total Units Scale"
+    },
+    {
+      "offset": "0x31128c0",
+      "text": "TotalUnitsScale"
+    },
+    {
+      "offset": "0x31128e8",
+      "text": "DynamicScaleConversion"
+    },
+    {
+      "offset": "0x3112928",
+      "text": "Additional Scale Factor"
+    },
+    {
+      "offset": "0x3112940",
+      "text": "MasterScale"
+    },
+    {
+      "offset": "0x3112968",
+      "text": "UnitsScale"
+    },
+    {
+      "offset": "0x3112f20",
+      "text": "Total Units Scale"
+    },
+    {
+      "offset": "0x3112f38",
+      "text": "TotalUnitsScale"
+    },
+    {
+      "offset": "0x3112f58",
+      "text": "DynamicScaleConversion"
+    },
+    {
+      "offset": "0x3112fa0",
+      "text": "Unit Scale Factor"
+    },
+    {
+      "offset": "0x3112fb8",
+      "text": "UnitsScale"
+    },
+    {
+      "offset": "0x3112fc8",
+      "text": "Additional Scale Factor"
+    },
+    {
+      "offset": "0x3112fe0",
+      "text": "MasterScale"
+    },
+    {
+      "offset": "0x31141c0",
+      "text": "Scale From Scales"
+    },
+    {
+      "offset": "0x31141e8",
+      "text": "FbxConstraintScale"
+    },
+    {
+      "offset": "0x311a9d0",
+      "text": "Import|AdvOptGrp|UnitsGrp|UnitsScale"
+    },
+    {
+      "offset": "0x311df30",
+      "text": "ScaleAccumulationMode"
+    },
+    {
+      "offset": "0x3127a60",
+      "text": "UnitScaleFactor"
+    },
+    {
+      "offset": "0x3127a70",
+      "text": "OriginalUnitScaleFactor"
+    },
+    {
+      "offset": "0x312ad28",
+      "text": "ScaleCompensation"
+    },
+    {
+      "offset": "0x312ad40",
+      "text": "ScaleCompensationMode"
+    },
+    {
+      "offset": "0x312ad58",
+      "text": "ScaleCompensation"
+    },
+    {
+      "offset": "0x312d370",
+      "text": "SnSScaleArmsAndLegs"
+    },
+    {
+      "offset": "0x312d388",
+      "text": "SnSScaleArmsAndLegs"
+    },
+    {
+      "offset": "0x312d460",
+      "text": "SnSScaleSpine"
+    },
+    {
+      "offset": "0x312d470",
+      "text": "SnSScaleSpine"
+    },
+    {
+      "offset": "0x312d480",
+      "text": "SnSScaleSpineChildren"
+    },
+    {
+      "offset": "0x312d498",
+      "text": "SnSScaleSpineChildren"
+    },
+    {
+      "offset": "0x312d500",
+      "text": "SnSScaleNeck"
+    },
+    {
+      "offset": "0x312d510",
+      "text": "SnSScaleNeck"
+    },
+    {
+      "offset": "0x312e3a0",
+      "text": "ScaleCompensation"
+    },
+    {
+      "offset": "0x312e3b8",
+      "text": "ScaleCompensationMode"
+    },
+    {
+      "offset": "0x3130098",
+      "text": "SnSScaleArmsAndLegs"
+    },
+    {
+      "offset": "0x3130110",
+      "text": "SnSScaleSpine"
+    },
+    {
+      "offset": "0x3130120",
+      "text": "SnSScaleSpineChildren"
+    },
+    {
+      "offset": "0x3130160",
+      "text": "SnSScaleNeck"
+    },
+    {
+      "offset": "0x31388a0",
+      "text": "PreScale"
+    },
+    {
+      "offset": "0x3138df8",
+      "text": "BackPlaneScaleX"
+    },
+    {
+      "offset": "0x3138e08",
+      "text": "BackPlaneScaleY"
+    },
+    {
+      "offset": "0x3138ef8",
+      "text": "FrontPlaneScaleX"
+    },
+    {
+      "offset": "0x3138f10",
+      "text": "FrontPlaneScaleY"
+    },
+    {
+      "offset": "0x314bfd0",
+      "text": "ScaleCompensate"
+    },
+    {
+      "offset": "0x314c170",
+      "text": "Filter Scale"
+    },
+    {
+      "offset": "0x314c180",
+      "text": "FilterScale, No key were changed by filter"
+    },
+    {
+      "offset": "0x3150c78",
+      "text": "Scale From Scales"
+    },
+    {
+      "offset": "0x3164860",
+      "text": "TimeShiftAndScaleFilter"
+    },
+    {
+      "offset": "0x3168880",
+      "text": "scalePivot"
+    },
+    {
+      "offset": "0x31688a8",
+      "text": "scalePivotTranslation"
+    },
+    {
+      "offset": "0x31688d8",
+      "text": "scalePivotInverse"
+    },
+    {
+      "offset": "0x31693a4",
+      "text": "scale"
+    },
+    {
+      "offset": "0x316a52c",
+      "text": "scale"
+    },
+    {
+      "offset": "0x316a534",
+      "text": "scale"
+    },
+    {
+      "offset": "0x316a540",
+      "text": "Unknown <scale> element with SID \""
+    },
+    {
+      "offset": "0x316bff4",
+      "text": "scale"
+    },
+    {
+      "offset": "0x316c278",
+      "text": "scalePivotTranslation"
+    },
+    {
+      "offset": "0x316c2a8",
+      "text": "scalePivot"
+    },
+    {
+      "offset": "0x316c2b8",
+      "text": "scale"
+    },
+    {
+      "offset": "0x316c2c0",
+      "text": "scale"
+    },
+    {
+      "offset": "0x316c2e8",
+      "text": "scalePivotInverse"
+    },
+    {
+      "offset": "0x316d6b4",
+      "text": "scale"
+    },
+    {
+      "offset": "0x316d844",
+      "text": "scale"
+    },
+    {
+      "offset": "0x316d85c",
+      "text": "scale"
+    },
+    {
+      "offset": "0x3182190",
+      "text": "SnSScaleArmsAndLegs"
+    },
+    {
+      "offset": "0x31821b0",
+      "text": "SnSScaleArmsAndLegs"
+    },
+    {
+      "offset": "0x31822a8",
+      "text": "SnSScaleSpine"
+    },
+    {
+      "offset": "0x31822c0",
+      "text": "SnSScaleSpine"
+    },
+    {
+      "offset": "0x31822d0",
+      "text": "SnSScaleSpineChildren"
+    },
+    {
+      "offset": "0x31822f0",
+      "text": "SnSScaleSpineChildren"
+    },
+    {
+      "offset": "0x3182368",
+      "text": "SnSScaleNeck"
+    },
+    {
+      "offset": "0x3182380",
+      "text": "SnSScaleNeck"
+    },
+    {
+      "offset": "0x3186738",
+      "text": "SnSScaleArmsAndLegs"
+    },
+    {
+      "offset": "0x3186750",
+      "text": "\"SnSScaleArmsAndLegs\"Link"
+    },
+    {
+      "offset": "0x3186850",
+      "text": "SnSScaleSpine"
+    },
+    {
+      "offset": "0x3186860",
+      "text": "\"SnSScaleSpine\"Link"
+    },
+    {
+      "offset": "0x3186878",
+      "text": "SnSScaleSpineChildren"
+    },
+    {
+      "offset": "0x3186890",
+      "text": "\"SnSScaleSpineChildren\"Link"
+    },
+    {
+      "offset": "0x3186908",
+      "text": "SnSScaleNeck"
+    },
+    {
+      "offset": "0x3186918",
+      "text": "\"SnSScaleNeck\"Link"
+    },
+    {
+      "offset": "0x3192440",
+      "text": "Meaningless to set scale on non-scale op."
+    },
+    {
+      "offset": "0x3192590",
+      "text": "Meaningless to get scaling vector from non-scale op."
+    },
+    {
+      "offset": "0x319e2ec",
+      "text": "scale"
+    },
+    {
+      "offset": "0x319e498",
+      "text": "scalePivot"
+    },
+    {
+      "offset": "0x319e4c0",
+      "text": "scalePivotTranslation"
+    },
+    {
+      "offset": "0x319e4f0",
+      "text": "scalePivotInverse"
+    },
+    {
+      "offset": "0x319fee8",
+      "text": "ScaleFactor"
+    },
+    {
+      "offset": "0x31a02e0",
+      "text": "ScaleFactor 1.0"
+    },
+    {
+      "offset": "0x31a0510",
+      "text": "Can't read scale factor"
+    },
+    {
+      "offset": "0x31a0f78",
+      "text": "SCALE"
+    },
+    {
+      "offset": "0x31ae6b4",
+      "text": "SCALE"
+    },
+    {
+      "offset": "0x31b2668",
+      "text": "M_SCALE"
+    },
+    {
+      "offset": "0x31b2708",
+      "text": "USE_SCALE"
+    },
+    {
+      "offset": "0x31b2d68",
+      "text": "MAT_MAP_USCALE"
+    },
+    {
+      "offset": "0x31b2d78",
+      "text": "MAT_MAP_VSCALE"
+    },
+    {
+      "offset": "0x31b2ed0",
+      "text": "PRESCALE"
+    },
+    {
+      "offset": "0x31b3588",
+      "text": "C_MSCALE"
+    },
+    {
+      "offset": "0x31b35c8",
+      "text": "C_MASTER_SCALES"
+    },
+    {
+      "offset": "0x31b3678",
+      "text": "C_MAP_SCALE"
+    },
+    {
+      "offset": "0x31b4688",
+      "text": "MASTER_SCALE"
+    },
+    {
+      "offset": "0x32200c0",
+      "text": "SCALE_SURFACE"
+    },
+    {
+      "offset": "0x32200d0",
+      "text": "SCALE_VERTICES"
+    },
+    {
+      "offset": "0x3220168",
+      "text": "ScaleMode"
+    },
+    {
+      "offset": "0x3227308",
+      "text": "SCALED_CONVEX"
+    },
+    {
+      "offset": "0x32395b8",
+      "text": "Mopp Scaled "
+    },
+    {
+      "offset": "0x3252120",
+      "text": "deactivationVelocityScaleSquare"
+    },
+    {
+      "offset": "0x3252148",
+      "text": "minimumPathingVelocityScaleSquare"
+    },
+    {
+      "offset": "0x3252170",
+      "text": "spikingVelocityScaleThresholdSquared"
+    },
+    {
+      "offset": "0x32521a0",
+      "text": "minimumSpikingVelocityScaleSquared"
+    },
+    {
+      "offset": "0x3252418",
+      "text": "HAS_SCALE"
+    },
+    {
+      "offset": "0x325246c",
+      "text": "scale"
+    },
+    {
+      "offset": "0x325a470",
+      "text": "e:\\buildagent\\work\\4a2aa37ca4b2ffa3\\scripts\\_workspace\\code\\bshavokmigration\\hkscaledmoppbvtreeshape.cpp"
+    },
+    {
+      "offset": "0x325f2b8",
+      "text": "unitScale"
+    },
+    {
+      "offset": "0x325f2c8",
+      "text": "applyUnitScaleToStaticConstants"
+    },
+    {
+      "offset": "0x3263470",
+      "text": "intToFloatScale"
+    },
+    {
+      "offset": "0x3263488",
+      "text": "floatToIntScale"
+    },
+    {
+      "offset": "0x327a4d0",
+      "text": "%s has a non-uniform or bad scale coming from behavior for bone: %s."
+    },
+    {
+      "offset": "0x327e368",
+      "text": "fBoneLODDistanceScale:Animation"
+    },
+    {
+      "offset": "0x3280390",
+      "text": "Bad scale in world from model in BShkbAnimationGraph::MoveCharacter."
+    },
+    {
+      "offset": "0x32904a0",
+      "text": "hkbnpRagdollScaledSkeletonClass"
+    },
+    {
+      "offset": "0x329cc20",
+      "text": "hkQsTransform:getScale"
+    },
+    {
+      "offset": "0x329cc40",
+      "text": "hkQsTransform:setScale"
+    },
+    {
+      "offset": "0x329cfe8",
+      "text": "Translation: %f %f %f  Rotation: %f %f %f %f  Scale: %f %f %f"
+    },
+    {
+      "offset": "0x329d358",
+      "text": "getScale"
+    },
+    {
+      "offset": "0x329d368",
+      "text": "setScale"
+    },
+    {
+      "offset": "0x32b5860",
+      "text": "scaleIdx"
+    },
+    {
+      "offset": "0x32b6358",
+      "text": "localToMapScale"
+    },
+    {
+      "offset": "0x32b64d0",
+      "text": "scaleNormalBehaviour"
+    },
+    {
+      "offset": "0x32b73e8",
+      "text": "scaleRange"
+    },
+    {
+      "offset": "0x32b7aa0",
+      "text": "splitGeometryScale"
+    },
+    {
+      "offset": "0x32c49f8",
+      "text": "uvMapScale"
+    },
+    {
+      "offset": "0x32c62f8",
+      "text": "HINT_SCALE"
+    },
+    {
+      "offset": "0x32c6308",
+      "text": "HINT_TRANSFORM_AND_SCALE"
+    },
+    {
+      "offset": "0x32da2c8",
+      "text": "UI Scaleform"
+    },
+    {
+      "offset": "0x32da2d8",
+      "text": "UI Scaleform Renderer"
+    },
+    {
+      "offset": "0x32e3ca8",
+      "text": ": Scaleform::"
+    },
+    {
+      "offset": "0x32f54a0",
+      "text": "Offset Scale"
+    },
+    {
+      "offset": "0x32f5a60",
+      "text": "Scaled Convex"
+    },
+    {
+      "offset": "0x32f6598",
+      "text": "Unable to scale constraint type!"
+    },
+    {
+      "offset": "0x32fc340",
+      "text": "Scaled convex shape should have child convex shape."
+    },
+    {
+      "offset": "0x32fc380",
+      "text": "Unknown shape type in scale shape function!"
+    },
+    {
+      "offset": "0x3300630",
+      "text": "A valid parent bone for a cloth transform written after simulation was not found, avoiding scale fixup for that bone. This will trigger only once."
+    },
+    {
+      "offset": "0x33080a0",
+      "text": "hknpScaledConvexShape"
+    },
+    {
+      "offset": "0x33080c0",
+      "text": "!hknpScaledConvexShape"
+    },
+    {
+      "offset": "0x33080e0",
+      "text": "hknpScaledConvexShapeBase"
+    },
+    {
+      "offset": "0x3308100",
+      "text": "!hknpScaledConvexShapeBase"
+    },
+    {
+      "offset": "0x330e4c8",
+      "text": "dynamicScales"
+    },
+    {
+      "offset": "0x330e4d8",
+      "text": "staticScales"
+    },
+    {
+      "offset": "0x330e4e8",
+      "text": "scaleTypeAndOffsets"
+    },
+    {
+      "offset": "0x330ee98",
+      "text": "DYNAMIC_SCALES"
+    },
+    {
+      "offset": "0x330ef50",
+      "text": "staticScaleTolerance"
+    },
+    {
+      "offset": "0x330efd8",
+      "text": "dynamicScaleTolerance"
+    },
+    {
+      "offset": "0x330f100",
+      "text": "firstFloatBlockScaleAndOffsetIndex"
+    },
+    {
+      "offset": "0x330f328",
+      "text": "scaleTolerance"
+    },
+    {
+      "offset": "0x330fad8",
+      "text": "scaleDegree"
+    },
+    {
+      "offset": "0x330fb48",
+      "text": "scaleQuantizationType"
+    },
+    {
+      "offset": "0x33108e0",
+      "text": "The position difference is scaled by the inverse delta time to compute a velocity to be applied to the rigid body. The velocity is first clamped to this limit before it is applied."
+    },
+    {
+      "offset": "0x33109c0",
+      "text": "The orientation difference is scaled by the inverse delta time to compute an angular velocity to be applied to the rigid body. The velocity is first clamped to this limit before it is applied."
+    },
+    {
+      "offset": "0x3315118",
+      "text": "unscaledAnimationSkeleton"
+    },
+    {
+      "offset": "0x333d2b8",
+      "text": "scaleLSOut"
+    },
+    {
+      "offset": "0x3348510",
+      "text": "scaledObjects"
+    },
+    {
+      "offset": "0x33485f8",
+      "text": "SCALE_NORMAL_IGNORE"
+    },
+    {
+      "offset": "0x3348610",
+      "text": "SCALE_NORMAL_APPLY"
+    },
+    {
+      "offset": "0x3348628",
+      "text": "SCALE_NORMAL_INVERT"
+    },
+    {
+      "offset": "0x3348640",
+      "text": "ScaleNormalBehaviour"
+    },
+    {
+      "offset": "0x335b620",
+      "text": "rescaleMass"
+    },
+    {
+      "offset": "0x3364258",
+      "text": "offsetAndScale"
+    },
+    {
+      "offset": "0x3366c28",
+      "text": "transformScale"
+    },
+    {
+      "offset": "0x336efa0",
+      "text": "VELOCITY_RESCALE"
+    },
+    {
+      "offset": "0x336efd8",
+      "text": "maxVelocityScale"
+    },
+    {
+      "offset": "0x33da0e8",
+      "text": "hknpScaledConvexShapeBase_1_to_2"
+    },
+    {
+      "offset": "0x33e0e10",
+      "text": "Float attribute with both FLIP and SCALE flags... Weird.."
+    },
+    {
+      "offset": "0x33e8780",
+      "text": "Reference Scales:       "
+    },
+    {
+      "offset": "0x33e8800",
+      "text": "Static Scales:         "
+    },
+    {
+      "offset": "0x33e8880",
+      "text": "Dynamic Scales:        "
+    },
+    {
+      "offset": "0x33e8cb0",
+      "text": "Quantization may be limiting scale quality.  If artifacts are visible, try increasing the number of scale quantization bits."
+    },
+    {
+      "offset": "0x33f5e18",
+      "text": " has scale in it."
+    },
+    {
+      "offset": "0x33f70a8",
+      "text": "All particles are fixed - cannot rescale mass."
+    },
+    {
+      "offset": "0x33f7a80",
+      "text": " has scale in it which could produce artefacts. Consider using the hclCharacterUtils::transferMotion() utility instead."
+    },
+    {
+      "offset": "0x33f82a8",
+      "text": "Bone scales don't match to within 2 percent."
+    },
+    {
+      "offset": "0x341a778",
+      "text": "Bone scale array missmatch."
+    },
+    {
+      "offset": "0x341c978",
+      "text": "m_fLocalScale"
+    },
+    {
+      "offset": "0x341c9b0",
+      "text": "m_worldScale"
+    },
+    {
+      "offset": "0x342c848",
+      "text": "LastScaled"
+    },
+    {
+      "offset": "0x342d808",
+      "text": "m_fScale"
+    },
+    {
+      "offset": "0x34343c0",
+      "text": "m_kScaleCPHandle"
+    },
+    {
+      "offset": "0x343a4a8",
+      "text": "m_usNumScaleKeys"
+    },
+    {
+      "offset": "0x3440128",
+      "text": "LODEmitScale"
+    },
+    {
+      "offset": "0x3440138",
+      "text": "LODSizeScale"
+    },
+    {
+      "offset": "0x34404b0",
+      "text": "TurbulenceScale"
+    },
+    {
+      "offset": "0x3447990",
+      "text": "Base Scale"
+    },
+    {
+      "offset": "0x34547d8",
+      "text": "BSPSysScaleModifier"
+    },
+    {
+      "offset": "0x3454868",
+      "text": "BSNonUniformScaleExtraData"
+    },
+    {
+      "offset": "0x3457c9a",
+      "text": "overlap=scale"
+    },
+    {
+      "offset": "0x3463910",
+      "text": " Scale"
+    },
+    {
+      "offset": "0x3465420",
+      "text": "e:\\buildagent\\work\\4a2aa37ca4b2ffa3\\scripts\\_workspace\\code\\bsmain\\bspsysscalemodifier.cpp"
+    },
+    {
+      "offset": "0x3465858",
+      "text": "BSNUScale"
+    },
+    {
+      "offset": "0x3465a90",
+      "text": " X Scale"
+    },
+    {
+      "offset": "0x3465aa0",
+      "text": " Y Scale"
+    },
+    {
+      "offset": "0x3465ab0",
+      "text": " Z Scale"
+    },
+    {
+      "offset": "0x34795f0",
+      "text": "fPathGeometryScale:PathingDebug"
+    },
+    {
+      "offset": "0x347dc28",
+      "text": "fPathingFaceTargetLenToSourcePadScale:Pathfinding"
+    },
+    {
+      "offset": "0x35030b0",
+      "text": "fBlurSharpnessProfileForegroundSharpnessScale:NVHBAO"
+    },
+    {
+      "offset": "0x35114e0",
+      "text": "grayscale to palette - color"
+    },
+    {
+      "offset": "0x3511508",
+      "text": "grayscale to palette - alpha"
+    },
+    {
+      "offset": "0x35117e8",
+      "text": "grass uniform scale"
+    },
+    {
+      "offset": "0x3511f38",
+      "text": "UV scale"
+    },
+    {
+      "offset": "0x35122e8",
+      "text": "fUScale"
+    },
+    {
+      "offset": "0x35122f8",
+      "text": "fVScale"
+    },
+    {
+      "offset": "0x35124a0",
+      "text": "fWetnessControl_SpecScale"
+    },
+    {
+      "offset": "0x35124c0",
+      "text": "fWetnessControl_SpecPowerScale"
+    },
+    {
+      "offset": "0x3512508",
+      "text": "fWetnessControl_EnvMapScale"
+    },
+    {
+      "offset": "0x35126f8",
+      "text": "fParallaxOcclusionHeightScale"
+    },
+    {
+      "offset": "0x3512748",
+      "text": "fParallaxInnerLayerUScale"
+    },
+    {
+      "offset": "0x3512768",
+      "text": "fParallaxInnerLayerVScale"
+    },
+    {
+      "offset": "0x3512788",
+      "text": "fParallaxRefractionScale"
+    },
+    {
+      "offset": "0x35127e0",
+      "text": "fEnvironmentMappingMaskScale"
+    },
+    {
+      "offset": "0x35128d8",
+      "text": "sGreyscaleTexture"
+    },
+    {
+      "offset": "0x35128f0",
+      "text": "sGrayscaleTexture"
+    },
+    {
+      "offset": "0x3512988",
+      "text": "bGrayscaleTextureEnable"
+    },
+    {
+      "offset": "0x3512a08",
+      "text": "fDisplacementTextureScale"
+    },
+    {
+      "offset": "0x3512a28",
+      "text": "fTessellationPNScale"
+    },
+    {
+      "offset": "0x3512ae0",
+      "text": "bGrayscaleToPaletteAlpha"
+    },
+    {
+      "offset": "0x3512b00",
+      "text": "bGrayscaleToPaletteColor"
+    },
+    {
+      "offset": "0x3512b50",
+      "text": "fBaseColorScale"
+    },
+    {
+      "offset": "0x3512d00",
+      "text": "fGrayscaleToPaletteScale"
+    },
+    {
+      "offset": "0x3512d20",
+      "text": "GrayscaleToPalette"
+    },
+    {
+      "offset": "0x3513460",
+      "text": "U scale"
+    },
+    {
+      "offset": "0x3513470",
+      "text": "V scale"
+    },
+    {
+      "offset": "0x3513770",
+      "text": "Environment mapping mask scale"
+    },
+    {
+      "offset": "0x3513798",
+      "text": "Mask Scale"
+    },
+    {
+      "offset": "0x35137e0",
+      "text": "Grayscale to palette color"
+    },
+    {
+      "offset": "0x3513a58",
+      "text": "Grayscale to palette alpha"
+    },
+    {
+      "offset": "0x3513af0",
+      "text": "Base color scale for material"
+    },
+    {
+      "offset": "0x3513b18",
+      "text": "Color Scale"
+    },
+    {
+      "offset": "0x3513df0",
+      "text": "Specular Scale"
+    },
+    {
+      "offset": "0x3513e08",
+      "text": "Smoothness scale"
+    },
+    {
+      "offset": "0x3513e80",
+      "text": "Wetness Control Spec Scale"
+    },
+    {
+      "offset": "0x3513ea0",
+      "text": "Wetness Control Spec Power Scale"
+    },
+    {
+      "offset": "0x3513ec8",
+      "text": "Wetness Control Spec Min Scale"
+    },
+    {
+      "offset": "0x3513ef0",
+      "text": "Wetness Control Env Map Scale"
+    },
+    {
+      "offset": "0x3514030",
+      "text": "Emittance scale"
+    },
+    {
+      "offset": "0x3514178",
+      "text": "Parallax occlusion height scale"
+    },
+    {
+      "offset": "0x35141a0",
+      "text": "Height Scale"
+    },
+    {
+      "offset": "0x35141e8",
+      "text": "Parallax inner layer U scale"
+    },
+    {
+      "offset": "0x3514210",
+      "text": "Inner Layer U Scale"
+    },
+    {
+      "offset": "0x3514228",
+      "text": "Parallax inner layer V scale"
+    },
+    {
+      "offset": "0x3514250",
+      "text": "Inner Layer V Scale"
+    },
+    {
+      "offset": "0x3514268",
+      "text": "Parallax inner refraction scale"
+    },
+    {
+      "offset": "0x3514290",
+      "text": "Refraction Scale"
+    },
+    {
+      "offset": "0x35144c0",
+      "text": "Grayscale to palette scale"
+    },
+    {
+      "offset": "0x3514520",
+      "text": "PN Triangles Scale"
+    },
+    {
+      "offset": "0x3514598",
+      "text": "Value to add to the displacement before scale."
+    },
+    {
+      "offset": "0x3514658",
+      "text": "Displacement Texture Scale"
+    },
+    {
+      "offset": "0x3514d80",
+      "text": "  Grayscale Texture (srgb)"
+    },
+    {
+      "offset": "0x3514da0",
+      "text": "Grayscale Texture"
+    },
+    {
+      "offset": "0x3514f58",
+      "text": "TEXTURES: %s :%s is missing grayscale texture %s"
+    },
+    {
+      "offset": "0x35152c8",
+      "text": "fHairPrimSpecScale:HairLighting"
+    },
+    {
+      "offset": "0x3515340",
+      "text": "fHairSecSpecScale:HairLighting"
+    },
+    {
+      "offset": "0x3516230",
+      "text": "  Greyscale Lookup Texture (srgb)"
+    },
+    {
+      "offset": "0x3516258",
+      "text": "  Greyscale Lookup Texture "
+    },
+    {
+      "offset": "0x35162c8",
+      "text": "WetnessControl_SpecScale"
+    },
+    {
+      "offset": "0x35162e8",
+      "text": "WetnessControl_SpecPowerScale"
+    },
+    {
+      "offset": "0x3516330",
+      "text": "WetnessControl_EnvMapScale"
+    },
+    {
+      "offset": "0x3516418",
+      "text": "Greyscale to palette color scale"
+    },
+    {
+      "offset": "0x3516800",
+      "text": "fTessFactorMaxDistanceScale:Display"
+    },
+    {
+      "offset": "0x3518d20",
+      "text": "%s  Scale: %.3f"
+    },
+    {
+      "offset": "0x351c408",
+      "text": "BlurScale"
+    },
+    {
+      "offset": "0x3521d90",
+      "text": "ISCopyScaleBias"
+    },
+    {
+      "offset": "0x3521da8",
+      "text": "BSImagespaceShaderCopyScaleBias"
+    },
+    {
+      "offset": "0x3521dd0",
+      "text": "ScaleBias"
+    },
+    {
+      "offset": "0x3521de0",
+      "text": "SCALE_BIAS"
+    },
+    {
+      "offset": "0x3522338",
+      "text": "ISCopyGreyScale"
+    },
+    {
+      "offset": "0x3522350",
+      "text": "BSImagespaceShaderGreyScale"
+    },
+    {
+      "offset": "0x3522388",
+      "text": "GREYSCALE"
+    },
+    {
+      "offset": "0x3526ec8",
+      "text": "fNoiseScale"
+    },
+    {
+      "offset": "0x3526ed8",
+      "text": "fTexScale"
+    },
+    {
+      "offset": "0x352a138",
+      "text": "lightspecularscale"
+    },
+    {
+      "offset": "0x352a160",
+      "text": "vls_numsamples_zfar_znear_zscale"
+    },
+    {
+      "offset": "0x352a1c8",
+      "text": "vlsattenuationscaleunknown"
+    },
+    {
+      "offset": "0x352d650",
+      "text": "SSRMaskR_CubeMapG_EnvMapScaleBSampler"
+    },
+    {
+      "offset": "0x352f260",
+      "text": "ScreenSpaceLightPos_PositionScale"
+    },
+    {
+      "offset": "0x352f298",
+      "text": "VisScale"
+    },
+    {
+      "offset": "0x3530988",
+      "text": "ScaleMask"
+    },
+    {
+      "offset": "0x3534f90",
+      "text": "BaseColor scale"
+    },
+    {
+      "offset": "0x3534fa8",
+      "text": "Envmap scale"
+    },
+    {
+      "offset": "0x3534fb8",
+      "text": "Grayscale File"
+    },
+    {
+      "offset": "0x3535050",
+      "text": "Falloff %.3f %.3f %.3f %.3f SoftDepth %.3f BaseCol %.3f %.3f %.3f %.3f BaseColScale %.3f Tex %s GrayscaleTex %s EnvmapTex %s EnvmapMaskTex %s NormalTex %s Clamp %d "
+    },
+    {
+      "offset": "0x3536a80",
+      "text": "ShadowWorldScale"
+    },
+    {
+      "offset": "0x3538b30",
+      "text": "fShadowBiasScale:Display"
+    },
+    {
+      "offset": "0x353a158",
+      "text": "Blur.SharpnessProfile.ForegroundSharpnessScale,%f"
+    },
+    {
+      "offset": "0x353b5f8",
+      "text": "fSSLRRayStepScale:SSLR"
+    },
+    {
+      "offset": "0x353d748",
+      "text": "%s %u %X TCOffset %.3f %.3f TCScale %.3f %.3f "
+    },
+    {
+      "offset": "0x353dd28",
+      "text": "fDefaultLandscape_WetnessControl_SpecScale"
+    },
+    {
+      "offset": "0x353dd60",
+      "text": "fDefaultLandscape_WetnessControl_SpecPowerScale"
+    },
+    {
+      "offset": "0x353ddd8",
+      "text": "fDefaultLandscape_WetnessControl_EnvMapScale"
+    },
+    {
+      "offset": "0x353f640",
+      "text": "specular color scale."
+    },
+    {
+      "offset": "0x353f6c8",
+      "text": "look up scale."
+    },
+    {
+      "offset": "0x353f6f8",
+      "text": "wetness specular scale."
+    },
+    {
+      "offset": "0x353f738",
+      "text": "wetness environment map scale."
+    },
+    {
+      "offset": "0x353fab0",
+      "text": "Env map scale"
+    },
+    {
+      "offset": "0x353fb80",
+      "text": "  Envmap Scale"
+    },
+    {
+      "offset": "0x353fcc8",
+      "text": "Eye envmap scale"
+    },
+    {
+      "offset": "0x353fe40",
+      "text": "Parallax OCC scale"
+    },
+    {
+      "offset": "0x353fe88",
+      "text": "  Scale"
+    },
+    {
+      "offset": "0x3540328",
+      "text": "Env Map Scale"
+    },
+    {
+      "offset": "0x3540399",
+      "text": "ParallaxRefractionScale"
+    },
+    {
+      "offset": "0x35403b9",
+      "text": "ParallaxInnerLayerUScale"
+    },
+    {
+      "offset": "0x35403d9",
+      "text": "ParallaxInnerLayerVScale"
+    },
+    {
+      "offset": "0x35403f9",
+      "text": "Envmap Scale"
+    },
+    {
+      "offset": "0x3548d80",
+      "text": "fLODLandSpecScale:TerrainManager"
+    },
+    {
+      "offset": "0x35497d8",
+      "text": "IndexScale"
+    },
+    {
+      "offset": "0x3551db8",
+      "text": "EnvmapScaleR_CubeMapIdxG"
+    },
+    {
+      "offset": "0x3551dd8",
+      "text": "ParallaxOcclusion_ScaleR_MaxStepsG"
+    },
+    {
+      "offset": "0x35525c8",
+      "text": "NormalsScale"
+    },
+    {
+      "offset": "0x3552e18",
+      "text": "ScaleAdjust"
+    },
+    {
+      "offset": "0x3552f80",
+      "text": "BaseColorScale"
+    },
+    {
+      "offset": "0x35530f8",
+      "text": "EnvmapScale"
+    },
+    {
+      "offset": "0x35531c8",
+      "text": "GrayscaleSampler"
+    },
+    {
+      "offset": "0x3553310",
+      "text": "GRAYSCALE_TO_COLOR"
+    },
+    {
+      "offset": "0x3553328",
+      "text": "GRAYSCALE_TO_ALPHA"
+    },
+    {
+      "offset": "0x3553d48",
+      "text": "GRAYSCALE_MASK"
+    },
+    {
+      "offset": "0x35540d0",
+      "text": "AlphaScale"
+    },
+    {
+      "offset": "0x3554208",
+      "text": "CubeMapIdxR_EnvmapScaleG"
+    },
+    {
+      "offset": "0x3554a40",
+      "text": "ColorScale"
+    },
+    {
+      "offset": "0x3554a60",
+      "text": "GrayscaleTexture"
+    },
+    {
+      "offset": "0x3c70c68",
+      "text": ".?AVBGSRenderWindowScaleGizmo@@"
+    },
+    {
+      "offset": "0x3c843b0",
+      "text": ".?AVExtraScale@@"
+    },
+    {
+      "offset": "0x3c84a38",
+      "text": ".?AVExtraCachedScale@@"
+    },
+    {
+      "offset": "0x3ca7920",
+      "text": ".?AVZeroScaleExc@fbxsdk_Imath_2_5@@"
+    },
+    {
+      "offset": "0x3cad6e0",
+      "text": ".?AVScaleAndTransformCollector@?$hknpCompoundShapeInternals@UhknpDynamicCompoundShapeInternals@@@@"
+    },
+    {
+      "offset": "0x3cad8a0",
+      "text": ".?AVScaleAndTransformCollector@?$hknpCompoundShapeInternals@VhknpStaticCompoundShapeInternals@@@@"
+    },
+    {
+      "offset": "0x3caf3d8",
+      "text": ".?AVhknpScaledConvexShapeBase@@"
+    },
+    {
+      "offset": "0x3caf450",
+      "text": ".?AVhknpScaledConvexShape@@"
+    },
+    {
+      "offset": "0x3caf490",
+      "text": ".?AVhknpScaledConvexShapeScaleAndTransformCollector@?A0x7044b45c@@"
+    },
+    {
+      "offset": "0x3cb1cb8",
+      "text": ".?AVhkScaledMoppBvTreeShape@@"
+    },
+    {
+      "offset": "0x3cbcb50",
+      "text": ".?AVhkbnpRagdollScaledSkeleton@@"
+    },
+    {
+      "offset": "0x3cd8c18",
+      "text": ".?AVBSPSysScaleModifier@@"
+    },
+    {
+      "offset": "0x3cd8c88",
+      "text": ".?AVBSNonUniformScaleExtraData@@"
+    },
+    {
+      "offset": "0x3d07fb8",
+      "text": ".?AVBSImagespaceShaderCopyScaleBias@@"
+    },
+    {
+      "offset": "0x3d08078",
+      "text": ".?AVBSImagespaceShaderGreyScale@@"
+    }
+  ]
+}

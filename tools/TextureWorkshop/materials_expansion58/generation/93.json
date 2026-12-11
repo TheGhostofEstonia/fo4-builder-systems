@@ -1,0 +1,14 @@
+{
+  "id": "93",
+  "prompt": "Use case: photorealistic-natural. Original square 2048x2048 game-material BASE COLOR texture of COPPER RUNOFF STAINING on old pale gray industrial concrete. Natural narrow blue-green verdigris stains streak downward in several irregular branching trails, fading and pooling subtly in porous cement. Fine chalky grains, weathered pale aggregate, muted turquoise and olive-green copper salts. Hyperrealistic restrained postapocalyptic industrial retrofuturism inspired by Fallout 1. Planar straight-on orthographic surface fills every pixel, under completely even neutral diffuse light. Seamless surface distribution. Thin stain pigment not deep carved grooves. No visible copper pipe, isolated object, perspective, cast shadows, AO lighting, specular highlights, vignette, border, text or logo.",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1fe4e-118c-7283-882e-c6a8db0e08f3\\exec-aa1f51c2-4ba5-4f7a-8a8a-c62f1b20c9bc.png",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "engine": "built-in image_gen",
+  "review": "Inspected: blue-green streaks with diffuse weathered concrete substrate; coherent scale and planar view.",
+  "artwork_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials_expansion58\\artwork\\93.png",
+  "sha256": "9fb0da7b8c4a1f64786c2d0dd32702d7eee1b503993aa7bd9d6467f39c3b1c9e",
+  "built_in_tool": true
+}

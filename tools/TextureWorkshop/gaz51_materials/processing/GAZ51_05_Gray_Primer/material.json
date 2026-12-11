@@ -1,0 +1,80 @@
+{
+  "id": "5",
+  "slug": "GAZ51_05_Gray_Primer",
+  "family": "coating",
+  "roughness_base": 0.82,
+  "relief_amplitude_m": 0.00015,
+  "physical_tile_size_m": 0.5,
+  "use": "Exposed primer beneath chipped paint",
+  "subject": "Dull slate gray automotive primer, fine sanding scuffs, dry matte coating, gentle mottling, no other paint colors and no large corrosion.",
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "delivered_dimensions": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "prompt": "Use case: photorealistic-natural. Asset: one seamless square 2048x2048 basecolor texture for painting a vintage GAZ truck. Dull slate gray automotive primer, fine sanding scuffs, dry matte coating, gentle mottling, no other paint colors and no large corrosion. Straight-on orthographic close surface scan, fills every edge, even flat neutral diffuse illumination, no directional shadows, no reflections or baked highlights, no perspective. No objects, truck shape, hardware, bolts, text, watermarks, borders or collage. Physically plausible detailed surface. Seamlessly repeatable edges. Color map only.",
+  "map_method": {
+    "method": "Material-aware artistic estimates, not measured PBR or photogrammetry.",
+    "normal_convention": "DirectX tangent normals: X right, Y down; BC5 RG with positive reconstructed Z.",
+    "height_range_m": [
+      -1.6526018953300081e-06,
+      1.0920603017439134e-06
+    ],
+    "normal_min_z": 0.999993085861206,
+    "roughness_range": [
+      0.8199999928474426,
+      0.8199999928474426
+    ],
+    "specular_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ]
+  },
+  "runtime_files": [
+    {
+      "file": "gaz51_05_gray_primer_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "2db38aa67a3011fccf489d45fdd8e18fa618d18e580ef47489043b97d2bb4872"
+    },
+    {
+      "file": "gaz51_05_gray_primer_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "15d20b12f712dab2ed0794d6299be1a1e51c8543003a7dfaab385a61c3764156"
+    },
+    {
+      "file": "gaz51_05_gray_primer_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "f246701fe4096f22b2466c37be9dac65386ceaa5cd5855b390836757e8aaf34e"
+    }
+  ]
+}

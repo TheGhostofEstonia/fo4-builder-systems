@@ -1,0 +1,4 @@
+{
+  "exclude": ["backups/", "Backups/", "backup/", "Backup/", "**/backups/**", "**/Backups/**", "**/backup/**", "**/Backup/**"],
+  "deprioritize": ["Dependencies/", "dependencies/", "reference/", "Reference/", "refs/", "diagnostics/", "**/Dependencies/**", "**/dependencies/**", "**/reference/**", "**/Reference/**", "**/refs/**", "**/diagnostics/**"]
+}

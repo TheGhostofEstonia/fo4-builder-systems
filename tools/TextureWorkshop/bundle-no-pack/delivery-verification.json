@@ -1,0 +1,19 @@
+{
+  "version": "2.13.1",
+  "archive": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\bundle-no-pack\\texture_workshop-2.13.1.zip",
+  "packaged_files": 135,
+  "changed_files": [
+    "USER_GUIDE.txt",
+    "__init__.py",
+    "fo4_export.py"
+  ],
+  "export_test": {
+    "passed": 12,
+    "total": 12,
+    "bundle_blend_mb": {
+      "full_stack": 0.241,
+      "high_to_low": 0.241
+    }
+  },
+  "backup": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\bundle-no-pack\\original-2.13.0"
+}

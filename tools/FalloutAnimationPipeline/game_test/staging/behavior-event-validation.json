@@ -1,0 +1,14 @@
+{
+  "archive": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Fallout4 - Animations.ba2",
+  "archive_version": 1,
+  "archive_kind": "GNRL",
+  "entry": "Meshes\\Actors\\Character\\Behaviors\\RaiderRootBehavior.hkx",
+  "record_index": 6423,
+  "file_offset": 66893990,
+  "packed_bytes": 25780,
+  "unpacked_bytes": 145440,
+  "sha256": "0f0a5a5bddddea06a761c9d1a9199e50feb4fbdd0aea916f1f28ae02da6d412f",
+  "event": "dyn_ActivationLoop",
+  "event_string_offset": 99570,
+  "status": "event name exists in installed vanilla behavior graph; runtime request still requires visual test"
+}

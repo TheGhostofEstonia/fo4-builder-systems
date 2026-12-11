@@ -1,0 +1,19 @@
+{
+  "id": "31",
+  "slug": "31_torn_sheet",
+  "prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Aged gray-green thin steel sheet with a central irregular jagged tear and curled short metal edges, small rust patches and worn paint; tear reveals true transparent void. Palette: #737765,#A5A38A,#775137. Use perfectly transparent true voids only in the described gaps; preserve solid surface and fringe alpha. The distinctive damage or graphic is readable within the material, with ordinary matching substrate reaching image edges. ",
+  "opacity_mode": "CUTOUT",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1f9aa-6303-7d91-8683-5e961b9d16ff\\exec-9e6a80b8-170e-4aaf-b905-9c9feada9c33.png",
+  "output_hint": "Generated images are saved to C:\\Users\\taavi\\.codex\\generated_images\\01a1f9aa-6303-7d91-8683-5e961b9d16ff as C:\\Users\\taavi\\.codex\\generated_images\\01a1f9aa-6303-7d91-8683-5e961b9d16ff\\exec-9e6a80b8-170e-4aaf-b905-9c9feada9c33.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+  "generator": "built-in image_gen",
+  "visual_review": "Jagged central tear with curled edges matches intended material. True alpha void validated; low-alpha colored fringe exists but no red or yellow pixels survive alpha128 cutoff.",
+  "alpha_min": 0,
+  "alpha_max": 255,
+  "zero_alpha_pixels": 108896,
+  "alpha_below_128_fraction": 0.08337594021300897,
+  "opaque_red_artifacts": 0,
+  "opaque_yellow_artifacts": 0,
+  "output_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials49\\artwork\\31.png",
+  "width": 1254,
+  "height": 1254
+}

@@ -1,0 +1,242 @@
+{
+  "schema": 1,
+  "quests": {
+    "CKWTNativeWorkflow": {
+      "plugin": "000UPTFINAL.esp",
+      "local_id": 13019,
+      "stages": [
+        10,
+        20,
+        30,
+        40,
+        100
+      ],
+      "objectives": [
+        10,
+        20,
+        30,
+        40
+      ],
+      "aliases": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "owned_aliases": {
+        "1": 13015,
+        "2": 13016,
+        "3": 13017,
+        "4": 13018
+      },
+      "enemy_aliases": [
+        2,
+        3,
+        4
+      ],
+      "contact_aliases": [
+        1
+      ],
+      "plugin_sha256": "c71cffbc686e4aa776cb0fa8756bb77269a3393541e7efb527763894d105c3c2",
+      "blueprint": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\QuestGraphExamples\\NativeWorkflow\\blueprint-v4.json",
+      "locations": [
+        {
+          "file_id": 127528,
+          "local_id": 127528,
+          "plugin": "Fallout4.esm"
+        }
+      ],
+      "deliveries": []
+    },
+    "CKWTPatternDelivery": {
+      "plugin": "000UPTFINAL.esp",
+      "local_id": 13038,
+      "stages": [
+        10,
+        20,
+        100
+      ],
+      "objectives": [
+        10,
+        20
+      ],
+      "aliases": [
+        0,
+        1
+      ],
+      "owned_aliases": {
+        "1": 13037
+      },
+      "enemy_aliases": [],
+      "contact_aliases": [
+        1
+      ],
+      "plugin_sha256": "c71cffbc686e4aa776cb0fa8756bb77269a3393541e7efb527763894d105c3c2",
+      "blueprint": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\QuestGraphExamples\\NativePatterns\\blueprint-delivery.json",
+      "locations": [],
+      "deliveries": [
+        {
+          "id": "Medicine",
+          "local_id": 145206,
+          "plugin": "Fallout4.esm",
+          "count": 3,
+          "recipient_alias": 1,
+          "recipient_local": 13037
+        }
+      ]
+    },
+    "CKWTPatternEscort": {
+      "plugin": "000UPTFINAL.esp",
+      "local_id": 13041,
+      "stages": [
+        10,
+        100,
+        200
+      ],
+      "objectives": [
+        10
+      ],
+      "aliases": [
+        0,
+        1
+      ],
+      "owned_aliases": {
+        "1": 13040
+      },
+      "enemy_aliases": [],
+      "contact_aliases": [],
+      "plugin_sha256": "c71cffbc686e4aa776cb0fa8756bb77269a3393541e7efb527763894d105c3c2",
+      "blueprint": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\QuestGraphExamples\\NativePatterns\\blueprint-escort-live-v3.json",
+      "locations": [],
+      "deliveries": []
+    },
+    "CKWTPatternConversation": {
+      "plugin": "000UPTFINAL.esp",
+      "local_id": 13025,
+      "stages": [
+        10,
+        20,
+        30,
+        100,
+        110,
+        120,
+        130
+      ],
+      "objectives": [
+        10,
+        20,
+        30
+      ],
+      "aliases": [
+        0,
+        1
+      ],
+      "owned_aliases": {
+        "1": 13024
+      },
+      "enemy_aliases": [],
+      "contact_aliases": [
+        1
+      ],
+      "plugin_sha256": "c71cffbc686e4aa776cb0fa8756bb77269a3393541e7efb527763894d105c3c2",
+      "blueprint": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\QuestGraphExamples\\NativePatterns\\blueprint-conversation.json",
+      "locations": [],
+      "deliveries": []
+    },
+    "CKWTPatternDefense": {
+      "plugin": "000UPTFINAL.esp",
+      "local_id": 13035,
+      "stages": [
+        10,
+        100,
+        200
+      ],
+      "objectives": [
+        10
+      ],
+      "aliases": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "owned_aliases": {
+        "1": 13032,
+        "2": 13033,
+        "3": 13034
+      },
+      "enemy_aliases": [
+        2,
+        3
+      ],
+      "contact_aliases": [],
+      "plugin_sha256": "c71cffbc686e4aa776cb0fa8756bb77269a3393541e7efb527763894d105c3c2",
+      "blueprint": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\QuestGraphExamples\\NativePatterns\\blueprint-defense-live-v3.json",
+      "locations": [],
+      "deliveries": []
+    },
+    "UPTLastDelivery": {
+      "plugin": "000UPTFINAL.esp",
+      "local_id": 16655,
+      "stages": [
+        5,
+        10,
+        30,
+        35,
+        40,
+        44,
+        45,
+        60,
+        65,
+        80,
+        85,
+        100,
+        110
+      ],
+      "objectives": [
+        5,
+        10,
+        35,
+        40,
+        45,
+        65,
+        80,
+        85
+      ],
+      "aliases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "owned_aliases": {
+        "1": 16646,
+        "2": 16647,
+        "3": 16649,
+        "4": 16650,
+        "5": 16651
+      },
+      "enemy_aliases": [],
+      "contact_aliases": [
+        1,
+        2
+      ],
+      "plugin_sha256": "c71cffbc686e4aa776cb0fa8756bb77269a3393541e7efb527763894d105c3c2",
+      "blueprint": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\TheLastDelivery\\blueprint.json",
+      "locations": [],
+      "deliveries": [
+        {
+          "id": "ClinicStock",
+          "local_id": 16638,
+          "plugin": "000UPTFINAL.esp",
+          "count": 1,
+          "recipient_alias": 2,
+          "recipient_local": 16647
+        }
+      ]
+    }
+  }
+}

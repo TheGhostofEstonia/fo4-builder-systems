@@ -1,0 +1,144 @@
+{
+  "transaction": {
+    "receipt": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\install-history\\20261023-161714-d56ae7e2\\receipt.json",
+    "label": "Publish subgraph test FAPPathWalk",
+    "state": "installed",
+    "files": [
+      {
+        "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\AnimTextData\\AnimationFileData\\2140094428221488836.txt",
+        "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\install-history\\20261023-161714-d56ae7e2\\0.before",
+        "before_sha256": "7d6b82607995d51ffc5f74f41d3fa3e6018ac390525371b488336767c2b9b6de",
+        "after_sha256": "7d6b82607995d51ffc5f74f41d3fa3e6018ac390525371b488336767c2b9b6de"
+      },
+      {
+        "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\AnimTextData\\AnimationOffsets\\1731055868.txt",
+        "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\install-history\\20261023-161714-d56ae7e2\\1.before",
+        "before_sha256": "21be46bdd1a0f44190ff4f87b8abed18787d87cb6e0647889006964bd4d884d5",
+        "after_sha256": "21be46bdd1a0f44190ff4f87b8abed18787d87cb6e0647889006964bd4d884d5"
+      },
+      {
+        "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\AnimTextData\\AnimationOffsets\\2140094428221488836.txt",
+        "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\install-history\\20261023-161714-d56ae7e2\\2.before",
+        "before_sha256": "d581e3783d6277ff46b2824fdacbaa14b94d3aa952156a726a2708929fda7223",
+        "after_sha256": "d581e3783d6277ff46b2824fdacbaa14b94d3aa952156a726a2708929fda7223"
+      },
+      {
+        "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\AnimTextData\\AnimEventInfo\\1630969862.txt",
+        "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\install-history\\20261023-161714-d56ae7e2\\3.before",
+        "before_sha256": "30e6e9e81b36eedf2d1ade86d111fec3e616d7c702f1902a761a2db40e2178a5",
+        "after_sha256": "30e6e9e81b36eedf2d1ade86d111fec3e616d7c702f1902a761a2db40e2178a5"
+      },
+      {
+        "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\AnimTextData\\AnimEventInfo\\871317188.txt",
+        "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\install-history\\20261023-161714-d56ae7e2\\4.before",
+        "before_sha256": "3a719064b4188e95ddf207214066f6f40fc7c62553522390bc536fb3c2dcdd5c",
+        "after_sha256": "3a719064b4188e95ddf207214066f6f40fc7c62553522390bc536fb3c2dcdd5c"
+      },
+      {
+        "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\AnimTextData\\ClipGeneratorData\\1630969862.txt",
+        "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\install-history\\20261023-161714-d56ae7e2\\5.before",
+        "before_sha256": "155e50d340cd1ff0d069b4e2b2bf2db088b5906e7aa0acc1102eb7485ccca166",
+        "after_sha256": "155e50d340cd1ff0d069b4e2b2bf2db088b5906e7aa0acc1102eb7485ccca166"
+      },
+      {
+        "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\AnimTextData\\ClipGeneratorData\\871317188.txt",
+        "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\install-history\\20261023-161714-d56ae7e2\\6.before",
+        "before_sha256": "c2adc6e29978740e43e59b60d9c1f8464899228532d3b4ec6f1a055bae3060f9",
+        "after_sha256": "c2adc6e29978740e43e59b60d9c1f8464899228532d3b4ec6f1a055bae3060f9"
+      },
+      {
+        "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\AnimTextData\\SyncAnimData\\ResolvedSyncAnimDataFAPPathWalkTest.txt",
+        "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\install-history\\20261023-161714-d56ae7e2\\7.before",
+        "before_sha256": "e7ada1e4547b937e36de355a5001b1373f4fd169a4a60a7b56838e329aef2935",
+        "after_sha256": "e7ada1e4547b937e36de355a5001b1373f4fd169a4a60a7b56838e329aef2935"
+      },
+      {
+        "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\actors\\FAPPathWalk\\FAPPathWalkProject.hkx",
+        "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\install-history\\20261023-161714-d56ae7e2\\8.before",
+        "before_sha256": "6a07d1faca8c96c22c9a477f461f68cbae8683bfc4bf1bb20a3e1ccec1e39cf3",
+        "after_sha256": "6a07d1faca8c96c22c9a477f461f68cbae8683bfc4bf1bb20a3e1ccec1e39cf3"
+      },
+      {
+        "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\actors\\FAPPathWalk\\Animations\\Idle.hkx",
+        "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\install-history\\20261023-161714-d56ae7e2\\9.before",
+        "before_sha256": "876980384d635df4467d4b2f43f2dca8979cb5f69ef1e91694fbfb118c66f158",
+        "after_sha256": "876980384d635df4467d4b2f43f2dca8979cb5f69ef1e91694fbfb118c66f158"
+      },
+      {
+        "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\actors\\FAPPathWalk\\Animations\\WalkPath.hkx",
+        "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\install-history\\20261023-161714-d56ae7e2\\10.before",
+        "before_sha256": "f4079ba6dfc75004dee83294a54ffe23a00f1f1914eae6275b6f74be4de42f21",
+        "after_sha256": "f4079ba6dfc75004dee83294a54ffe23a00f1f1914eae6275b6f74be4de42f21"
+      },
+      {
+        "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\actors\\FAPPathWalk\\Behaviors\\FAPPathWalkCore.hkx",
+        "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\install-history\\20261023-161714-d56ae7e2\\11.before",
+        "before_sha256": "59fbee29ec7b6f69f50d733cb5dfca80c5f63b54ecd7ec829cdfc9b4aad73fd6",
+        "after_sha256": "59fbee29ec7b6f69f50d733cb5dfca80c5f63b54ecd7ec829cdfc9b4aad73fd6"
+      },
+      {
+        "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\actors\\FAPPathWalk\\Behaviors\\FAPPathWalkRoot.hkx",
+        "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\install-history\\20261023-161714-d56ae7e2\\12.before",
+        "before_sha256": "d7a287f58cdedae5ee06545febb00073b60025141a54ca64d53ae6b29760f083",
+        "after_sha256": "d7a287f58cdedae5ee06545febb00073b60025141a54ca64d53ae6b29760f083"
+      },
+      {
+        "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\actors\\FAPPathWalk\\CharacterAssets\\Skeleton.hkx",
+        "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\install-history\\20261023-161714-d56ae7e2\\13.before",
+        "before_sha256": "ffd2a5d68c47cf998e505bae2af117ccf641fb7107182f0f28ebcedc65f60d96",
+        "after_sha256": "ffd2a5d68c47cf998e505bae2af117ccf641fb7107182f0f28ebcedc65f60d96"
+      },
+      {
+        "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\actors\\FAPPathWalk\\Characters\\FAPPathWalkCharacter.hkx",
+        "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\install-history\\20261023-161714-d56ae7e2\\14.before",
+        "before_sha256": "15963cfad183279d6d9f9aff7509a3ef8af90c5c5a564f4dd82ac3baeeaef293",
+        "after_sha256": "15963cfad183279d6d9f9aff7509a3ef8af90c5c5a564f4dd82ac3baeeaef293"
+      },
+      {
+        "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\FAPPathWalkTest.esp",
+        "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\install-history\\20261023-161714-d56ae7e2\\15.before",
+        "before_sha256": "94941fa43d548e6ae110cc1a381a33d8645b1297bd4d11a74c859bbadb821e9d",
+        "after_sha256": "658ea96886b010a628490163b043cfb08566898b5cab4e7434c51b2bbd767a43"
+      },
+      {
+        "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Scripts\\FAPBehaviorProbe.pex",
+        "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\install-history\\20261023-161714-d56ae7e2\\16.before",
+        "before_sha256": "8c1efc3a8d24b260d6d9cb107a40f0176c008028b401da96730bcb860f18d164",
+        "after_sha256": "c0b4ca039a33447997b05141eb49c71e4316c12d8b95ae12e88b0cb4873a9262"
+      },
+      {
+        "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Scripts\\Source\\User\\FAPBehaviorProbe.psc",
+        "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\install-history\\20261023-161714-d56ae7e2\\17.before",
+        "before_sha256": "4b6fbe8f63ae48fe63e2b9cc624c4affc5c89ffb6db71b70aa8ad0ee8b652374",
+        "after_sha256": "4b6fbe8f63ae48fe63e2b9cc624c4affc5c89ffb6db71b70aa8ad0ee8b652374"
+      },
+      {
+        "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\AnimTextData\\AnimationOffsets\\PersistantSubgraphInfoAndOffsetData.txt",
+        "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\install-history\\20261023-161714-d56ae7e2\\18.before",
+        "before_sha256": "79ac311f6e624e0800c37f1771207f4dc2cf88588471e9b8e2a65faa830f3964",
+        "after_sha256": "79ac311f6e624e0800c37f1771207f4dc2cf88588471e9b8e2a65faa830f3964"
+      },
+      {
+        "path": "C:\\Users\\taavi\\AppData\\Local\\Fallout4\\Plugins.txt",
+        "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\install-history\\20261023-161714-d56ae7e2\\19.before",
+        "before_sha256": "9c795419d1154922b4ef81deebc8f3945252ebe0381fe3a4d58f8335c28a1ef2",
+        "after_sha256": "9c795419d1154922b4ef81deebc8f3945252ebe0381fe3a4d58f8335c28a1ef2"
+      },
+      {
+        "path": "C:\\Users\\taavi\\AppData\\Local\\Fallout4\\loadorder.txt",
+        "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\install-history\\20261023-161714-d56ae7e2\\20.before",
+        "before_sha256": "8b87b83c12ac5288bcff623848016c68f8a876b763db4f0bf039ab2053936711",
+        "after_sha256": "e19970c535ea4fa918bd168fc6fa5f3d7e506661801ad3eeae99c1896c1ddc81"
+      },
+      {
+        "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\behavior-installs\\FAPPathWalk-test.json",
+        "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\install-history\\20261023-161714-d56ae7e2\\21.before",
+        "before_sha256": "f70c108596f6c9c3e7b3c08ec0415cfd14d18e6cd1ab06920e265b3ff199af33",
+        "after_sha256": "e6ae586825dbb47c246a33b26065fe1a28327ae349ff7873dcb41cff4574f5f2"
+      }
+    ]
+  },
+  "coc": "coc FAPAnimationLab",
+  "actor": "Subgraph Test Actor",
+  "gameplay_verified": false
+}

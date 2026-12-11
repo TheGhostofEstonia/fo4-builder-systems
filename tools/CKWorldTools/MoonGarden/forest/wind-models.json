@@ -1,0 +1,2406 @@
+[
+  {
+    "source": 12835,
+    "local": 29186,
+    "id": "Moonbell",
+    "sourceMesh": "MoonGarden\\Forest\\Moonbell.nif",
+    "mesh": "MoonGarden\\Wind\\Moonbell.nif",
+    "bounds": [
+      -25,
+      -31,
+      -2,
+      22,
+      24,
+      36
+    ],
+    "sourceBounds": [
+      -17,
+      -23,
+      0,
+      14,
+      16,
+      34
+    ],
+    "role": "flower",
+    "weightedShapes": 1
+  },
+  {
+    "source": 12836,
+    "local": 29187,
+    "id": "StarRosette",
+    "sourceMesh": "MoonGarden\\Forest\\StarRosette.nif",
+    "mesh": "MoonGarden\\Wind\\StarRosette.nif",
+    "bounds": [
+      -25,
+      -34,
+      -2,
+      29,
+      31,
+      17
+    ],
+    "sourceBounds": [
+      -17,
+      -26,
+      0,
+      21,
+      23,
+      15
+    ],
+    "role": "flower",
+    "weightedShapes": 1
+  },
+  {
+    "source": 12932,
+    "local": 29268,
+    "id": "WoodGrass04",
+    "sourceMesh": "MoonGarden\\Forest\\Grass\\WoodGrass04.nif",
+    "mesh": "MoonGarden\\Wind\\WoodGrass04.nif",
+    "bounds": [
+      60,
+      -31,
+      170,
+      1146,
+      1147,
+      848
+    ],
+    "sourceBounds": [
+      68,
+      -23,
+      172,
+      1138,
+      1139,
+      846
+    ],
+    "role": "grass",
+    "origin": [
+      -4480,
+      0,
+      0
+    ],
+    "weightedShapes": 1
+  },
+  {
+    "source": 12933,
+    "local": 29269,
+    "id": "WoodGrass05",
+    "sourceMesh": "MoonGarden\\Forest\\Grass\\WoodGrass05.nif",
+    "mesh": "MoonGarden\\Wind\\WoodGrass05.nif",
+    "bounds": [
+      59,
+      -48,
+      123,
+      1171,
+      1145,
+      943
+    ],
+    "sourceBounds": [
+      67,
+      -40,
+      125,
+      1163,
+      1137,
+      941
+    ],
+    "role": "grass",
+    "origin": [
+      -4480,
+      1120,
+      0
+    ],
+    "weightedShapes": 1
+  },
+  {
+    "source": 12934,
+    "local": 29270,
+    "id": "WoodGrass06",
+    "sourceMesh": "MoonGarden\\Forest\\Grass\\WoodGrass06.nif",
+    "mesh": "MoonGarden\\Wind\\WoodGrass06.nif",
+    "bounds": [
+      60,
+      -34,
+      128,
+      1168,
+      1146,
+      935
+    ],
+    "sourceBounds": [
+      68,
+      -26,
+      130,
+      1160,
+      1138,
+      933
+    ],
+    "role": "grass",
+    "origin": [
+      -4480,
+      2240,
+      0
+    ],
+    "weightedShapes": 1
+  },
+  {
+    "source": 12935,
+    "local": 29271,
+    "id": "WoodGrass07",
+    "sourceMesh": "MoonGarden\\Forest\\Grass\\WoodGrass07.nif",
+    "mesh": "MoonGarden\\Wind\\WoodGrass07.nif",
+    "bounds": [
+      72,
+      -40,
+      206,
+      1157,
+      1087,
+      790
+    ],
+    "sourceBounds": [
+      80,
+      -32,
+      208,
+      1149,
+      1079,
+      788
+    ],
+    "role": "grass",
+    "origin": [
+      -4480,
+      3360,
+      0
+    ],
+    "weightedShapes": 1
+  },
+  {
+    "source": 12940,
+    "local": 29276,
+    "id": "WoodGrass14",
+    "sourceMesh": "MoonGarden\\Forest\\Grass\\WoodGrass14.nif",
+    "mesh": "MoonGarden\\Wind\\WoodGrass14.nif",
+    "bounds": [
+      -36,
+      -40,
+      -35,
+      1157,
+      1160,
+      264
+    ],
+    "sourceBounds": [
+      -28,
+      -32,
+      -33,
+      1149,
+      1152,
+      262
+    ],
+    "role": "grass",
+    "origin": [
+      -3360,
+      0,
+      0
+    ],
+    "weightedShapes": 1
+  },
+  {
+    "source": 12941,
+    "local": 29277,
+    "id": "WoodGrass15",
+    "sourceMesh": "MoonGarden\\Forest\\Grass\\WoodGrass15.nif",
+    "mesh": "MoonGarden\\Wind\\WoodGrass15.nif",
+    "bounds": [
+      -40,
+      -54,
+      -11,
+      1163,
+      1158,
+      229
+    ],
+    "sourceBounds": [
+      -32,
+      -46,
+      -9,
+      1155,
+      1150,
+      227
+    ],
+    "role": "grass",
+    "origin": [
+      -3360,
+      1120,
+      0
+    ],
+    "weightedShapes": 1
+  },
+  {
+    "source": 12942,
+    "local": 29278,
+    "id": "WoodGrass16",
+    "sourceMesh": "MoonGarden\\Forest\\Grass\\WoodGrass16.nif",
+    "mesh": "MoonGarden\\Wind\\WoodGrass16.nif",
+    "bounds": [
+      -49,
+      -36,
+      -21,
+      1149,
+      1142,
+      218
+    ],
+    "sourceBounds": [
+      -41,
+      -28,
+      -19,
+      1141,
+      1134,
+      216
+    ],
+    "role": "grass",
+    "origin": [
+      -3360,
+      2240,
+      0
+    ],
+    "weightedShapes": 1
+  },
+  {
+    "source": 12943,
+    "local": 29279,
+    "id": "WoodGrass17",
+    "sourceMesh": "MoonGarden\\Forest\\Grass\\WoodGrass17.nif",
+    "mesh": "MoonGarden\\Wind\\WoodGrass17.nif",
+    "bounds": [
+      -51,
+      -39,
+      105,
+      1151,
+      1087,
+      1007
+    ],
+    "sourceBounds": [
+      -43,
+      -31,
+      107,
+      1143,
+      1079,
+      1005
+    ],
+    "role": "grass",
+    "origin": [
+      -3360,
+      3360,
+      0
+    ],
+    "weightedShapes": 1
+  },
+  {
+    "source": 12948,
+    "local": 29284,
+    "id": "WoodGrass24",
+    "sourceMesh": "MoonGarden\\Forest\\Grass\\WoodGrass24.nif",
+    "mesh": "MoonGarden\\Wind\\WoodGrass24.nif",
+    "bounds": [
+      -22,
+      -37,
+      -23,
+      1154,
+      1145,
+      120
+    ],
+    "sourceBounds": [
+      -14,
+      -29,
+      -21,
+      1146,
+      1137,
+      118
+    ],
+    "role": "grass",
+    "origin": [
+      -2240,
+      0,
+      0
+    ],
+    "weightedShapes": 1
+  },
+  {
+    "source": 12949,
+    "local": 29285,
+    "id": "WoodGrass25",
+    "sourceMesh": "MoonGarden\\Forest\\Grass\\WoodGrass25.nif",
+    "mesh": "MoonGarden\\Wind\\WoodGrass25.nif",
+    "bounds": [
+      -29,
+      -49,
+      -43,
+      1161,
+      1159,
+      123
+    ],
+    "sourceBounds": [
+      -21,
+      -41,
+      -41,
+      1153,
+      1151,
+      121
+    ],
+    "role": "grass",
+    "origin": [
+      -2240,
+      1120,
+      0
+    ],
+    "weightedShapes": 1
+  },
+  {
+    "source": 12950,
+    "local": 29286,
+    "id": "WoodGrass26",
+    "sourceMesh": "MoonGarden\\Forest\\Grass\\WoodGrass26.nif",
+    "mesh": "MoonGarden\\Wind\\WoodGrass26.nif",
+    "bounds": [
+      -23,
+      -51,
+      -37,
+      1168,
+      1161,
+      273
+    ],
+    "sourceBounds": [
+      -15,
+      -43,
+      -35,
+      1160,
+      1153,
+      271
+    ],
+    "role": "grass",
+    "origin": [
+      -2240,
+      2240,
+      0
+    ],
+    "weightedShapes": 1
+  },
+  {
+    "source": 12951,
+    "local": 29287,
+    "id": "WoodGrass27",
+    "sourceMesh": "MoonGarden\\Forest\\Grass\\WoodGrass27.nif",
+    "mesh": "MoonGarden\\Wind\\WoodGrass27.nif",
+    "bounds": [
+      -40,
+      -41,
+      111,
+      1168,
+      1081,
+      1123
+    ],
+    "sourceBounds": [
+      -32,
+      -33,
+      113,
+      1160,
+      1073,
+      1121
+    ],
+    "role": "grass",
+    "origin": [
+      -2240,
+      3360,
+      0
+    ],
+    "weightedShapes": 1
+  },
+  {
+    "source": 12956,
+    "local": 29292,
+    "id": "WoodGrass34",
+    "sourceMesh": "MoonGarden\\Forest\\Grass\\WoodGrass34.nif",
+    "mesh": "MoonGarden\\Wind\\WoodGrass34.nif",
+    "bounds": [
+      -6,
+      274,
+      -42,
+      1157,
+      1144,
+      49
+    ],
+    "sourceBounds": [
+      2,
+      282,
+      -40,
+      1149,
+      1136,
+      47
+    ],
+    "role": "grass",
+    "origin": [
+      -1120,
+      0,
+      0
+    ],
+    "weightedShapes": 1
+  },
+  {
+    "source": 12957,
+    "local": 29293,
+    "id": "WoodGrass35",
+    "sourceMesh": "MoonGarden\\Forest\\Grass\\WoodGrass35.nif",
+    "mesh": "MoonGarden\\Wind\\WoodGrass35.nif",
+    "bounds": [
+      -22,
+      -25,
+      -43,
+      1134,
+      1177,
+      105
+    ],
+    "sourceBounds": [
+      -14,
+      -17,
+      -41,
+      1126,
+      1169,
+      103
+    ],
+    "role": "grass",
+    "origin": [
+      -1120,
+      1120,
+      0
+    ],
+    "weightedShapes": 1
+  },
+  {
+    "source": 12958,
+    "local": 29294,
+    "id": "WoodGrass36",
+    "sourceMesh": "MoonGarden\\Forest\\Grass\\WoodGrass36.nif",
+    "mesh": "MoonGarden\\Wind\\WoodGrass36.nif",
+    "bounds": [
+      -47,
+      -38,
+      -42,
+      1146,
+      1170,
+      258
+    ],
+    "sourceBounds": [
+      -39,
+      -30,
+      -40,
+      1138,
+      1162,
+      256
+    ],
+    "role": "grass",
+    "origin": [
+      -1120,
+      2240,
+      0
+    ],
+    "weightedShapes": 1
+  },
+  {
+    "source": 12959,
+    "local": 29295,
+    "id": "WoodGrass37",
+    "sourceMesh": "MoonGarden\\Forest\\Grass\\WoodGrass37.nif",
+    "mesh": "MoonGarden\\Wind\\WoodGrass37.nif",
+    "bounds": [
+      -38,
+      -32,
+      53,
+      1161,
+      1093,
+      901
+    ],
+    "sourceBounds": [
+      -30,
+      -24,
+      55,
+      1153,
+      1085,
+      899
+    ],
+    "role": "grass",
+    "origin": [
+      -1120,
+      3360,
+      0
+    ],
+    "weightedShapes": 1
+  },
+  {
+    "source": 12964,
+    "local": 29300,
+    "id": "WoodGrass44",
+    "sourceMesh": "MoonGarden\\Forest\\Grass\\WoodGrass44.nif",
+    "mesh": "MoonGarden\\Wind\\WoodGrass44.nif",
+    "bounds": [
+      -23,
+      270,
+      -38,
+      809,
+      1154,
+      64
+    ],
+    "sourceBounds": [
+      -15,
+      278,
+      -36,
+      801,
+      1146,
+      62
+    ],
+    "role": "grass",
+    "origin": [
+      0,
+      0,
+      0
+    ],
+    "weightedShapes": 1
+  },
+  {
+    "source": 12965,
+    "local": 29301,
+    "id": "WoodGrass45",
+    "sourceMesh": "MoonGarden\\Forest\\Grass\\WoodGrass45.nif",
+    "mesh": "MoonGarden\\Wind\\WoodGrass45.nif",
+    "bounds": [
+      -34,
+      -24,
+      -43,
+      1158,
+      1171,
+      108
+    ],
+    "sourceBounds": [
+      -26,
+      -16,
+      -41,
+      1150,
+      1163,
+      106
+    ],
+    "role": "grass",
+    "origin": [
+      0,
+      1120,
+      0
+    ],
+    "weightedShapes": 1
+  },
+  {
+    "source": 12966,
+    "local": 29302,
+    "id": "WoodGrass46",
+    "sourceMesh": "MoonGarden\\Forest\\Grass\\WoodGrass46.nif",
+    "mesh": "MoonGarden\\Wind\\WoodGrass46.nif",
+    "bounds": [
+      -28,
+      -16,
+      -42,
+      1146,
+      1163,
+      153
+    ],
+    "sourceBounds": [
+      -20,
+      -8,
+      -40,
+      1138,
+      1155,
+      151
+    ],
+    "role": "grass",
+    "origin": [
+      0,
+      2240,
+      0
+    ],
+    "weightedShapes": 1
+  },
+  {
+    "source": 12967,
+    "local": 29303,
+    "id": "WoodGrass47",
+    "sourceMesh": "MoonGarden\\Forest\\Grass\\WoodGrass47.nif",
+    "mesh": "MoonGarden\\Wind\\WoodGrass47.nif",
+    "bounds": [
+      -62,
+      -26,
+      -35,
+      1154,
+      1088,
+      510
+    ],
+    "sourceBounds": [
+      -54,
+      -18,
+      -33,
+      1146,
+      1080,
+      508
+    ],
+    "role": "grass",
+    "origin": [
+      0,
+      3360,
+      0
+    ],
+    "weightedShapes": 1
+  },
+  {
+    "source": 12972,
+    "local": 29308,
+    "id": "WoodGrass54",
+    "sourceMesh": "MoonGarden\\Forest\\Grass\\WoodGrass54.nif",
+    "mesh": "MoonGarden\\Wind\\WoodGrass54.nif",
+    "bounds": [
+      167,
+      -31,
+      -42,
+      1152,
+      1150,
+      124
+    ],
+    "sourceBounds": [
+      175,
+      -23,
+      -40,
+      1144,
+      1142,
+      122
+    ],
+    "role": "grass",
+    "origin": [
+      1120,
+      0,
+      0
+    ],
+    "weightedShapes": 1
+  },
+  {
+    "source": 12973,
+    "local": 29309,
+    "id": "WoodGrass55",
+    "sourceMesh": "MoonGarden\\Forest\\Grass\\WoodGrass55.nif",
+    "mesh": "MoonGarden\\Wind\\WoodGrass55.nif",
+    "bounds": [
+      -32,
+      -40,
+      -38,
+      1149,
+      1130,
+      137
+    ],
+    "sourceBounds": [
+      -24,
+      -32,
+      -36,
+      1141,
+      1122,
+      135
+    ],
+    "role": "grass",
+    "origin": [
+      1120,
+      1120,
+      0
+    ],
+    "weightedShapes": 1
+  },
+  {
+    "source": 12974,
+    "local": 29310,
+    "id": "WoodGrass56",
+    "sourceMesh": "MoonGarden\\Forest\\Grass\\WoodGrass56.nif",
+    "mesh": "MoonGarden\\Wind\\WoodGrass56.nif",
+    "bounds": [
+      -42,
+      -28,
+      -31,
+      1136,
+      1159,
+      152
+    ],
+    "sourceBounds": [
+      -34,
+      -20,
+      -29,
+      1128,
+      1151,
+      150
+    ],
+    "role": "grass",
+    "origin": [
+      1120,
+      2240,
+      0
+    ],
+    "weightedShapes": 1
+  },
+  {
+    "source": 12975,
+    "local": 29311,
+    "id": "WoodGrass57",
+    "sourceMesh": "MoonGarden\\Forest\\Grass\\WoodGrass57.nif",
+    "mesh": "MoonGarden\\Wind\\WoodGrass57.nif",
+    "bounds": [
+      -25,
+      -34,
+      62,
+      1131,
+      1081,
+      663
+    ],
+    "sourceBounds": [
+      -17,
+      -26,
+      64,
+      1123,
+      1073,
+      661
+    ],
+    "role": "grass",
+    "origin": [
+      1120,
+      3360,
+      0
+    ],
+    "weightedShapes": 1
+  },
+  {
+    "source": 12980,
+    "local": 29316,
+    "id": "WoodGrass64",
+    "sourceMesh": "MoonGarden\\Forest\\Grass\\WoodGrass64.nif",
+    "mesh": "MoonGarden\\Wind\\WoodGrass64.nif",
+    "bounds": [
+      -40,
+      -37,
+      -9,
+      1167,
+      1155,
+      197
+    ],
+    "sourceBounds": [
+      -32,
+      -29,
+      -7,
+      1159,
+      1147,
+      195
+    ],
+    "role": "grass",
+    "origin": [
+      2240,
+      0,
+      0
+    ],
+    "weightedShapes": 1
+  },
+  {
+    "source": 12981,
+    "local": 29317,
+    "id": "WoodGrass65",
+    "sourceMesh": "MoonGarden\\Forest\\Grass\\WoodGrass65.nif",
+    "mesh": "MoonGarden\\Wind\\WoodGrass65.nif",
+    "bounds": [
+      -37,
+      -43,
+      -33,
+      1141,
+      1144,
+      323
+    ],
+    "sourceBounds": [
+      -29,
+      -35,
+      -31,
+      1133,
+      1136,
+      321
+    ],
+    "role": "grass",
+    "origin": [
+      2240,
+      1120,
+      0
+    ],
+    "weightedShapes": 1
+  },
+  {
+    "source": 12982,
+    "local": 29318,
+    "id": "WoodGrass66",
+    "sourceMesh": "MoonGarden\\Forest\\Grass\\WoodGrass66.nif",
+    "mesh": "MoonGarden\\Wind\\WoodGrass66.nif",
+    "bounds": [
+      -39,
+      -28,
+      -1,
+      1142,
+      1159,
+      315
+    ],
+    "sourceBounds": [
+      -31,
+      -20,
+      1,
+      1134,
+      1151,
+      313
+    ],
+    "role": "grass",
+    "origin": [
+      2240,
+      2240,
+      0
+    ],
+    "weightedShapes": 1
+  },
+  {
+    "source": 12983,
+    "local": 29319,
+    "id": "WoodGrass67",
+    "sourceMesh": "MoonGarden\\Forest\\Grass\\WoodGrass67.nif",
+    "mesh": "MoonGarden\\Wind\\WoodGrass67.nif",
+    "bounds": [
+      -32,
+      -34,
+      112,
+      1151,
+      1095,
+      816
+    ],
+    "sourceBounds": [
+      -24,
+      -26,
+      114,
+      1143,
+      1087,
+      814
+    ],
+    "role": "grass",
+    "origin": [
+      2240,
+      3360,
+      0
+    ],
+    "weightedShapes": 1
+  },
+  {
+    "source": 12988,
+    "local": 29324,
+    "id": "WoodGrass74",
+    "sourceMesh": "MoonGarden\\Forest\\Grass\\WoodGrass74.nif",
+    "mesh": "MoonGarden\\Wind\\WoodGrass74.nif",
+    "bounds": [
+      -31,
+      -27,
+      86,
+      1079,
+      1161,
+      893
+    ],
+    "sourceBounds": [
+      -23,
+      -19,
+      88,
+      1071,
+      1153,
+      891
+    ],
+    "role": "grass",
+    "origin": [
+      3360,
+      0,
+      0
+    ],
+    "weightedShapes": 1
+  },
+  {
+    "source": 12989,
+    "local": 29325,
+    "id": "WoodGrass75",
+    "sourceMesh": "MoonGarden\\Forest\\Grass\\WoodGrass75.nif",
+    "mesh": "MoonGarden\\Wind\\WoodGrass75.nif",
+    "bounds": [
+      -31,
+      -37,
+      164,
+      1085,
+      1158,
+      1106
+    ],
+    "sourceBounds": [
+      -23,
+      -29,
+      166,
+      1077,
+      1150,
+      1104
+    ],
+    "role": "grass",
+    "origin": [
+      3360,
+      1120,
+      0
+    ],
+    "weightedShapes": 1
+  },
+  {
+    "source": 12990,
+    "local": 29326,
+    "id": "WoodGrass76",
+    "sourceMesh": "MoonGarden\\Forest\\Grass\\WoodGrass76.nif",
+    "mesh": "MoonGarden\\Wind\\WoodGrass76.nif",
+    "bounds": [
+      -43,
+      -29,
+      212,
+      1070,
+      1162,
+      1103
+    ],
+    "sourceBounds": [
+      -35,
+      -21,
+      214,
+      1062,
+      1154,
+      1101
+    ],
+    "role": "grass",
+    "origin": [
+      3360,
+      2240,
+      0
+    ],
+    "weightedShapes": 1
+  },
+  {
+    "source": 12991,
+    "local": 29327,
+    "id": "WoodGrass77",
+    "sourceMesh": "MoonGarden\\Forest\\Grass\\WoodGrass77.nif",
+    "mesh": "MoonGarden\\Wind\\WoodGrass77.nif",
+    "bounds": [
+      -37,
+      -31,
+      236,
+      1075,
+      1087,
+      1007
+    ],
+    "sourceBounds": [
+      -29,
+      -23,
+      238,
+      1067,
+      1079,
+      1005
+    ],
+    "role": "grass",
+    "origin": [
+      3360,
+      3360,
+      0
+    ],
+    "weightedShapes": 1
+  },
+  {
+    "source": 3332,
+    "local": 29332,
+    "id": "Understory_1_5",
+    "sourceMesh": "MoonGarden\\Understory\\Understory_1_5.nif",
+    "mesh": "MoonGarden\\Wind\\Understory_1_5.nif",
+    "bounds": [
+      457,
+      -143,
+      14,
+      959,
+      873,
+      92
+    ],
+    "sourceBounds": [
+      465,
+      -135,
+      16,
+      951,
+      865,
+      90
+    ],
+    "role": "grass",
+    "origin": [
+      -2520,
+      0,
+      0
+    ],
+    "weightedShapes": 3
+  },
+  {
+    "source": 3333,
+    "local": 29333,
+    "id": "Understory_1_6",
+    "sourceMesh": "MoonGarden\\Understory\\Understory_1_6.nif",
+    "mesh": "MoonGarden\\Wind\\Understory_1_6.nif",
+    "bounds": [
+      489,
+      -116,
+      -17,
+      969,
+      959,
+      83
+    ],
+    "sourceBounds": [
+      497,
+      -108,
+      -15,
+      961,
+      951,
+      81
+    ],
+    "role": "grass",
+    "origin": [
+      -2520,
+      840,
+      0
+    ],
+    "weightedShapes": 3
+  },
+  {
+    "source": 3334,
+    "local": 29334,
+    "id": "Understory_1_7",
+    "sourceMesh": "MoonGarden\\Understory\\Understory_1_7.nif",
+    "mesh": "MoonGarden\\Wind\\Understory_1_7.nif",
+    "bounds": [
+      441,
+      -110,
+      -33,
+      973,
+      618,
+      70
+    ],
+    "sourceBounds": [
+      449,
+      -102,
+      -31,
+      965,
+      610,
+      68
+    ],
+    "role": "grass",
+    "origin": [
+      -2520,
+      1680,
+      0
+    ],
+    "weightedShapes": 3
+  },
+  {
+    "source": 3339,
+    "local": 29339,
+    "id": "Understory_2_5",
+    "sourceMesh": "MoonGarden\\Understory\\Understory_2_5.nif",
+    "mesh": "MoonGarden\\Wind\\Understory_2_5.nif",
+    "bounds": [
+      -95,
+      -230,
+      -49,
+      1005,
+      938,
+      104
+    ],
+    "sourceBounds": [
+      -87,
+      -222,
+      -47,
+      997,
+      930,
+      102
+    ],
+    "role": "grass",
+    "origin": [
+      -1680,
+      0,
+      0
+    ],
+    "weightedShapes": 4
+  },
+  {
+    "source": 3340,
+    "local": 29340,
+    "id": "Understory_2_6",
+    "sourceMesh": "MoonGarden\\Understory\\Understory_2_6.nif",
+    "mesh": "MoonGarden\\Wind\\Understory_2_6.nif",
+    "bounds": [
+      -89,
+      -209,
+      -50,
+      970,
+      1040,
+      77
+    ],
+    "sourceBounds": [
+      -81,
+      -201,
+      -48,
+      962,
+      1032,
+      75
+    ],
+    "role": "grass",
+    "origin": [
+      -1680,
+      840,
+      0
+    ],
+    "weightedShapes": 3
+  },
+  {
+    "source": 3341,
+    "local": 29341,
+    "id": "Understory_2_7",
+    "sourceMesh": "MoonGarden\\Understory\\Understory_2_7.nif",
+    "mesh": "MoonGarden\\Wind\\Understory_2_7.nif",
+    "bounds": [
+      -90,
+      -147,
+      -49,
+      954,
+      847,
+      70
+    ],
+    "sourceBounds": [
+      -82,
+      -139,
+      -47,
+      946,
+      839,
+      68
+    ],
+    "role": "grass",
+    "origin": [
+      -1680,
+      1680,
+      0
+    ],
+    "weightedShapes": 3
+  },
+  {
+    "source": 3346,
+    "local": 29346,
+    "id": "Understory_3_5",
+    "sourceMesh": "MoonGarden\\Understory\\Understory_3_5.nif",
+    "mesh": "MoonGarden\\Wind\\Understory_3_5.nif",
+    "bounds": [
+      -126,
+      -83,
+      -55,
+      958,
+      979,
+      28
+    ],
+    "sourceBounds": [
+      -118,
+      -75,
+      -53,
+      950,
+      971,
+      26
+    ],
+    "role": "grass",
+    "origin": [
+      -840,
+      0,
+      0
+    ],
+    "weightedShapes": 3
+  },
+  {
+    "source": 3347,
+    "local": 29347,
+    "id": "Understory_3_6",
+    "sourceMesh": "MoonGarden\\Understory\\Understory_3_6.nif",
+    "mesh": "MoonGarden\\Wind\\Understory_3_6.nif",
+    "bounds": [
+      -27,
+      -57,
+      -51,
+      1012,
+      966,
+      71
+    ],
+    "sourceBounds": [
+      -19,
+      -49,
+      -49,
+      1004,
+      958,
+      69
+    ],
+    "role": "grass",
+    "origin": [
+      -840,
+      840,
+      0
+    ],
+    "weightedShapes": 3
+  },
+  {
+    "source": 3348,
+    "local": 29348,
+    "id": "Understory_3_7",
+    "sourceMesh": "MoonGarden\\Understory\\Understory_3_7.nif",
+    "mesh": "MoonGarden\\Wind\\Understory_3_7.nif",
+    "bounds": [
+      -83,
+      -99,
+      -50,
+      973,
+      795,
+      67
+    ],
+    "sourceBounds": [
+      -75,
+      -91,
+      -48,
+      965,
+      787,
+      65
+    ],
+    "role": "grass",
+    "origin": [
+      -840,
+      1680,
+      0
+    ],
+    "weightedShapes": 3
+  },
+  {
+    "source": 3353,
+    "local": 29353,
+    "id": "Understory_4_5",
+    "sourceMesh": "MoonGarden\\Understory\\Understory_4_5.nif",
+    "mesh": "MoonGarden\\Wind\\Understory_4_5.nif",
+    "bounds": [
+      -124,
+      -193,
+      -52,
+      820,
+      870,
+      65
+    ],
+    "sourceBounds": [
+      -116,
+      -185,
+      -50,
+      812,
+      862,
+      63
+    ],
+    "role": "grass",
+    "origin": [
+      0,
+      0,
+      0
+    ],
+    "weightedShapes": 5
+  },
+  {
+    "source": 3354,
+    "local": 29354,
+    "id": "Understory_4_6",
+    "sourceMesh": "MoonGarden\\Understory\\Understory_4_6.nif",
+    "mesh": "MoonGarden\\Wind\\Understory_4_6.nif",
+    "bounds": [
+      -140,
+      -193,
+      -53,
+      666,
+      997,
+      45
+    ],
+    "sourceBounds": [
+      -132,
+      -185,
+      -51,
+      658,
+      989,
+      43
+    ],
+    "role": "grass",
+    "origin": [
+      0,
+      840,
+      0
+    ],
+    "weightedShapes": 3
+  },
+  {
+    "source": 3355,
+    "local": 29355,
+    "id": "Understory_4_7",
+    "sourceMesh": "MoonGarden\\Understory\\Understory_4_7.nif",
+    "mesh": "MoonGarden\\Wind\\Understory_4_7.nif",
+    "bounds": [
+      -57,
+      -174,
+      -52,
+      417,
+      723,
+      35
+    ],
+    "sourceBounds": [
+      -49,
+      -166,
+      -50,
+      409,
+      715,
+      33
+    ],
+    "role": "grass",
+    "origin": [
+      0,
+      1680,
+      0
+    ],
+    "weightedShapes": 3
+  },
+  {
+    "source": 3360,
+    "local": 29360,
+    "id": "Understory_5_5",
+    "sourceMesh": "MoonGarden\\Understory\\Understory_5_5.nif",
+    "mesh": "MoonGarden\\Wind\\Understory_5_5.nif",
+    "bounds": [
+      374,
+      -98,
+      -52,
+      1045,
+      1007,
+      81
+    ],
+    "sourceBounds": [
+      382,
+      -90,
+      -50,
+      1037,
+      999,
+      79
+    ],
+    "role": "grass",
+    "origin": [
+      840,
+      0,
+      0
+    ],
+    "weightedShapes": 3
+  },
+  {
+    "source": 3361,
+    "local": 29361,
+    "id": "Understory_5_6",
+    "sourceMesh": "MoonGarden\\Understory\\Understory_5_6.nif",
+    "mesh": "MoonGarden\\Wind\\Understory_5_6.nif",
+    "bounds": [
+      133,
+      -183,
+      -49,
+      982,
+      890,
+      91
+    ],
+    "sourceBounds": [
+      141,
+      -175,
+      -47,
+      974,
+      882,
+      89
+    ],
+    "role": "grass",
+    "origin": [
+      840,
+      840,
+      0
+    ],
+    "weightedShapes": 3
+  },
+  {
+    "source": 3362,
+    "local": 29362,
+    "id": "Understory_5_7",
+    "sourceMesh": "MoonGarden\\Understory\\Understory_5_7.nif",
+    "mesh": "MoonGarden\\Wind\\Understory_5_7.nif",
+    "bounds": [
+      -38,
+      -164,
+      -49,
+      993,
+      679,
+      85
+    ],
+    "sourceBounds": [
+      -30,
+      -156,
+      -47,
+      985,
+      671,
+      83
+    ],
+    "role": "grass",
+    "origin": [
+      840,
+      1680,
+      0
+    ],
+    "weightedShapes": 3
+  },
+  {
+    "source": 3367,
+    "local": 29367,
+    "id": "Understory_6_5",
+    "sourceMesh": "MoonGarden\\Understory\\Understory_6_5.nif",
+    "mesh": "MoonGarden\\Wind\\Understory_6_5.nif",
+    "bounds": [
+      -44,
+      -54,
+      -23,
+      487,
+      924,
+      57
+    ],
+    "sourceBounds": [
+      -36,
+      -46,
+      -21,
+      479,
+      916,
+      55
+    ],
+    "role": "grass",
+    "origin": [
+      1680,
+      0,
+      0
+    ],
+    "weightedShapes": 3
+  },
+  {
+    "source": 3368,
+    "local": 29368,
+    "id": "Understory_6_6",
+    "sourceMesh": "MoonGarden\\Understory\\Understory_6_6.nif",
+    "mesh": "MoonGarden\\Wind\\Understory_6_6.nif",
+    "bounds": [
+      -82,
+      -64,
+      25,
+      454,
+      928,
+      109
+    ],
+    "sourceBounds": [
+      -74,
+      -56,
+      27,
+      446,
+      920,
+      107
+    ],
+    "role": "grass",
+    "origin": [
+      1680,
+      840,
+      0
+    ],
+    "weightedShapes": 3
+  },
+  {
+    "source": 3369,
+    "local": 29369,
+    "id": "Understory_6_7",
+    "sourceMesh": "MoonGarden\\Understory\\Understory_6_7.nif",
+    "mesh": "MoonGarden\\Wind\\Understory_6_7.nif",
+    "bounds": [
+      -215,
+      -244,
+      -8,
+      440,
+      604,
+      102
+    ],
+    "sourceBounds": [
+      -207,
+      -236,
+      -6,
+      432,
+      596,
+      100
+    ],
+    "role": "grass",
+    "origin": [
+      1680,
+      1680,
+      0
+    ],
+    "weightedShapes": 3
+  },
+  {
+    "source": 4096,
+    "local": 29200,
+    "id": "BellisPerennis",
+    "sourceMesh": "MoonGarden\\Flora\\BellisPerennis.nif",
+    "mesh": "MoonGarden\\Wind\\BellisPerennis.nif",
+    "bounds": [
+      -22,
+      -20,
+      -3,
+      17,
+      16,
+      11
+    ],
+    "sourceBounds": [
+      -14,
+      -12,
+      -1,
+      9,
+      8,
+      9
+    ],
+    "role": "flower",
+    "weightedShapes": 1
+  },
+  {
+    "source": 4128,
+    "local": 29232,
+    "id": "BellisPerennisB",
+    "sourceMesh": "MoonGarden\\Flora\\BellisPerennisB.nif",
+    "mesh": "MoonGarden\\Wind\\BellisPerennisB.nif",
+    "bounds": [
+      -20,
+      -15,
+      -3,
+      20,
+      18,
+      11
+    ],
+    "sourceBounds": [
+      -12,
+      -7,
+      -1,
+      12,
+      10,
+      9
+    ],
+    "role": "flower",
+    "weightedShapes": 1
+  },
+  {
+    "source": 4097,
+    "local": 29201,
+    "id": "LeucanthemumVulgare",
+    "sourceMesh": "MoonGarden\\Flora\\LeucanthemumVulgare.nif",
+    "mesh": "MoonGarden\\Wind\\LeucanthemumVulgare.nif",
+    "bounds": [
+      -24,
+      -18,
+      -3,
+      29,
+      26,
+      41
+    ],
+    "sourceBounds": [
+      -16,
+      -10,
+      -1,
+      21,
+      18,
+      39
+    ],
+    "role": "flower",
+    "weightedShapes": 1
+  },
+  {
+    "source": 4129,
+    "local": 29233,
+    "id": "LeucanthemumVulgareB",
+    "sourceMesh": "MoonGarden\\Flora\\LeucanthemumVulgareB.nif",
+    "mesh": "MoonGarden\\Wind\\LeucanthemumVulgareB.nif",
+    "bounds": [
+      -15,
+      -17,
+      -3,
+      28,
+      20,
+      41
+    ],
+    "sourceBounds": [
+      -7,
+      -9,
+      -1,
+      20,
+      12,
+      39
+    ],
+    "role": "flower",
+    "weightedShapes": 1
+  },
+  {
+    "source": 4098,
+    "local": 29202,
+    "id": "PapaverRhoeas",
+    "sourceMesh": "MoonGarden\\Flora\\PapaverRhoeas.nif",
+    "mesh": "MoonGarden\\Wind\\PapaverRhoeas.nif",
+    "bounds": [
+      -20,
+      -27,
+      -3,
+      21,
+      27,
+      46
+    ],
+    "sourceBounds": [
+      -12,
+      -19,
+      -1,
+      13,
+      19,
+      44
+    ],
+    "role": "flower",
+    "weightedShapes": 1
+  },
+  {
+    "source": 4130,
+    "local": 29234,
+    "id": "PapaverRhoeasB",
+    "sourceMesh": "MoonGarden\\Flora\\PapaverRhoeasB.nif",
+    "mesh": "MoonGarden\\Wind\\PapaverRhoeasB.nif",
+    "bounds": [
+      -18,
+      -17,
+      -3,
+      18,
+      30,
+      45
+    ],
+    "sourceBounds": [
+      -10,
+      -9,
+      -1,
+      10,
+      22,
+      43
+    ],
+    "role": "flower",
+    "weightedShapes": 1
+  },
+  {
+    "source": 4099,
+    "local": 29203,
+    "id": "CentaureaCyanus",
+    "sourceMesh": "MoonGarden\\Flora\\CentaureaCyanus.nif",
+    "mesh": "MoonGarden\\Wind\\CentaureaCyanus.nif",
+    "bounds": [
+      -17,
+      -27,
+      -3,
+      24,
+      23,
+      42
+    ],
+    "sourceBounds": [
+      -9,
+      -19,
+      -1,
+      16,
+      15,
+      40
+    ],
+    "role": "flower",
+    "weightedShapes": 1
+  },
+  {
+    "source": 4131,
+    "local": 29235,
+    "id": "CentaureaCyanusB",
+    "sourceMesh": "MoonGarden\\Flora\\CentaureaCyanusB.nif",
+    "mesh": "MoonGarden\\Wind\\CentaureaCyanusB.nif",
+    "bounds": [
+      -18,
+      -29,
+      -3,
+      25,
+      19,
+      42
+    ],
+    "sourceBounds": [
+      -10,
+      -21,
+      -1,
+      17,
+      11,
+      40
+    ],
+    "role": "flower",
+    "weightedShapes": 1
+  },
+  {
+    "source": 4100,
+    "local": 29204,
+    "id": "TrifoliumPratense",
+    "sourceMesh": "MoonGarden\\Flora\\TrifoliumPratense.nif",
+    "mesh": "MoonGarden\\Wind\\TrifoliumPratense.nif",
+    "bounds": [
+      -25,
+      -17,
+      -3,
+      25,
+      23,
+      25
+    ],
+    "sourceBounds": [
+      -17,
+      -9,
+      -1,
+      17,
+      15,
+      23
+    ],
+    "role": "flower",
+    "weightedShapes": 1
+  },
+  {
+    "source": 4132,
+    "local": 29236,
+    "id": "TrifoliumPratenseB",
+    "sourceMesh": "MoonGarden\\Flora\\TrifoliumPratenseB.nif",
+    "mesh": "MoonGarden\\Wind\\TrifoliumPratenseB.nif",
+    "bounds": [
+      -14,
+      -25,
+      -3,
+      20,
+      20,
+      25
+    ],
+    "sourceBounds": [
+      -6,
+      -17,
+      -1,
+      12,
+      12,
+      23
+    ],
+    "role": "flower",
+    "weightedShapes": 1
+  },
+  {
+    "source": 4101,
+    "local": 29205,
+    "id": "RanunculusAcris",
+    "sourceMesh": "MoonGarden\\Flora\\RanunculusAcris.nif",
+    "mesh": "MoonGarden\\Wind\\RanunculusAcris.nif",
+    "bounds": [
+      -28,
+      -18,
+      -3,
+      26,
+      19,
+      40
+    ],
+    "sourceBounds": [
+      -20,
+      -10,
+      -1,
+      18,
+      11,
+      38
+    ],
+    "role": "flower",
+    "weightedShapes": 1
+  },
+  {
+    "source": 4133,
+    "local": 29237,
+    "id": "RanunculusAcrisB",
+    "sourceMesh": "MoonGarden\\Flora\\RanunculusAcrisB.nif",
+    "mesh": "MoonGarden\\Wind\\RanunculusAcrisB.nif",
+    "bounds": [
+      -27,
+      -13,
+      -3,
+      17,
+      25,
+      40
+    ],
+    "sourceBounds": [
+      -19,
+      -5,
+      -1,
+      9,
+      17,
+      38
+    ],
+    "role": "flower",
+    "weightedShapes": 1
+  },
+  {
+    "source": 4102,
+    "local": 29206,
+    "id": "AchilleaMillefolium",
+    "sourceMesh": "MoonGarden\\Flora\\AchilleaMillefolium.nif",
+    "mesh": "MoonGarden\\Wind\\AchilleaMillefolium.nif",
+    "bounds": [
+      -20,
+      -28,
+      -3,
+      24,
+      25,
+      44
+    ],
+    "sourceBounds": [
+      -12,
+      -20,
+      -1,
+      16,
+      17,
+      42
+    ],
+    "role": "flower",
+    "weightedShapes": 1
+  },
+  {
+    "source": 4134,
+    "local": 29238,
+    "id": "AchilleaMillefoliumB",
+    "sourceMesh": "MoonGarden\\Flora\\AchilleaMillefoliumB.nif",
+    "mesh": "MoonGarden\\Wind\\AchilleaMillefoliumB.nif",
+    "bounds": [
+      -16,
+      -18,
+      -3,
+      25,
+      16,
+      43
+    ],
+    "sourceBounds": [
+      -8,
+      -10,
+      -1,
+      17,
+      8,
+      41
+    ],
+    "role": "flower",
+    "weightedShapes": 1
+  },
+  {
+    "source": 4103,
+    "local": 29207,
+    "id": "LotusCorniculatus",
+    "sourceMesh": "MoonGarden\\Flora\\LotusCorniculatus.nif",
+    "mesh": "MoonGarden\\Wind\\LotusCorniculatus.nif",
+    "bounds": [
+      -19,
+      -28,
+      -3,
+      25,
+      24,
+      17
+    ],
+    "sourceBounds": [
+      -11,
+      -20,
+      -1,
+      17,
+      16,
+      15
+    ],
+    "role": "flower",
+    "weightedShapes": 1
+  },
+  {
+    "source": 4135,
+    "local": 29239,
+    "id": "LotusCorniculatusB",
+    "sourceMesh": "MoonGarden\\Flora\\LotusCorniculatusB.nif",
+    "mesh": "MoonGarden\\Wind\\LotusCorniculatusB.nif",
+    "bounds": [
+      -15,
+      -24,
+      -3,
+      23,
+      18,
+      17
+    ],
+    "sourceBounds": [
+      -7,
+      -16,
+      -1,
+      15,
+      10,
+      15
+    ],
+    "role": "flower",
+    "weightedShapes": 1
+  },
+  {
+    "source": 4104,
+    "local": 29208,
+    "id": "CentaureaNigra",
+    "sourceMesh": "MoonGarden\\Flora\\CentaureaNigra.nif",
+    "mesh": "MoonGarden\\Wind\\CentaureaNigra.nif",
+    "bounds": [
+      -20,
+      -21,
+      -3,
+      28,
+      28,
+      41
+    ],
+    "sourceBounds": [
+      -12,
+      -13,
+      -1,
+      20,
+      20,
+      39
+    ],
+    "role": "flower",
+    "weightedShapes": 1
+  },
+  {
+    "source": 4136,
+    "local": 29240,
+    "id": "CentaureaNigraB",
+    "sourceMesh": "MoonGarden\\Flora\\CentaureaNigraB.nif",
+    "mesh": "MoonGarden\\Wind\\CentaureaNigraB.nif",
+    "bounds": [
+      -16,
+      -32,
+      -3,
+      21,
+      19,
+      41
+    ],
+    "sourceBounds": [
+      -8,
+      -24,
+      -1,
+      13,
+      11,
+      39
+    ],
+    "role": "flower",
+    "weightedShapes": 1
+  },
+  {
+    "source": 4105,
+    "local": 29209,
+    "id": "PrimulaVeris",
+    "sourceMesh": "MoonGarden\\Flora\\PrimulaVeris.nif",
+    "mesh": "MoonGarden\\Wind\\PrimulaVeris.nif",
+    "bounds": [
+      -19,
+      -14,
+      -3,
+      24,
+      22,
+      19
+    ],
+    "sourceBounds": [
+      -11,
+      -6,
+      -1,
+      16,
+      14,
+      17
+    ],
+    "role": "flower",
+    "weightedShapes": 1
+  },
+  {
+    "source": 4137,
+    "local": 29241,
+    "id": "PrimulaVerisB",
+    "sourceMesh": "MoonGarden\\Flora\\PrimulaVerisB.nif",
+    "mesh": "MoonGarden\\Wind\\PrimulaVerisB.nif",
+    "bounds": [
+      -17,
+      -17,
+      -3,
+      26,
+      14,
+      19
+    ],
+    "sourceBounds": [
+      -9,
+      -9,
+      -1,
+      18,
+      6,
+      17
+    ],
+    "role": "flower",
+    "weightedShapes": 1
+  },
+  {
+    "source": 4106,
+    "local": 29210,
+    "id": "HyacinthoidesNonScripta",
+    "sourceMesh": "MoonGarden\\Flora\\HyacinthoidesNonScripta.nif",
+    "mesh": "MoonGarden\\Wind\\HyacinthoidesNonScripta.nif",
+    "bounds": [
+      -30,
+      -27,
+      -3,
+      31,
+      33,
+      27
+    ],
+    "sourceBounds": [
+      -22,
+      -19,
+      -1,
+      23,
+      25,
+      25
+    ],
+    "role": "flower",
+    "weightedShapes": 1
+  },
+  {
+    "source": 4107,
+    "local": 29211,
+    "id": "PrimulaVulgaris",
+    "sourceMesh": "MoonGarden\\Flora\\PrimulaVulgaris.nif",
+    "mesh": "MoonGarden\\Wind\\PrimulaVulgaris.nif",
+    "bounds": [
+      -19,
+      -23,
+      -3,
+      20,
+      23,
+      14
+    ],
+    "sourceBounds": [
+      -11,
+      -15,
+      -1,
+      12,
+      15,
+      12
+    ],
+    "role": "flower",
+    "weightedShapes": 1
+  },
+  {
+    "source": 4108,
+    "local": 29212,
+    "id": "ViolaOdorata",
+    "sourceMesh": "MoonGarden\\Flora\\ViolaOdorata.nif",
+    "mesh": "MoonGarden\\Wind\\ViolaOdorata.nif",
+    "bounds": [
+      -22,
+      -20,
+      -3,
+      22,
+      20,
+      14
+    ],
+    "sourceBounds": [
+      -14,
+      -12,
+      -1,
+      14,
+      12,
+      12
+    ],
+    "role": "flower",
+    "weightedShapes": 1
+  },
+  {
+    "source": 4109,
+    "local": 29213,
+    "id": "AnemoneNemorosa",
+    "sourceMesh": "MoonGarden\\Flora\\AnemoneNemorosa.nif",
+    "mesh": "MoonGarden\\Wind\\AnemoneNemorosa.nif",
+    "bounds": [
+      -24,
+      -25,
+      -3,
+      23,
+      25,
+      19
+    ],
+    "sourceBounds": [
+      -16,
+      -17,
+      -1,
+      15,
+      17,
+      17
+    ],
+    "role": "flower",
+    "weightedShapes": 1
+  },
+  {
+    "source": 4110,
+    "local": 29214,
+    "id": "AlliumUrsinum",
+    "sourceMesh": "MoonGarden\\Flora\\AlliumUrsinum.nif",
+    "mesh": "MoonGarden\\Wind\\AlliumUrsinum.nif",
+    "bounds": [
+      -32,
+      -30,
+      -3,
+      34,
+      30,
+      31
+    ],
+    "sourceBounds": [
+      -24,
+      -22,
+      -1,
+      26,
+      22,
+      29
+    ],
+    "role": "flower",
+    "weightedShapes": 1
+  },
+  {
+    "source": 4111,
+    "local": 29215,
+    "id": "MyosotisScorpioides",
+    "sourceMesh": "MoonGarden\\Flora\\MyosotisScorpioides.nif",
+    "mesh": "MoonGarden\\Wind\\MyosotisScorpioides.nif",
+    "bounds": [
+      -24,
+      -22,
+      -3,
+      24,
+      25,
+      23
+    ],
+    "sourceBounds": [
+      -16,
+      -14,
+      -1,
+      16,
+      17,
+      21
+    ],
+    "role": "flower",
+    "weightedShapes": 1
+  },
+  {
+    "source": 4112,
+    "local": 29216,
+    "id": "IrisPseudacorus",
+    "sourceMesh": "MoonGarden\\Flora\\IrisPseudacorus.nif",
+    "mesh": "MoonGarden\\Wind\\IrisPseudacorus.nif",
+    "bounds": [
+      -28,
+      -34,
+      -3,
+      26,
+      22,
+      79
+    ],
+    "sourceBounds": [
+      -20,
+      -26,
+      -1,
+      18,
+      14,
+      77
+    ],
+    "role": "flower",
+    "weightedShapes": 1
+  },
+  {
+    "source": 4113,
+    "local": 29217,
+    "id": "FilipendulaUlmaria",
+    "sourceMesh": "MoonGarden\\Flora\\FilipendulaUlmaria.nif",
+    "mesh": "MoonGarden\\Wind\\FilipendulaUlmaria.nif",
+    "bounds": [
+      -25,
+      -29,
+      -3,
+      22,
+      24,
+      68
+    ],
+    "sourceBounds": [
+      -17,
+      -21,
+      -1,
+      14,
+      16,
+      66
+    ],
+    "role": "flower",
+    "weightedShapes": 1
+  },
+  {
+    "source": 4114,
+    "local": 29218,
+    "id": "DigitalisPurpurea",
+    "sourceMesh": "MoonGarden\\Flora\\DigitalisPurpurea.nif",
+    "mesh": "MoonGarden\\Wind\\DigitalisPurpurea.nif",
+    "bounds": [
+      -26,
+      -21,
+      -3,
+      21,
+      24,
+      77
+    ],
+    "sourceBounds": [
+      -18,
+      -13,
+      -1,
+      13,
+      16,
+      75
+    ],
+    "role": "flower",
+    "weightedShapes": 1
+  },
+  {
+    "source": 4115,
+    "local": 29219,
+    "id": "DryopterisFilixMas",
+    "sourceMesh": "MoonGarden\\Flora\\DryopterisFilixMas.nif",
+    "mesh": "MoonGarden\\Wind\\DryopterisFilixMas.nif",
+    "bounds": [
+      -37,
+      -39,
+      -3,
+      37,
+      32,
+      34
+    ],
+    "sourceBounds": [
+      -29,
+      -31,
+      -1,
+      29,
+      24,
+      32
+    ],
+    "role": "flower",
+    "weightedShapes": 1
+  },
+  {
+    "source": 1748502,
+    "local": 29376,
+    "id": "PreWarGrassClump01",
+    "sourceMesh": "Landscape/Grass/PreWarGrassClump01.nif",
+    "mesh": "MoonGarden\\Wind\\PreWarGrassClump01.nif",
+    "bounds": [
+      -141,
+      -55,
+      -9,
+      141,
+      57,
+      19
+    ],
+    "sourceBounds": [
+      -133,
+      -47,
+      -7,
+      133,
+      49,
+      17
+    ],
+    "role": "grass",
+    "master": true,
+    "weightedShapes": 1
+  },
+  {
+    "source": 1748503,
+    "local": 29377,
+    "id": "PreWarGrassClump02",
+    "sourceMesh": "Landscape/Grass/PreWarGrassClump02.nif",
+    "mesh": "MoonGarden\\Wind\\PreWarGrassClump02.nif",
+    "bounds": [
+      -268,
+      -57,
+      -9,
+      236,
+      57,
+      19
+    ],
+    "sourceBounds": [
+      -260,
+      -49,
+      -7,
+      228,
+      49,
+      17
+    ],
+    "role": "grass",
+    "master": true,
+    "weightedShapes": 1
+  },
+  {
+    "source": 1259634,
+    "local": 29378,
+    "id": "TreeFern01",
+    "sourceMesh": "Landscape/Plants/TreeFern01.nif",
+    "mesh": "MoonGarden\\Wind\\TreeFern01.nif",
+    "bounds": [
+      -80,
+      -101,
+      -12,
+      84,
+      82,
+      82
+    ],
+    "sourceBounds": [
+      -72,
+      -93,
+      -10,
+      76,
+      74,
+      80
+    ],
+    "role": "grass",
+    "master": true,
+    "weightedShapes": 1
+  },
+  {
+    "source": 1259637,
+    "local": 29379,
+    "id": "TreeFern02",
+    "sourceMesh": "Landscape/Plants/TreeFern02.nif",
+    "mesh": "MoonGarden\\Wind\\TreeFern02.nif",
+    "bounds": [
+      -126,
+      -101,
+      -13,
+      117,
+      82,
+      82
+    ],
+    "sourceBounds": [
+      -118,
+      -93,
+      -11,
+      109,
+      74,
+      80
+    ],
+    "role": "grass",
+    "master": true,
+    "weightedShapes": 1
+  }
+]

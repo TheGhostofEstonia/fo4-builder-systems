@@ -1,0 +1,138 @@
+{
+  "kind": "conversation",
+  "pattern": {
+    "id": "MaraChoice",
+    "alias": 1,
+    "nodes": [
+      {
+        "local_id": 2304,
+        "requires_stage": 10,
+        "title": "Mara",
+        "text": "Sanctuary needs help. What should we focus on?",
+        "choices": [
+          {
+            "text": "Medical supplies",
+            "stage": 20
+          },
+          {
+            "text": "Defenses",
+            "stage": 30
+          }
+        ]
+      },
+      {
+        "local_id": 2305,
+        "requires_stage": 20,
+        "title": "Mara",
+        "text": "Will you organize the medical supplies?",
+        "choices": [
+          {
+            "text": "I will help",
+            "stage": 100
+          },
+          {
+            "text": "I need to think",
+            "stage": 110
+          }
+        ]
+      },
+      {
+        "local_id": 2306,
+        "requires_stage": 30,
+        "title": "Mara",
+        "text": "Will you organize the defenses?",
+        "choices": [
+          {
+            "text": "I will help",
+            "stage": 120
+          },
+          {
+            "text": "I need to think",
+            "stage": 130
+          }
+        ]
+      }
+    ]
+  },
+  "actors": [
+    {
+      "editor_id": "CKWTPConversationMara",
+      "name": "Mara",
+      "local_id": 2064,
+      "alias": 1,
+      "base": 202810,
+      "anchor": 310906,
+      "offset": [
+        128,
+        128,
+        0
+      ],
+      "friendly": true
+    }
+  ],
+  "stages": [
+    {
+      "index": 10,
+      "log": "Ask Mara what Sanctuary needs.",
+      "code": "SetObjectiveDisplayed(10)\nSetActive()",
+      "start": true
+    },
+    {
+      "index": 20,
+      "log": "Discuss medical supplies.",
+      "code": "SetObjectiveCompleted(10)\nSetObjectiveDisplayed(20)"
+    },
+    {
+      "index": 30,
+      "log": "Discuss defenses.",
+      "code": "SetObjectiveCompleted(10)\nSetObjectiveDisplayed(30)"
+    },
+    {
+      "index": 100,
+      "log": "You chose to organize medicine.",
+      "code": "SetObjectiveCompleted(20)\nCompleteQuest()",
+      "complete": true
+    },
+    {
+      "index": 110,
+      "log": "You postponed the medical plan.",
+      "code": "SetObjectiveCompleted(20)\nCompleteQuest()",
+      "complete": true
+    },
+    {
+      "index": 120,
+      "log": "You chose to organize defenses.",
+      "code": "SetObjectiveCompleted(30)\nCompleteQuest()",
+      "complete": true
+    },
+    {
+      "index": 130,
+      "log": "You postponed the defense plan.",
+      "code": "SetObjectiveCompleted(30)\nCompleteQuest()",
+      "complete": true
+    }
+  ],
+  "objectives": [
+    {
+      "index": 10,
+      "text": "Talk to Mara",
+      "targets": [
+        1
+      ]
+    },
+    {
+      "index": 20,
+      "text": "Choose a medical plan",
+      "targets": [
+        1
+      ]
+    },
+    {
+      "index": 30,
+      "text": "Choose a defense plan",
+      "targets": [
+        1
+      ]
+    }
+  ]
+}

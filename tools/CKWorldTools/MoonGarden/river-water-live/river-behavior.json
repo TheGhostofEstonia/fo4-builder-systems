@@ -1,0 +1,1356 @@
+{
+  "passed": true,
+  "source": "Hydra scene nodes in the live Fallout 4 cell",
+  "petals": {
+    "West04 petal 01": {
+      "passed": true,
+      "events": [
+        {
+          "time": 7.126,
+          "duration": 1.415,
+          "closestPetalUnits": 0.772,
+          "centerErrorUnits": 0.001,
+          "heightBeforeUnits": 34.823,
+          "maxScale": 12.486,
+          "startScale": 1.947,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        },
+        {
+          "time": 35.287,
+          "duration": 1.47,
+          "closestPetalUnits": 0.135,
+          "centerErrorUnits": 0.001,
+          "heightBeforeUnits": 37.827,
+          "maxScale": 12.459,
+          "startScale": 1.144,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        },
+        {
+          "time": 63.493,
+          "duration": 1.464,
+          "closestPetalUnits": 0.296,
+          "centerErrorUnits": 0.001,
+          "heightBeforeUnits": 35.275,
+          "maxScale": 12.469,
+          "startScale": 1.2545,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        }
+      ]
+    },
+    "West04 petal 08": {
+      "passed": true,
+      "events": [
+        {
+          "time": 4.592,
+          "duration": 1.458,
+          "closestPetalUnits": 0.471,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 41.333,
+          "maxScale": 12.449,
+          "startScale": 1.4071,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        },
+        {
+          "time": 31.231,
+          "duration": 1.467,
+          "closestPetalUnits": 1.235,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 40.567,
+          "maxScale": 12.481,
+          "startScale": 1.9739,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        },
+        {
+          "time": 57.825,
+          "duration": 1.423,
+          "closestPetalUnits": 0.76,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 40.309,
+          "maxScale": 12.439,
+          "startScale": 1.6227,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        },
+        {
+          "time": 84.428,
+          "duration": 1.484,
+          "closestPetalUnits": 0.893,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 43.582,
+          "maxScale": 12.494,
+          "startScale": 1.7218,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        }
+      ]
+    },
+    "West04 petal 09": {
+      "passed": true,
+      "events": [
+        {
+          "time": 28.841,
+          "duration": 1.43,
+          "closestPetalUnits": 0.646,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 40.256,
+          "maxScale": 12.47,
+          "startScale": 1.5421,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        },
+        {
+          "time": 57.953,
+          "duration": 1.492,
+          "closestPetalUnits": 0.003,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 42.113,
+          "maxScale": 12.49,
+          "startScale": 1.0521,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        },
+        {
+          "time": 87.134,
+          "duration": 1.424,
+          "closestPetalUnits": 0.662,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 42.897,
+          "maxScale": 12.474,
+          "startScale": 1.8702,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        }
+      ]
+    },
+    "West04 petal 10": {
+      "passed": true,
+      "events": [
+        {
+          "time": 24.437,
+          "duration": 1.42,
+          "closestPetalUnits": 1.034,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 28.206,
+          "maxScale": 12.445,
+          "startScale": 1.8389,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        },
+        {
+          "time": 55.773,
+          "duration": 1.475,
+          "closestPetalUnits": 0.022,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 31.692,
+          "maxScale": 12.444,
+          "startScale": 1.0671,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        },
+        {
+          "time": 87.234,
+          "duration": 1.447,
+          "closestPetalUnits": 1.124,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 27.763,
+          "maxScale": 12.477,
+          "startScale": 2.0808,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        }
+      ]
+    },
+    "West04 petal 11": {
+      "passed": true,
+      "events": [
+        {
+          "time": 19.86,
+          "duration": 1.477,
+          "closestPetalUnits": 0.846,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 42.281,
+          "maxScale": 12.491,
+          "startScale": 1.6909,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        },
+        {
+          "time": 53.995,
+          "duration": 1.444,
+          "closestPetalUnits": 0.99,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 44.603,
+          "maxScale": 12.417,
+          "startScale": 1.7984,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        },
+        {
+          "time": 88.189,
+          "duration": 1.44,
+          "closestPetalUnits": 1.283,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 39.398,
+          "maxScale": 12.489,
+          "startScale": 2.6007,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        }
+      ]
+    },
+    "East04 petal 01": {
+      "passed": true,
+      "events": [
+        {
+          "time": 20.849,
+          "duration": 1.413,
+          "closestPetalUnits": 0.831,
+          "centerErrorUnits": 0.001,
+          "heightBeforeUnits": 37.234,
+          "maxScale": 12.463,
+          "startScale": 1.6234,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        },
+        {
+          "time": 44.157,
+          "duration": 1.502,
+          "closestPetalUnits": 1.281,
+          "centerErrorUnits": 0.001,
+          "heightBeforeUnits": 37.271,
+          "maxScale": 12.5,
+          "startScale": 1.9284,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        },
+        {
+          "time": 67.468,
+          "duration": 1.404,
+          "closestPetalUnits": 1.587,
+          "centerErrorUnits": 0.001,
+          "heightBeforeUnits": 34.226,
+          "maxScale": 12.469,
+          "startScale": 2.2205,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        }
+      ]
+    },
+    "East04 petal 08": {
+      "passed": true,
+      "events": [
+        {
+          "time": 26.345,
+          "duration": 1.35,
+          "closestPetalUnits": 0.665,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 51.758,
+          "maxScale": 12.397,
+          "startScale": 2.3901,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        },
+        {
+          "time": 52.69,
+          "duration": 1.404,
+          "closestPetalUnits": 1.629,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 49.632,
+          "maxScale": 12.488,
+          "startScale": 2.3757,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        },
+        {
+          "time": 79.021,
+          "duration": 1.489,
+          "closestPetalUnits": 1.42,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 50.525,
+          "maxScale": 12.5,
+          "startScale": 2.0899,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        }
+      ]
+    },
+    "East04 petal 09": {
+      "passed": true,
+      "events": [
+        {
+          "time": 25.137,
+          "duration": 1.453,
+          "closestPetalUnits": 0.667,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 32.235,
+          "maxScale": 12.5,
+          "startScale": 2.7916,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        },
+        {
+          "time": 54.405,
+          "duration": 1.368,
+          "closestPetalUnits": 0.422,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 32.785,
+          "maxScale": 12.397,
+          "startScale": 2.5429,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        },
+        {
+          "time": 83.69,
+          "duration": 1.429,
+          "closestPetalUnits": 0.444,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 31.735,
+          "maxScale": 12.499,
+          "startScale": 2.9146,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        }
+      ]
+    },
+    "East04 petal 10": {
+      "passed": true,
+      "events": [
+        {
+          "time": 20.102,
+          "duration": 1.465,
+          "closestPetalUnits": 0.391,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 45.484,
+          "maxScale": 12.472,
+          "startScale": 1.3414,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        },
+        {
+          "time": 51.542,
+          "duration": 1.375,
+          "closestPetalUnits": 0.316,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 47.563,
+          "maxScale": 12.448,
+          "startScale": 2.8567,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        },
+        {
+          "time": 82.835,
+          "duration": 1.469,
+          "closestPetalUnits": 1.576,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 47.969,
+          "maxScale": 12.5,
+          "startScale": 2.553,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        }
+      ]
+    },
+    "East04 petal 11": {
+      "passed": true,
+      "events": [
+        {
+          "time": 16.472,
+          "duration": 1.475,
+          "closestPetalUnits": 1.186,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 51.155,
+          "maxScale": 12.48,
+          "startScale": 1.912,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        },
+        {
+          "time": 50.962,
+          "duration": 1.403,
+          "closestPetalUnits": 1.528,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 51.144,
+          "maxScale": 12.428,
+          "startScale": 2.154,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        },
+        {
+          "time": 85.415,
+          "duration": 1.516,
+          "closestPetalUnits": 0.838,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 51.869,
+          "maxScale": 12.497,
+          "startScale": 1.6624,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        }
+      ]
+    },
+    "GustEastReach petal 01": {
+      "passed": true,
+      "events": [
+        {
+          "time": 27.873,
+          "duration": 1.431,
+          "closestPetalUnits": 0.404,
+          "centerErrorUnits": 0.002,
+          "heightBeforeUnits": 63.757,
+          "maxScale": 12.484,
+          "startScale": 2.2629,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        },
+        {
+          "time": 69.818,
+          "duration": 1.469,
+          "closestPetalUnits": 0.568,
+          "centerErrorUnits": 0.002,
+          "heightBeforeUnits": 69.523,
+          "maxScale": 12.462,
+          "startScale": 1.3676,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        }
+      ]
+    },
+    "GustEastReach petal 02": {
+      "passed": true,
+      "events": [
+        {
+          "time": 28.61,
+          "duration": 1.529,
+          "closestPetalUnits": 0.382,
+          "centerErrorUnits": 0.002,
+          "heightBeforeUnits": 87.973,
+          "maxScale": 12.499,
+          "startScale": 1.3752,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        },
+        {
+          "time": 70.675,
+          "duration": 1.394,
+          "closestPetalUnits": 1.51,
+          "centerErrorUnits": 0.002,
+          "heightBeforeUnits": 85.676,
+          "maxScale": 12.483,
+          "startScale": 2.3064,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        }
+      ]
+    },
+    "GustEastReach petal 04": {
+      "passed": true,
+      "events": [
+        {
+          "time": 29.204,
+          "duration": 1.388,
+          "closestPetalUnits": 0.628,
+          "centerErrorUnits": 0.003,
+          "heightBeforeUnits": 75.247,
+          "maxScale": 12.432,
+          "startScale": 1.8042,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        },
+        {
+          "time": 71.165,
+          "duration": 1.458,
+          "closestPetalUnits": 0.256,
+          "centerErrorUnits": 0.003,
+          "heightBeforeUnits": 75.677,
+          "maxScale": 12.475,
+          "startScale": 1.3594,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        }
+      ]
+    },
+    "GustEastReach petal 08": {
+      "passed": true,
+      "events": [
+        {
+          "time": 30.139,
+          "duration": 1.423,
+          "closestPetalUnits": 1.071,
+          "centerErrorUnits": 0.004,
+          "heightBeforeUnits": 73.233,
+          "maxScale": 12.483,
+          "startScale": 2.466,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        },
+        {
+          "time": 72.069,
+          "duration": 1.501,
+          "closestPetalUnits": 0.109,
+          "centerErrorUnits": 0.004,
+          "heightBeforeUnits": 71.906,
+          "maxScale": 12.476,
+          "startScale": 1.1949,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        }
+      ]
+    },
+    "West05 petal 01": {
+      "passed": true,
+      "events": [
+        {
+          "time": 3.28,
+          "duration": 1.489,
+          "closestPetalUnits": 0.507,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 30.304,
+          "maxScale": 12.448,
+          "startScale": 1.342,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        },
+        {
+          "time": 29.923,
+          "duration": 1.378,
+          "closestPetalUnits": 0.084,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 27.526,
+          "maxScale": 12.47,
+          "startScale": 2.7512,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        },
+        {
+          "time": 56.385,
+          "duration": 1.518,
+          "closestPetalUnits": 0.589,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 27.71,
+          "maxScale": 12.496,
+          "startScale": 1.389,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        },
+        {
+          "time": 82.907,
+          "duration": 1.471,
+          "closestPetalUnits": 0.409,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 30.214,
+          "maxScale": 12.459,
+          "startScale": 1.2861,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        }
+      ]
+    },
+    "West05 petal 08": {
+      "passed": true,
+      "events": [
+        {
+          "time": 2.629,
+          "duration": 1.446,
+          "closestPetalUnits": 1.597,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 48.256,
+          "maxScale": 12.496,
+          "startScale": 2.2353,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        },
+        {
+          "time": 29.385,
+          "duration": 1.427,
+          "closestPetalUnits": 0.0,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 47.295,
+          "maxScale": 12.486,
+          "startScale": 2.3478,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        },
+        {
+          "time": 56.151,
+          "duration": 1.398,
+          "closestPetalUnits": 0.07,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 46.393,
+          "maxScale": 12.468,
+          "startScale": 2.7905,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        },
+        {
+          "time": 82.785,
+          "duration": 1.469,
+          "closestPetalUnits": 0.004,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 51.317,
+          "maxScale": 12.443,
+          "startScale": 1.0534,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        }
+      ]
+    },
+    "West05 petal 09": {
+      "passed": true,
+      "events": [
+        {
+          "time": 27.276,
+          "duration": 1.515,
+          "closestPetalUnits": 0.163,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 23.652,
+          "maxScale": 12.5,
+          "startScale": 1.1739,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        },
+        {
+          "time": 56.754,
+          "duration": 1.39,
+          "closestPetalUnits": 0.891,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 21.302,
+          "maxScale": 12.441,
+          "startScale": 2.0971,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        },
+        {
+          "time": 86.103,
+          "duration": 1.544,
+          "closestPetalUnits": 0.219,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 21.552,
+          "maxScale": 12.498,
+          "startScale": 1.2167,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        }
+      ]
+    },
+    "West05 petal 10": {
+      "passed": true,
+      "events": [
+        {
+          "time": 23.969,
+          "duration": 1.363,
+          "closestPetalUnits": 0.426,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 25.096,
+          "maxScale": 12.415,
+          "startScale": 2.4599,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        },
+        {
+          "time": 56.035,
+          "duration": 1.514,
+          "closestPetalUnits": 1.312,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 26.262,
+          "maxScale": 12.499,
+          "startScale": 2.0281,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        },
+        {
+          "time": 88.139,
+          "duration": 1.44,
+          "closestPetalUnits": 1.226,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 24.371,
+          "maxScale": 12.458,
+          "startScale": 1.9654,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        }
+      ]
+    },
+    "West05 petal 11": {
+      "passed": true,
+      "events": [
+        {
+          "time": 18.296,
+          "duration": 1.401,
+          "closestPetalUnits": 1.131,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 33.785,
+          "maxScale": 12.495,
+          "startScale": 3.026,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        },
+        {
+          "time": 52.64,
+          "duration": 1.504,
+          "closestPetalUnits": 0.534,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 35.373,
+          "maxScale": 12.494,
+          "startScale": 1.4484,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        },
+        {
+          "time": 87.084,
+          "duration": 1.424,
+          "closestPetalUnits": 0.393,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 38.071,
+          "maxScale": 12.442,
+          "startScale": 1.3441,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        }
+      ]
+    },
+    "West02 petal 01": {
+      "passed": true,
+      "events": [
+        {
+          "time": 7.991,
+          "duration": 1.451,
+          "closestPetalUnits": 2.448,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 59.946,
+          "maxScale": 12.499,
+          "startScale": 2.5263,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        },
+        {
+          "time": 35.873,
+          "duration": 1.45,
+          "closestPetalUnits": 0.016,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 64.032,
+          "maxScale": 12.429,
+          "startScale": 1.0596,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        },
+        {
+          "time": 63.811,
+          "duration": 1.508,
+          "closestPetalUnits": 0.397,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 61.801,
+          "maxScale": 12.496,
+          "startScale": 1.2962,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        }
+      ]
+    },
+    "West02 petal 13": {
+      "passed": true,
+      "events": [
+        {
+          "time": 6.751,
+          "duration": 1.405,
+          "closestPetalUnits": 1.182,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 29.396,
+          "maxScale": 12.402,
+          "startScale": 2.2312,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        },
+        {
+          "time": 33.627,
+          "duration": 1.511,
+          "closestPetalUnits": 0.209,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 31.858,
+          "maxScale": 12.496,
+          "startScale": 1.2062,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        },
+        {
+          "time": 60.684,
+          "duration": 1.341,
+          "closestPetalUnits": 0.092,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 27.712,
+          "maxScale": 12.414,
+          "startScale": 2.915,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        },
+        {
+          "time": 87.54,
+          "duration": 1.479,
+          "closestPetalUnits": 0.784,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 31.843,
+          "maxScale": 12.47,
+          "startScale": 1.6315,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        }
+      ]
+    },
+    "West02 petal 14": {
+      "passed": true,
+      "events": [
+        {
+          "time": 1.935,
+          "duration": 1.444,
+          "closestPetalUnits": 1.063,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 28.56,
+          "maxScale": 12.491,
+          "startScale": 1.8359,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        },
+        {
+          "time": 31.545,
+          "duration": 1.346,
+          "closestPetalUnits": 0.248,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 28.456,
+          "maxScale": 12.402,
+          "startScale": 2.4769,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        },
+        {
+          "time": 61.077,
+          "duration": 1.437,
+          "closestPetalUnits": 0.403,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 29.816,
+          "maxScale": 12.47,
+          "startScale": 2.0905,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        }
+      ]
+    },
+    "West02 petal 15": {
+      "passed": true,
+      "events": [
+        {
+          "time": 26.295,
+          "duration": 1.462,
+          "closestPetalUnits": 1.096,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 48.274,
+          "maxScale": 12.495,
+          "startScale": 1.8581,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        },
+        {
+          "time": 57.903,
+          "duration": 1.393,
+          "closestPetalUnits": 0.099,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 43.75,
+          "maxScale": 12.499,
+          "startScale": 2.7419,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        },
+        {
+          "time": 89.387,
+          "duration": 1.471,
+          "closestPetalUnits": 1.432,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 49.266,
+          "maxScale": 12.499,
+          "startScale": 2.0996,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        }
+      ]
+    },
+    "West02 petal 16": {
+      "passed": true,
+      "events": [
+        {
+          "time": 21.178,
+          "duration": 1.373,
+          "closestPetalUnits": 0.078,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 24.568,
+          "maxScale": 12.496,
+          "startScale": 3.0951,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        },
+        {
+          "time": 55.224,
+          "duration": 1.401,
+          "closestPetalUnits": 0.112,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 23.047,
+          "maxScale": 12.497,
+          "startScale": 3.5212,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        },
+        {
+          "time": 89.142,
+          "duration": 1.467,
+          "closestPetalUnits": 0.823,
+          "centerErrorUnits": 0.0,
+          "heightBeforeUnits": 26.627,
+          "maxScale": 12.488,
+          "startScale": 1.6531,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        }
+      ]
+    },
+    "GustWestEntry petal 01": {
+      "passed": true,
+      "events": [
+        {
+          "time": 27.645,
+          "duration": 1.443,
+          "closestPetalUnits": 1.116,
+          "centerErrorUnits": 0.001,
+          "heightBeforeUnits": 71.56,
+          "maxScale": 12.48,
+          "startScale": 1.7423,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        },
+        {
+          "time": 69.681,
+          "duration": 1.467,
+          "closestPetalUnits": 1.875,
+          "centerErrorUnits": 0.001,
+          "heightBeforeUnits": 69.428,
+          "maxScale": 12.497,
+          "startScale": 2.201,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        }
+      ]
+    },
+    "GustWestEntry petal 02": {
+      "passed": true,
+      "events": [
+        {
+          "time": 28.479,
+          "duration": 1.444,
+          "closestPetalUnits": 2.159,
+          "centerErrorUnits": 0.005,
+          "heightBeforeUnits": 83.119,
+          "maxScale": 12.5,
+          "startScale": 2.5673,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        },
+        {
+          "time": 70.413,
+          "duration": 1.441,
+          "closestPetalUnits": 1.238,
+          "centerErrorUnits": 0.005,
+          "heightBeforeUnits": 88.507,
+          "maxScale": 12.48,
+          "startScale": 1.7353,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        }
+      ]
+    },
+    "GustWestEntry petal 04": {
+      "passed": true,
+      "events": [
+        {
+          "time": 29.385,
+          "duration": 1.427,
+          "closestPetalUnits": 0.279,
+          "centerErrorUnits": 0.002,
+          "heightBeforeUnits": 81.291,
+          "maxScale": 12.484,
+          "startScale": 2.2923,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        },
+        {
+          "time": 71.392,
+          "duration": 1.41,
+          "closestPetalUnits": 1.506,
+          "centerErrorUnits": 0.002,
+          "heightBeforeUnits": 79.365,
+          "maxScale": 12.493,
+          "startScale": 2.3466,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        }
+      ]
+    },
+    "GustWestEntry petal 08": {
+      "passed": true,
+      "events": [
+        {
+          "time": 30.334,
+          "duration": 1.456,
+          "closestPetalUnits": 1.36,
+          "centerErrorUnits": 0.005,
+          "heightBeforeUnits": 81.934,
+          "maxScale": 12.498,
+          "startScale": 2.3059,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        },
+        {
+          "time": 72.264,
+          "duration": 1.501,
+          "closestPetalUnits": 0.199,
+          "centerErrorUnits": 0.005,
+          "heightBeforeUnits": 85.174,
+          "maxScale": 12.477,
+          "startScale": 1.2392,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        }
+      ]
+    },
+    "GustEastShrine petal 01": {
+      "passed": true,
+      "events": [
+        {
+          "time": 28.352,
+          "duration": 1.473,
+          "closestPetalUnits": 0.428,
+          "centerErrorUnits": 0.003,
+          "heightBeforeUnits": 94.545,
+          "maxScale": 12.49,
+          "startScale": 1.3691,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        },
+        {
+          "time": 70.413,
+          "duration": 1.441,
+          "closestPetalUnits": 1.118,
+          "centerErrorUnits": 0.003,
+          "heightBeforeUnits": 92.082,
+          "maxScale": 12.499,
+          "startScale": 2.4499,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        }
+      ]
+    },
+    "GustWestGrove petal 01": {
+      "passed": true,
+      "events": [
+        {
+          "time": 28.038,
+          "duration": 1.456,
+          "closestPetalUnits": 0.595,
+          "centerErrorUnits": 0.005,
+          "heightBeforeUnits": 80.933,
+          "maxScale": 12.449,
+          "startScale": 1.4325,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        },
+        {
+          "time": 70.028,
+          "duration": 1.453,
+          "closestPetalUnits": 0.262,
+          "centerErrorUnits": 0.005,
+          "heightBeforeUnits": 88.1,
+          "maxScale": 12.453,
+          "startScale": 1.2175,
+          "visibleAtImpact": true,
+          "grew": true,
+          "cleared": true
+        }
+      ]
+    }
+  },
+  "bankPockets": {
+    "Shrine Bend": {
+      "tracks": {
+        "West04 petal 08": {
+          "turns": -1.395,
+          "seconds": 15.8,
+          "speedMetresPerSecond": 0.171,
+          "maxSurfaceErrorUnits": 0.09,
+          "visibleTravelAfterTurnMetres": 1.24
+        },
+        "West04 petal 09": {
+          "turns": -1.363,
+          "seconds": 18.51,
+          "speedMetresPerSecond": 0.196,
+          "maxSurfaceErrorUnits": 0.089,
+          "visibleTravelAfterTurnMetres": 1.246
+        },
+        "West04 petal 10": {
+          "turns": -1.317,
+          "seconds": 20.93,
+          "speedMetresPerSecond": 0.22,
+          "maxSurfaceErrorUnits": 0.089,
+          "visibleTravelAfterTurnMetres": 1.272
+        },
+        "West04 petal 11": {
+          "turns": -1.307,
+          "seconds": 23.62,
+          "speedMetresPerSecond": 0.241,
+          "maxSurfaceErrorUnits": 0.09,
+          "visibleTravelAfterTurnMetres": 1.364
+        }
+      },
+      "control": "West04 petal 01",
+      "controlDriftMetres": 7.13,
+      "maxSimultaneous": 4,
+      "samplesWithThreeOrMore": 460,
+      "passed": true
+    },
+    "Cherry Bank": {
+      "tracks": {
+        "East04 petal 08": {
+          "turns": 1.406,
+          "seconds": 15.43,
+          "speedMetresPerSecond": 0.127,
+          "maxSurfaceErrorUnits": 0.089,
+          "visibleTravelAfterTurnMetres": 1.24
+        },
+        "East04 petal 09": {
+          "turns": 1.322,
+          "seconds": 18.32,
+          "speedMetresPerSecond": 0.15,
+          "maxSurfaceErrorUnits": 0.09,
+          "visibleTravelAfterTurnMetres": 1.287
+        },
+        "East04 petal 10": {
+          "turns": 1.249,
+          "seconds": 20.88,
+          "speedMetresPerSecond": 0.172,
+          "maxSurfaceErrorUnits": 0.09,
+          "visibleTravelAfterTurnMetres": 1.364
+        },
+        "East04 petal 11": {
+          "turns": 2.16,
+          "seconds": 23.4,
+          "speedMetresPerSecond": 0.186,
+          "maxSurfaceErrorUnits": 0.089,
+          "visibleTravelAfterTurnMetres": 1.49
+        },
+        "GustEastReach petal 02": {
+          "turns": 1.246,
+          "seconds": 10.28,
+          "speedMetresPerSecond": 0.164,
+          "maxSurfaceErrorUnits": 0.068,
+          "visibleTravelAfterTurnMetres": 1.073
+        },
+        "GustEastReach petal 04": {
+          "turns": 1.158,
+          "seconds": 13.59,
+          "speedMetresPerSecond": 0.155,
+          "maxSurfaceErrorUnits": 0.066,
+          "visibleTravelAfterTurnMetres": 1.181
+        },
+        "GustEastReach petal 08": {
+          "turns": 1.027,
+          "seconds": 10.86,
+          "speedMetresPerSecond": 0.238,
+          "maxSurfaceErrorUnits": 0.068,
+          "visibleTravelAfterTurnMetres": 1.199
+        }
+      },
+      "control": "East04 petal 01",
+      "controlDriftMetres": 6.34,
+      "maxSimultaneous": 4,
+      "samplesWithThreeOrMore": 486,
+      "passed": true
+    },
+    "Fork Mouth": {
+      "tracks": {
+        "West05 petal 08": {
+          "turns": 1.395,
+          "seconds": 15.71,
+          "speedMetresPerSecond": 0.165,
+          "maxSurfaceErrorUnits": 0.088,
+          "visibleTravelAfterTurnMetres": 1.244
+        },
+        "West05 petal 09": {
+          "turns": 1.309,
+          "seconds": 18.58,
+          "speedMetresPerSecond": 0.195,
+          "maxSurfaceErrorUnits": 0.09,
+          "visibleTravelAfterTurnMetres": 1.246
+        },
+        "West05 petal 10": {
+          "turns": 2.241,
+          "seconds": 21.33,
+          "speedMetresPerSecond": 0.226,
+          "maxSurfaceErrorUnits": 0.089,
+          "visibleTravelAfterTurnMetres": 1.291
+        },
+        "West05 petal 11": {
+          "turns": 2.16,
+          "seconds": 23.69,
+          "speedMetresPerSecond": 0.241,
+          "maxSurfaceErrorUnits": 0.09,
+          "visibleTravelAfterTurnMetres": 1.456
+        }
+      },
+      "control": "West05 petal 01",
+      "controlDriftMetres": 8.12,
+      "maxSimultaneous": 4,
+      "samplesWithThreeOrMore": 478,
+      "passed": true
+    },
+    "Entry Bend": {
+      "tracks": {
+        "West02 petal 13": {
+          "turns": 1.403,
+          "seconds": 15.57,
+          "speedMetresPerSecond": 0.132,
+          "maxSurfaceErrorUnits": 0.09,
+          "visibleTravelAfterTurnMetres": 1.235
+        },
+        "West02 petal 14": {
+          "turns": 1.326,
+          "seconds": 18.24,
+          "speedMetresPerSecond": 0.154,
+          "maxSurfaceErrorUnits": 0.089,
+          "visibleTravelAfterTurnMetres": 1.291
+        },
+        "West02 petal 15": {
+          "turns": 1.251,
+          "seconds": 21.02,
+          "speedMetresPerSecond": 0.18,
+          "maxSurfaceErrorUnits": 0.089,
+          "visibleTravelAfterTurnMetres": 1.369
+        },
+        "West02 petal 16": {
+          "turns": 2.161,
+          "seconds": 23.44,
+          "speedMetresPerSecond": 0.192,
+          "maxSurfaceErrorUnits": 0.09,
+          "visibleTravelAfterTurnMetres": 1.497
+        },
+        "GustWestEntry petal 02": {
+          "turns": 1.174,
+          "seconds": 11.23,
+          "speedMetresPerSecond": 0.147,
+          "maxSurfaceErrorUnits": 0.068,
+          "visibleTravelAfterTurnMetres": 1.102
+        },
+        "GustWestEntry petal 04": {
+          "turns": 1.211,
+          "seconds": 9.82,
+          "speedMetresPerSecond": 0.203,
+          "maxSurfaceErrorUnits": 0.069,
+          "visibleTravelAfterTurnMetres": 1.186
+        },
+        "GustWestEntry petal 08": {
+          "turns": 1.386,
+          "seconds": 9.1,
+          "speedMetresPerSecond": 0.289,
+          "maxSurfaceErrorUnits": 0.069,
+          "visibleTravelAfterTurnMetres": 1.171
+        }
+      },
+      "control": "West02 petal 01",
+      "controlDriftMetres": 8.38,
+      "maxSimultaneous": 4,
+      "samplesWithThreeOrMore": 427,
+      "passed": true
+    }
+  }
+}

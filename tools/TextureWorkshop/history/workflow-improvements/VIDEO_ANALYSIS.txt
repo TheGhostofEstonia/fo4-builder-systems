@@ -1,0 +1,86 @@
+Texture Workshop 2.2 - analysis and implementation decisions
+20 November 2026
+
+Evidence: complete YouTube transcripts retrieved through the browser's transcript
+exporter, plus public video titles/descriptions. Five transcripts are automatic;
+the CG Boost transcript is authored or unspecified. This is transcript analysis,
+not a claim that every video frame was watched. The requested time offsets are
+included in the reviewed transcripts.
+
+1. Finally: Texture Painting in Blender Made Simple - rileyb3d
+https://www.youtube.com/watch?v=V-u6S64ym38&t=252s
+4:12-6:03: painted grayscale mask selects between full surface shaders. This is
+already the correct basis of Texture Workshop 2.1; no replacement was needed.
+7:19-10:06: pressure, texture-mask projection, random rotation and stencil control.
+10:19-12:58, 18:09-19:49: procedural adjustments remain editable after painting.
+Implemented: brush mask loader, native projection/pressure/falloff/spacing controls,
+retained brush settings, and colour/roughness/normal/bump controls per painted set.
+The material textures remain separate from the brush's coverage texture.
+
+2. Photorealistic Eevee Renders In Blender 5.1 - Extra 3d
+https://www.youtube.com/watch?v=AoGPxjgqVYE
+5:45-12:46: renderer settings, environment lighting, volume/reflection probes and
+compositing can substantially change the perceived surface. These are scene
+lighting decisions, not fixes for a paint mask or texture import failure.
+Decision: preserve scene lights, probes, renderer/backend and compositor. Do not
+copy tutorial-specific values into an arbitrary user's scene. Keep Material
+Preview for interactive painting and judge roughness under changing light angles.
+The tutorial's simplified account of ray tracing is not used as engine doctrine.
+
+3. Master Texture Painting in Blender - No Experience Needed! - Poly Playground
+https://www.youtube.com/watch?v=YO2qEOi8ERU
+0:52-1:04: painting needs non-overlapping UVs and suitable scale.
+2:33-3:18: black/white paint plus a separate texture mask gives natural strokes.
+4:14-5:09: a colour stencil is distinct from a brush mask.
+5:13-5:46: swapping the PBR material should retain the placement mask.
+Implemented: separate brush-mask UI, active-canvas mismatch warning, preserve
+controls/mask during texture replacement, refresh changed files at the same path.
+Existing source UVs and painted UVs are preserved. The guide explicitly explains
+overlapping UVs and active material slots; no existing painted mesh is re-unwrapped.
+
+4. The Easiest Way to Texture in Blender (Adaptive, No UV Unwrapping) - Grant Abbitt
+https://www.youtube.com/watch?v=AMnMbxEwa7Q&t=79s
+3:58-5:32: object coordinates plus box projection and projection blending reduce
+UV setup for source textures. 6:06-6:21 explicitly requires UVs and baking for
+game export. The supplied 1:19 offset falls in modelling preparation.
+Decision: do not blindly apply box projection to tangent-space normal maps or
+replace existing UV mappings. Correct normal projection and an export bake path
+need a separate coherent implementation. This update retains UV-based PBR mapping
+and independent source tiling versus painted coverage. No landscape flag is added.
+
+5. How to texture REALISTIC buildings in Blender #b3d - CG Boost
+https://www.youtube.com/watch?v=ilaD-V8R1gI&t=88s
+1:04-1:57: reference, source materials, blending, painted damage, then decals.
+3:34-4:24: colour matching and bump rather than costly geometry displacement.
+9:08-9:40: even box-mapped source materials need UVs for image-painted masks.
+11:21-11:51 and 13:20-14:19: grunge mask variation and textured damage brushes.
+Implemented: non-destructive colour/bump adjustments, brush masks, edge breakup.
+Native separately placed decals already exist. Cycles bevel/AO-driven automatic
+wear is not copied into the interactive EEVEE painting workflow.
+
+6. Photorealistic Textures In Blender - Extra 3d
+https://www.youtube.com/watch?v=aUnpMrAYzGs&t=81s
+3:31-3:43: distinguish DirectX and OpenGL normal maps.
+6:21-7:05: grouped materials expose useful controls without a large visible graph.
+10:57-12:39 and 15:13-15:52: texture height informs more coherent material edges.
+16:05-17:44: vertex painting is an alternative, limited by geometry density.
+Implemented: opt-in green-channel flip for manually selected DirectX normals;
+height-driven transition detail, falling back to fine noise without height.
+Reuse the existing vertex-blend transition formula through one shared helper.
+Vertex blending and decals remain existing options rather than duplicated tools.
+
+Mathematical invariant for edge breakup:
+clamp(m + 4 * amount * (detail - 0.5) * m * (1 - m), 0, 1).
+Black and white endpoints remain exactly 0 and 1. Layer opacity is applied after
+this calculation. The source texture's opacity/alpha still limits final coverage.
+Defaults are neutral, so upgrading an old layer does not change its appearance.
+
+Scope: Blender authoring improvements. No claim of unlimited native Creation Kit
+landscape textures or automatic Fallout 4 shader export. Export still requires
+baked game-compatible textures and materials; no mesh landscape flag is involved.
+
+Validation: verification.json records rendered changes, old-layer appearance and
+mask preservation, edge endpoint invariants, file refresh isolation, brush settings,
+invalid-input handling, shared vertex-blend integration, and save/reopen checks.
+dds-regression.log records the pre-existing DDS/image validation regression check.
+The addon-before folder contains the installed version before these changes.

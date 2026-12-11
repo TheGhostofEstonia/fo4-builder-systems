@@ -1,0 +1,141 @@
+{
+  "id": "43",
+  "stencil_file": "43_radiation.png",
+  "stencil_name": "Radiation trefoil",
+  "material_key": "radiation",
+  "material_name": "Radiation Trefoil Warning",
+  "substrate": "black warning paint on ochre enamel",
+  "palette": [
+    "#B7A34C",
+    "#353B31",
+    "#8A7652"
+  ],
+  "description": "One large geometrically accurate black radiation trefoil with circular center on aged mustard-yellow enamel steel, chipped perimeter paint and small oxide freckles; no text and no radioactive glow.",
+  "resolution": [
+    2048,
+    2048
+  ],
+  "texture_span_m": 0.6,
+  "suggested_relief_range_m": 0.0003,
+  "source_stencil_relief_m": 0,
+  "orientation": "Align with the surface direction; disable random rotation",
+  "surface_mode": "opaque",
+  "alpha_mode": "OPAQUE",
+  "alpha_threshold": 0,
+  "two_sided": false,
+  "tiling_intent": "localized motif on full surface; no seamless claim",
+  "roughness_base": 0.58,
+  "roughness_range": [
+    0.41,
+    0.66
+  ],
+  "specular_base": 0.07,
+  "specular_range": [
+    0.032,
+    0.112
+  ],
+  "emittance_multiplier": 0,
+  "maps": {
+    "basecolor": {
+      "encoding": "sRGB RGB; add linear alpha for cutout",
+      "dds": "BC7_UNORM_SRGB",
+      "runtime_slot": "diffuse"
+    },
+    "normal_dx": {
+      "encoding": "linear tangent-space DirectX; +Y down",
+      "dds": "BC5_UNORM",
+      "runtime_slot": "normal"
+    },
+    "smoothspec": {
+      "encoding": "linear R=scalar specular; G=1-roughness; B unused",
+      "dds": "BC5_UNORM",
+      "runtime_slot": "smoothspec"
+    },
+    "height": {
+      "encoding": "linear normalized grayscale, preferably 16-bit PNG",
+      "role": "authoring only; not assigned to generic runtime displacement"
+    },
+    "roughness": {
+      "encoding": "linear grayscale PNG",
+      "role": "authoring; converted into smoothspec G"
+    },
+    "specular": {
+      "encoding": "linear grayscale PNG",
+      "role": "authoring; packed into smoothspec R"
+    }
+  },
+  "map_design_notes": "Separate material regions where possible. Height follows physical relief, never image brightness alone. Normal uses relief and physical span; tune subtly. Specular/roughness follow substrate and weathering, not just global grayscale. All numeric settings are artistic starting points, not measured BRDF values. Radiation symbol is paint, not a luminous radioactive substance; intentionally no glow map.",
+  "image_prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. One large geometrically accurate black radiation trefoil with circular center on aged mustard-yellow enamel steel, chipped perimeter paint and small oxide freckles; no text and no radioactive glow. Palette: #B7A34C,#353B31,#8A7652. Opaque full-coverage material; no transparent background. The distinctive damage or graphic is readable within the material, with ordinary matching substrate reaching image edges. ",
+  "slug": "43_radiation",
+  "opacity_mode": "OPAQUE",
+  "prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. One large geometrically accurate black radiation trefoil with circular center on aged mustard-yellow enamel steel, chipped perimeter paint and small oxide freckles; no text and no radioactive glow. Palette: #B7A34C,#353B31,#8A7652. Opaque full-coverage material; no transparent background. The distinctive damage or graphic is readable within the material, with ordinary matching substrate reaching image edges. ",
+  "base_roughness": 0.58,
+  "base_specular": 0.07,
+  "relief_amplitude_m": 0.0003,
+  "physical_tile_size_m": 0.6,
+  "family": "mineral",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Printed warning/wayfinding pigments stay almost flat; scratches and corrosion are shallow.",
+    "height_min_m": -2.4785920686554164e-05,
+    "height_max_m": 2.8175196348456666e-05,
+    "slope_scale": 1.0,
+    "normal_min_z": 0.9984381794929504,
+    "roughness_range": [
+      0.4315175712108612,
+      0.8799999952316284
+    ],
+    "specular_range": [
+      0.19999998807907104,
+      0.8999999761581421
+    ],
+    "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+    "alpha_coverage_at_128": 1.0,
+    "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+  },
+  "runtime_files": [
+    {
+      "file": "43_radiation_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "daa6cfa85c03bff19e5602d909da63f3255d0b5705392f85a13c510bc7509c2f"
+    },
+    {
+      "file": "43_radiation_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "58ff4120ea81e4c62acbcf2cc9f45ecae4fccca5d894d8594b60306fa085b496"
+    },
+    {
+      "file": "43_radiation_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "e1c8a23f9aa52dec88a9cb41d62992603c42c8dfa2dcf185751f6926fb0fb0ba"
+    }
+  ],
+  "source_sha256": "7f77e78eb140721a34e88089a8c995d382d971751a6d33c9382e359e771663a6"
+}

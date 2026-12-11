@@ -1,0 +1,22 @@
+{
+  "id": "CKWHeightDemo",
+  "terrain_mode": "heightmap",
+  "project": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWHeightDemo\\project.json",
+  "project_sha256": "492011ca749c41781c1dfea1f51c03c9a63e1504382a496ad65c348f3a2746cc",
+  "plugin": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWHeightDemo\\staging\\20261026-232035-94e9e9\\CKWHeightDemo.esp",
+  "plugin_sha256": "74251f6e8a5206d4c8d33797b710bee61408998227f11d40b9d14d2d97681e08",
+  "files": {},
+  "world_form_id": "01000800",
+  "cells": 4,
+  "records": 10,
+  "command": "cow CKWHeightDemo 0 0",
+  "gameplay_verified": false,
+  "navmesh_generated": false,
+  "placement": "worldspace",
+  "inputs": {
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWHeightDemo\\hills.png": "252679f3cf66b4aa5f14712cf8a1aa3a21b8f582db540aa751ed83facd7e57b9"
+  },
+  "native_land_records": 4,
+  "plan": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWHeightDemo\\staging\\20261026-232035-94e9e9\\plan.json",
+  "build_directory": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWHeightDemo\\builds\\20261026-232035-97f453"
+}

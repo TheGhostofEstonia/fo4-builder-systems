@@ -1,0 +1,11 @@
+# CKWorldTools authored interior radiance; restart Fallout 4 after publishing.
+version = 1
+basis = "FO4_IBL_RADIANCE_SH2_NEGATED_CUBE_RAY_V1"
+units = "scene_linear_radiance"
+
+[[probes]]
+cell = "0x800~CKWRoomAuthoringDemo.esp"
+shR = [0.35449082828666845, 4.725767782266387e-10, -2.725057372720817e-08, 7.465017430674726e-09]
+shG = [0.7089816565733369, 9.451535564532773e-10, -5.450114745441634e-08, 1.493003486134945e-08]
+shB = [1.0634723528019026, 1.4177301580566059e-09, -8.175171103174728e-08, 2.239504950998512e-08]
+scale = 1.0

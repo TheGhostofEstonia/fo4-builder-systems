@@ -1,0 +1,18 @@
+{
+  "version": [
+    2,
+    10,
+    0
+  ],
+  "before_stretch": 99.9999985098839,
+  "after_stretch": 1.0000078083718444,
+  "mask_transfer_max_error": 0.012009809414545658,
+  "original_geometry_uv_pixels_and_shared_object_preserved": true,
+  "cached_no_op_and_rigid_transform": true,
+  "two_material_slots_route_independent_masks": true,
+  "detail_masks_and_eraser": true,
+  "angle_selection_hidden_face_restrictions_cleared": true,
+  "paint_through_toggle": true,
+  "failure_rollback": true,
+  "registration_cycle": true
+}

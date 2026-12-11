@@ -1,0 +1,26 @@
+[
+  {
+    "file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\research\\support-startup-20261113\\AirportFloor01.nif",
+    "root": "NiNode",
+    "root_flags": 14,
+    "bsx": [
+      130
+    ]
+  },
+  {
+    "file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FAPTrainDemo\\assets\\TrainCar.nif",
+    "root": "BSFadeNode",
+    "root_flags": 524302,
+    "bsx": [
+      3
+    ]
+  },
+  {
+    "file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\object-projects\\carry-study-20261111\\build\\AnimatedObject.nif",
+    "root": "BSFadeNode",
+    "root_flags": 524302,
+    "bsx": [
+      3
+    ]
+  }
+]

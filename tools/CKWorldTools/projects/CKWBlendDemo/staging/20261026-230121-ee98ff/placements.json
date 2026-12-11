@@ -1,0 +1,114 @@
+[
+  {
+    "editor_id": "CKWBlendDemoS0",
+    "position_game_units": [
+      928.0,
+      928.0,
+      0.0
+    ],
+    "rotation_degrees": [
+      0,
+      0,
+      0
+    ],
+    "scale": 1
+  },
+  {
+    "editor_id": "CKWBlendDemoS1",
+    "position_game_units": [
+      928.0,
+      2048.0,
+      0.0
+    ],
+    "rotation_degrees": [
+      0,
+      0,
+      0
+    ],
+    "scale": 1
+  },
+  {
+    "editor_id": "CKWBlendDemoS2",
+    "position_game_units": [
+      928.0,
+      3168.0,
+      0.0
+    ],
+    "rotation_degrees": [
+      0,
+      0,
+      0
+    ],
+    "scale": 1
+  },
+  {
+    "editor_id": "CKWBlendDemoS3",
+    "position_game_units": [
+      2048.0,
+      928.0,
+      0.0
+    ],
+    "rotation_degrees": [
+      0,
+      0,
+      0
+    ],
+    "scale": 1
+  },
+  {
+    "editor_id": "CKWBlendDemoS4",
+    "position_game_units": [
+      2048.0,
+      2048.0,
+      0.0
+    ],
+    "rotation_degrees": [
+      0,
+      0,
+      0
+    ],
+    "scale": 1
+  },
+  {
+    "editor_id": "CKWBlendDemoS5",
+    "position_game_units": [
+      2048.0,
+      3168.0,
+      0.0
+    ],
+    "rotation_degrees": [
+      0,
+      0,
+      0
+    ],
+    "scale": 1
+  },
+  {
+    "editor_id": "CKWBlendDemoS6",
+    "position_game_units": [
+      3168.0,
+      928.0,
+      0.0
+    ],
+    "rotation_degrees": [
+      0,
+      0,
+      0
+    ],
+    "scale": 1
+  },
+  {
+    "editor_id": "CKWBlendDemoS7",
+    "position_game_units": [
+      3168.0,
+      2048.0,
+      0.0
+    ],
+    "rotation_degrees": [
+      0,
+      0,
+      0
+    ],
+    "scale": 1
+  }
+]

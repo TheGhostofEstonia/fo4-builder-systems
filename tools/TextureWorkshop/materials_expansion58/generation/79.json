@@ -1,0 +1,12 @@
+{
+  "id": "79",
+  "prompt": "Use case: photorealistic-natural. Asset: original square 2048x2048 seamless game-material BASE COLOR texture. Subject: battered industrial polyethylene crate plastic, FLAT molded wall panel with shallow repeating square stiffening ribs, faded dull olive teal plastic, localized white stress marks and pale abrasion along rib crowns, embedded dirt and fine scuffs, waxy aged polymer. Grounded photorealistic Fallout 1 inspired retrofuturistic storage material. Entire image is a repeating crate-wall material surface, no whole crate, no handles, no perspective, no open holes or background. Flat orthographic material scan under perfectly uniform neutral diffuse illumination, no shadows or glossy highlights. No labels, stamps, text or borders. Seamless across opposite edges.",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1fe4d-dd85-79e0-8c07-8d55d483f507\\exec-ac4a670e-f8cb-492a-819c-b049dec6f4a7.png",
+  "engine": "built-in image_gen",
+  "review": "Visually inspected for material identity and fullframe unwrapped surface composition. Some generated ridge shading remains.",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "saved_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials_expansion58\\artwork\\79.png"
+}

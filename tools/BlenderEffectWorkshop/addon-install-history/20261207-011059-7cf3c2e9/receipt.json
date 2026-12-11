@@ -1,0 +1,18 @@
+{
+  "label": "Add reusable storm cloud layer bake",
+  "state": "installed",
+  "files": [
+    {
+      "path": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\fo4_effect_workshop\\__init__.py",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderEffectWorkshop\\addon-install-history\\20261207-011059-7cf3c2e9\\0.before",
+      "before_sha256": "73eeb10521ead5a75238cb347f848b4658e5af0f5ff7195f1630385039274001",
+      "after_sha256": "c2f6bf5c1259beaa1c11589a77189fcbef464ad7579f61dc2a79468ba60861e5"
+    },
+    {
+      "path": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\fo4_effect_workshop\\cloud_volume.py",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "6b49dde51e146f77a67419cf7804fc0380f3c188820ab16712e10b3293e5999b"
+    }
+  ]
+}

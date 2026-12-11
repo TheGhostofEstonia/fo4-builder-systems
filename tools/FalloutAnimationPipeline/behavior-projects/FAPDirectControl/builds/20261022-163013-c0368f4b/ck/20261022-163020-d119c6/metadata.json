@@ -1,0 +1,77 @@
+{
+  "plan": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\behavior-projects\\FAPDirectControl\\builds\\20261022-163013-c0368f4b\\registration\\20261022-163019-780f2e\\plan.json",
+  "plan_sha256": "6243ee7764fe21a2bad38dfdd51153b190bc38fdd6c2b3928a92e7c24a3cb24f",
+  "work": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\behavior-projects\\FAPDirectControl\\builds\\20261022-163013-c0368f4b\\ck\\20261022-163020-d119c6",
+  "state": "generated-unreviewed",
+  "executable_sha256": "222fd0aad949e76721d85c922ae508ada6816ba2f3e1fc11647c7239c24c2e13",
+  "command": [
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\behavior-projects\\FAPDirectControl\\builds\\20261022-163013-c0368f4b\\ck\\20261022-163020-d119c6\\CreationKit.exe",
+    "-GenerateAnimInfo:FAPDirectControlTest.esp",
+    "Data",
+    "Data",
+    "--speed",
+    "--stance"
+  ],
+  "ck_verified": false,
+  "gameplay_verified": false,
+  "outputs": {
+    "Meshes\\AnimTextData\\AnimationFileData\\2958505697518074128.txt": {
+      "sha256": "9c9871838508ba4cb9ee2652a4465724651ddab7d2e7eb80046b58172f3ec3e9",
+      "bytes": 159
+    },
+    "Meshes\\AnimTextData\\AnimationOffsets\\2958505697518074128.txt": {
+      "sha256": "8d95cbb930d99c26462d82203199edf1f774b9a4a746c320cf85ba4d2d71f6a6",
+      "bytes": 552
+    },
+    "Meshes\\AnimTextData\\AnimationOffsets\\438657159.txt": {
+      "sha256": "0e1f79bcde4e0b2e3fcbf3f6dab02a16826f4756dbc2ecdb2c3182bcfa09fd6d",
+      "bytes": 71
+    },
+    "Meshes\\AnimTextData\\AnimationOffsets\\PersistantSubgraphInfoAndOffsetData.txt": {
+      "sha256": "e71c5b5354951b86a590d553dae337ac6e1c12f989a43fd37c74fa49e03ecd04",
+      "bytes": 8125
+    },
+    "Meshes\\AnimTextData\\AnimationStanceData\\2958505697518074128.txt": {
+      "sha256": "d832d5613a8745d3bd38ec7820d1da97e1bf1ac648850e03e71dfabafe58500f",
+      "bytes": 124
+    },
+    "Meshes\\AnimTextData\\AnimEventInfo\\2622564306.txt": {
+      "sha256": "d321819e9ad4d930ab559bf9abc3c10ff69fd073dceadb717942c9c9f8f32bc7",
+      "bytes": 65
+    },
+    "Meshes\\AnimTextData\\AnimEventInfo\\3465066768.txt": {
+      "sha256": "33a6d244522271f1e2c963b9a632fe64155d14c22989e3dd0fd2bfd474963c15",
+      "bytes": 87
+    },
+    "Meshes\\AnimTextData\\ClipGeneratorData\\2622564306.txt": {
+      "sha256": "27bdcf7e78a73ad150593848640cb65c9875e0a621f1fb7db30c3b638ef639a0",
+      "bytes": 101
+    },
+    "Meshes\\AnimTextData\\ClipGeneratorData\\3465066768.txt": {
+      "sha256": "b9069fb2df6be003a144d706b93306fd0de8ba2c19b3af63fc72696324554688",
+      "bytes": 196
+    },
+    "Meshes\\AnimTextData\\SyncAnimData\\ResolvedSyncAnimDataFAPDirectControlTest.txt": {
+      "sha256": "e7ada1e4547b937e36de355a5001b1373f4fd169a4a60a7b56838e329aef2935",
+      "bytes": 5
+    }
+  },
+  "cache_key": "470541824ab83e03f3935d340c13bc574acc330686d7c4de645be2c08df5b916",
+  "cache_hit": false,
+  "pid": 95700,
+  "exit_code": 0,
+  "coverage": {
+    "found_clips": [
+      "Idle",
+      "Wave",
+      "Dance"
+    ],
+    "missing_clips": [],
+    "missing_events": [
+      "FAP_Idle",
+      "FAP_Dance"
+    ],
+    "complete": false,
+    "note": "Exit code and a file list do not prove every state was processed. Gameplay and visual quality need separate checks."
+  }
+}

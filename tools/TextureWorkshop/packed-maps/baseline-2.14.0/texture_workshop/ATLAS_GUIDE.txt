@@ -1,0 +1,118 @@
+TEXTURE WORKSHOP 2.0 — ATLAS & TRIM LAB
+Blender 5.2.4 LTS
+
+Open the 3D Viewport sidebar with N, then choose Atlas Lab.
+The original Texture Lab tab remains available for stencil painting and decals.
+
+QUICK START
+1. Set the atlas width, height and padding. Start with 2048 x 2048 and 8 px.
+2. Create a grid, or Add box. Each named box has Left, Bottom, Width and Height
+   in pixels. Coordinates start at the BOTTOM LEFT, as Blender UVs do.
+3. Split boxes horizontally or vertically using the split ratio. Boxes cannot
+   overlap or extend beyond the sheet; helpful errors identify invalid boxes.
+4. Select a box in the list and choose its source material. Use an existing
+   material, create a simple color material, or import a PBR set from a folder.
+5. Build / refresh layout displays the boxes as material previews. Use G and S
+   to move and resize them, then Read moved / scaled boxes to record the layout.
+   Do not rotate or edit the preview mesh geometry. Use Source rotation instead.
+6. In Object Mode, Bake 5 texture maps. The result is one shared PBR atlas material
+   with color, roughness, metallic, opacity and tangent-space OpenGL normal maps.
+7. Select your model, enter Edit Mode, select faces and choose a region. Map faces
+   to selected region assigns that part of the atlas and creates TW Atlas UVs.
+8. Choose an export folder. Export PNGs + layout writes a NEW version directory
+   with five PNG files and a JSON region layout. Previous exports remain intact.
+9. Pack textures + save project saves editable definitions, sources and baked maps.
+
+SOURCE MATERIALS AND TEXTURE FOLDERS
+Expand Texture folders / blend source. Choose Moss, Roots, Cracks, Vines or
+Custom / PBR, browse to a folder and Scan folder. Include subfolders is optional.
+Select a texture set, then Use library set for this region. A region can also
+reference any existing compatible Blender material using its material picker.
+The existing Texture Lab tab provides individual map-file overrides.
+
+Baking supports a Principled BSDF connected directly to Material Output.
+Its color, roughness, metallic and alpha inputs can be driven by texture or
+procedural nodes. Shader normal/bump details are baked into the normal atlas.
+Mixed surface shaders must first be reduced to a direct Principled material.
+This tool does not bake high-poly geometry or displacement silhouettes.
+Use UV coordinates for predictable source repeats and rotation. Generated or
+Object-coordinate procedural materials follow their own coordinate nodes.
+UV layers explicitly named inside a source node group must exist on the bake
+plane (TW Source / TW Atlas), or be changed to an unconnected image UV input.
+
+Each box samples its source independently. Repeat U/V controls the number of
+source repetitions baked into that box; Source rotation rotates those UVs.
+Source image files and shader graphs are not modified by baking. Bake occurs in
+a temporary scene. Render engine, selection and active source nodes are preserved.
+After editing source nodes, rebake manually. Layout/source settings detect stale
+bakes, but arbitrary shader-node edits are not automatically tracked.
+Rebaking updates the shared atlas material and generated images used by existing
+blends/decals. Moving region boundaries still requires refitting affected model UVs.
+
+UV FIT MODES
+Selected UV bounds: unwrap first, select ONE UV shell or deliberate group of
+faces, and fit their combined bounding rectangle into the chosen box. Groups are
+stretched to fit; islands are not individually repacked.
+Each quad face: places the complete region on every selected quad, without an
+existing unwrap. Use it for modular panels and simple tile faces.
+Repeat U / match height: for full-width horizontal trim strips only. Fits V to
+the strip and keeps the selected UV aspect ratio while allowing U outside 0..1.
+Trim density changes the horizontal repeat count. Rotate 180 or flip to align
+bevels at seams, as in the reference workflow. Quarter turns use a box fit.
+
+Horizontal trims must start at x=0 and span the atlas width. They have vertical
+padding only; their source must be horizontally seamless. Smaller rectangular
+boxes are clamped by UV fitting and cannot repeat beyond their allocated region
+with an ordinary atlas shader. Use multiple mesh faces or a full-width trim.
+Padding and half-texel insets reduce adjacent-region bleeding. Very distant
+mipmaps can still mix neighboring regions; validate in your target engine.
+
+DECALS
+Select the target mesh in Object Mode. Choose the atlas region, set Width and
+Gap, then Click surface: atlas region. Left-click the surface; Esc cancels.
+The decal uses only the selected box's color, opacity and other PBR channels.
+A box with fully opaque source alpha produces a rectangular patch. For organic
+shapes, import a source opacity map or connect a mask to Principled Alpha.
+Decals are separate meshes, parented to the host with an editable Shrinkwrap.
+Use G/R/S after placement. Hide/delete the decal object to remove it.
+Library decals use the selected folder set directly (moss, roots, cracks, vines).
+Texture Lab also offers RGBA stencil painting and per-category erasers.
+
+VERTEX MATERIAL BLENDING
+1. Select the target mesh in Object Mode and its intended active material slot.
+2. Choose the overlay texture set in Texture folders / blend source.
+3. Add vertex blend to active material creates a LOCAL copy of the material and
+   keeps the original. Existing surface shading remains connected underneath.
+4. Paint layer enters Vertex Paint with a white brush. Erase layer paints black.
+   White reveals the overlay; black reveals the original. The mask uses the RED
+   channel of the FLOAT_COLOR point attribute TW Blend Mask. Paint grayscale.
+5. Layer strength fades the overlay. Layer tiling scales its independent UVs.
+   Edge breakup uses its height map, or noise if no height map is supplied, only
+   in transitional mask areas. Pure black remains pure base; pure white reveals
+   the full overlay, subject to the overlay's own opacity map.
+6. Fill/Clear affects the whole mesh mask. Restore base material restores the
+   original active material slot but retains the painted mask for future use.
+
+Vertex painting needs geometry. A four-vertex plane has little local control.
+Add vertices subdivides WITHOUT smoothing and is undoable. The demo has dense
+quads already. This operation is explicit: the add-on never remeshes your work.
+One overlay layer per active material is supported; multiple slots are handled
+individually. All blended slots on the same mesh share the same named mask.
+Source opacity is multiplied into the painted mask, useful for sparse moss.
+For a continuous material blend, use a fully opaque overlay texture set.
+
+The bake output is the reusable base atlas. Local vertex blends and placed
+decals are retained as separate scene features, not flattened into the atlas.
+Exported PNGs/UVs are portable; Blender shader graphs do not automatically become
+Fallout/Unreal materials. Recreate the mask blend in the target engine, or bake
+the final asset separately when the engine requires a unique texture.
+
+DEMO
+Tile Atlas Workshop scene: editable atlas boxes on the left; clean and weathered
+examples on the right. Select WEATHERED | paint the blend mask to experiment.
+The atlas includes two horizontal trims, brick/plaster panels and four organic
+decal boxes. Sources are procedural materials and bundled example textures.
+
+Reference: https://www.youtube.com/watch?v=Jn9Zl5SO4EU&t=499s
+The reference demonstrates reusable trims, UV alignment, decals and vertex
+blending. This is an original Blender implementation of those workflow ideas.

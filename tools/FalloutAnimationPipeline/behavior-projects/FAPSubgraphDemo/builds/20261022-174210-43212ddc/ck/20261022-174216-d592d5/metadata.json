@@ -1,0 +1,180 @@
+{
+  "plan": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\behavior-projects\\FAPSubgraphDemo\\builds\\20261022-174210-43212ddc\\registration\\20261022-174215-94b70f\\plan.json",
+  "plan_sha256": "4428709b92a6ba070bc963688b37bfebd3e01ca0a0f2e8990d76fc2c0276134e",
+  "work": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\behavior-projects\\FAPSubgraphDemo\\builds\\20261022-174210-43212ddc\\ck\\20261022-174216-d592d5",
+  "state": "generated-unreviewed",
+  "archives": [
+    {
+      "name": "Fallout4 - Animations.ba2",
+      "bytes": 359787743
+    },
+    {
+      "name": "Fallout4 - Interface.ba2",
+      "bytes": 489080015
+    },
+    {
+      "name": "Fallout4 - Materials.ba2",
+      "bytes": 1770496
+    },
+    {
+      "name": "Fallout4 - Meshes.ba2",
+      "bytes": 1491573805
+    },
+    {
+      "name": "Fallout4 - MeshesExtra.ba2",
+      "bytes": 1377740102
+    },
+    {
+      "name": "Fallout4 - Misc.ba2",
+      "bytes": 17356927
+    },
+    {
+      "name": "Fallout4 - Nvflex.ba2",
+      "bytes": 6385127
+    },
+    {
+      "name": "Fallout4 - Shaders.ba2",
+      "bytes": 12845022
+    },
+    {
+      "name": "Fallout4 - Sounds.ba2",
+      "bytes": 1575702490
+    },
+    {
+      "name": "Fallout4 - Startup.ba2",
+      "bytes": 46577656
+    },
+    {
+      "name": "Fallout4 - Textures1.ba2",
+      "bytes": 2709070014
+    },
+    {
+      "name": "Fallout4 - Textures2.ba2",
+      "bytes": 2420982983
+    },
+    {
+      "name": "Fallout4 - Textures3.ba2",
+      "bytes": 2095724697
+    },
+    {
+      "name": "Fallout4 - Textures4.ba2",
+      "bytes": 2005844637
+    },
+    {
+      "name": "Fallout4 - Textures5.ba2",
+      "bytes": 1965886787
+    },
+    {
+      "name": "Fallout4 - Textures6.ba2",
+      "bytes": 1399972840
+    },
+    {
+      "name": "Fallout4 - Textures7.ba2",
+      "bytes": 547749609
+    },
+    {
+      "name": "Fallout4 - Textures8.ba2",
+      "bytes": 603820524
+    },
+    {
+      "name": "Fallout4 - Textures9.ba2",
+      "bytes": 866812818
+    },
+    {
+      "name": "Fallout4 - TexturesPatch.ba2",
+      "bytes": 3231829
+    },
+    {
+      "name": "Fallout4 - Voices.ba2",
+      "bytes": 2606358161
+    }
+  ],
+  "runtime_dlls": {
+    "bink2w64.dll": "75ce9d747b9662bf76f368fda069054b9d7cdbb668f85f52345c519815a3c62a",
+    "cudart64_75.dll": "d4210f400bcf3bc2553fc7c62493e96554c1b3b82d346db8adc84c75cea124d6",
+    "d3dcompiler_46.dll": "7a9bae7907abd79d15d9d4114674d3fc01f0438d76bc5afdf827bbfa7fc3b020",
+    "flexExtRelease_x64.dll": "c9e8d458f6e0181387acb899ee8cd68a00695731ad262100040096fe6c48a1b6",
+    "flexRelease_x64.dll": "f1c8b20a685bc868ec936f7caf3ef62805a25b7d6a26e0a5aadd28b323141b9f",
+    "GFSDK_GodraysLib.x64.dll": "7f7e22801aa31a2cf36677ddba9025c94d76c37e65570aee64d71825813afbb4",
+    "GFSDK_SSAO_D3D11.win64.dll": "5956670c0643c2d0b7d78dc8197629ee9383c2b4ecccb19e4ef2041108856e30",
+    "msvcp110.dll": "27f394ae01d12f851f1dee3632dee3c5afa1d267f7a96321d35fd43105b035ad",
+    "msvcr110.dll": "ae996edb9b050677c4f82d56092efdc75f0addc97a14e2c46753e2db3f6bd732",
+    "nvToolsExt64_1.dll": "7055699effdde7f1bc25b2d5eb9695ba2b19ce63326581d7d434176b3843fcc3",
+    "steam_api64.dll": "1db3fd414039d3e5815a5721925dd2e0a3a9f2549603c6cab7c49b84966a1af3",
+    "ssce5564.dll": "dcb5fa427a33e0d80838feed28cdb4edaa06c1165638fc9ece0473a1533698cf",
+    "flowchartx64.dll": "67ac663acaba9ea00ad4a88fc2addd85d395780f14fa4eacd08724287d7671ac"
+  },
+  "sandbox_ini_sha256": "a8bd8966cca67be4b27fc82a847788aaa3c018fe062ef3be4eb526ed2fa99260",
+  "executable_sha256": "222fd0aad949e76721d85c922ae508ada6816ba2f3e1fc11647c7239c24c2e13",
+  "command": [
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\behavior-projects\\FAPSubgraphDemo\\builds\\20261022-174210-43212ddc\\ck\\20261022-174216-d592d5\\CreationKit.exe",
+    "-GenerateAnimInfo:FAPSubgraphDemoTest.esp",
+    "Data",
+    "Data",
+    "--speed",
+    "--stance"
+  ],
+  "ck_verified": false,
+  "gameplay_verified": false,
+  "outputs": {
+    "Meshes\\AnimTextData\\AnimationFileData\\2969394646452481973.txt": {
+      "sha256": "daecf5e535aa1d829fb38b74754be98353117d13a4701012aa2a363dcb6392ac",
+      "bytes": 156
+    },
+    "Meshes\\AnimTextData\\AnimationOffsets\\2969394646452481973.txt": {
+      "sha256": "5ca2e82c1d4cbd665ed046e76b29364b6f838ba3c61a55b00290ea1d15819064",
+      "bytes": 171
+    },
+    "Meshes\\AnimTextData\\AnimationOffsets\\3759991505.txt": {
+      "sha256": "358d9f02b67db2f6ec668624eaae76363ed8613ff0487a6403401502392a3247",
+      "bytes": 69
+    },
+    "Meshes\\AnimTextData\\AnimationOffsets\\PersistantSubgraphInfoAndOffsetData.txt": {
+      "sha256": "476a11a050daa8e23c8eb73c189b4ccc08ea6eb641ac39aa5f3caffd7956c530",
+      "bytes": 8125
+    },
+    "Meshes\\AnimTextData\\AnimationStanceData\\2969394646452481973.txt": {
+      "sha256": "f7c09b7018e61c942008b72b438b7301bfd919c59d783f27e2080bd91f98a06f",
+      "bytes": 124
+    },
+    "Meshes\\AnimTextData\\AnimEventInfo\\2573644151.txt": {
+      "sha256": "c43dfe766291683c0c5d83ad442ff7a3db9d46691664c3ab63fed378fff531b3",
+      "bytes": 63
+    },
+    "Meshes\\AnimTextData\\AnimEventInfo\\3418304437.txt": {
+      "sha256": "4ff9695148036db4d38c49dd27c6132a613dcc704d69fab25667cc21f7d54583",
+      "bytes": 85
+    },
+    "Meshes\\AnimTextData\\ClipGeneratorData\\2573644151.txt": {
+      "sha256": "e863871a662679f7445590693f855db0fe589dcd00f47f09c6ec2eaaae10f1e3",
+      "bytes": 65
+    },
+    "Meshes\\AnimTextData\\ClipGeneratorData\\3418304437.txt": {
+      "sha256": "c89e17940ba977b075839fc5dba1c6d48cd8fa355a63bd38939ce246e2d33265",
+      "bytes": 148
+    },
+    "Meshes\\AnimTextData\\SyncAnimData\\ResolvedSyncAnimDataFAPSubgraphDemoTest.txt": {
+      "sha256": "e7ada1e4547b937e36de355a5001b1373f4fd169a4a60a7b56838e329aef2935",
+      "bytes": 5
+    }
+  },
+  "cache_key": "fe640a0e507c06cbd18efe69d8831086e49e9531f88fd26a5ad97d58cbe0cc66",
+  "cache_hit": false,
+  "pid": 30180,
+  "exit_code": 0,
+  "coverage": {
+    "found_clips": [
+      "Wave"
+    ],
+    "missing_clips": [
+      "Idle",
+      "Dance"
+    ],
+    "missing_events": [
+      "FAP_Idle",
+      "FAP_Dance"
+    ],
+    "complete": false,
+    "note": "Exit code and a file list do not prove every state was processed. Gameplay and visual quality need separate checks."
+  }
+}

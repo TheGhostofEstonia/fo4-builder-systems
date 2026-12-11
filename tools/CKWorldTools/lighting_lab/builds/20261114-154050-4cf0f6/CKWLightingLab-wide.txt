@@ -1,0 +1,6 @@
+player.setpos x 0
+player.setpos y -650
+player.setpos z 20
+player.setangle x 0
+player.setangle z 0
+fov 75 75

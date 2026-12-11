@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "CKWMeshDemo",
+  "terrain_mode": "mesh",
+  "units_per_meter": 70,
+  "origin_game_units": [
+    2048,
+    2048,
+    0
+  ],
+  "placement": "worldspace",
+  "tile_size_m": 16,
+  "section_triangle_limit": 50000,
+  "base": {
+    "kind": "grid",
+    "size_m": [
+      64,
+      64
+    ],
+    "resolution": [
+      32,
+      32
+    ],
+    "thickness_m": 6,
+    "height_range_m": [
+      0,
+      20
+    ]
+  },
+  "landscape": {
+    "cells": [
+      2,
+      2
+    ],
+    "height_range_m": [
+      0,
+      20
+    ]
+  },
+  "materials": [
+    {
+      "name": "Soil",
+      "color": [
+        0.45,
+        0.38,
+        0.25,
+        1
+      ],
+      "bgsm": "Materials/Landscape/DirtCliffs/DirtCliffSoil01.bgsm",
+      "uv_scale_m": 2
+    }
+  ],
+  "modifiers": [
+    {
+      "kind": "volume",
+      "operation": "ADD",
+      "shape": "BOX",
+      "center_m": [
+        0,
+        0,
+        0.25
+      ],
+      "size_m": [
+        72,
+        4,
+        1.5
+      ]
+    },
+    {
+      "kind": "volume",
+      "operation": "SUBTRACT",
+      "shape": "BOX",
+      "center_m": [
+        0,
+        0,
+        -3
+      ],
+      "size_m": [
+        3,
+        72,
+        2
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "101",
+  "prompt": "Use case: photorealistic-natural. Original square 2048x2048 seamless game-material BASE COLOR texture of old MILK-GLASS LAMP DIFFUSER material, flat unwrapped continuous glass. Warm cloudy ivory white opal glass, very subtle uneven milky density and tiny entrapped bubbles, faint manufacturing flow lines, small shallow age scratches and a few subdued beige grime specks. Hyperrealistic classic industrial retrofuturism inspired by Fallout 1, restrained weathering. Full-frame material scan, perfectly front orthographic, neutral flat even illumination. No lamp shape, bulb, fixture, panel border, ridges, objects, text, logos, perspective, cast shadows, light hotspot, vignette, bloom, reflection or baked specular highlight. No light source illuminating it; describe physical cloudy glass color only. Very gentle variation, predominantly pale opaque opalescent glass.",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1fe4e-118c-7283-882e-c6a8db0e08f3\\exec-d1023eea-ab5f-42e7-976c-5fafe91788aa.png",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "engine": "built-in image_gen",
+  "review": "Inspected: restrained pale ivory glass clouding with tiny bubbles and scratches, without lamp or light hotspot.",
+  "artwork_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials_expansion58\\artwork\\101.png",
+  "sha256": "a67b68dbdb072ab7c6267d4b21f7437598e4fc89b6387e276b8819b7b799c8a6",
+  "built_in_tool": true
+}

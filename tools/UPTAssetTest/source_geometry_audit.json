@@ -1,0 +1,1462 @@
+{
+  "components": 97,
+  "all_geometry_matches": true,
+  "maximum_error_game_units": 6.823938019806519e-05,
+  "results": [
+    {
+      "asset": "0001",
+      "object": "TR_Frame",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0001.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 2384,
+      "collision_to_render_vertex_distance": 0.14459066092967987,
+      "sha256": "f30a182efbad3bf71218d377ae4ede942386260532e213bd1a5b88d30343d1c7"
+    },
+    {
+      "asset": "0002",
+      "object": "TR_Axles",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0002.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 7464,
+      "collision_to_render_vertex_distance": 0.04409320279955864,
+      "sha256": "d40ff5d6283358952e3b254e3cabf108936661af47a92bfc2497ce078dfb83e3"
+    },
+    {
+      "asset": "0003",
+      "object": "TR_Springs",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0003.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 4852,
+      "collision_to_render_vertex_distance": 0.04230861738324165,
+      "sha256": "1b96fa334d5861196ef4f403c95b271110475defaf6ec991b5b6bfedc9a3bf3d"
+    },
+    {
+      "asset": "0004",
+      "object": "TR_Damper_0_+1",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0004.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 36,
+      "collision_to_render_vertex_distance": 0.011468551121652126,
+      "sha256": "f2a21fed28c4bd9b8fb228f1d06b02b2be61ba86ab8f55f5c2eb1c3cbcc4ce91"
+    },
+    {
+      "asset": "0005",
+      "object": "TR_DamperRod_0_+1",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0005.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 36,
+      "collision_to_render_vertex_distance": 0.003911551088094711,
+      "sha256": "88f4b7bd42accf44d4b41d365453b9eb093b77fee5ce6dcfe5f790e1306a81ab"
+    },
+    {
+      "asset": "0006",
+      "object": "TR_Damper_0_-1",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0006.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 36,
+      "collision_to_render_vertex_distance": 0.011475492268800735,
+      "sha256": "055ea124034e6df2048c662efc68fc67b04d5b08e46e750736e4eade20a46372"
+    },
+    {
+      "asset": "0007",
+      "object": "TR_DamperRod_0_-1",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0007.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 36,
+      "collision_to_render_vertex_distance": 0.003919743932783604,
+      "sha256": "dcb504b7da41f7d3fca3c9c683eadc5c5b187e5e300881938b85beaaf1bc8107"
+    },
+    {
+      "asset": "0008",
+      "object": "TR_TieRod_0",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0008.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 36,
+      "collision_to_render_vertex_distance": 0.0015611648559570312,
+      "sha256": "8ba2d3c04337dbf4617ebf806e9052ee13afb38d0d2d87e4405763f9abe15668"
+    },
+    {
+      "asset": "0009",
+      "object": "TR_Damper_1_+1",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0009.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 36,
+      "collision_to_render_vertex_distance": 0.011465299874544144,
+      "sha256": "b0445080e50bf189ccec46d6bc61dda42a9e3c7b95ac515ac5cd323032500285"
+    },
+    {
+      "asset": "0010",
+      "object": "TR_DamperRod_1_+1",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0010.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 36,
+      "collision_to_render_vertex_distance": 0.003913909196853638,
+      "sha256": "8a066643acb9c9c542dace873f7be337cabfdd6da3f0a7778c1fd0d3585b436f"
+    },
+    {
+      "asset": "0011",
+      "object": "TR_Damper_1_-1",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0011.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 36,
+      "collision_to_render_vertex_distance": 0.011475492268800735,
+      "sha256": "117616c40e1ea9313148ba1ba49988469017fb3063be4a2519f4cc9f44d9217f"
+    },
+    {
+      "asset": "0012",
+      "object": "TR_DamperRod_1_-1",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0012.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 36,
+      "collision_to_render_vertex_distance": 0.003915018867701292,
+      "sha256": "f6e17f3c65cac65ae32a3dcc1f557e9dccfaf355ce057489793f064399fe277c"
+    },
+    {
+      "asset": "0013",
+      "object": "TR_TieRod_1",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0013.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 36,
+      "collision_to_render_vertex_distance": 0.0015611695125699043,
+      "sha256": "1586d88c0a2d8d30b21aedf00557c0b2ac74c1dab0f861f6a742f65fc906b119"
+    },
+    {
+      "asset": "0014",
+      "object": "TR_TorqueRod_-2.3_+1",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0014.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 36,
+      "collision_to_render_vertex_distance": 0.007968027144670486,
+      "sha256": "5938da44eca8501f2008b35fba37841dff8c77e03098dc727e50dd9a9621f6fe"
+    },
+    {
+      "asset": "0015",
+      "object": "TR_TorqueRod_-2.3_-1",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0015.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 36,
+      "collision_to_render_vertex_distance": 0.007968027144670486,
+      "sha256": "6bf4ae2b9a8ee9c4219ee7e72926cf37caffb2239dbacca4525713fffdf21329"
+    },
+    {
+      "asset": "0016",
+      "object": "TR_VRod_-2.3",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0016.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 36,
+      "collision_to_render_vertex_distance": 0.006852269172668457,
+      "sha256": "9041e3146425a8abbf8766356597aa337ffe1976926060e9214caf8eaa49dfc1"
+    },
+    {
+      "asset": "0017",
+      "object": "TR_TorqueRod_-3.7_+1",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0017.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 36,
+      "collision_to_render_vertex_distance": 0.00796856265515089,
+      "sha256": "58ee1c43c04b6d4d878202dbeca2b0fbbb6cd72f13e5fc80416eb0d078f3694c"
+    },
+    {
+      "asset": "0018",
+      "object": "TR_TorqueRod_-3.7_-1",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0018.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 36,
+      "collision_to_render_vertex_distance": 0.00796856265515089,
+      "sha256": "a6193dd31c8610730e7af732ebb60bfa24996a2b3042df923cdd1d819211694a"
+    },
+    {
+      "asset": "0019",
+      "object": "TR_VRod_-3.7",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0019.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 36,
+      "collision_to_render_vertex_distance": 0.006860809400677681,
+      "sha256": "9f7d7bf8ed980cafe2c20143f4cf2c9f83488640b4561ac130eead62e6b3a52a"
+    },
+    {
+      "asset": "0020",
+      "object": "TR_SteeringBox",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0020.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 84,
+      "collision_to_render_vertex_distance": 0.030262663960456848,
+      "sha256": "46151673e3a424185cc4ece4394aa31844a9d80f1449470ade3a97f90305b0a9"
+    },
+    {
+      "asset": "0021",
+      "object": "TR_DragLink",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0021.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 36,
+      "collision_to_render_vertex_distance": 0.012912659905850887,
+      "sha256": "f2abf11c32a1faef2834d729cb1b435359d8471eafb15f8326d8c7fe57b2c28e"
+    },
+    {
+      "asset": "0022",
+      "object": "TR_RelayRod",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0022.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 56,
+      "collision_to_render_vertex_distance": 0.03305164724588394,
+      "sha256": "3c6366ffe0de643ba3b89e0a395ba654cac8975688182633b839805a8842af08"
+    },
+    {
+      "asset": "0023",
+      "object": "TR_Powertrain",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0023.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 872,
+      "collision_to_render_vertex_distance": 0.035260654985904694,
+      "sha256": "dbb9dd1b9008ae575dbd72ac22baef6bc7622f26b2fe2c7ba2bf63fd92e73785"
+    },
+    {
+      "asset": "0024",
+      "object": "TR_PropShaft_0",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0024.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 36,
+      "collision_to_render_vertex_distance": 0.01482459343969822,
+      "sha256": "dc4a456b8c1cb4469190a5c9e293a1d2f455144357701fc68296ada4092e4803"
+    },
+    {
+      "asset": "0025",
+      "object": "TR_PropShaft_1",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0025.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 36,
+      "collision_to_render_vertex_distance": 0.00883769802749157,
+      "sha256": "6db07e60944c81f6670073813809ed99b294999c2de8843c750fe2f8a1199539"
+    },
+    {
+      "asset": "0026",
+      "object": "TR_PropShaft_2",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0026.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 36,
+      "collision_to_render_vertex_distance": 0.021544555202126503,
+      "sha256": "56d6b0757aad1604f53744158a80118324ae6bc3bff0ae40415456b2c3a25434"
+    },
+    {
+      "asset": "0027",
+      "object": "TR_PropShaft_3",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0027.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 36,
+      "collision_to_render_vertex_distance": 0.016903821378946304,
+      "sha256": "1741a73c2edfe95eeaf4371e51ed0d541cfb3574f35ecf515ef0f68aa3cb3754"
+    },
+    {
+      "asset": "0028",
+      "object": "TR_PropShaft_4",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0028.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 36,
+      "collision_to_render_vertex_distance": 0.012895124964416027,
+      "sha256": "49dd6c8f304cc58c05983ca159ef328d1dff68ed4bfc1914872d0a1f63d79e38"
+    },
+    {
+      "asset": "0029",
+      "object": "TR_UJoints",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0029.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 480,
+      "collision_to_render_vertex_distance": 0.03558050096035004,
+      "sha256": "8065b79b6374d601308af395f6c90c1936ee2ffa80bc84c036e539b12aa65ad2"
+    },
+    {
+      "asset": "0030",
+      "object": "TR_DownPipe_+1",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0030.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 1596,
+      "collision_to_render_vertex_distance": 0.009758828207850456,
+      "sha256": "141b0a33c0d7e35c4e3285bd8c21a400ccf1ad8e6e4cbe8c71b0fa261d35bca4"
+    },
+    {
+      "asset": "0031",
+      "object": "TR_Stack_+1",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0031.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 1080,
+      "collision_to_render_vertex_distance": 0.03664139658212662,
+      "sha256": "79a68d412d783e665d1f3aed7a7e916b0cb874bc4a8f3dff42b022d0c01a0810"
+    },
+    {
+      "asset": "0032",
+      "object": "TR_HeatShield_+1",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0032.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 780,
+      "collision_to_render_vertex_distance": 0.02247636206448078,
+      "sha256": "e868e51695d28fe3535d4076afe2e583ae57316566e3f761616724254e5702b1"
+    },
+    {
+      "asset": "0033",
+      "object": "TR_DownPipe_-1",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0033.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 1596,
+      "collision_to_render_vertex_distance": 0.009758207947015762,
+      "sha256": "e9061e8521a1dfc603150dbac4d40ce785cd3fef391405040b7d4dd8082f03c8"
+    },
+    {
+      "asset": "0034",
+      "object": "TR_Stack_-1",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0034.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 1080,
+      "collision_to_render_vertex_distance": 0.03664139658212662,
+      "sha256": "48680df685b9cab6e93f9249569b51d4636ec61895c1404bb9f6b66798a8a319"
+    },
+    {
+      "asset": "0035",
+      "object": "TR_HeatShield_-1",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0035.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 780,
+      "collision_to_render_vertex_distance": 0.02247636206448078,
+      "sha256": "1ac6a0624aaa972c61c3d956c1b75130b2975675ebbae6fe7135b1eb1e4d33a3"
+    },
+    {
+      "asset": "0036",
+      "object": "TR_FuelTank",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0036.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 556,
+      "collision_to_render_vertex_distance": 0.02708112634718418,
+      "sha256": "d385774e2cc9a3128f4a951f294fba08da26a68f087a83671ef9f443a19632f8"
+    },
+    {
+      "asset": "0037",
+      "object": "TR_FuelTank_Straps",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0037.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 780,
+      "collision_to_render_vertex_distance": 0.02342449314892292,
+      "sha256": "153b56b7b8145573724434cbf43a9874cb4420a0bcfe833fe4c047ff829e72b7"
+    },
+    {
+      "asset": "0038",
+      "object": "TR_AdBlueTank",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0038.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 464,
+      "collision_to_render_vertex_distance": 0.014478345401585102,
+      "sha256": "d318bf6def25fc2d747a6d4da04d33d71c14a67bbe3e13b889379f17ca6fa48e"
+    },
+    {
+      "asset": "0039",
+      "object": "TR_BatteryBox",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0039.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 540,
+      "collision_to_render_vertex_distance": 0.021272417157888412,
+      "sha256": "b450ff07633c3558907ea3762425db6b176012d457aa7ec59cd66a717f210154"
+    },
+    {
+      "asset": "0040",
+      "object": "TR_AirTanks",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0040.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 2544,
+      "collision_to_render_vertex_distance": 0.011855431832373142,
+      "sha256": "2fb470b07a05a272695188104270565e34af8890f7bec3f922b2a5816d585981"
+    },
+    {
+      "asset": "0041",
+      "object": "TR_ToolBox",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0041.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 192,
+      "collision_to_render_vertex_distance": 0.014372119680047035,
+      "sha256": "b26b225cd2e95b7db9d2d5eca4e7beec85660a1051813b16c0fe40d7d4ebd6df"
+    },
+    {
+      "asset": "0042",
+      "object": "TR_AirLine_0",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0042.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 636,
+      "collision_to_render_vertex_distance": 0.001367176533676684,
+      "sha256": "8dc200bc0c657899fddfba96f5fddf7d183ba08d6847dabf8d75689e37b6bd45"
+    },
+    {
+      "asset": "0043",
+      "object": "TR_AirLine_1",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0043.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 636,
+      "collision_to_render_vertex_distance": 0.0026158771943300962,
+      "sha256": "0d3611ab34aad1786a38b4ea9e37338d5d83aaf51593258ba0610f8f81d9e153"
+    },
+    {
+      "asset": "0044",
+      "object": "TR_SideGuards",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0044.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 2160,
+      "collision_to_render_vertex_distance": 0.03541167452931404,
+      "sha256": "f1e68a631ef1eb1a2eec5af0e3a55a63a673723dfa8748c402bf8ecd57268422"
+    },
+    {
+      "asset": "0045",
+      "object": "TR_Fenders",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0045.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 928,
+      "collision_to_render_vertex_distance": 0.05842138081789017,
+      "sha256": "e56d948dc7209aa7e49d54bfb1a43bbe9de04035cf0a68cf003b0cebd233967f"
+    },
+    {
+      "asset": "0046",
+      "object": "TR_FenderStay_+1_0.85",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0046.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 36,
+      "collision_to_render_vertex_distance": 0.007404807023704052,
+      "sha256": "d2bd3d680c114e0b5394980b21383aefa5f4cb5aecc9c0320113930553e18b32"
+    },
+    {
+      "asset": "0047",
+      "object": "TR_FenderStay_+1_1.35",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0047.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 36,
+      "collision_to_render_vertex_distance": 0.007404807023704052,
+      "sha256": "5a6c706c5972de9548b218ecc35a96d280e2a6bd542108b71248fb6ff7cd1455"
+    },
+    {
+      "asset": "0048",
+      "object": "TR_FenderStay_+1_-2.30",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0048.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 36,
+      "collision_to_render_vertex_distance": 0.0063192956149578094,
+      "sha256": "e4141f23fe30e296ae986d0a822a779cec48e1fe14cf0a033b145cdd5953e12b"
+    },
+    {
+      "asset": "0049",
+      "object": "TR_FenderStay_+1_-3.70",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0049.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 36,
+      "collision_to_render_vertex_distance": 0.0063192956149578094,
+      "sha256": "e68e227e0657fb63f0b0a38360e69bb14a742f9936b693c49591bbdb0e08fde8"
+    },
+    {
+      "asset": "0050",
+      "object": "TR_FenderStay_-1_0.85",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0050.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 36,
+      "collision_to_render_vertex_distance": 0.007420825771987438,
+      "sha256": "a447c929ecd5532dd94b032eabb0e4bd90cd82ec6b8c32868ae3e5972c769e19"
+    },
+    {
+      "asset": "0051",
+      "object": "TR_FenderStay_-1_1.35",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0051.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 36,
+      "collision_to_render_vertex_distance": 0.007421425543725491,
+      "sha256": "7a2ecd2e4cdccdf2e80c774ac07ed918d91ee766edaf3535c60f178659315382"
+    },
+    {
+      "asset": "0052",
+      "object": "TR_FenderStay_-1_-2.30",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0052.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 36,
+      "collision_to_render_vertex_distance": 0.0063192956149578094,
+      "sha256": "47705f219c3be7dd323d86339b5e747bfee34f39d968785bf0abd23d93b1016d"
+    },
+    {
+      "asset": "0053",
+      "object": "TR_FenderStay_-1_-3.70",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0053.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 36,
+      "collision_to_render_vertex_distance": 0.0063192956149578094,
+      "sha256": "713b32481478b1297939de9a8ae8883f2455fbfe3ff34d9635c2bc1fecd8e63a"
+    },
+    {
+      "asset": "0054",
+      "object": "TR_MudFlaps",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0054.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 864,
+      "collision_to_render_vertex_distance": 0.014360614120960236,
+      "sha256": "6c7bf9b523280d3a3e1d537b07ce62ed0c99535be149205194d2299d1bd89e1f"
+    },
+    {
+      "asset": "0055",
+      "object": "TR_Wheel_A1_R",
+      "source_to_nif_error": 7.62939453125e-06,
+      "nif_to_source_error": 7.62939453125e-06,
+      "materials": [
+        "materials\\000UPT\\0055.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 21116,
+      "collision_to_render_vertex_distance": 0.016710691154003143,
+      "sha256": "7920ac8514769498faee36d3e72d075b3ee8a72eb6613f2f8de8e1605b8bf25f"
+    },
+    {
+      "asset": "0056",
+      "object": "TR_Wheel_A1_L",
+      "source_to_nif_error": 6.134913564892486e-05,
+      "nif_to_source_error": 6.134913564892486e-05,
+      "materials": [
+        "materials\\000UPT\\0056.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 21116,
+      "collision_to_render_vertex_distance": 0.015483076684176922,
+      "sha256": "e6dd17b293337fd370bc81b60b930b04e5be87994f7b43204b6ef5deddc139ca"
+    },
+    {
+      "asset": "0057",
+      "object": "TR_Wheel_A2_R",
+      "source_to_nif_error": 6.130278779892251e-05,
+      "nif_to_source_error": 6.130278779892251e-05,
+      "materials": [
+        "materials\\000UPT\\0057.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 21116,
+      "collision_to_render_vertex_distance": 0.015881381928920746,
+      "sha256": "a3ab06cb6d09f63d47925598372075747ece02061688fcd24a19da9a962f94ca"
+    },
+    {
+      "asset": "0058",
+      "object": "TR_Wheel_A2_L",
+      "source_to_nif_error": 6.151753768790513e-05,
+      "nif_to_source_error": 6.151753768790513e-05,
+      "materials": [
+        "materials\\000UPT\\0058.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 21116,
+      "collision_to_render_vertex_distance": 0.01669887639582157,
+      "sha256": "f89003da1c4e0e7cebcc0fd90b9bf01b1beccaefdd941a384bf17028144c6375"
+    },
+    {
+      "asset": "0059",
+      "object": "TR_Wheel_A3_R",
+      "source_to_nif_error": 3.075507265748456e-05,
+      "nif_to_source_error": 3.075507265748456e-05,
+      "materials": [
+        "materials\\000UPT\\0059.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 21116,
+      "collision_to_render_vertex_distance": 0.01622702367603779,
+      "sha256": "ebc896db4e4d11e7700760b076f3a90d1aa657e4b579185b8000e04259f2946d"
+    },
+    {
+      "asset": "0060",
+      "object": "TR_Wheel_A3_L",
+      "source_to_nif_error": 6.823938019806519e-05,
+      "nif_to_source_error": 6.823938019806519e-05,
+      "materials": [
+        "materials\\000UPT\\0060.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 21116,
+      "collision_to_render_vertex_distance": 0.016113687306642532,
+      "sha256": "140677c239d7c76f047cf56e5dd1d6b476a878593afe7f58fe226c9f831ff057"
+    },
+    {
+      "asset": "0061",
+      "object": "TR_Wheel_A4_R",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0061.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 21116,
+      "collision_to_render_vertex_distance": 0.017216049134731293,
+      "sha256": "40b375b6c45d4a2a939f0bd359a1e008d65238fb29e0bdac8104c821f53a25cf"
+    },
+    {
+      "asset": "0062",
+      "object": "TR_Wheel_A4_L",
+      "source_to_nif_error": 6.106495129643008e-05,
+      "nif_to_source_error": 6.106495129643008e-05,
+      "materials": [
+        "materials\\000UPT\\0062.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 21116,
+      "collision_to_render_vertex_distance": 0.01576962321996689,
+      "sha256": "168130b0aad25863baff89a7fe502125b839dc969bdf48d95940baedd2f0c362"
+    },
+    {
+      "asset": "0063",
+      "object": "TR_Cab_Shell",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0063.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 3436,
+      "collision_to_render_vertex_distance": 0.08236635476350784,
+      "sha256": "a841736521eb57427fa6ee774eefb97707032111028c806ace0ca30f24ab3283"
+    },
+    {
+      "asset": "0064",
+      "object": "TR_Cab_Glass",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0064.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 476,
+      "collision_to_render_vertex_distance": 0.04170449078083038,
+      "sha256": "ceb7b1426caeb0bf8e6568862f7d99188c238e3e50ade5b5b67d4a91e8643c3a"
+    },
+    {
+      "asset": "0065",
+      "object": "TR_Cab_Gaskets",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0065.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 992,
+      "collision_to_render_vertex_distance": 0.04164576530456543,
+      "sha256": "ccd5eac9645645784e42f480826512787e38f60e0032aca9c81e9ef45880dee2"
+    },
+    {
+      "asset": "0066",
+      "object": "TR_Cab_ArchLiners",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0066.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 230,
+      "collision_to_render_vertex_distance": 0.0341586098074913,
+      "sha256": "1237ba5b95c0f9ac568f7cdabc316eecf5e9a17334b0c3158860d6858546cf81"
+    },
+    {
+      "asset": "0067",
+      "object": "TR_Cab_Steps",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0067.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 864,
+      "collision_to_render_vertex_distance": 0.014278008602559566,
+      "sha256": "bb9b5142c85694c5a0fcb41eedadd0d094735a43ce3b37bd361146195ed794c7"
+    },
+    {
+      "asset": "0068",
+      "object": "TR_Cab_Grille",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0068.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 3612,
+      "collision_to_render_vertex_distance": 0.033759705722332,
+      "sha256": "398f9ef4aed2d8a295f5603ce8c557e45d69d15014b8e5b712fc4cf919de3323"
+    },
+    {
+      "asset": "0069",
+      "object": "TR_Cab_FrontLamps",
+      "source_to_nif_error": 6.103515625e-05,
+      "nif_to_source_error": 3.1456798751605675e-05,
+      "materials": [
+        "materials\\000UPT\\0069.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 3488,
+      "collision_to_render_vertex_distance": 0.12046655267477036,
+      "sha256": "dcdfad0590304e15be64b93d29bf7dc6d1603f644e585832a6ac75679c2ea812"
+    },
+    {
+      "asset": "0070",
+      "object": "TR_Bumper",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0070.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 828,
+      "collision_to_render_vertex_distance": 0.03709765896201134,
+      "sha256": "4e8bffb8da520d9c8145e5d727642abf1e6298f3bf0ce1d7058ed09ca3884e8d"
+    },
+    {
+      "asset": "0071",
+      "object": "TR_Bumper_Details",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0071.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 2352,
+      "collision_to_render_vertex_distance": 0.03740423172712326,
+      "sha256": "bf410f10ee7a8ef88d0ab8d28bae2efa8465551da3326fab51dd5d7310343f0c"
+    },
+    {
+      "asset": "0072",
+      "object": "TR_PlateText_F",
+      "source_to_nif_error": 1.9073486328125e-06,
+      "nif_to_source_error": 1.9073486328125e-06,
+      "materials": [
+        "materials\\000UPT\\0072.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 2388,
+      "collision_to_render_vertex_distance": 0.0017625094624236226,
+      "sha256": "d95261ea117d970106b0a02e912153891defd63ffb48303a15c8c80cac082189"
+    },
+    {
+      "asset": "0073",
+      "object": "TR_Mirrors",
+      "source_to_nif_error": 1.52587890625e-05,
+      "nif_to_source_error": 1.52587890625e-05,
+      "materials": [
+        "materials\\000UPT\\0073.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 2096,
+      "collision_to_render_vertex_distance": 0.038263190537691116,
+      "sha256": "575851b53a58b9cd96ce9ef81478a6ae30f1280b79d11554652936ed073677b3"
+    },
+    {
+      "asset": "0074",
+      "object": "TR_MirrorArm_U+1",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0074.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 636,
+      "collision_to_render_vertex_distance": 0.0015112365363165736,
+      "sha256": "e54f1c857481678de170b04f5c506bf7e5719e0a3f82945efa1438b2f88d9f09"
+    },
+    {
+      "asset": "0075",
+      "object": "TR_MirrorArm_L+1",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0075.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 636,
+      "collision_to_render_vertex_distance": 0.001675012637861073,
+      "sha256": "cc4b81d077a277ec0110f17c699a4ecc25a632193df60c83706fefa1072f9a0b"
+    },
+    {
+      "asset": "0076",
+      "object": "TR_MirrorArm_U-1",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0076.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 636,
+      "collision_to_render_vertex_distance": 0.0014531944179907441,
+      "sha256": "03f08f8bdac1089951577407cb90bc16bcd42dbee418798ffbfab60c261fe084"
+    },
+    {
+      "asset": "0077",
+      "object": "TR_MirrorArm_L-1",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0077.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 636,
+      "collision_to_render_vertex_distance": 0.001767798326909542,
+      "sha256": "f6747880134de6e067200bf39c683b650ecfaa120c894f0f29b064f91cb89eed"
+    },
+    {
+      "asset": "0078",
+      "object": "TR_MirrorArm_Front",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0078.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 636,
+      "collision_to_render_vertex_distance": 0.0020474656485021114,
+      "sha256": "fa5b3d467064f2a6bf261c43070b3a1e955b96c4f7e1599f3ecfd19f726c27d0"
+    },
+    {
+      "asset": "0079",
+      "object": "TR_Wipers",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0079.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 904,
+      "collision_to_render_vertex_distance": 0.013718866743147373,
+      "sha256": "8429f983a7c101540b6ac09868bff57787c2196bc1faeaf8e93c8b04327e0cfb"
+    },
+    {
+      "asset": "0080",
+      "object": "TR_SunVisor",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0080.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 1504,
+      "collision_to_render_vertex_distance": 0.03777399659156799,
+      "sha256": "5c787f4a258d51de84b65383ebdad6f8448331097306dd8baaa81aca9b6841af"
+    },
+    {
+      "asset": "0081",
+      "object": "TR_Roof_Equipment",
+      "source_to_nif_error": 3.4119690099032596e-05,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0081.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 1848,
+      "collision_to_render_vertex_distance": 0.03462069109082222,
+      "sha256": "437e6d0690b5c8b0022899d6c63b6fad0de390dbefc2183139f6e56978717bd4"
+    },
+    {
+      "asset": "0082",
+      "object": "TR_Cab_Hardware",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0082.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 1024,
+      "collision_to_render_vertex_distance": 0.02091381885111332,
+      "sha256": "5697b9b7f0d7b4035d00c53392958a05fda7755e7aeedb6dcd1a1d9781a3da38"
+    },
+    {
+      "asset": "0083",
+      "object": "TR_GrabHandle_R+1",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0083.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 956,
+      "collision_to_render_vertex_distance": 0.01599973998963833,
+      "sha256": "f5fdca617b92ac53decb0db48419e46e51c6c1f71527f6b8c760e9e46022e8f6"
+    },
+    {
+      "asset": "0084",
+      "object": "TR_GrabHandle_F+1",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0084.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 956,
+      "collision_to_render_vertex_distance": 0.005800412502139807,
+      "sha256": "f6c80e94f55f9b61d16e4c7202aa3c8bc658e297416113da5fe6d735c3aa5ffe"
+    },
+    {
+      "asset": "0085",
+      "object": "TR_GrabHandle_R-1",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0085.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 956,
+      "collision_to_render_vertex_distance": 0.015999887138605118,
+      "sha256": "57552dc22a6ecd41057fc87368a190a5ac496dab3abcb8e2fd6323610e10b804"
+    },
+    {
+      "asset": "0086",
+      "object": "TR_GrabHandle_F-1",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0086.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 956,
+      "collision_to_render_vertex_distance": 0.005800813902169466,
+      "sha256": "e4b9ee6672c38fc2ea038ec56cc789fadd83284a4465cb5c44f6727bff2a5b0f"
+    },
+    {
+      "asset": "0087",
+      "object": "TR_Cab_Interior",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0087.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 1736,
+      "collision_to_render_vertex_distance": 0.05775052309036255,
+      "sha256": "f63687aff7390db683266448aeaf0a91d6a06d5b9289d79b48323317a44191ce"
+    },
+    {
+      "asset": "0088",
+      "object": "TR_SteeringWheel",
+      "source_to_nif_error": 3.0517578125e-05,
+      "nif_to_source_error": 3.0517578125e-05,
+      "materials": [
+        "materials\\000UPT\\0088.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 1148,
+      "collision_to_render_vertex_distance": 0.010319717228412628,
+      "sha256": "88a370189a222de90d027b677ae300d7d0e4b4d7a8cd222ccfc6d51b8ba4cdea"
+    },
+    {
+      "asset": "0089",
+      "object": "TR_Box_Panels",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0089.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 108,
+      "collision_to_render_vertex_distance": 0.1060519590973854,
+      "sha256": "f30a909bb82b74b8a65fd75b16860731ba4d3868f341ab6c9de1241f73807c07"
+    },
+    {
+      "asset": "0090",
+      "object": "TR_Box_Profiles",
+      "source_to_nif_error": 3.0517578125e-05,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0090.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 2848,
+      "collision_to_render_vertex_distance": 0.10626080632209778,
+      "sha256": "ccfc747af69835aca1517e9ce11e7bbebacbf2e800f8e6da08d592440f434d23"
+    },
+    {
+      "asset": "0091",
+      "object": "TR_Box_Rear",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0091.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 4236,
+      "collision_to_render_vertex_distance": 0.061053626239299774,
+      "sha256": "cc02d6c55809662339781d55bda962baa402d027d9ee069bee701374110596e8"
+    },
+    {
+      "asset": "0092",
+      "object": "TR_Subframe",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0092.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 1124,
+      "collision_to_render_vertex_distance": 0.27443352341651917,
+      "sha256": "52f4e4eba91511119e43f35088ad47a9030b79259212074f2106b1b24e3b1a52"
+    },
+    {
+      "asset": "0093",
+      "object": "TR_Box_Markings",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0093.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 984,
+      "collision_to_render_vertex_distance": 0.10904444754123688,
+      "sha256": "26bfee2d08290949bacdbd891bdec9531fdd0339d883efdd534d14699603893e"
+    },
+    {
+      "asset": "0094",
+      "object": "TR_RUP_Brace_+1",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0094.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 36,
+      "collision_to_render_vertex_distance": 0.010154533199965954,
+      "sha256": "6ba4132bb09a49e1df439994aa63c6ee64f4dbe13df65dcb0fa362418fa555c8"
+    },
+    {
+      "asset": "0095",
+      "object": "TR_RUP_Brace_-1",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0095.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 36,
+      "collision_to_render_vertex_distance": 0.010154533199965954,
+      "sha256": "b1e12ea8b34172866b6d3020fab218858d27b48ee211ff23b788146a75775832"
+    },
+    {
+      "asset": "0096",
+      "object": "TR_Rear_Underrun",
+      "source_to_nif_error": 0.0,
+      "nif_to_source_error": 0.0,
+      "materials": [
+        "materials\\000UPT\\0096.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 2892,
+      "collision_to_render_vertex_distance": 0.043019574135541916,
+      "sha256": "3bdecccfadb347d975b25136c143f5fcce793815f1f9a12220bd3548d2134af7"
+    },
+    {
+      "asset": "0097",
+      "object": "TR_PlateText_R",
+      "source_to_nif_error": 1.9073486328125e-06,
+      "nif_to_source_error": 1.9073486328125e-06,
+      "materials": [
+        "materials\\000UPT\\0097.bgsm"
+      ],
+      "shape_count": 1,
+      "geometry_matches": true,
+      "collision_structure_valid": true,
+      "collision_triangles": 2388,
+      "collision_to_render_vertex_distance": 0.0018831868655979633,
+      "sha256": "de5f0f0f9502fc421e4fb9e1e89caa3fc75903797ab4caa0a80fa45ae15d7458"
+    }
+  ]
+}

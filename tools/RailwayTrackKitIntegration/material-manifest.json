@@ -1,0 +1,479 @@
+{
+  "source": "E:\\000UEProjects\\Meshes\\RailwayTrackKit\\SM_Track_01_StandardStraight_12m\\RealisticFinal",
+  "resolution": [
+    1024,
+    1024
+  ],
+  "converter": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\Elric\\texconv.exe",
+  "materials": {
+    "M_Rail_TrafficPolished": {
+      "path": "Materials\\RailwayTrackKit\\M_Rail_TrafficPolished.bgsm",
+      "shader_path": "Materials\\RailwayTrackKit\\M_Rail_TrafficPolished.bgsm",
+      "textures": {
+        "Diffuse": "RailwayTrackKit\\rail_trafficpolished_d.dds",
+        "Normal": "RailwayTrackKit\\rail_trafficpolished_n.dds",
+        "Specular": "RailwayTrackKit\\rail_trafficpolished_s.dds"
+      },
+      "source_family": "PolishedRail",
+      "linear_albedo_tint": [
+        0.99,
+        0.99,
+        0.99
+      ],
+      "reflectance_estimate": 0.7
+    },
+    "M_Rail_WebOxide": {
+      "path": "Materials\\RailwayTrackKit\\M_Rail_WebOxide.bgsm",
+      "shader_path": "Materials\\RailwayTrackKit\\M_Rail_WebOxide.bgsm",
+      "textures": {
+        "Diffuse": "RailwayTrackKit\\rail_weboxide_d.dds",
+        "Normal": "RailwayTrackKit\\rail_weboxide_n.dds",
+        "Specular": "RailwayTrackKit\\rail_weboxide_s.dds"
+      },
+      "source_family": "RailOxide",
+      "linear_albedo_tint": [
+        1,
+        1,
+        1
+      ],
+      "reflectance_estimate": 0.065
+    },
+    "M_Sleeper_WeatheredConcrete": {
+      "path": "Materials\\RailwayTrackKit\\M_Sleeper_WeatheredConcrete.bgsm",
+      "shader_path": "Materials\\RailwayTrackKit\\M_Sleeper_WeatheredConcrete.bgsm",
+      "textures": {
+        "Diffuse": "RailwayTrackKit\\sleeper_weatheredconcrete_d.dds",
+        "Normal": "RailwayTrackKit\\sleeper_weatheredconcrete_n.dds",
+        "Specular": "RailwayTrackKit\\sleeper_weatheredconcrete_s.dds"
+      },
+      "source_family": "Concrete",
+      "linear_albedo_tint": [
+        1,
+        1,
+        1
+      ],
+      "reflectance_estimate": 0.04
+    },
+    "M_Clamp_OxidisedSpringSteel": {
+      "path": "Materials\\RailwayTrackKit\\M_Clamp_OxidisedSpringSteel.bgsm",
+      "shader_path": "Materials\\RailwayTrackKit\\M_Clamp_OxidisedSpringSteel.bgsm",
+      "textures": {
+        "Diffuse": "RailwayTrackKit\\rail_weboxide_d.dds",
+        "Normal": "RailwayTrackKit\\rail_weboxide_n.dds",
+        "Specular": "RailwayTrackKit\\rail_weboxide_s.dds"
+      },
+      "source_family": "RailOxide",
+      "linear_albedo_tint": [
+        1,
+        1,
+        1
+      ],
+      "reflectance_estimate": 0.065
+    },
+    "M_Screw_OxidisedSteel": {
+      "path": "Materials\\RailwayTrackKit\\M_Screw_OxidisedSteel.bgsm",
+      "shader_path": "Materials\\RailwayTrackKit\\M_Screw_OxidisedSteel.bgsm",
+      "textures": {
+        "Diffuse": "RailwayTrackKit\\rail_weboxide_d.dds",
+        "Normal": "RailwayTrackKit\\rail_weboxide_n.dds",
+        "Specular": "RailwayTrackKit\\rail_weboxide_s.dds"
+      },
+      "source_family": "RailOxide",
+      "linear_albedo_tint": [
+        1,
+        1,
+        1
+      ],
+      "reflectance_estimate": 0.065
+    },
+    "M_Pad_Elastomer": {
+      "path": "Materials\\RailwayTrackKit\\M_Pad_Elastomer.bgsm",
+      "shader_path": "Materials\\RailwayTrackKit\\M_Pad_Elastomer.bgsm",
+      "textures": {
+        "Diffuse": "RailwayTrackKit\\pad_elastomer_d.dds",
+        "Normal": "RailwayTrackKit\\pad_elastomer_n.dds",
+        "Specular": "RailwayTrackKit\\pad_elastomer_s.dds"
+      },
+      "source_family": "Elastomer",
+      "linear_albedo_tint": [
+        1,
+        1,
+        1
+      ],
+      "reflectance_estimate": 0.025
+    },
+    "M_Guide_Polymer": {
+      "path": "Materials\\RailwayTrackKit\\M_Guide_Polymer.bgsm",
+      "shader_path": "Materials\\RailwayTrackKit\\M_Guide_Polymer.bgsm",
+      "textures": {
+        "Diffuse": "RailwayTrackKit\\guide_polymer_d.dds",
+        "Normal": "RailwayTrackKit\\guide_polymer_n.dds",
+        "Specular": "RailwayTrackKit\\guide_polymer_s.dds"
+      },
+      "source_family": "GuidePolymer",
+      "linear_albedo_tint": [
+        1,
+        1,
+        1
+      ],
+      "reflectance_estimate": 0.04
+    },
+    "M_Ballast_GreyMineral": {
+      "path": "Materials\\RailwayTrackKit\\M_Ballast_GreyMineral.bgsm",
+      "shader_path": "Materials\\RailwayTrackKit\\M_Ballast_GreyMineral.bgsm",
+      "textures": {
+        "Diffuse": "RailwayTrackKit\\ballast_greymineral_d.dds",
+        "Normal": "RailwayTrackKit\\ballast_greymineral_n.dds",
+        "Specular": "RailwayTrackKit\\ballast_greymineral_s.dds"
+      },
+      "source_family": "BallastMineral",
+      "linear_albedo_tint": [
+        1,
+        1,
+        1
+      ],
+      "reflectance_estimate": 0.04
+    },
+    "M_Ballast_LightMineral": {
+      "path": "Materials\\RailwayTrackKit\\M_Ballast_LightMineral.bgsm",
+      "shader_path": "Materials\\RailwayTrackKit\\M_Ballast_LightMineral.bgsm",
+      "textures": {
+        "Diffuse": "RailwayTrackKit\\ballast_lightmineral_d.dds",
+        "Normal": "RailwayTrackKit\\ballast_lightmineral_n.dds",
+        "Specular": "RailwayTrackKit\\ballast_lightmineral_s.dds"
+      },
+      "source_family": "BallastMineral",
+      "linear_albedo_tint": [
+        1.17,
+        1.16,
+        1.12
+      ],
+      "reflectance_estimate": 0.04
+    },
+    "M_Ballast_DarkMineral": {
+      "path": "Materials\\RailwayTrackKit\\M_Ballast_DarkMineral.bgsm",
+      "shader_path": "Materials\\RailwayTrackKit\\M_Ballast_DarkMineral.bgsm",
+      "textures": {
+        "Diffuse": "RailwayTrackKit\\ballast_darkmineral_d.dds",
+        "Normal": "RailwayTrackKit\\ballast_darkmineral_n.dds",
+        "Specular": "RailwayTrackKit\\ballast_darkmineral_s.dds"
+      },
+      "source_family": "BallastMineral",
+      "linear_albedo_tint": [
+        0.67,
+        0.7,
+        0.72
+      ],
+      "reflectance_estimate": 0.04
+    },
+    "M_Ballast_WarmMineral": {
+      "path": "Materials\\RailwayTrackKit\\M_Ballast_WarmMineral.bgsm",
+      "shader_path": "Materials\\RailwayTrackKit\\M_Ballast_WarmMineral.bgsm",
+      "textures": {
+        "Diffuse": "RailwayTrackKit\\ballast_warmmineral_d.dds",
+        "Normal": "RailwayTrackKit\\ballast_warmmineral_n.dds",
+        "Specular": "RailwayTrackKit\\ballast_warmmineral_s.dds"
+      },
+      "source_family": "BallastMineral",
+      "linear_albedo_tint": [
+        0.95,
+        0.82,
+        0.67
+      ],
+      "reflectance_estimate": 0.04
+    },
+    "M_CastMark_Concrete": {
+      "path": "Materials\\RailwayTrackKit\\M_CastMark_Concrete.bgsm",
+      "shader_path": "Materials\\RailwayTrackKit\\M_CastMark_Concrete.bgsm",
+      "textures": {
+        "Diffuse": "RailwayTrackKit\\castmark_concrete_d.dds",
+        "Normal": "RailwayTrackKit\\castmark_concrete_n.dds",
+        "Specular": "RailwayTrackKit\\castmark_concrete_s.dds"
+      },
+      "source_family": "Concrete",
+      "linear_albedo_tint": [
+        0.53,
+        0.53,
+        0.51
+      ],
+      "reflectance_estimate": 0.04
+    }
+  },
+  "textures": [
+    {
+      "path": "Textures\\RailwayTrackKit\\rail_trafficpolished_d.dds",
+      "width": 1024,
+      "height": 1024,
+      "mips": 11,
+      "dxgi_format": 98,
+      "bytes": 1398276,
+      "sha256": "d74bbda129d87fab864a769cbb46ceb71cecdc77a6fdce6ba91c5ed109a8e30f"
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\rail_trafficpolished_n.dds",
+      "width": 1024,
+      "height": 1024,
+      "mips": 11,
+      "dxgi_format": 83,
+      "bytes": 1398276,
+      "sha256": "2f470eaf36f3106abe9384bbbd41f91d7f68e60f9b11c7ad8ae432ad0dffcbd1"
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\rail_trafficpolished_s.dds",
+      "width": 1024,
+      "height": 1024,
+      "mips": 11,
+      "dxgi_format": 83,
+      "bytes": 1398276,
+      "sha256": "bb2f0bd2b38e60c53dd9fdad03ffba8d6cbe9039da53d717e9097f553d380651"
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\rail_weboxide_d.dds",
+      "width": 1024,
+      "height": 1024,
+      "mips": 11,
+      "dxgi_format": 98,
+      "bytes": 1398276,
+      "sha256": "bb9f150e0d5a1ef8a488f453a747f734e136c40a18d57c3c0b24bd5a4297d0e7"
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\rail_weboxide_n.dds",
+      "width": 1024,
+      "height": 1024,
+      "mips": 11,
+      "dxgi_format": 83,
+      "bytes": 1398276,
+      "sha256": "bb84c0cf88dbef36eb1b080c70799927cd2eecd7f4d21fd050c7b5452e46989a"
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\rail_weboxide_s.dds",
+      "width": 1024,
+      "height": 1024,
+      "mips": 11,
+      "dxgi_format": 83,
+      "bytes": 1398276,
+      "sha256": "af560a11954dc18ccc04fa388610b07cd1c28149c3cb8a4f82c9ba7c9e17ecb5"
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\sleeper_weatheredconcrete_d.dds",
+      "width": 1024,
+      "height": 1024,
+      "mips": 11,
+      "dxgi_format": 98,
+      "bytes": 1398276,
+      "sha256": "08d15686055b9789e24667f9feae9a7efaf51bb8a5902255c7b5d651b10e6212"
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\sleeper_weatheredconcrete_n.dds",
+      "width": 1024,
+      "height": 1024,
+      "mips": 11,
+      "dxgi_format": 83,
+      "bytes": 1398276,
+      "sha256": "e9aa8bf26b97fd80a8618a18127df66271f06fc4e65f3fc8eabe72cb3d1ba2b0"
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\sleeper_weatheredconcrete_s.dds",
+      "width": 1024,
+      "height": 1024,
+      "mips": 11,
+      "dxgi_format": 83,
+      "bytes": 1398276,
+      "sha256": "210e1679588841eb61678df02e642218653e515197890d209abe076c8d3e52a2"
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\pad_elastomer_d.dds",
+      "width": 1024,
+      "height": 1024,
+      "mips": 11,
+      "dxgi_format": 98,
+      "bytes": 1398276,
+      "sha256": "a3abf5a0324cf739131935939f74d392f6fcbac1c5e6c2871a4011645e46ed7b"
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\pad_elastomer_n.dds",
+      "width": 1024,
+      "height": 1024,
+      "mips": 11,
+      "dxgi_format": 83,
+      "bytes": 1398276,
+      "sha256": "164c128e55e76d7c93a7f58e1f74c3eb1c97675f54dc23b432412e8b5f1925f8"
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\pad_elastomer_s.dds",
+      "width": 1024,
+      "height": 1024,
+      "mips": 11,
+      "dxgi_format": 83,
+      "bytes": 1398276,
+      "sha256": "8c4638258501ba01dbeb902c884ab982389a391daf05420c48b6d98f3ff752bd"
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\guide_polymer_d.dds",
+      "width": 1024,
+      "height": 1024,
+      "mips": 11,
+      "dxgi_format": 98,
+      "bytes": 1398276,
+      "sha256": "c9e0bdc54e0116c6acccd6634d14eaacb5dad941a98456584bd6468469cd0a9d"
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\guide_polymer_n.dds",
+      "width": 1024,
+      "height": 1024,
+      "mips": 11,
+      "dxgi_format": 83,
+      "bytes": 1398276,
+      "sha256": "bb199cae7d533cae4cb894cb1a5ad42c3b3118cb7205f95a14ca697179813741"
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\guide_polymer_s.dds",
+      "width": 1024,
+      "height": 1024,
+      "mips": 11,
+      "dxgi_format": 83,
+      "bytes": 1398276,
+      "sha256": "03065aeec1d9008d20ee21f50608eb387cb64d36d644c2f48fc9fb4d183b75e5"
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\ballast_greymineral_d.dds",
+      "width": 1024,
+      "height": 1024,
+      "mips": 11,
+      "dxgi_format": 98,
+      "bytes": 1398276,
+      "sha256": "9ddf02f4cff8ae8a9cca984e12a53cc82ff3e55b67a3f944c2aad6bd974e0730"
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\ballast_greymineral_n.dds",
+      "width": 1024,
+      "height": 1024,
+      "mips": 11,
+      "dxgi_format": 83,
+      "bytes": 1398276,
+      "sha256": "40a2e66ff458a8d47a1f3fc20b2019d864a12989190db68fe0462f5e003963d2"
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\ballast_greymineral_s.dds",
+      "width": 1024,
+      "height": 1024,
+      "mips": 11,
+      "dxgi_format": 83,
+      "bytes": 1398276,
+      "sha256": "dfe285830580d9b37b32c3cdff2d3e9061883c17ab9e1e2f35487a85ac7e6102"
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\ballast_lightmineral_d.dds",
+      "width": 1024,
+      "height": 1024,
+      "mips": 11,
+      "dxgi_format": 98,
+      "bytes": 1398276,
+      "sha256": "0e0c83ba60114c88bb367b32fc6180c5d9948bb8562632c50f82a74d25464ad7"
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\ballast_lightmineral_n.dds",
+      "width": 1024,
+      "height": 1024,
+      "mips": 11,
+      "dxgi_format": 83,
+      "bytes": 1398276,
+      "sha256": "40a2e66ff458a8d47a1f3fc20b2019d864a12989190db68fe0462f5e003963d2"
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\ballast_lightmineral_s.dds",
+      "width": 1024,
+      "height": 1024,
+      "mips": 11,
+      "dxgi_format": 83,
+      "bytes": 1398276,
+      "sha256": "dfe285830580d9b37b32c3cdff2d3e9061883c17ab9e1e2f35487a85ac7e6102"
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\ballast_darkmineral_d.dds",
+      "width": 1024,
+      "height": 1024,
+      "mips": 11,
+      "dxgi_format": 98,
+      "bytes": 1398276,
+      "sha256": "fb3f70275c8fa0faac2e29292ec87b55d50441ef58505c95dcd733ad7c0f662e"
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\ballast_darkmineral_n.dds",
+      "width": 1024,
+      "height": 1024,
+      "mips": 11,
+      "dxgi_format": 83,
+      "bytes": 1398276,
+      "sha256": "40a2e66ff458a8d47a1f3fc20b2019d864a12989190db68fe0462f5e003963d2"
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\ballast_darkmineral_s.dds",
+      "width": 1024,
+      "height": 1024,
+      "mips": 11,
+      "dxgi_format": 83,
+      "bytes": 1398276,
+      "sha256": "dfe285830580d9b37b32c3cdff2d3e9061883c17ab9e1e2f35487a85ac7e6102"
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\ballast_warmmineral_d.dds",
+      "width": 1024,
+      "height": 1024,
+      "mips": 11,
+      "dxgi_format": 98,
+      "bytes": 1398276,
+      "sha256": "80fd4bbc03fbbbd6c5d24505fe84fce1cbb9c681a281df5079a028056c719b10"
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\ballast_warmmineral_n.dds",
+      "width": 1024,
+      "height": 1024,
+      "mips": 11,
+      "dxgi_format": 83,
+      "bytes": 1398276,
+      "sha256": "40a2e66ff458a8d47a1f3fc20b2019d864a12989190db68fe0462f5e003963d2"
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\ballast_warmmineral_s.dds",
+      "width": 1024,
+      "height": 1024,
+      "mips": 11,
+      "dxgi_format": 83,
+      "bytes": 1398276,
+      "sha256": "dfe285830580d9b37b32c3cdff2d3e9061883c17ab9e1e2f35487a85ac7e6102"
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\castmark_concrete_d.dds",
+      "width": 1024,
+      "height": 1024,
+      "mips": 11,
+      "dxgi_format": 98,
+      "bytes": 1398276,
+      "sha256": "3b2a257e9a535c9fc03290a1415538ce9157bee1466ea0d26d48e9bea3f8f476"
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\castmark_concrete_n.dds",
+      "width": 1024,
+      "height": 1024,
+      "mips": 11,
+      "dxgi_format": 83,
+      "bytes": 1398276,
+      "sha256": "e9aa8bf26b97fd80a8618a18127df66271f06fc4e65f3fc8eabe72cb3d1ba2b0"
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\castmark_concrete_s.dds",
+      "width": 1024,
+      "height": 1024,
+      "mips": 11,
+      "dxgi_format": 83,
+      "bytes": 1398276,
+      "sha256": "210e1679588841eb61678df02e642218653e515197890d209abe076c8d3e52a2"
+    }
+  ],
+  "notes": [
+    "Source artwork unchanged. Albedo tint nodes baked into conversion copies in linear space.",
+    "Specular R=reflectance estimate; G=1-roughness; all textures have complete mip chains.",
+    "Diffuse BC7_UNORM DXGI98; source and output are sRGB-encoded bytes, texconv -srgb prevents an extra gamma transform. Normal/specular remain linear BC5."
+  ]
+}

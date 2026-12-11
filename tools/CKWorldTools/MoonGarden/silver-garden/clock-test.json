@@ -1,0 +1,33 @@
+{
+  "session": "307800-01DD84CA8D9DDF76",
+  "cell": "Garden of the Moon",
+  "wallSeconds": 64.0,
+  "movementDegrees": {
+    "minute": 6.41,
+    "hour": 0.53
+  },
+  "clock": [
+    {
+      "local": "2026-12-05T17:09:56",
+      "observed": {
+        "minute": 59.65,
+        "hour": 154.97
+      },
+      "expected": {
+        "minute": 59.6,
+        "hour": 154.96666666666667
+      }
+    },
+    {
+      "local": "2026-12-05T17:11:00",
+      "observed": {
+        "minute": 66.06,
+        "hour": 155.5
+      },
+      "expected": {
+        "minute": 66.0,
+        "hour": 155.5
+      }
+    }
+  ]
+}

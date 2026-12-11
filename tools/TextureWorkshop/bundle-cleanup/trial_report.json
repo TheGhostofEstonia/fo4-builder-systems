@@ -1,0 +1,26 @@
+[
+ {
+  "file": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\FalloutExport\\0001_v001\\baked_mesh.blend",
+  "before_mb": 4.44,
+  "status": "cleaned",
+  "externalised": 3,
+  "purged": 0,
+  "after_mb": 0.66
+ },
+ {
+  "file": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\LoggingTrailer\\FalloutExport\\0103_v004\\baked_mesh.blend",
+  "before_mb": 66.49,
+  "status": "cleaned",
+  "externalised": 3,
+  "purged": 0,
+  "after_mb": 2.7
+ },
+ {
+  "file": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\FuelTanker\\FalloutExport\\0128_v002\\baked_mesh.blend",
+  "before_mb": 21.65,
+  "status": "cleaned",
+  "externalised": 3,
+  "purged": 0,
+  "after_mb": 5.87
+ }
+]

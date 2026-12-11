@@ -1,0 +1,80 @@
+{
+  "id": "26",
+  "slug": "GAZ51_26_Military_Olive_Canvas",
+  "family": "textile",
+  "roughness_base": 0.91,
+  "relief_amplitude_m": 0.0006,
+  "physical_tile_size_m": 0.25,
+  "use": "Cargo canopy, rolled tarps and straps",
+  "subject": "Heavy olive drab cotton duck canvas #66664c, densely woven horizontal and vertical yarns, subtle fiber irregularity and a little dust, aged matte military truck tarpaulin fabric. Laid flat and taut. No folds, seams, stitching, eyelets, holes, ropes or objects.",
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "delivered_dimensions": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "prompt": "Use case: photorealistic-natural. Asset: one seamless square 2048x2048 BASE COLOR texture for painting an old military GAZ-51 truck. Heavy olive drab cotton duck canvas #66664c, densely woven horizontal and vertical yarns, subtle fiber irregularity and a little dust, aged matte military truck tarpaulin fabric. Laid flat and taut. No folds, seams, stitching, eyelets, holes, ropes or objects. Straight-on orthographic close surface scan filling every edge, even flat neutral diffuse illumination. No directional shadows, reflections or baked highlights. No perspective, truck shape, hardware, bolts, panel seams, text, markings, watermarks, borders or collage. Physically plausible fine surface detail with restrained wear. Seamlessly repeatable edges. Color map only.",
+  "map_method": {
+    "method": "Material-aware artistic estimates, not measured PBR or photogrammetry.",
+    "normal_convention": "DirectX tangent normals: X right, Y down; BC5 RG with positive reconstructed Z.",
+    "height_range_m": [
+      -0.0001315950503339991,
+      5.540342317544855e-05
+    ],
+    "normal_min_z": 0.9271888732910156,
+    "roughness_range": [
+      0.9100000262260437,
+      0.9399999976158142
+    ],
+    "specular_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ]
+  },
+  "runtime_files": [
+    {
+      "file": "gaz51_26_military_olive_canvas_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "aa5355f568e3316c572d7086a7c977c16d0b22fa391b5d8af66f29e77faab0b1"
+    },
+    {
+      "file": "gaz51_26_military_olive_canvas_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "43752cfe58383ec1f1f31c31a1a655277b0eed334d3e1ba451780811f8da47a6"
+    },
+    {
+      "file": "gaz51_26_military_olive_canvas_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "f178fa31a3cac0384ff4367a83c1f86897f79f0d49756f7d7a5c100d1c7f2e9c"
+    }
+  ]
+}

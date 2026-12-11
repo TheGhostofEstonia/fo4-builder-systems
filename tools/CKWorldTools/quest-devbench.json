@@ -1,0 +1,31 @@
+{
+  "allowConsoleCommands": true,
+  "allowControlActions": true,
+  "allowGameActions": true,
+  "allowPapyrusCalls": false,
+  "autoRunPath": "",
+  "autoRunRestoreScene": true,
+  "captureDir": "Data/F4SE/Plugins/devbench/captures",
+  "captureScanDirs": [
+    "",
+    "Screenshots"
+  ],
+  "captureSettleMs": 500,
+  "captureTimeoutMs": 6000,
+  "cleanTransition": true,
+  "cleanTransitionCell": "QASmoke",
+  "couplingAnchorMs": 10000,
+  "couplingCellMs": 60000,
+  "enabled": true,
+  "loadSettleMs": 3000,
+  "logLevel": "info",
+  "port": 8930,
+  "recordHotkey": 0,
+  "recordHotkeyShift": false,
+  "recordIntervalMs": 10,
+  "replayHotkey": 0,
+  "replayHotkeyShift": false,
+  "replayPath": "",
+  "replayRestoreScene": true,
+  "stallWatchdogMs": 5000
+}

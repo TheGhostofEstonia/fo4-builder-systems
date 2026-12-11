@@ -1,0 +1,10 @@
+Modeller: FBX
+Bones: 95
+'-noTakes' option set, only exporting first animation.
+Converting nodes for [HavokAnimation]...
+Output path: D:/SteamLibrary/steamapps/common/Fallout 4/Tools/FalloutAnimationPipeline/research/hct/normalized95
+-------------------------------------------------------------------------------
+Saved tag file: vanilla95.hkt
+Number of frames: 54
+Scene length: 1.80
+Root node name: HavokAnimation

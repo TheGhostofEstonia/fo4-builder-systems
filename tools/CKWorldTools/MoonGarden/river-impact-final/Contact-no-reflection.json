@@ -1,0 +1,168 @@
+{
+  "kind": "gust",
+  "contactClock": 4.57684,
+  "camera": [
+    561,
+    -436,
+    -76,
+    209,
+    59
+  ],
+  "startUptimeMs": 84861890,
+  "expectedImpactUptimeMs": 84864051.09,
+  "frames": [
+    {
+      "file": "Contact-no-reflection-00.jpg",
+      "targetAge": -0.8,
+      "stamp": 84863265,
+      "nativeTime": 3.70825,
+      "nativeRadius": 0.0001,
+      "nativeAlpha": 0.0,
+      "telemetryUptimeMs": 84863171
+    },
+    {
+      "file": "Contact-no-reflection-01.jpg",
+      "targetAge": -0.4,
+      "stamp": 84863656,
+      "nativeTime": 4.14201,
+      "nativeRadius": 0.0001,
+      "nativeAlpha": 0.0,
+      "telemetryUptimeMs": 84863609
+    },
+    {
+      "file": "Contact-no-reflection-02.jpg",
+      "targetAge": -0.14,
+      "stamp": 84863921,
+      "nativeTime": 4.34752,
+      "nativeRadius": 0.0001,
+      "nativeAlpha": 0.0,
+      "telemetryUptimeMs": 84863812
+    },
+    {
+      "file": "Contact-no-reflection-03.jpg",
+      "targetAge": 0.02,
+      "stamp": 84864078,
+      "nativeTime": 4.55966,
+      "nativeRadius": 0.0001,
+      "nativeAlpha": 0.0,
+      "telemetryUptimeMs": 84864031
+    },
+    {
+      "file": "Contact-no-reflection-04.jpg",
+      "targetAge": 0.15,
+      "stamp": 84864203,
+      "nativeTime": 4.55966,
+      "nativeRadius": 0.0001,
+      "nativeAlpha": 0.0,
+      "telemetryUptimeMs": 84864031
+    },
+    {
+      "file": "Contact-no-reflection-05.jpg",
+      "targetAge": 0.28,
+      "stamp": 84864343,
+      "nativeTime": 4.80162,
+      "nativeRadius": 4.32475,
+      "nativeAlpha": 0.869884,
+      "telemetryUptimeMs": 84864265
+    },
+    {
+      "file": "Contact-no-reflection-06.jpg",
+      "targetAge": 0.41,
+      "stamp": 84864468,
+      "nativeTime": 4.80162,
+      "nativeRadius": 4.32475,
+      "nativeAlpha": 0.869884,
+      "telemetryUptimeMs": 84864265
+    },
+    {
+      "file": "Contact-no-reflection-07.jpg",
+      "targetAge": 0.56,
+      "stamp": 84864625,
+      "nativeTime": 5.03932,
+      "nativeRadius": 7.18915,
+      "nativeAlpha": 0.706527,
+      "telemetryUptimeMs": 84864515
+    },
+    {
+      "file": "Contact-no-reflection-08.jpg",
+      "targetAge": 0.72,
+      "stamp": 84864781,
+      "nativeTime": 5.25233,
+      "nativeRadius": 9.23319,
+      "nativeAlpha": 0.512559,
+      "telemetryUptimeMs": 84864718
+    },
+    {
+      "file": "Contact-no-reflection-09.jpg",
+      "targetAge": 0.9,
+      "stamp": 84864953,
+      "nativeTime": 5.47802,
+      "nativeRadius": 10.8597,
+      "nativeAlpha": 0.298837,
+      "telemetryUptimeMs": 84864953
+    },
+    {
+      "file": "Contact-no-reflection-10.jpg",
+      "targetAge": 1.08,
+      "stamp": 84865140,
+      "nativeTime": 5.47802,
+      "nativeRadius": 10.8597,
+      "nativeAlpha": 0.298837,
+      "telemetryUptimeMs": 84864953
+    },
+    {
+      "file": "Contact-no-reflection-11.jpg",
+      "targetAge": 1.26,
+      "stamp": 84865312,
+      "nativeTime": 5.69139,
+      "nativeRadius": 11.8872,
+      "nativeAlpha": 0.126295,
+      "telemetryUptimeMs": 84865156
+    },
+    {
+      "file": "Contact-no-reflection-12.jpg",
+      "targetAge": 1.43,
+      "stamp": 84865484,
+      "nativeTime": 5.91919,
+      "nativeRadius": 12.4369,
+      "nativeAlpha": 0.0146183,
+      "telemetryUptimeMs": 84865390
+    },
+    {
+      "file": "Contact-no-reflection-13.jpg",
+      "targetAge": 1.68,
+      "stamp": 84865734,
+      "nativeTime": 6.15106,
+      "nativeRadius": 0.0001,
+      "nativeAlpha": 0.0,
+      "telemetryUptimeMs": 84865625
+    },
+    {
+      "file": "Contact-no-reflection-14.jpg",
+      "targetAge": 1.98,
+      "stamp": 84866046,
+      "nativeTime": 6.36407,
+      "nativeRadius": 0.0001,
+      "nativeAlpha": 0.0,
+      "telemetryUptimeMs": 84865828
+    },
+    {
+      "file": "Contact-no-reflection-15.jpg",
+      "targetAge": 2.52,
+      "stamp": 84866578,
+      "nativeTime": 7.048,
+      "nativeRadius": 0.0001,
+      "nativeAlpha": 0.0,
+      "telemetryUptimeMs": 84866515
+    },
+    {
+      "file": "Contact-no-reflection-16.jpg",
+      "targetAge": 3.8,
+      "stamp": 84867859,
+      "nativeTime": 8.36552,
+      "nativeRadius": 0.0001,
+      "nativeAlpha": 0.0,
+      "telemetryUptimeMs": 84867843
+    }
+  ]
+}

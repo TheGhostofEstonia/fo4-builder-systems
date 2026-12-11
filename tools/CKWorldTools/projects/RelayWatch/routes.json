@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "cell": "SanctuaryExt",
+  "intro": [
+    {
+      "activate": "UPTRWNoticeRef"
+    },
+    {
+      "stage": 5
+    }
+  ],
+  "checkpoint": 5,
+  "routes": [
+    {
+      "name": "relay-restored",
+      "ending": 100,
+      "steps": [
+        {
+          "activate": "UPTRWAlarmRef"
+        },
+        {
+          "stage": 10
+        },
+        {
+          "defeat": "UPTRWRaiderRef"
+        },
+        {
+          "stage": 100
+        },
+        {
+          "observe": [{"path": "/objectives/10/completed", "equals": true}]
+        }
+      ]
+    },
+    {
+      "name": "relay-lost",
+      "ending": 200,
+      "steps": [
+        {
+          "activate": "UPTRWAlarmRef"
+        },
+        {
+          "stage": 10
+        },
+        {
+          "defeat": "UPTRWMechanicRef"
+        },
+        {
+          "menu": "The mechanic's handset clicks once"
+        },
+        {
+          "stage": 200
+        },
+        {
+          "observe": [{"path": "/stages/150", "equals": true}, {"path": "/objectives/10/failed", "equals": true}]
+        }
+      ]
+    }
+  ]
+}

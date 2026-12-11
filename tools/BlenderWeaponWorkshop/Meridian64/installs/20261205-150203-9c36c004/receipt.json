@@ -1,0 +1,102 @@
+{
+  "label": "Meridian 64",
+  "state": "installed",
+  "files": [
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\UPTW_Meridian64.esp",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\Meridian64\\installs\\20261205-150203-9c36c004\\0.before",
+      "before_sha256": "14a7a4c4f196392d8e7315e099b432a589f329997f4f94eb1744711b1c03e553",
+      "after_sha256": "26e7be55d640c4ee28a69042ddbb068c197613c41e6d629e8dfa3ecf4a24a93d"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\AggregateDust.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "7728b6c5da0774d1db01116fb79d61220e969471b4d7da295d32f19ef4191355"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\AlloyBead.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "4f6a2b33c5063d68bd2aac4d9778684daae0ee196617612f54887ea021c94132"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\AlloyPool.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "f069ff51bdd0899bc7554ef74386eaade48ca4c84fda762b47608bbef0d0543a"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\AlloyScar.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "41db1974ce81fd70cae962e2d4a022db4f43768bb7c4f92da06c832e4f3583cf"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\AlloyScarNormal.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "274c17f1933f2a02240f78ad753598fa0f3178cc70c83d70109213cf4bb87c0b"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\ContactVapor.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "e1758358783f843676cbcb41f662f1e380d3bd672f65a5838da26da6ca40eecb"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\MasonryContact.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "edfe01ebf10b7cbdbf86a56d1d6a8a5c3a776e88251337f54afcce3a1b99f362"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\MasonryScar.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "2cc4b87a3d13f4c8d95bd21c1bf9c61b03d7a6b23652fb07bfbdbdb775860e7f"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\MasonryScarNormal.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "7b71b6e2353389a38d8ef28f0636b200efa3e582c7c7fade78ce4221da63b82d"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\TissueContact.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "526babbe7b5e5b5f5655a59e1f1636593c5b35391bf843581f54cbdc71858327"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\TissueScar.DDS",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "ab22c22c0e72cc32eb651214a79d0921fb163c2d5b3e14afa785751c0ed3bc1d"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\weapons\\Meridian64\\ContactConcrete.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "1b9d64cf7cbc2fd12530da49cffb2ed6df72c30d076310b60a9889e693b9a157"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\weapons\\Meridian64\\ContactFlesh.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "2e4dd5a8d7c1b345a8a5a5f81e6d21994f0fcdb583c725c6b35252672c247fa4"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\weapons\\Meridian64\\ContactMetal.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "711a05abe2488d36a5ada7c09b901cc5e0b622569d64d0e4f7edae543d47261b"
+    },
+    {
+      "path": "C:\\Users\\taavi\\AppData\\Local\\Fallout4\\loadorder.txt",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\Meridian64\\installs\\20261205-150203-9c36c004\\15.before",
+      "before_sha256": "c227da8b5ef2cdfbf237520a73e4350b07259816bf36269bc1f47dd2a446ce3b",
+      "after_sha256": "6f1890bf1c9979c757e3031553307d2a61d35a33885e8f341d42e8fb2109dc4c"
+    }
+  ]
+}

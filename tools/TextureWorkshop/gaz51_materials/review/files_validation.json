@@ -1,0 +1,147 @@
+[
+  {
+    "material": "GAZ51_01_Blue_Faded",
+    "map_count": 3,
+    "bgsm_paths_valid": true
+  },
+  {
+    "material": "GAZ51_02_Blue_Chipped",
+    "map_count": 3,
+    "bgsm_paths_valid": true
+  },
+  {
+    "material": "GAZ51_03_Pale_Blue",
+    "map_count": 3,
+    "bgsm_paths_valid": true
+  },
+  {
+    "material": "GAZ51_04_Cream_Enamel",
+    "map_count": 3,
+    "bgsm_paths_valid": true
+  },
+  {
+    "material": "GAZ51_05_Gray_Primer",
+    "map_count": 3,
+    "bgsm_paths_valid": true
+  },
+  {
+    "material": "GAZ51_06_Worn_Steel",
+    "map_count": 3,
+    "bgsm_paths_valid": true
+  },
+  {
+    "material": "GAZ51_07_Heavy_Rust",
+    "map_count": 3,
+    "bgsm_paths_valid": true
+  },
+  {
+    "material": "GAZ51_08_Black_Chassis",
+    "map_count": 3,
+    "bgsm_paths_valid": true
+  },
+  {
+    "material": "GAZ51_09_Brown_Bed_Wood",
+    "map_count": 3,
+    "bgsm_paths_valid": true
+  },
+  {
+    "material": "GAZ51_10_Gray_Bed_Wood",
+    "map_count": 3,
+    "bgsm_paths_valid": true
+  },
+  {
+    "material": "GAZ51_11_Blue_Bed_Wood",
+    "map_count": 3,
+    "bgsm_paths_valid": true
+  },
+  {
+    "material": "GAZ51_12_Tire_Rubber",
+    "map_count": 3,
+    "bgsm_paths_valid": true
+  },
+  {
+    "material": "GAZ51_13_Seal_Rubber",
+    "map_count": 3,
+    "bgsm_paths_valid": true
+  },
+  {
+    "material": "GAZ51_14_Dusty_Window",
+    "map_count": 3,
+    "bgsm_paths_valid": true
+  },
+  {
+    "material": "GAZ51_15_Headlamp_Glass",
+    "map_count": 4,
+    "bgsm_paths_valid": true
+  },
+  {
+    "material": "GAZ51_16_Amber_Lens",
+    "map_count": 4,
+    "bgsm_paths_valid": true
+  },
+  {
+    "material": "GAZ51_17_Red_Lens",
+    "map_count": 4,
+    "bgsm_paths_valid": true
+  },
+  {
+    "material": "GAZ51_18_Road_Dust",
+    "map_count": 3,
+    "bgsm_paths_valid": true
+  },
+  {
+    "material": "GAZ51_19_Oily_Grime",
+    "map_count": 3,
+    "bgsm_paths_valid": true
+  },
+  {
+    "material": "GAZ51_20_Military_Olive_Intact",
+    "map_count": 3,
+    "bgsm_paths_valid": true
+  },
+  {
+    "material": "GAZ51_21_Military_Olive_Chalked",
+    "map_count": 3,
+    "bgsm_paths_valid": true
+  },
+  {
+    "material": "GAZ51_22_Military_Olive_Chipped",
+    "map_count": 3,
+    "bgsm_paths_valid": true
+  },
+  {
+    "material": "GAZ51_23_Military_Khaki_Faded",
+    "map_count": 3,
+    "bgsm_paths_valid": true
+  },
+  {
+    "material": "GAZ51_24_Military_Sage_Peeling",
+    "map_count": 3,
+    "bgsm_paths_valid": true
+  },
+  {
+    "material": "GAZ51_25_Military_Red_Oxide_Primer",
+    "map_count": 3,
+    "bgsm_paths_valid": true
+  },
+  {
+    "material": "GAZ51_26_Military_Olive_Canvas",
+    "map_count": 3,
+    "bgsm_paths_valid": true
+  },
+  {
+    "material": "GAZ51_27_Military_Bleached_Canvas",
+    "map_count": 3,
+    "bgsm_paths_valid": true
+  },
+  {
+    "material": "GAZ51_28_Military_Green_Bed_Wood",
+    "map_count": 3,
+    "bgsm_paths_valid": true
+  },
+  {
+    "material": "GAZ51_29_Military_Shelter_Red",
+    "map_count": 3,
+    "bgsm_paths_valid": true
+  }
+]

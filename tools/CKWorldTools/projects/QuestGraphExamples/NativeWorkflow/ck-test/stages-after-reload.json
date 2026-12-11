@@ -1,0 +1,243 @@
+{
+  "quest": "CKWTNativeWorkflow",
+  "title": "Quest: CKWTNativeWorkflow",
+  "pages": [
+    "Quest Data",
+    "Quest Stages",
+    "Quest Objectives",
+    "Quest Aliases",
+    "Player Dialogue",
+    "Command Dialogue",
+    "Scenes",
+    "Scene Collections",
+    "Combat",
+    "Favors",
+    "Detection",
+    "Service",
+    "Misc",
+    "Scripts"
+  ],
+  "selected_page": "Quest Stages",
+  "controls": [
+    {
+      "id": 4000,
+      "class": "SysListView32",
+      "text": "",
+      "rows": []
+    },
+    {
+      "id": 4008,
+      "class": "Button",
+      "text": "<<",
+      "checked": 0
+    },
+    {
+      "id": 4009,
+      "class": "Button",
+      "text": ">>",
+      "checked": 0
+    },
+    {
+      "id": 4007,
+      "class": "Button",
+      "text": "New",
+      "checked": 0
+    },
+    {
+      "id": 2,
+      "class": "Button",
+      "text": "Cancel",
+      "checked": 0
+    },
+    {
+      "id": 1,
+      "class": "Button",
+      "text": "OK",
+      "checked": 0
+    },
+    {
+      "id": 1477,
+      "class": "Button",
+      "text": "Apply",
+      "checked": 0
+    },
+    {
+      "id": 6024,
+      "class": "ComboBox",
+      "text": " Default"
+    },
+    {
+      "id": 6053,
+      "class": "Static",
+      "text": "Layout"
+    },
+    {
+      "id": 6025,
+      "class": "Button",
+      "text": "...",
+      "checked": 0
+    },
+    {
+      "id": 2172,
+      "class": "SysListView32",
+      "text": "",
+      "rows": [
+        [
+          "10",
+          "Y",
+          ""
+        ],
+        [
+          "20",
+          "Y",
+          ""
+        ],
+        [
+          "100",
+          "Y",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": 2165,
+      "class": "Button",
+      "text": "Run on start?",
+      "checked": 1
+    },
+    {
+      "id": 2166,
+      "class": "Button",
+      "text": "Run on stop?",
+      "checked": 0
+    },
+    {
+      "id": 2167,
+      "class": "Button",
+      "text": "Keep Instance Data From Here On",
+      "checked": 0
+    },
+    {
+      "id": 2173,
+      "class": "SysListView32",
+      "text": "",
+      "rows": [
+        [
+          "Begin the native integration test.",
+          "EMPTY",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": 1445,
+      "class": "Edit",
+      "text": "Begin the native integration test."
+    },
+    {
+      "id": 2163,
+      "class": "Button",
+      "text": "Complete Quest",
+      "checked": 0
+    },
+    {
+      "id": 2164,
+      "class": "Button",
+      "text": "Fail Quest",
+      "checked": 0
+    },
+    {
+      "id": 2599,
+      "class": "ComboBox",
+      "text": ""
+    },
+    {
+      "id": 0,
+      "class": "#32770",
+      "text": ""
+    },
+    {
+      "id": 1006,
+      "class": "SysTabControl32",
+      "text": ""
+    },
+    {
+      "id": 0,
+      "class": "#32770",
+      "text": ""
+    },
+    {
+      "id": 5463,
+      "class": "Edit",
+      "text": "SetObjectiveDisplayed(10)\r\n"
+    },
+    {
+      "id": 5465,
+      "class": "Button",
+      "text": "Compile",
+      "checked": 0
+    },
+    {
+      "id": 5443,
+      "class": "Button",
+      "text": "Properties",
+      "checked": 0
+    },
+    {
+      "id": 5464,
+      "class": "Button",
+      "text": "Edit",
+      "checked": 0
+    },
+    {
+      "id": 5469,
+      "class": "Static",
+      "text": "kmyQuest"
+    },
+    {
+      "id": 5470,
+      "class": "ComboBox",
+      "text": " NONE"
+    },
+    {
+      "id": 2159,
+      "class": "Static",
+      "text": "Conditions"
+    },
+    {
+      "id": -1,
+      "class": "Static",
+      "text": "Log Entry"
+    },
+    {
+      "id": -1,
+      "class": "Static",
+      "text": "Next quest"
+    },
+    {
+      "id": -1,
+      "class": "Static",
+      "text": "Designer Notes"
+    },
+    {
+      "id": 2559,
+      "class": "Edit",
+      "text": ""
+    },
+    {
+      "id": 2600,
+      "class": "ComboBox",
+      "text": ""
+    },
+    {
+      "id": -1,
+      "class": "Static",
+      "text": "Start scene"
+    },
+    {
+      "id": 1777,
+      "class": "SysTabControl32",
+      "text": ""
+    }
+  ]
+}

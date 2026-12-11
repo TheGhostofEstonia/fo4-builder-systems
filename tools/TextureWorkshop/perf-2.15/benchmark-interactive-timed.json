@@ -1,0 +1,247 @@
+{
+  "stages": [
+    {
+      "stage": "scan 224 images",
+      "seconds": 0.0475,
+      "repeat": 1,
+      "error": null,
+      "top": []
+    },
+    {
+      "stage": "load library previews",
+      "seconds": 0.0003,
+      "repeat": 1,
+      "error": null,
+      "top": []
+    },
+    {
+      "stage": "paint layer 1 (2K canvas)",
+      "seconds": 0.3679,
+      "repeat": 1,
+      "error": null,
+      "top": [],
+      "functions": {
+        "texture_workshop.paint_uv:layout": 0.1567,
+        "texture_workshop.material_paint:add_layer": 0.1673
+      }
+    },
+    {
+      "stage": "paint layer 2 (2K canvas)",
+      "seconds": 0.1986,
+      "repeat": 1,
+      "error": null,
+      "top": [],
+      "functions": {
+        "texture_workshop.material_paint:add_layer": 0.161
+      }
+    },
+    {
+      "stage": "paint layer 3 (2K canvas)",
+      "seconds": 0.1939,
+      "repeat": 1,
+      "error": null,
+      "top": [],
+      "functions": {
+        "texture_workshop.material_paint:add_layer": 0.1543
+      }
+    },
+    {
+      "stage": "paint layer 4 (2K canvas)",
+      "seconds": 0.1849,
+      "repeat": 1,
+      "error": null,
+      "top": [],
+      "functions": {
+        "texture_workshop.material_paint:add_layer": 0.1501
+      }
+    },
+    {
+      "stage": "paint layer 5 (2K canvas)",
+      "seconds": 0.1933,
+      "repeat": 1,
+      "error": null,
+      "top": [],
+      "functions": {
+        "texture_workshop.material_paint:add_layer": 0.1532
+      }
+    },
+    {
+      "stage": "paint layer 6 (2K canvas)",
+      "seconds": 0.1885,
+      "repeat": 1,
+      "error": null,
+      "top": [],
+      "functions": {
+        "texture_workshop.material_paint:add_layer": 0.1495
+      }
+    },
+    {
+      "stage": "paint layer 7 (2K canvas)",
+      "seconds": 0.2009,
+      "repeat": 1,
+      "error": null,
+      "top": [],
+      "functions": {
+        "texture_workshop.material_paint:add_layer": 0.1571
+      }
+    },
+    {
+      "stage": "paint layer 8 (2K canvas)",
+      "seconds": 0.2091,
+      "repeat": 1,
+      "error": null,
+      "top": [],
+      "functions": {
+        "texture_workshop.material_paint:add_layer": 0.1699
+      }
+    },
+    {
+      "stage": "layers.stack (8 layers)",
+      "seconds": 0.0003,
+      "repeat": 50,
+      "error": null,
+      "top": []
+    },
+    {
+      "stage": "layers.stack strict",
+      "seconds": 0.0003,
+      "repeat": 50,
+      "error": null,
+      "top": []
+    },
+    {
+      "stage": "active_parts",
+      "seconds": 0.0001,
+      "repeat": 50,
+      "error": null,
+      "top": []
+    },
+    {
+      "stage": "nodes_for",
+      "seconds": 0.0,
+      "repeat": 50,
+      "error": null,
+      "top": []
+    },
+    {
+      "stage": "map_controls.status",
+      "seconds": 0.0014,
+      "repeat": 50,
+      "error": null,
+      "top": []
+    },
+    {
+      "stage": "set layer opacity",
+      "seconds": 0.0001,
+      "repeat": 50,
+      "error": null,
+      "top": []
+    },
+    {
+      "stage": "toggle layer visibility",
+      "seconds": 0.0009,
+      "repeat": 4,
+      "error": null,
+      "top": []
+    },
+    {
+      "stage": "move layer",
+      "seconds": 0.0039,
+      "repeat": 2,
+      "error": null,
+      "top": []
+    },
+    {
+      "stage": "optimise masks (8 layers)",
+      "seconds": 1.6483,
+      "repeat": 1,
+      "error": null,
+      "top": [],
+      "functions": {
+        "texture_workshop.mask_memory:mask_values": 0.1677,
+        "texture_workshop.mask_memory:_rasterize_large": 0.3211,
+        "texture_workshop.mask_memory:plan": 0.1782,
+        "texture_workshop.mask_memory:_backup": 0.8903,
+        "texture_workshop.mask_memory:_set_gray": 0.0341
+      }
+    },
+    {
+      "stage": "export stack 1K (low only)",
+      "seconds": 5.4404,
+      "repeat": 1,
+      "error": null,
+      "top": [],
+      "functions": {
+        "texture_workshop.bake:isolated": 0.0,
+        "texture_workshop.paint_uv:layout": 0.1615,
+        "texture_workshop.bake:run": 1.4917,
+        "texture_workshop.map_tools:save_png": 0.137,
+        "texture_workshop.map_tools:dds_many": 1.1934,
+        "texture_workshop.fo4_export:write_maps": 1.3309,
+        "texture_workshop.nif_export:_chunks": 0.0,
+        "texture_workshop.nif_collision:_weld": 0.0743,
+        "io_scene_nifly.pyn.bhk_autopack:pack_compressed_mesh": 1.3788,
+        "io_scene_nifly.pyn.bhk_autounpack:compressed_mesh_contract": 0.0011,
+        "io_scene_nifly.pyn.bhk_autounpack:material_finish_contract": 0.0004,
+        "texture_workshop.nif_collision:add": 1.4701,
+        "texture_workshop.nif_collision:verify": 0.267,
+        "texture_workshop.nif_export:export": 2.0928
+      }
+    },
+    {
+      "stage": "export stack 1K high-to-low (250k faces)",
+      "seconds": 7.7031,
+      "repeat": 1,
+      "error": null,
+      "top": [],
+      "functions": {
+        "texture_workshop.bake:isolated": 0.0,
+        "texture_workshop.paint_uv:layout": 0.2317,
+        "texture_workshop.bake:run": 1.6024,
+        "texture_workshop.geometry_bake:world_geometry": 0.2902,
+        "texture_workshop.geometry_bake:estimate_distance": 0.5133,
+        "texture_workshop.geometry_bake:project": 1.9658,
+        "texture_workshop.map_tools:save_png": 0.1713,
+        "texture_workshop.map_tools:dds_many": 1.2388,
+        "texture_workshop.fo4_export:write_maps": 1.4106,
+        "texture_workshop.nif_export:_chunks": 0.0,
+        "texture_workshop.nif_collision:_weld": 0.0699,
+        "io_scene_nifly.pyn.bhk_autopack:pack_compressed_mesh": 1.3016,
+        "io_scene_nifly.pyn.bhk_autounpack:compressed_mesh_contract": 0.001,
+        "io_scene_nifly.pyn.bhk_autounpack:material_finish_contract": 0.0004,
+        "texture_workshop.nif_collision:add": 1.3921,
+        "texture_workshop.nif_collision:verify": 0.2606,
+        "texture_workshop.nif_export:export": 2.0078
+      }
+    }
+  ],
+  "draws": {
+    "TW_PT_PaintedLayers": 0.802,
+    "TW_PT_MaskMemory": 0.094,
+    "TW_PT_MapControls": 1.657,
+    "TW_PT_Main": "KeyError: 'bpy_prop_collection[key]: key \"texture_workshop\" not found'",
+    "TW_PT_Files": 0.001,
+    "TW_PT_Apply": 0.022,
+    "TW_PT_MaterialControls": 0.14,
+    "TW_PT_Brush": 0.003,
+    "TW_PT_Save": 0.001,
+    "TW_PT_Stencils": "AttributeError: 'NoneType' object has no attribute 'width'",
+    "TW_PT_FO4": 0.003,
+    "TW_PT_FO4Bake": 0.005,
+    "TW_PT_FO4HighLow": 0.005,
+    "TW_PT_FO4Projection": 0.001,
+    "TW_PT_FO4Pack": 0.003,
+    "TW_PT_FO4Special": 0.006,
+    "TW_PT_SurfaceDetail": 0.087,
+    "TW_PT_UVAudit": 0.001
+  },
+  "version": [
+    2,
+    15,
+    1
+  ],
+  "module": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\texture_workshop\\__init__.py",
+  "material_nodes": 66,
+  "draw_total_ms": 2.831,
+  "total_seconds": 16.698
+}

@@ -1,0 +1,12 @@
+{
+  "id": "70",
+  "prompt": "Use case: photorealistic-natural. Asset type: seamless game material BASE COLOR texture, square 2048x2048. Subject: old railway ballast, tightly packed angular crushed basalt and granite aggregate, varied 3-6 cm fractured stones, charcoal gray, dirty granite beige, oxidized iron flecks, soot and sandy fines between stones with only tiny sparse dried weed fragments. A ground material filling the whole square, no rails or sleepers. Hyperrealistic real material microstructure, grounded muted industrial retrofuturism inspired by Fallout 1, original not copied. Orthographic straight-down planar scan, even flat neutral diffuse illumination for albedo, no directional light, shadows, baked ambient occlusion, specular highlights, perspective, borders, labels or objects. Believable nonuniform weathering. Opposite edges should tile seamlessly.",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1fe4d-dd85-79e0-8c07-8d55d483f507\\exec-493fb1c8-32a7-4cbb-84e1-ba83625ba178.png",
+  "engine": "built-in image_gen",
+  "review": "Visually inspected. Angular basalt and granite ballast with soot, fines, and tiny weed debris; no tracks or labels. Some generated crevice shading remains.",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "saved_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials_expansion58\\artwork\\70.png"
+}

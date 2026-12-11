@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "plugin": "CKWTPatternDefense.esp",
+  "masters": [
+    "Fallout4.esm"
+  ],
+  "quest": {
+    "editor_id": "CKWTPatternDefense",
+    "title": "Native Defense Example",
+    "priority": 80,
+    "type": 7,
+    "start_game_enabled": false,
+    "run_once": true
+  },
+  "stages": [],
+  "objectives": [],
+  "aliases": [
+    {
+      "id": 0,
+      "name": "Player",
+      "optional": false,
+      "fill": {
+        "kind": "reference",
+        "form": 20
+      }
+    }
+  ]
+}

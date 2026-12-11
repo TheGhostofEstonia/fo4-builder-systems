@@ -1,0 +1,82 @@
+{
+  "id": "107",
+  "proposal_id": 189,
+  "slug": "107_weathered_hemp_rope",
+  "material_key": "weathered_hemp_rope",
+  "material_name": "Weathered Hemp Rope",
+  "family": "textile",
+  "roughness_base": 0.93,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 0.4,
+  "relief_amplitude_m": 0.003,
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Locally estimated fibers, checks and weave relief; dark stains are suppressed by local rather than absolute brightness.",
+    "relief_range_m": 0.003,
+    "roughness_range": [
+      0.921999990940094,
+      0.9900000095367432
+    ],
+    "specular_strength_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+  },
+  "runtime_files": [
+    {
+      "file": "107_weathered_hemp_rope_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "d646a586356a6324070e359c8c29a9a00349d3bdd244dd9b627c2ce49c5d7e78"
+    },
+    {
+      "file": "107_weathered_hemp_rope_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "b8ee652cc6451bc457b03ceec61720b324c4ae7d6b1be095a3e8a234728fabbb"
+    },
+    {
+      "file": "107_weathered_hemp_rope_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "bffc729ac7151e81c57d097b107ced3d5c3b389e4b56fca4ed26c7f9194bdf28"
+    }
+  ],
+  "source_sha256": "28ecedfd1bb3778b4ba714f6a91f5d87fec810edc3fcb928605f0ef666f7c378",
+  "prompt": "Use case: photorealistic-natural. Original hyperrealistic BASE COLOR game material for weathered HEMP ROPE, presented as a flattened repeating rope-surface trim rather than a photographed isolated rope. Entire square2048x2048 is filled edge-to-edge by closely packed continuous twisted hemp strands running vertically with natural diagonal helical fiber courses, warm desaturated tan, dusty gray-brown dirt in fine creases, scattered frayed fibers, slight irregular worn smoothing and dark water stains. No knots, rope ends, separate objects, floor/background, large gaps or blank space. Convincing handmade plant fiber microstructure; grounded postapocalyptic Fallout1-inspired real-world industrial material, not fantasy. Orthographic flat front material scan, neutral even diffuse color illumination, no highlights, directional shadows, perspective, borders, text, logos or collage; repeatable both axes for cylindrical UV wrapping."
+}

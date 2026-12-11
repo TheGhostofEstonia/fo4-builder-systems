@@ -1,0 +1,424 @@
+{
+  "schema": 1,
+  "plugin": "UPTTwoOnBill.esp",
+  "masters": [
+    "Fallout4.esm",
+    "UPTLastDelivery.esp"
+  ],
+  "quest": {
+    "editor_id": "UPTTwoOnBill",
+    "title": "Two on the Bill",
+    "priority": 75,
+    "type": 7,
+    "start_game_enabled": false,
+    "run_once": true
+  },
+  "aliases": [
+    {
+      "id": 0,
+      "name": "Player",
+      "optional": false,
+      "fill": {
+        "kind": "reference",
+        "form": 20
+      }
+    },
+    {
+      "id": 1,
+      "name": "Ward",
+      "optional": true,
+      "fill": {
+        "kind": "reference",
+        "form": 16779285
+      }
+    },
+    {
+      "id": 2,
+      "name": "Ivo",
+      "optional": true,
+      "fill": {
+        "kind": "reference",
+        "form": 16779281
+      }
+    }
+  ],
+  "props": [
+    {
+      "editor_id": "UPTTBRoster",
+      "local_id": 2112,
+      "type": "ACTI",
+      "name": "Read the third-run duty board",
+      "model": "SetDressing\\Construction\\Sawhorse01.nif",
+      "bounds": [
+        -60,
+        -12,
+        0,
+        60,
+        12,
+        48
+      ],
+      "placements": [
+        {
+          "editor_id": "UPTTBRosterRef",
+          "local_id": 2113,
+          "anchor": 310906,
+          "offset": [
+            350,
+            42,
+            4
+          ],
+          "alias": 3
+        }
+      ],
+      "outcome_start": {
+        "sources": [
+          {
+            "plugin": "UPTLastDelivery.esp",
+            "quest": "UPTLastDelivery",
+            "local_id": 2048
+          },
+          {
+            "plugin": "UPTReturnRun.esp",
+            "quest": "UPTReturnRun",
+            "local_id": 2048
+          }
+        ],
+        "branches": [
+          {
+            "when_done": [
+              100,
+              100
+            ],
+            "start_stage": 10
+          },
+          {
+            "when_done": [
+              110,
+              110
+            ],
+            "start_stage": 20
+          }
+        ],
+        "bind_speakers": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "editor_id": "UPTTBMedicine",
+      "local_id": 2114,
+      "type": "ACTI",
+      "name": "Match lot numbers on the clinic shipment",
+      "model": "SetDressing\\Suitcase\\Suitcase01.nif",
+      "bounds": [
+        -18,
+        -9,
+        0,
+        18,
+        9,
+        24
+      ],
+      "placements": [
+        {
+          "editor_id": "UPTTBMedicineRef",
+          "local_id": 2115,
+          "anchor": 310906,
+          "offset": [
+            380,
+            260,
+            5
+          ],
+          "alias": 4
+        }
+      ]
+    },
+    {
+      "editor_id": "UPTTBCargo",
+      "local_id": 2116,
+      "type": "ACTI",
+      "name": "Reserve a clinic berth on the freight rack",
+      "model": "SetDressing\\Construction\\Sawhorse01.nif",
+      "bounds": [
+        -60,
+        -12,
+        0,
+        60,
+        12,
+        48
+      ],
+      "placements": [
+        {
+          "editor_id": "UPTTBCargoRef",
+          "local_id": 2117,
+          "anchor": 310906,
+          "offset": [
+            -330,
+            410,
+            4
+          ],
+          "alias": 5
+        }
+      ]
+    },
+    {
+      "editor_id": "UPTTBRelease",
+      "local_id": 2118,
+      "type": "MISC",
+      "name": "Clinic stock release with two signatures",
+      "model": "Props\\Clipboard.nif",
+      "bounds": [
+        -6,
+        -10,
+        -1,
+        6,
+        10,
+        2
+      ],
+      "placements": []
+    },
+    {
+      "editor_id": "UPTTBBerth",
+      "local_id": 2120,
+      "type": "MISC",
+      "name": "Freight contract with one clinic berth reserved",
+      "model": "Props\\Clipboard.nif",
+      "bounds": [
+        -6,
+        -10,
+        -1,
+        6,
+        10,
+        2
+      ],
+      "placements": []
+    }
+  ],
+  "properties": [
+    {
+      "name": "Release",
+      "type": "Form",
+      "form": 33556550
+    },
+    {
+      "name": "Contract",
+      "type": "Form",
+      "form": 33556552
+    }
+  ],
+  "events": [
+    {
+      "alias": 4,
+      "requires_stage": 50,
+      "stage": 70,
+      "event": "OnActivate",
+      "player_only": true
+    },
+    {
+      "alias": 5,
+      "requires_stage": 60,
+      "stage": 80,
+      "event": "OnActivate",
+      "player_only": true
+    }
+  ],
+  "stages": [
+    {
+      "index": 10,
+      "log": "Ward has a job for the people who checked seal 41.",
+      "code": "SetActive()\nSetObjectiveDisplayed(10)"
+    },
+    {
+      "index": 20,
+      "log": "Ivo wants to turn the first return load into a regular contract.",
+      "code": "SetActive()\nSetObjectiveDisplayed(20)"
+    },
+    {
+      "index": 30,
+      "log": "Ward wants a night release that carries two signatures.",
+      "code": "SetObjectiveCompleted(10)\nSetObjectiveDisplayed(30)"
+    },
+    {
+      "index": 40,
+      "log": "Ivo wants to leave room for medicine on a paid market run.",
+      "code": "SetObjectiveCompleted(20)\nSetObjectiveDisplayed(40)"
+    },
+    {
+      "index": 50,
+      "log": "Ivo packed the bottles. He needs an independent lot check.",
+      "code": "SetObjectiveCompleted(30)\nSetObjectiveDisplayed(50)"
+    },
+    {
+      "index": 60,
+      "log": "Ward will sign if the clinic has a reserved berth.",
+      "code": "SetObjectiveCompleted(40)\nSetObjectiveDisplayed(60)"
+    },
+    {
+      "index": 70,
+      "log": "Both counts match lot 17. Ward can release the stock.",
+      "code": "SetObjectiveCompleted(50)\nSetObjectiveDisplayed(70)"
+    },
+    {
+      "index": 80,
+      "log": "One berth on the rack is marked for clinic use.",
+      "code": "SetObjectiveCompleted(60)\nSetObjectiveDisplayed(80)"
+    },
+    {
+      "index": 100,
+      "log": "Ward issued a stock release signed by two witnesses.",
+      "code": "SetObjectiveCompleted(70)\nGame.GetPlayer().AddItem(Release, 1)\nCompleteQuest()",
+      "complete": true
+    },
+    {
+      "index": 110,
+      "log": "Ivo booked the market freight and guaranteed room for medicine.",
+      "code": "SetObjectiveCompleted(80)\nGame.GetPlayer().AddItem(Contract, 1)\nCompleteQuest()",
+      "complete": true
+    }
+  ],
+  "objectives": [
+    {
+      "index": 10,
+      "text": "Ask Ward about the night release",
+      "targets": [
+        1
+      ]
+    },
+    {
+      "index": 20,
+      "text": "Ask Ivo about his market booking",
+      "targets": [
+        2
+      ]
+    },
+    {
+      "index": 30,
+      "text": "Ask Ivo to witness the lot check",
+      "targets": [
+        2
+      ]
+    },
+    {
+      "index": 40,
+      "text": "Ask Ward how much space the clinic needs",
+      "targets": [
+        1
+      ]
+    },
+    {
+      "index": 50,
+      "text": "Match the lot numbers on the clinic shipment",
+      "targets": [
+        4
+      ]
+    },
+    {
+      "index": 60,
+      "text": "Mark a clinic berth on the freight rack",
+      "targets": [
+        5
+      ]
+    },
+    {
+      "index": 70,
+      "text": "Have Ward file the two-signature release",
+      "targets": [
+        1
+      ]
+    },
+    {
+      "index": 80,
+      "text": "Take the reserved-berth contract to Ivo",
+      "targets": [
+        2
+      ]
+    }
+  ],
+  "conversations": [
+    {
+      "id": "Ward",
+      "alias": 1,
+      "nodes": [
+        {
+          "local_id": 2304,
+          "requires_stage": 10,
+          "title": "Ward's night release",
+          "text": "Ward turns the GAZ keys around her finger. \"Seal 41 came back with your signature and mine. Now I can let the night shift release medicine without waking me. Will you and Ivo check the first lot?\"",
+          "choices": [
+            {
+              "text": "Take the two-signature release job.",
+              "stage": 30
+            }
+          ]
+        },
+        {
+          "local_id": 2305,
+          "requires_stage": 40,
+          "title": "Ward's terms",
+          "text": "Ward measures a space with her hands. \"I left Ivo the keys, and you got his first crate home. He can sell the rest of the bed. Mark one berth for medicine before I put my name on his contract.\"",
+          "choices": [
+            {
+              "text": "Reserve the clinic berth.",
+              "stage": 60
+            }
+          ]
+        },
+        {
+          "local_id": 2306,
+          "requires_stage": 70,
+          "title": "Two signatures",
+          "text": "Ward checks Ivo's lot number against yours. \"Same lot. Two people who actually saw it. If anyone asks in the night, show them this release.\"",
+          "choices": [
+            {
+              "text": "File the stock release.",
+              "stage": 100
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Ivo",
+      "alias": 2,
+      "nodes": [
+        {
+          "local_id": 2307,
+          "requires_stage": 20,
+          "title": "Ivo's market booking",
+          "text": "Ivo lays the GAZ keys beside your freight voucher. \"That empty case you brought back paid the first inch of my debt. The market wants the whole bed tomorrow. Help me write a contract that leaves room for the clinic?\"",
+          "choices": [
+            {
+              "text": "Take the market freight contract.",
+              "stage": 40
+            }
+          ]
+        },
+        {
+          "local_id": 2308,
+          "requires_stage": 30,
+          "title": "A second pair of eyes",
+          "text": "Ivo taps the blank second line. \"Ward has the keys. You checked her seal, so she trusts the number. I packed these bottles. Read me the lot off the case and I'll put my own name to it.\"",
+          "choices": [
+            {
+              "text": "Check the lot on the clinic case.",
+              "stage": 50
+            }
+          ]
+        },
+        {
+          "local_id": 2309,
+          "requires_stage": 80,
+          "title": "Room for medicine",
+          "text": "Ivo crosses one berth off the market's copy. \"One space they haven't bought. If Ward has medicine to send, she can send it. Here, keep the signed copy.\"",
+          "choices": [
+            {
+              "text": "Countersign the freight contract.",
+              "stage": 110
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "instructions": "After The Return Run, read the third-run duty board outside the Sanctuary clinic receiving gate, then speak to the marked keyholder."
+}

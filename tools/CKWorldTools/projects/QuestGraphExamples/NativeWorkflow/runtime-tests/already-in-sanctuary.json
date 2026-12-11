@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "quest": "CKWTNativeWorkflow",
+  "requires": [
+    {
+      "path": "/stage",
+      "equals": 0
+    },
+    {
+      "path": "/completed",
+      "equals": false
+    },
+    {
+      "path": "/locations/127528/player_inside",
+      "equals": true
+    }
+  ],
+  "name": "Start while already in Sanctuary",
+  "steps": [
+    {
+      "label": "Start quest in Sanctuary",
+      "action": {
+        "kind": "set_stage",
+        "stage": 10
+      }
+    },
+    {
+      "label": "Immediate Elise objective",
+      "wait": [
+        {
+          "path": "/stage",
+          "equals": 20
+        }
+      ],
+      "timeout": 30
+    },
+    {
+      "label": "Talk objective visible",
+      "assert": [
+        {
+          "path": "/objectives/20/displayed",
+          "equals": true
+        },
+        {
+          "path": "/aliases/1/filled",
+          "equals": true
+        }
+      ]
+    }
+  ]
+}

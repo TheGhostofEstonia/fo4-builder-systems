@@ -1,0 +1,6 @@
+Publish this bundle with quest_native.py publish. Open Creation Kit > File > Data.
+Select CKWTPatternEscort.esp and Set as Active File, then OK.
+Character > Quest: search CKWTPatternEscort.
+Review stages, objectives, aliases and script properties. Save and reopen.
+Use quest_native.py verify to compare the saved plugin with expected-native.json.
+The test quest does not start automatically unless start_game_enabled is true.

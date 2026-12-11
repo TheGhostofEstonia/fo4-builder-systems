@@ -1,0 +1,137 @@
+
+Dump of file CreationKit.exe
+
+File Type: EXECUTABLE IMAGE
+
+  0000000141B1338C: 44 0F 29 40 88     movaps      xmmword ptr [rax-78h],xmm8
+  0000000141B13391: 44 0F 29 90 68 FF  movaps      xmmword ptr [rax+FFFFFFFFFFFFFF68h],xmm10
+                    FF FF
+  0000000141B13399: 44 0F 29 98 58 FF  movaps      xmmword ptr [rax+FFFFFFFFFFFFFF58h],xmm11
+                    FF FF
+  0000000141B133A1: 49 8B B1 A8 00 00  mov         rsi,qword ptr [r9+00000000000000A8h]
+                    00
+  0000000141B133A8: 48 85 F6           test        rsi,rsi
+  0000000141B133AB: 0F 85 E0 00 00 00  jne         0000000141B13491
+  0000000141B133B1: 0F 28 05 C8 3F 11  movaps      xmm0,xmmword ptr [0000000143C27380h] ; float=0
+                    02
+  0000000141B133B8: B8 7F 7F 00 00     mov         eax,7F7Fh
+  0000000141B133BD: 0F 29 85 E0 00 00  movaps      xmmword ptr [rbp+00000000000000E0h],xmm0
+                    00
+  0000000141B133C4: 48 8D B5 E0 00 00  lea         rsi,[rbp+00000000000000E0h]
+                    00
+  0000000141B133CB: 0F 29 85 10 01 00  movaps      xmmword ptr [rbp+0000000000000110h],xmm0
+                    00
+  0000000141B133D2: 0F 29 85 F0 00 00  movaps      xmmword ptr [rbp+00000000000000F0h],xmm0
+                    00
+  0000000141B133D9: 66 89 85 18 01 00  mov         word ptr [rbp+0000000000000118h],ax
+                    00
+  0000000141B133E0: C6 85 1A 01 00 00  mov         byte ptr [rbp+000000000000011Ah],0FFh
+                    FF
+  0000000141B133E7: C6 85 E9 00 00 00  mov         byte ptr [rbp+00000000000000E9h],5
+                    05
+  0000000141B133EE: C6 85 EB 00 00 00  mov         byte ptr [rbp+00000000000000EBh],5
+                    05
+  0000000141B133F5: C7 85 F8 00 00 00  mov         dword ptr [rbp+00000000000000F8h],0AAA00h
+                    00 AA 0A 00
+  0000000141B133FF: 0F 29 85 70 01 00  movaps      xmmword ptr [rbp+0000000000000170h],xmm0
+                    00
+  0000000141B13406: 0F 29 85 80 01 00  movaps      xmmword ptr [rbp+0000000000000180h],xmm0
+                    00
+  0000000141B1340D: 0F 29 85 90 01 00  movaps      xmmword ptr [rbp+0000000000000190h],xmm0
+                    00
+  0000000141B13414: 0F 29 85 00 01 00  movaps      xmmword ptr [rbp+0000000000000100h],xmm0
+                    00
+  0000000141B1341B: 0F 29 85 20 01 00  movaps      xmmword ptr [rbp+0000000000000120h],xmm0
+                    00
+  0000000141B13422: 0F 29 85 30 01 00  movaps      xmmword ptr [rbp+0000000000000130h],xmm0
+                    00
+  0000000141B13429: 0F 29 85 40 01 00  movaps      xmmword ptr [rbp+0000000000000140h],xmm0
+                    00
+  0000000141B13430: 0F 29 85 50 01 00  movaps      xmmword ptr [rbp+0000000000000150h],xmm0
+                    00
+  0000000141B13437: 0F 29 85 60 01 00  movaps      xmmword ptr [rbp+0000000000000160h],xmm0
+                    00
+  0000000141B1343E: 4D 85 C0           test        r8,r8
+  0000000141B13441: 74 1D              je          0000000141B13460
+  0000000141B13443: 41 0F BF 40 38     movsx       eax,word ptr [r8+38h]
+  0000000141B13448: C1 E0 10           shl         eax,10h
+  0000000141B1344B: 89 44 24 50        mov         dword ptr [rsp+50h],eax
+  0000000141B1344F: F3 0F 10 4C 24 50  movss       xmm1,dword ptr [rsp+50h]
+  0000000141B13455: 41 0F B6 40 3A     movzx       eax,byte ptr [r8+3Ah]
+  0000000141B1345A: 0F C6 C9 00        shufps      xmm1,xmm1,0
+  0000000141B1345E: EB 09              jmp         0000000141B13469
+  0000000141B13460: 0F 28 0D 09 41 11  movaps      xmm1,xmmword ptr [0000000143C27570h] ; float=3.40282e+38
+                    02
+  0000000141B13467: B0 FF              mov         al,0FFh
+  0000000141B13469: 41 0F 10 81 E0 00  movups      xmm0,xmmword ptr [r9+00000000000000E0h]
+                    00 00
+  0000000141B13471: 41 0F 5C 81 F0 00  subps       xmm0,xmmword ptr [r9+00000000000000F0h]
+                    00 00
+  0000000141B13479: 0F C6 C0 FF        shufps      xmm0,xmm0,0FFh
+  0000000141B1347D: 0F 59 05 FC 3F 11  mulps       xmm0,xmmword ptr [0000000143C27480h] ; float=0.5
+                    02
+  0000000141B13484: F3 0F 11 4F 34     movss       dword ptr [rdi+34h],xmm1
+  0000000141B13489: 88 47 1E           mov         byte ptr [rdi+1Eh],al
+  0000000141B1348C: F3 0F 11 47 40     movss       dword ptr [rdi+40h],xmm0
+  0000000141B13491: 4C 8B BD B8 05 00  mov         r15,qword ptr [rbp+00000000000005B8h]
+                    00
+  0000000141B13498: 0F 57 DB           xorps       xmm3,xmm3
+  0000000141B1349B: 4C 8B AD C8 05 00  mov         r13,qword ptr [rbp+00000000000005C8h]
+                    00
+  0000000141B134A2: 0F 57 D2           xorps       xmm2,xmm2
+  0000000141B134A5: 48 C7 47 28 00 00  mov         qword ptr [rdi+28h],0
+                    00 00
+  0000000141B134AD: 45 0F 57 DB        xorps       xmm11,xmm11
+  0000000141B134B1: 41 0F B6 81 91 00  movzx       eax,byte ptr [r9+0000000000000091h]
+                    00 00
+  0000000141B134B9: 45 0F 10 51 10     movups      xmm10,xmmword ptr [r9+10h]
+  0000000141B134BE: 08 47 31           or          byte ptr [rdi+31h],al
+  0000000141B134C1: 4D 8B 67 10        mov         r12,qword ptr [r15+10h]
+  0000000141B134C5: 4D 8B 4D 10        mov         r9,qword ptr [r13+10h]
+  0000000141B134C9: 4C 89 64 24 68     mov         qword ptr [rsp+68h],r12
+  0000000141B134CE: 4C 89 4C 24 70     mov         qword ptr [rsp+70h],r9
+  0000000141B134D3: F2 41 0F 10 44 24  movsd       xmm0,mmword ptr [r12+20h]
+                    20
+  0000000141B134DA: 66 0F 61 D8        punpcklwd   xmm3,xmm0
+  0000000141B134DE: 0F 29 5D C0        movaps      xmmword ptr [rbp-40h],xmm3
+  0000000141B134E2: F2 41 0F 10 41 20  movsd       xmm0,mmword ptr [r9+20h]
+  0000000141B134E8: 66 0F 61 D0        punpcklwd   xmm2,xmm0
+  0000000141B134EC: 0F 29 55 D0        movaps      xmmword ptr [rbp-30h],xmm2
+  0000000141B134F0: 41 0F 59 9E E0 00  mulps       xmm3,xmmword ptr [r14+00000000000000E0h]
+                    00 00
+  0000000141B134F8: 0F 29 5D C0        movaps      xmmword ptr [rbp-40h],xmm3
+  0000000141B134FC: 41 0F 59 96 F0 00  mulps       xmm2,xmmword ptr [r14+00000000000000F0h]
+                    00 00
+  0000000141B13504: 0F 29 55 D0        movaps      xmmword ptr [rbp-30h],xmm2
+  0000000141B13508: 41 8B 06           mov         eax,dword ptr [r14]
+  0000000141B1350B: 0F B6 4F 32        movzx       ecx,byte ptr [rdi+32h]
+  0000000141B1350F: 0F B6 D0           movzx       edx,al
+  0000000141B13512: 3A CA              cmp         cl,dl
+  0000000141B13514: 88 57 1C           mov         byte ptr [rdi+1Ch],dl
+  0000000141B13517: 44 8B C2           mov         r8d,edx
+  0000000141B1351A: 89 85 A8 05 00 00  mov         dword ptr [rbp+00000000000005A8h],eax
+  0000000141B13520: 44 0F 47 C1        cmova       r8d,ecx
+  0000000141B13524: B8 FF FF FF 7F     mov         eax,7FFFFFFFh
+  0000000141B13529: 44 88 47 32        mov         byte ptr [rdi+32h],r8b
+  0000000141B1352D: 49 8B 0F           mov         rcx,qword ptr [r15]
+  0000000141B13530: 41 8B 54 24 2C     mov         edx,dword ptr [r12+2Ch]
+  0000000141B13535: 45 8B 41 2C        mov         r8d,dword ptr [r9+2Ch]
+  0000000141B13539: 48 85 C9           test        rcx,rcx
+  0000000141B1353C: 74 08              je          0000000141B13546
+  0000000141B1353E: 8B 49 60           mov         ecx,dword ptr [rcx+60h]
+  0000000141B13541: 89 4D 90           mov         dword ptr [rbp-70h],ecx
+  0000000141B13544: EB 05              jmp         0000000141B1354B
+  0000000141B13546: 89 45 94           mov         dword ptr [rbp-6Ch],eax
+  0000000141B13549: 8B C8              mov         ecx,eax
+  0000000141B1354B: 4D 8B 55 00        mov         r10,qword ptr [r13]
+  0000000141B1354F: 4D 85 D2           test        r10,r10
+  0000000141B13552: 74 09              je          0000000141B1355D
+  0000000141B13554: 41 8B 42 60        mov         eax,dword ptr [r10+60h]
+  0000000141B13558: 89 45 98           mov         dword ptr [rbp-68h],eax
+  0000000141B1355B: EB 03              jmp         0000000141B13560
+  0000000141B1355D: 89 45 9C           mov         dword ptr [rbp-64h],eax
+  0000000141B13560: 0F
+
+  Summary
+
+     2F50000 .text

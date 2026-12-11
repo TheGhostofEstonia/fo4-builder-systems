@@ -1,0 +1,80 @@
+{
+  "id": "19",
+  "slug": "GAZ51_19_Oily_Grime",
+  "family": "stain",
+  "roughness_base": 0.38,
+  "relief_amplitude_m": 0.00012,
+  "physical_tile_size_m": 0.3,
+  "use": "Engine, axle hubs and greasy underbody",
+  "subject": "Dark brown-black old lubricating grease residue on industrial steel, irregular thin oily smears and dusty grease patches, very fine gritty dirt, mostly dark low contrast surface, no dramatic highlights, bolts or machinery.",
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "delivered_dimensions": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "prompt": "Use case: photorealistic-natural. Asset: one seamless square 2048x2048 basecolor texture for painting a vintage GAZ truck. Dark brown-black old lubricating grease residue on industrial steel, irregular thin oily smears and dusty grease patches, very fine gritty dirt, mostly dark low contrast surface, no dramatic highlights, bolts or machinery. Straight-on orthographic close surface scan, fills every edge, even flat neutral diffuse illumination, no directional shadows, no reflections or baked highlights, no perspective. No objects, truck shape, hardware, bolts, text, watermarks, borders or collage. Physically plausible detailed surface. Seamlessly repeatable edges. Color map only.",
+  "map_method": {
+    "method": "Material-aware artistic estimates, not measured PBR or photogrammetry.",
+    "normal_convention": "DirectX tangent normals: X right, Y down; BC5 RG with positive reconstructed Z.",
+    "height_range_m": [
+      -2.112683205268695e-06,
+      6.810477088947664e-07
+    ],
+    "normal_min_z": 0.9999876022338867,
+    "roughness_range": [
+      0.3799999952316284,
+      0.4451999366283417
+    ],
+    "specular_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ]
+  },
+  "runtime_files": [
+    {
+      "file": "gaz51_19_oily_grime_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "5020a4ebd42b543c99c3cff52b8ab7f22fc47e6fcedc975c2cf875049506ed4f"
+    },
+    {
+      "file": "gaz51_19_oily_grime_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "91edf77aca9fd9a39c8460ab14f85c72de1c15e8a1dd12389988fd7265328fd7"
+    },
+    {
+      "file": "gaz51_19_oily_grime_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "1ced1fb7d5a3127f269df6bdac480b712ba3d961ef7c5fa2a517869091078b54"
+    }
+  ]
+}

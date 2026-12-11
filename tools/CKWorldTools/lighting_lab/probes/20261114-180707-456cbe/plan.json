@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "cell": "0x800~CKWRoomAuthoringDemo.esp",
+  "sha256": "c0d65b73ec231814497a2835a2606f1db8e3c13999964af75198190e2d18c37e",
+  "before_sha256": "259bc8ca9e1f0f9f6849b15bda5ca7ef823488f67823855efc07f0460d13004a",
+  "dependencies": {
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\lighting_lab\\probes\\bakes\\20261114-180604-18e12f\\probe.json": "e2987d3d790861bb37acc4b19f68a6247830ee649b2d1b5bcc0bbe3d0282f1ea",
+    "C:\\Users\\taavi\\source\\fo4-roadmap-work\\UniformProbe.blend": "077ba08d2bad81ebb0f1003bec6e96a7bbed717c7a5d74ca9eb3384cc76d1829"
+  },
+  "game": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4",
+  "scope": "One uniform ambient probe per interior CELL. Not a spatial or reflection probe."
+}

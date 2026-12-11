@@ -1,0 +1,35 @@
+
+Dump of file CreationKit.exe
+
+File Type: EXECUTABLE IMAGE
+
+  0000000140902C0E: 0F B7 83 18 01 00  movzx       eax,word ptr [rbx+0000000000000118h]
+                    00
+  0000000140902C15: 48 8B CB           mov         rcx,rbx
+  0000000140902C18: 66 0F 6E C8        movd        xmm1,eax
+  0000000140902C1C: 0F 5B C9           cvtdq2ps    xmm1,xmm1
+  0000000140902C1F: F3 0F 59 0D B1 4E  mulss       xmm1,dword ptr [0000000142F97AD8h] ; float=0.01
+                    69 02
+  0000000140902C27: 48 8B 5C 24 40     mov         rbx,qword ptr [rsp+40h]
+  0000000140902C2C: 48 83 C4 30        add         rsp,30h
+  0000000140902C30: 5F                 pop         rdi
+  0000000140902C31: E9 D4 95 72 FF     jmp         000000014002C20A
+  0000000140902C36: 48 8B 07           mov         rax,qword ptr [rdi]
+  0000000140902C39: 80 78 26 2D        cmp         byte ptr [rax+26h],2Dh
+  0000000140902C3D: 75 19              jne         0000000140902C58
+  0000000140902C3F: 33 D2              xor         edx,edx
+  0000000140902C41: 48 8D 88 90 00 00  lea         rcx,[rax+0000000000000090h]
+                    00
+  0000000140902C48: 48 85 C0           test        rax,rax
+  0000000140902C4B: 48 0F 44 CA        cmove       rcx,rdx
+  0000000140902C4F: 48 8B 01           mov         rax,qword ptr [rcx]
+  0000000140902C52: FF 90 A8 00 00 00  call        qword ptr [rax+00000000000000A8h]
+  0000000140902C58: 48 8B 5C 24 40     mov         rbx,qword ptr [rsp+40h]
+  0000000140902C5D: 48 83 C4 30        add         rsp,30h
+  0000000140902C61: 5F                 pop         rdi
+  0000000140902C62: C3                 ret
+  0000000140902C63: CC                 int         3
+
+  Summary
+
+     2F50000 .text

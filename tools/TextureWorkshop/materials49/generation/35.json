@@ -1,0 +1,26 @@
+{
+  "id": "35",
+  "slug": "35_chain_mesh",
+  "prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. A regular interwoven diamond wire security mesh seen exactly front-on; alternate over-under crossings, dull galvanized wire and small rust freckles; every diamond gap is transparent. Palette: #7D8578,#ABB09A,#865A36. Use perfectly transparent true voids only in the described gaps; preserve solid surface and fringe alpha. Arrange surface features to repeat naturally at all image boundaries; no central focal object. ",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1f9a8-66ad-75c0-8519-1fdcc17837bc\\exec-962c2c2d-c340-4f6f-bede-ac75f5c2c138.png",
+  "saved_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials49\\artwork\\35.png",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "engine": "built-in image_gen.imagegen",
+  "native_artwork_unchanged": true,
+  "mode": "RGBA",
+  "alpha_range": [
+    0,
+    255
+  ],
+  "transparent_background_requested": true,
+  "review": "Wire geometry matches diamond mesh; transparent gaps require numeric alpha check and fringe review.",
+  "delivery_resolution": [
+    2048,
+    2048
+  ],
+  "resampling_required": true,
+  "sha256": "a7648c17d44d4be3039536d010e0bb0c4e6b0bec034be83dc1178ac8794307d6"
+}

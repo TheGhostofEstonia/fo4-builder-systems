@@ -1,0 +1,74 @@
+{
+  "before-mining": {
+    "raw": {
+      "Copper": 0,
+      "Lead": 0,
+      "Aluminum": 0
+    },
+    "refined": {
+      "Copper": 0,
+      "Lead": 0,
+      "Aluminum": 0
+    }
+  },
+  "after-pickup": {
+    "raw": {
+      "Copper": 1,
+      "Lead": 1,
+      "Aluminum": 1
+    },
+    "refined": {
+      "Copper": 0,
+      "Lead": 0,
+      "Aluminum": 0
+    }
+  },
+  "Aluminum": {
+    "raw": {
+      "Copper": 1,
+      "Lead": 1,
+      "Aluminum": 0
+    },
+    "refined": {
+      "Copper": 0,
+      "Lead": 0,
+      "Aluminum": 0
+    }
+  },
+  "Copper": {
+    "raw": {
+      "Copper": 0,
+      "Lead": 1,
+      "Aluminum": 0
+    },
+    "refined": {
+      "Copper": 0,
+      "Lead": 0,
+      "Aluminum": 0
+    }
+  },
+  "Lead": {
+    "raw": {
+      "Copper": 0,
+      "Lead": 0,
+      "Aluminum": 0
+    },
+    "refined": {
+      "Copper": 0,
+      "Lead": 0,
+      "Aluminum": 0
+    }
+  },
+  "out-of-ore": {
+    "raw": {
+      "Copper": 0,
+      "Lead": 0,
+      "Aluminum": 0
+    },
+    "refined": {
+      "Copper": 0,
+      "Lead": 0,
+      "Aluminum": 0
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "asset": "CKWMeshPaintDemo",
+  "source_blend": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\mesh_paint_demo\\builds\\20261028-153126-4a7791\\PaintSource.blend",
+  "source_sha256": "1b50f3d5558de0f6c5c6f353568209e045884312cd5038538bfb5ac95c051e82",
+  "layers": [
+    "Grass",
+    "Dry grass",
+    "Dark grass",
+    "Dirt",
+    "Dry soil",
+    "Mud",
+    "Rock",
+    "Dark rock",
+    "Sandstone",
+    "Gravel",
+    "Moss",
+    "Dark moss",
+    "Lichen",
+    "Sand",
+    "Clay"
+  ],
+  "resolution": 1024,
+  "units_per_meter": 70,
+  "model": "Meshes/CKWorldTools/MeshPaint/CKWMeshPaintDemo.nif",
+  "material": "Materials/CKWorldTools/MeshPaint/CKWMeshPaintDemo.bgsm",
+  "textures": [
+    "Textures/CKWorldTools/MeshPaint/CKWMeshPaintDemo/CKWMeshPaintDemo_d.dds",
+    "Textures/CKWorldTools/MeshPaint/CKWMeshPaintDemo/CKWMeshPaintDemo_n.dds",
+    "Textures/CKWorldTools/MeshPaint/CKWMeshPaintDemo/CKWMeshPaintDemo_s.dds"
+  ],
+  "files": {
+    "Textures/CKWorldTools/MeshPaint/CKWMeshPaintDemo/CKWMeshPaintDemo_d.DDS": {
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\mesh_paint_demo\\builds\\20261028-153126-4a7791\\Data\\Textures\\CKWorldTools\\MeshPaint\\CKWMeshPaintDemo\\CKWMeshPaintDemo_d.DDS",
+      "sha256": "9634bf925ee96cf5550c0ed2bb9196d40a0792fe97050096e0dbb14cede69b3f"
+    },
+    "Textures/CKWorldTools/MeshPaint/CKWMeshPaintDemo/CKWMeshPaintDemo_n.DDS": {
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\mesh_paint_demo\\builds\\20261028-153126-4a7791\\Data\\Textures\\CKWorldTools\\MeshPaint\\CKWMeshPaintDemo\\CKWMeshPaintDemo_n.DDS",
+      "sha256": "d3ac7824a9deff762274c96169f05bdd13578488edd64cdabe9f279caf3b15b3"
+    },
+    "Textures/CKWorldTools/MeshPaint/CKWMeshPaintDemo/CKWMeshPaintDemo_s.DDS": {
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\mesh_paint_demo\\builds\\20261028-153126-4a7791\\Data\\Textures\\CKWorldTools\\MeshPaint\\CKWMeshPaintDemo\\CKWMeshPaintDemo_s.DDS",
+      "sha256": "a519687309cbbd6526811220d782d8b5a91d34acdc9f762d6680c545991bbe50"
+    },
+    "Meshes/CKWorldTools/MeshPaint/CKWMeshPaintDemo.nif": {
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\mesh_paint_demo\\builds\\20261028-153126-4a7791\\Data\\Meshes\\CKWorldTools\\MeshPaint\\CKWMeshPaintDemo.nif",
+      "sha256": "72601eb2354cd3e866299cddc68119c78bb8b71fa6e4ca090bc9f50f12d7ee86"
+    },
+    "Materials/CKWorldTools/MeshPaint/CKWMeshPaintDemo.bgsm": {
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\mesh_paint_demo\\builds\\20261028-153126-4a7791\\Data\\Materials\\CKWorldTools\\MeshPaint\\CKWMeshPaintDemo.bgsm",
+      "sha256": "54aa17cc2b505dc8833ca92a5cc4693a773b111c52ea8f92a3cbba69e0c0abd0"
+    }
+  },
+  "collision_readback": true,
+  "gameplay_verified": false,
+  "native_ck_brush": false,
+  "build": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\mesh_paint_demo\\builds\\20261028-153126-4a7791",
+  "bounds": {
+    "min": [
+      -350,
+      -280,
+      -28
+    ],
+    "max": [
+      350,
+      280,
+      64
+    ]
+  }
+}

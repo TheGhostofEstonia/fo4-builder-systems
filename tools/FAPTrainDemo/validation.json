@@ -1,0 +1,42 @@
+{
+  "car": {
+    "sequences": [
+      "DoorClose",
+      "DoorOpen",
+      "WheelsFast",
+      "WheelsMedium",
+      "WheelsSlow",
+      "WheelsStop"
+    ],
+    "door_travel_m": 1.05,
+    "wheel_periods_s": {
+      "WheelsSlow": 0.8901179185171082,
+      "WheelsMedium": 0.4450589592585541,
+      "WheelsFast": 0.26703537555513246
+    },
+    "collision": "compressed mesh of the body shell, layer 2 (ANIMSTATIC), static body switched to keyframed by script",
+    "collision_triangles": 96,
+    "body_length_game_units": 840.0000610351562
+  },
+  "plugin": {
+    "records": 136,
+    "route_markers": 101,
+    "stations": 13,
+    "marker_radius_error_units": 0.0004485340141400229
+  },
+  "route": {
+    "markers": 101,
+    "travel_seconds": 139.03759594743866,
+    "lap_seconds_estimate": 217.03759594743866,
+    "note": "Estimate; TranslateTo chaining and turning limits change the real time"
+  },
+  "files": {
+    "CircularTrack.nif": "85a53db9607914c694e46240c2b8824b146c9b2b31170ff4b0ce9ca91b16f124",
+    "RestartControl.nif": "ac1d0d9df1c37ade3e70ccf1d8fc17245d81665f4812e556bcbc2f672cbb7392",
+    "Station.nif": "89628e1af33acd263be37c9d6a01676a0b98a23202c52a8ef84e891021c01802",
+    "Train.nif": "a4bb8ace91532e5a96461e78263c43f40c9b2feca2a683fce6ad106c8726d7b9",
+    "TrainCar.nif": "6c120e63ec25ddf3c3cdfdb5158119f9da629d21b89766eb5a38ed2f8f478b2a",
+    "TrainRouteDemo.nif": "f72842d96c5c7f9eaabf0e36938f50fd8be8f32dea97f938b50bbf9a3645a576"
+  },
+  "runtime_playback_verified": false
+}

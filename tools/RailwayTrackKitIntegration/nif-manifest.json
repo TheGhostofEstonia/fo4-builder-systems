@@ -1,0 +1,654 @@
+{
+  "status": "PASS",
+  "game": "FO4",
+  "units_per_meter": 70,
+  "length_game_units": 840.0,
+  "source_triangles": 1200090,
+  "render_shapes": [
+    {
+      "name": "RTK_AngledGuidePlates_80_00_000",
+      "vertices": 35532,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Guide_Polymer.bgsm"
+    },
+    {
+      "name": "RTK_AngledGuidePlates_80_00_001",
+      "vertices": 35706,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Guide_Polymer.bgsm"
+    },
+    {
+      "name": "RTK_AngledGuidePlates_80_00_002",
+      "vertices": 35682,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Guide_Polymer.bgsm"
+    },
+    {
+      "name": "RTK_AngledGuidePlates_80_00_003",
+      "vertices": 35720,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Guide_Polymer.bgsm"
+    },
+    {
+      "name": "RTK_AngledGuidePlates_80_00_004",
+      "vertices": 35674,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Guide_Polymer.bgsm"
+    },
+    {
+      "name": "RTK_AngledGuidePlates_80_00_005",
+      "vertices": 35638,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Guide_Polymer.bgsm"
+    },
+    {
+      "name": "RTK_AngledGuidePlates_80_00_006",
+      "vertices": 35736,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Guide_Polymer.bgsm"
+    },
+    {
+      "name": "RTK_AngledGuidePlates_80_00_007",
+      "vertices": 35700,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Guide_Polymer.bgsm"
+    },
+    {
+      "name": "RTK_AngledGuidePlates_80_00_008",
+      "vertices": 27582,
+      "triangles": 9280,
+      "material": "Materials\\RailwayTrackKit\\M_Guide_Polymer.bgsm"
+    },
+    {
+      "name": "RTK_BallastSupportBed_00_000",
+      "vertices": 40,
+      "triangles": 20,
+      "material": "Materials\\RailwayTrackKit\\M_Ballast_DarkMineral.bgsm"
+    },
+    {
+      "name": "RTK_CastSleeperIdentifiers_00_000",
+      "vertices": 8684,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_CastMark_Concrete.bgsm"
+    },
+    {
+      "name": "RTK_CastSleeperIdentifiers_00_001",
+      "vertices": 5240,
+      "triangles": 7200,
+      "material": "Materials\\RailwayTrackKit\\M_CastMark_Concrete.bgsm"
+    },
+    {
+      "name": "RTK_ElastomerPads_40_00_000",
+      "vertices": 35620,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Pad_Elastomer.bgsm"
+    },
+    {
+      "name": "RTK_ElastomerPads_40_00_001",
+      "vertices": 35638,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Pad_Elastomer.bgsm"
+    },
+    {
+      "name": "RTK_ElastomerPads_40_00_002",
+      "vertices": 35734,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Pad_Elastomer.bgsm"
+    },
+    {
+      "name": "RTK_ElastomerPads_40_00_003",
+      "vertices": 35670,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Pad_Elastomer.bgsm"
+    },
+    {
+      "name": "RTK_ElastomerPads_40_00_004",
+      "vertices": 35658,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Pad_Elastomer.bgsm"
+    },
+    {
+      "name": "RTK_ElastomerPads_40_00_005",
+      "vertices": 35856,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Pad_Elastomer.bgsm"
+    },
+    {
+      "name": "RTK_ElastomerPads_40_00_006",
+      "vertices": 35844,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Pad_Elastomer.bgsm"
+    },
+    {
+      "name": "RTK_ElastomerPads_40_00_007",
+      "vertices": 35642,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Pad_Elastomer.bgsm"
+    },
+    {
+      "name": "RTK_ElastomerPads_40_00_008",
+      "vertices": 35702,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Pad_Elastomer.bgsm"
+    },
+    {
+      "name": "RTK_ElastomerPads_40_00_009",
+      "vertices": 35622,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Pad_Elastomer.bgsm"
+    },
+    {
+      "name": "RTK_ElastomerPads_40_00_010",
+      "vertices": 35580,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Pad_Elastomer.bgsm"
+    },
+    {
+      "name": "RTK_ElastomerPads_40_00_011",
+      "vertices": 32384,
+      "triangles": 10880,
+      "material": "Materials\\RailwayTrackKit\\M_Pad_Elastomer.bgsm"
+    },
+    {
+      "name": "RTK_IndividualBallast_21568_00_000",
+      "vertices": 35958,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Ballast_GreyMineral.bgsm"
+    },
+    {
+      "name": "RTK_IndividualBallast_21568_00_001",
+      "vertices": 36000,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Ballast_GreyMineral.bgsm"
+    },
+    {
+      "name": "RTK_IndividualBallast_21568_00_002",
+      "vertices": 36000,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Ballast_GreyMineral.bgsm"
+    },
+    {
+      "name": "RTK_IndividualBallast_21568_00_003",
+      "vertices": 36000,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Ballast_GreyMineral.bgsm"
+    },
+    {
+      "name": "RTK_IndividualBallast_21568_00_004",
+      "vertices": 36000,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Ballast_GreyMineral.bgsm"
+    },
+    {
+      "name": "RTK_IndividualBallast_21568_00_005",
+      "vertices": 36000,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Ballast_GreyMineral.bgsm"
+    },
+    {
+      "name": "RTK_IndividualBallast_21568_00_006",
+      "vertices": 36000,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Ballast_GreyMineral.bgsm"
+    },
+    {
+      "name": "RTK_IndividualBallast_21568_00_007",
+      "vertices": 36000,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Ballast_GreyMineral.bgsm"
+    },
+    {
+      "name": "RTK_IndividualBallast_21568_00_008",
+      "vertices": 36000,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Ballast_GreyMineral.bgsm"
+    },
+    {
+      "name": "RTK_IndividualBallast_21568_00_009",
+      "vertices": 36000,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Ballast_GreyMineral.bgsm"
+    },
+    {
+      "name": "RTK_IndividualBallast_21568_00_010",
+      "vertices": 36000,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Ballast_GreyMineral.bgsm"
+    },
+    {
+      "name": "RTK_IndividualBallast_21568_00_011",
+      "vertices": 36000,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Ballast_GreyMineral.bgsm"
+    },
+    {
+      "name": "RTK_IndividualBallast_21568_00_012",
+      "vertices": 36000,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Ballast_GreyMineral.bgsm"
+    },
+    {
+      "name": "RTK_IndividualBallast_21568_00_013",
+      "vertices": 36000,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Ballast_GreyMineral.bgsm"
+    },
+    {
+      "name": "RTK_IndividualBallast_21568_00_014",
+      "vertices": 36000,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Ballast_GreyMineral.bgsm"
+    },
+    {
+      "name": "RTK_IndividualBallast_21568_00_015",
+      "vertices": 36000,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Ballast_GreyMineral.bgsm"
+    },
+    {
+      "name": "RTK_IndividualBallast_21568_00_016",
+      "vertices": 36000,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Ballast_GreyMineral.bgsm"
+    },
+    {
+      "name": "RTK_IndividualBallast_21568_00_017",
+      "vertices": 36000,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Ballast_GreyMineral.bgsm"
+    },
+    {
+      "name": "RTK_IndividualBallast_21568_00_018",
+      "vertices": 36000,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Ballast_GreyMineral.bgsm"
+    },
+    {
+      "name": "RTK_IndividualBallast_21568_00_019",
+      "vertices": 36000,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Ballast_GreyMineral.bgsm"
+    },
+    {
+      "name": "RTK_IndividualBallast_21568_00_020",
+      "vertices": 36000,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Ballast_GreyMineral.bgsm"
+    },
+    {
+      "name": "RTK_IndividualBallast_21568_00_021",
+      "vertices": 25716,
+      "triangles": 8572,
+      "material": "Materials\\RailwayTrackKit\\M_Ballast_GreyMineral.bgsm"
+    },
+    {
+      "name": "RTK_IndividualBallast_21568_01_000",
+      "vertices": 35991,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Ballast_LightMineral.bgsm"
+    },
+    {
+      "name": "RTK_IndividualBallast_21568_01_001",
+      "vertices": 36000,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Ballast_LightMineral.bgsm"
+    },
+    {
+      "name": "RTK_IndividualBallast_21568_01_002",
+      "vertices": 36000,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Ballast_LightMineral.bgsm"
+    },
+    {
+      "name": "RTK_IndividualBallast_21568_01_003",
+      "vertices": 36000,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Ballast_LightMineral.bgsm"
+    },
+    {
+      "name": "RTK_IndividualBallast_21568_01_004",
+      "vertices": 36000,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Ballast_LightMineral.bgsm"
+    },
+    {
+      "name": "RTK_IndividualBallast_21568_01_005",
+      "vertices": 36000,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Ballast_LightMineral.bgsm"
+    },
+    {
+      "name": "RTK_IndividualBallast_21568_01_006",
+      "vertices": 36000,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Ballast_LightMineral.bgsm"
+    },
+    {
+      "name": "RTK_IndividualBallast_21568_01_007",
+      "vertices": 36000,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Ballast_LightMineral.bgsm"
+    },
+    {
+      "name": "RTK_IndividualBallast_21568_01_008",
+      "vertices": 36000,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Ballast_LightMineral.bgsm"
+    },
+    {
+      "name": "RTK_IndividualBallast_21568_01_009",
+      "vertices": 36000,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Ballast_LightMineral.bgsm"
+    },
+    {
+      "name": "RTK_IndividualBallast_21568_01_010",
+      "vertices": 36000,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Ballast_LightMineral.bgsm"
+    },
+    {
+      "name": "RTK_IndividualBallast_21568_01_011",
+      "vertices": 36000,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Ballast_LightMineral.bgsm"
+    },
+    {
+      "name": "RTK_IndividualBallast_21568_01_012",
+      "vertices": 36000,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Ballast_LightMineral.bgsm"
+    },
+    {
+      "name": "RTK_IndividualBallast_21568_01_013",
+      "vertices": 14638,
+      "triangles": 4880,
+      "material": "Materials\\RailwayTrackKit\\M_Ballast_LightMineral.bgsm"
+    },
+    {
+      "name": "RTK_IndividualBallast_21568_02_000",
+      "vertices": 35987,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Ballast_DarkMineral.bgsm"
+    },
+    {
+      "name": "RTK_IndividualBallast_21568_02_001",
+      "vertices": 36000,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Ballast_DarkMineral.bgsm"
+    },
+    {
+      "name": "RTK_IndividualBallast_21568_02_002",
+      "vertices": 36000,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Ballast_DarkMineral.bgsm"
+    },
+    {
+      "name": "RTK_IndividualBallast_21568_02_003",
+      "vertices": 36000,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Ballast_DarkMineral.bgsm"
+    },
+    {
+      "name": "RTK_IndividualBallast_21568_02_004",
+      "vertices": 36000,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Ballast_DarkMineral.bgsm"
+    },
+    {
+      "name": "RTK_IndividualBallast_21568_02_005",
+      "vertices": 36000,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Ballast_DarkMineral.bgsm"
+    },
+    {
+      "name": "RTK_IndividualBallast_21568_02_006",
+      "vertices": 36000,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Ballast_DarkMineral.bgsm"
+    },
+    {
+      "name": "RTK_IndividualBallast_21568_02_007",
+      "vertices": 36000,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Ballast_DarkMineral.bgsm"
+    },
+    {
+      "name": "RTK_IndividualBallast_21568_02_008",
+      "vertices": 19914,
+      "triangles": 6640,
+      "material": "Materials\\RailwayTrackKit\\M_Ballast_DarkMineral.bgsm"
+    },
+    {
+      "name": "RTK_IndividualBallast_21568_03_000",
+      "vertices": 35998,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Ballast_WarmMineral.bgsm"
+    },
+    {
+      "name": "RTK_IndividualBallast_21568_03_001",
+      "vertices": 36000,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Ballast_WarmMineral.bgsm"
+    },
+    {
+      "name": "RTK_IndividualBallast_21568_03_002",
+      "vertices": 36000,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Ballast_WarmMineral.bgsm"
+    },
+    {
+      "name": "RTK_IndividualBallast_21568_03_003",
+      "vertices": 36000,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Ballast_WarmMineral.bgsm"
+    },
+    {
+      "name": "RTK_IndividualBallast_21568_03_004",
+      "vertices": 15198,
+      "triangles": 5066,
+      "material": "Materials\\RailwayTrackKit\\M_Ballast_WarmMineral.bgsm"
+    },
+    {
+      "name": "RTK_Rails_60E1_00_000",
+      "vertices": 3526,
+      "triangles": 6720,
+      "material": "Materials\\RailwayTrackKit\\M_Rail_TrafficPolished.bgsm"
+    },
+    {
+      "name": "RTK_Rails_60E1_01_000",
+      "vertices": 6677,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Rail_WebOxide.bgsm"
+    },
+    {
+      "name": "RTK_Rails_60E1_01_001",
+      "vertices": 6515,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Rail_WebOxide.bgsm"
+    },
+    {
+      "name": "RTK_Rails_60E1_01_002",
+      "vertices": 493,
+      "triangles": 432,
+      "material": "Materials\\RailwayTrackKit\\M_Rail_WebOxide.bgsm"
+    },
+    {
+      "name": "RTK_ScrewsAndWashers_80_00_000",
+      "vertices": 35823,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Screw_OxidisedSteel.bgsm"
+    },
+    {
+      "name": "RTK_ScrewsAndWashers_80_00_001",
+      "vertices": 35811,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Screw_OxidisedSteel.bgsm"
+    },
+    {
+      "name": "RTK_ScrewsAndWashers_80_00_002",
+      "vertices": 35902,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Screw_OxidisedSteel.bgsm"
+    },
+    {
+      "name": "RTK_ScrewsAndWashers_80_00_003",
+      "vertices": 35868,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Screw_OxidisedSteel.bgsm"
+    },
+    {
+      "name": "RTK_ScrewsAndWashers_80_00_004",
+      "vertices": 35913,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Screw_OxidisedSteel.bgsm"
+    },
+    {
+      "name": "RTK_ScrewsAndWashers_80_00_005",
+      "vertices": 35872,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Screw_OxidisedSteel.bgsm"
+    },
+    {
+      "name": "RTK_ScrewsAndWashers_80_00_006",
+      "vertices": 35922,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Screw_OxidisedSteel.bgsm"
+    },
+    {
+      "name": "RTK_ScrewsAndWashers_80_00_007",
+      "vertices": 35899,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Screw_OxidisedSteel.bgsm"
+    },
+    {
+      "name": "RTK_ScrewsAndWashers_80_00_008",
+      "vertices": 35928,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Screw_OxidisedSteel.bgsm"
+    },
+    {
+      "name": "RTK_ScrewsAndWashers_80_00_009",
+      "vertices": 35943,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Screw_OxidisedSteel.bgsm"
+    },
+    {
+      "name": "RTK_ScrewsAndWashers_80_00_010",
+      "vertices": 35956,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Screw_OxidisedSteel.bgsm"
+    },
+    {
+      "name": "RTK_ScrewsAndWashers_80_00_011",
+      "vertices": 35949,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Screw_OxidisedSteel.bgsm"
+    },
+    {
+      "name": "RTK_ScrewsAndWashers_80_00_012",
+      "vertices": 35928,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Screw_OxidisedSteel.bgsm"
+    },
+    {
+      "name": "RTK_ScrewsAndWashers_80_00_013",
+      "vertices": 25377,
+      "triangles": 8480,
+      "material": "Materials\\RailwayTrackKit\\M_Screw_OxidisedSteel.bgsm"
+    },
+    {
+      "name": "RTK_Sleepers_B70_20_00_000",
+      "vertices": 33904,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Sleeper_WeatheredConcrete.bgsm"
+    },
+    {
+      "name": "RTK_Sleepers_B70_20_00_001",
+      "vertices": 7410,
+      "triangles": 2640,
+      "material": "Materials\\RailwayTrackKit\\M_Sleeper_WeatheredConcrete.bgsm"
+    },
+    {
+      "name": "RTK_SpringClamps_80_00_000",
+      "vertices": 8782,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Clamp_OxidisedSpringSteel.bgsm"
+    },
+    {
+      "name": "RTK_SpringClamps_80_00_001",
+      "vertices": 8612,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Clamp_OxidisedSpringSteel.bgsm"
+    },
+    {
+      "name": "RTK_SpringClamps_80_00_002",
+      "vertices": 8846,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Clamp_OxidisedSpringSteel.bgsm"
+    },
+    {
+      "name": "RTK_SpringClamps_80_00_003",
+      "vertices": 8808,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Clamp_OxidisedSpringSteel.bgsm"
+    },
+    {
+      "name": "RTK_SpringClamps_80_00_004",
+      "vertices": 8600,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Clamp_OxidisedSpringSteel.bgsm"
+    },
+    {
+      "name": "RTK_SpringClamps_80_00_005",
+      "vertices": 8891,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Clamp_OxidisedSpringSteel.bgsm"
+    },
+    {
+      "name": "RTK_SpringClamps_80_00_006",
+      "vertices": 8801,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Clamp_OxidisedSpringSteel.bgsm"
+    },
+    {
+      "name": "RTK_SpringClamps_80_00_007",
+      "vertices": 8634,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Clamp_OxidisedSpringSteel.bgsm"
+    },
+    {
+      "name": "RTK_SpringClamps_80_00_008",
+      "vertices": 8903,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Clamp_OxidisedSpringSteel.bgsm"
+    },
+    {
+      "name": "RTK_SpringClamps_80_00_009",
+      "vertices": 8797,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Clamp_OxidisedSpringSteel.bgsm"
+    },
+    {
+      "name": "RTK_SpringClamps_80_00_010",
+      "vertices": 8680,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Clamp_OxidisedSpringSteel.bgsm"
+    },
+    {
+      "name": "RTK_SpringClamps_80_00_011",
+      "vertices": 8931,
+      "triangles": 12000,
+      "material": "Materials\\RailwayTrackKit\\M_Clamp_OxidisedSpringSteel.bgsm"
+    },
+    {
+      "name": "RTK_SpringClamps_80_00_012",
+      "vertices": 942,
+      "triangles": 1280,
+      "material": "Materials\\RailwayTrackKit\\M_Clamp_OxidisedSpringSteel.bgsm"
+    }
+  ],
+  "collision_triangles": 45812,
+  "collision": "Static layer 1 compressed Havok; rail, sleeper and bed surfaces; body ID 0",
+  "source_blend_unchanged": true
+}

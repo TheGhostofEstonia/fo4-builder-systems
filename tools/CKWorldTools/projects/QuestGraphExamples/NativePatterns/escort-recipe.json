@@ -1,0 +1,67 @@
+{
+  "kind": "escort",
+  "pattern": {
+    "id": "ShortWalk",
+    "alias": 1,
+    "destination": 310906,
+    "requires_stage": 10,
+    "stage": 100,
+    "fail_stage": 200,
+    "timeout_seconds": 60,
+    "arrival_distance": 128,
+    "speed": 0.5
+  },
+  "actors": [
+    {
+      "editor_id": "CKWTPEscortTraveler",
+      "name": "Traveler",
+      "local_id": 2064,
+      "alias": 1,
+      "base": 202810,
+      "anchor": 310906,
+      "offset": [
+        -384,
+        0,
+        0
+      ],
+      "friendly": true
+    }
+  ],
+  "stages": [
+    {
+      "index": 10,
+      "log": "Protect the traveler on the short walk.",
+      "code": "SetObjectiveDisplayed(10)\nSetActive()",
+      "start": true
+    },
+    {
+      "index": 100,
+      "log": "The traveler arrived alive.",
+      "code": "SetObjectiveCompleted(10)\nCompleteQuest()",
+      "complete": true
+    },
+    {
+      "index": 200,
+      "log": "The traveler died, could not reach the marker, or timed out.",
+      "code": "SetObjectiveFailed(10)\nStop()",
+      "fail": true
+    }
+  ],
+  "objectives": [
+    {
+      "index": 10,
+      "text": "Protect the traveler until arrival",
+      "targets": [
+        1
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "stage": 100,
+      "requires_stage": 10,
+      "caps": 50,
+      "xp": 25
+    }
+  ]
+}

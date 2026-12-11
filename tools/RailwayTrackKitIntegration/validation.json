@@ -1,0 +1,244 @@
+{
+  "checks": {
+    "installed_files_match": true,
+    "bgsm_texture_paths_resolve": true,
+    "thirty_dds_with_valid_formats_and_mips": true,
+    "diffuse_colour_matches_source_without_extra_gamma": true,
+    "nif_geometry_materials_static_collision": true,
+    "fo4_shader_flags_without_skyrim_receive_shadows_bit": true,
+    "fo4_own_emittance_enabled_for_static_materials": true,
+    "test_floor_has_native_collision": true,
+    "plugin_new_cell_static_placement_and_master": true
+  },
+  "runtime_play_tested": false,
+  "creation_kit_render_checked": true,
+  "creation_kit_scope": "Native isolated material-only test of identical NIF/DDS/BGSM assets; user cell and normal game not play-tested.",
+  "dds": [
+    {
+      "path": "Textures\\RailwayTrackKit\\rail_trafficpolished_d.dds",
+      "width": 1024,
+      "height": 1024,
+      "mip_count": 11,
+      "dxgi_format": 98
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\rail_trafficpolished_n.dds",
+      "width": 1024,
+      "height": 1024,
+      "mip_count": 11,
+      "dxgi_format": 83
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\rail_trafficpolished_s.dds",
+      "width": 1024,
+      "height": 1024,
+      "mip_count": 11,
+      "dxgi_format": 83
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\rail_weboxide_d.dds",
+      "width": 1024,
+      "height": 1024,
+      "mip_count": 11,
+      "dxgi_format": 98
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\rail_weboxide_n.dds",
+      "width": 1024,
+      "height": 1024,
+      "mip_count": 11,
+      "dxgi_format": 83
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\rail_weboxide_s.dds",
+      "width": 1024,
+      "height": 1024,
+      "mip_count": 11,
+      "dxgi_format": 83
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\sleeper_weatheredconcrete_d.dds",
+      "width": 1024,
+      "height": 1024,
+      "mip_count": 11,
+      "dxgi_format": 98
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\sleeper_weatheredconcrete_n.dds",
+      "width": 1024,
+      "height": 1024,
+      "mip_count": 11,
+      "dxgi_format": 83
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\sleeper_weatheredconcrete_s.dds",
+      "width": 1024,
+      "height": 1024,
+      "mip_count": 11,
+      "dxgi_format": 83
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\pad_elastomer_d.dds",
+      "width": 1024,
+      "height": 1024,
+      "mip_count": 11,
+      "dxgi_format": 98
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\pad_elastomer_n.dds",
+      "width": 1024,
+      "height": 1024,
+      "mip_count": 11,
+      "dxgi_format": 83
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\pad_elastomer_s.dds",
+      "width": 1024,
+      "height": 1024,
+      "mip_count": 11,
+      "dxgi_format": 83
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\guide_polymer_d.dds",
+      "width": 1024,
+      "height": 1024,
+      "mip_count": 11,
+      "dxgi_format": 98
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\guide_polymer_n.dds",
+      "width": 1024,
+      "height": 1024,
+      "mip_count": 11,
+      "dxgi_format": 83
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\guide_polymer_s.dds",
+      "width": 1024,
+      "height": 1024,
+      "mip_count": 11,
+      "dxgi_format": 83
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\ballast_greymineral_d.dds",
+      "width": 1024,
+      "height": 1024,
+      "mip_count": 11,
+      "dxgi_format": 98
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\ballast_greymineral_n.dds",
+      "width": 1024,
+      "height": 1024,
+      "mip_count": 11,
+      "dxgi_format": 83
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\ballast_greymineral_s.dds",
+      "width": 1024,
+      "height": 1024,
+      "mip_count": 11,
+      "dxgi_format": 83
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\ballast_lightmineral_d.dds",
+      "width": 1024,
+      "height": 1024,
+      "mip_count": 11,
+      "dxgi_format": 98
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\ballast_lightmineral_n.dds",
+      "width": 1024,
+      "height": 1024,
+      "mip_count": 11,
+      "dxgi_format": 83
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\ballast_lightmineral_s.dds",
+      "width": 1024,
+      "height": 1024,
+      "mip_count": 11,
+      "dxgi_format": 83
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\ballast_darkmineral_d.dds",
+      "width": 1024,
+      "height": 1024,
+      "mip_count": 11,
+      "dxgi_format": 98
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\ballast_darkmineral_n.dds",
+      "width": 1024,
+      "height": 1024,
+      "mip_count": 11,
+      "dxgi_format": 83
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\ballast_darkmineral_s.dds",
+      "width": 1024,
+      "height": 1024,
+      "mip_count": 11,
+      "dxgi_format": 83
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\ballast_warmmineral_d.dds",
+      "width": 1024,
+      "height": 1024,
+      "mip_count": 11,
+      "dxgi_format": 98
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\ballast_warmmineral_n.dds",
+      "width": 1024,
+      "height": 1024,
+      "mip_count": 11,
+      "dxgi_format": 83
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\ballast_warmmineral_s.dds",
+      "width": 1024,
+      "height": 1024,
+      "mip_count": 11,
+      "dxgi_format": 83
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\castmark_concrete_d.dds",
+      "width": 1024,
+      "height": 1024,
+      "mip_count": 11,
+      "dxgi_format": 98
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\castmark_concrete_n.dds",
+      "width": 1024,
+      "height": 1024,
+      "mip_count": 11,
+      "dxgi_format": 83
+    },
+    {
+      "path": "Textures\\RailwayTrackKit\\castmark_concrete_s.dds",
+      "width": 1024,
+      "height": 1024,
+      "mip_count": 11,
+      "dxgi_format": 83
+    }
+  ],
+  "nif": {
+    "render_shapes": 107,
+    "render_triangles": 1200090,
+    "collision_triangles": 45812,
+    "units_per_meter": 70,
+    "source_length_m": 12
+  },
+  "plugin": {
+    "file": "RTK_RailwayTrackTest.esp",
+    "cell": "RTKTrackTest01",
+    "static": "RTK_Track_StandardStraight12m",
+    "reference": "01000803",
+    "new_records": 10,
+    "existing_records_overridden": 0
+  },
+  "status": "PASS"
+}

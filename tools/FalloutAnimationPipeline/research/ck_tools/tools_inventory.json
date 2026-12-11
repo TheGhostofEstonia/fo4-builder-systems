@@ -1,0 +1,105 @@
+{
+  "created_local_date": "2026-10-21",
+  "method": "Local file reads, SHA256, shipped documentation and bounded FBX Converter /? CLI; no Creation Kit GUI execution or game testing",
+  "items": [
+    {
+      "id": "havok2fbx",
+      "path": "C:\\Users\\taavi\\Downloads\\havok2fbx_release_0.1a\\havok2fbx.exe",
+      "exists": true,
+      "size_bytes": 1890304,
+      "sha256": "16ad88460cfb9cab59ead5489e3824f772071a34a068e09a4b8d88b6214e5be5",
+      "version_evidence": "0.1a (shipped README)",
+      "role": "Imports Havok 2014-1-0 x32 skeleton/animation; exports FBX 2014.2.1"
+    },
+    {
+      "id": "fbx_converter",
+      "path": "C:\\Program Files\\Autodesk\\FBX\\FBX Converter\\2013.2\\bin\\FbxConverter.exe",
+      "exists": true,
+      "size_bytes": 7291784,
+      "sha256": "9c95a62dbcc378410445e1f6cd307a728aa59a9774230d2b0d9b5edbc6a75d98",
+      "version_evidence": "2013.2 (installation path/help)",
+      "role": "Normalizes FBX file versions; no HKX writer"
+    },
+    {
+      "id": "creation_kit",
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\CreationKit.exe",
+      "exists": true,
+      "size_bytes": 69017440,
+      "sha256": "222fd0aad949e76721d85c922ae508ada6816ba2f3e1fc11647c7239c24c2e13",
+      "version_evidence": "1.11.137.0 Windows FileVersion/ProductVersion",
+      "role": "Game records, idle/behavior linkage; no direct FBX conversion demonstrated"
+    },
+    {
+      "id": "elric",
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\Elric\\Elrich.exe",
+      "exists": true,
+      "size_bytes": 117088,
+      "sha256": "9fb0b32f8753ccf3741f0454f32c8fe6c93958ff03d55114df5a1392b9278657",
+      "version_evidence": null,
+      "role": "NIF and texture processor; shipped README does not describe standalone animation HKX writer"
+    },
+    {
+      "id": "f4ak_animation_preset",
+      "path": "C:\\Users\\taavi\\Downloads\\Fallout4_AnimationKit_v1-0-5-16694-1-0-5\\HCT_Presets\\F4Animation.hko",
+      "exists": true,
+      "size_bytes": 23153,
+      "sha256": "fac855f8ad3a292e29abcd50b2195170c0b794b1be1736fc9a0f16ef0dfaab9e",
+      "version_evidence": "1.0.5 kit",
+      "role": "HCT export configurations; game writer MSVC_AMD64 bytesInPointer8"
+    },
+    {
+      "id": "human_3rd_rig_definition",
+      "path": "C:\\Users\\taavi\\Downloads\\Fallout4_AnimationKit_v1-0-5-16694-1-0-5\\HCT_Presets\\FO4_Human_3rd_Rig.txt",
+      "exists": true,
+      "size_bytes": 1310,
+      "sha256": "8f5f5df83678fc6b5d838cf636b6784e5965045a1214f9910c1100addaa43d2e",
+      "version_evidence": "1.0.5 kit",
+      "role": "Exact expected third-person skeleton bone order"
+    },
+    {
+      "id": "human_1st_rig_definition",
+      "path": "C:\\Users\\taavi\\Downloads\\Fallout4_AnimationKit_v1-0-5-16694-1-0-5\\HCT_Presets\\FO4_Human_1st_Rig.txt",
+      "exists": true,
+      "size_bytes": 1300,
+      "sha256": "67b7120beba5d822bd7c5c360469e69ae9f020c585c13fb30556e86e098947c6",
+      "version_evidence": "1.0.5 kit",
+      "role": "Exact expected first-person skeleton bone order"
+    },
+    {
+      "id": "sample_weapon_unequip_fbx",
+      "path": "C:\\Users\\taavi\\Downloads\\Fallout4_AnimationKit_v1-0-5-16694-1-0-5\\FBX\\VanillaAnimations\\WPNUnequip_32.fbx",
+      "exists": true,
+      "size_bytes": 1832738,
+      "sha256": "e7d41ce494d5c046fc684d1b05980f10276ca741330c5fbac09cb3cb834ddfa6",
+      "version_evidence": "FBX 7.4 ASCII header",
+      "role": "Human sample animation suitable for converter smoke test, runtime validity untested"
+    },
+    {
+      "id": "sample_human_rig_fbx",
+      "path": "C:\\Users\\taavi\\Downloads\\Fallout4_AnimationKit_v1-0-5-16694-1-0-5\\FBX\\Human_Rig.FBX",
+      "exists": true,
+      "size_bytes": 32741706,
+      "sha256": "7364901ce45fab27a3b0c578d50154c2b6699a3c1a8217df1b1a5c1d6dc58ad8",
+      "version_evidence": "FBX 7.4 ASCII header",
+      "role": "Human rig/preview model reference"
+    },
+    {
+      "id": "sample_x32_skeleton_hkx",
+      "path": "C:\\Users\\taavi\\Downloads\\Fallout4_AnimationKit_v1-0-5-16694-1-0-5\\Tools\\havok2fbx_release_0.1a\\skeleton.hkx",
+      "exists": true,
+      "size_bytes": 8816,
+      "sha256": "d3d49e494dc95d6c654588909c84056bd1c5fd1348ca6c48b62c9f1ac2948086",
+      "version_evidence": "hk_2014.1.0-r1 ptr4 (header verified)",
+      "role": "32-bit human skeleton for havok2fbx reverse conversion only"
+    },
+    {
+      "id": "f4ak_guide",
+      "path": "C:\\Users\\taavi\\Downloads\\Fallout4_AnimationKit_v1-0-5-16694-1-0-5\\F4AK_AnimationGuide.pdf",
+      "exists": true,
+      "size_bytes": 309095,
+      "sha256": "f212b75ef92598626becf71b2126070b1ef0db9a9f623170687dc8bffff6a36e",
+      "version_evidence": "1.0.5",
+      "role": "Local primary workflow, rig order, annotations, legacy game test guidance"
+    }
+  ]
+}

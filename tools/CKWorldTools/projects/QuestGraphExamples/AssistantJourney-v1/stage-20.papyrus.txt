@@ -1,0 +1,11 @@
+; Quest-context fragment for CKWTAssistantJourney. Review and compile in CK.
+SetObjectiveCompleted(10, true)
+If GetStageDone(11)
+    SetObjectiveDisplayed(20, true)
+Else
+    If GetStageDone(12)
+        SetObjectiveDisplayed(30, true)
+    Else
+        SetObjectiveDisplayed(40, true)
+    EndIf
+EndIf

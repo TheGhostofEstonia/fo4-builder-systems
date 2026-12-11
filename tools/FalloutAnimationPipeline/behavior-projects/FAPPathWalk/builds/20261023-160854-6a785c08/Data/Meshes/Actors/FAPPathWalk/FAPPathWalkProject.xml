@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<hkpackfile classversion="11" contentsversion="hk_2014.1.0-r1">
+  <hksection name="__data__">
+    <hkobject name="#0000" class="hkRootLevelContainer" signature="0x2772c11e">
+      <hkparam name="namedVariants" numelements="1">
+        <hkobject>
+          <hkparam name="name">hkbProjectData</hkparam>
+          <hkparam name="className">hkbProjectData</hkparam>
+          <hkparam name="variant">#0002</hkparam>
+        </hkobject>
+      </hkparam>
+    </hkobject>
+    <hkobject class="hkbProjectStringData" name="#0001" signature="0xca08c2ba">
+      <hkparam name="animationFilenames" numelements="0" />
+      <hkparam name="behaviorFilenames" numelements="0" />
+      <hkparam name="characterFilenames" numelements="1">
+        <hkcstring>Characters\FAPPathWalkCharacter.hkx</hkcstring>
+      </hkparam>
+      <hkparam name="eventNames" numelements="0" />
+      <hkparam name="animationPath" />
+      <hkparam name="behaviorPath" />
+      <hkparam name="characterPath" />
+      <hkparam name="scriptsPath">\</hkparam>
+      <hkparam name="fullPathToSource" />
+    </hkobject>
+    <hkobject class="hkbProjectData" name="#0002" signature="0x363c1159">
+      <hkparam name="worldUpWS">(0 0 1 0)</hkparam>
+      <hkparam name="stringData">#0001</hkparam>
+      <hkparam name="defaultEventMode">2</hkparam>
+    </hkobject>
+  </hksection>
+</hkpackfile>

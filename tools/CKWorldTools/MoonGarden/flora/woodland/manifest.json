@@ -1,0 +1,256 @@
+{
+  "HyacinthoidesNonScripta": {
+    "common": "Common bluebell",
+    "nif": "MoonGarden/Flora/HyacinthoidesNonScripta.nif",
+    "bounds": [
+      [
+        -21.4,
+        -18.53,
+        -0.07
+      ],
+      [
+        22.14,
+        24.17,
+        24.56
+      ]
+    ],
+    "organGroups": [
+      "Leaf blades",
+      "Stalks",
+      "Tubular corollas",
+      "Sepals",
+      "Buds and anthers"
+    ],
+    "cmHigh": 35.1,
+    "drawCalls": 1,
+    "triangles": 12572
+  },
+  "PrimulaVulgaris": {
+    "common": "Primrose",
+    "nif": "MoonGarden/Flora/PrimulaVulgaris.nif",
+    "bounds": [
+      [
+        -10.82,
+        -14.63,
+        -0.08
+      ],
+      [
+        11.97,
+        14.65,
+        11.32
+      ]
+    ],
+    "organGroups": [
+      "Leaf blades",
+      "Stalks",
+      "Petals and tepals",
+      "Buds and anthers"
+    ],
+    "cmHigh": 16.2,
+    "drawCalls": 1,
+    "triangles": 9616
+  },
+  "ViolaOdorata": {
+    "common": "Sweet violet",
+    "nif": "MoonGarden/Flora/ViolaOdorata.nif",
+    "bounds": [
+      [
+        -13.56,
+        -11.94,
+        -0.06
+      ],
+      [
+        13.79,
+        11.16,
+        11.19
+      ]
+    ],
+    "organGroups": [
+      "Stalks",
+      "Heart-shaped leaves",
+      "Sepals",
+      "Petals and tepals",
+      "Buds and anthers"
+    ],
+    "cmHigh": 16.0,
+    "drawCalls": 1,
+    "triangles": 11688
+  },
+  "AnemoneNemorosa": {
+    "common": "Wood anemone",
+    "nif": "MoonGarden/Flora/AnemoneNemorosa.nif",
+    "bounds": [
+      [
+        -15.25,
+        -16.93,
+        -0.01
+      ],
+      [
+        14.48,
+        16.64,
+        16.02
+      ]
+    ],
+    "organGroups": [
+      "Stalks",
+      "Leaf blades",
+      "Petals and tepals",
+      "Buds and anthers"
+    ],
+    "cmHigh": 22.9,
+    "drawCalls": 1,
+    "triangles": 10580
+  },
+  "AlliumUrsinum": {
+    "common": "Wild garlic",
+    "nif": "MoonGarden/Flora/AlliumUrsinum.nif",
+    "bounds": [
+      [
+        -23.65,
+        -21.5,
+        -0.14
+      ],
+      [
+        25.86,
+        21.99,
+        28.57
+      ]
+    ],
+    "organGroups": [
+      "Stalks",
+      "Leaf blades",
+      "Petals and tepals",
+      "Buds and anthers"
+    ],
+    "cmHigh": 40.8,
+    "drawCalls": 1,
+    "triangles": 8844
+  },
+  "MyosotisScorpioides": {
+    "common": "Water forget-me-not",
+    "nif": "MoonGarden/Flora/MyosotisScorpioides.nif",
+    "bounds": [
+      [
+        -15.67,
+        -13.26,
+        -0.04
+      ],
+      [
+        15.62,
+        16.29,
+        20.46
+      ]
+    ],
+    "organGroups": [
+      "Stalks",
+      "Leaf blades",
+      "Petals and tepals",
+      "Buds and anthers"
+    ],
+    "cmHigh": 29.2,
+    "drawCalls": 1,
+    "triangles": 10892
+  },
+  "IrisPseudacorus": {
+    "common": "Yellow flag iris",
+    "nif": "MoonGarden/Flora/IrisPseudacorus.nif",
+    "bounds": [
+      [
+        -19.82,
+        -25.95,
+        -0.12
+      ],
+      [
+        17.52,
+        13.38,
+        76.51
+      ]
+    ],
+    "organGroups": [
+      "Leaf blades",
+      "Stalks",
+      "Buds and anthers",
+      "Reflexed yellow falls"
+    ],
+    "cmHigh": 109.3,
+    "drawCalls": 1,
+    "triangles": 7344
+  },
+  "FilipendulaUlmaria": {
+    "common": "Meadowsweet",
+    "nif": "MoonGarden/Flora/FilipendulaUlmaria.nif",
+    "bounds": [
+      [
+        -16.76,
+        -20.2,
+        -0.02
+      ],
+      [
+        13.8,
+        15.44,
+        65.92
+      ]
+    ],
+    "organGroups": [
+      "Stalks",
+      "Leaf blades",
+      "Small florets",
+      "Buds and anthers"
+    ],
+    "cmHigh": 94.2,
+    "drawCalls": 1,
+    "triangles": 25260
+  },
+  "DigitalisPurpurea": {
+    "common": "Foxglove",
+    "nif": "MoonGarden/Flora/DigitalisPurpurea.nif",
+    "bounds": [
+      [
+        -17.51,
+        -12.56,
+        -0.01
+      ],
+      [
+        12.75,
+        15.79,
+        74.19
+      ]
+    ],
+    "organGroups": [
+      "Leaf blades",
+      "Stalks",
+      "Tubular corollas",
+      "Sepals",
+      "Buds and anthers"
+    ],
+    "cmHigh": 106.0,
+    "drawCalls": 1,
+    "triangles": 13572
+  },
+  "DryopterisFilixMas": {
+    "common": "Male fern",
+    "nif": "MoonGarden/Flora/DryopterisFilixMas.nif",
+    "bounds": [
+      [
+        -28.62,
+        -30.78,
+        -0.07
+      ],
+      [
+        28.51,
+        23.58,
+        31.83
+      ]
+    ],
+    "organGroups": [
+      "Frond rachises",
+      "Pinna rachises",
+      "Paired fern pinnules",
+      "Leaf blades",
+      "Uncurling croziers"
+    ],
+    "cmHigh": 45.5,
+    "drawCalls": 1,
+    "triangles": 17448
+  }
+}

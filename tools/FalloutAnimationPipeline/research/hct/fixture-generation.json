@@ -1,0 +1,18 @@
+{
+  "blender": "5.2.2 LTS",
+  "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\research\\skeleton_backend\\WPNUnequip_2013_binary.fbx",
+  "renames": {
+    "Head": "HEAD",
+    "Spine1": "SPINE1",
+    "Spine2": "SPINE2",
+    "Weapon": "WEAPON"
+  },
+  "bones": 94,
+  "object": "Root",
+  "action": "Root|HavokAnimation|Base Layer",
+  "frames": [
+    1,
+    46
+  ],
+  "fps": 25.0
+}

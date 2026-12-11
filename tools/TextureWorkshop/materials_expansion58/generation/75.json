@@ -1,0 +1,12 @@
+{
+  "id": "75",
+  "prompt": "Use case: photorealistic-natural. Asset: square 2048x2048 game-material BASE COLOR texture. Subject: yellowed old polycarbonate protective sheet, the material unwrapped flat, edge-to-edge amber-cream translucent plastic color seen against neutral backing, subtle uneven clouding, tiny impact stress whitening marks, faint shallow scratches, minute grime and weathered polymer crazing. Flat continuous panel without frame or fasteners. Realistic protective material from a decayed mid-century industrial laboratory, grounded retrofuturistic Fallout 1 inspired muted palette, original. Orthographic straight-on macro material scan, no perspective. Precisely uniform neutral diffuse illumination; absolutely no window, room, object or environment visible behind or reflected in it, no shiny highlight or directional shading. No labels, border or watermark. Full square seamless texture field.",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1fe4d-dd85-79e0-8c07-8d55d483f507\\exec-ffd6587e-3bf0-436e-ac01-3cb3c2ef2791.png",
+  "engine": "built-in image_gen",
+  "review": "Visually inspected for material identity, flat fullframe composition and plausible microstructure. Artwork is not a measured scan.",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "saved_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials_expansion58\\artwork\\75.png"
+}

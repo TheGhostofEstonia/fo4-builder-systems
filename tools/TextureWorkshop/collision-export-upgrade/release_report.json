@@ -1,0 +1,11 @@
+{
+  "addon_version": "2.11.1",
+  "archive": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\collision-export-upgrade\\texture_workshop-2.11.1.zip",
+  "files": 112,
+  "sha256": "b04d981537b765f75752bc7348cc62daa189351a49ccee1118dd50e7445be8c8",
+  "installed_nif": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\000UPT\\001\\001.nif",
+  "installed_sha256": "3386cacd38fe7cbaaa21e05066b4b9a82ec1c9b214aecd7df2ccb836466c8f19",
+  "backup_bundle": "E:\\000BACKUP\\001_v003",
+  "runtime_verified": false,
+  "collision": "Automatic static triangle collision from the baked mesh"
+}

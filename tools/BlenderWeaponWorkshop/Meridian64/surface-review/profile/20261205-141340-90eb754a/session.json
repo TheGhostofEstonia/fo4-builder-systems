@@ -1,0 +1,58 @@
+{
+  "state": "restored",
+  "pid": null,
+  "cell": "UPTAssetTest",
+  "files": [
+    {
+      "path": "C:\\Users\\taavi\\Documents\\My Games\\Fallout4\\Fallout4.ini",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\Meridian64\\surface-review\\profile\\20261205-141340-90eb754a\\0.before",
+      "before_sha256": "3905daf4e9d4f8beef1017715d5e24b20c8ab1c24a1a16301f4876d9a9922d9d"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Documents\\My Games\\Fallout4\\Fallout4Custom.ini",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\Meridian64\\surface-review\\profile\\20261205-141340-90eb754a\\1.before",
+      "before_sha256": "115ca01b30416186c4d5d4df635ce56f8dd5eda63031c95151e89ba8c7ec25cf"
+    },
+    {
+      "path": "C:\\Users\\taavi\\Documents\\My Games\\Fallout4\\Fallout4Prefs.ini",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\Meridian64\\surface-review\\profile\\20261205-141340-90eb754a\\2.before",
+      "before_sha256": "60f2502ebbef70471dc356493880b7160850ed8ba5381b22631bbe14c19929c0"
+    },
+    {
+      "path": "C:\\Users\\taavi\\AppData\\Local\\Fallout4\\Plugins.txt",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\Meridian64\\surface-review\\profile\\20261205-141340-90eb754a\\3.before",
+      "before_sha256": "a1d6e3189f5de276635bffe85e351e2d99e1fefd3f4d5e1d7f03a3a30a0a4eb4"
+    },
+    {
+      "path": "C:\\Users\\taavi\\AppData\\Local\\Fallout4\\loadorder.txt",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\Meridian64\\surface-review\\profile\\20261205-141340-90eb754a\\4.before",
+      "before_sha256": "c227da8b5ef2cdfbf237520a73e4350b07259816bf36269bc1f47dd2a446ce3b"
+    }
+  ],
+  "started": 1796472820.6239371,
+  "journal": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\Meridian64\\surface-review\\profile\\20261205-141340-90eb754a\\session.json",
+  "runtime_verified": false,
+  "preflight": {
+    "game": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4",
+    "executable_exists": true,
+    "game_version": "1.11.240.0",
+    "running_game_pids": [],
+    "f4se_loader_installed": true,
+    "version_named_address_library_files": [
+      "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\F4SE\\Plugins\\version-1-11-240-0.bin"
+    ],
+    "test_launch": "Fallout4.exe directly; F4SE loader is not invoked",
+    "note": "Version-file inventory is diagnostic, not proof of mod compatibility. The test profile uses only explicitly selected plugins and their masters."
+  },
+  "plugin_selection": "ini-test-files",
+  "plugins": [
+    "Fallout4.esm",
+    "000UPT_AssetTest.esp",
+    "UPTW_Meridian64.esp",
+    "UPTW_Meridian64_Hall.esp",
+    "UPTW_VesperPrism.esp",
+    "UPTW_VesperPrism_Hall.esp"
+  ],
+  "settings": "C:\\Users\\taavi\\Documents\\My Games\\Fallout4",
+  "restored_at": 1796472917.9216065
+}

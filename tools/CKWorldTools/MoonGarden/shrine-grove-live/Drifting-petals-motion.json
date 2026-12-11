@@ -1,0 +1,135 @@
+{
+  "subject": "River",
+  "source": "Hydra GetNodeWorldTransform in the running Fallout 4 scene",
+  "samplesByNode": {
+    "West02 petal 01": 110,
+    "West02 petal 02": 110,
+    "West02 petal 03": 110,
+    "West02 petal 04": 110,
+    "West02 petal 05": 110,
+    "West02 petal 06": 110,
+    "West02 petal 07": 110,
+    "West02 petal 08": 110,
+    "West02 petal 09": 110,
+    "West02 petal 10": 110,
+    "West02 petal 11": 110,
+    "West02 petal 12": 110
+  },
+  "mostRepeatedPoseFraction": {
+    "West02 petal 01": 0.009,
+    "West02 petal 02": 0.009,
+    "West02 petal 03": 0.009,
+    "West02 petal 04": 0.027,
+    "West02 petal 05": 0.027,
+    "West02 petal 06": 0.027,
+    "West02 petal 07": 0.027,
+    "West02 petal 08": 0.018,
+    "West02 petal 09": 0.018,
+    "West02 petal 10": 0.027,
+    "West02 petal 11": 0.018,
+    "West02 petal 12": 0.009
+  },
+  "observedLandings": [
+    {
+      "node": "West02 petal 02",
+      "secondsFrom": 0.028992,
+      "touchdownBy": 0.227005,
+      "floatUntil": 11.901001,
+      "heightBeforeUnits": 4.415046000000004,
+      "downstreamUnits": 276.75952200000006,
+      "driftUnitsPerSecond": 23.707351107538503,
+      "floatMaxDeviationUnits": 0.08948599999999374
+    },
+    {
+      "node": "West02 petal 05",
+      "secondsFrom": 12.714996,
+      "touchdownBy": 15.682999,
+      "floatUntil": 22.925003,
+      "heightBeforeUnits": 70.509917,
+      "downstreamUnits": 169.55432100000007,
+      "driftUnitsPerSecond": 23.412624599489323,
+      "floatMaxDeviationUnits": 0.3547970000000049
+    },
+    {
+      "node": "West02 petal 06",
+      "secondsFrom": 0.595993,
+      "touchdownBy": 4.720001,
+      "floatUntil": 12.466995,
+      "heightBeforeUnits": 121.180743,
+      "downstreamUnits": 179.445923,
+      "driftUnitsPerSecond": 23.163297015590818,
+      "floatMaxDeviationUnits": 0.08408099999999763
+    },
+    {
+      "node": "West02 petal 09",
+      "secondsFrom": 15.149994,
+      "touchdownBy": 18.481995,
+      "floatUntil": 22.925003,
+      "heightBeforeUnits": 131.57876900000002,
+      "downstreamUnits": 95.51269500000012,
+      "driftUnitsPerSecond": 21.497304303751005,
+      "floatMaxDeviationUnits": 0.08710800000000063
+    },
+    {
+      "node": "West02 petal 11",
+      "secondsFrom": 8.927002,
+      "touchdownBy": 12.098999,
+      "floatUntil": 20.841003,
+      "heightBeforeUnits": 123.570667,
+      "downstreamUnits": 221.62011699999994,
+      "driftUnitsPerSecond": 25.351180004035676,
+      "floatMaxDeviationUnits": 0.0882609999999957
+    },
+    {
+      "node": "West02 petal 08",
+      "secondsFrom": 6.987991,
+      "touchdownBy": 10.371994,
+      "floatUntil": 18.880005,
+      "heightBeforeUnits": 143.571658,
+      "downstreamUnits": 219.51806699999997,
+      "driftUnitsPerSecond": 25.80133793903181,
+      "floatMaxDeviationUnits": 0.08879400000000004
+    },
+    {
+      "node": "West02 petal 03",
+      "secondsFrom": 18.289001,
+      "touchdownBy": 21.591995,
+      "floatUntil": 22.925003,
+      "heightBeforeUnits": 76.66224600000001,
+      "downstreamUnits": 26.410400999999865,
+      "driftUnitsPerSecond": 19.812635032947945,
+      "floatMaxDeviationUnits": 0.06602800000000286
+    },
+    {
+      "node": "West02 petal 07",
+      "secondsFrom": 0.839996,
+      "touchdownBy": 4.358002,
+      "floatUntil": 12.714996,
+      "heightBeforeUnits": 166.868228,
+      "downstreamUnits": 197.01135200000022,
+      "driftUnitsPerSecond": 23.574427838526653,
+      "floatMaxDeviationUnits": 0.08624299999999607
+    },
+    {
+      "node": "West02 petal 12",
+      "secondsFrom": 0.028992,
+      "touchdownBy": 0.839996,
+      "floatUntil": 11.901001,
+      "heightBeforeUnits": 34.130157000000004,
+      "downstreamUnits": 259.859009,
+      "driftUnitsPerSecond": 23.493254817261178,
+      "floatMaxDeviationUnits": 0.0902590000000032
+    },
+    {
+      "node": "West02 petal 01",
+      "secondsFrom": 0.028992,
+      "touchdownBy": 2.358994,
+      "floatUntil": 11.901001,
+      "heightBeforeUnits": 119.403491,
+      "downstreamUnits": 238.12780700000008,
+      "driftUnitsPerSecond": 24.95573593689462,
+      "floatMaxDeviationUnits": 0.08892000000000166
+    }
+  ],
+  "passed": true
+}

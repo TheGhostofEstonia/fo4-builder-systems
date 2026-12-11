@@ -1,0 +1,43 @@
+{
+  "speaker": "CKWTElise",
+  "requires_player_activation": true,
+  "on_end_sets_parent_stage": true,
+  "on_end_stage": "100",
+  "condition_lists": [
+    {
+      "id": 1454,
+      "rows": [
+        [
+          "Thank you.",
+          "",
+          "N",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": 4000,
+      "rows": [
+        [
+          "S",
+          "GetIsID",
+          "Actor: 'CKWTElise'",
+          "==",
+          "1.00"
+        ],
+        [
+          "S",
+          "GetStage",
+          "Quest: 'CKWTNativeWorkflow'",
+          "==",
+          "20.00"
+        ]
+      ]
+    },
+    {
+      "id": 6088,
+      "rows": []
+    }
+  ]
+}

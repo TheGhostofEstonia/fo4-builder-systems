@@ -1,0 +1,23 @@
+{
+  "id": "38",
+  "slug": "38_wind_sand",
+  "prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Fine wind-sorted tan dune sand with softly sinuous approximately horizontal ripple crests, sparse darker heavy-mineral grains in troughs and subtle irregular ripple spacing. Palette: #B5A078,#D0BC92,#8A7B5E. Opaque full-coverage material; no transparent background. Arrange surface features to repeat naturally at all image boundaries; no central focal object. ",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1f9a8-66ad-75c0-8519-1fdcc17837bc\\exec-9b38b0c6-5da6-4bf6-9a3c-d028c8ce11e5.png",
+  "saved_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials49\\artwork\\38.png",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "engine": "built-in image_gen.imagegen",
+  "native_artwork_unchanged": true,
+  "mode": "RGB",
+  "alpha_range": null,
+  "transparent_background_requested": false,
+  "review": "Accepted: restrained horizontal sinuous ripples and natural fine sand grains; some residual ripple shading remains in albedo.",
+  "delivery_resolution": [
+    2048,
+    2048
+  ],
+  "resampling_required": true,
+  "sha256": "1821ad2b321f7e9d09e2932564d86d5cae3e54eef03b7e911013dc061d9e015b"
+}

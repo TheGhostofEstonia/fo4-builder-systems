@@ -1,0 +1,24 @@
+{
+  "binary": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\CreationKit.exe",
+  "search": "ASCII strings containing specific command names; no code or execution inference",
+  "strings": [
+    "-GeneratePreVisData",
+    "Could not parse command line properly.  Should be -GeneratePreVisData:<ESMFilename> [clean,filtered] [all,main,ints,other] [currentset(1-totalsetcount)] [totalsetcount]",
+    "Potential double-load. Object already has 3D but queued reference has 3D cloned.",
+    "Non-editable form id managed by the editor. These are provided for user information only.",
+    "Close masterfile & plugins. Useful for letting CreationKit save to a plugin that is also loaded in-game. See also HotLoadPlugin. [Caution: Use at own risk! Gameplay and new savegames may be unstable.]",
+    "HotLoadPlugin",
+    "Invalid owner file during creation of face customization texture. This will cause invalid filenames on the material until it is saved to a plugin. Re-edit actor after saving to file to be sure data is valid.",
+    "This operation will delete all navmeshes in this region, including those that are not auto-generated (cells flagged as 'Hand-edited' will still be preserved.)",
+    "There is no Off-load peripheral associated to the Document",
+    "Failed to off-load one or more objects",
+    "There is no Off-load peripheral associated to the Document",
+    "Failed to off-load one or more objects",
+    "Save plugin, then hot-load it into game on PC (Ctrl-Shift-S)",
+    "Save plugin, then hot-load it into game on XB1 (Ctrl-Shift-X)",
+    "Save plugin, then hot-load it into game on PS4 (Ctrl-Shift-P)",
+    ".?AVICommandLineHandler@@",
+    ".?AVMemoryTraceWriteCommandLineHandler@?A0x85e4f1e2@@",
+    "GetCommandLineA"
+  ]
+}

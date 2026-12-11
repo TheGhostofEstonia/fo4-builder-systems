@@ -1,0 +1,41 @@
+{
+  "status": "asset_build_and_readback_passed",
+  "manifest": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\mesh_paint_demo\\builds\\20261028-153318-86b005\\manifest.json",
+  "demo": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\mesh_paint_demo\\demo\\MeshPaintDemo.blend",
+  "preview": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\mesh_paint_demo\\demo\\BakedPreview.png",
+  "checks": {
+    "fifteen_layers": true,
+    "normalized_masks": true,
+    "smooth_mixed_vertices": true,
+    "back_wall_not_painted": true,
+    "stroke_snapshot_restore": true,
+    "restore_original": true,
+    "original_unchanged_after_export": true,
+    "nif_material_path": true,
+    "nif_geometry_uv_readback": true,
+    "collision_readback": true,
+    "bgsm_readback": true,
+    "dds_preview_render": true,
+    "saved_source_fresh_process": true,
+    "dds_color_variation": true,
+    "interactive_operator_api_smoke": true,
+    "dds_format_mip_tests": true,
+    "publish_rollback_edit_guard_test": true,
+    "installed_file_hashes": true,
+    "existing_bridge_launcher_animation_lab_preserved": true,
+    "preview_visually_reviewed": true
+  },
+  "native_ck_brush": false,
+  "interactive_brush_manually_verified": false,
+  "gameplay_verified": false,
+  "source_sha256": "2ebc3e0bb891d7038459e8f4ffdd78c8cc673888a9ec1bb1401706cc303136f1",
+  "installation": {
+    "receipt": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\mesh_paint_demo\\install-history\\20261028-153518-f2ea1d17\\receipt.json",
+    "plugin": "CKWMeshPaintDemo.esp"
+  },
+  "preserved_sha256": {
+    "CKPEPlugins/CKWorldTools.dll": "5bae9c0111a528c516eb7ea0847546b1889849941ce07c8f4359ef88a3909cb5",
+    "CKWorldTools.exe": "600cace8e5f35b0e677ed8fd09cd52f50e12b6a6ea4e2692961a32552dc87a49",
+    "Data/FAPAnimationLab.esp": "97e9fed14b5932d395031b42cd46b2f581edb8d69aee5b2b3a4ece8607ed42d9"
+  }
+}

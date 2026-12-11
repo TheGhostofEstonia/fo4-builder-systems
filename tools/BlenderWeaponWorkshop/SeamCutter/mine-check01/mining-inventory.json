@@ -1,0 +1,45 @@
+{
+  "instance": "155600-01DD8493FDFA4F0C",
+  "columns": [
+    "Copper",
+    "Lead",
+    "Aluminum"
+  ],
+  "samples": {
+    "initial": [
+      0,
+      0,
+      0
+    ],
+    "interrupted": [
+      0,
+      0,
+      0
+    ],
+    "copper": [
+      0,
+      0,
+      0
+    ],
+    "lead": [
+      0,
+      0,
+      0
+    ],
+    "aluminum": [
+      0,
+      0,
+      0
+    ],
+    "exhausted": [
+      0,
+      0,
+      0
+    ],
+    "repeat": [
+      0,
+      0,
+      0
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "103",
+  "prompt": "Use case: photorealistic-natural. Original square 2048x2048 game-material texture for AGED RED NEON TUBING on a blackened industrial sign backplate. Several evenly spaced horizontal continuous serpentine red glass tubes form parallel lanes joined by neat rounded U bends, repeating modular material pattern with no lettering or symbols. Scarlet-red luminous tube cores are sharply separated from black inactive backplate, darkened tube ends and small dull porcelain clips. Fine grime, weathering and red glass variation. Hyperrealistic grounded Fallout 1-inspired retro-industrial technology. Exact front orthographic view, whole frame occupied by repeatable panel surface, no outside frame. Color and emissive-core information only: NO bloom, NO red cast-light halo on backplate, NO lens glare, NO reflections, NO dramatic shadows, NO vignette, NO perspective, text, logos or borders. Tubes should be continuous coherent glass conduits, not painted stripes.",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1fe4e-118c-7283-882e-c6a8db0e08f3\\exec-88af982c-6cb6-4a0d-9319-15a967b9b03b.png",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "engine": "built-in image_gen",
+  "review": "Inspected: clearly segmented red neon tube lanes on blackened metal with ceramic clips. Distinct motif panel rather than seamless general-purpose fill; small generated contact shadows remain.",
+  "artwork_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials_expansion58\\artwork\\103.png",
+  "sha256": "527cb8179a93dc75fc670f8ee2080645199e31b1ffe84c5601be491d34f3a14a",
+  "built_in_tool": true
+}

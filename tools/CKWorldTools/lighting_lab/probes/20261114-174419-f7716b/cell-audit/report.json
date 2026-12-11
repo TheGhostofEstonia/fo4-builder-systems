@@ -1,0 +1,2482 @@
+{
+  "schema": 1,
+  "created": "2026-11-14T17:44:28+0200",
+  "cell": {
+    "key": "ckwroomauthoringdemo.esp|000800",
+    "plugin": "ckwroomauthoringdemo.esp",
+    "file_form_id": "01000800",
+    "editor_id": "CKWRoomAuthoringDemo",
+    "signature": "CELL",
+    "deleted": false,
+    "interior": true
+  },
+  "override_chain": [
+    {
+      "key": "ckwroomauthoringdemo.esp|000800",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "01000800",
+      "editor_id": "CKWRoomAuthoringDemo",
+      "signature": "CELL",
+      "deleted": false
+    }
+  ],
+  "load_order": [
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\fallout4.esm",
+      "sha256": "a3fa1e66d75f80f33f864bf471d25b27f48c1cdbb97acb55c4df83b64ccee1d9",
+      "size": 330776576
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\dlcrobot.esm",
+      "sha256": "465b904603caf18cdde9f721f82cd82b6414f2d33b4f5275f19e7ea455bf641e",
+      "size": 8011568
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\dlcworkshop01.esm",
+      "sha256": "9e645faa8620b5e2dd642ef9a3d9415c8e441e0dc4387af5ba597c8a85aa99b0",
+      "size": 633612
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\dlccoast.esm",
+      "sha256": "b8817779595f3576f6268e46b8295c85bc682d1c60c199191b5600cf5941680a",
+      "size": 74565260
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\dlcworkshop02.esm",
+      "sha256": "9e907c7429da3d7c04403cf2d48bb920526d072b1e135ab2e8a4cdddde42e518",
+      "size": 677786
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\dlcworkshop03.esm",
+      "sha256": "08ece321cc224a48164342d258edf14e4640444efe56de900f4f932282368b06",
+      "size": 2971385
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\dlcnukaworld.esm",
+      "sha256": "8adb27458d10b1f09c5cd5c564af995a9d5a2e45b664418445b8063d3c8f7fb9",
+      "size": 64313805
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\ccbgsfo4044-hellfirepowerarmor.esl",
+      "sha256": "f386ee0f3633415165f1129b1aacb81a6ad2aa735f5554cbe810a064482c17ac",
+      "size": 431598
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\ccbgsfo4115-x02.esl",
+      "sha256": "5245fba737bb7a93d6500762f02549da8078a472d2edc8d0d5859c9458586f23",
+      "size": 642983
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\ccbgsfo4116-heavyflamer.esl",
+      "sha256": "9b77b87d39fbec64a4058b6d9d9a59ddcdcaeca78799727a6c46ccd899389c7f",
+      "size": 49140
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\ccbgsfo4110-ws_enclave.esl",
+      "sha256": "fb96295ac76b65feb8e18305ae969e0e38687d33b4984691ebaf8ea3f735e443",
+      "size": 11033
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\ccbgsfo4096-as_enclave.esl",
+      "sha256": "97921c8405f55c780e6a1f1149c3ff36b4e194a2a1bd1532cb1b164120334007",
+      "size": 3898
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\ccfsvfo4007-halloween.esl",
+      "sha256": "5701b687ce4408ca614943c93882f574bacfb192aaa31c13ea51a6d2494ffda4",
+      "size": 292217
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\ccbgsfo4046-tescan.esl",
+      "sha256": "e783bbf22fdd09ca13ef838de3acf95e279e1bb090ef5d2f39393e4848b034cf",
+      "size": 459992
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\ccsbjfo4003-grenade.esl",
+      "sha256": "67ae9ebbbd1958c426fb42e8771b2b459ce29917b0e96f2eba95e8fa0d85511c",
+      "size": 596786
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\ccotmfo4001-remnants.esl",
+      "sha256": "fbc2ab71d013db45041bd56fb04653fb94d417901fda8d775f31437270060a1c",
+      "size": 695297
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\unofficial fallout 4 patch.esp",
+      "sha256": "3814c2f64f2df27d3fa389c8e7d6f6431ef463de72e7c85fe94524e54faab658",
+      "size": 14745400
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\xdi.esm",
+      "sha256": "af53392e77a0a9988af9066b3b5bfc6076ebda07f24eac954be613347a37b4b5",
+      "size": 580
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\startmeup.esp",
+      "sha256": "ed54e4f5dbe9c653228fa5e36cadfcba7fe19a88db09fa5596e0891ab31100be",
+      "size": 1462311
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\startmeupshaundefaultappearance.esp",
+      "sha256": "a0b1c2cfe7f0e6a9887074c75c2bdb833668cc31314ddc283b4977d1bf427a5e",
+      "size": 3945
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\discretefemaleskeleton.esp",
+      "sha256": "52094b4994cd089f70c1da482764e54f313d8a6e1a83c7ac11e0356a3e639c25",
+      "size": 158015
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\fapanimationlab.esp",
+      "sha256": "97e9fed14b5932d395031b42cd46b2f581edb8d69aee5b2b3a4ece8607ed42d9",
+      "size": 10107
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\faptraindemo.esp",
+      "sha256": "e3a42614b5dc81c997371ba38fcde94429ec0e60b178eb9d994f3554b3d90e56",
+      "size": 14073
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\ckwblenddemo.esp",
+      "sha256": "b00a6b642de2e49ffe838d9f1666be02ee1ebe5890007c1eee68dbd8a1b3d939",
+      "size": 1190
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\ckwheightdemo.esp",
+      "sha256": "0833ee4860b9c1079857e621e67ee4a4d7091077f7638cfd8bdff0fb41dc2974",
+      "size": 32089
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\ckwmeshdemo.esp",
+      "sha256": "0565e563d8b9136b06f38b02974dd00981498a42b43314152777818e301b6201",
+      "size": 7629
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\fapobj_fapmetro.esp",
+      "sha256": "aa7d75ea77b764680e8c6f20fd7989bfa147083c9603cda5e19bc464473c86b3",
+      "size": 8249
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\000safehaven.esp",
+      "sha256": "dff8363e6902fcfd3dd2a6019693ac47468f93e6ad925333a51289cabc86d816",
+      "size": 146919
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\ckwlightinglab.esp",
+      "sha256": "2134b51e0f1e26153fe88007793eee4c7f59c28b407616046ff22ed4e337f378",
+      "size": 8453
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\ckwroomauthoringdemo.esp",
+      "sha256": "3e1fbf03982852db95c202407d10351713bc88c7436b1b87943a74e76eeb343d",
+      "size": 9610
+    }
+  ],
+  "links": {
+    "LTMP": {
+      "key": "fallout4.esm|0300E2",
+      "chain": [
+        {
+          "key": "fallout4.esm|0300E2",
+          "plugin": "fallout4.esm",
+          "file_form_id": "000300E2",
+          "editor_id": "DefaultLightingTemplate",
+          "signature": "LGTM",
+          "deleted": false
+        }
+      ]
+    },
+    "XCIM": {
+      "key": "fallout4.esm|0016C4",
+      "chain": [
+        {
+          "key": "fallout4.esm|0016C4",
+          "plugin": "fallout4.esm",
+          "file_form_id": "000016C4",
+          "editor_id": "DefaultImageSpaceF4",
+          "signature": "IMGS",
+          "deleted": false
+        }
+      ]
+    },
+    "XGDR": {
+      "key": null,
+      "chain": []
+    },
+    "XCCM": {
+      "key": null,
+      "chain": []
+    }
+  },
+  "inheritance_mask": "000004E0",
+  "effective_lighting": {
+    "ambient_rgb": {
+      "value": [
+        28,
+        30,
+        34
+      ],
+      "plugin": "ckwroomauthoringdemo.esp",
+      "subrecord": "XCLL",
+      "inherited": false,
+      "byte_offset": 0
+    },
+    "directional_rgb": {
+      "value": [
+        80,
+        84,
+        90
+      ],
+      "plugin": "ckwroomauthoringdemo.esp",
+      "subrecord": "XCLL",
+      "inherited": false,
+      "byte_offset": 4
+    },
+    "fog_near_rgb": {
+      "value": [
+        75,
+        99,
+        97
+      ],
+      "plugin": "ckwroomauthoringdemo.esp",
+      "subrecord": "XCLL",
+      "inherited": false,
+      "byte_offset": 8
+    },
+    "fog_near": {
+      "value": 2000.0,
+      "plugin": "ckwroomauthoringdemo.esp",
+      "subrecord": "XCLL",
+      "inherited": false,
+      "byte_offset": 12
+    },
+    "fog_far": {
+      "value": 12000.0,
+      "plugin": "ckwroomauthoringdemo.esp",
+      "subrecord": "XCLL",
+      "inherited": false,
+      "byte_offset": 16
+    },
+    "direction_xy": {
+      "value": 0,
+      "plugin": "fallout4.esm",
+      "subrecord": "DATA",
+      "inherited": true,
+      "byte_offset": 20
+    },
+    "direction_z": {
+      "value": 90,
+      "plugin": "fallout4.esm",
+      "subrecord": "DATA",
+      "inherited": true,
+      "byte_offset": 24
+    },
+    "directional_fade": {
+      "value": 0.0,
+      "plugin": "fallout4.esm",
+      "subrecord": "DATA",
+      "inherited": true,
+      "byte_offset": 28
+    },
+    "fog_clip": {
+      "value": 12000.0,
+      "plugin": "fallout4.esm",
+      "subrecord": "DATA",
+      "inherited": true,
+      "byte_offset": 32
+    },
+    "fog_power": {
+      "value": 0.699999988079071,
+      "plugin": "ckwroomauthoringdemo.esp",
+      "subrecord": "XCLL",
+      "inherited": false,
+      "byte_offset": 36
+    },
+    "fog_far_rgb": {
+      "value": [
+        99,
+        95,
+        75
+      ],
+      "plugin": "ckwroomauthoringdemo.esp",
+      "subrecord": "XCLL",
+      "inherited": false,
+      "byte_offset": 72
+    },
+    "fog_max": {
+      "value": 0.699999988079071,
+      "plugin": "ckwroomauthoringdemo.esp",
+      "subrecord": "XCLL",
+      "inherited": false,
+      "byte_offset": 76
+    },
+    "light_fade_begin": {
+      "value": 12000.0,
+      "plugin": "fallout4.esm",
+      "subrecord": "DATA",
+      "inherited": true,
+      "byte_offset": 80
+    },
+    "light_fade_end": {
+      "value": 13000.0,
+      "plugin": "fallout4.esm",
+      "subrecord": "DATA",
+      "inherited": true,
+      "byte_offset": 84
+    },
+    "directional_ambient": {
+      "value": {
+        "axis_rgb": [
+          [
+            28,
+            30,
+            34
+          ],
+          [
+            28,
+            30,
+            34
+          ],
+          [
+            28,
+            30,
+            34
+          ],
+          [
+            28,
+            30,
+            34
+          ],
+          [
+            28,
+            30,
+            34
+          ],
+          [
+            28,
+            30,
+            34
+          ]
+        ],
+        "specular_rgb": [
+          0,
+          0,
+          0
+        ],
+        "fresnel": 1.0
+      },
+      "plugin": "ckwroomauthoringdemo.esp",
+      "subrecord": "XCLL",
+      "inherited": false
+    }
+  },
+  "references": [
+    {
+      "key": "ckwroomauthoringdemo.esp|000801",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "01000801",
+      "editor_id": "CKWRoomAuthoringDemoArrival",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|000032",
+      "transform": [
+        0.0,
+        -650.0,
+        16.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|000032",
+        "plugin": "fallout4.esm",
+        "file_form_id": "00000032",
+        "editor_id": "COCMarkerHeading",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|000845",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "01000845",
+      "editor_id": "CKWRoomAuthoringDemoKeyLightRef",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "ckwroomauthoringdemo.esp|000842",
+      "transform": [
+        0.0,
+        100.0,
+        170.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "ckwroomauthoringdemo.esp|000842",
+        "plugin": "ckwroomauthoringdemo.esp",
+        "file_form_id": "01000842",
+        "editor_id": "CKWRoomAuthoringDemoKeyLight",
+        "signature": "LIGH",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|000846",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "01000846",
+      "editor_id": "CKWRoomAuthoringDemoKeyEmitterRef",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "ckwroomauthoringdemo.esp|000843",
+      "transform": [
+        0.0,
+        135.0,
+        20.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "ckwroomauthoringdemo.esp|000843",
+        "plugin": "ckwroomauthoringdemo.esp",
+        "file_form_id": "01000843",
+        "editor_id": "CKWRoomAuthoringDemoKeyEmitter",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|000849",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "01000849",
+      "editor_id": "CKWRoomAuthoringDemoKeySwitchRef",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "ckwroomauthoringdemo.esp|000848",
+      "transform": [
+        120.0,
+        130.0,
+        20.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "ckwroomauthoringdemo.esp|000848",
+        "plugin": "ckwroomauthoringdemo.esp",
+        "file_form_id": "01000848",
+        "editor_id": "CKWRoomAuthoringDemoKeySwitch",
+        "signature": "ACTI",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|00084D",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "0100084D",
+      "editor_id": "CKWRoomAuthoringDemoFillLightRef",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "ckwroomauthoringdemo.esp|00084A",
+      "transform": [
+        -500.0,
+        100.0,
+        170.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "ckwroomauthoringdemo.esp|00084A",
+        "plugin": "ckwroomauthoringdemo.esp",
+        "file_form_id": "0100084A",
+        "editor_id": "CKWRoomAuthoringDemoFillLight",
+        "signature": "LIGH",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|00084E",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "0100084E",
+      "editor_id": "CKWRoomAuthoringDemoFillEmitterRef",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "ckwroomauthoringdemo.esp|00084B",
+      "transform": [
+        -500.0,
+        135.0,
+        20.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "ckwroomauthoringdemo.esp|00084B",
+        "plugin": "ckwroomauthoringdemo.esp",
+        "file_form_id": "0100084B",
+        "editor_id": "CKWRoomAuthoringDemoFillEmitter",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|000851",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "01000851",
+      "editor_id": "CKWRoomAuthoringDemoFillSwitchRef",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "ckwroomauthoringdemo.esp|000850",
+      "transform": [
+        -380.0,
+        130.0,
+        20.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "ckwroomauthoringdemo.esp|000850",
+        "plugin": "ckwroomauthoringdemo.esp",
+        "file_form_id": "01000850",
+        "editor_id": "CKWRoomAuthoringDemoFillSwitch",
+        "signature": "ACTI",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|000853",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "01000853",
+      "editor_id": "CKWRoomAuthoringDemoCueControllerRef",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "ckwroomauthoringdemo.esp|000852",
+      "transform": [
+        0.0,
+        -300.0,
+        20.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "ckwroomauthoringdemo.esp|000852",
+        "plugin": "ckwroomauthoringdemo.esp",
+        "file_form_id": "01000852",
+        "editor_id": "CKWRoomAuthoringDemoCueControl",
+        "signature": "ACTI",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|000802",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "01000802",
+      "editor_id": "CKWRoomAuthoringDemoFloor1",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|0491C5",
+      "transform": [
+        -768.0,
+        -768.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|0491C5",
+        "plugin": "fallout4.esm",
+        "file_form_id": "000491C5",
+        "editor_id": "VltFloorBig01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|000803",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "01000803",
+      "editor_id": "CKWRoomAuthoringDemoCeiling2",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|0491C5",
+      "transform": [
+        -768.0,
+        -768.0,
+        224.0,
+        3.1415927410125732,
+        0.0,
+        0.0
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|0491C5",
+        "plugin": "fallout4.esm",
+        "file_form_id": "000491C5",
+        "editor_id": "VltFloorBig01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|000804",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "01000804",
+      "editor_id": "CKWRoomAuthoringDemoFloor3",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|0491C5",
+      "transform": [
+        -768.0,
+        -256.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|0491C5",
+        "plugin": "fallout4.esm",
+        "file_form_id": "000491C5",
+        "editor_id": "VltFloorBig01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|000805",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "01000805",
+      "editor_id": "CKWRoomAuthoringDemoCeiling4",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|0491C5",
+      "transform": [
+        -768.0,
+        -256.0,
+        224.0,
+        3.1415927410125732,
+        0.0,
+        0.0
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|0491C5",
+        "plugin": "fallout4.esm",
+        "file_form_id": "000491C5",
+        "editor_id": "VltFloorBig01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|000806",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "01000806",
+      "editor_id": "CKWRoomAuthoringDemoFloor5",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|0491C5",
+      "transform": [
+        -768.0,
+        256.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|0491C5",
+        "plugin": "fallout4.esm",
+        "file_form_id": "000491C5",
+        "editor_id": "VltFloorBig01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|000807",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "01000807",
+      "editor_id": "CKWRoomAuthoringDemoCeiling6",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|0491C5",
+      "transform": [
+        -768.0,
+        256.0,
+        224.0,
+        3.1415927410125732,
+        0.0,
+        0.0
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|0491C5",
+        "plugin": "fallout4.esm",
+        "file_form_id": "000491C5",
+        "editor_id": "VltFloorBig01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|000808",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "01000808",
+      "editor_id": "CKWRoomAuthoringDemoFloor7",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|0491C5",
+      "transform": [
+        -768.0,
+        768.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|0491C5",
+        "plugin": "fallout4.esm",
+        "file_form_id": "000491C5",
+        "editor_id": "VltFloorBig01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|000809",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "01000809",
+      "editor_id": "CKWRoomAuthoringDemoCeiling8",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|0491C5",
+      "transform": [
+        -768.0,
+        768.0,
+        224.0,
+        3.1415927410125732,
+        0.0,
+        0.0
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|0491C5",
+        "plugin": "fallout4.esm",
+        "file_form_id": "000491C5",
+        "editor_id": "VltFloorBig01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|00080A",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "0100080A",
+      "editor_id": "CKWRoomAuthoringDemoFloor9",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|0491C5",
+      "transform": [
+        -256.0,
+        -768.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|0491C5",
+        "plugin": "fallout4.esm",
+        "file_form_id": "000491C5",
+        "editor_id": "VltFloorBig01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|00080B",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "0100080B",
+      "editor_id": "CKWRoomAuthoringDemoCeiling10",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|0491C5",
+      "transform": [
+        -256.0,
+        -768.0,
+        224.0,
+        3.1415927410125732,
+        0.0,
+        0.0
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|0491C5",
+        "plugin": "fallout4.esm",
+        "file_form_id": "000491C5",
+        "editor_id": "VltFloorBig01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|00080C",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "0100080C",
+      "editor_id": "CKWRoomAuthoringDemoFloor11",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|0491C5",
+      "transform": [
+        -256.0,
+        -256.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|0491C5",
+        "plugin": "fallout4.esm",
+        "file_form_id": "000491C5",
+        "editor_id": "VltFloorBig01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|00080D",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "0100080D",
+      "editor_id": "CKWRoomAuthoringDemoCeiling12",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|0491C5",
+      "transform": [
+        -256.0,
+        -256.0,
+        224.0,
+        3.1415927410125732,
+        0.0,
+        0.0
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|0491C5",
+        "plugin": "fallout4.esm",
+        "file_form_id": "000491C5",
+        "editor_id": "VltFloorBig01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|00080E",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "0100080E",
+      "editor_id": "CKWRoomAuthoringDemoFloor13",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|0491C5",
+      "transform": [
+        -256.0,
+        256.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|0491C5",
+        "plugin": "fallout4.esm",
+        "file_form_id": "000491C5",
+        "editor_id": "VltFloorBig01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|00080F",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "0100080F",
+      "editor_id": "CKWRoomAuthoringDemoCeiling14",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|0491C5",
+      "transform": [
+        -256.0,
+        256.0,
+        224.0,
+        3.1415927410125732,
+        0.0,
+        0.0
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|0491C5",
+        "plugin": "fallout4.esm",
+        "file_form_id": "000491C5",
+        "editor_id": "VltFloorBig01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|000810",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "01000810",
+      "editor_id": "CKWRoomAuthoringDemoFloor15",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|0491C5",
+      "transform": [
+        -256.0,
+        768.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|0491C5",
+        "plugin": "fallout4.esm",
+        "file_form_id": "000491C5",
+        "editor_id": "VltFloorBig01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|000811",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "01000811",
+      "editor_id": "CKWRoomAuthoringDemoCeiling16",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|0491C5",
+      "transform": [
+        -256.0,
+        768.0,
+        224.0,
+        3.1415927410125732,
+        0.0,
+        0.0
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|0491C5",
+        "plugin": "fallout4.esm",
+        "file_form_id": "000491C5",
+        "editor_id": "VltFloorBig01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|000812",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "01000812",
+      "editor_id": "CKWRoomAuthoringDemoFloor17",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|0491C5",
+      "transform": [
+        256.0,
+        -768.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|0491C5",
+        "plugin": "fallout4.esm",
+        "file_form_id": "000491C5",
+        "editor_id": "VltFloorBig01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|000813",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "01000813",
+      "editor_id": "CKWRoomAuthoringDemoCeiling18",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|0491C5",
+      "transform": [
+        256.0,
+        -768.0,
+        224.0,
+        3.1415927410125732,
+        0.0,
+        0.0
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|0491C5",
+        "plugin": "fallout4.esm",
+        "file_form_id": "000491C5",
+        "editor_id": "VltFloorBig01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|000814",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "01000814",
+      "editor_id": "CKWRoomAuthoringDemoFloor19",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|0491C5",
+      "transform": [
+        256.0,
+        -256.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|0491C5",
+        "plugin": "fallout4.esm",
+        "file_form_id": "000491C5",
+        "editor_id": "VltFloorBig01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|000815",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "01000815",
+      "editor_id": "CKWRoomAuthoringDemoCeiling20",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|0491C5",
+      "transform": [
+        256.0,
+        -256.0,
+        224.0,
+        3.1415927410125732,
+        0.0,
+        0.0
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|0491C5",
+        "plugin": "fallout4.esm",
+        "file_form_id": "000491C5",
+        "editor_id": "VltFloorBig01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|000816",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "01000816",
+      "editor_id": "CKWRoomAuthoringDemoFloor21",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|0491C5",
+      "transform": [
+        256.0,
+        256.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|0491C5",
+        "plugin": "fallout4.esm",
+        "file_form_id": "000491C5",
+        "editor_id": "VltFloorBig01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|000817",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "01000817",
+      "editor_id": "CKWRoomAuthoringDemoCeiling22",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|0491C5",
+      "transform": [
+        256.0,
+        256.0,
+        224.0,
+        3.1415927410125732,
+        0.0,
+        0.0
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|0491C5",
+        "plugin": "fallout4.esm",
+        "file_form_id": "000491C5",
+        "editor_id": "VltFloorBig01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|000818",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "01000818",
+      "editor_id": "CKWRoomAuthoringDemoFloor23",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|0491C5",
+      "transform": [
+        256.0,
+        768.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|0491C5",
+        "plugin": "fallout4.esm",
+        "file_form_id": "000491C5",
+        "editor_id": "VltFloorBig01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|000819",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "01000819",
+      "editor_id": "CKWRoomAuthoringDemoCeiling24",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|0491C5",
+      "transform": [
+        256.0,
+        768.0,
+        224.0,
+        3.1415927410125732,
+        0.0,
+        0.0
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|0491C5",
+        "plugin": "fallout4.esm",
+        "file_form_id": "000491C5",
+        "editor_id": "VltFloorBig01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|00081A",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "0100081A",
+      "editor_id": "CKWRoomAuthoringDemoFloor25",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|0491C5",
+      "transform": [
+        768.0,
+        -768.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|0491C5",
+        "plugin": "fallout4.esm",
+        "file_form_id": "000491C5",
+        "editor_id": "VltFloorBig01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|00081B",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "0100081B",
+      "editor_id": "CKWRoomAuthoringDemoCeiling26",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|0491C5",
+      "transform": [
+        768.0,
+        -768.0,
+        224.0,
+        3.1415927410125732,
+        0.0,
+        0.0
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|0491C5",
+        "plugin": "fallout4.esm",
+        "file_form_id": "000491C5",
+        "editor_id": "VltFloorBig01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|00081C",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "0100081C",
+      "editor_id": "CKWRoomAuthoringDemoFloor27",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|0491C5",
+      "transform": [
+        768.0,
+        -256.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|0491C5",
+        "plugin": "fallout4.esm",
+        "file_form_id": "000491C5",
+        "editor_id": "VltFloorBig01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|00081D",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "0100081D",
+      "editor_id": "CKWRoomAuthoringDemoCeiling28",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|0491C5",
+      "transform": [
+        768.0,
+        -256.0,
+        224.0,
+        3.1415927410125732,
+        0.0,
+        0.0
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|0491C5",
+        "plugin": "fallout4.esm",
+        "file_form_id": "000491C5",
+        "editor_id": "VltFloorBig01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|00081E",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "0100081E",
+      "editor_id": "CKWRoomAuthoringDemoFloor29",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|0491C5",
+      "transform": [
+        768.0,
+        256.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|0491C5",
+        "plugin": "fallout4.esm",
+        "file_form_id": "000491C5",
+        "editor_id": "VltFloorBig01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|00081F",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "0100081F",
+      "editor_id": "CKWRoomAuthoringDemoCeiling30",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|0491C5",
+      "transform": [
+        768.0,
+        256.0,
+        224.0,
+        3.1415927410125732,
+        0.0,
+        0.0
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|0491C5",
+        "plugin": "fallout4.esm",
+        "file_form_id": "000491C5",
+        "editor_id": "VltFloorBig01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|000820",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "01000820",
+      "editor_id": "CKWRoomAuthoringDemoFloor31",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|0491C5",
+      "transform": [
+        768.0,
+        768.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|0491C5",
+        "plugin": "fallout4.esm",
+        "file_form_id": "000491C5",
+        "editor_id": "VltFloorBig01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|000821",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "01000821",
+      "editor_id": "CKWRoomAuthoringDemoCeiling32",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|0491C5",
+      "transform": [
+        768.0,
+        768.0,
+        224.0,
+        3.1415927410125732,
+        0.0,
+        0.0
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|0491C5",
+        "plugin": "fallout4.esm",
+        "file_form_id": "000491C5",
+        "editor_id": "VltFloorBig01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|000822",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "01000822",
+      "editor_id": "CKWRoomAuthoringDemoN33",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|04A5C1",
+      "transform": [
+        -896.0,
+        928.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|04A5C1",
+        "plugin": "fallout4.esm",
+        "file_form_id": "0004A5C1",
+        "editor_id": "VltRmResWallFree01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|000823",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "01000823",
+      "editor_id": "CKWRoomAuthoringDemoS34",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|04A5C1",
+      "transform": [
+        -896.0,
+        -928.0,
+        0.0,
+        0.0,
+        0.0,
+        3.1415927410125732
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|04A5C1",
+        "plugin": "fallout4.esm",
+        "file_form_id": "0004A5C1",
+        "editor_id": "VltRmResWallFree01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|000824",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "01000824",
+      "editor_id": "CKWRoomAuthoringDemoE35",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|04A5C1",
+      "transform": [
+        928.0,
+        -896.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.5707963705062866
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|04A5C1",
+        "plugin": "fallout4.esm",
+        "file_form_id": "0004A5C1",
+        "editor_id": "VltRmResWallFree01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|000825",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "01000825",
+      "editor_id": "CKWRoomAuthoringDemoW36",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|04A5C1",
+      "transform": [
+        -928.0,
+        -896.0,
+        0.0,
+        0.0,
+        0.0,
+        1.5707963705062866
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|04A5C1",
+        "plugin": "fallout4.esm",
+        "file_form_id": "0004A5C1",
+        "editor_id": "VltRmResWallFree01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|000826",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "01000826",
+      "editor_id": "CKWRoomAuthoringDemoN37",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|04A5C1",
+      "transform": [
+        -640.0,
+        928.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|04A5C1",
+        "plugin": "fallout4.esm",
+        "file_form_id": "0004A5C1",
+        "editor_id": "VltRmResWallFree01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|000827",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "01000827",
+      "editor_id": "CKWRoomAuthoringDemoS38",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|04A5C1",
+      "transform": [
+        -640.0,
+        -928.0,
+        0.0,
+        0.0,
+        0.0,
+        3.1415927410125732
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|04A5C1",
+        "plugin": "fallout4.esm",
+        "file_form_id": "0004A5C1",
+        "editor_id": "VltRmResWallFree01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|000828",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "01000828",
+      "editor_id": "CKWRoomAuthoringDemoE39",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|04A5C1",
+      "transform": [
+        928.0,
+        -640.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.5707963705062866
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|04A5C1",
+        "plugin": "fallout4.esm",
+        "file_form_id": "0004A5C1",
+        "editor_id": "VltRmResWallFree01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|000829",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "01000829",
+      "editor_id": "CKWRoomAuthoringDemoW40",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|04A5C1",
+      "transform": [
+        -928.0,
+        -640.0,
+        0.0,
+        0.0,
+        0.0,
+        1.5707963705062866
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|04A5C1",
+        "plugin": "fallout4.esm",
+        "file_form_id": "0004A5C1",
+        "editor_id": "VltRmResWallFree01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|00082A",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "0100082A",
+      "editor_id": "CKWRoomAuthoringDemoN41",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|04A5C1",
+      "transform": [
+        -384.0,
+        928.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|04A5C1",
+        "plugin": "fallout4.esm",
+        "file_form_id": "0004A5C1",
+        "editor_id": "VltRmResWallFree01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|00082B",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "0100082B",
+      "editor_id": "CKWRoomAuthoringDemoS42",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|04A5C1",
+      "transform": [
+        -384.0,
+        -928.0,
+        0.0,
+        0.0,
+        0.0,
+        3.1415927410125732
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|04A5C1",
+        "plugin": "fallout4.esm",
+        "file_form_id": "0004A5C1",
+        "editor_id": "VltRmResWallFree01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|00082C",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "0100082C",
+      "editor_id": "CKWRoomAuthoringDemoE43",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|04A5C1",
+      "transform": [
+        928.0,
+        -384.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.5707963705062866
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|04A5C1",
+        "plugin": "fallout4.esm",
+        "file_form_id": "0004A5C1",
+        "editor_id": "VltRmResWallFree01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|00082D",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "0100082D",
+      "editor_id": "CKWRoomAuthoringDemoW44",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|04A5C1",
+      "transform": [
+        -928.0,
+        -384.0,
+        0.0,
+        0.0,
+        0.0,
+        1.5707963705062866
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|04A5C1",
+        "plugin": "fallout4.esm",
+        "file_form_id": "0004A5C1",
+        "editor_id": "VltRmResWallFree01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|00082E",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "0100082E",
+      "editor_id": "CKWRoomAuthoringDemoN45",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|04A5C1",
+      "transform": [
+        -128.0,
+        928.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|04A5C1",
+        "plugin": "fallout4.esm",
+        "file_form_id": "0004A5C1",
+        "editor_id": "VltRmResWallFree01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|00082F",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "0100082F",
+      "editor_id": "CKWRoomAuthoringDemoS46",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|04A5C1",
+      "transform": [
+        -128.0,
+        -928.0,
+        0.0,
+        0.0,
+        0.0,
+        3.1415927410125732
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|04A5C1",
+        "plugin": "fallout4.esm",
+        "file_form_id": "0004A5C1",
+        "editor_id": "VltRmResWallFree01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|000830",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "01000830",
+      "editor_id": "CKWRoomAuthoringDemoE47",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|04A5C1",
+      "transform": [
+        928.0,
+        -128.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.5707963705062866
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|04A5C1",
+        "plugin": "fallout4.esm",
+        "file_form_id": "0004A5C1",
+        "editor_id": "VltRmResWallFree01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|000831",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "01000831",
+      "editor_id": "CKWRoomAuthoringDemoW48",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|04A5C1",
+      "transform": [
+        -928.0,
+        -128.0,
+        0.0,
+        0.0,
+        0.0,
+        1.5707963705062866
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|04A5C1",
+        "plugin": "fallout4.esm",
+        "file_form_id": "0004A5C1",
+        "editor_id": "VltRmResWallFree01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|000832",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "01000832",
+      "editor_id": "CKWRoomAuthoringDemoN49",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|04A5C1",
+      "transform": [
+        128.0,
+        928.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|04A5C1",
+        "plugin": "fallout4.esm",
+        "file_form_id": "0004A5C1",
+        "editor_id": "VltRmResWallFree01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|000833",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "01000833",
+      "editor_id": "CKWRoomAuthoringDemoS50",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|04A5C1",
+      "transform": [
+        128.0,
+        -928.0,
+        0.0,
+        0.0,
+        0.0,
+        3.1415927410125732
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|04A5C1",
+        "plugin": "fallout4.esm",
+        "file_form_id": "0004A5C1",
+        "editor_id": "VltRmResWallFree01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|000834",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "01000834",
+      "editor_id": "CKWRoomAuthoringDemoE51",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|04A5C1",
+      "transform": [
+        928.0,
+        128.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.5707963705062866
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|04A5C1",
+        "plugin": "fallout4.esm",
+        "file_form_id": "0004A5C1",
+        "editor_id": "VltRmResWallFree01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|000835",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "01000835",
+      "editor_id": "CKWRoomAuthoringDemoW52",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|04A5C1",
+      "transform": [
+        -928.0,
+        128.0,
+        0.0,
+        0.0,
+        0.0,
+        1.5707963705062866
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|04A5C1",
+        "plugin": "fallout4.esm",
+        "file_form_id": "0004A5C1",
+        "editor_id": "VltRmResWallFree01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|000836",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "01000836",
+      "editor_id": "CKWRoomAuthoringDemoN53",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|04A5C1",
+      "transform": [
+        384.0,
+        928.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|04A5C1",
+        "plugin": "fallout4.esm",
+        "file_form_id": "0004A5C1",
+        "editor_id": "VltRmResWallFree01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|000837",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "01000837",
+      "editor_id": "CKWRoomAuthoringDemoS54",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|04A5C1",
+      "transform": [
+        384.0,
+        -928.0,
+        0.0,
+        0.0,
+        0.0,
+        3.1415927410125732
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|04A5C1",
+        "plugin": "fallout4.esm",
+        "file_form_id": "0004A5C1",
+        "editor_id": "VltRmResWallFree01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|000838",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "01000838",
+      "editor_id": "CKWRoomAuthoringDemoE55",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|04A5C1",
+      "transform": [
+        928.0,
+        384.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.5707963705062866
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|04A5C1",
+        "plugin": "fallout4.esm",
+        "file_form_id": "0004A5C1",
+        "editor_id": "VltRmResWallFree01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|000839",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "01000839",
+      "editor_id": "CKWRoomAuthoringDemoW56",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|04A5C1",
+      "transform": [
+        -928.0,
+        384.0,
+        0.0,
+        0.0,
+        0.0,
+        1.5707963705062866
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|04A5C1",
+        "plugin": "fallout4.esm",
+        "file_form_id": "0004A5C1",
+        "editor_id": "VltRmResWallFree01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|00083A",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "0100083A",
+      "editor_id": "CKWRoomAuthoringDemoN57",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|04A5C1",
+      "transform": [
+        640.0,
+        928.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|04A5C1",
+        "plugin": "fallout4.esm",
+        "file_form_id": "0004A5C1",
+        "editor_id": "VltRmResWallFree01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|00083B",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "0100083B",
+      "editor_id": "CKWRoomAuthoringDemoS58",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|04A5C1",
+      "transform": [
+        640.0,
+        -928.0,
+        0.0,
+        0.0,
+        0.0,
+        3.1415927410125732
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|04A5C1",
+        "plugin": "fallout4.esm",
+        "file_form_id": "0004A5C1",
+        "editor_id": "VltRmResWallFree01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|00083C",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "0100083C",
+      "editor_id": "CKWRoomAuthoringDemoE59",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|04A5C1",
+      "transform": [
+        928.0,
+        640.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.5707963705062866
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|04A5C1",
+        "plugin": "fallout4.esm",
+        "file_form_id": "0004A5C1",
+        "editor_id": "VltRmResWallFree01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|00083D",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "0100083D",
+      "editor_id": "CKWRoomAuthoringDemoW60",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|04A5C1",
+      "transform": [
+        -928.0,
+        640.0,
+        0.0,
+        0.0,
+        0.0,
+        1.5707963705062866
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|04A5C1",
+        "plugin": "fallout4.esm",
+        "file_form_id": "0004A5C1",
+        "editor_id": "VltRmResWallFree01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|00083E",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "0100083E",
+      "editor_id": "CKWRoomAuthoringDemoN61",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|04A5C1",
+      "transform": [
+        896.0,
+        928.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|04A5C1",
+        "plugin": "fallout4.esm",
+        "file_form_id": "0004A5C1",
+        "editor_id": "VltRmResWallFree01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|00083F",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "0100083F",
+      "editor_id": "CKWRoomAuthoringDemoS62",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|04A5C1",
+      "transform": [
+        896.0,
+        -928.0,
+        0.0,
+        0.0,
+        0.0,
+        3.1415927410125732
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|04A5C1",
+        "plugin": "fallout4.esm",
+        "file_form_id": "0004A5C1",
+        "editor_id": "VltRmResWallFree01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|000840",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "01000840",
+      "editor_id": "CKWRoomAuthoringDemoE63",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|04A5C1",
+      "transform": [
+        928.0,
+        896.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.5707963705062866
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|04A5C1",
+        "plugin": "fallout4.esm",
+        "file_form_id": "0004A5C1",
+        "editor_id": "VltRmResWallFree01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|000841",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "01000841",
+      "editor_id": "CKWRoomAuthoringDemoW64",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "fallout4.esm|04A5C1",
+      "transform": [
+        -928.0,
+        896.0,
+        0.0,
+        0.0,
+        0.0,
+        1.5707963705062866
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "fallout4.esm|04A5C1",
+        "plugin": "fallout4.esm",
+        "file_form_id": "0004A5C1",
+        "editor_id": "VltRmResWallFree01",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|000847",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "01000847",
+      "editor_id": "CKWRoomAuthoringDemoKeyHousingRef",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "ckwroomauthoringdemo.esp|000844",
+      "transform": [
+        0.0,
+        136.0,
+        20.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "ckwroomauthoringdemo.esp|000844",
+        "plugin": "ckwroomauthoringdemo.esp",
+        "file_form_id": "01000844",
+        "editor_id": "CKWRoomAuthoringDemoKeyHousing",
+        "signature": "STAT",
+        "deleted": false
+      }
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|00084F",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "0100084F",
+      "editor_id": "CKWRoomAuthoringDemoFillHousingRef",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "ckwroomauthoringdemo.esp|00084C",
+      "transform": [
+        -500.0,
+        136.0,
+        20.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "ckwroomauthoringdemo.esp|00084C",
+        "plugin": "ckwroomauthoringdemo.esp",
+        "file_form_id": "0100084C",
+        "editor_id": "CKWRoomAuthoringDemoFillHousing",
+        "signature": "STAT",
+        "deleted": false
+      }
+    }
+  ],
+  "lights": [
+    {
+      "key": "ckwroomauthoringdemo.esp|000845",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "01000845",
+      "editor_id": "CKWRoomAuthoringDemoKeyLightRef",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "ckwroomauthoringdemo.esp|000842",
+      "transform": [
+        0.0,
+        100.0,
+        170.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "ckwroomauthoringdemo.esp|000842",
+        "plugin": "ckwroomauthoringdemo.esp",
+        "file_form_id": "01000842",
+        "editor_id": "CKWRoomAuthoringDemoKeyLight",
+        "signature": "LIGH",
+        "deleted": false
+      },
+      "radius": 650,
+      "rgb": [
+        210,
+        230,
+        255
+      ],
+      "light_flags": "00001001",
+      "shadow": true,
+      "spot": false,
+      "falloff": 1.0,
+      "fov": 90.0,
+      "near_clip": 7.217400074005127,
+      "off_by_default": false,
+      "base_plugin": "ckwroomauthoringdemo.esp",
+      "reference_overrides": {}
+    },
+    {
+      "key": "ckwroomauthoringdemo.esp|00084D",
+      "plugin": "ckwroomauthoringdemo.esp",
+      "file_form_id": "0100084D",
+      "editor_id": "CKWRoomAuthoringDemoFillLightRef",
+      "signature": "REFR",
+      "deleted": false,
+      "base": "ckwroomauthoringdemo.esp|00084A",
+      "transform": [
+        -500.0,
+        100.0,
+        170.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initially_disabled": false,
+      "enable_parent": null,
+      "base_record": {
+        "key": "ckwroomauthoringdemo.esp|00084A",
+        "plugin": "ckwroomauthoringdemo.esp",
+        "file_form_id": "0100084A",
+        "editor_id": "CKWRoomAuthoringDemoFillLight",
+        "signature": "LIGH",
+        "deleted": false
+      },
+      "radius": 650,
+      "rgb": [
+        255,
+        205,
+        160
+      ],
+      "light_flags": "00000001",
+      "shadow": false,
+      "spot": false,
+      "falloff": 1.0,
+      "fov": 90.0,
+      "near_clip": 7.217400074005127,
+      "off_by_default": false,
+      "base_plugin": "ckwroomauthoringdemo.esp",
+      "reference_overrides": {}
+    }
+  ],
+  "sphere_overlap_pairs": [
+    [
+      "ckwroomauthoringdemo.esp|000845",
+      "ckwroomauthoringdemo.esp|00084D"
+    ]
+  ],
+  "findings": [],
+  "models": [
+    "CKWorldTools\\CKWLightingLab\\Matte.nif",
+    "CKWorldTools\\LightingProjects\\CKWRoomAuthoringDemo\\Fill.nif",
+    "CKWorldTools\\LightingProjects\\CKWRoomAuthoringDemo\\Key.nif",
+    "Interiors\\Vault\\Floors\\VltFloorBig01.nif",
+    "Interiors\\Vault\\SMRoomResidence\\VltRmResWallFree01.nif",
+    "MarkerCOCHeading.nif",
+    "SetDressing\\LightFixtures\\LightOilLampOnOffSwitch.nif"
+  ],
+  "limits": [
+    "Unsaved CK edits are not on disk.",
+    "Overlap is an authoring proxy, not GPU time, cone intersection, occlusion or runtime light activation.",
+    "Record IDs are canonical owner-plugin/local-ID pairs, not runtime load slots.",
+    "Active order includes installed vanilla DLC/CCC files, enabled plugins and their declared masters.",
+    "Exterior weather/region selection and runtime image-space modifiers are not inferred from the CELL."
+  ]
+}

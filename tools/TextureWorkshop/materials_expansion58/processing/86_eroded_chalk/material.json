@@ -1,0 +1,82 @@
+{
+  "id": "86",
+  "proposal_id": 106,
+  "slug": "86_eroded_chalk",
+  "material_key": "eroded_chalk",
+  "material_name": "Eroded Chalk",
+  "family": "mineral",
+  "roughness_base": 0.96,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 0.7,
+  "relief_amplitude_m": 0.006,
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Local stone/aggregate crowns above narrow recesses; color hue does not determine height.",
+    "relief_range_m": 0.006,
+    "roughness_range": [
+      0.9519999623298645,
+      0.9900000095367432
+    ],
+    "specular_strength_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+  },
+  "runtime_files": [
+    {
+      "file": "86_eroded_chalk_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "545c90630ee0a553f06128818343adc34ebd0e55a05be0638ecad920550adcf8"
+    },
+    {
+      "file": "86_eroded_chalk_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "df43e8d695eba9b650adaea1472e2ff8783f8ace9bc6e2e607359dc35f170e2c"
+    },
+    {
+      "file": "86_eroded_chalk_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "0383e64336cc202de16032aec929d2e5378718df5721180730bc55e644311e73"
+    }
+  ],
+  "source_sha256": "777e3cfc62d63194cc6e1aa4a443909a0330750d04d881df71aaa3d48442b004",
+  "prompt": "Use case: photorealistic-natural. Asset: original square 2048x2048 seamless game-material BASE COLOR texture. Subject: naturally eroded chalk stone, soft pale warm off-white and dusty light gray porous limestone, fine powdery granular surfaces, shallow irregular weather-rounded dissolution hollows, faint vertical powder runoff traces, minute dark mineral specks and occasional hairline cracks. Hyperrealistic grounded wasteland rock in subdued Fallout 1 inspired earthy palette, no glow or fantasy elements. Fullframe continuous stone face, no individual boulders, cliffs, landscape, sky or vegetation. Orthographic straight-on planar scan, neutral flat even diffuse lighting with no directional shadows, baked highlights, perspective, vignette, border or text. Both opposing edges tile."
+}

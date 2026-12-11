@@ -1,0 +1,14 @@
+{
+  "id": "104",
+  "prompt": "Use case: photorealistic-natural. Original square 2048x2048 seamless game-material texture for AGED CYAN ELECTROLUMINESCENT PANEL sheet. Full-frame flat continuous cyan phosphor polymer surface, muted blue-green emission-color with tiny dense fine mottled phosphor grain, subtle thin horizontal laminated manufacturing traces, irregular small gray-brown failed dark patches and scattered black dead-phosphor flecks, faint scratches and grime. Grounded Fallout 1-inspired industrial retrofuturistic panel, hyperrealistic material details. Front orthographic texture scan with consistent exposure and brightness across edges; no frame, display bezel, lettering, symbols, diagram, scene, separate objects or perspective. Active cyan surface clearly distinguished from dark unlit damaged spots. NO bloom, light spill, reflections, specular highlights, cast shadows, lighting gradient, vignette or border. No large central hotspot. Continuous repeating material not product photo.",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1fe4e-118c-7283-882e-c6a8db0e08f3\\exec-80052910-99ad-4b39-9b5d-84d5fc715be9.png",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "engine": "built-in image_gen",
+  "review": "Inspected: continuous cyan surface with distinct dim gray failed patches and fine wear; no bloom or backdrop.",
+  "artwork_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials_expansion58\\artwork\\104.png",
+  "sha256": "4c70116074ec637a33aaacd01949217a7620d3320d285573abdbd96e5673099c",
+  "built_in_tool": true
+}

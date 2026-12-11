@@ -1,0 +1,43 @@
+{
+  "status": "passed",
+  "source": "C:\\Users\\taavi\\.codex\\visualizations\\2026\\11\\18\\01a1f070-051a-7ac3-911f-6f7ade05ca87\\mesh-paint-validation\\ExpandableMeshPaint.blend",
+  "manifest": "C:\\Users\\taavi\\.codex\\visualizations\\2026\\11\\18\\01a1f070-051a-7ac3-911f-6f7ade05ca87\\mesh-paint-validation\\builds\\20261118-231833-324ede\\manifest.json",
+  "checks": [
+    "33_layers_painted_then_removed_to_32",
+    "all_32_layers_contribute",
+    "normalized_paint_erase_smooth",
+    "removal_reindexes_masks",
+    "base_removal_rejected",
+    "failed_removal_restores_layers_and_masks",
+    "active_brush_structural_guard",
+    "two_source_materials_preserved",
+    "source_uv_pinned",
+    "source_geometry_uv_material_slots_unchanged",
+    "32_layer_color_bake",
+    "dds_outputs",
+    "nif_geometry_uv_material_readback",
+    "collision_readback",
+    "roughness_texture_bake",
+    "directx_normal_texture_export",
+    "unsupported_source_rejected",
+    "baked_dds_preview_render",
+    "existing_source_collision_link_preserved",
+    "fresh_process_save_reload",
+    "legacy_fifteen_layer_scene",
+    "dds_formats_and_mipmaps",
+    "publish_rollback_and_edit_guard"
+  ],
+  "native_ck_brush": false,
+  "gameplay_verified": false,
+  "source_sha256": {
+    "ck_mesh_paint\\__init__.py": "062bd2494f8a0b2002a239594486f1e4d58fc7567eee82f5e6b4f84c3176dac2",
+    "test_delivery.py": "995482d0ef68e1604645abbe877c5c60522bb81e44d15e154cc1a131c8295174",
+    "ck_mesh_paint\\materials.py": "8bf28b60d90e63512ab3de987331ad57a9b2e21f665141594c1d7a89896b762f",
+    "test_layers_blender.py": "18a1a2f535c05f914592a25997ba53222b2bd830eaf45ea17c2748bd10109892",
+    "build.py": "7845af2dcc1f6fae8a59c96876f9d18a9da294d39a2a931744c118099b6caab6",
+    "README.md": "de95bc65f0bead7491ece2363506c7994c248a9df4932cdc0bb5c51d7575dbfa"
+  },
+  "preview": "C:\\Users\\taavi\\.codex\\visualizations\\2026\\11\\18\\01a1f070-051a-7ac3-911f-6f7ade05ca87\\mesh-paint-validation\\BakedReadback.png",
+  "manual_brush_verified": false,
+  "installed_game_assets": false
+}

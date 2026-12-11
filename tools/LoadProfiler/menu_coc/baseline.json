@@ -1,0 +1,82 @@
+{
+ "label": "baseline",
+ "ce": [],
+ "ini": [],
+ "runs": [
+  {
+   "run": 1,
+   "cell": "sanctuaryext",
+   "launched": "17:44:56",
+   "data_ready_s": 27.01,
+   "command_at_s": 36.09,
+   "coc_to_ingame_s": 5.16,
+   "ce_lines": [
+    "#1 startup: 23.81 s, 0 frames shown, 0 skipped, 0.00 s inside Present, fast task wait on, texture inflate 1 MB in 0.00 s (0 MB by workers), LZ4 archive data 0 MB in 0.00 s, read 1827 MB (0 MB read ahead), string cache off, absent-string filter 1578463 walks skipped (24658 checked, 0 wrong), lines 1339925 from buffer / 3225 by byte, link checks 53432 indexed / 0 walked, form list removals 1115 (48894788 entries compared), shader cache 9 hits / 0 compiled, INI reads 7251 cached / 0 by Windows, 7251 file checks, passes off",
+    "#2 loading_screen: 4.47 s, 17 frames shown, 0 skipped, 0.02 s inside Present, fast task wait on, texture inflate 983 MB in 0.31 s (866 MB by workers), LZ4 archive data 48 MB in 0.01 s, read 1775 MB (589 MB read ahead), string cache off, absent-string filter 17569 walks skipped (274 checked, 0 wrong), lines 0 from buffer / 64 by byte, link checks 162 indexed / 0 walked, form list removals 562 (3789566 entries compared), shader cache 0 hits / 0 compiled, INI reads 0 cached / 0 by Windows, 0 file checks, passes off",
+    "#2 after load: 518 frames in 10.0 s, longest frame 651 ms, shader cache 14 hits / 0 compiled"
+   ],
+   "loading_screen_s": 4.47,
+   "read_mb": 1775,
+   "ce_startup_s": 23.81,
+   "after_longest_frame_ms": 651,
+   "dialogs": [
+    {
+     "title": "F4SE Plugin Loader (0.7.9)",
+     "text": "A mod you have installed contains a DLL plugin that has failed to load correctly. If a new version of Fallout was just released, the plugin needs to be updated. Please check the mod's webpage for updates. This is not a problem with F4SE.\n\nHHS.dll: disabled, incompatible with current version of the game\n\nContinuing to load may result in lost save data or other undesired behavior.\nExit game? (yes highly suggested)",
+     "answered": "No"
+    }
+   ],
+   "missing_saves": []
+  },
+  {
+   "run": 2,
+   "cell": "sanctuaryext",
+   "launched": "17:45:52",
+   "data_ready_s": 31.65,
+   "command_at_s": 40.73,
+   "coc_to_ingame_s": 5.4,
+   "ce_lines": [
+    "#1 startup: 28.49 s, 0 frames shown, 0 skipped, 0.00 s inside Present, fast task wait on, texture inflate 1 MB in 0.00 s (0 MB by workers), LZ4 archive data 0 MB in 0.00 s, read 1827 MB (0 MB read ahead), string cache off, absent-string filter 1578594 walks skipped (24661 checked, 0 wrong), lines 1339925 from buffer / 3225 by byte, link checks 53432 indexed / 0 walked, form list removals 1115 (48894788 entries compared), shader cache 9 hits / 0 compiled, INI reads 7251 cached / 0 by Windows, 7251 file checks, passes off",
+    "#2 loading_screen: 4.74 s, 18 frames shown, 0 skipped, 0.02 s inside Present, fast task wait on, texture inflate 990 MB in 0.34 s (894 MB by workers), LZ4 archive data 48 MB in 0.02 s, read 1786 MB (634 MB read ahead), string cache off, absent-string filter 17623 walks skipped (274 checked, 0 wrong), lines 0 from buffer / 64 by byte, link checks 162 indexed / 0 walked, form list removals 563 (3796309 entries compared), shader cache 0 hits / 0 compiled, INI reads 0 cached / 0 by Windows, 0 file checks, passes off",
+    "#2 after load: 739 frames in 10.0 s, longest frame 98 ms, shader cache 13 hits / 0 compiled"
+   ],
+   "loading_screen_s": 4.74,
+   "read_mb": 1786,
+   "ce_startup_s": 28.49,
+   "after_longest_frame_ms": 98,
+   "dialogs": [
+    {
+     "title": "F4SE Plugin Loader (0.7.9)",
+     "text": "A mod you have installed contains a DLL plugin that has failed to load correctly. If a new version of Fallout was just released, the plugin needs to be updated. Please check the mod's webpage for updates. This is not a problem with F4SE.\n\nHHS.dll: disabled, incompatible with current version of the game\n\nContinuing to load may result in lost save data or other undesired behavior.\nExit game? (yes highly suggested)",
+     "answered": "No"
+    }
+   ],
+   "missing_saves": []
+  },
+  {
+   "run": 3,
+   "cell": "sanctuaryext",
+   "launched": "17:46:52",
+   "data_ready_s": 27.38,
+   "command_at_s": 36.47,
+   "coc_to_ingame_s": 5.34,
+   "ce_lines": [
+    "#1 startup: 24.07 s, 0 frames shown, 0 skipped, 0.00 s inside Present, fast task wait on, texture inflate 1 MB in 0.00 s (0 MB by workers), LZ4 archive data 0 MB in 0.00 s, read 1826 MB (0 MB read ahead), string cache off, absent-string filter 1578649 walks skipped (24663 checked, 0 wrong), lines 1339925 from buffer / 3225 by byte, link checks 53432 indexed / 0 walked, form list removals 1115 (48894788 entries compared), shader cache 9 hits / 0 compiled, INI reads 7251 cached / 0 by Windows, 7251 file checks, passes off",
+    "#2 loading_screen: 4.69 s, 18 frames shown, 0 skipped, 0.02 s inside Present, fast task wait on, texture inflate 985 MB in 0.32 s (903 MB by workers), LZ4 archive data 48 MB in 0.01 s, read 1783 MB (594 MB read ahead), string cache off, absent-string filter 17580 walks skipped (273 checked, 0 wrong), lines 0 from buffer / 64 by byte, link checks 161 indexed / 0 walked, form list removals 561 (3782823 entries compared), shader cache 0 hits / 0 compiled, INI reads 0 cached / 0 by Windows, 0 file checks, passes off",
+    "#2 after load: 531 frames in 10.0 s, longest frame 333 ms, shader cache 14 hits / 0 compiled"
+   ],
+   "loading_screen_s": 4.69,
+   "read_mb": 1783,
+   "ce_startup_s": 24.07,
+   "after_longest_frame_ms": 333,
+   "dialogs": [
+    {
+     "title": "F4SE Plugin Loader (0.7.9)",
+     "text": "A mod you have installed contains a DLL plugin that has failed to load correctly. If a new version of Fallout was just released, the plugin needs to be updated. Please check the mod's webpage for updates. This is not a problem with F4SE.\n\nHHS.dll: disabled, incompatible with current version of the game\n\nContinuing to load may result in lost save data or other undesired behavior.\nExit game? (yes highly suggested)",
+     "answered": "No"
+    }
+   ],
+   "missing_saves": []
+  }
+ ]
+}

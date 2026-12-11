@@ -1,0 +1,141 @@
+{
+  "id": "05",
+  "stencil_file": "05_stone_chips.png",
+  "stencil_name": "Stone granular chips",
+  "material_key": "stone_chips",
+  "material_name": "Chipped Granitic Stone",
+  "substrate": "weathered coarse granite",
+  "palette": [
+    "#777568",
+    "#ACA995",
+    "#474B46"
+  ],
+  "description": "Granular gray granite with differentiated quartz feldspar and dark mica, fresh irregular chips and subdued warm weathering in recesses; avoid fake polygon rock outlines.",
+  "resolution": [
+    2048,
+    2048
+  ],
+  "texture_span_m": 0.45,
+  "suggested_relief_range_m": 0.004,
+  "source_stencil_relief_m": -0.003,
+  "orientation": "Free rotation",
+  "surface_mode": "opaque",
+  "alpha_mode": "OPAQUE",
+  "alpha_threshold": 0,
+  "two_sided": false,
+  "tiling_intent": "repeatable surface; verify edges before claiming seamless",
+  "roughness_base": 0.86,
+  "roughness_range": [
+    0.69,
+    0.94
+  ],
+  "specular_base": 0.045,
+  "specular_range": [
+    0.02,
+    0.072
+  ],
+  "emittance_multiplier": 0,
+  "maps": {
+    "basecolor": {
+      "encoding": "sRGB RGB; add linear alpha for cutout",
+      "dds": "BC7_UNORM_SRGB",
+      "runtime_slot": "diffuse"
+    },
+    "normal_dx": {
+      "encoding": "linear tangent-space DirectX; +Y down",
+      "dds": "BC5_UNORM",
+      "runtime_slot": "normal"
+    },
+    "smoothspec": {
+      "encoding": "linear R=scalar specular; G=1-roughness; B unused",
+      "dds": "BC5_UNORM",
+      "runtime_slot": "smoothspec"
+    },
+    "height": {
+      "encoding": "linear normalized grayscale, preferably 16-bit PNG",
+      "role": "authoring only; not assigned to generic runtime displacement"
+    },
+    "roughness": {
+      "encoding": "linear grayscale PNG",
+      "role": "authoring; converted into smoothspec G"
+    },
+    "specular": {
+      "encoding": "linear grayscale PNG",
+      "role": "authoring; packed into smoothspec R"
+    }
+  },
+  "map_design_notes": "Separate material regions where possible. Height follows physical relief, never image brightness alone. Normal uses relief and physical span; tune subtly. Specular/roughness follow substrate and weathering, not just global grayscale. All numeric settings are artistic starting points, not measured BRDF values.",
+  "image_prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Granular gray granite with differentiated quartz feldspar and dark mica, fresh irregular chips and subdued warm weathering in recesses; avoid fake polygon rock outlines. Palette: #777568,#ACA995,#474B46. Opaque full-coverage material; no transparent background. Arrange surface features to repeat naturally at all image boundaries; no central focal object. ",
+  "slug": "05_stone_chips",
+  "opacity_mode": "OPAQUE",
+  "prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Granular gray granite with differentiated quartz feldspar and dark mica, fresh irregular chips and subdued warm weathering in recesses; avoid fake polygon rock outlines. Palette: #777568,#ACA995,#474B46. Opaque full-coverage material; no transparent background. Arrange surface features to repeat naturally at all image boundaries; no central focal object. ",
+  "base_roughness": 0.86,
+  "base_specular": 0.045,
+  "relief_amplitude_m": 0.004,
+  "physical_tile_size_m": 0.45,
+  "family": "mineral",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Fine aggregate relief and locally detected recessed pores; restrained depth.",
+    "height_min_m": -0.0011978351976722479,
+    "height_max_m": 7.994570478331298e-05,
+    "slope_scale": 1.0,
+    "normal_min_z": 0.4744647443294525,
+    "roughness_range": [
+      0.8550000190734863,
+      0.9000000357627869
+    ],
+    "specular_range": [
+      0.22500000894069672,
+      0.22500000894069672
+    ],
+    "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+    "alpha_coverage_at_128": 1.0,
+    "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+  },
+  "runtime_files": [
+    {
+      "file": "05_stone_chips_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "c39d058bff4de87b04992175626f72b0cdeaf6ae8fe7cd15b63ac24ea421b010"
+    },
+    {
+      "file": "05_stone_chips_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "66b6b005379e8bcba6e49787f01be96647abe69087c1b63a0946c82b68a2eb0c"
+    },
+    {
+      "file": "05_stone_chips_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "e5e019381b693cdfb21f3ee846188ac0c69cb1ac9259cb6cbbd3c667c0352e2d"
+    }
+  ],
+  "source_sha256": "56f7c324a91a0a7ee869cb451a38530ff84ecb81d9f9798a5bb87c6fb416822e"
+}

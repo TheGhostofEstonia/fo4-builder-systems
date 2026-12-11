@@ -1,0 +1,34 @@
+{
+  "id": "UPTSignalLedger",
+  "title": "The Signal Ledger",
+  "premise": "Two teams claim Sanctuary's only radio shift. Trace the outage on the posted logs before assigning the frequency.",
+  "speaker": "Dispatcher Vale",
+  "question": "East watch copied the storm warning. The clinic missed the reply. Who gets the next radio shift?",
+  "clues": [
+    {
+      "label": "Inspect the relay log",
+      "finding": "The relay stayed on the air through the storm."
+    },
+    {
+      "label": "Inspect the duty roster",
+      "finding": "Both teams signed for the same frequency."
+    }
+  ],
+  "endings": [
+    {
+      "choice": "Reserve it for the clinic.",
+      "outcome": "The clinic gets a dedicated medical channel.",
+      "keepsake": "Clinic frequency authorization"
+    },
+    {
+      "choice": "Return it to the east watch.",
+      "outcome": "The east watch resumes storm warnings.",
+      "keepsake": "East watch frequency authorization"
+    },
+    {
+      "choice": "Split the shift at noon.",
+      "outcome": "The two crews countersign a shared schedule.",
+      "keepsake": "Countersigned radio schedule"
+    }
+  ]
+}

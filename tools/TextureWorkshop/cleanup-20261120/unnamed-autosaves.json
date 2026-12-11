@@ -1,0 +1,216 @@
+[
+  {
+    "path": "C:\\Users\\taavi\\AppData\\Local\\Temp\\35940_autosave.blend",
+    "objects": [
+      {
+        "name": "Cube",
+        "type": "MESH",
+        "vertices": 8,
+        "faces": 5,
+        "materials": []
+      },
+      {
+        "name": "Cube.001",
+        "type": "MESH",
+        "vertices": 8,
+        "faces": 5,
+        "materials": [
+          "TW | Cube.001"
+        ]
+      }
+    ],
+    "images": [
+      {
+        "name": "Render Result",
+        "source": "VIEWER",
+        "packed": false,
+        "path": ""
+      },
+      {
+        "name": "TW | Cube.001 CUSTOM",
+        "source": "FILE",
+        "packed": true,
+        "path": ""
+      },
+      {
+        "name": "TW | Cube.001 MOSS",
+        "source": "FILE",
+        "packed": true,
+        "path": ""
+      },
+      {
+        "name": "TW | Cube.001 t_mt00183 mask",
+        "source": "FILE",
+        "packed": true,
+        "path": ""
+      },
+      {
+        "name": "TW | Custom stencil.001",
+        "source": "FILE",
+        "packed": true,
+        "path": ""
+      },
+      {
+        "name": "TW | T_MT00183_basecolor.dds",
+        "source": "FILE",
+        "packed": true,
+        "path": "E:\\000EXTRACT\\SM_Concrete_07\\Materials\\Concrete_07\\MT00183-Rough_Concrete\\T_MT00183_basecolor.dds"
+      },
+      {
+        "name": "TW | T_MT00183_height.dds",
+        "source": "FILE",
+        "packed": true,
+        "path": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\datafiles\\texture_workshop\\dds-cache\\64d523ded1cfc272d98081e5\\T_MT00183_height.tif"
+      },
+      {
+        "name": "TW | T_MT00183_normal.dds",
+        "source": "FILE",
+        "packed": true,
+        "path": "E:\\000EXTRACT\\SM_Concrete_07\\Materials\\Concrete_07\\MT00183-Rough_Concrete\\T_MT00183_normal.dds"
+      },
+      {
+        "name": "TW | T_MT00183_roughness.dds",
+        "source": "FILE",
+        "packed": true,
+        "path": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\datafiles\\texture_workshop\\dds-cache\\c4d972ca5113855e3935cefa\\T_MT00183_roughness.tif"
+      },
+      {
+        "name": "Viewer Node",
+        "source": "VIEWER",
+        "packed": false,
+        "path": ""
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\taavi\\AppData\\Local\\Temp\\82244_autosave.blend",
+    "objects": [
+      {
+        "name": "001",
+        "type": "MESH",
+        "vertices": 12,
+        "faces": 6,
+        "materials": [
+          "TW | 001.001"
+        ]
+      },
+      {
+        "name": "001H",
+        "type": "MESH",
+        "vertices": 20208,
+        "faces": 19904,
+        "materials": []
+      }
+    ],
+    "images": [
+      {
+        "name": "Render Result",
+        "source": "VIEWER",
+        "packed": false,
+        "path": ""
+      },
+      {
+        "name": "TW | 001 t_mt00239_damaged_concrete mask",
+        "source": "FILE",
+        "packed": true,
+        "path": ""
+      },
+      {
+        "name": "TW | 001 t_mt00239_damaged_concrete mask | repaired UV",
+        "source": "FILE",
+        "packed": true,
+        "path": ""
+      },
+      {
+        "name": "TW | 001 t_mt00337_concrete_damaged mask",
+        "source": "FILE",
+        "packed": true,
+        "path": ""
+      },
+      {
+        "name": "TW | 001 t_mt00337_concrete_damaged mask | repaired UV",
+        "source": "FILE",
+        "packed": true,
+        "path": ""
+      },
+      {
+        "name": "TW | 001_d.dds",
+        "source": "FILE",
+        "packed": true,
+        "path": "C:\\Users\\taavi\\Documents\\TextureWorkshopExports\\.tw-export-4ayvxdim\\bundle\\Data\\Textures\\000UPT\\001\\001_d.DDS"
+      },
+      {
+        "name": "TW | 001_n.dds",
+        "source": "FILE",
+        "packed": true,
+        "path": "C:\\Users\\taavi\\Documents\\TextureWorkshopExports\\.tw-export-4ayvxdim\\bundle\\Data\\Textures\\000UPT\\001\\001_n.DDS"
+      },
+      {
+        "name": "TW | 001_s.dds",
+        "source": "FILE",
+        "packed": true,
+        "path": "C:\\Users\\taavi\\Documents\\TextureWorkshopExports\\.tw-export-4ayvxdim\\bundle\\Data\\Textures\\000UPT\\001\\001_s.DDS"
+      },
+      {
+        "name": "TW | 13_chipped_paint.png",
+        "source": "FILE",
+        "packed": true,
+        "path": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\texture_workshop\\assets\\stencils\\13_chipped_paint.png"
+      },
+      {
+        "name": "TW | T_MT00239-Damaged_Concrete_BaseColor.dds",
+        "source": "FILE",
+        "packed": true,
+        "path": "E:\\000EXTRACT\\SM_Concrete_07\\Materials\\Concrete_07\\MT00239-Damaged_Concrete\\T_MT00239-Damaged_Concrete_BaseColor.dds"
+      },
+      {
+        "name": "TW | T_MT00239-Damaged_Concrete_Height.dds",
+        "source": "FILE",
+        "packed": true,
+        "path": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\datafiles\\texture_workshop\\dds-cache\\556103d9b2452dba086db695\\T_MT00239-Damaged_Concrete_Height.tif"
+      },
+      {
+        "name": "TW | T_MT00239-Damaged_Concrete_Normal.dds",
+        "source": "FILE",
+        "packed": true,
+        "path": "E:\\000EXTRACT\\SM_Concrete_07\\Materials\\Concrete_07\\MT00239-Damaged_Concrete\\T_MT00239-Damaged_Concrete_Normal.dds"
+      },
+      {
+        "name": "TW | T_MT00239-Damaged_Concrete_Roughness.dds",
+        "source": "FILE",
+        "packed": true,
+        "path": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\datafiles\\texture_workshop\\dds-cache\\8f6fde0665b16b257382d198\\T_MT00239-Damaged_Concrete_Roughness.dds"
+      },
+      {
+        "name": "TW | T_MT00337-Concrete_Damaged_BaseColor.dds",
+        "source": "FILE",
+        "packed": true,
+        "path": "E:\\000EXTRACT\\SM_Concrete_07\\Materials\\Concrete_07\\MT00337-Concrete_Damaged\\T_MT00337-Concrete_Damaged_BaseColor.dds"
+      },
+      {
+        "name": "TW | T_MT00337-Concrete_Damaged_Height.dds",
+        "source": "FILE",
+        "packed": true,
+        "path": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\datafiles\\texture_workshop\\dds-cache\\40cf31cc5915957741445036\\T_MT00337-Concrete_Damaged_Height.tif"
+      },
+      {
+        "name": "TW | T_MT00337-Concrete_Damaged_Normal.dds",
+        "source": "FILE",
+        "packed": true,
+        "path": "E:\\000EXTRACT\\SM_Concrete_07\\Materials\\Concrete_07\\MT00337-Concrete_Damaged\\T_MT00337-Concrete_Damaged_Normal.dds"
+      },
+      {
+        "name": "TW | T_MT00337-Concrete_Damaged_Roughness.dds",
+        "source": "FILE",
+        "packed": true,
+        "path": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\datafiles\\texture_workshop\\dds-cache\\f3a1639f60cb087a7d16dabb\\T_MT00337-Concrete_Damaged_Roughness.dds"
+      },
+      {
+        "name": "Viewer Node",
+        "source": "VIEWER",
+        "packed": false,
+        "path": ""
+      }
+    ]
+  }
+]

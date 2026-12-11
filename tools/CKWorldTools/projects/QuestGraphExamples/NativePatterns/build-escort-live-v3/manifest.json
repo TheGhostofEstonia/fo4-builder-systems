@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "plugin": "CKWTPatternEscort.esp",
+  "quest": "CKWTPatternEscort",
+  "compiler_run": true,
+  "native_records_created": true,
+  "gameplay_verified": false,
+  "references": [
+    {
+      "master": "CKWTPatternEscort.esp",
+      "local_id": "000811",
+      "signature": "ACHR"
+    },
+    {
+      "master": "Fallout4.esm",
+      "local_id": "000014",
+      "signature": "PLYR",
+      "editor_id": "PlayerRef",
+      "engine_singleton": true
+    },
+    {
+      "master": "Fallout4.esm",
+      "local_id": "04BE7A",
+      "signature": "REFR",
+      "editor_id": "SanctuaryLocationCenterMarker"
+    }
+  ],
+  "contacts": [
+    {
+      "actor": "CKWTPEscortTraveler",
+      "npc": 16779280,
+      "reference": 16779281,
+      "base": 202810,
+      "anchor": "SanctuaryLocationCenterMarker",
+      "position": [
+        -81800.125,
+        87716.40625,
+        7703.283203125,
+        0.0,
+        -0.0,
+        2.650003671646118
+      ],
+      "respawn": false
+    }
+  ],
+  "events": [],
+  "kill_groups": [],
+  "rewards": [
+    {
+      "stage": 100,
+      "requires_stage": 10,
+      "caps": 50,
+      "xp": 25
+    }
+  ],
+  "patterns": {
+    "deliveries": [],
+    "escorts": [
+      {
+        "id": "ShortWalk",
+        "alias": 1,
+        "destination": 310906,
+        "requires_stage": 10,
+        "stage": 100,
+        "fail_stage": 200,
+        "timeout_seconds": 60,
+        "arrival_distance": 128,
+        "speed": 0.5
+      }
+    ],
+    "defenses": [],
+    "conversations": []
+  },
+  "files": {
+    "Scripts/CKWT_CKWTPatternEscort_5f00ed77_Q.pex": {
+      "source": "compiled/CKWT_CKWTPatternEscort_5f00ed77_Q.pex",
+      "sha256": "1472c89ae7b661c2b037131aac76d5df643e42747637aa98d73dd93b0f96a532"
+    },
+    "Scripts/Source/User/CKWT_CKWTPatternEscort_5f00ed77_Q.psc": {
+      "source": "source/CKWT_CKWTPatternEscort_5f00ed77_Q.psc",
+      "sha256": "34dd2a087202fd557819930e18378da70c99c7c5fea0bdb5039d8b50220824e8"
+    },
+    "Scripts/CKWT_CKWTPatternEscort_5f00ed77_Eded6.pex": {
+      "source": "compiled/CKWT_CKWTPatternEscort_5f00ed77_Eded6.pex",
+      "sha256": "bdabd1b179e949c68e43429019540a364fef486891b838c97af51ae7621ccfa7"
+    },
+    "Scripts/Source/User/CKWT_CKWTPatternEscort_5f00ed77_Eded6.psc": {
+      "source": "source/CKWT_CKWTPatternEscort_5f00ed77_Eded6.psc",
+      "sha256": "5e8852443d6005a3f20bdf215d11ab75b18c6d36cbe00f4a6d4926ffc15184b9"
+    },
+    "CKWTPatternEscort.esp": {
+      "source": "CKWTPatternEscort.esp",
+      "sha256": "c7492914df0d234ac0fe55d08fdc5bc080662a61cd037b42429077b0d0e048ac"
+    }
+  },
+  "replace_installed": {
+    "Scripts/CKWT_CKWTPatternEscort_5f00ed77_Q.pex": "93f173d73c2c0c7495c0405da22c7e6d0f85571bc3cfa2ff2008d1aa7d5b0f45",
+    "Scripts/Source/User/CKWT_CKWTPatternEscort_5f00ed77_Q.psc": "34dd2a087202fd557819930e18378da70c99c7c5fea0bdb5039d8b50220824e8",
+    "Scripts/CKWT_CKWTPatternEscort_5f00ed77_Eded6.pex": "ab0589819adeebb79ccf97f51c028d9827a213d10112331219166e4cbf9883b7",
+    "Scripts/Source/User/CKWT_CKWTPatternEscort_5f00ed77_Eded6.psc": "5e8852443d6005a3f20bdf215d11ab75b18c6d36cbe00f4a6d4926ffc15184b9",
+    "CKWTPatternEscort.esp": "ba4cb8c4778c5c91bd8333ee9868a70e5b9409b0d85b4915eeb9ea52a3f19773"
+  }
+}

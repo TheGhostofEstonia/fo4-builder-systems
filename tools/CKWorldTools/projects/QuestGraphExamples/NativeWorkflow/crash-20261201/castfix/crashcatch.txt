@@ -1,0 +1,13 @@
+14:03:08.245 found Fallout4.exe pid 83164
+14:03:34.151 attached
+14:03:34.201 first-chance C++ exception at KERNELBASE.dll+C569A  RaiseException+0x8A
+14:03:34.277 first-chance C++ exception at KERNELBASE.dll+C569A  RaiseException+0x8A
+14:03:34.281 first-chance C++ exception at KERNELBASE.dll+C569A  RaiseException+0x8A
+14:03:34.304 first-chance C++ exception at KERNELBASE.dll+C569A  RaiseException+0x8A
+14:03:34.313 first-chance C++ exception at KERNELBASE.dll+C569A  RaiseException+0x8A
+14:03:34.318 first-chance C++ exception at KERNELBASE.dll+C569A  RaiseException+0x8A
+14:03:34.329 first-chance C++ exception at KERNELBASE.dll+C569A  RaiseException+0x8A
+14:03:34.332 first-chance C++ exception at KERNELBASE.dll+C569A  RaiseException+0x8A
+14:03:34.338 first-chance C++ exception at KERNELBASE.dll+C569A  RaiseException+0x8A
+14:09:34.168 time limit reached; detached
+14:09:34.168 exception counts: E06D7363=9

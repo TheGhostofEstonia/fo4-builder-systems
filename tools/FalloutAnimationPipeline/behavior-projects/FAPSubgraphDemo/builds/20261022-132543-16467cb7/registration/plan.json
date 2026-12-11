@@ -1,0 +1,29 @@
+{
+  "build": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\behavior-projects\\FAPSubgraphDemo\\latest-build.json",
+  "build_sha256": "9e76183b5af70436994b1ac839210a0281c73e299dea77ed992db6824763b1c6",
+  "id": "FAPSubgraphDemo",
+  "plugin": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\behavior-projects\\FAPSubgraphDemo\\builds\\20261022-132543-16467cb7\\registration\\FAPSubgraphDemoTest.esp",
+  "plugin_sha256": "240c7a9adf55b0368d0adabb751f055874f3c5a879082aad0bde4266f5779a1e",
+  "script": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\behavior-projects\\FAPSubgraphDemo\\builds\\20261022-132543-16467cb7\\registration\\FAPBehaviorProbe.pex",
+  "script_sha256": "511661945ff0dd4d597928c4181c21bf1a42e3b7f3a6e122c8b70b0370d37410",
+  "source_script_sha256": "b5f3d0a1c1a9e53e4955aa2900e72be8deff18f4d02ca8281d62d169743f5d04",
+  "source_plugin": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\FAPAnimationLab.esp",
+  "source_sha256": "97e9fed14b5932d395031b42cd46b2f581edb8d69aee5b2b3a4ece8607ed42d9",
+  "masters": [
+    "Fallout4.esm",
+    "FAPAnimationLab.esp"
+  ],
+  "cell": "FAPAnimationLab",
+  "race": "02000800",
+  "actor": "02000801",
+  "reference": "02000802",
+  "position": [
+    -250.0,
+    100.0,
+    4.0
+  ],
+  "schema_source": "https://github.com/TES5Edit/TES5Edit/blob/dev-4.1.6/Core/wbDefinitionsFO4.pas",
+  "ck_verified": false,
+  "gameplay_verified": false,
+  "scope": "Dedicated human test race; no combat, weapon, furniture or full human locomotion support"
+}

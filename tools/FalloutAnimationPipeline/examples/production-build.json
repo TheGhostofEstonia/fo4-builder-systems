@@ -1,0 +1,9 @@
+{
+  "work": "../test-output/production/build-cache",
+  "tasks": [
+    {"id": "interaction", "kind": "author", "project": "production-interaction.json", "outputs": ["../test-output/production/interaction/authoring.json", "../test-output/production/interaction/FAPPairedDemoScene.pex"]},
+    {"id": "mechanism", "kind": "author", "project": "production-mechanism.json", "outputs": ["../test-output/production/mechanism/authoring.json", "../test-output/production/mechanism/FAPDoorDemoMechanism.pex"]},
+    {"id": "locomotion", "kind": "author", "project": "production-locomotion.json", "inputs": ["../exports/HandWave.hkx"], "outputs": ["../test-output/production/locomotion/authoring.json", "../test-output/production/locomotion/behavior-project.json", "../test-output/production/locomotion/FAPLocomotionDemoMotion.pex"]},
+    {"id": "package", "kind": "package", "depends": ["mechanism"], "project": "../test-output/production/mechanism/package-spec.json", "work": "../test-output/production/mechanism-package", "outputs": ["../test-output/production/mechanism-package/mod.zip", "../test-output/production/mechanism-package/package.json"]}
+  ]
+}

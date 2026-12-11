@@ -1,0 +1,14 @@
+{
+  "id": "FAPPathWalk",
+  "profile": "human_third",
+  "entry_mode": "linked",
+  "test_yaw_degrees": 0,
+  "output": "../behavior-projects/FAPPathWalk",
+  "probe_triggers": true,
+  "probe_seconds": 120,
+  "ck_timeout_seconds": 240,
+  "states": [
+    {"name": "Idle", "animation": "../exports/SubgraphNeutralHCT.hkx", "event": "FAP_Idle", "loop": true, "action": "ActionIdle"},
+    {"name": "WalkPath", "animation": "PathWalk/PathWalk.hkx", "event": "FAP_WalkPath", "loop": false, "return_to": "Idle", "reset_actor": true, "motion": "animation_driven", "allow_rotation": true, "action": "ActionActivate"}
+  ]
+}

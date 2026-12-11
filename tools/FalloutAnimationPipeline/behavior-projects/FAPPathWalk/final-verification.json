@@ -1,0 +1,54 @@
+{
+  "project": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\examples\\behavior-path-walk.json",
+  "plan": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\behavior-projects\\FAPPathWalk\\builds\\20261023-160854-6a785c08\\registration\\20261023-160859-e84e97\\plan.json",
+  "metadata": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FAPBehaviorSandboxes\\FAPPathWalk\\20261023-160900-46d149\\metadata.json",
+  "runtime": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FAPBehaviorSandboxes\\FAPPathWalk\\20261023-160900-46d149\\runtime-probe.json",
+  "runtime_sha256": "640ffb054ce11f31ad7d5615d57d10eec58c950416113640e8a7c47144cf9d6b",
+  "path_evidence": {
+    "required": true,
+    "verified": true,
+    "cycles": [
+      {
+        "distance_from_start": 532.2892162706776,
+        "path_length_units": 658.4691421217624,
+        "positive_turn_degrees": 89.98964699999996,
+        "negative_turn_degrees": 89.98995200000005,
+        "endpoint_error_units": 0.8535937626580764,
+        "reset_error_units": 1.6000000016447302e-05,
+        "reset_yaw_error_degrees": 0.0,
+        "sample_count": 32,
+        "verified": true
+      },
+      {
+        "distance_from_start": 532.2876968759662,
+        "path_length_units": 658.4484686807998,
+        "positive_turn_degrees": 89.98964699999999,
+        "negative_turn_degrees": 89.98995200000005,
+        "endpoint_error_units": 0.8550958421493114,
+        "reset_error_units": 1.6000000016447302e-05,
+        "reset_yaw_error_degrees": 0.0,
+        "sample_count": 35,
+        "verified": true
+      },
+      {
+        "distance_from_start": 532.2887564761941,
+        "path_length_units": 658.450142333748,
+        "positive_turn_degrees": 89.9897,
+        "negative_turn_degrees": 89.98994399999998,
+        "endpoint_error_units": 0.8542217570663405,
+        "reset_error_units": 1.6000000016447302e-05,
+        "reset_yaw_error_degrees": 0.0,
+        "sample_count": 35,
+        "verified": true
+      }
+    ],
+    "note": "Measured travel and turn magnitudes compared with the authored motion; reset tolerance 2 units/degrees; two complete cycles required. Does not certify foot contact or collision."
+  },
+  "profile_restored": true,
+  "publication_receipt": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\install-history\\20261023-161714-d56ae7e2\\receipt.json",
+  "visual_review": "Observed stepping and turning across the room after setting test_yaw_degrees=0. Contact and collision quality are not certified.",
+  "main_installed_data_startup_verified": false,
+  "runtime_archive": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\behavior-projects\\FAPPathWalk\\verification\\20261023-161714\\runtime.json",
+  "metadata_archive": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\behavior-projects\\FAPPathWalk\\verification\\20261023-161714\\metadata.json",
+  "plan_archive": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\behavior-projects\\FAPPathWalk\\verification\\20261023-161714\\plan.json"
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "kind": "investigation",
+    "pattern": {
+      "id": "PumpSurvey",
+      "requires_stage": 10,
+      "review_alias": 4,
+      "clues": [
+        {
+          "alias": 1,
+          "objective": 11
+        },
+        {
+          "alias": 2,
+          "objective": 12
+        },
+        {
+          "alias": 3,
+          "objective": 13
+        }
+      ],
+      "threshold": 2,
+      "stage": 20,
+      "insufficient_stage": 30
+    }
+  }
+]

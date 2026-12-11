@@ -1,0 +1,141 @@
+{
+  "id": "16",
+  "stencil_file": "16_leather_creases.png",
+  "stencil_name": "Leather creases",
+  "material_key": "leather_creases",
+  "material_name": "Creased Salvage Leather",
+  "substrate": "worn brown leather",
+  "palette": [
+    "#604834",
+    "#907052",
+    "#382F26"
+  ],
+  "description": "Dry saddle-brown leather with natural fine pores, broad compression creases and fine intersecting wrinkles; rubbed ridges show warmer exposed fibers.",
+  "resolution": [
+    2048,
+    2048
+  ],
+  "texture_span_m": 0.3,
+  "suggested_relief_range_m": 0.0008,
+  "source_stencil_relief_m": -0.0005,
+  "orientation": "Align broad folds with bending direction",
+  "surface_mode": "opaque",
+  "alpha_mode": "OPAQUE",
+  "alpha_threshold": 0,
+  "two_sided": false,
+  "tiling_intent": "repeatable surface; verify edges before claiming seamless",
+  "roughness_base": 0.66,
+  "roughness_range": [
+    0.49,
+    0.74
+  ],
+  "specular_base": 0.045,
+  "specular_range": [
+    0.02,
+    0.072
+  ],
+  "emittance_multiplier": 0,
+  "maps": {
+    "basecolor": {
+      "encoding": "sRGB RGB; add linear alpha for cutout",
+      "dds": "BC7_UNORM_SRGB",
+      "runtime_slot": "diffuse"
+    },
+    "normal_dx": {
+      "encoding": "linear tangent-space DirectX; +Y down",
+      "dds": "BC5_UNORM",
+      "runtime_slot": "normal"
+    },
+    "smoothspec": {
+      "encoding": "linear R=scalar specular; G=1-roughness; B unused",
+      "dds": "BC5_UNORM",
+      "runtime_slot": "smoothspec"
+    },
+    "height": {
+      "encoding": "linear normalized grayscale, preferably 16-bit PNG",
+      "role": "authoring only; not assigned to generic runtime displacement"
+    },
+    "roughness": {
+      "encoding": "linear grayscale PNG",
+      "role": "authoring; converted into smoothspec G"
+    },
+    "specular": {
+      "encoding": "linear grayscale PNG",
+      "role": "authoring; packed into smoothspec R"
+    }
+  },
+  "map_design_notes": "Separate material regions where possible. Height follows physical relief, never image brightness alone. Normal uses relief and physical span; tune subtly. Specular/roughness follow substrate and weathering, not just global grayscale. All numeric settings are artistic starting points, not measured BRDF values.",
+  "image_prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Dry saddle-brown leather with natural fine pores, broad compression creases and fine intersecting wrinkles; rubbed ridges show warmer exposed fibers. Palette: #604834,#907052,#382F26. Opaque full-coverage material; no transparent background. Arrange surface features to repeat naturally at all image boundaries; no central focal object. ",
+  "slug": "16_leather_creases",
+  "opacity_mode": "OPAQUE",
+  "prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Dry saddle-brown leather with natural fine pores, broad compression creases and fine intersecting wrinkles; rubbed ridges show warmer exposed fibers. Palette: #604834,#907052,#382F26. Opaque full-coverage material; no transparent background. Arrange surface features to repeat naturally at all image boundaries; no central focal object. ",
+  "base_roughness": 0.66,
+  "base_specular": 0.045,
+  "relief_amplitude_m": 0.0008,
+  "physical_tile_size_m": 0.3,
+  "family": "leather",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Aligned fine fibers or pores with locally detected narrow checks/creases.",
+    "height_min_m": -0.00023261942260432988,
+    "height_max_m": 2.9338734748307616e-05,
+    "slope_scale": 1.0,
+    "normal_min_z": 0.8745046257972717,
+    "roughness_range": [
+      0.6350000500679016,
+      0.7121621370315552
+    ],
+    "specular_range": [
+      0.22500000894069672,
+      0.22500000894069672
+    ],
+    "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+    "alpha_coverage_at_128": 1.0,
+    "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+  },
+  "runtime_files": [
+    {
+      "file": "16_leather_creases_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "45a601194f948c524e6711ee10e327388943ab4a890ed25ffc621c2fd9a07e0c"
+    },
+    {
+      "file": "16_leather_creases_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "ceaee0f7c3ae79b2f4f5a70a2a4993cf4704dcaee9eff29c6697c9185c219914"
+    },
+    {
+      "file": "16_leather_creases_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "0ee08fd9bb036dc75d1ce24da35bf898065e256f4641f4dd9e7b0e3082ab0325"
+    }
+  ],
+  "source_sha256": "62eb5673dae6a3178d50c817de731185bb9a5c8cc99b4fbf2600892465698813"
+}

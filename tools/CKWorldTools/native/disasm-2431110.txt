@@ -1,0 +1,603 @@
+
+Dump of file CreationKit.exe
+
+File Type: EXECUTABLE IMAGE
+
+  0000000142431110: 40 53              push        rbx
+  0000000142431112: 48 83 EC 20        sub         rsp,20h
+  0000000142431116: 48 8B D9           mov         rbx,rcx
+  0000000142431119: E8 71 BD BF FD     call        000000014002CE8F
+  000000014243111E: 48 8D 05 7B CE FD  lea         rax,[000000014340DFA0h] ; float=2.05186
+                    00
+  0000000142431125: B9 40 00 00 00     mov         ecx,40h
+  000000014243112A: 48 89 03           mov         qword ptr [rbx],rax
+  000000014243112D: 45 33 C0           xor         r8d,r8d
+  0000000142431130: 48 8D 43 60        lea         rax,[rbx+60h]
+  0000000142431134: 0F 1F 40 00        nop         dword ptr [rax]
+  0000000142431138: 0F 1F 84 00 00 00  nop         dword ptr [rax+rax+0000000000000000h]
+                    00 00
+  0000000142431140: 4C 89 00           mov         qword ptr [rax],r8
+  0000000142431143: C7 40 08 FF FF FF  mov         dword ptr [rax+8],0FFFFFFFFh
+                    FF
+  000000014243114A: 4C 89 40 0C        mov         qword ptr [rax+0Ch],r8
+  000000014243114E: 44 89 40 14        mov         dword ptr [rax+14h],r8d
+  0000000142431152: 66 44 89 40 18     mov         word ptr [rax+18h],r8w
+  0000000142431157: 4C 89 40 20        mov         qword ptr [rax+20h],r8
+  000000014243115B: C7 40 28 FF FF FF  mov         dword ptr [rax+28h],0FFFFFFFFh
+                    FF
+  0000000142431162: 4C 89 40 2C        mov         qword ptr [rax+2Ch],r8
+  0000000142431166: 44 89 40 34        mov         dword ptr [rax+34h],r8d
+  000000014243116A: 66 44 89 40 38     mov         word ptr [rax+38h],r8w
+  000000014243116F: 4C 89 40 40        mov         qword ptr [rax+40h],r8
+  0000000142431173: C7 40 48 FF FF FF  mov         dword ptr [rax+48h],0FFFFFFFFh
+                    FF
+  000000014243117A: 4C 89 40 4C        mov         qword ptr [rax+4Ch],r8
+  000000014243117E: 44 89 40 54        mov         dword ptr [rax+54h],r8d
+  0000000142431182: 66 44 89 40 58     mov         word ptr [rax+58h],r8w
+  0000000142431187: 4C 89 40 60        mov         qword ptr [rax+60h],r8
+  000000014243118B: C7 40 68 FF FF FF  mov         dword ptr [rax+68h],0FFFFFFFFh
+                    FF
+  0000000142431192: 4C 89 40 6C        mov         qword ptr [rax+6Ch],r8
+  0000000142431196: 44 89 40 74        mov         dword ptr [rax+74h],r8d
+  000000014243119A: 66 44 89 40 78     mov         word ptr [rax+78h],r8w
+  000000014243119F: 4C 89 80 80 00 00  mov         qword ptr [rax+0000000000000080h],r8
+                    00
+  00000001424311A6: C7 80 88 00 00 00  mov         dword ptr [rax+0000000000000088h],0FFFFFFFFh
+                    FF FF FF FF
+  00000001424311B0: 4C 89 80 8C 00 00  mov         qword ptr [rax+000000000000008Ch],r8
+                    00
+  00000001424311B7: 44 89 80 94 00 00  mov         dword ptr [rax+0000000000000094h],r8d
+                    00
+  00000001424311BE: 66 44 89 80 98 00  mov         word ptr [rax+0000000000000098h],r8w
+                    00 00
+  00000001424311C6: 4C 89 80 A0 00 00  mov         qword ptr [rax+00000000000000A0h],r8
+                    00
+  00000001424311CD: C7 80 A8 00 00 00  mov         dword ptr [rax+00000000000000A8h],0FFFFFFFFh
+                    FF FF FF FF
+  00000001424311D7: 4C 89 80 AC 00 00  mov         qword ptr [rax+00000000000000ACh],r8
+                    00
+  00000001424311DE: 44 89 80 B4 00 00  mov         dword ptr [rax+00000000000000B4h],r8d
+                    00
+  00000001424311E5: 66 44 89 80 B8 00  mov         word ptr [rax+00000000000000B8h],r8w
+                    00 00
+  00000001424311ED: 4C 89 80 C0 00 00  mov         qword ptr [rax+00000000000000C0h],r8
+                    00
+  00000001424311F4: C7 80 C8 00 00 00  mov         dword ptr [rax+00000000000000C8h],0FFFFFFFFh
+                    FF FF FF FF
+  00000001424311FE: 4C 89 80 CC 00 00  mov         qword ptr [rax+00000000000000CCh],r8
+                    00
+  0000000142431205: 44 89 80 D4 00 00  mov         dword ptr [rax+00000000000000D4h],r8d
+                    00
+  000000014243120C: 66 44 89 80 D8 00  mov         word ptr [rax+00000000000000D8h],r8w
+                    00 00
+  0000000142431214: 4C 89 80 E0 00 00  mov         qword ptr [rax+00000000000000E0h],r8
+                    00
+  000000014243121B: C7 80 E8 00 00 00  mov         dword ptr [rax+00000000000000E8h],0FFFFFFFFh
+                    FF FF FF FF
+  0000000142431225: 4C 89 80 EC 00 00  mov         qword ptr [rax+00000000000000ECh],r8
+                    00
+  000000014243122C: 44 89 80 F4 00 00  mov         dword ptr [rax+00000000000000F4h],r8d
+                    00
+  0000000142431233: 66 44 89 80 F8 00  mov         word ptr [rax+00000000000000F8h],r8w
+                    00 00
+  000000014243123B: 4C 89 80 00 01 00  mov         qword ptr [rax+0000000000000100h],r8
+                    00
+  0000000142431242: C7 80 08 01 00 00  mov         dword ptr [rax+0000000000000108h],0FFFFFFFFh
+                    FF FF FF FF
+  000000014243124C: 4C 89 80 0C 01 00  mov         qword ptr [rax+000000000000010Ch],r8
+                    00
+  0000000142431253: 44 89 80 14 01 00  mov         dword ptr [rax+0000000000000114h],r8d
+                    00
+  000000014243125A: 66 44 89 80 18 01  mov         word ptr [rax+0000000000000118h],r8w
+                    00 00
+  0000000142431262: 4C 89 80 20 01 00  mov         qword ptr [rax+0000000000000120h],r8
+                    00
+  0000000142431269: C7 80 28 01 00 00  mov         dword ptr [rax+0000000000000128h],0FFFFFFFFh
+                    FF FF FF FF
+  0000000142431273: 4C 89 80 2C 01 00  mov         qword ptr [rax+000000000000012Ch],r8
+                    00
+  000000014243127A: 44 89 80 34 01 00  mov         dword ptr [rax+0000000000000134h],r8d
+                    00
+  0000000142431281: 66 44 89 80 38 01  mov         word ptr [rax+0000000000000138h],r8w
+                    00 00
+  0000000142431289: 4C 89 80 40 01 00  mov         qword ptr [rax+0000000000000140h],r8
+                    00
+  0000000142431290: C7 80 48 01 00 00  mov         dword ptr [rax+0000000000000148h],0FFFFFFFFh
+                    FF FF FF FF
+  000000014243129A: 4C 89 80 4C 01 00  mov         qword ptr [rax+000000000000014Ch],r8
+                    00
+  00000001424312A1: 44 89 80 54 01 00  mov         dword ptr [rax+0000000000000154h],r8d
+                    00
+  00000001424312A8: 66 44 89 80 58 01  mov         word ptr [rax+0000000000000158h],r8w
+                    00 00
+  00000001424312B0: 4C 89 80 60 01 00  mov         qword ptr [rax+0000000000000160h],r8
+                    00
+  00000001424312B7: C7 80 68 01 00 00  mov         dword ptr [rax+0000000000000168h],0FFFFFFFFh
+                    FF FF FF FF
+  00000001424312C1: 4C 89 80 6C 01 00  mov         qword ptr [rax+000000000000016Ch],r8
+                    00
+  00000001424312C8: 44 89 80 74 01 00  mov         dword ptr [rax+0000000000000174h],r8d
+                    00
+  00000001424312CF: 66 44 89 80 78 01  mov         word ptr [rax+0000000000000178h],r8w
+                    00 00
+  00000001424312D7: 4C 89 80 80 01 00  mov         qword ptr [rax+0000000000000180h],r8
+                    00
+  00000001424312DE: C7 80 88 01 00 00  mov         dword ptr [rax+0000000000000188h],0FFFFFFFFh
+                    FF FF FF FF
+  00000001424312E8: 4C 89 80 8C 01 00  mov         qword ptr [rax+000000000000018Ch],r8
+                    00
+  00000001424312EF: 44 89 80 94 01 00  mov         dword ptr [rax+0000000000000194h],r8d
+                    00
+  00000001424312F6: 66 44 89 80 98 01  mov         word ptr [rax+0000000000000198h],r8w
+                    00 00
+  00000001424312FE: 4C 89 80 A0 01 00  mov         qword ptr [rax+00000000000001A0h],r8
+                    00
+  0000000142431305: C7 80 A8 01 00 00  mov         dword ptr [rax+00000000000001A8h],0FFFFFFFFh
+                    FF FF FF FF
+  000000014243130F: 4C 89 80 AC 01 00  mov         qword ptr [rax+00000000000001ACh],r8
+                    00
+  0000000142431316: 44 89 80 B4 01 00  mov         dword ptr [rax+00000000000001B4h],r8d
+                    00
+  000000014243131D: 66 44 89 80 B8 01  mov         word ptr [rax+00000000000001B8h],r8w
+                    00 00
+  0000000142431325: 4C 89 80 C0 01 00  mov         qword ptr [rax+00000000000001C0h],r8
+                    00
+  000000014243132C: C7 80 C8 01 00 00  mov         dword ptr [rax+00000000000001C8h],0FFFFFFFFh
+                    FF FF FF FF
+  0000000142431336: 4C 89 80 CC 01 00  mov         qword ptr [rax+00000000000001CCh],r8
+                    00
+  000000014243133D: 44 89 80 D4 01 00  mov         dword ptr [rax+00000000000001D4h],r8d
+                    00
+  0000000142431344: 66 44 89 80 D8 01  mov         word ptr [rax+00000000000001D8h],r8w
+                    00 00
+  000000014243134C: 4C 89 80 E0 01 00  mov         qword ptr [rax+00000000000001E0h],r8
+                    00
+  0000000142431353: C7 80 E8 01 00 00  mov         dword ptr [rax+00000000000001E8h],0FFFFFFFFh
+                    FF FF FF FF
+  000000014243135D: 4C 89 80 EC 01 00  mov         qword ptr [rax+00000000000001ECh],r8
+                    00
+  0000000142431364: 44 89 80 F4 01 00  mov         dword ptr [rax+00000000000001F4h],r8d
+                    00
+  000000014243136B: 66 44 89 80 F8 01  mov         word ptr [rax+00000000000001F8h],r8w
+                    00 00
+  0000000142431373: 4C 89 80 00 02 00  mov         qword ptr [rax+0000000000000200h],r8
+                    00
+  000000014243137A: C7 80 08 02 00 00  mov         dword ptr [rax+0000000000000208h],0FFFFFFFFh
+                    FF FF FF FF
+  0000000142431384: 48 83 E9 20        sub         rcx,20h
+  0000000142431388: 4C 89 80 0C 02 00  mov         qword ptr [rax+000000000000020Ch],r8
+                    00
+  000000014243138F: 44 89 80 14 02 00  mov         dword ptr [rax+0000000000000214h],r8d
+                    00
+  0000000142431396: 66 44 89 80 18 02  mov         word ptr [rax+0000000000000218h],r8w
+                    00 00
+  000000014243139E: 4C 89 80 20 02 00  mov         qword ptr [rax+0000000000000220h],r8
+                    00
+  00000001424313A5: C7 80 28 02 00 00  mov         dword ptr [rax+0000000000000228h],0FFFFFFFFh
+                    FF FF FF FF
+  00000001424313AF: 4C 89 80 2C 02 00  mov         qword ptr [rax+000000000000022Ch],r8
+                    00
+  00000001424313B6: 44 89 80 34 02 00  mov         dword ptr [rax+0000000000000234h],r8d
+                    00
+  00000001424313BD: 66 44 89 80 38 02  mov         word ptr [rax+0000000000000238h],r8w
+                    00 00
+  00000001424313C5: 4C 89 80 40 02 00  mov         qword ptr [rax+0000000000000240h],r8
+                    00
+  00000001424313CC: C7 80 48 02 00 00  mov         dword ptr [rax+0000000000000248h],0FFFFFFFFh
+                    FF FF FF FF
+  00000001424313D6: 4C 89 80 4C 02 00  mov         qword ptr [rax+000000000000024Ch],r8
+                    00
+  00000001424313DD: 44 89 80 54 02 00  mov         dword ptr [rax+0000000000000254h],r8d
+                    00
+  00000001424313E4: 66 44 89 80 58 02  mov         word ptr [rax+0000000000000258h],r8w
+                    00 00
+  00000001424313EC: 4C 89 80 60 02 00  mov         qword ptr [rax+0000000000000260h],r8
+                    00
+  00000001424313F3: C7 80 68 02 00 00  mov         dword ptr [rax+0000000000000268h],0FFFFFFFFh
+                    FF FF FF FF
+  00000001424313FD: 4C 89 80 6C 02 00  mov         qword ptr [rax+000000000000026Ch],r8
+                    00
+  0000000142431404: 44 89 80 74 02 00  mov         dword ptr [rax+0000000000000274h],r8d
+                    00
+  000000014243140B: 66 44 89 80 78 02  mov         word ptr [rax+0000000000000278h],r8w
+                    00 00
+  0000000142431413: 4C 89 80 80 02 00  mov         qword ptr [rax+0000000000000280h],r8
+                    00
+  000000014243141A: C7 80 88 02 00 00  mov         dword ptr [rax+0000000000000288h],0FFFFFFFFh
+                    FF FF FF FF
+  0000000142431424: 4C 89 80 8C 02 00  mov         qword ptr [rax+000000000000028Ch],r8
+                    00
+  000000014243142B: 44 89 80 94 02 00  mov         dword ptr [rax+0000000000000294h],r8d
+                    00
+  0000000142431432: 66 44 89 80 98 02  mov         word ptr [rax+0000000000000298h],r8w
+                    00 00
+  000000014243143A: 4C 89 80 A0 02 00  mov         qword ptr [rax+00000000000002A0h],r8
+                    00
+  0000000142431441: C7 80 A8 02 00 00  mov         dword ptr [rax+00000000000002A8h],0FFFFFFFFh
+                    FF FF FF FF
+  000000014243144B: 4C 89 80 AC 02 00  mov         qword ptr [rax+00000000000002ACh],r8
+                    00
+  0000000142431452: 44 89 80 B4 02 00  mov         dword ptr [rax+00000000000002B4h],r8d
+                    00
+  0000000142431459: 66 44 89 80 B8 02  mov         word ptr [rax+00000000000002B8h],r8w
+                    00 00
+  0000000142431461: 4C 89 80 C0 02 00  mov         qword ptr [rax+00000000000002C0h],r8
+                    00
+  0000000142431468: C7 80 C8 02 00 00  mov         dword ptr [rax+00000000000002C8h],0FFFFFFFFh
+                    FF FF FF FF
+  0000000142431472: 4C 89 80 CC 02 00  mov         qword ptr [rax+00000000000002CCh],r8
+                    00
+  0000000142431479: 44 89 80 D4 02 00  mov         dword ptr [rax+00000000000002D4h],r8d
+                    00
+  0000000142431480: 66 44 89 80 D8 02  mov         word ptr [rax+00000000000002D8h],r8w
+                    00 00
+  0000000142431488: 4C 89 80 E0 02 00  mov         qword ptr [rax+00000000000002E0h],r8
+                    00
+  000000014243148F: C7 80 E8 02 00 00  mov         dword ptr [rax+00000000000002E8h],0FFFFFFFFh
+                    FF FF FF FF
+  0000000142431499: 4C 89 80 EC 02 00  mov         qword ptr [rax+00000000000002ECh],r8
+                    00
+  00000001424314A0: 44 89 80 F4 02 00  mov         dword ptr [rax+00000000000002F4h],r8d
+                    00
+  00000001424314A7: 66 44 89 80 F8 02  mov         word ptr [rax+00000000000002F8h],r8w
+                    00 00
+  00000001424314AF: 4C 89 80 00 03 00  mov         qword ptr [rax+0000000000000300h],r8
+                    00
+  00000001424314B6: C7 80 08 03 00 00  mov         dword ptr [rax+0000000000000308h],0FFFFFFFFh
+                    FF FF FF FF
+  00000001424314C0: 4C 89 80 0C 03 00  mov         qword ptr [rax+000000000000030Ch],r8
+                    00
+  00000001424314C7: 44 89 80 14 03 00  mov         dword ptr [rax+0000000000000314h],r8d
+                    00
+  00000001424314CE: 66 44 89 80 18 03  mov         word ptr [rax+0000000000000318h],r8w
+                    00 00
+  00000001424314D6: 4C 89 80 20 03 00  mov         qword ptr [rax+0000000000000320h],r8
+                    00
+  00000001424314DD: C7 80 28 03 00 00  mov         dword ptr [rax+0000000000000328h],0FFFFFFFFh
+                    FF FF FF FF
+  00000001424314E7: 4C 89 80 2C 03 00  mov         qword ptr [rax+000000000000032Ch],r8
+                    00
+  00000001424314EE: 44 89 80 34 03 00  mov         dword ptr [rax+0000000000000334h],r8d
+                    00
+  00000001424314F5: 66 44 89 80 38 03  mov         word ptr [rax+0000000000000338h],r8w
+                    00 00
+  00000001424314FD: 4C 89 80 40 03 00  mov         qword ptr [rax+0000000000000340h],r8
+                    00
+  0000000142431504: C7 80 48 03 00 00  mov         dword ptr [rax+0000000000000348h],0FFFFFFFFh
+                    FF FF FF FF
+  000000014243150E: 4C 89 80 4C 03 00  mov         qword ptr [rax+000000000000034Ch],r8
+                    00
+  0000000142431515: 44 89 80 54 03 00  mov         dword ptr [rax+0000000000000354h],r8d
+                    00
+  000000014243151C: 66 44 89 80 58 03  mov         word ptr [rax+0000000000000358h],r8w
+                    00 00
+  0000000142431524: 4C 89 80 60 03 00  mov         qword ptr [rax+0000000000000360h],r8
+                    00
+  000000014243152B: C7 80 68 03 00 00  mov         dword ptr [rax+0000000000000368h],0FFFFFFFFh
+                    FF FF FF FF
+  0000000142431535: 4C 89 80 6C 03 00  mov         qword ptr [rax+000000000000036Ch],r8
+                    00
+  000000014243153C: 44 89 80 74 03 00  mov         dword ptr [rax+0000000000000374h],r8d
+                    00
+  0000000142431543: 66 44 89 80 78 03  mov         word ptr [rax+0000000000000378h],r8w
+                    00 00
+  000000014243154B: 4C 89 80 80 03 00  mov         qword ptr [rax+0000000000000380h],r8
+                    00
+  0000000142431552: C7 80 88 03 00 00  mov         dword ptr [rax+0000000000000388h],0FFFFFFFFh
+                    FF FF FF FF
+  000000014243155C: 4C 89 80 8C 03 00  mov         qword ptr [rax+000000000000038Ch],r8
+                    00
+  0000000142431563: 44 89 80 94 03 00  mov         dword ptr [rax+0000000000000394h],r8d
+                    00
+  000000014243156A: 66 44 89 80 98 03  mov         word ptr [rax+0000000000000398h],r8w
+                    00 00
+  0000000142431572: 4C 89 80 A0 03 00  mov         qword ptr [rax+00000000000003A0h],r8
+                    00
+  0000000142431579: C7 80 A8 03 00 00  mov         dword ptr [rax+00000000000003A8h],0FFFFFFFFh
+                    FF FF FF FF
+  0000000142431583: 4C 89 80 AC 03 00  mov         qword ptr [rax+00000000000003ACh],r8
+                    00
+  000000014243158A: 44 89 80 B4 03 00  mov         dword ptr [rax+00000000000003B4h],r8d
+                    00
+  0000000142431591: 66 44 89 80 B8 03  mov         word ptr [rax+00000000000003B8h],r8w
+                    00 00
+  0000000142431599: 4C 89 80 C0 03 00  mov         qword ptr [rax+00000000000003C0h],r8
+                    00
+  00000001424315A0: C7 80 C8 03 00 00  mov         dword ptr [rax+00000000000003C8h],0FFFFFFFFh
+                    FF FF FF FF
+  00000001424315AA: 4C 89 80 CC 03 00  mov         qword ptr [rax+00000000000003CCh],r8
+                    00
+  00000001424315B1: 44 89 80 D4 03 00  mov         dword ptr [rax+00000000000003D4h],r8d
+                    00
+  00000001424315B8: 66 44 89 80 D8 03  mov         word ptr [rax+00000000000003D8h],r8w
+                    00 00
+  00000001424315C0: 4C 89 80 E0 03 00  mov         qword ptr [rax+00000000000003E0h],r8
+                    00
+  00000001424315C7: C7 80 E8 03 00 00  mov         dword ptr [rax+00000000000003E8h],0FFFFFFFFh
+                    FF FF FF FF
+  00000001424315D1: 4C 89 80 EC 03 00  mov         qword ptr [rax+00000000000003ECh],r8
+                    00
+  00000001424315D8: 44 89 80 F4 03 00  mov         dword ptr [rax+00000000000003F4h],r8d
+                    00
+  00000001424315DF: 66 44 89 80 F8 03  mov         word ptr [rax+00000000000003F8h],r8w
+                    00 00
+  00000001424315E7: 48 8D 80 00 04 00  lea         rax,[rax+0000000000000400h]
+                    00
+  00000001424315EE: 0F 85 4C FB FF FF  jne         0000000142431140
+  00000001424315F4: 4C 89 83 60 0A 00  mov         qword ptr [rbx+0000000000000A60h],r8
+                    00
+  00000001424315FB: 4C 89 83 68 0A 00  mov         qword ptr [rbx+0000000000000A68h],r8
+                    00
+  0000000142431602: 4C 89 83 70 0A 00  mov         qword ptr [rbx+0000000000000A70h],r8
+                    00
+  0000000142431609: 44 89 83 78 0A 00  mov         dword ptr [rbx+0000000000000A78h],r8d
+                    00
+  0000000142431610: C7 83 7C 0A 00 00  mov         dword ptr [rbx+0000000000000A7Ch],0FFFFFFFFh
+                    FF FF FF FF
+  000000014243161A: 44 89 83 80 0A 00  mov         dword ptr [rbx+0000000000000A80h],r8d
+                    00
+  0000000142431621: 44 88 83 84 0A 00  mov         byte ptr [rbx+0000000000000A84h],r8b
+                    00
+  0000000142431628: C7 83 60 08 00 00  mov         dword ptr [rbx+0000000000000860h],1
+                    01 00 00 00
+  0000000142431632: C7 83 64 08 00 00  mov         dword ptr [rbx+0000000000000864h],0FFFFFFFFh
+                    FF FF FF FF
+  000000014243163C: C7 83 68 08 00 00  mov         dword ptr [rbx+0000000000000868h],2
+                    02 00 00 00
+  0000000142431646: C7 83 6C 08 00 00  mov         dword ptr [rbx+000000000000086Ch],0FFFFFFFFh
+                    FF FF FF FF
+  0000000142431650: C7 83 70 08 00 00  mov         dword ptr [rbx+0000000000000870h],3
+                    03 00 00 00
+  000000014243165A: C7 83 74 08 00 00  mov         dword ptr [rbx+0000000000000874h],0FFFFFFFFh
+                    FF FF FF FF
+  0000000142431664: C7 83 78 08 00 00  mov         dword ptr [rbx+0000000000000878h],4
+                    04 00 00 00
+  000000014243166E: C7 83 7C 08 00 00  mov         dword ptr [rbx+000000000000087Ch],0FFFFFFFFh
+                    FF FF FF FF
+  0000000142431678: C7 83 80 08 00 00  mov         dword ptr [rbx+0000000000000880h],5
+                    05 00 00 00
+  0000000142431682: C7 83 84 08 00 00  mov         dword ptr [rbx+0000000000000884h],0FFFFFFFFh
+                    FF FF FF FF
+  000000014243168C: C7 83 88 08 00 00  mov         dword ptr [rbx+0000000000000888h],6
+                    06 00 00 00
+  0000000142431696: C7 83 8C 08 00 00  mov         dword ptr [rbx+000000000000088Ch],0FFFFFFFFh
+                    FF FF FF FF
+  00000001424316A0: C7 83 90 08 00 00  mov         dword ptr [rbx+0000000000000890h],7
+                    07 00 00 00
+  00000001424316AA: C7 83 94 08 00 00  mov         dword ptr [rbx+0000000000000894h],0FFFFFFFFh
+                    FF FF FF FF
+  00000001424316B4: C7 83 98 08 00 00  mov         dword ptr [rbx+0000000000000898h],8
+                    08 00 00 00
+  00000001424316BE: C7 83 9C 08 00 00  mov         dword ptr [rbx+000000000000089Ch],0FFFFFFFFh
+                    FF FF FF FF
+  00000001424316C8: C7 83 A0 08 00 00  mov         dword ptr [rbx+00000000000008A0h],9
+                    09 00 00 00
+  00000001424316D2: C7 83 A4 08 00 00  mov         dword ptr [rbx+00000000000008A4h],0FFFFFFFFh
+                    FF FF FF FF
+  00000001424316DC: C7 83 A8 08 00 00  mov         dword ptr [rbx+00000000000008A8h],0Ah
+                    0A 00 00 00
+  00000001424316E6: C7 83 AC 08 00 00  mov         dword ptr [rbx+00000000000008ACh],0FFFFFFFFh
+                    FF FF FF FF
+  00000001424316F0: C7 83 B0 08 00 00  mov         dword ptr [rbx+00000000000008B0h],0Bh
+                    0B 00 00 00
+  00000001424316FA: C7 83 B4 08 00 00  mov         dword ptr [rbx+00000000000008B4h],0FFFFFFFFh
+                    FF FF FF FF
+  0000000142431704: C7 83 B8 08 00 00  mov         dword ptr [rbx+00000000000008B8h],0Ch
+                    0C 00 00 00
+  000000014243170E: C7 83 BC 08 00 00  mov         dword ptr [rbx+00000000000008BCh],0FFFFFFFFh
+                    FF FF FF FF
+  0000000142431718: C7 83 C0 08 00 00  mov         dword ptr [rbx+00000000000008C0h],0Dh
+                    0D 00 00 00
+  0000000142431722: C7 83 C4 08 00 00  mov         dword ptr [rbx+00000000000008C4h],0FFFFFFFFh
+                    FF FF FF FF
+  000000014243172C: C7 83 C8 08 00 00  mov         dword ptr [rbx+00000000000008C8h],0Eh
+                    0E 00 00 00
+  0000000142431736: C7 83 CC 08 00 00  mov         dword ptr [rbx+00000000000008CCh],0FFFFFFFFh
+                    FF FF FF FF
+  0000000142431740: C7 83 D0 08 00 00  mov         dword ptr [rbx+00000000000008D0h],0Fh
+                    0F 00 00 00
+  000000014243174A: C7 83 D4 08 00 00  mov         dword ptr [rbx+00000000000008D4h],0FFFFFFFFh
+                    FF FF FF FF
+  0000000142431754: C7 83 D8 08 00 00  mov         dword ptr [rbx+00000000000008D8h],10h
+                    10 00 00 00
+  000000014243175E: C7 83 DC 08 00 00  mov         dword ptr [rbx+00000000000008DCh],0FFFFFFFFh
+                    FF FF FF FF
+  0000000142431768: C7 83 E0 08 00 00  mov         dword ptr [rbx+00000000000008E0h],11h
+                    11 00 00 00
+  0000000142431772: C7 83 E4 08 00 00  mov         dword ptr [rbx+00000000000008E4h],0FFFFFFFFh
+                    FF FF FF FF
+  000000014243177C: C7 83 E8 08 00 00  mov         dword ptr [rbx+00000000000008E8h],12h
+                    12 00 00 00
+  0000000142431786: C7 83 EC 08 00 00  mov         dword ptr [rbx+00000000000008ECh],0FFFFFFFFh
+                    FF FF FF FF
+  0000000142431790: C7 83 F0 08 00 00  mov         dword ptr [rbx+00000000000008F0h],13h
+                    13 00 00 00
+  000000014243179A: C7 83 F4 08 00 00  mov         dword ptr [rbx+00000000000008F4h],0FFFFFFFFh
+                    FF FF FF FF
+  00000001424317A4: C7 83 F8 08 00 00  mov         dword ptr [rbx+00000000000008F8h],14h
+                    14 00 00 00
+  00000001424317AE: C7 83 FC 08 00 00  mov         dword ptr [rbx+00000000000008FCh],0FFFFFFFFh
+                    FF FF FF FF
+  00000001424317B8: C7 83 00 09 00 00  mov         dword ptr [rbx+0000000000000900h],15h
+                    15 00 00 00
+  00000001424317C2: C7 83 04 09 00 00  mov         dword ptr [rbx+0000000000000904h],0FFFFFFFFh
+                    FF FF FF FF
+  00000001424317CC: C7 83 08 09 00 00  mov         dword ptr [rbx+0000000000000908h],16h
+                    16 00 00 00
+  00000001424317D6: C7 83 0C 09 00 00  mov         dword ptr [rbx+000000000000090Ch],0FFFFFFFFh
+                    FF FF FF FF
+  00000001424317E0: C7 83 10 09 00 00  mov         dword ptr [rbx+0000000000000910h],17h
+                    17 00 00 00
+  00000001424317EA: C7 83 14 09 00 00  mov         dword ptr [rbx+0000000000000914h],0FFFFFFFFh
+                    FF FF FF FF
+  00000001424317F4: C7 83 18 09 00 00  mov         dword ptr [rbx+0000000000000918h],18h
+                    18 00 00 00
+  00000001424317FE: C7 83 1C 09 00 00  mov         dword ptr [rbx+000000000000091Ch],0FFFFFFFFh
+                    FF FF FF FF
+  0000000142431808: C7 83 20 09 00 00  mov         dword ptr [rbx+0000000000000920h],19h
+                    19 00 00 00
+  0000000142431812: C7 83 24 09 00 00  mov         dword ptr [rbx+0000000000000924h],0FFFFFFFFh
+                    FF FF FF FF
+  000000014243181C: C7 83 28 09 00 00  mov         dword ptr [rbx+0000000000000928h],1Ah
+                    1A 00 00 00
+  0000000142431826: C7 83 2C 09 00 00  mov         dword ptr [rbx+000000000000092Ch],0FFFFFFFFh
+                    FF FF FF FF
+  0000000142431830: C7 83 30 09 00 00  mov         dword ptr [rbx+0000000000000930h],1Bh
+                    1B 00 00 00
+  000000014243183A: C7 83 34 09 00 00  mov         dword ptr [rbx+0000000000000934h],0FFFFFFFFh
+                    FF FF FF FF
+  0000000142431844: C7 83 38 09 00 00  mov         dword ptr [rbx+0000000000000938h],1Ch
+                    1C 00 00 00
+  000000014243184E: C7 83 3C 09 00 00  mov         dword ptr [rbx+000000000000093Ch],0FFFFFFFFh
+                    FF FF FF FF
+  0000000142431858: C7 83 40 09 00 00  mov         dword ptr [rbx+0000000000000940h],1Dh
+                    1D 00 00 00
+  0000000142431862: C7 83 44 09 00 00  mov         dword ptr [rbx+0000000000000944h],0FFFFFFFFh
+                    FF FF FF FF
+  000000014243186C: C7 83 48 09 00 00  mov         dword ptr [rbx+0000000000000948h],1Eh
+                    1E 00 00 00
+  0000000142431876: C7 83 4C 09 00 00  mov         dword ptr [rbx+000000000000094Ch],0FFFFFFFFh
+                    FF FF FF FF
+  0000000142431880: C7 83 50 09 00 00  mov         dword ptr [rbx+0000000000000950h],1Fh
+                    1F 00 00 00
+  000000014243188A: C7 83 54 09 00 00  mov         dword ptr [rbx+0000000000000954h],0FFFFFFFFh
+                    FF FF FF FF
+  0000000142431894: C7 83 58 09 00 00  mov         dword ptr [rbx+0000000000000958h],20h
+                    20 00 00 00
+  000000014243189E: C7 83 5C 09 00 00  mov         dword ptr [rbx+000000000000095Ch],0FFFFFFFFh
+                    FF FF FF FF
+  00000001424318A8: C7 83 60 09 00 00  mov         dword ptr [rbx+0000000000000960h],21h
+                    21 00 00 00
+  00000001424318B2: C7 83 64 09 00 00  mov         dword ptr [rbx+0000000000000964h],0FFFFFFFFh
+                    FF FF FF FF
+  00000001424318BC: C7 83 68 09 00 00  mov         dword ptr [rbx+0000000000000968h],22h
+                    22 00 00 00
+  00000001424318C6: C7 83 6C 09 00 00  mov         dword ptr [rbx+000000000000096Ch],0FFFFFFFFh
+                    FF FF FF FF
+  00000001424318D0: C7 83 70 09 00 00  mov         dword ptr [rbx+0000000000000970h],23h
+                    23 00 00 00
+  00000001424318DA: C7 83 74 09 00 00  mov         dword ptr [rbx+0000000000000974h],0FFFFFFFFh
+                    FF FF FF FF
+  00000001424318E4: C7 83 78 09 00 00  mov         dword ptr [rbx+0000000000000978h],24h
+                    24 00 00 00
+  00000001424318EE: C7 83 7C 09 00 00  mov         dword ptr [rbx+000000000000097Ch],0FFFFFFFFh
+                    FF FF FF FF
+  00000001424318F8: C7 83 80 09 00 00  mov         dword ptr [rbx+0000000000000980h],25h
+                    25 00 00 00
+  0000000142431902: C7 83 84 09 00 00  mov         dword ptr [rbx+0000000000000984h],0FFFFFFFFh
+                    FF FF FF FF
+  000000014243190C: C7 83 88 09 00 00  mov         dword ptr [rbx+0000000000000988h],26h
+                    26 00 00 00
+  0000000142431916: 48 8B C3           mov         rax,rbx
+  0000000142431919: C7 83 8C 09 00 00  mov         dword ptr [rbx+000000000000098Ch],0FFFFFFFFh
+                    FF FF FF FF
+  0000000142431923: C7 83 90 09 00 00  mov         dword ptr [rbx+0000000000000990h],27h
+                    27 00 00 00
+  000000014243192D: C7 83 94 09 00 00  mov         dword ptr [rbx+0000000000000994h],0FFFFFFFFh
+                    FF FF FF FF
+  0000000142431937: C7 83 98 09 00 00  mov         dword ptr [rbx+0000000000000998h],28h
+                    28 00 00 00
+  0000000142431941: C7 83 9C 09 00 00  mov         dword ptr [rbx+000000000000099Ch],0FFFFFFFFh
+                    FF FF FF FF
+  000000014243194B: C7 83 A0 09 00 00  mov         dword ptr [rbx+00000000000009A0h],29h
+                    29 00 00 00
+  0000000142431955: C7 83 A4 09 00 00  mov         dword ptr [rbx+00000000000009A4h],0FFFFFFFFh
+                    FF FF FF FF
+  000000014243195F: C7 83 A8 09 00 00  mov         dword ptr [rbx+00000000000009A8h],2Ah
+                    2A 00 00 00
+  0000000142431969: C7 83 AC 09 00 00  mov         dword ptr [rbx+00000000000009ACh],0FFFFFFFFh
+                    FF FF FF FF
+  0000000142431973: C7 83 B0 09 00 00  mov         dword ptr [rbx+00000000000009B0h],2Bh
+                    2B 00 00 00
+  000000014243197D: C7 83 B4 09 00 00  mov         dword ptr [rbx+00000000000009B4h],0FFFFFFFFh
+                    FF FF FF FF
+  0000000142431987: C7 83 B8 09 00 00  mov         dword ptr [rbx+00000000000009B8h],2Ch
+                    2C 00 00 00
+  0000000142431991: C7 83 BC 09 00 00  mov         dword ptr [rbx+00000000000009BCh],0FFFFFFFFh
+                    FF FF FF FF
+  000000014243199B: C7 83 C0 09 00 00  mov         dword ptr [rbx+00000000000009C0h],2Dh
+                    2D 00 00 00
+  00000001424319A5: C7 83 C4 09 00 00  mov         dword ptr [rbx+00000000000009C4h],0FFFFFFFFh
+                    FF FF FF FF
+  00000001424319AF: C7 83 C8 09 00 00  mov         dword ptr [rbx+00000000000009C8h],2Eh
+                    2E 00 00 00
+  00000001424319B9: C7 83 CC 09 00 00  mov         dword ptr [rbx+00000000000009CCh],0FFFFFFFFh
+                    FF FF FF FF
+  00000001424319C3: C7 83 D0 09 00 00  mov         dword ptr [rbx+00000000000009D0h],2Fh
+                    2F 00 00 00
+  00000001424319CD: C7 83 D4 09 00 00  mov         dword ptr [rbx+00000000000009D4h],0FFFFFFFFh
+                    FF FF FF FF
+  00000001424319D7: C7 83 D8 09 00 00  mov         dword ptr [rbx+00000000000009D8h],30h
+                    30 00 00 00
+  00000001424319E1: C7 83 DC 09 00 00  mov         dword ptr [rbx+00000000000009DCh],0FFFFFFFFh
+                    FF FF FF FF
+  00000001424319EB: C7 83 E0 09 00 00  mov         dword ptr [rbx+00000000000009E0h],31h
+                    31 00 00 00
+  00000001424319F5: C7 83 E4 09 00 00  mov         dword ptr [rbx+00000000000009E4h],0FFFFFFFFh
+                    FF FF FF FF
+  00000001424319FF: C7 83 E8 09 00 00  mov         dword ptr [rbx+00000000000009E8h],32h
+                    32 00 00 00
+  0000000142431A09: C7 83 EC 09 00 00  mov         dword ptr [rbx+00000000000009ECh],0FFFFFFFFh
+                    FF FF FF FF
+  0000000142431A13: C7 83 F0 09 00 00  mov         dword ptr [rbx+00000000000009F0h],33h
+                    33 00 00 00
+  0000000142431A1D: C7 83 F4 09 00 00  mov         dword ptr [rbx+00000000000009F4h],0FFFFFFFFh
+                    FF FF FF FF
+  0000000142431A27: C7 83 F8 09 00 00  mov         dword ptr [rbx+00000000000009F8h],34h
+                    34 00 00 00
+  0000000142431A31: C7 83 FC 09 00 00  mov         dword ptr [rbx+00000000000009FCh],0FFFFFFFFh
+                    FF FF FF FF
+  0000000142431A3B: C7 83 00 0A 00 00  mov         dword ptr [rbx+0000000000000A00h],35h
+                    35 00 00 00
+  0000000142431A45: C7 83 04 0A 00 00  mov         dword ptr [rbx+0000000000000A04h],0FFFFFFFFh
+                    FF FF FF FF
+  0000000142431A4F: C7 83 08 0A 00 00  mov         dword ptr [rbx+0000000000000A08h],36h
+                    36 00 00 00
+  0000000142431A59: C7 83 0C 0A 00 00  mov         dword ptr [rbx+0000000000000A0Ch],0FFFFFFFFh
+                    FF FF FF FF
+  0000000142431A63: C7 83 10 0A 00 00  mov         dword ptr [rbx+0000000000000A10h],37h
+                    37 00 00 00
+  0000000142431A6D: C7 83 14 0A 00 00  mov         dword ptr [rbx+0000000000000A14h],0FFFFFFFFh
+                    FF FF FF FF
+  0000000142431A77: C7 83 18 0A 00 00  mov         dword ptr [rbx+0000000000000A18h],38h
+                    38 00 00 00
+  0000000142431A81: C7 83 1C 0A 00 00  mov         dword ptr [rbx+0000000000000A1Ch],0FFFFFFFFh
+                    FF FF FF FF
+  0000000142431A8B: C7 83 20 0A 00 00  mov         dword ptr [rbx+0000000000000A20h],39h
+                    39 00 00 00
+  0000000142431A95: C7 83 24 0A 00 00  mov         dword ptr [rbx+0000000000000A24h],0FFFFFFFFh
+                    FF FF FF FF
+  0000000142431A9F: C7 83 28 0A 00 00  mov         dword ptr [rbx+0000000000000A28h],3Ah
+                    3A 00 00 00
+  0000000142431AA9: C7 83 2C 0A 00 00  mov         dword ptr [rbx+0000000000000A2Ch],0FFFFFFFFh
+                    FF FF FF FF
+  0000000142431AB3: C7 83 30 0A 00 00  mov         dword ptr [rbx+0000000000000A30h],3Bh
+                    3B 00 00 00
+  0000000142431ABD: C7 83 34 0A 00 00  mov         dword ptr [rbx+0000000000000A34h],0FFFFFFFFh
+                    FF FF FF FF
+  0000000142431AC7: C7 83 38 0A 00 00  mov         dword ptr [rbx+0000000000000A38h],3Ch
+                    3C 00 00 00
+  0000000142431AD1: C7 83 3C 0A 00 00  mov         dword ptr [rbx+0000000000000A3Ch],0FFFFFFFFh
+                    FF FF FF FF
+  0000000142431ADB: C7 83 40 0A 00 00  mov         dword ptr [rbx+0000000000000A40h],3Dh
+                    3D 00 00 00
+  0000000142431AE5: C7 83 44 0A 00 00  mov         dword ptr [rbx+0000000000000A44h],0FFFFFFFFh
+                    FF FF FF FF
+  0000000142431AEF: C7 83 48 0A 00 00  mov         dword ptr [rbx+0000000000000A48h],3Eh
+                    3E 00 00 00
+  0000000142431AF9: C7 83 4C 0A 00 00  mov         dword ptr [rbx+0000000000000A4Ch],0FFFFFFFFh
+                    FF FF FF FF
+  0000000142431B03: C7 83 50 0A 00 00  mov         dword ptr [rbx+0000000000000A50h],3Fh
+                    3F 00 00 00
+  0000000142431B0D: 48 C7 83 54 0A 00  mov         qword ptr [rbx+0000000000000A54h],0FFFFFFFFFFFFFFFFh
+                    00 FF FF FF FF
+  0000000142431B18: C7 83 5C 0A 00 00  mov         dword ptr [rbx+0000000000000A5Ch],0FFFFFFFFh
+                    FF FF FF FF
+  0000000142431B22: 48 83 C4 20        add         rsp,20h
+  0000000142431B26: 5B                 pop         rbx
+  0000000142431B27: C3                 ret
+  0000000142431B28: CC                 int         3
+
+  Summary
+
+     2F50000 .text

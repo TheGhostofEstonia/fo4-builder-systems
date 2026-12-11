@@ -1,0 +1,299 @@
+{
+  "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FAPTrainDemo\\assets\\TrainCar.nif",
+  "source_sha256": "6c120e63ec25ddf3c3cdfdb5158119f9da629d21b89766eb5a38ed2f8f478b2a",
+  "reader": "installed PyNifly 29.1; explicit local-to-parent composition",
+  "game": "FO4",
+  "geometry_bounds_units": [
+    -70.45688474178314,
+    -420.0000305175781,
+    10.5,
+    92.73990631103516,
+    420.0000305175781,
+    227.08042907714844
+  ],
+  "dimensions_m": [
+    2.3313827293259757,
+    12.000000871930803,
+    3.094006129673549
+  ],
+  "root_translation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "root_scale": 1.0,
+  "root_rotation": [
+    [
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "root_type": "BSFadeNode",
+  "controller_type": "NiControllerManager",
+  "sequences": [
+    "DoorClose",
+    "DoorOpen",
+    "WheelsFast",
+    "WheelsMedium",
+    "WheelsSlow",
+    "WheelsStop"
+  ],
+  "collision_objects": [
+    {
+      "node": "TrainRoot",
+      "type": "bhkNPCollisionObject",
+      "body_id": 0
+    }
+  ],
+  "materials_and_textures": [
+    {
+      "shape": "door_Geometry",
+      "material": "",
+      "textures": {
+        "Diffuse": "",
+        "Normal": "",
+        "Specular": ""
+      }
+    },
+    {
+      "shape": "trainbody_Geometry",
+      "material": "",
+      "textures": {
+        "Diffuse": "",
+        "Normal": "",
+        "Specular": ""
+      }
+    },
+    {
+      "shape": "wheel1_Geometry",
+      "material": "",
+      "textures": {
+        "Diffuse": "",
+        "Normal": "",
+        "Specular": ""
+      }
+    },
+    {
+      "shape": "wheel1_RotationMark0",
+      "material": "",
+      "textures": {
+        "Diffuse": "",
+        "Normal": "",
+        "Specular": ""
+      }
+    },
+    {
+      "shape": "wheel1_RotationMark1",
+      "material": "",
+      "textures": {
+        "Diffuse": "",
+        "Normal": "",
+        "Specular": ""
+      }
+    },
+    {
+      "shape": "wheel2_Geometry",
+      "material": "",
+      "textures": {
+        "Diffuse": "",
+        "Normal": "",
+        "Specular": ""
+      }
+    },
+    {
+      "shape": "wheel2_RotationMark0",
+      "material": "",
+      "textures": {
+        "Diffuse": "",
+        "Normal": "",
+        "Specular": ""
+      }
+    },
+    {
+      "shape": "wheel2_RotationMark1",
+      "material": "",
+      "textures": {
+        "Diffuse": "",
+        "Normal": "",
+        "Specular": ""
+      }
+    },
+    {
+      "shape": "wheel3_Geometry",
+      "material": "",
+      "textures": {
+        "Diffuse": "",
+        "Normal": "",
+        "Specular": ""
+      }
+    },
+    {
+      "shape": "wheel3_RotationMark0",
+      "material": "",
+      "textures": {
+        "Diffuse": "",
+        "Normal": "",
+        "Specular": ""
+      }
+    },
+    {
+      "shape": "wheel3_RotationMark1",
+      "material": "",
+      "textures": {
+        "Diffuse": "",
+        "Normal": "",
+        "Specular": ""
+      }
+    },
+    {
+      "shape": "wheel4_Geometry",
+      "material": "",
+      "textures": {
+        "Diffuse": "",
+        "Normal": "",
+        "Specular": ""
+      }
+    },
+    {
+      "shape": "wheel4_RotationMark0",
+      "material": "",
+      "textures": {
+        "Diffuse": "",
+        "Normal": "",
+        "Specular": ""
+      }
+    },
+    {
+      "shape": "wheel4_RotationMark1",
+      "material": "",
+      "textures": {
+        "Diffuse": "",
+        "Normal": "",
+        "Specular": ""
+      }
+    },
+    {
+      "shape": "wheel5_Geometry",
+      "material": "",
+      "textures": {
+        "Diffuse": "",
+        "Normal": "",
+        "Specular": ""
+      }
+    },
+    {
+      "shape": "wheel5_RotationMark0",
+      "material": "",
+      "textures": {
+        "Diffuse": "",
+        "Normal": "",
+        "Specular": ""
+      }
+    },
+    {
+      "shape": "wheel5_RotationMark1",
+      "material": "",
+      "textures": {
+        "Diffuse": "",
+        "Normal": "",
+        "Specular": ""
+      }
+    },
+    {
+      "shape": "wheel6_Geometry",
+      "material": "",
+      "textures": {
+        "Diffuse": "",
+        "Normal": "",
+        "Specular": ""
+      }
+    },
+    {
+      "shape": "wheel6_RotationMark0",
+      "material": "",
+      "textures": {
+        "Diffuse": "",
+        "Normal": "",
+        "Specular": ""
+      }
+    },
+    {
+      "shape": "wheel6_RotationMark1",
+      "material": "",
+      "textures": {
+        "Diffuse": "",
+        "Normal": "",
+        "Specular": ""
+      }
+    },
+    {
+      "shape": "wheel7_Geometry",
+      "material": "",
+      "textures": {
+        "Diffuse": "",
+        "Normal": "",
+        "Specular": ""
+      }
+    },
+    {
+      "shape": "wheel7_RotationMark0",
+      "material": "",
+      "textures": {
+        "Diffuse": "",
+        "Normal": "",
+        "Specular": ""
+      }
+    },
+    {
+      "shape": "wheel7_RotationMark1",
+      "material": "",
+      "textures": {
+        "Diffuse": "",
+        "Normal": "",
+        "Specular": ""
+      }
+    },
+    {
+      "shape": "wheel8_Geometry",
+      "material": "",
+      "textures": {
+        "Diffuse": "",
+        "Normal": "",
+        "Specular": ""
+      }
+    },
+    {
+      "shape": "wheel8_RotationMark0",
+      "material": "",
+      "textures": {
+        "Diffuse": "",
+        "Normal": "",
+        "Specular": ""
+      }
+    },
+    {
+      "shape": "wheel8_RotationMark1",
+      "material": "",
+      "textures": {
+        "Diffuse": "",
+        "Normal": "",
+        "Specular": ""
+      }
+    }
+  ],
+  "binary_dependencies": [],
+  "shapes": 26,
+  "vertices": 792,
+  "suitability": "Reference-driven rest-pose experiment only. Existing door/wheel sequences remain; this controller never requests them. Not a stripped static NIF, baked root animation or carrying proof."
+}

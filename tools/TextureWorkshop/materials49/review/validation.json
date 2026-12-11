@@ -1,0 +1,3100 @@
+[
+  {
+    "id": "01",
+    "name": "Spalled Shelter Concrete",
+    "files": [
+      {
+        "file": "01_concrete_spall_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "728cdbd29f641e8447d892cec49d5c9b0eb8188da15a85c8873034a42dd77e35"
+      },
+      {
+        "file": "01_concrete_spall_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "7372cc1a850d82fb3976193de1d693705e6303cc13a6c395dc8719fe3ad821c2"
+      },
+      {
+        "file": "01_concrete_spall_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "cf11391c4cdf1f644caeb31770a3f40e363b4ebc1763b09f3dade22d8c933c6e"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_coverage": 1.0,
+    "numerical_map_method": {
+      "relief_recipe": "Fine aggregate relief and locally detected recessed pores; restrained depth.",
+      "height_min_m": -0.0026976505760103464,
+      "height_max_m": 0.00017926492728292942,
+      "slope_scale": 1.0,
+      "normal_min_z": 0.3283701539039612,
+      "roughness_range": [
+        0.9050000309944153,
+        0.9500000476837158
+      ],
+      "specular_range": [
+        0.19999998807907104,
+        0.19999998807907104
+      ],
+      "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+      "alpha_coverage_at_128": 1.0,
+      "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+    }
+  },
+  {
+    "id": "02",
+    "name": "Abandoned Highway Asphalt",
+    "files": [
+      {
+        "file": "02_asphalt_fissures_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "af2dcf16af57460e61e0d0d2b6c4a4fba3eb5d959b5e1f6450cd6f4d940736f5"
+      },
+      {
+        "file": "02_asphalt_fissures_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "89b89c5be6a9d5b096723113679c4af79d3ec177b544a0c49d483a50c6d2c757"
+      },
+      {
+        "file": "02_asphalt_fissures_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "11608baa78dcd8285d7097bb7fc2a4cf9394df39f0bcb28bd4ad0d92b94e7e53"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_coverage": 1.0,
+    "numerical_map_method": {
+      "relief_recipe": "Fine aggregate relief and locally detected recessed pores; restrained depth.",
+      "height_min_m": -0.0020920108072459698,
+      "height_max_m": 0.00013998756185173988,
+      "slope_scale": 1.0,
+      "normal_min_z": 0.754473865032196,
+      "roughness_range": [
+        0.9350000023841858,
+        0.9800000190734863
+      ],
+      "specular_range": [
+        0.17499999701976776,
+        0.17499999701976776
+      ],
+      "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+      "alpha_coverage_at_128": 1.0,
+      "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+    }
+  },
+  {
+    "id": "03",
+    "name": "Peeling Institutional Plaster",
+    "files": [
+      {
+        "file": "03_plaster_peeling_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "a754e7811ff26b43205509be5edbaaa721e8ed60f979bd4692883dd1a8ec603c"
+      },
+      {
+        "file": "03_plaster_peeling_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "db817c7b51414009700ec05927c1a35d56c1f497ce200b74b6607d458a84b87a"
+      },
+      {
+        "file": "03_plaster_peeling_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "b33d86efa82a34347663f8b7a5fde32b3f3283f5a5e740c18eb41c78eb1f3d6c"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_coverage": 1.0,
+    "numerical_map_method": {
+      "relief_recipe": "Colored enamel/plaster sits above exposed chips; oxide has fine crust.",
+      "height_min_m": -2.1029160052421503e-05,
+      "height_max_m": 0.001137693296186626,
+      "slope_scale": 1.0,
+      "normal_min_z": 0.8604280352592468,
+      "roughness_range": [
+        0.7549999952316284,
+        0.9900000095367432
+      ],
+      "specular_range": [
+        0.19999998807907104,
+        0.19999998807907104
+      ],
+      "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+      "alpha_coverage_at_128": 1.0,
+      "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+    }
+  },
+  {
+    "id": "04",
+    "name": "Fractured Furnace Brick",
+    "files": [
+      {
+        "file": "04_brick_mortar_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "fb22963e630525048034ec853a9788b63feebfb4e25f287d90fb70468a6b3b5e"
+      },
+      {
+        "file": "04_brick_mortar_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "ce50e26b76a09d57bf9b796ccdac57427525b72c0f46f8c1dcf31bce6bbabd24"
+      },
+      {
+        "file": "04_brick_mortar_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "20bc6aa45fdcb1ac2b43cc6cf0f4b7d12d45a182edd726388a97a9fe32236701"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_coverage": 1.0,
+    "numerical_map_method": {
+      "relief_recipe": "Desaturated pale mortar is recessed below red brick faces.",
+      "height_min_m": -0.004337881691753864,
+      "height_max_m": 0.00016585626872256398,
+      "slope_scale": 1.0,
+      "normal_min_z": 0.7167399525642395,
+      "roughness_range": [
+        0.8949999809265137,
+        0.973762035369873
+      ],
+      "specular_range": [
+        0.19999998807907104,
+        0.19999998807907104
+      ],
+      "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+      "alpha_coverage_at_128": 1.0,
+      "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+    }
+  },
+  {
+    "id": "05",
+    "name": "Chipped Granitic Stone",
+    "files": [
+      {
+        "file": "05_stone_chips_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "c39d058bff4de87b04992175626f72b0cdeaf6ae8fe7cd15b63ac24ea421b010"
+      },
+      {
+        "file": "05_stone_chips_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "66b6b005379e8bcba6e49787f01be96647abe69087c1b63a0946c82b68a2eb0c"
+      },
+      {
+        "file": "05_stone_chips_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "e5e019381b693cdfb21f3ee846188ac0c69cb1ac9259cb6cbbd3c667c0352e2d"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_coverage": 1.0,
+    "numerical_map_method": {
+      "relief_recipe": "Fine aggregate relief and locally detected recessed pores; restrained depth.",
+      "height_min_m": -0.0011978351976722479,
+      "height_max_m": 7.994570478331298e-05,
+      "slope_scale": 1.0,
+      "normal_min_z": 0.4744647443294525,
+      "roughness_range": [
+        0.8550000190734863,
+        0.9000000357627869
+      ],
+      "specular_range": [
+        0.22500000894069672,
+        0.22500000894069672
+      ],
+      "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+      "alpha_coverage_at_128": 1.0,
+      "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+    }
+  },
+  {
+    "id": "06",
+    "name": "Pitted Courthouse Limestone",
+    "files": [
+      {
+        "file": "06_limestone_pits_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "9855a16fd622433725ac86ad4426b350b2159568c060cbc2df22ce5814dec11c"
+      },
+      {
+        "file": "06_limestone_pits_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "0883881461da36aa5a79dd809d48c65a5c0641827d2d507d2a2f63db9f45c6ab"
+      },
+      {
+        "file": "06_limestone_pits_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "7343ed0e0e5bdae873515ead98301aa98637a80b8b82d2ee10ee8770f0ce2a67"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_coverage": 1.0,
+    "numerical_map_method": {
+      "relief_recipe": "Fine aggregate relief and locally detected recessed pores; restrained depth.",
+      "height_min_m": -0.0008983607403934002,
+      "height_max_m": 5.956430686637759e-05,
+      "slope_scale": 1.0,
+      "normal_min_z": 0.6301968097686768,
+      "roughness_range": [
+        0.8849999904632568,
+        0.9300000071525574
+      ],
+      "specular_range": [
+        0.19999998807907104,
+        0.19999998807907104
+      ],
+      "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+      "alpha_coverage_at_128": 1.0,
+      "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+    }
+  },
+  {
+    "id": "07",
+    "name": "Split Charcoal Slate",
+    "files": [
+      {
+        "file": "07_slate_lamina_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "9a6af459eb0aaaa329acfdaa16b5ec07d23b811997d1f4cddbf0325b34716740"
+      },
+      {
+        "file": "07_slate_lamina_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "adc5877f1de0a75a27fd6e394c43f6a7cc76e189491f9dc6704c0fbac3df4415"
+      },
+      {
+        "file": "07_slate_lamina_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "077152d644f199201b19499ee98e4d0a494a9b0f70b76562f658bcd012459ea1"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_coverage": 1.0,
+    "numerical_map_method": {
+      "relief_recipe": "Fine aggregate relief and locally detected recessed pores; restrained depth.",
+      "height_min_m": -0.0008232464897446334,
+      "height_max_m": 5.9377867728471756e-05,
+      "slope_scale": 1.0,
+      "normal_min_z": 0.8080393671989441,
+      "roughness_range": [
+        0.7850000262260437,
+        0.8300000429153442
+      ],
+      "specular_range": [
+        0.25,
+        0.25
+      ],
+      "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+      "alpha_coverage_at_128": 1.0,
+      "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+    }
+  },
+  {
+    "id": "08",
+    "name": "Sun Bleached Split Timber",
+    "files": [
+      {
+        "file": "08_wood_splits_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "4288cecfa224d0713aed9d1f23b3d8f8df6ea5d8909b9fab3badda741fc6a5b8"
+      },
+      {
+        "file": "08_wood_splits_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "9201616423b33de70afd6da7ab73c05885da977a7b27691328217f2e3eb4fa99"
+      },
+      {
+        "file": "08_wood_splits_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "dfaafc4fb21fdb54787495c07fc62e920f8cf246aa60c8ab1dd343e3b050c112"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_coverage": 1.0,
+    "numerical_map_method": {
+      "relief_recipe": "Aligned fine fibers or pores with locally detected narrow checks/creases.",
+      "height_min_m": -0.0019444797653704882,
+      "height_max_m": 0.00010480479977559298,
+      "slope_scale": 0.8766031431280779,
+      "normal_min_z": 0.41145992279052734,
+      "roughness_range": [
+        0.8350000381469727,
+        0.9600000381469727
+      ],
+      "specular_range": [
+        0.19999998807907104,
+        0.19999998807907104
+      ],
+      "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+      "alpha_coverage_at_128": 1.0,
+      "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+    }
+  },
+  {
+    "id": "09",
+    "name": "Checked Timber Endgrain",
+    "files": [
+      {
+        "file": "09_endgrain_checks_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "eadafc6f8923fe7ed22526009884facecb4b1acb46eb02822271bc65844857e3"
+      },
+      {
+        "file": "09_endgrain_checks_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "a64f1182dae2b255e740a747c708b90c88b18cd9b11cd73c872b080ed25b6689"
+      },
+      {
+        "file": "09_endgrain_checks_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "ac7cd1905d66ea6ef45b994add939201450fb6514a4ed01d5145704360b8f74a"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_coverage": 1.0,
+    "numerical_map_method": {
+      "relief_recipe": "Aligned fine fibers or pores with locally detected narrow checks/creases.",
+      "height_min_m": -0.001608407124876976,
+      "height_max_m": 8.62560627865605e-05,
+      "slope_scale": 0.7248258775535127,
+      "normal_min_z": 0.33736082911491394,
+      "roughness_range": [
+        0.8550000190734863,
+        0.9800000190734863
+      ],
+      "specular_range": [
+        0.19999998807907104,
+        0.19999998807907104
+      ],
+      "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+      "alpha_coverage_at_128": 1.0,
+      "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+    }
+  },
+  {
+    "id": "10",
+    "name": "Pitted Foundry Steel",
+    "files": [
+      {
+        "file": "10_rust_pitting_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "ea3b498d7bf99652acaf49b7b4005154f36e1faf52d66ea01940251397876bc8"
+      },
+      {
+        "file": "10_rust_pitting_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "97a42d81fcbb3d4bbb20c1ada12f835817493423a6eb2ce2873a4d5e03da3ff8"
+      },
+      {
+        "file": "10_rust_pitting_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "4066f86aa73330c629ef067242c2306d32f9681e16b0e6ba2e6cc6d2d5ae917e"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_coverage": 1.0,
+    "numerical_map_method": {
+      "relief_recipe": "Raised oxide crust and local pits, with fine granular flakes.",
+      "height_min_m": -0.00042528004269115627,
+      "height_max_m": 0.00041480170330032706,
+      "slope_scale": 1.0,
+      "normal_min_z": 0.5287327170372009,
+      "roughness_range": [
+        0.7768202424049377,
+        0.9900000095367432
+      ],
+      "specular_range": [
+        0.19999998807907104,
+        0.8999999761581421
+      ],
+      "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+      "alpha_coverage_at_128": 1.0,
+      "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+    }
+  },
+  {
+    "id": "11",
+    "name": "Scored Machine Steel",
+    "files": [
+      {
+        "file": "11_metal_scratches_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "39eed88f6d2d7860e9234138708b20e09062d32dcf7d91acd1db7cb4c84ec4de"
+      },
+      {
+        "file": "11_metal_scratches_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "cdbf77988d4174da062578bc9c4b344eba46ed295e0fa8f169d8d28274f952a9"
+      },
+      {
+        "file": "11_metal_scratches_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "3140962612f5e7898f20538b4b39a72f13bc81c47eba09bc98c349f551079609"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_coverage": 1.0,
+    "numerical_map_method": {
+      "relief_recipe": "Narrow scratches/craze lines are recessed; intact surface stays smooth.",
+      "height_min_m": -0.00023268059885594994,
+      "height_max_m": 4.6188069973140955e-06,
+      "slope_scale": 1.0,
+      "normal_min_z": 0.8611956238746643,
+      "roughness_range": [
+        0.2800000011920929,
+        0.6297194957733154
+      ],
+      "specular_range": [
+        0.19999998807907104,
+        0.8999999761581421
+      ],
+      "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+      "alpha_coverage_at_128": 1.0,
+      "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+    }
+  },
+  {
+    "id": "12",
+    "name": "Hammered Salvage Steel",
+    "files": [
+      {
+        "file": "12_hammered_dents_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "40842d6449285561619c2d1e0d56a2b0b980d69b9bd780609678da99b881264d"
+      },
+      {
+        "file": "12_hammered_dents_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "4df518dec6086aca50994b9be1a1818b15c4a59016cf93c3fe246941919bcdc8"
+      },
+      {
+        "file": "12_hammered_dents_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "a3996d91e643ba64451cd5cdf6487f38ee82fd94b28a9b5582fed972b74c325e"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_coverage": 1.0,
+    "numerical_map_method": {
+      "relief_recipe": "Low-frequency hammered relief estimate with restrained microtexture.",
+      "height_min_m": -0.00023501670511905104,
+      "height_max_m": 0.00035237125121057034,
+      "slope_scale": 1.0,
+      "normal_min_z": 0.974826455116272,
+      "roughness_range": [
+        0.42250001430511475,
+        0.6841275095939636
+      ],
+      "specular_range": [
+        0.19999998807907104,
+        0.8999999761581421
+      ],
+      "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+      "alpha_coverage_at_128": 1.0,
+      "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+    }
+  },
+  {
+    "id": "13",
+    "name": "Chipped Shelter Enamel",
+    "files": [
+      {
+        "file": "13_chipped_paint_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "1dcf212df1c41c90cfc45b35b377d91b76349a929570ff48c31b893ec083be30"
+      },
+      {
+        "file": "13_chipped_paint_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "f0faeaf8a5c1238cbe45670065ca395e2b7d70589daa118511d955f3c5eccc0a"
+      },
+      {
+        "file": "13_chipped_paint_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "9b7441c6b203f78e7b651da3f214d218b9e06f874e79479c690d0c095cb5f9ac"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_coverage": 1.0,
+    "numerical_map_method": {
+      "relief_recipe": "Colored enamel/plaster sits above exposed chips; oxide has fine crust.",
+      "height_min_m": -4.362019808468176e-06,
+      "height_max_m": 0.0003038157301489264,
+      "slope_scale": 1.0,
+      "normal_min_z": 0.9651620984077454,
+      "roughness_range": [
+        0.4825202524662018,
+        0.9599449038505554
+      ],
+      "specular_range": [
+        0.19999998807907104,
+        0.8999999761581421
+      ],
+      "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+      "alpha_coverage_at_128": 1.0,
+      "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+    }
+  },
+  {
+    "id": "14",
+    "name": "Crazed Utility Ceramic",
+    "files": [
+      {
+        "file": "14_ceramic_crazing_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "3c16c9f9372781fb1d44b6e9106e2b73273d29c9bc663f6a34759cbeb421a097"
+      },
+      {
+        "file": "14_ceramic_crazing_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "e9f39750463083efa5b4cc984c71f7278f14f6ed519752e6d9802bb5cc43fdb1"
+      },
+      {
+        "file": "14_ceramic_crazing_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "e7b757919fa02eda3745c504644175ef757a3a0fc72148fea68b84f91bb8f748"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_coverage": 1.0,
+    "numerical_map_method": {
+      "relief_recipe": "Narrow scratches/craze lines are recessed; intact surface stays smooth.",
+      "height_min_m": -0.0001959827495738864,
+      "height_max_m": 3.457786533545004e-06,
+      "slope_scale": 1.0,
+      "normal_min_z": 0.9226962327957153,
+      "roughness_range": [
+        0.2750000059604645,
+        0.4899999797344208
+      ],
+      "specular_range": [
+        0.22500000894069672,
+        0.22500000894069672
+      ],
+      "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+      "alpha_coverage_at_128": 1.0,
+      "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+    }
+  },
+  {
+    "id": "15",
+    "name": "Cracked Cable Rubber",
+    "files": [
+      {
+        "file": "15_rubber_cracks_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "7999187a63a88300012988d89a23540efe0dac3eec22ed149064133e0db79d29"
+      },
+      {
+        "file": "15_rubber_cracks_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "71f64974b887a71236d506c2d08af6edb24df601693e8e0055d85be1d364c75f"
+      },
+      {
+        "file": "15_rubber_cracks_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "4e1bad14562331c8b784f95c425dfc78cd920205e7ec4fe885e5bf1365349694"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_coverage": 1.0,
+    "numerical_map_method": {
+      "relief_recipe": "Aligned fine fibers or pores with locally detected narrow checks/creases.",
+      "height_min_m": -0.00041773339034989476,
+      "height_max_m": 3.4922806662507355e-05,
+      "slope_scale": 1.0,
+      "normal_min_z": 0.7846086621284485,
+      "roughness_range": [
+        0.8450000286102295,
+        0.9474565386772156
+      ],
+      "specular_range": [
+        0.17499999701976776,
+        0.17499999701976776
+      ],
+      "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+      "alpha_coverage_at_128": 1.0,
+      "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+    }
+  },
+  {
+    "id": "16",
+    "name": "Creased Salvage Leather",
+    "files": [
+      {
+        "file": "16_leather_creases_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "45a601194f948c524e6711ee10e327388943ab4a890ed25ffc621c2fd9a07e0c"
+      },
+      {
+        "file": "16_leather_creases_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "ceaee0f7c3ae79b2f4f5a70a2a4993cf4704dcaee9eff29c6697c9185c219914"
+      },
+      {
+        "file": "16_leather_creases_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "0ee08fd9bb036dc75d1ce24da35bf898065e256f4641f4dd9e7b0e3082ab0325"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_coverage": 1.0,
+    "numerical_map_method": {
+      "relief_recipe": "Aligned fine fibers or pores with locally detected narrow checks/creases.",
+      "height_min_m": -0.00023261942260432988,
+      "height_max_m": 2.9338734748307616e-05,
+      "slope_scale": 1.0,
+      "normal_min_z": 0.8745046257972717,
+      "roughness_range": [
+        0.6350000500679016,
+        0.7121621370315552
+      ],
+      "specular_range": [
+        0.22500000894069672,
+        0.22500000894069672
+      ],
+      "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+      "alpha_coverage_at_128": 1.0,
+      "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+    }
+  },
+  {
+    "id": "17",
+    "name": "Frayed Civil Defense Canvas",
+    "files": [
+      {
+        "file": "17_fabric_fray_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "594ff1f01f852e1ac9a71e935be539ad57b07b6490ef03536a8668ba524d6aed"
+      },
+      {
+        "file": "17_fabric_fray_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "8f5c4b33297278216f7806bb5c9b29d7398a92a5416fea90224a5870e668e9db"
+      },
+      {
+        "file": "17_fabric_fray_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "47b805eacf162377441b6aee38b1e45715b88134907c42494b68a10a2d809bea"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_coverage": 1.0,
+    "numerical_map_method": {
+      "relief_recipe": "Aligned fine fibers or pores with locally detected narrow checks/creases.",
+      "height_min_m": -0.000254844781011343,
+      "height_max_m": 1.3928588487033267e-05,
+      "slope_scale": 1.0,
+      "normal_min_z": 0.5996077656745911,
+      "roughness_range": [
+        0.9050000309944153,
+        0.9900000095367432
+      ],
+      "specular_range": [
+        0.17499999701976776,
+        0.17499999701976776
+      ],
+      "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+      "alpha_coverage_at_128": 1.0,
+      "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+    }
+  },
+  {
+    "id": "18",
+    "name": "Compacted Wasteland Soil",
+    "files": [
+      {
+        "file": "18_soil_clods_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "1b69fa8c22f6a040443e8525429f5666725d03bb162c602f9b28955054f5ee87"
+      },
+      {
+        "file": "18_soil_clods_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "ce8f0a326814cebdfefc057de09cd2ed3399e513b1ef1f0d344039c2c5ee4d54"
+      },
+      {
+        "file": "18_soil_clods_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "39ffea812c6ca841952c7ac3f2251f3af3e81e78fe41fa1d2512187f2dba7c29"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_coverage": 1.0,
+    "numerical_map_method": {
+      "relief_recipe": "Joint or impression recesses selected by local contrast; granular surface detail.",
+      "height_min_m": -0.004623446147888899,
+      "height_max_m": 0.00021538037981372327,
+      "slope_scale": 1.0,
+      "normal_min_z": 0.48626071214675903,
+      "roughness_range": [
+        0.9449999928474426,
+        0.9900000095367432
+      ],
+      "specular_range": [
+        0.14999999105930328,
+        0.14999999105930328
+      ],
+      "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+      "alpha_coverage_at_128": 1.0,
+      "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+    }
+  },
+  {
+    "id": "19",
+    "name": "Moss Reclaiming Concrete",
+    "files": [
+      {
+        "file": "19_moss_colonies_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "6753ee23840e7425172a616622e2a01880b191126b046e9439c08af01d572575"
+      },
+      {
+        "file": "19_moss_colonies_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "a4aec2b7de56c9e35e54877b6f0bb7efa268b024a922656c9154197262c78fc7"
+      },
+      {
+        "file": "19_moss_colonies_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "6199fadfd08193840cf4dcbb23c4d641baad7a754bfff68069e603d39b3b85d6"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_coverage": 1.0,
+    "numerical_map_method": {
+      "relief_recipe": "Green/ochre moss colonies rise above their concrete substrate.",
+      "height_min_m": -0.00014766906679142267,
+      "height_max_m": 0.0015175212174654007,
+      "slope_scale": 1.0,
+      "normal_min_z": 0.6140892505645752,
+      "roughness_range": [
+        0.9050000309944153,
+        0.9900000095367432
+      ],
+      "specular_range": [
+        0.19999998807907104,
+        0.19999998807907104
+      ],
+      "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+      "alpha_coverage_at_128": 1.0,
+      "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+    }
+  },
+  {
+    "id": "20",
+    "name": "Ballistic Scarred Armor",
+    "files": [
+      {
+        "file": "20_bullet_impact_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "fb52cc025dcbc7c713c5dc416de06fa8a6c792f3c2dff59934e9daac75b4eaa1"
+      },
+      {
+        "file": "20_bullet_impact_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "28ecbf08da5215894d173957e41122967743a60e62128ad0bb7c222e36765aca"
+      },
+      {
+        "file": "20_bullet_impact_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "5ab54e3349c8d5d28a729dea8645b5dedec27c2cfb9b4a53d3a1542475f0bbfd"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_coverage": 1.0,
+    "numerical_map_method": {
+      "relief_recipe": "Dark impact interiors form concave bowls with restrained compressed rims.",
+      "height_min_m": -0.0014783429214730859,
+      "height_max_m": 0.000708647770807147,
+      "slope_scale": 1.0,
+      "normal_min_z": 0.6037744879722595,
+      "roughness_range": [
+        0.48249998688697815,
+        0.7706432342529297
+      ],
+      "specular_range": [
+        0.19999998807907104,
+        0.8999999761581421
+      ],
+      "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+      "alpha_coverage_at_128": 1.0,
+      "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+    }
+  },
+  {
+    "id": "21",
+    "name": "Buckshot Scarred Enamel",
+    "files": [
+      {
+        "file": "21_pellet_impacts_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "d7dacfcb77a022615943c68dd36347052b22633269cfac3c2db75ac61654fc35"
+      },
+      {
+        "file": "21_pellet_impacts_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "7377eb0da620fa8fa5b62792e712f965306c4e80abcd530e7b88f7b7e1844eba"
+      },
+      {
+        "file": "21_pellet_impacts_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "d4639471df7eb88e80f99e2d5cea791e39ae2c3a145478da515e45f298bac774"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_coverage": 1.0,
+    "numerical_map_method": {
+      "relief_recipe": "Dark impact interiors form concave bowls with restrained compressed rims.",
+      "height_min_m": -0.0019068422261625528,
+      "height_max_m": 0.0006090740207582712,
+      "slope_scale": 1.0,
+      "normal_min_z": 0.7179484963417053,
+      "roughness_range": [
+        0.5162550210952759,
+        0.7800000309944153
+      ],
+      "specular_range": [
+        0.19999998807907104,
+        0.8999999761581421
+      ],
+      "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+      "alpha_coverage_at_128": 1.0,
+      "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+    }
+  },
+  {
+    "id": "22",
+    "name": "Gouged Bunker Steel",
+    "files": [
+      {
+        "file": "22_shrapnel_gouges_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "21233688c276a4c3bc69e7edb9090040d5878b18ee0fa3ffd907a3bc92bdd48f"
+      },
+      {
+        "file": "22_shrapnel_gouges_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "58cb40428c6f136ffa6427bc754290e191be0f78ab8e8ac445cca020fc7059c4"
+      },
+      {
+        "file": "22_shrapnel_gouges_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "631bb8beab662229b5b365f58c6e217457b1ae5194974808ff9a7a0a886f78d0"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_coverage": 1.0,
+    "numerical_map_method": {
+      "relief_recipe": "Desaturated exposed-metal gouges are recessed; corrosion remains shallow.",
+      "height_min_m": -0.002736789872869849,
+      "height_max_m": 0.0006453101523220539,
+      "slope_scale": 1.0,
+      "normal_min_z": 0.6095964312553406,
+      "roughness_range": [
+        0.4749999940395355,
+        0.7991674542427063
+      ],
+      "specular_range": [
+        0.19999998807907104,
+        0.8999999761581421
+      ],
+      "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+      "alpha_coverage_at_128": 1.0,
+      "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+    }
+  },
+  {
+    "id": "23",
+    "name": "Blast Blackened Concrete",
+    "files": [
+      {
+        "file": "23_blast_soot_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "7f851b9d8ea9893884837d98422d6de013cf72b015387821b22598337b73fade"
+      },
+      {
+        "file": "23_blast_soot_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "b97eac7e1ce64bdcc6338f9be205738a9b866968ac8a92c9678ecd48d096b65e"
+      },
+      {
+        "file": "23_blast_soot_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "e3b10e04eda61bdf5b50f7dd11764b70711d546a6f828f13551e340110bfda04"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_coverage": 1.0,
+    "numerical_map_method": {
+      "relief_recipe": "Stain pigment remains nearly flat; only substrate pores and thin residue contribute.",
+      "height_min_m": -2.0549539840430953e-05,
+      "height_max_m": 2.2050327970646322e-05,
+      "slope_scale": 1.0,
+      "normal_min_z": 0.9999011754989624,
+      "roughness_range": [
+        0.9449999928474426,
+        0.9900000095367432
+      ],
+      "specular_range": [
+        0.125,
+        0.125
+      ],
+      "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+      "alpha_coverage_at_128": 1.0,
+      "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+    }
+  },
+  {
+    "id": "24",
+    "name": "Fire Scorched Plaster",
+    "files": [
+      {
+        "file": "24_fire_licks_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "47d6757fac56cd4f2e04ccef04ea029cb3e1c657bf7404e05cdace50dd512e09"
+      },
+      {
+        "file": "24_fire_licks_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "f7af6740f3d8267526ced3c1966c52cb274016264f7b9555398e717c028e0f25"
+      },
+      {
+        "file": "24_fire_licks_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "bbab336612871e646371c8e298388709c936aa095fd9cb346190c93f4850602f"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_coverage": 1.0,
+    "numerical_map_method": {
+      "relief_recipe": "Stain pigment remains nearly flat; only substrate pores and thin residue contribute.",
+      "height_min_m": -5.3625251894118264e-05,
+      "height_max_m": 8.309285476570949e-05,
+      "slope_scale": 1.0,
+      "normal_min_z": 0.9989074468612671,
+      "roughness_range": [
+        0.9350000023841858,
+        0.9900000095367432
+      ],
+      "specular_range": [
+        0.14999999105930328,
+        0.14999999105930328
+      ],
+      "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+      "alpha_coverage_at_128": 1.0,
+      "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+    }
+  },
+  {
+    "id": "25",
+    "name": "Rust Streaked Facility Wall",
+    "files": [
+      {
+        "file": "25_rust_runoff_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "fb5f9586f2d3d7986d3a3822f9a04b5cd5f6b80cd289d11189b6f0e7f7278ef9"
+      },
+      {
+        "file": "25_rust_runoff_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "c93d664f5dacdc9b756614729c36e0d393d782b82973226fbcac0b5da568b00b"
+      },
+      {
+        "file": "25_rust_runoff_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "618e043213363e809b4e0f1109441a1d146e9d294c5a100fbcc4946391b410d0"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_coverage": 1.0,
+    "numerical_map_method": {
+      "relief_recipe": "Stain pigment remains nearly flat; only substrate pores and thin residue contribute.",
+      "height_min_m": -1.7375572497257963e-05,
+      "height_max_m": 4.2170024244114757e-05,
+      "slope_scale": 1.0,
+      "normal_min_z": 0.9996999502182007,
+      "roughness_range": [
+        0.5856977105140686,
+        0.9900000095367432
+      ],
+      "specular_range": [
+        0.19999998807907104,
+        0.8999999761581421
+      ],
+      "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+      "alpha_coverage_at_128": 1.0,
+      "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+    }
+  },
+  {
+    "id": "26",
+    "name": "Rain Washed Concrete",
+    "files": [
+      {
+        "file": "26_rain_streaks_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "e0282a1e19a1b873666f4e9754a696d3d343c3b827389c6950c5ad2a375fb936"
+      },
+      {
+        "file": "26_rain_streaks_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "8af1303b12bee3d50d41b8383fa0ad5db8eba25cf9364c660c778592eedf212c"
+      },
+      {
+        "file": "26_rain_streaks_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "4d41707a0333ceb9fe3b788aeed8f3654cc7f7ba2269307189858b744270f282"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_coverage": 1.0,
+    "numerical_map_method": {
+      "relief_recipe": "Stain pigment remains nearly flat; only substrate pores and thin residue contribute.",
+      "height_min_m": -4.0234834159491584e-05,
+      "height_max_m": 9.640928510634694e-06,
+      "slope_scale": 1.0,
+      "normal_min_z": 0.9997925162315369,
+      "roughness_range": [
+        0.875,
+        0.9200317859649658
+      ],
+      "specular_range": [
+        0.19999998807907104,
+        0.19999998807907104
+      ],
+      "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+      "alpha_coverage_at_128": 1.0,
+      "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+    }
+  },
+  {
+    "id": "27",
+    "name": "Workshop Oil Stained Slab",
+    "files": [
+      {
+        "file": "27_oil_pool_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "a9c27c86e191259a64e6d4b2a274c903b88d9991ea97d276b344ed9aeaf774a7"
+      },
+      {
+        "file": "27_oil_pool_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "5b0676bfb2d16673cebe19fb709c9bb8dbcbed61f8cd5ca849b6f85125621ef3"
+      },
+      {
+        "file": "27_oil_pool_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "c1752d8df84eeeb80a436e9d4dff8261407fa126e654a73f9484e22d1fd4fa9d"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_coverage": 1.0,
+    "numerical_map_method": {
+      "relief_recipe": "Dark oil forms a thin smooth film; dry concrete remains rough, not a deep hole.",
+      "height_min_m": -1.690734166004404e-06,
+      "height_max_m": 1.7775060769054107e-05,
+      "slope_scale": 1.0,
+      "normal_min_z": 0.9999885559082031,
+      "roughness_range": [
+        0.12699998915195465,
+        0.9005175828933716
+      ],
+      "specular_range": [
+        0.19999998807907104,
+        0.2750000059604645
+      ],
+      "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+      "alpha_coverage_at_128": 1.0,
+      "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+    }
+  },
+  {
+    "id": "28",
+    "name": "Flood Tide Mark Plaster",
+    "files": [
+      {
+        "file": "28_damp_tidelines_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "1e8b38d468138b18a15f7d6c63cc9bdd6265ee93920c281b5c3c944ceab087c1"
+      },
+      {
+        "file": "28_damp_tidelines_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "d239414a4d1c0fcd25161609c7f16ab7db6c8fe242e6857c0f5ef94cfbcddfdc"
+      },
+      {
+        "file": "28_damp_tidelines_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "5349cc2fcc54d5a851d59fbb7e51d6888ab7f45ca94f79a592a6f4c827b8d79f"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_coverage": 1.0,
+    "numerical_map_method": {
+      "relief_recipe": "Stain pigment remains nearly flat; only substrate pores and thin residue contribute.",
+      "height_min_m": -3.4242330002598464e-05,
+      "height_max_m": 3.283303522039205e-05,
+      "slope_scale": 1.0,
+      "normal_min_z": 0.9996196031570435,
+      "roughness_range": [
+        0.643233060836792,
+        0.8971864581108093
+      ],
+      "specular_range": [
+        0.19999998807907104,
+        0.19999998807907104
+      ],
+      "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+      "alpha_coverage_at_128": 1.0,
+      "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+    }
+  },
+  {
+    "id": "29",
+    "name": "Efflorescent Foundation Stone",
+    "files": [
+      {
+        "file": "29_salt_dendrites_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "4b258e9a2a81ff88aeeaa9441b0a88e6768e7a3ed534ff0c2ec86e9c8e9723b8"
+      },
+      {
+        "file": "29_salt_dendrites_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "bedab657e67c782e820f5373d66f9f0e37acbb0750493d6ba66aab4e571db1eb"
+      },
+      {
+        "file": "29_salt_dendrites_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "1e8608533e8d3fc185fce20e6e9bea95b7b5844cfde0cdccfb146bf46b43a97c"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_coverage": 1.0,
+    "numerical_map_method": {
+      "relief_recipe": "Light salt/chalk deposits are raised thin pigment or crystalline layers.",
+      "height_min_m": -1.6261968994513154e-05,
+      "height_max_m": 0.00044752861140295863,
+      "slope_scale": 1.0,
+      "normal_min_z": 0.9365988969802856,
+      "roughness_range": [
+        0.9553303122520447,
+        0.9900000095367432
+      ],
+      "specular_range": [
+        0.17499999701976776,
+        0.17499999701976776
+      ],
+      "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+      "alpha_coverage_at_128": 1.0,
+      "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+    }
+  },
+  {
+    "id": "30",
+    "name": "Scaled Boiler Corrosion",
+    "files": [
+      {
+        "file": "30_flaked_corrosion_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "3689ffc01ef50429ca36c68ec4dcf8aaf77228c4fe520bdcb8985f9f04931e07"
+      },
+      {
+        "file": "30_flaked_corrosion_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "5269dd8a2a966519e7af6923ebc4e53c73192a610b925911e6320cd282c914d6"
+      },
+      {
+        "file": "30_flaked_corrosion_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "dd7f002b54025b1c48aca6abfa3917e569cf388f4b6a63951b6edb10623cfb91"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_coverage": 1.0,
+    "numerical_map_method": {
+      "relief_recipe": "Raised oxide crust and local pits, with fine granular flakes.",
+      "height_min_m": -0.0006746529834344983,
+      "height_max_m": 0.0004837210872210562,
+      "slope_scale": 1.0,
+      "normal_min_z": 0.6160860061645508,
+      "roughness_range": [
+        0.8148070573806763,
+        0.9900000095367432
+      ],
+      "specular_range": [
+        0.19999998807907104,
+        0.8999999761581421
+      ],
+      "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+      "alpha_coverage_at_128": 1.0,
+      "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+    }
+  },
+  {
+    "id": "31",
+    "name": "Torn Salvage Sheet",
+    "files": [
+      {
+        "file": "31_torn_sheet_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "b5cfef9debe6278c5d3abf815db4aa3526e5836d83c2e6209673887c881541ed"
+      },
+      {
+        "file": "31_torn_sheet_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "bf6334d7f63cfc8aac2a744b9aefd64455c69bd7bc6429bc5d7d94495da2b05c"
+      },
+      {
+        "file": "31_torn_sheet_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "6700f33704791753fb49fd5300dff6f0b391d31f02c5cae57806cb9c750e9d9b"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_coverage": 0.9166133403778076,
+    "numerical_map_method": {
+      "relief_recipe": "True alpha tear with shallow lifted metal lip around the opening.",
+      "height_min_m": -4.994013215764426e-05,
+      "height_max_m": 0.001410108059644699,
+      "slope_scale": 1.0,
+      "normal_min_z": 0.6286006569862366,
+      "roughness_range": [
+        0.49000000953674316,
+        0.8200000524520874
+      ],
+      "specular_range": [
+        0.19999998807907104,
+        0.8999999761581421
+      ],
+      "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+      "alpha_coverage_at_128": 0.916614294052124,
+      "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+    }
+  },
+  {
+    "id": "32",
+    "name": "Welded Bunker Patch",
+    "files": [
+      {
+        "file": "32_patch_weld_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "47a2ac5f0b2ff6e826b867dc9204fc4b6f6ef81f796c7f790147b2d51e344b01"
+      },
+      {
+        "file": "32_patch_weld_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "dea05c66bbd70435a1d532ef98cffbd8a63a607db0086ba13258cf9ec753ae35"
+      },
+      {
+        "file": "32_patch_weld_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "07a25946c627529c80915f9b7770d4aedb8672cedb886504cf61d2b9f9fa38c0"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_coverage": 1.0,
+    "numerical_map_method": {
+      "relief_recipe": "Raised patch/weld/fastener/tread regions estimated from local exposed-metal regions.",
+      "height_min_m": -1.732270720822271e-05,
+      "height_max_m": 0.0015918734716251493,
+      "slope_scale": 1.0,
+      "normal_min_z": 0.9246415495872498,
+      "roughness_range": [
+        0.49000000953674316,
+        0.8134137392044067
+      ],
+      "specular_range": [
+        0.19999998807907104,
+        0.8999999761581421
+      ],
+      "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+      "alpha_coverage_at_128": 1.0,
+      "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+    }
+  },
+  {
+    "id": "33",
+    "name": "Riveted Shelter Plate",
+    "files": [
+      {
+        "file": "33_rivet_grid_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "6a0f03763f432c58df00f0c3225e1b95b3994b16886596f8f44d8c197987c1ab"
+      },
+      {
+        "file": "33_rivet_grid_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "5d4099d75bf15907eddbaf6e01e7fb5e16e1d4b4da00751baa59e0e390af9776"
+      },
+      {
+        "file": "33_rivet_grid_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "f901564c8d8333bc7725c69d0346ccaab30902afb2449f3788afe4d8b34823a5"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_coverage": 1.0,
+    "numerical_map_method": {
+      "relief_recipe": "Raised patch/weld/fastener/tread regions estimated from local exposed-metal regions.",
+      "height_min_m": -1.5547399016213603e-05,
+      "height_max_m": 0.001641176058910787,
+      "slope_scale": 1.0,
+      "normal_min_z": 0.9243101477622986,
+      "roughness_range": [
+        0.48357269167900085,
+        0.7877404689788818
+      ],
+      "specular_range": [
+        0.19999998807907104,
+        0.8999999761581421
+      ],
+      "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+      "alpha_coverage_at_128": 1.0,
+      "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+    }
+  },
+  {
+    "id": "34",
+    "name": "Workshop Weld Seam",
+    "files": [
+      {
+        "file": "34_weld_bead_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "01c6cd845d007be22b25403c130ae966cd38af2aa9758541b3b52a8b8dbf0445"
+      },
+      {
+        "file": "34_weld_bead_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "aaf04b4f126d3c84aafb095f3404b534be42e4cb7eb31fa751a937bebb2fe7e4"
+      },
+      {
+        "file": "34_weld_bead_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "c21f420df5aa18f518bdbb013f262c8573f07eceb1c55e64c4de903bf2ec96eb"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_coverage": 1.0,
+    "numerical_map_method": {
+      "relief_recipe": "Raised patch/weld/fastener/tread regions estimated from local exposed-metal regions.",
+      "height_min_m": -1.1249279850744642e-05,
+      "height_max_m": 0.0010324999457225204,
+      "slope_scale": 1.0,
+      "normal_min_z": 0.8632068634033203,
+      "roughness_range": [
+        0.39249998331069946,
+        0.6278931498527527
+      ],
+      "specular_range": [
+        0.19999998807907104,
+        0.8999999761581421
+      ],
+      "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+      "alpha_coverage_at_128": 1.0,
+      "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+    }
+  },
+  {
+    "id": "35",
+    "name": "Corroded Security Mesh",
+    "files": [
+      {
+        "file": "35_chain_mesh_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "9af33a1795ef29e7f001d0c32920d4ac042d4bda9d0d21460087dfb1becb4c5d"
+      },
+      {
+        "file": "35_chain_mesh_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "e4acc6d9076c9a70ff8b9e77036c6be2848fd36d3615a0fdbe6bcbc0366159be"
+      },
+      {
+        "file": "35_chain_mesh_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "0c854e7555d9f5fc8175f3d33725fdf70351c13415e6130c064fd79c32dba140"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_coverage": 0.22033214569091797,
+    "numerical_map_method": {
+      "relief_recipe": "Wire cross-sections rounded using distance inside true alpha coverage.",
+      "height_min_m": -6.982520517340163e-06,
+      "height_max_m": 0.001006982522085309,
+      "slope_scale": 1.0,
+      "normal_min_z": 0.9532757997512817,
+      "roughness_range": [
+        0.36250001192092896,
+        0.6500000357627869
+      ],
+      "specular_range": [
+        0.19999998807907104,
+        0.8999999761581421
+      ],
+      "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+      "alpha_coverage_at_128": 0.2204117774963379,
+      "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+    }
+  },
+  {
+    "id": "36",
+    "name": "Frayed Utility Cable Loom",
+    "files": [
+      {
+        "file": "36_frayed_cables_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "3294727a832a2b8a9d594b1b0f37bfdc62b3927e23bbac62507b8a9eba330493"
+      },
+      {
+        "file": "36_frayed_cables_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "84dd2c1eae3bf456e436cebc1f9eb23791691d97c9d2b6f297f9a83b5d7be688"
+      },
+      {
+        "file": "36_frayed_cables_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "53cc42f6a324d1e7aff63e65409e653605bdd019a8fa611c2b3eddd479e4d16e"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_coverage": 1.0,
+    "numerical_map_method": {
+      "relief_recipe": "Vertical cable ridges follow broad cross-fiber color structure.",
+      "height_min_m": -4.436189556145109e-05,
+      "height_max_m": 0.001341722090728581,
+      "slope_scale": 1.0,
+      "normal_min_z": 0.8322274684906006,
+      "roughness_range": [
+        0.634164035320282,
+        0.8915199041366577
+      ],
+      "specular_range": [
+        0.19999998807907104,
+        0.8999999761581421
+      ],
+      "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+      "alpha_coverage_at_128": 1.0,
+      "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+    }
+  },
+  {
+    "id": "37",
+    "name": "Oxidized Corrugated Shelter",
+    "files": [
+      {
+        "file": "37_metal_corrugation_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "9ef8bd167df90afeb13ad796447f16a18a11dd6fd981c2217e4d1b56cee9622f"
+      },
+      {
+        "file": "37_metal_corrugation_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "e3a21566871f3d1a48c5ec571e12f60634644097f89bc8e38c1684ad78ec9804"
+      },
+      {
+        "file": "37_metal_corrugation_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "3c5db8d499e1038cfe25f5a334a50af9ce311a5e6312daa19a911c51a5654886"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_coverage": 1.0,
+    "numerical_map_method": {
+      "relief_recipe": "Continuous corrugation geometry fitted to the artwork column frequency and phase.",
+      "height_min_m": -0.0017437570495530963,
+      "height_max_m": 0.0017460569506511092,
+      "slope_scale": 1.0,
+      "normal_min_z": 0.987144410610199,
+      "roughness_range": [
+        0.45250001549720764,
+        0.7620198726654053
+      ],
+      "specular_range": [
+        0.19999998807907104,
+        0.8999999761581421
+      ],
+      "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+      "alpha_coverage_at_128": 1.0,
+      "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+    }
+  },
+  {
+    "id": "38",
+    "name": "Wind Sorted Dune Sand",
+    "files": [
+      {
+        "file": "38_wind_sand_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "76ac99158f3863bf840ec64e321834467174c83385b656f1c3a5c82be1b74256"
+      },
+      {
+        "file": "38_wind_sand_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "204190f5cc9fe45b4dbc8bbe59ee56d7ab85e5a0c61bfbe16b9703ae0e7f1c06"
+      },
+      {
+        "file": "38_wind_sand_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "038b441fcbee71e7b7f7fa76327cfb12d6778df046ad53b00eaeea5a8551671d"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_coverage": 1.0,
+    "numerical_map_method": {
+      "relief_recipe": "Broad sand ripple relief follows local bands, with fine granular variation.",
+      "height_min_m": -0.0007934444001875818,
+      "height_max_m": 0.0006648406852036715,
+      "slope_scale": 1.0,
+      "normal_min_z": 0.9750417470932007,
+      "roughness_range": [
+        0.9549999833106995,
+        0.9900000095367432
+      ],
+      "specular_range": [
+        0.14999999105930328,
+        0.14999999105930328
+      ],
+      "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+      "alpha_coverage_at_128": 1.0,
+      "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+    }
+  },
+  {
+    "id": "39",
+    "name": "Truck Tread in Mud",
+    "files": [
+      {
+        "file": "39_tire_tread_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "ad54f9e0864f152952e2251ae2d87e4cfc0f5e30478ee0eb9d8bed4667d91fac"
+      },
+      {
+        "file": "39_tire_tread_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "629e4ac74e21595243ab411b84d1596f3c89c36798f3f3654d723a641a53ff61"
+      },
+      {
+        "file": "39_tire_tread_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "3fc78fcec713cf0bb0344f855a063e766fd67ceee0805b44a8cbb8fc4fafbaad"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_coverage": 1.0,
+    "numerical_map_method": {
+      "relief_recipe": "Joint or impression recesses selected by local contrast; granular surface detail.",
+      "height_min_m": -0.002282266039401293,
+      "height_max_m": 0.00010769918299047276,
+      "slope_scale": 1.0,
+      "normal_min_z": 0.6618788242340088,
+      "roughness_range": [
+        0.8008144497871399,
+        0.9068726897239685
+      ],
+      "specular_range": [
+        0.17499999701976776,
+        0.17499999701976776
+      ],
+      "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+      "alpha_coverage_at_128": 1.0,
+      "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+    }
+  },
+  {
+    "id": "40",
+    "name": "Workboot Track in Dust",
+    "files": [
+      {
+        "file": "40_boot_tread_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "13da183c66388d3dc23b57e887f246cdc27dc20c68926c6bc36799d217fb150a"
+      },
+      {
+        "file": "40_boot_tread_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "7231c4780916ad04f8167324ddd7eb1fd2be96cfa3ea2aaf923159d89de10308"
+      },
+      {
+        "file": "40_boot_tread_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "531ba271b129f9bf11108d62b24cc63e9d11b50dda0cf3c0fbd2932521a4cc27"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_coverage": 1.0,
+    "numerical_map_method": {
+      "relief_recipe": "Joint or impression recesses selected by local contrast; granular surface detail.",
+      "height_min_m": -0.0013881640043109655,
+      "height_max_m": 6.410485366359353e-05,
+      "slope_scale": 1.0,
+      "normal_min_z": 0.6805769801139832,
+      "roughness_range": [
+        0.9449999928474426,
+        0.9900000095367432
+      ],
+      "specular_range": [
+        0.14999999105930328,
+        0.14999999105930328
+      ],
+      "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+      "alpha_coverage_at_128": 1.0,
+      "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+    }
+  },
+  {
+    "id": "41",
+    "name": "Worn Factory Hazard Paint",
+    "files": [
+      {
+        "file": "41_hazard_stripes_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "8985766d68a41886370cb32d81b5978e1c235325b852d401193a5f4e588cbec3"
+      },
+      {
+        "file": "41_hazard_stripes_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "90f01374dd223d4c7812d072f98093d23cd6acc1bd98ba14b9667be575df0dc8"
+      },
+      {
+        "file": "41_hazard_stripes_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "149cb29b87323c3238041f1263822e0531a5a3c08b5b7fabbc5e05aab611b36d"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_coverage": 1.0,
+    "numerical_map_method": {
+      "relief_recipe": "Printed warning/wayfinding pigments stay almost flat; scratches and corrosion are shallow.",
+      "height_min_m": -3.231668961234391e-05,
+      "height_max_m": 3.744435525732115e-05,
+      "slope_scale": 1.0,
+      "normal_min_z": 0.9993071556091309,
+      "roughness_range": [
+        0.47805705666542053,
+        0.9382619261741638
+      ],
+      "specular_range": [
+        0.19999998807907104,
+        0.8999999761581421
+      ],
+      "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+      "alpha_coverage_at_128": 1.0,
+      "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+    }
+  },
+  {
+    "id": "42",
+    "name": "Biohazard Enamel Warning",
+    "files": [
+      {
+        "file": "42_biohazard_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "fa963d48edd265d18f80ef5b25b48838334223bf53af6ef6a2992a470d81c75a"
+      },
+      {
+        "file": "42_biohazard_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "b76af5a25ff3cfed675087151d9b064819a82a515e4a36e99ea7fceab40a52af"
+      },
+      {
+        "file": "42_biohazard_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "38f412484265bff76a1a5e27b97c73d9c9ba6f8977c17dc82744b8bef1d02d98"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_coverage": 1.0,
+    "numerical_map_method": {
+      "relief_recipe": "Printed warning/wayfinding pigments stay almost flat; scratches and corrosion are shallow.",
+      "height_min_m": -1.0471035238879267e-05,
+      "height_max_m": 2.8082766220904887e-05,
+      "slope_scale": 1.0,
+      "normal_min_z": 0.9993076324462891,
+      "roughness_range": [
+        0.5511181950569153,
+        0.8700000047683716
+      ],
+      "specular_range": [
+        0.19999998807907104,
+        0.49630841612815857
+      ],
+      "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+      "alpha_coverage_at_128": 1.0,
+      "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+    }
+  },
+  {
+    "id": "43",
+    "name": "Radiation Trefoil Warning",
+    "files": [
+      {
+        "file": "43_radiation_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "daa6cfa85c03bff19e5602d909da63f3255d0b5705392f85a13c510bc7509c2f"
+      },
+      {
+        "file": "43_radiation_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "58ff4120ea81e4c62acbcf2cc9f45ecae4fccca5d894d8594b60306fa085b496"
+      },
+      {
+        "file": "43_radiation_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "e1c8a23f9aa52dec88a9cb41d62992603c42c8dfa2dcf185751f6926fb0fb0ba"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_coverage": 1.0,
+    "numerical_map_method": {
+      "relief_recipe": "Printed warning/wayfinding pigments stay almost flat; scratches and corrosion are shallow.",
+      "height_min_m": -2.4785920686554164e-05,
+      "height_max_m": 2.8175196348456666e-05,
+      "slope_scale": 1.0,
+      "normal_min_z": 0.9984381794929504,
+      "roughness_range": [
+        0.4315175712108612,
+        0.8799999952316284
+      ],
+      "specular_range": [
+        0.19999998807907104,
+        0.8999999761581421
+      ],
+      "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+      "alpha_coverage_at_128": 1.0,
+      "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+    }
+  },
+  {
+    "id": "44",
+    "name": "Luminous Shelter Wayfinding",
+    "files": [
+      {
+        "file": "44_wayfinding_arrows_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "f5813b144068fe0d55050cd54d266942a22880a0e2351fcfbae47129754b4d4c"
+      },
+      {
+        "file": "44_wayfinding_arrows_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "a51061e98f61ca6932fc068bbd8854022da55ffbe90d8ec6687aea97c2e3aabb"
+      },
+      {
+        "file": "44_wayfinding_arrows_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "427baed2628b1b623eacea83e55127a377fd03b80cae697afe4de843ea404873"
+      },
+      {
+        "file": "44_wayfinding_arrows_g.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "49e2e748ac3b64f921c3a3d99d668f39cc3fabadc9d72c2722954b63b32fd9b5"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_coverage": 1.0,
+    "numerical_map_method": {
+      "relief_recipe": "Printed warning/wayfinding pigments stay almost flat; scratches and corrosion are shallow.",
+      "height_min_m": -3.359788752277382e-05,
+      "height_max_m": 2.8068452593288384e-05,
+      "slope_scale": 1.0,
+      "normal_min_z": 0.9996620416641235,
+      "roughness_range": [
+        0.5407513976097107,
+        0.9200000166893005
+      ],
+      "specular_range": [
+        0.19999998807907104,
+        0.8999999761581421
+      ],
+      "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+      "alpha_coverage_at_128": 1.0,
+      "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+    }
+  },
+  {
+    "id": "45",
+    "name": "Scavenger Chalk Tally",
+    "files": [
+      {
+        "file": "45_tally_marks_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "c1327e48bd3eaed3f03ca127510b517db732ff2066a6ec9482266dea7c84f7f9"
+      },
+      {
+        "file": "45_tally_marks_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "0449e059ac66aa19b129a05f8811b51466f04a3bd5587e6c22e8b028b13dcf2d"
+      },
+      {
+        "file": "45_tally_marks_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "cff117e9fff89031e1074c520a6d03b66c8cecbed34633ab8a6ae217b63a2a02"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_coverage": 1.0,
+    "numerical_map_method": {
+      "relief_recipe": "Light salt/chalk deposits are raised thin pigment or crystalline layers.",
+      "height_min_m": -5.357244845072273e-06,
+      "height_max_m": 0.00012834352673962712,
+      "slope_scale": 1.0,
+      "normal_min_z": 0.9916257262229919,
+      "roughness_range": [
+        0.9350000023841858,
+        0.9800000190734863
+      ],
+      "specular_range": [
+        0.14999999105930328,
+        0.14999999105930328
+      ],
+      "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+      "alpha_coverage_at_128": 1.0,
+      "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+    }
+  },
+  {
+    "id": "46",
+    "name": "Worn Industrial Diamond Plate",
+    "files": [
+      {
+        "file": "46_diamond_tread_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "6365c5bdc99f1d3c47c45ca599982410b97f6d770e79c707192a69af73a2b4d6"
+      },
+      {
+        "file": "46_diamond_tread_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "8bd53e69adb2b1626e9bb5c90a81a0b96a4f0d4f47a2068218c9a19ce7d854a4"
+      },
+      {
+        "file": "46_diamond_tread_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "bdaf63d6162701b2e90f686a927f948e1c4f9eb8d97d4022f3410208937551ec"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_coverage": 1.0,
+    "numerical_map_method": {
+      "relief_recipe": "Raised patch/weld/fastener/tread regions estimated from local exposed-metal regions.",
+      "height_min_m": -1.2078261534043122e-05,
+      "height_max_m": 0.0011566763278096914,
+      "slope_scale": 1.0,
+      "normal_min_z": 0.8904829621315002,
+      "roughness_range": [
+        0.4150000214576721,
+        0.6933663487434387
+      ],
+      "specular_range": [
+        0.19999998807907104,
+        0.8999999761581421
+      ],
+      "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+      "alpha_coverage_at_128": 1.0,
+      "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+    }
+  },
+  {
+    "id": "47",
+    "name": "Crossed Emergency Repair Tape",
+    "files": [
+      {
+        "file": "47_repair_tape_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "61b5e112ebaa95437192ed3282a1f6eae0e4695d8b6d710263cba82f9766d2fe"
+      },
+      {
+        "file": "47_repair_tape_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "dc4b07b7f76f916567d993a9947f324575c638436a3b68e9496098c6b8a06a1d"
+      },
+      {
+        "file": "47_repair_tape_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "ccf4574872d2efa56c99347a191e19c955abae08fe2e087a46eb2ec4f3d64874"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_coverage": 1.0,
+    "numerical_map_method": {
+      "relief_recipe": "Cloth tape sits above its darker steel backing, with fine scrim relief.",
+      "height_min_m": 3.309337665792697e-18,
+      "height_max_m": 0.00040680376696400344,
+      "slope_scale": 1.0,
+      "normal_min_z": 0.9779514074325562,
+      "roughness_range": [
+        0.6670625805854797,
+        0.9475545287132263
+      ],
+      "specular_range": [
+        0.19999998807907104,
+        0.8999999761581421
+      ],
+      "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+      "alpha_coverage_at_128": 1.0,
+      "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+    }
+  },
+  {
+    "id": "48",
+    "name": "Broken Civic Hex Pavers",
+    "files": [
+      {
+        "file": "48_broken_pavers_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "26d01d99b6e19bd16709aa3316264f8489a1bbe4c7ea952a83d803e4a1ab1e15"
+      },
+      {
+        "file": "48_broken_pavers_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "afa55bc45ae4aa1c81548020ea6efd1ace2a439b2c8e41014f01d084036af8b5"
+      },
+      {
+        "file": "48_broken_pavers_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "13bebf1e586852a02278c2b2805f2e4507c720826bab4293de9fcae3c9a88bbe"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_coverage": 1.0,
+    "numerical_map_method": {
+      "relief_recipe": "Joint or impression recesses selected by local contrast; granular surface detail.",
+      "height_min_m": -0.0030900563579052687,
+      "height_max_m": 0.0001434645673725754,
+      "slope_scale": 1.0,
+      "normal_min_z": 0.8285131454467773,
+      "roughness_range": [
+        0.9050000309944153,
+        0.9500000476837158
+      ],
+      "specular_range": [
+        0.19999998807907104,
+        0.19999998807907104
+      ],
+      "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+      "alpha_coverage_at_128": 1.0,
+      "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+    }
+  },
+  {
+    "id": "49",
+    "name": "Roots Reclaiming Pavement",
+    "files": [
+      {
+        "file": "49_root_intrusion_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "d59920426b1ff54b1b6990544fe91516d8be1be0000a09871cccfe85cc19cfc0"
+      },
+      {
+        "file": "49_root_intrusion_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "233ca00e3e94f66129fa2966ca5b152f3c4442140802f7809b1e6f1b044e422f"
+      },
+      {
+        "file": "49_root_intrusion_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "15d731b1bedf7878768d423c8bbcaba91402157bda4b0db14ea49ccc317bdf67"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_coverage": 1.0,
+    "numerical_map_method": {
+      "relief_recipe": "Brown root branches are rounded above concrete; surrounding cracks remain recessed.",
+      "height_min_m": -0.0005700579495169222,
+      "height_max_m": 0.0022768990602344275,
+      "slope_scale": 1.0,
+      "normal_min_z": 0.7426354885101318,
+      "roughness_range": [
+        0.8949999809265137,
+        0.9399999976158142
+      ],
+      "specular_range": [
+        0.19999998807907104,
+        0.19999998807907104
+      ],
+      "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+      "alpha_coverage_at_128": 1.0,
+      "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+    }
+  }
+]

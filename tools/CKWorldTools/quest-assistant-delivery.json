@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "revision": "quest-assistant-20261201",
+  "updated_utc": "2026-12-01T09:31:44.9790430Z",
+  "installed": true,
+  "binaries": [
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\CKPEPlugins\\CKWorldTools.dll",
+      "sha256": "1c2f899c7194c731ae6c6e83eeacd39caef8e88b72eba293d78a313f829ea1b8"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\CKWorldTools.exe",
+      "sha256": "86e69b565af609d992bbd399d711a2f28a5bc82f482fca8ec4378dfff6b72fcb"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\QuestAuthor.exe",
+      "sha256": "7981a57dc2ad50734ffc7b603a15aaf2b7856988531522095ef22c9e627c8b2b"
+    }
+  ],
+  "features": [
+    "Searchable task launcher with Ctrl+K and contextual descriptions",
+    "Rescue/escort, investigation, journey/defense starters",
+    "UTF-8 outline loading and saving",
+    "QuestAuthor CLI for outline, sequence, block, inspect, export, refactor, annotate and planning cards",
+    "JSON node/edge inventory, diagnostics, properties and fragment source maps",
+    "New revision bundles with per-stage source and native checklist",
+    "Quest-wide generated property conflict detection"
+  ],
+  "verification": {
+    "full_native_build_and_regression_suite": "passed",
+    "cli_end_to_end_checks": 63,
+    "graph_ui_checks": 355,
+    "graph_ui_with_rendered_previews": 411,
+    "launcher_and_outline_previews_visually_inspected": true,
+    "installed_hash_match": true,
+    "installed_cli_example_inspection": true,
+    "new_native_ck_save_reopen_tested": false,
+    "new_gameplay_tested": false
+  },
+  "example": {
+    "workspace": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\QuestGraphExamples\\AssistantJourney-v1\\workspace.ckquest",
+    "quest": "CKWTAssistantJourney",
+    "nodes": 30,
+    "fragments": 6,
+    "review_items": 4
+  },
+  "build_log": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\native\\build\\quest-assistant-20261201\\full-build.log",
+  "guide": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\QUEST_ASSISTANT.md",
+  "source_backup": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\backups\\quest-assistant-20261201",
+  "rollback_receipt": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\install-history\\20261201-113118-1c597770\\receipt.json",
+  "limits": [
+    "Saved graph files only; unsaved editor state is not read",
+    "Native CK records, event triggers and property assignments require CK",
+    "Graph validation does not establish Papyrus compilation or gameplay behavior",
+    "Ambiguous source renames and external numeric references need review"
+  ]
+}

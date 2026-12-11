@@ -1,0 +1,542 @@
+{
+  "model": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\route-plans\\TownLine-build\\AnimatedObject.nif",
+  "station_model": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\route-plans\\TownLine-build\\Stations.nif",
+  "blend": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\route-plans\\TownLine-build\\ObjectDemo.blend",
+  "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FAPTrainDemo\\UserTrain-original.blend",
+  "parts": [
+    "door",
+    "trainbody",
+    "wheel1",
+    "wheel2",
+    "wheel3",
+    "wheel4",
+    "wheel5",
+    "wheel6",
+    "wheel7",
+    "wheel8"
+  ],
+  "parts_without_uvs": [],
+  "part_sources": {
+    "door": {
+      "uv_source": "uv_layer:UVMap",
+      "materials": [],
+      "missing_materials": [],
+      "mirrored": false
+    },
+    "trainbody": {
+      "uv_source": "uv_layer:UVMap",
+      "materials": [],
+      "missing_materials": [],
+      "mirrored": false
+    },
+    "wheel1": {
+      "uv_source": "uv_layer:UVMap",
+      "materials": [],
+      "missing_materials": [],
+      "mirrored": false
+    },
+    "wheel2": {
+      "uv_source": "uv_layer:UVMap",
+      "materials": [],
+      "missing_materials": [],
+      "mirrored": false
+    },
+    "wheel3": {
+      "uv_source": "uv_layer:UVMap",
+      "materials": [],
+      "missing_materials": [],
+      "mirrored": false
+    },
+    "wheel4": {
+      "uv_source": "uv_layer:UVMap",
+      "materials": [],
+      "missing_materials": [],
+      "mirrored": false
+    },
+    "wheel5": {
+      "uv_source": "uv_layer:UVMap",
+      "materials": [],
+      "missing_materials": [],
+      "mirrored": false
+    },
+    "wheel6": {
+      "uv_source": "uv_layer:UVMap",
+      "materials": [],
+      "missing_materials": [],
+      "mirrored": false
+    },
+    "wheel7": {
+      "uv_source": "uv_layer:UVMap",
+      "materials": [],
+      "missing_materials": [],
+      "mirrored": false
+    },
+    "wheel8": {
+      "uv_source": "uv_layer:UVMap",
+      "materials": [],
+      "missing_materials": [],
+      "mirrored": false
+    }
+  },
+  "material_warnings": [],
+  "station_arcs_m": [
+    125.7,
+    302.1,
+    621.4
+  ],
+  "duration": 220.36666666666667,
+  "frames": 6612,
+  "route_type": "loop",
+  "cars": [
+    {
+      "body": [
+        "trainbody"
+      ],
+      "doors": [
+        "door"
+      ],
+      "doors_right": [],
+      "wheels": [
+        "wheel1",
+        "wheel2",
+        "wheel3",
+        "wheel4",
+        "wheel5",
+        "wheel6",
+        "wheel7",
+        "wheel8"
+      ],
+      "bogies": [],
+      "offset_m": 0.0,
+      "pivot_m": 0.0,
+      "length_m": 12.000000871930803
+    },
+    {
+      "body": [
+        "trainbody"
+      ],
+      "doors": [
+        "door"
+      ],
+      "doors_right": [],
+      "wheels": [
+        "wheel1",
+        "wheel2",
+        "wheel3",
+        "wheel4",
+        "wheel5",
+        "wheel6",
+        "wheel7",
+        "wheel8"
+      ],
+      "bogies": [],
+      "offset_m": 13.000000871930803,
+      "pivot_m": 0.0,
+      "length_m": 12.000000871930803
+    },
+    {
+      "body": [
+        "trainbody"
+      ],
+      "doors": [
+        "door"
+      ],
+      "doors_right": [],
+      "wheels": [
+        "wheel1",
+        "wheel2",
+        "wheel3",
+        "wheel4",
+        "wheel5",
+        "wheel6",
+        "wheel7",
+        "wheel8"
+      ],
+      "bogies": [],
+      "offset_m": 26.000001743861606,
+      "pivot_m": 0.0,
+      "length_m": 12.000000871930803
+    }
+  ],
+  "motion_nodes": [
+    "FAPCar1Motion",
+    "FAPCar2Motion",
+    "FAPCar3Motion"
+  ],
+  "consist_length_m": 38.00000261579241,
+  "key_reduction": {
+    "kept": 273414,
+    "removed": 384060
+  },
+  "route_report": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\route-plans\\TownLine-build\\route-report.json",
+  "route_warnings": [],
+  "units_per_meter": 70.0,
+  "source_units_per_meter": 1.0,
+  "extent_units": 18620.000030517578,
+  "wheel_slip_fraction": 0.0011187455677741376,
+  "animation": "FAPObjectLoop",
+  "moving_collision": null,
+  "collision": "Visual mechanism only; no moving passenger collision or automatic navmesh",
+  "custom_route": "Sampled paths preserve height; heading smoothing, grade pitch and banking are optional; wheel axes stay vehicle local",
+  "runtime_verified": false,
+  "signals": {
+    "clear_before_departure_s": 5.0,
+    "lamp_switch_s": 0.03333333333333333,
+    "lamp_material": "vertex colour (red/green), no BGSM",
+    "signals": [
+      {
+        "at_m": 136.7000004359654,
+        "direction": "forward",
+        "station": 0,
+        "block_m": [
+          136.7000004359654,
+          313.1000004359654
+        ],
+        "name": "FAPSignal01",
+        "red_frames": [
+          [
+            0,
+            450
+          ],
+          [
+            695,
+            2571
+          ],
+          [
+            6611,
+            6612
+          ]
+        ],
+        "red_intervals_s": [
+          [
+            0.0,
+            15.0
+          ],
+          [
+            23.166666666666668,
+            85.7
+          ],
+          [
+            220.36666666666667,
+            220.4
+          ]
+        ],
+        "red_fraction": 0.35183784601421875
+      },
+      {
+        "at_m": 313.1000004359654,
+        "direction": "forward",
+        "station": 1,
+        "block_m": [
+          313.1000004359654,
+          632.4000004359654
+        ],
+        "name": "FAPSignal02",
+        "red_frames": [
+          [
+            1638,
+            2088
+          ],
+          [
+            2333,
+            5077
+          ]
+        ],
+        "red_intervals_s": [
+          [
+            54.6,
+            69.6
+          ],
+          [
+            77.76666666666667,
+            169.23333333333332
+          ]
+        ],
+        "red_fraction": 0.4831341703221903
+      },
+      {
+        "at_m": 632.4000004359654,
+        "direction": "forward",
+        "station": 2,
+        "block_m": [
+          632.4000004359654,
+          1005.1955576881693
+        ],
+        "name": "FAPSignal03",
+        "red_frames": [
+          [
+            0,
+            879
+          ],
+          [
+            4159,
+            4609
+          ],
+          [
+            4854,
+            6612
+          ]
+        ],
+        "red_intervals_s": [
+          [
+            0.0,
+            29.3
+          ],
+          [
+            138.63333333333333,
+            153.63333333333333
+          ],
+          [
+            161.8,
+            220.4
+          ]
+        ],
+        "red_fraction": 0.4667977613069127
+      }
+    ]
+  },
+  "crossings": [
+    {
+      "name": "FAPCrossing01",
+      "at_m": 418.5,
+      "warning_s": 15.0,
+      "road_width_m": 6.0,
+      "flashers": true,
+      "flash_hz": 1.0,
+      "boom_travel_s": 4.0,
+      "clear_after_s": 3.0,
+      "lowered_frames": [
+        [
+          2472,
+          3157
+        ]
+      ],
+      "lowered_intervals_s": [
+        [
+          82.4,
+          105.23333333333333
+        ]
+      ],
+      "occupied_intervals_s": [
+        [
+          97.4,
+          102.23333333333333
+        ]
+      ],
+      "fully_down_intervals_s": [
+        [
+          86.36666666666666,
+          105.23333333333333
+        ]
+      ],
+      "collision": null
+    },
+    {
+      "name": "FAPCrossing02",
+      "at_m": 772.8,
+      "warning_s": 15.0,
+      "road_width_m": 6.0,
+      "flashers": true,
+      "flash_hz": 1.0,
+      "boom_travel_s": 4.0,
+      "clear_after_s": 3.0,
+      "lowered_frames": [
+        [
+          5095,
+          5749
+        ]
+      ],
+      "lowered_intervals_s": [
+        [
+          169.83333333333334,
+          191.63333333333333
+        ]
+      ],
+      "occupied_intervals_s": [
+        [
+          184.83333333333334,
+          188.63333333333333
+        ]
+      ],
+      "fully_down_intervals_s": [
+        [
+          173.8,
+          191.63333333333333
+        ]
+      ],
+      "collision": null
+    }
+  ],
+  "platforms": [
+    {
+      "station": 0,
+      "side": "left",
+      "center_units": [
+        8189.44252165917,
+        -252.0,
+        77.0
+      ],
+      "yaw_rad": -1.5707963267948966,
+      "length_m": 42.00000261579241,
+      "top_units": 77.0
+    },
+    {
+      "station": 1,
+      "side": "left",
+      "center_units": [
+        18452.0,
+        2938.3276870471373,
+        77.0
+      ],
+      "yaw_rad": 0.0,
+      "length_m": 42.00000261579241,
+      "top_units": 77.0
+    },
+    {
+      "station": 2,
+      "side": "left",
+      "center_units": [
+        5108.0168167839565,
+        14252.0,
+        77.0
+      ],
+      "yaw_rad": 1.5707963267948966,
+      "length_m": 42.00000261579241,
+      "top_units": 77.0
+    }
+  ],
+  "platform_settings": {
+    "height_m": 1.1,
+    "edge_offset_m": 1.6,
+    "width_m": 4.0,
+    "length_m": 42.00000261579241
+  },
+  "platform_left_door_side": "+X",
+  "platform_collision": {
+    "node": "FAPStationsRoot",
+    "root_block": "BSFadeNode",
+    "collision_block": "bhkNPCollisionObject",
+    "collision_flags": 0,
+    "body_id": 0,
+    "bsx": 2,
+    "layer": 1,
+    "dynamic_motion": false,
+    "shape_types": [
+      "compressed_mesh"
+    ],
+    "decoded_faces": 1044,
+    "triangles": 1044,
+    "heights_ok": true,
+    "static_ok": true
+  },
+  "feature_readback": {
+    "checked_nodes": 18,
+    "keys": 962,
+    "vertex_colour_shapes": 36
+  },
+  "trains": 1,
+  "train_offset_frames": 6611.0,
+  "train_offset_s": 220.36666666666667,
+  "min_headway_m": 20.0,
+  "min_headway_observed_m": null,
+  "train_node_prefixes": [
+    ""
+  ],
+  "track_model": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\route-plans\\TownLine-build\\Track.nif",
+  "track_sha256": "2c38fa57f948977e3b9d2f20507101453fd6320bd95ee411996ea9bd7996e6a9",
+  "track": {
+    "settings": {
+      "gauge_m": 1.435,
+      "sleeper_spacing_m": 0.6,
+      "rail_width_m": 0.07,
+      "rail_height_m": 0.15,
+      "sleeper_length_m": 2.6,
+      "sleeper_width_m": 0.25,
+      "sleeper_height_m": 0.15,
+      "segment_m": 1.0,
+      "uv_repeat_m": 2.0
+    },
+    "segments": 869,
+    "sleepers": 1447,
+    "shapes": {
+      "Rail_L": 6952,
+      "Rail_R": 6952,
+      "Sleepers": 17364
+    },
+    "triangles": 31268,
+    "rail_top_offset_units": 0.0,
+    "route_length_m": 868.4955572522039,
+    "closed": true,
+    "collision": null
+  },
+  "lights": {
+    "head": 2,
+    "tail": 2,
+    "nodes": [
+      "FAPLightHeadL",
+      "FAPLightHeadR",
+      "FAPLightTailL",
+      "FAPLightTailR"
+    ],
+    "lamp_radius_m": 0.12,
+    "animated": false
+  },
+  "crossing_flashers": {
+    "crossings": [
+      "FAPCrossing01",
+      "FAPCrossing02"
+    ],
+    "flash_hz": [
+      1.0,
+      1.0
+    ],
+    "requested_hz": [
+      1.0,
+      1.0
+    ],
+    "flasher_keys": 880,
+    "flasher_key_cap": 20000,
+    "slowed": false,
+    "bell_nodes": [
+      "FAPCrossing01_Bell",
+      "FAPCrossing02_Bell"
+    ],
+    "lamp_nodes": [
+      "FAPCrossing01_FlasherR1",
+      "FAPCrossing01_FlasherR2",
+      "FAPCrossing01_FlasherL1",
+      "FAPCrossing01_FlasherL2",
+      "FAPCrossing02_FlasherR1",
+      "FAPCrossing02_FlasherR2",
+      "FAPCrossing02_FlasherL1",
+      "FAPCrossing02_FlasherL2"
+    ],
+    "active_intervals_s": [
+      [
+        [
+          82.4,
+          109.2
+        ]
+      ],
+      [
+        [
+          169.83333333333334,
+          195.6
+        ]
+      ]
+    ]
+  },
+  "config_sha256": "37444dd03a765d3dede69532d510a6f1b75959eed9366ea078a7331e43f8cac5",
+  "source_sha256": "3b81843d03b3252cebe26a378a6255f7d0b564b87dfb2ef10ddab2cf828cb974",
+  "model_sha256": "79c05aecc348a6ccb8530f39193412a649dfb62e0a95b8f178f02eb7db8636fd",
+  "station_sha256": "e9b2e079d921d6f6ebf59fca717f8bec05043cd31c2336221bd21edc1a506215",
+  "timetable": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\route-plans\\TownLine-build\\timetable.json",
+  "timetable_csv": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\route-plans\\TownLine-build\\timetable.csv",
+  "operations": {
+    "report_json": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\route-plans\\TownLine-build\\operations-report.json",
+    "report_md": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\route-plans\\TownLine-build\\operations-report.md",
+    "route_plan": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\route-plans\\TownLine-build\\route-plan.svg",
+    "timetable_diagram": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\route-plans\\TownLine-build\\timetable-diagram.svg",
+    "speed_profile": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\route-plans\\TownLine-build\\speed-profile.svg"
+  }
+}

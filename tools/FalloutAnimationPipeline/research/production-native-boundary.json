@@ -1,0 +1,12 @@
+{
+  "ck_sha256": "222fd0aad949e76721d85c922ae508ada6816ba2f3e1fc11647c7239c24c2e13",
+  "observed": "REA opened the executable; Landscape string search timed out after 300 seconds; session closed",
+  "function_evidence_obtained": false,
+  "known_source_boundary": "CKPE BGSRenderWindow::PickObject returns object/hit position/normal. Actor.SetVehicle requires Actor. AttachTo is documented for created refs.",
+  "unresolved": [
+    "mesh brush hit integration",
+    "native undo/save and texture refresh",
+    "activator-train passenger carrying"
+  ],
+  "native_hooks_deployed": false
+}

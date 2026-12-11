@@ -1,0 +1,67 @@
+[
+  {
+    "id": "FlyAgaric",
+    "mesh": "MoonGarden\\Forest\\FlyAgaric.nif",
+    "bounds": [
+      -18,
+      -19,
+      -1,
+      19,
+      21,
+      18
+    ],
+    "triangles": 13140
+  },
+  {
+    "id": "Chanterelle",
+    "mesh": "MoonGarden\\Forest\\Chanterelle.nif",
+    "bounds": [
+      -22,
+      -21,
+      -1,
+      23,
+      17,
+      15
+    ],
+    "triangles": 15552
+  },
+  {
+    "id": "AmethystDeceiver",
+    "mesh": "MoonGarden\\Forest\\AmethystDeceiver.nif",
+    "bounds": [
+      -17,
+      -22,
+      -1,
+      19,
+      20,
+      12
+    ],
+    "triangles": 17496
+  },
+  {
+    "id": "Moonbell",
+    "mesh": "MoonGarden\\Forest\\Moonbell.nif",
+    "bounds": [
+      -17,
+      -23,
+      0,
+      14,
+      16,
+      34
+    ],
+    "triangles": 5580
+  },
+  {
+    "id": "StarRosette",
+    "mesh": "MoonGarden\\Forest\\StarRosette.nif",
+    "bounds": [
+      -17,
+      -26,
+      0,
+      21,
+      23,
+      15
+    ],
+    "triangles": 13024
+  }
+]

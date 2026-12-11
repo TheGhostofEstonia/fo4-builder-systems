@@ -1,0 +1,302 @@
+{
+  "001": {
+    "nif": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\000UPT\\001\\001.nif",
+      "size": 6961,
+      "sha256": "3386cacd38fe7cbaaa21e05066b4b9a82ec1c9b214aecd7df2ccb836466c8f19"
+    },
+    "game": "FO4",
+    "root": "BSFadeNode",
+    "shapes": [
+      {
+        "shape": "001_1",
+        "type": "BSTriShape",
+        "shader": "BSLightingShaderProperty",
+        "bgsm": "materials\\000UPT\\001.bgsm",
+        "bgsm_exists": true,
+        "textures": {
+          "1": "textures\\000UPT\\001\\001_d.dds",
+          "2": "textures\\000UPT\\001\\001_n.dds",
+          "3": "",
+          "4": "",
+          "5": "",
+          "6": "",
+          "7": "",
+          "8": "textures\\000UPT\\001\\001_s.dds",
+          "9": ""
+        },
+        "texture_exists": {
+          "1": true,
+          "2": true,
+          "8": true
+        },
+        "shader_type": 0,
+        "flags1": 2147484161,
+        "flags2": 1,
+        "vertices": 88,
+        "triangles": 84
+      }
+    ],
+    "bgsm_textures": {
+      "Diffuse": "000UPT/001/001_d.dds",
+      "Normal": "000UPT/001/001_n.dds",
+      "Specular": "000UPT/001/001_s.dds"
+    },
+    "dds": [
+      {
+        "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\000UPT\\001\\001_d.dds",
+        "size": 5592580,
+        "sha256": "cac65432f5d4a4ff64f723db6f603161be31ed8c61f8cc2480664b299f4dce2c",
+        "role": "Diffuse",
+        "width": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "fourcc": "DX10",
+        "dxgi": 99,
+        "rgb_min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rgb_max": [
+          0.8196079134941101,
+          0.803921639919281,
+          0.7411764860153198
+        ],
+        "rgb_mean": [
+          0.39980822801589966,
+          0.3668097257614136,
+          0.2991587817668915
+        ],
+        "alpha_range": [
+          0.0,
+          1.0
+        ],
+        "magenta_fraction": 0.0
+      },
+      {
+        "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\000UPT\\001\\001_n.dds",
+        "size": 5592560,
+        "sha256": "7b1562c1fe3067f2c53d4e9089d1800a8a4038f9705bfa512f0c3303f15a3f83",
+        "role": "Normal",
+        "width": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "fourcc": "BC5U",
+        "dxgi": null,
+        "rgb_min": [
+          0.0,
+          0.0,
+          0.49803924560546875
+        ],
+        "rgb_max": [
+          0.9215686917304993,
+          0.8901961445808411,
+          0.9960784912109375
+        ],
+        "rgb_mean": [
+          0.213720440864563,
+          0.21399147808551788,
+          0.7626811265945435
+        ],
+        "alpha_range": [
+          1.0,
+          1.0
+        ],
+        "magenta_fraction": 0.0
+      },
+      {
+        "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\000UPT\\001\\001_s.dds",
+        "size": 5592560,
+        "sha256": "f1239a25c6a6710a18941607030c2b67153771e567345caa82ff4955e8409217",
+        "role": "Specular",
+        "width": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "fourcc": "BC5U",
+        "dxgi": null,
+        "rgb_min": [
+          0.0,
+          0.0,
+          0.49803924560546875
+        ],
+        "rgb_max": [
+          0.0313725508749485,
+          1.0,
+          0.49803924560546875
+        ],
+        "rgb_mean": [
+          0.026054751127958298,
+          0.1013186052441597,
+          0.49990782141685486
+        ],
+        "alpha_range": [
+          1.0,
+          1.0
+        ],
+        "magenta_fraction": 0.0
+      }
+    ],
+    "collision": {
+      "type": "bhkNPCollisionObject",
+      "body": 0,
+      "payload_bytes": 3160
+    }
+  },
+  "002": {
+    "nif": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\000UPT\\002\\002.nif",
+      "size": 3681,
+      "sha256": "668a496c98c49c38121202bf35f2a0210d5e54682d14ab8cba09a7f032b57757"
+    },
+    "game": "FO4",
+    "root": "BSFadeNode",
+    "shapes": [
+      {
+        "shape": "002_1",
+        "type": "BSTriShape",
+        "shader": "BSLightingShaderProperty",
+        "bgsm": "materials\\000UPT\\002.bgsm",
+        "bgsm_exists": true,
+        "textures": {
+          "1": "textures\\000UPT\\002\\002_d.dds",
+          "2": "textures\\000UPT\\002\\002_n.dds",
+          "3": "",
+          "4": "",
+          "5": "",
+          "6": "",
+          "7": "",
+          "8": "textures\\000UPT\\002\\002_s.dds",
+          "9": ""
+        },
+        "texture_exists": {
+          "1": true,
+          "2": true,
+          "8": true
+        },
+        "shader_type": 0,
+        "flags1": 2147484161,
+        "flags2": 1,
+        "vertices": 24,
+        "triangles": 12
+      }
+    ],
+    "bgsm_textures": {
+      "Diffuse": "000UPT/002/002_d.dds",
+      "Normal": "000UPT/002/002_n.dds",
+      "Specular": "000UPT/002/002_s.dds"
+    },
+    "dds": [
+      {
+        "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\000UPT\\002\\002_d.dds",
+        "size": 5592580,
+        "sha256": "1bb1ace35e96520be3b9e92382bf7d4e80c0eb29ec8bbfb7d8b4621ae7552765",
+        "role": "Diffuse",
+        "width": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "fourcc": "DX10",
+        "dxgi": 99,
+        "rgb_min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rgb_max": [
+          0.9137255549430847,
+          0.9137255549430847,
+          0.8666667342185974
+        ],
+        "rgb_mean": [
+          0.43951529264450073,
+          0.40840891003608704,
+          0.3270514905452728
+        ],
+        "alpha_range": [
+          0.0,
+          1.0
+        ],
+        "magenta_fraction": 0.0
+      },
+      {
+        "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\000UPT\\002\\002_n.dds",
+        "size": 5592560,
+        "sha256": "c80ec9f9cc0e20b03d78b1a6a0b8ab7ded389315babf13429de4dee471a71682",
+        "role": "Normal",
+        "width": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "fourcc": "BC5U",
+        "dxgi": null,
+        "rgb_min": [
+          0.011764707043766975,
+          0.01568627543747425,
+          0.49803924560546875
+        ],
+        "rgb_max": [
+          0.7058823704719543,
+          0.686274528503418,
+          0.9960784912109375
+        ],
+        "rgb_mean": [
+          0.21590077877044678,
+          0.21583977341651917,
+          0.7624887824058533
+        ],
+        "alpha_range": [
+          1.0,
+          1.0
+        ],
+        "magenta_fraction": 0.0
+      },
+      {
+        "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\000UPT\\002\\002_s.dds",
+        "size": 5592560,
+        "sha256": "19a36eb4a8c15a5cd4983da71c93c805719913aea791238919c327636a50dfff",
+        "role": "Specular",
+        "width": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "fourcc": "BC5U",
+        "dxgi": null,
+        "rgb_min": [
+          0.0,
+          0.0,
+          0.49803924560546875
+        ],
+        "rgb_max": [
+          0.16470588743686676,
+          1.0,
+          0.6196078658103943
+        ],
+        "rgb_mean": [
+          0.03103245608508587,
+          0.007540212478488684,
+          0.499907910823822
+        ],
+        "alpha_range": [
+          1.0,
+          1.0
+        ],
+        "magenta_fraction": 0.0
+      }
+    ],
+    "collision": {
+      "type": "bhkNPCollisionObject",
+      "body": 0,
+      "payload_bytes": 2104
+    }
+  }
+}

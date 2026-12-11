@@ -1,0 +1,82 @@
+{
+  "id": "84",
+  "proposal_id": 98,
+  "slug": "84_water_warped_cardboard",
+  "material_key": "water_warped_cardboard",
+  "material_name": "Water-warped Cardboard",
+  "family": "paper",
+  "roughness_base": 0.91,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 0.75,
+  "relief_amplitude_m": 0.006,
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Locally estimated fibers, checks and weave relief; dark stains are suppressed by local rather than absolute brightness.",
+    "relief_range_m": 0.006,
+    "roughness_range": [
+      0.9020000100135803,
+      0.9900000095367432
+    ],
+    "specular_strength_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+  },
+  "runtime_files": [
+    {
+      "file": "84_water_warped_cardboard_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "db0bea8c79662ba336bcf3cdf393b3de2235b494c26492788d48f52cbe7e29ae"
+    },
+    {
+      "file": "84_water_warped_cardboard_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "359b84bd242dea73213013d9bb9f2ee34bcb14c5f93996ef26b12e42bca05f73"
+    },
+    {
+      "file": "84_water_warped_cardboard_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "76c5b257ad27674e749fd0ceacaed397245195f31cece6c457b7957a98d00ac1"
+    }
+  ],
+  "source_sha256": "9fb72a4b7fe609bbabd84fdf0c3773a633d7ab6e65315f67efcfaf9ed61cf8e2",
+  "prompt": "Use case: photorealistic-natural. Asset: original square 2048x2048 seamless game-material BASE COLOR texture. Subject: water-warped corrugated cardboard sheet, papery tan-brown liner with rippled water damage, dark irregular tide stains, soft crushed creases, irregular torn liner patches exposing dense narrow parallel corrugated kraft-paper flutes underneath; fibrous fuzzy edges and dry dirt. Flat material surface for abandoned storage packaging in grounded Fallout 1 inspired retrofuturistic industrial world. Fullframe sheet with no box object, tape, printed writing or labels. Straight-on orthographic material scan; flat uniform neutral diffuse illumination, no directional shadows, specular highlights, perspective, vignette or border. Tileable across opposite edges."
+}

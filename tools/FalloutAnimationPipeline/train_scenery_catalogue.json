@@ -1,0 +1,2484 @@
+{
+  "version": 1,
+  "source": "Fallout4.esm",
+  "units_per_meter": 70,
+  "evidence": "30 unique vanilla STAT/model candidates read from Fallout4.esm and Fallout4 - Meshes.ba2 on 2026-11-11; transformed NIF vertices, root pivots, and collision objects read using installed PyNifly 29.1. No game rendering/contact-response test. Geometry-to-root measurements compose local transforms through every parent; corrected clean bench reader omission on 2026-11-11.",
+  "pieces": {
+    "shelter": {
+      "form_id": 1532976,
+      "editor_id": "BusStop01Shelter",
+      "bounds_units": [
+        -189,
+        -136,
+        0,
+        189,
+        136,
+        260
+      ],
+      "model": "Furniture\\BusStop\\BusStop01Shelter.nif",
+      "scale": 0.65,
+      "pivot_note": "Local NIF origin; lower OBND Z is zero",
+      "collision_block_names": [
+        "bhkPhysicsSystem",
+        "bhkNPCollisionObject"
+      ],
+      "nif_bounds_units": [
+        -189.0,
+        -136.875,
+        -0.01409149169921875,
+        189.0,
+        136.875,
+        260.0
+      ],
+      "nif_dimensions_m": [
+        5.4,
+        3.9107142857142856,
+        3.714487021309989
+      ],
+      "nif_pivots": [
+        {
+          "name": "BusStop01",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            [
+              1.0,
+              8.742278367890322e-08,
+              8.74227694680485e-08
+            ],
+            [
+              -8.74227694680485e-08,
+              1.0,
+              -8.742278367890322e-08
+            ],
+            [
+              -8.742278367890322e-08,
+              8.74227694680485e-08,
+              1.0
+            ]
+          ],
+          "scale": 1.0
+        }
+      ],
+      "collision_objects": [
+        {
+          "node": "BusStop01",
+          "block": "bhkNPCollisionObject",
+          "flags": 128,
+          "body_id": 0
+        }
+      ],
+      "nif_vertices": 1134,
+      "nif_shapes": 4,
+      "nif_sha256": "bf6287ad102e7f2156ddeaf2212ed82d860f30378a0881dcdf92b676053dbe06",
+      "mesh_archive": "Fallout4 - Meshes.ba2"
+    },
+    "bench": {
+      "form_id": 334994,
+      "editor_id": "HighTechMetalBench_Clean_Static",
+      "bounds_units": [
+        -29,
+        -56,
+        0,
+        29,
+        56,
+        71
+      ],
+      "model": "SetDressing\\HighTech\\HighTechMetalBench_Clean.nif",
+      "scale": 1,
+      "pivot_note": "Local NIF origin; lower OBND Z is zero",
+      "collision_block_names": [
+        "bhkPhysicsSystem",
+        "bhkNPCollisionObject"
+      ],
+      "nif_bounds_units": [
+        -56.28021499887109,
+        -29.138869078829885,
+        0.6499753090902232,
+        56.28021499887109,
+        29.138869078829885,
+        71.06188637390733
+      ],
+      "nif_dimensions_m": [
+        1.6080061428248882,
+        0.8325391165379967,
+        1.0058844437831016
+      ],
+      "nif_pivots": [
+        {
+          "name": "Metal_Bench_Clean",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              -1.0,
+              0.0,
+              -0.0
+            ],
+            [
+              -0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "scale": 1.0
+        }
+      ],
+      "collision_objects": [
+        {
+          "node": "Metal_Bench_Clean",
+          "block": "bhkNPCollisionObject",
+          "flags": 128,
+          "body_id": 0
+        }
+      ],
+      "nif_vertices": 670,
+      "nif_shapes": 1,
+      "nif_sha256": "b38ee51f4cef9b4bb1c1a0331d140fade6e2f66de304b45eb0bb1c6bcb79f5b7",
+      "mesh_archive": "Fallout4 - Meshes.ba2"
+    },
+    "lamp": {
+      "form_id": 1517599,
+      "editor_id": "ColonialLamppostTall01",
+      "bounds_units": [
+        -14,
+        -12,
+        0,
+        14,
+        12,
+        291
+      ],
+      "model": "SetDressing\\StreetLamps\\ColonialLamppostTall01.nif",
+      "scale": 1,
+      "pivot_note": "Local NIF origin; lower OBND Z is zero",
+      "collision_block_names": [
+        "bhkPhysicsSystem",
+        "bhkNPCollisionObject"
+      ],
+      "nif_bounds_units": [
+        -14.8984375,
+        -12.953125,
+        0.0,
+        14.8984375,
+        12.953125,
+        291.25
+      ],
+      "nif_dimensions_m": [
+        0.42566964285714287,
+        0.37008928571428573,
+        4.160714285714286
+      ],
+      "nif_pivots": [
+        {
+          "name": "ColonialLamppostTall01",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "scale": 1.0
+        }
+      ],
+      "collision_objects": [
+        {
+          "node": "ColonialLamppostTall01",
+          "block": "bhkNPCollisionObject",
+          "flags": 128,
+          "body_id": 0
+        }
+      ],
+      "nif_vertices": 537,
+      "nif_shapes": 2,
+      "nif_sha256": "53b3c96bfb8a3e594e5de56572a92c6450640b7a881a1ac92f0d4087143ad874",
+      "mesh_archive": "Fallout4 - Meshes.ba2"
+    },
+    "sign": {
+      "form_id": 1731349,
+      "editor_id": "TransitStationSignage01",
+      "bounds_units": [
+        -127,
+        -2,
+        0,
+        127,
+        0,
+        53
+      ],
+      "model": "Architecture\\Commercial\\TransitStationSignage01.nif",
+      "scale": 1,
+      "pivot_note": "Local NIF origin; lower OBND Z is zero",
+      "collision_block_names": [
+        "bhkPhysicsSystem",
+        "bhkNPCollisionObject"
+      ],
+      "nif_bounds_units": [
+        -127.3125,
+        -2.470703125,
+        -4.9173831939697266e-05,
+        127.3125,
+        2.4616718292236328e-05,
+        53.71875
+      ],
+      "nif_dimensions_m": [
+        3.6375,
+        0.0352961105959756,
+        0.7674114167690277
+      ],
+      "nif_pivots": [
+        {
+          "name": "TransitStationSignage01",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "scale": 1.0
+        }
+      ],
+      "collision_objects": [
+        {
+          "node": "TransitStationSignage01",
+          "block": "bhkNPCollisionObject",
+          "flags": 128,
+          "body_id": 0
+        }
+      ],
+      "nif_vertices": 80,
+      "nif_shapes": 1,
+      "nif_sha256": "664fe20d0f063f1346d453fca79aba5d35d53c72d21aafe3245da6c8963bc97a",
+      "mesh_archive": "Fallout4 - Meshes.ba2"
+    },
+    "fence": {
+      "form_id": 1739618,
+      "editor_id": "SubFence02",
+      "role": "fence",
+      "model": "Interiors\\Subway\\Details\\SubFence02.nif",
+      "bounds_units": [
+        -7,
+        -48,
+        0,
+        7,
+        48,
+        176
+      ],
+      "nif_bounds_units": [
+        -7.0,
+        -48.0,
+        -4.172325134277344e-06,
+        7.0,
+        48.0,
+        176.0
+      ],
+      "nif_dimensions_m": [
+        0.2,
+        1.3714285714285714,
+        2.514285773890359
+      ],
+      "nif_pivots": [
+        {
+          "name": "SubFence02",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "scale": 1.0
+        }
+      ],
+      "collision_objects": [
+        {
+          "node": "SubFence02",
+          "block": "bhkNPCollisionObject",
+          "flags": 128,
+          "body_id": 0
+        }
+      ],
+      "nif_vertices": 517,
+      "nif_shapes": 1,
+      "nif_sha256": "599b7b9b6db033ea6dd05ece958eef5bed799b6959e1ea128ba467807ccfafe1",
+      "mesh_archive": "Fallout4 - Meshes.ba2",
+      "scope": "Geometry/pivots and collision blocks read with installed PyNifly; no game rendering or collision-response verification",
+      "scale": 1,
+      "pivot_note": "Measured NIF root and transformed vertex bounds; placement uses measured min Z and footprint centre",
+      "collision_block_names": [
+        "bhkNPCollisionObject"
+      ]
+    },
+    "support": {
+      "form_id": 358984,
+      "editor_id": "SubPlatformCol02",
+      "role": "support",
+      "model": "Interiors\\Subway\\Platforms\\SubPlatformCol02.nif",
+      "bounds_units": [
+        -24,
+        -24,
+        0,
+        24,
+        24,
+        224
+      ],
+      "nif_bounds_units": [
+        -24.0,
+        -24.0,
+        -1.1205673217773438e-05,
+        24.0,
+        24.0,
+        224.0
+      ],
+      "nif_dimensions_m": [
+        0.6857142857142857,
+        0.6857142857142857,
+        3.200000160081046
+      ],
+      "nif_pivots": [
+        {
+          "name": "SubPlatformCol02",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "scale": 1.0
+        }
+      ],
+      "collision_objects": [
+        {
+          "node": "SubPlatformCol02",
+          "block": "bhkNPCollisionObject",
+          "flags": 128,
+          "body_id": 0
+        }
+      ],
+      "nif_vertices": 138,
+      "nif_shapes": 2,
+      "nif_sha256": "4faf38ec80909b6ed22ff632f7a3720e44e8546a756e809d0de16813fc15bda4",
+      "mesh_archive": "Fallout4 - Meshes.ba2",
+      "scope": "Geometry/pivots and collision blocks read with installed PyNifly; no game rendering or collision-response verification",
+      "scale": 1,
+      "pivot_note": "Measured NIF root and transformed vertex bounds; placement uses measured min Z and footprint centre",
+      "collision_block_names": [
+        "bhkNPCollisionObject"
+      ]
+    }
+  },
+  "candidates": [
+    {
+      "form_id": 1532976,
+      "editor_id": "BusStop01Shelter",
+      "role": "shelter",
+      "model": "Furniture\\BusStop\\BusStop01Shelter.nif",
+      "bounds_units": [
+        -189,
+        -136,
+        0,
+        189,
+        136,
+        260
+      ],
+      "nif_bounds_units": [
+        -189.0,
+        -136.875,
+        -0.01409149169921875,
+        189.0,
+        136.875,
+        260.0
+      ],
+      "nif_dimensions_m": [
+        5.4,
+        3.9107142857142856,
+        3.714487021309989
+      ],
+      "nif_pivots": [
+        {
+          "name": "BusStop01",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            [
+              1.0,
+              8.742278367890322e-08,
+              8.74227694680485e-08
+            ],
+            [
+              -8.74227694680485e-08,
+              1.0,
+              -8.742278367890322e-08
+            ],
+            [
+              -8.742278367890322e-08,
+              8.74227694680485e-08,
+              1.0
+            ]
+          ],
+          "scale": 1.0
+        }
+      ],
+      "collision_objects": [
+        {
+          "node": "BusStop01",
+          "block": "bhkNPCollisionObject",
+          "flags": 128,
+          "body_id": 0
+        }
+      ],
+      "nif_vertices": 1134,
+      "nif_shapes": 4,
+      "nif_sha256": "bf6287ad102e7f2156ddeaf2212ed82d860f30378a0881dcdf92b676053dbe06",
+      "mesh_archive": "Fallout4 - Meshes.ba2",
+      "scope": "Geometry/pivots and collision blocks read with installed PyNifly; no game rendering or collision-response verification"
+    },
+    {
+      "form_id": 334994,
+      "editor_id": "HighTechMetalBench_Clean_Static",
+      "role": "bench",
+      "model": "SetDressing\\HighTech\\HighTechMetalBench_Clean.nif",
+      "bounds_units": [
+        -29,
+        -56,
+        0,
+        29,
+        56,
+        71
+      ],
+      "nif_bounds_units": [
+        -56.28021499887109,
+        -29.138869078829885,
+        0.6499753090902232,
+        56.28021499887109,
+        29.138869078829885,
+        71.06188637390733
+      ],
+      "nif_dimensions_m": [
+        1.6080061428248882,
+        0.8325391165379967,
+        1.0058844437831016
+      ],
+      "nif_pivots": [
+        {
+          "name": "Metal_Bench_Clean",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              -1.0,
+              0.0,
+              -0.0
+            ],
+            [
+              -0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "scale": 1.0
+        }
+      ],
+      "collision_objects": [
+        {
+          "node": "Metal_Bench_Clean",
+          "block": "bhkNPCollisionObject",
+          "flags": 128,
+          "body_id": 0
+        }
+      ],
+      "nif_vertices": 670,
+      "nif_shapes": 1,
+      "nif_sha256": "b38ee51f4cef9b4bb1c1a0331d140fade6e2f66de304b45eb0bb1c6bcb79f5b7",
+      "mesh_archive": "Fallout4 - Meshes.ba2",
+      "scope": "Geometry/pivots and collision blocks read with installed PyNifly; no game rendering or collision-response verification"
+    },
+    {
+      "form_id": 1517599,
+      "editor_id": "ColonialLamppostTall01",
+      "role": "lamp",
+      "model": "SetDressing\\StreetLamps\\ColonialLamppostTall01.nif",
+      "bounds_units": [
+        -14,
+        -12,
+        0,
+        14,
+        12,
+        291
+      ],
+      "nif_bounds_units": [
+        -14.8984375,
+        -12.953125,
+        0.0,
+        14.8984375,
+        12.953125,
+        291.25
+      ],
+      "nif_dimensions_m": [
+        0.42566964285714287,
+        0.37008928571428573,
+        4.160714285714286
+      ],
+      "nif_pivots": [
+        {
+          "name": "ColonialLamppostTall01",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "scale": 1.0
+        }
+      ],
+      "collision_objects": [
+        {
+          "node": "ColonialLamppostTall01",
+          "block": "bhkNPCollisionObject",
+          "flags": 128,
+          "body_id": 0
+        }
+      ],
+      "nif_vertices": 537,
+      "nif_shapes": 2,
+      "nif_sha256": "53b3c96bfb8a3e594e5de56572a92c6450640b7a881a1ac92f0d4087143ad874",
+      "mesh_archive": "Fallout4 - Meshes.ba2",
+      "scope": "Geometry/pivots and collision blocks read with installed PyNifly; no game rendering or collision-response verification"
+    },
+    {
+      "form_id": 1731349,
+      "editor_id": "TransitStationSignage01",
+      "role": "sign",
+      "model": "Architecture\\Commercial\\TransitStationSignage01.nif",
+      "bounds_units": [
+        -127,
+        -2,
+        0,
+        127,
+        0,
+        53
+      ],
+      "nif_bounds_units": [
+        -127.3125,
+        -2.470703125,
+        -4.9173831939697266e-05,
+        127.3125,
+        2.4616718292236328e-05,
+        53.71875
+      ],
+      "nif_dimensions_m": [
+        3.6375,
+        0.0352961105959756,
+        0.7674114167690277
+      ],
+      "nif_pivots": [
+        {
+          "name": "TransitStationSignage01",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "scale": 1.0
+        }
+      ],
+      "collision_objects": [
+        {
+          "node": "TransitStationSignage01",
+          "block": "bhkNPCollisionObject",
+          "flags": 128,
+          "body_id": 0
+        }
+      ],
+      "nif_vertices": 80,
+      "nif_shapes": 1,
+      "nif_sha256": "664fe20d0f063f1346d453fca79aba5d35d53c72d21aafe3245da6c8963bc97a",
+      "mesh_archive": "Fallout4 - Meshes.ba2",
+      "scope": "Geometry/pivots and collision blocks read with installed PyNifly; no game rendering or collision-response verification"
+    },
+    {
+      "form_id": 1739618,
+      "editor_id": "SubFence02",
+      "role": "fence",
+      "model": "Interiors\\Subway\\Details\\SubFence02.nif",
+      "bounds_units": [
+        -7,
+        -48,
+        0,
+        7,
+        48,
+        176
+      ],
+      "nif_bounds_units": [
+        -7.0,
+        -48.0,
+        -4.172325134277344e-06,
+        7.0,
+        48.0,
+        176.0
+      ],
+      "nif_dimensions_m": [
+        0.2,
+        1.3714285714285714,
+        2.514285773890359
+      ],
+      "nif_pivots": [
+        {
+          "name": "SubFence02",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "scale": 1.0
+        }
+      ],
+      "collision_objects": [
+        {
+          "node": "SubFence02",
+          "block": "bhkNPCollisionObject",
+          "flags": 128,
+          "body_id": 0
+        }
+      ],
+      "nif_vertices": 517,
+      "nif_shapes": 1,
+      "nif_sha256": "599b7b9b6db033ea6dd05ece958eef5bed799b6959e1ea128ba467807ccfafe1",
+      "mesh_archive": "Fallout4 - Meshes.ba2",
+      "scope": "Geometry/pivots and collision blocks read with installed PyNifly; no game rendering or collision-response verification"
+    },
+    {
+      "form_id": 906190,
+      "editor_id": "SubFence01",
+      "role": "fence",
+      "model": "Interiors\\Subway\\Details\\SubFence01.nif",
+      "bounds_units": [
+        -7,
+        -42,
+        0,
+        7,
+        42,
+        163
+      ],
+      "nif_bounds_units": [
+        -7.0,
+        -42.0,
+        -3.5762786865234375e-07,
+        7.0,
+        42.0,
+        163.0
+      ],
+      "nif_dimensions_m": [
+        0.2,
+        1.2,
+        2.328571433680398
+      ],
+      "nif_pivots": [
+        {
+          "name": "SubFence01",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "scale": 1.0
+        }
+      ],
+      "collision_objects": [
+        {
+          "node": "SubFence01",
+          "block": "bhkNPCollisionObject",
+          "flags": 128,
+          "body_id": 0
+        }
+      ],
+      "nif_vertices": 470,
+      "nif_shapes": 1,
+      "nif_sha256": "0269bea08535cd589a1d9d6156e0b334557db6fbb788d47ac390edee46f8bb27",
+      "mesh_archive": "Fallout4 - Meshes.ba2",
+      "scope": "Geometry/pivots and collision blocks read with installed PyNifly; no game rendering or collision-response verification"
+    },
+    {
+      "form_id": 700504,
+      "editor_id": "FenceWIRailingStr01",
+      "role": "fence",
+      "model": "SetDressing\\FencesGrates\\WroughtIron\\FenceWIRailingStr01.nif",
+      "bounds_units": [
+        -241,
+        -5,
+        2,
+        -14,
+        5,
+        128
+      ],
+      "nif_bounds_units": [
+        -241.0,
+        -5.2265625,
+        2.9453125,
+        -14.1484375,
+        5.2265625,
+        128.0
+      ],
+      "nif_dimensions_m": [
+        3.240736607142857,
+        0.14933035714285714,
+        1.7864955357142858
+      ],
+      "nif_pivots": [
+        {
+          "name": "FenceWIRailingStr01",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "scale": 1.0
+        }
+      ],
+      "collision_objects": [
+        {
+          "node": "L1_FenceWIRailingStr01",
+          "block": "bhkNPCollisionObject",
+          "flags": 128,
+          "body_id": 0
+        }
+      ],
+      "nif_vertices": 264,
+      "nif_shapes": 1,
+      "nif_sha256": "2a9b56fa5b4ec01de115a3883625e8b1d69bd3bee1d27efecac5e56c5d3d6cd0",
+      "mesh_archive": "Fallout4 - Meshes.ba2",
+      "scope": "Geometry/pivots and collision blocks read with installed PyNifly; no game rendering or collision-response verification"
+    },
+    {
+      "form_id": 1689877,
+      "editor_id": "PreWarFenceChainLink01",
+      "role": "fence",
+      "model": "SetDressing\\FencesGrates\\PreWarFenceChainLink01.nif",
+      "bounds_units": [
+        -3,
+        -4,
+        -64,
+        259,
+        4,
+        166
+      ],
+      "nif_bounds_units": [
+        -3.533203125,
+        -4.078125,
+        -64.0,
+        259.5,
+        4.078125,
+        166.0
+      ],
+      "nif_dimensions_m": [
+        3.7576171875,
+        0.11651785714285715,
+        3.2857142857142856
+      ],
+      "nif_pivots": [
+        {
+          "name": "PreWarFenceChainLink01",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "scale": 1.0
+        }
+      ],
+      "collision_objects": [
+        {
+          "node": "PreWarFenceChainLink01",
+          "block": "bhkNPCollisionObject",
+          "flags": 128,
+          "body_id": 0
+        }
+      ],
+      "nif_vertices": 622,
+      "nif_shapes": 3,
+      "nif_sha256": "486cbbb4b1d834ad0f4bc0cd795bd54a52ff20711f8124f765289c17b8d96ae9",
+      "mesh_archive": "Fallout4 - Meshes.ba2",
+      "scope": "Geometry/pivots and collision blocks read with installed PyNifly; no game rendering or collision-response verification"
+    },
+    {
+      "form_id": 1689879,
+      "editor_id": "PreWarFenceChainLinkHalf01",
+      "role": "fence",
+      "model": "SetDressing\\FencesGrates\\PreWarFenceChainLinkHalf01.nif",
+      "bounds_units": [
+        -3,
+        -4,
+        -64,
+        131,
+        4,
+        166
+      ],
+      "nif_bounds_units": [
+        -3.533203125,
+        -4.078125,
+        -64.0,
+        131.5,
+        4.078125,
+        166.0
+      ],
+      "nif_dimensions_m": [
+        1.9290457589285714,
+        0.11651785714285715,
+        3.2857142857142856
+      ],
+      "nif_pivots": [
+        {
+          "name": "PreWarFenceChainLinkHalf01",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "scale": 1.0
+        }
+      ],
+      "collision_objects": [
+        {
+          "node": "PreWarFenceChainLinkHalf01",
+          "block": "bhkNPCollisionObject",
+          "flags": 128,
+          "body_id": 0
+        }
+      ],
+      "nif_vertices": 612,
+      "nif_shapes": 2,
+      "nif_sha256": "2c6bb187517b783af71f932dafe6764f776bd2f6ca57e9b84af6251b44bd54ef",
+      "mesh_archive": "Fallout4 - Meshes.ba2",
+      "scope": "Geometry/pivots and collision blocks read with installed PyNifly; no game rendering or collision-response verification"
+    },
+    {
+      "form_id": 1689880,
+      "editor_id": "PreWarFenceChainLinkNoPost01",
+      "role": "fence",
+      "model": "SetDressing\\FencesGrates\\PreWarFenceChainLinkNoPost01.nif",
+      "bounds_units": [
+        -3,
+        -4,
+        0,
+        259,
+        4,
+        157
+      ],
+      "nif_bounds_units": [
+        -3.533203125,
+        -4.078125,
+        0.0,
+        259.5,
+        4.078125,
+        157.5
+      ],
+      "nif_dimensions_m": [
+        3.7576171875,
+        0.11651785714285715,
+        2.25
+      ],
+      "nif_pivots": [
+        {
+          "name": "PreWarFenceChainLinkNoPost01",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "scale": 1.0
+        }
+      ],
+      "collision_objects": [
+        {
+          "node": "PreWarFenceChainLinkNoPost01",
+          "block": "bhkNPCollisionObject",
+          "flags": 128,
+          "body_id": 0
+        }
+      ],
+      "nif_vertices": 512,
+      "nif_shapes": 2,
+      "nif_sha256": "38e7151391648a59a9a89bd3297635862591a3cd52b7b758e975f84f037230db",
+      "mesh_archive": "Fallout4 - Meshes.ba2",
+      "scope": "Geometry/pivots and collision blocks read with installed PyNifly; no game rendering or collision-response verification"
+    },
+    {
+      "form_id": 1689886,
+      "editor_id": "PreWarFenceChainLinkPost01",
+      "role": "fence",
+      "model": "SetDressing\\FencesGrates\\PreWarFenceChainLinkPost01.nif",
+      "bounds_units": [
+        -3,
+        -3,
+        -192,
+        3,
+        3,
+        166
+      ],
+      "nif_bounds_units": [
+        -3.013671875,
+        -3.48046875,
+        -192.0,
+        3.013671875,
+        3.48046875,
+        166.0
+      ],
+      "nif_dimensions_m": [
+        0.08610491071428572,
+        0.09944196428571428,
+        5.114285714285714
+      ],
+      "nif_pivots": [
+        {
+          "name": "PreWarFenceChainLinkPost01",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "scale": 1.0
+        }
+      ],
+      "collision_objects": [
+        {
+          "node": "PreWarFenceChainLinkPost01",
+          "block": "bhkNPCollisionObject",
+          "flags": 128,
+          "body_id": 0
+        }
+      ],
+      "nif_vertices": 100,
+      "nif_shapes": 1,
+      "nif_sha256": "1c85d411b27c39a2216b0a421df03bfdc43a0a229901bd7c5736dca8c150b1bd",
+      "mesh_archive": "Fallout4 - Meshes.ba2",
+      "scope": "Geometry/pivots and collision blocks read with installed PyNifly; no game rendering or collision-response verification"
+    },
+    {
+      "form_id": 1689888,
+      "editor_id": "PreWarFenceChainLinkCornerIn01",
+      "role": "fence",
+      "model": "SetDressing\\FencesGrates\\PreWarFenceChainLinkCornerIn01.nif",
+      "bounds_units": [
+        -4,
+        -259,
+        -64,
+        259,
+        4,
+        166
+      ],
+      "nif_bounds_units": [
+        -4.078125,
+        -259.5,
+        -64.0,
+        259.5,
+        4.078125,
+        166.0
+      ],
+      "nif_dimensions_m": [
+        3.765401785714286,
+        3.765401785714286,
+        3.2857142857142856
+      ],
+      "nif_pivots": [
+        {
+          "name": "PreWarFenceChainLinkCornerIn01",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "scale": 1.0
+        }
+      ],
+      "collision_objects": [
+        {
+          "node": "PreWarFenceChainLinkCornerIn01",
+          "block": "bhkNPCollisionObject",
+          "flags": 128,
+          "body_id": 0
+        }
+      ],
+      "nif_vertices": 1228,
+      "nif_shapes": 2,
+      "nif_sha256": "3903ac97f9c586ebb8650e07f0dfa5043251ed02a1caebb1ed86ee0f269f2326",
+      "mesh_archive": "Fallout4 - Meshes.ba2",
+      "scope": "Geometry/pivots and collision blocks read with installed PyNifly; no game rendering or collision-response verification"
+    },
+    {
+      "form_id": 1689887,
+      "editor_id": "PreWarFenceChainLinkCornerOut01",
+      "role": "fence",
+      "model": "SetDressing\\FencesGrates\\PreWarFenceChainLinkCornerOut01.nif",
+      "bounds_units": [
+        -4,
+        -4,
+        -64,
+        259,
+        259,
+        166
+      ],
+      "nif_bounds_units": [
+        -4.078125,
+        -4.078125,
+        -64.0,
+        259.5,
+        259.5,
+        166.0
+      ],
+      "nif_dimensions_m": [
+        3.765401785714286,
+        3.765401785714286,
+        3.2857142857142856
+      ],
+      "nif_pivots": [
+        {
+          "name": "PreWarFenceChainLinkCornerOut01",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "scale": 1.0
+        }
+      ],
+      "collision_objects": [
+        {
+          "node": "PreWarFenceChainLinkCornerOut01",
+          "block": "bhkNPCollisionObject",
+          "flags": 128,
+          "body_id": 0
+        }
+      ],
+      "nif_vertices": 1218,
+      "nif_shapes": 2,
+      "nif_sha256": "345b998d2a72dcdb843e48d50e10d89527d2225e1cdc099d65f77e17e4958c04",
+      "mesh_archive": "Fallout4 - Meshes.ba2",
+      "scope": "Geometry/pivots and collision blocks read with installed PyNifly; no game rendering or collision-response verification"
+    },
+    {
+      "form_id": 104335,
+      "editor_id": "PreWarFenceChainLinkGateStatic01",
+      "role": "fence",
+      "model": "SetDressing\\FencesGrates\\PreWarFenceChainLinkGateStatic01.nif",
+      "bounds_units": [
+        -2,
+        -3,
+        -32,
+        372,
+        3,
+        166
+      ],
+      "nif_bounds_units": [
+        -2.884765625,
+        -3.619140625,
+        -32.0,
+        372.75,
+        3.619140625,
+        166.0
+      ],
+      "nif_dimensions_m": [
+        5.3662109375,
+        0.10340401785714286,
+        2.8285714285714287
+      ],
+      "nif_pivots": [
+        {
+          "name": "PreWarFenceChainLinkGateStatic01",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "scale": 1.0
+        }
+      ],
+      "collision_objects": [
+        {
+          "node": "PreWarFenceChainLinkGateStatic01",
+          "block": "bhkNPCollisionObject",
+          "flags": 128,
+          "body_id": 0
+        }
+      ],
+      "nif_vertices": 3146,
+      "nif_shapes": 2,
+      "nif_sha256": "feb3c11b98129dae05054ffb44f0ca67b4634b9d84ebe3c612d816b9cc76f17a",
+      "mesh_archive": "Fallout4 - Meshes.ba2",
+      "scope": "Geometry/pivots and collision blocks read with installed PyNifly; no game rendering or collision-response verification"
+    },
+    {
+      "form_id": 358984,
+      "editor_id": "SubPlatformCol02",
+      "role": "support",
+      "model": "Interiors\\Subway\\Platforms\\SubPlatformCol02.nif",
+      "bounds_units": [
+        -24,
+        -24,
+        0,
+        24,
+        24,
+        224
+      ],
+      "nif_bounds_units": [
+        -24.0,
+        -24.0,
+        -1.1205673217773438e-05,
+        24.0,
+        24.0,
+        224.0
+      ],
+      "nif_dimensions_m": [
+        0.6857142857142857,
+        0.6857142857142857,
+        3.200000160081046
+      ],
+      "nif_pivots": [
+        {
+          "name": "SubPlatformCol02",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "scale": 1.0
+        }
+      ],
+      "collision_objects": [
+        {
+          "node": "SubPlatformCol02",
+          "block": "bhkNPCollisionObject",
+          "flags": 128,
+          "body_id": 0
+        }
+      ],
+      "nif_vertices": 138,
+      "nif_shapes": 2,
+      "nif_sha256": "4faf38ec80909b6ed22ff632f7a3720e44e8546a756e809d0de16813fc15bda4",
+      "mesh_archive": "Fallout4 - Meshes.ba2",
+      "scope": "Geometry/pivots and collision blocks read with installed PyNifly; no game rendering or collision-response verification"
+    },
+    {
+      "form_id": 478290,
+      "editor_id": "SubPlatformColBMid01",
+      "role": "support",
+      "model": "Interiors\\Subway\\Platforms\\SubPlatformColBMid01.nif",
+      "bounds_units": [
+        -18,
+        -18,
+        -101,
+        18,
+        18,
+        80
+      ],
+      "nif_bounds_units": [
+        -18.0,
+        -18.0,
+        -101.75,
+        18.0,
+        18.0,
+        80.0
+      ],
+      "nif_dimensions_m": [
+        0.5142857142857142,
+        0.5142857142857142,
+        2.5964285714285715
+      ],
+      "nif_pivots": [
+        {
+          "name": "SubPlatformColBMid01",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "scale": 1.0
+        }
+      ],
+      "collision_objects": [
+        {
+          "node": "SubPlatformColBMid01",
+          "block": "bhkNPCollisionObject",
+          "flags": 128,
+          "body_id": 0
+        }
+      ],
+      "nif_vertices": 752,
+      "nif_shapes": 4,
+      "nif_sha256": "62527f502d892bd49ac56e55568e13ef873965610630b02967b4c22d99e93699",
+      "mesh_archive": "Fallout4 - Meshes.ba2",
+      "scope": "Geometry/pivots and collision blocks read with installed PyNifly; no game rendering or collision-response verification"
+    },
+    {
+      "form_id": 478295,
+      "editor_id": "SubPlatformColBMid02",
+      "role": "support",
+      "model": "Interiors\\Subway\\Platforms\\SubPlatformColBMid02.nif",
+      "bounds_units": [
+        -18,
+        -18,
+        -43,
+        18,
+        18,
+        62
+      ],
+      "nif_bounds_units": [
+        -18.0,
+        -18.0,
+        -43.21875,
+        18.0,
+        18.0,
+        62.1875
+      ],
+      "nif_dimensions_m": [
+        0.5142857142857142,
+        0.5142857142857142,
+        1.5058035714285714
+      ],
+      "nif_pivots": [
+        {
+          "name": "SubPlatformColBMid02",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "scale": 1.0
+        }
+      ],
+      "collision_objects": [
+        {
+          "node": "SubPlatformColBMid02",
+          "block": "bhkNPCollisionObject",
+          "flags": 128,
+          "body_id": 0
+        }
+      ],
+      "nif_vertices": 806,
+      "nif_shapes": 4,
+      "nif_sha256": "01359e02d4cc260ab4488dd5ed146fd7871d38e0b5badaf0dc2e4364cb9d212b",
+      "mesh_archive": "Fallout4 - Meshes.ba2",
+      "scope": "Geometry/pivots and collision blocks read with installed PyNifly; no game rendering or collision-response verification"
+    },
+    {
+      "form_id": 478296,
+      "editor_id": "SubPlatformColBMid03",
+      "role": "support",
+      "model": "Interiors\\Subway\\Platforms\\SubPlatformColBMid03.nif",
+      "bounds_units": [
+        -18,
+        -18,
+        -47,
+        18,
+        18,
+        50
+      ],
+      "nif_bounds_units": [
+        -18.0,
+        -18.0,
+        -47.40625,
+        18.0,
+        18.0,
+        50.8125
+      ],
+      "nif_dimensions_m": [
+        0.5142857142857142,
+        0.5142857142857142,
+        1.403125
+      ],
+      "nif_pivots": [
+        {
+          "name": "SubPlatformColBMid03",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "scale": 1.0
+        }
+      ],
+      "collision_objects": [
+        {
+          "node": "SubPlatformColBMid03",
+          "block": "bhkNPCollisionObject",
+          "flags": 128,
+          "body_id": 0
+        }
+      ],
+      "nif_vertices": 530,
+      "nif_shapes": 4,
+      "nif_sha256": "e6ee0b2a1aceed00df370dc9006c2202123edbab83ec351ee5eb789d4295b737",
+      "mesh_archive": "Fallout4 - Meshes.ba2",
+      "scope": "Geometry/pivots and collision blocks read with installed PyNifly; no game rendering or collision-response verification"
+    },
+    {
+      "form_id": 478285,
+      "editor_id": "SubPlatformColBBottom01",
+      "role": "support",
+      "model": "Interiors\\Subway\\Platforms\\SubPlatformColBBottom01.nif",
+      "bounds_units": [
+        -24,
+        -24,
+        0,
+        24,
+        24,
+        88
+      ],
+      "nif_bounds_units": [
+        -24.0,
+        -24.0,
+        -1.1205673217773438e-05,
+        24.0,
+        24.0,
+        88.1875
+      ],
+      "nif_dimensions_m": [
+        0.6857142857142857,
+        0.6857142857142857,
+        1.2598215886524746
+      ],
+      "nif_pivots": [
+        {
+          "name": "SubPlatformColBBottom01",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "scale": 1.0
+        }
+      ],
+      "collision_objects": [
+        {
+          "node": "SubPlatformColBBottom01",
+          "block": "bhkNPCollisionObject",
+          "flags": 128,
+          "body_id": 0
+        }
+      ],
+      "nif_vertices": 579,
+      "nif_shapes": 5,
+      "nif_sha256": "9ee174eeec4f68341430a55f06c01e91dab6a149a4c91f649e893148e806bfd7",
+      "mesh_archive": "Fallout4 - Meshes.ba2",
+      "scope": "Geometry/pivots and collision blocks read with installed PyNifly; no game rendering or collision-response verification"
+    },
+    {
+      "form_id": 478309,
+      "editor_id": "SubPlatformColBBottom02",
+      "role": "support",
+      "model": "Interiors\\Subway\\Platforms\\SubPlatformColBBottom02.nif",
+      "bounds_units": [
+        -24,
+        -24,
+        0,
+        24,
+        24,
+        59
+      ],
+      "nif_bounds_units": [
+        -24.0,
+        -24.0,
+        -1.1205673217773438e-05,
+        24.0,
+        24.0,
+        59.9375
+      ],
+      "nif_dimensions_m": [
+        0.6857142857142857,
+        0.6857142857142857,
+        0.8562501600810459
+      ],
+      "nif_pivots": [
+        {
+          "name": "SubPlatformColBBottom02",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "scale": 1.0
+        }
+      ],
+      "collision_objects": [
+        {
+          "node": "SubPlatformColBBottom02",
+          "block": "bhkNPCollisionObject",
+          "flags": 128,
+          "body_id": 0
+        }
+      ],
+      "nif_vertices": 875,
+      "nif_shapes": 5,
+      "nif_sha256": "cf1638538267dd46dac6badd7a3ce48cee9ac74e90075e6ba617c06202cebaff",
+      "mesh_archive": "Fallout4 - Meshes.ba2",
+      "scope": "Geometry/pivots and collision blocks read with installed PyNifly; no game rendering or collision-response verification"
+    },
+    {
+      "form_id": 478286,
+      "editor_id": "SubPlatformColBTop01",
+      "role": "support",
+      "model": "Interiors\\Subway\\Platforms\\SubPlatformColBTop01.nif",
+      "bounds_units": [
+        -24,
+        -24,
+        142,
+        24,
+        24,
+        224
+      ],
+      "nif_bounds_units": [
+        -24.0,
+        -24.0,
+        142.25,
+        24.0,
+        24.0,
+        224.0
+      ],
+      "nif_dimensions_m": [
+        0.6857142857142857,
+        0.6857142857142857,
+        1.167857142857143
+      ],
+      "nif_pivots": [
+        {
+          "name": "SubPlatformColBTop01",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "scale": 1.0
+        }
+      ],
+      "collision_objects": [
+        {
+          "node": "SubPlatformColBTop01",
+          "block": "bhkNPCollisionObject",
+          "flags": 128,
+          "body_id": 0
+        }
+      ],
+      "nif_vertices": 497,
+      "nif_shapes": 5,
+      "nif_sha256": "2040aab2f469469202f393d8583f241e1483ad16fe7dae4fbd7bf02fa51128cf",
+      "mesh_archive": "Fallout4 - Meshes.ba2",
+      "scope": "Geometry/pivots and collision blocks read with installed PyNifly; no game rendering or collision-response verification"
+    },
+    {
+      "form_id": 478306,
+      "editor_id": "SubPlatformColBTop02",
+      "role": "support",
+      "model": "Interiors\\Subway\\Platforms\\SubPlatformColBTop02.nif",
+      "bounds_units": [
+        -24,
+        -24,
+        162,
+        24,
+        24,
+        224
+      ],
+      "nif_bounds_units": [
+        -24.0,
+        -24.0,
+        162.125,
+        24.0,
+        24.0,
+        224.0
+      ],
+      "nif_dimensions_m": [
+        0.6857142857142857,
+        0.6857142857142857,
+        0.8839285714285714
+      ],
+      "nif_pivots": [
+        {
+          "name": "SubPlatformColBTop02",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "scale": 1.0
+        }
+      ],
+      "collision_objects": [
+        {
+          "node": "SubPlatformColBTop02",
+          "block": "bhkNPCollisionObject",
+          "flags": 128,
+          "body_id": 0
+        }
+      ],
+      "nif_vertices": 585,
+      "nif_shapes": 5,
+      "nif_sha256": "2eae21ff4f233fc21d577303820b5df69e2383bc1b712f726fed2b6cfeb03289",
+      "mesh_archive": "Fallout4 - Meshes.ba2",
+      "scope": "Geometry/pivots and collision blocks read with installed PyNifly; no game rendering or collision-response verification"
+    },
+    {
+      "form_id": 963160,
+      "editor_id": "RoadBridgeFreeSupport01",
+      "role": "support",
+      "model": "Landscape\\Roads\\Bridge\\RoadBridgeFreeSupport01.nif",
+      "bounds_units": [
+        -37,
+        -295,
+        -429,
+        37,
+        295,
+        386
+      ],
+      "nif_bounds_units": [
+        -37.65625,
+        -295.25,
+        -429.25,
+        37.65625,
+        295.25,
+        386.75
+      ],
+      "nif_dimensions_m": [
+        1.0758928571428572,
+        8.435714285714285,
+        11.657142857142857
+      ],
+      "nif_pivots": [
+        {
+          "name": "RoadBridgeFreeSupport01",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "scale": 1.0
+        }
+      ],
+      "collision_objects": [
+        {
+          "node": "RoadBridgeFreeSupport01",
+          "block": "bhkNPCollisionObject",
+          "flags": 128,
+          "body_id": 0
+        }
+      ],
+      "nif_vertices": 1278,
+      "nif_shapes": 1,
+      "nif_sha256": "c78fd26c71e60e76586ad601e63375aab9314de28aadaf3b342cf93a710a924c",
+      "mesh_archive": "Fallout4 - Meshes.ba2",
+      "scope": "Geometry/pivots and collision blocks read with installed PyNifly; no game rendering or collision-response verification"
+    },
+    {
+      "form_id": 963161,
+      "editor_id": "RoadBridgeFreeSupportBase01",
+      "role": "support",
+      "model": "Landscape\\Roads\\Bridge\\RoadBridgeFreeSupportBase01.nif",
+      "bounds_units": [
+        -90,
+        -392,
+        -453,
+        90,
+        392,
+        82
+      ],
+      "nif_bounds_units": [
+        -90.0,
+        -392.25,
+        -453.75,
+        90.0,
+        392.25,
+        82.8125
+      ],
+      "nif_dimensions_m": [
+        2.5714285714285716,
+        11.207142857142857,
+        7.665178571428571
+      ],
+      "nif_pivots": [
+        {
+          "name": "RoadBridgeFreeSupportBase01",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "scale": 1.0
+        }
+      ],
+      "collision_objects": [
+        {
+          "node": "RoadBridgeFreeSupportBase01",
+          "block": "bhkNPCollisionObject",
+          "flags": 128,
+          "body_id": 0
+        }
+      ],
+      "nif_vertices": 304,
+      "nif_shapes": 1,
+      "nif_sha256": "e9e68c8323511cb4b6fc90080426ff7bf9c5101ba51d9706fad6d038dfb590ea",
+      "mesh_archive": "Fallout4 - Meshes.ba2",
+      "scope": "Geometry/pivots and collision blocks read with installed PyNifly; no game rendering or collision-response verification"
+    },
+    {
+      "form_id": 468982,
+      "editor_id": "workshop_ShackBridgeFree01Support01",
+      "role": "support",
+      "model": "Architecture\\Shacks\\ShackBridgeFree01Support01.nif",
+      "bounds_units": [
+        -39,
+        -7,
+        -226,
+        39,
+        7,
+        -9
+      ],
+      "nif_bounds_units": [
+        -39.0,
+        -7.0,
+        -226.0,
+        39.0,
+        7.0,
+        -9.0
+      ],
+      "nif_dimensions_m": [
+        1.1142857142857143,
+        0.2,
+        3.1
+      ],
+      "nif_pivots": [
+        {
+          "name": "ShackBridgeFree01Support01",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "scale": 1.0
+        }
+      ],
+      "collision_objects": [
+        {
+          "node": "ShackBridgeFree01Support01",
+          "block": "bhkNPCollisionObject",
+          "flags": 128,
+          "body_id": 0
+        }
+      ],
+      "nif_vertices": 142,
+      "nif_shapes": 1,
+      "nif_sha256": "d1ca67abde689060808ce3aaf309c9506b9463b5abafdaa0e9edccb4ff0f1378",
+      "mesh_archive": "Fallout4 - Meshes.ba2",
+      "scope": "Geometry/pivots and collision blocks read with installed PyNifly; no game rendering or collision-response verification"
+    },
+    {
+      "form_id": 888717,
+      "editor_id": "NPCBenchStoneSit01Static",
+      "role": "bench",
+      "model": "Furniture\\StoneBench01.nif",
+      "bounds_units": [
+        -42,
+        -16,
+        0,
+        42,
+        16,
+        32
+      ],
+      "nif_bounds_units": [
+        -42.90625,
+        -16.90625,
+        0.042938232421875,
+        42.90625,
+        16.9375,
+        32.0
+      ],
+      "nif_dimensions_m": [
+        1.2258928571428571,
+        0.48348214285714286,
+        0.4565294538225446
+      ],
+      "nif_pivots": [
+        {
+          "name": "Stone",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "scale": 1.0
+        }
+      ],
+      "collision_objects": [
+        {
+          "node": "Stone",
+          "block": "bhkNPCollisionObject",
+          "flags": 128,
+          "body_id": 0
+        }
+      ],
+      "nif_vertices": 594,
+      "nif_shapes": 1,
+      "nif_sha256": "c72562f16f2c87d6bf6753a06987ec704749d54ce489c748821d11c6ccb89143",
+      "mesh_archive": "Fallout4 - Meshes.ba2",
+      "scope": "Geometry/pivots and collision blocks read with installed PyNifly; no game rendering or collision-response verification"
+    },
+    {
+      "form_id": 888716,
+      "editor_id": "NPCBenchParkSit01Static",
+      "role": "bench",
+      "model": "Furniture\\ParkBench01.nif",
+      "bounds_units": [
+        -82,
+        -43,
+        0,
+        82,
+        12,
+        62
+      ],
+      "nif_bounds_units": [
+        -82.0,
+        -43.65625,
+        5.960464477539063e-08,
+        82.0,
+        12.6640625,
+        62.875
+      ],
+      "nif_dimensions_m": [
+        2.342857142857143,
+        0.8045758928571428,
+        0.8982142848627908
+      ],
+      "nif_pivots": [
+        {
+          "name": "ParkBench01",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            [
+              1.0,
+              -1.7484555314695172e-07,
+              0.0
+            ],
+            [
+              1.7484555314695172e-07,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "scale": 1.0
+        }
+      ],
+      "collision_objects": [
+        {
+          "node": "ParkBench01",
+          "block": "bhkNPCollisionObject",
+          "flags": 128,
+          "body_id": 0
+        }
+      ],
+      "nif_vertices": 2248,
+      "nif_shapes": 1,
+      "nif_sha256": "880199b0cd2e09345462e95f601846ace44923e1a481a1a83a141d341958632c",
+      "mesh_archive": "Fallout4 - Meshes.ba2",
+      "scope": "Geometry/pivots and collision blocks read with installed PyNifly; no game rendering or collision-response verification"
+    },
+    {
+      "form_id": 1455281,
+      "editor_id": "NpcBenchInstituteSit01Static",
+      "role": "bench",
+      "model": "SetDressing\\Institute\\InstituteBench01.nif",
+      "bounds_units": [
+        -61,
+        -29,
+        0,
+        61,
+        28,
+        31
+      ],
+      "nif_bounds_units": [
+        -61.4375,
+        -29.328125,
+        -3.2782554626464844e-06,
+        61.65625,
+        28.0625,
+        31.90625
+      ],
+      "nif_dimensions_m": [
+        1.7584821428571429,
+        0.8198660714285714,
+        0.4558036182607923
+      ],
+      "nif_pivots": [
+        {
+          "name": "InstituteBench01",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "scale": 1.0
+        }
+      ],
+      "collision_objects": [
+        {
+          "node": "L1_InstituteBench01",
+          "block": "bhkNPCollisionObject",
+          "flags": 128,
+          "body_id": 0
+        }
+      ],
+      "nif_vertices": 1272,
+      "nif_shapes": 1,
+      "nif_sha256": "084ddde9c6d45b4fc245e13a29b32c95a5ce16dcce685abe677afa7bc6d9c8eb",
+      "mesh_archive": "Fallout4 - Meshes.ba2",
+      "scope": "Geometry/pivots and collision blocks read with installed PyNifly; no game rendering or collision-response verification"
+    },
+    {
+      "form_id": 754076,
+      "editor_id": "NpcBenchVaultSit01Static",
+      "role": "bench",
+      "model": "SetDressing\\Vault\\Vault_Bench_01.nif",
+      "bounds_units": [
+        -80,
+        -16,
+        0,
+        80,
+        16,
+        32
+      ],
+      "nif_bounds_units": [
+        -80.0,
+        -16.15625,
+        0.0350341796875,
+        80.0,
+        16.15625,
+        32.0
+      ],
+      "nif_dimensions_m": [
+        2.2857142857142856,
+        0.4616071428571429,
+        0.45664236886160714
+      ],
+      "nif_pivots": [
+        {
+          "name": "Vault_Bench_01",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "scale": 1.0
+        }
+      ],
+      "collision_objects": [
+        {
+          "node": "Vault_Bench_01",
+          "block": "bhkNPCollisionObject",
+          "flags": 128,
+          "body_id": 0
+        }
+      ],
+      "nif_vertices": 658,
+      "nif_shapes": 1,
+      "nif_sha256": "c9d15b6f4945f6d759a90abd063c04e460eddb87ac7c783b8ee68fe0510fc560",
+      "mesh_archive": "Fallout4 - Meshes.ba2",
+      "scope": "Geometry/pivots and collision blocks read with installed PyNifly; no game rendering or collision-response verification"
+    },
+    {
+      "form_id": 571600,
+      "editor_id": "NpcBenchFederalistSit01Static",
+      "role": "bench",
+      "model": "SetDressing\\FederalistFurniture\\FederalistMuseumBench01.nif",
+      "bounds_units": [
+        -80,
+        -15,
+        0,
+        80,
+        15,
+        32
+      ],
+      "nif_bounds_units": [
+        -80.0,
+        -15.90625,
+        0.0,
+        80.0,
+        15.90625,
+        32.0
+      ],
+      "nif_dimensions_m": [
+        2.2857142857142856,
+        0.4544642857142857,
+        0.45714285714285713
+      ],
+      "nif_pivots": [
+        {
+          "name": "FederalistMuseumBench01",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "scale": 1.0
+        }
+      ],
+      "collision_objects": [
+        {
+          "node": "FederalistMuseumBench01",
+          "block": "bhkNPCollisionObject",
+          "flags": 128,
+          "body_id": 0
+        }
+      ],
+      "nif_vertices": 826,
+      "nif_shapes": 1,
+      "nif_sha256": "1392c34ef2b290ccdcdb78a9fcfcf6aa009c0a8ec6a80b115260a812f5ed46f6",
+      "mesh_archive": "Fallout4 - Meshes.ba2",
+      "scope": "Geometry/pivots and collision blocks read with installed PyNifly; no game rendering or collision-response verification"
+    }
+  ]
+}

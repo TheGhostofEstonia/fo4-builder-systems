@@ -1,0 +1,11 @@
+{
+  "id": "01",
+  "source": "C:\\Users\\taavi\\.codex\\generated_images\\01a1f070-051a-7ac3-911f-6f7ade05ca87\\exec-7a1c88e6-82a0-45a5-976c-c8d00ade0a2d.png",
+  "actual_size": [
+    1254,
+    1254
+  ],
+  "engine": "built-in image_gen",
+  "brief": "Neutral unlit aged bunker concrete spall; hyperrealistic Fallout1 inspired material, warm dusty gray and ochre, exposed aggregate; orthographic tileable albedo requested2048.",
+  "prompt": "Use case: photorealistic-natural. Asset type: production videogame PBR BASE COLOR / ALBEDO texture, one square 2048 by 2048 pixel image. Material 01 of 49: aged bunker concrete spall. Create a hyperrealistic, physically believable scan-like flat surface texture inspired by the bleak retrofuturistic industrial material palette of Fallout 1 and actual old reinforced concrete: warm dusty grey cement with dirty ochre undertones, exposed varied fine angular stone aggregate, irregular connected shallow spalled areas and restrained hairline cracks, tiny pores and granular fracture boundaries. Broad continuous surface fills the entire square, normal-to-surface orthographic top view, consistent physical detail scale around a one-meter square, edge-to-edge texture. Desaturated realistic pigments, restrained mottling; no dramatic black fissures everywhere. Neutral uniform diffuse illumination ONLY: no directional lighting, no cast shadows, no ambient-occlusion shading, no reflections or specular highlights, no vignette, no depth of field. This is the raw unlit COLOR channel, not a rendered material sphere or beauty shot. Seamlessly tileable on all four edges, no recognizable central object, no borders, labels, logos or text. Produce only the single albedo image at 2048x2048."
+}

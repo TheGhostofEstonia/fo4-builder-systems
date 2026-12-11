@@ -1,0 +1,27 @@
+{
+  "identifier": "StudioAutomatedTest",
+  "plugin": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\published\\StudioAutomatedTest\\FAP_StudioAutomatedTest.esp",
+  "plugin_sha256": "f4ef5d8dcde5d8a5a0e7152e2bd30f0ca6b0aaf9baa1a0b1ce1cf1e49534e7ce",
+  "script_sha256": "c195113e8c1bc7e1300186db94e1cc1cb700a9b7656ba71d61f5c888e9cb6342",
+  "source_script_sha256": "677c4f020cac501df22f49a74ba0e555c0dd261c66cc708a5b75e6500d931d9f",
+  "masters": [
+    "Fallout4.esm",
+    "FAPAnimationLab.esp"
+  ],
+  "source_plugin": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\FAPAnimationLab.esp",
+  "source_sha256": "97e9fed14b5932d395031b42cd46b2f581edb8d69aee5b2b3a4ece8607ed42d9",
+  "npc": "01000801",
+  "npc_editor_id": "FAPLabActor",
+  "idle": "StudioAutomatedTestIdle",
+  "idle_form": "02000800",
+  "animation": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\exports\\HandWave.hkx",
+  "animation_sha256": "1cd9eccb55711056f98663d70085c82bceae3786403582a16ab8e33b028b8e70",
+  "animation_path": "Actors\\Character\\Animations\\FAPPublished\\StudioAutomatedTest.hkx",
+  "duration": 4.0,
+  "repeat_seconds": 4.1,
+  "repeat": true,
+  "destination": null,
+  "scope": "NPC base override affects every instance of this base; unrelated scripts and AI packages are retained",
+  "root_motion_behavior": "Extracted data can be published and probed; behavior graph support is not generated",
+  "runtime_verified": false
+}

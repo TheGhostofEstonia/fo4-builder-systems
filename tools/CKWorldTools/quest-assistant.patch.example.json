@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "operations": [
+    {
+      "op": "update",
+      "collection": "objectives",
+      "key": {"index": 30},
+      "values": {"text": "Defeat the raiders beyond Sanctuary's bridge"}
+    },
+    {
+      "op": "update",
+      "collection": "rewards",
+      "key": {"stage": 100},
+      "values": {"caps": 150}
+    }
+  ]
+}

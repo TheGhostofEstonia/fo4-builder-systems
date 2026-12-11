@@ -1,0 +1,344 @@
+[
+  {
+    "id": "PilgrimWalk",
+    "mesh": "MoonGarden\\PilgrimWalk.nif",
+    "bounds": [
+      -297,
+      -2884,
+      -43,
+      297,
+      297,
+      3
+    ],
+    "pos": [
+      0,
+      0,
+      0
+    ],
+    "collision": true
+  },
+  {
+    "id": "PathLantern",
+    "mesh": "MoonGarden\\PathLantern.nif",
+    "bounds": [
+      -25,
+      -29,
+      -8,
+      25,
+      29,
+      126
+    ],
+    "pos": [
+      0,
+      0,
+      0
+    ],
+    "collision": true
+  },
+  {
+    "id": "StreamStone",
+    "mesh": "MoonGarden\\StreamStone.nif",
+    "bounds": [
+      -48,
+      -37,
+      -12,
+      46,
+      37,
+      31
+    ],
+    "pos": [
+      0,
+      0,
+      0
+    ],
+    "collision": true
+  },
+  {
+    "id": "GardenBank00",
+    "mesh": "MoonGarden\\GardenBank00.nif",
+    "bounds": [
+      0,
+      0,
+      -13,
+      2240,
+      2240,
+      703
+    ],
+    "pos": [
+      -4480,
+      -4480,
+      0
+    ],
+    "collision": true
+  },
+  {
+    "id": "GardenBank01",
+    "mesh": "MoonGarden\\GardenBank01.nif",
+    "bounds": [
+      0,
+      0,
+      -34,
+      2240,
+      2240,
+      708
+    ],
+    "pos": [
+      -4480,
+      -2240,
+      0
+    ],
+    "collision": true
+  },
+  {
+    "id": "GardenBank02",
+    "mesh": "MoonGarden\\GardenBank02.nif",
+    "bounds": [
+      0,
+      0,
+      -34,
+      2240,
+      2240,
+      915
+    ],
+    "pos": [
+      -4480,
+      0,
+      0
+    ],
+    "collision": true
+  },
+  {
+    "id": "GardenBank03",
+    "mesh": "MoonGarden\\GardenBank03.nif",
+    "bounds": [
+      0,
+      0,
+      -19,
+      2240,
+      2240,
+      1012
+    ],
+    "pos": [
+      -4480,
+      2240,
+      0
+    ],
+    "collision": true
+  },
+  {
+    "id": "GardenBank10",
+    "mesh": "MoonGarden\\GardenBank10.nif",
+    "bounds": [
+      0,
+      0,
+      -116,
+      2240,
+      2240,
+      798
+    ],
+    "pos": [
+      -2240,
+      -4480,
+      0
+    ],
+    "collision": true
+  },
+  {
+    "id": "GardenBank11",
+    "mesh": "MoonGarden\\GardenBank11.nif",
+    "bounds": [
+      0,
+      0,
+      -116,
+      2240,
+      2240,
+      69
+    ],
+    "pos": [
+      -2240,
+      -2240,
+      0
+    ],
+    "collision": true
+  },
+  {
+    "id": "GardenBank12",
+    "mesh": "MoonGarden\\GardenBank12.nif",
+    "bounds": [
+      0,
+      0,
+      -116,
+      2240,
+      2240,
+      69
+    ],
+    "pos": [
+      -2240,
+      0,
+      0
+    ],
+    "collision": true
+  },
+  {
+    "id": "GardenBank13",
+    "mesh": "MoonGarden\\GardenBank13.nif",
+    "bounds": [
+      0,
+      0,
+      -112,
+      2240,
+      2240,
+      1074
+    ],
+    "pos": [
+      -2240,
+      2240,
+      0
+    ],
+    "collision": true
+  },
+  {
+    "id": "GardenBank20",
+    "mesh": "MoonGarden\\GardenBank20.nif",
+    "bounds": [
+      0,
+      0,
+      -116,
+      2240,
+      2240,
+      765
+    ],
+    "pos": [
+      0,
+      -4480,
+      0
+    ],
+    "collision": true
+  },
+  {
+    "id": "GardenBank21",
+    "mesh": "MoonGarden\\GardenBank21.nif",
+    "bounds": [
+      0,
+      0,
+      -116,
+      2240,
+      2240,
+      63
+    ],
+    "pos": [
+      0,
+      -2240,
+      0
+    ],
+    "collision": true
+  },
+  {
+    "id": "GardenBank22",
+    "mesh": "MoonGarden\\GardenBank22.nif",
+    "bounds": [
+      0,
+      0,
+      -116,
+      2240,
+      2240,
+      74
+    ],
+    "pos": [
+      0,
+      0,
+      0
+    ],
+    "collision": true
+  },
+  {
+    "id": "GardenBank23",
+    "mesh": "MoonGarden\\GardenBank23.nif",
+    "bounds": [
+      0,
+      0,
+      -116,
+      2240,
+      2240,
+      679
+    ],
+    "pos": [
+      0,
+      2240,
+      0
+    ],
+    "collision": true
+  },
+  {
+    "id": "GardenBank30",
+    "mesh": "MoonGarden\\GardenBank30.nif",
+    "bounds": [
+      0,
+      0,
+      -19,
+      2240,
+      2240,
+      1060
+    ],
+    "pos": [
+      2240,
+      -4480,
+      0
+    ],
+    "collision": true
+  },
+  {
+    "id": "GardenBank31",
+    "mesh": "MoonGarden\\GardenBank31.nif",
+    "bounds": [
+      0,
+      0,
+      -37,
+      2240,
+      2240,
+      593
+    ],
+    "pos": [
+      2240,
+      -2240,
+      0
+    ],
+    "collision": true
+  },
+  {
+    "id": "GardenBank32",
+    "mesh": "MoonGarden\\GardenBank32.nif",
+    "bounds": [
+      0,
+      0,
+      -29,
+      2240,
+      2240,
+      1031
+    ],
+    "pos": [
+      2240,
+      0,
+      0
+    ],
+    "collision": true
+  },
+  {
+    "id": "GardenBank33",
+    "mesh": "MoonGarden\\GardenBank33.nif",
+    "bounds": [
+      0,
+      0,
+      0,
+      2240,
+      2240,
+      1036
+    ],
+    "pos": [
+      2240,
+      2240,
+      0
+    ],
+    "collision": true
+  }
+]

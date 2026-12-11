@@ -1,0 +1,104 @@
+{
+  "verification.json": {
+    "version": [
+      2,
+      10,
+      0
+    ],
+    "before_stretch": 99.9999985098839,
+    "after_stretch": 1.0000078083718444,
+    "mask_transfer_max_error": 0.012009809414545658,
+    "original_geometry_uv_pixels_and_shared_object_preserved": true,
+    "cached_no_op_and_rigid_transform": true,
+    "two_material_slots_route_independent_masks": true,
+    "detail_masks_and_eraser": true,
+    "angle_selection_hidden_face_restrictions_cleared": true,
+    "paint_through_toggle": true,
+    "failure_rollback": true,
+    "registration_cycle": true
+  },
+  "case-verification.json": {
+    "user_mesh": "001",
+    "before_stretch": 99.99998569488866,
+    "after_stretch": 1.0000039742454592,
+    "export_stretch": 1.0000039742454592,
+    "masks_transferred": 1,
+    "original_geometry_uvs_pixels_preserved": true
+  },
+  "stroke-verification.json": [
+    {
+      "face": 0,
+      "slot": 0,
+      "result": [
+        "FINISHED"
+      ],
+      "paint": 0.9966277480125427
+    },
+    {
+      "face": 1,
+      "slot": 1,
+      "result": [
+        "FINISHED"
+      ],
+      "paint": 0.9987640380859375
+    },
+    {
+      "face": 2,
+      "slot": 0,
+      "result": [
+        "FINISHED"
+      ],
+      "paint": 0.9950103163719177
+    },
+    {
+      "face": 3,
+      "slot": 1,
+      "result": [
+        "FINISHED"
+      ],
+      "paint": 0.99847412109375
+    },
+    {
+      "face": 4,
+      "slot": 0,
+      "result": [
+        "FINISHED"
+      ],
+      "paint": 0.9960631728172302
+    },
+    {
+      "face": 5,
+      "slot": 1,
+      "result": [
+        "FINISHED"
+      ],
+      "paint": 0.9975737929344177
+    }
+  ],
+  "export-verification.json": {
+    "exported": true,
+    "bc5_normal_mipmaps": 11,
+    "paths_under_000UPT": true,
+    "bundle": "C:\\Users\\taavi\\.codex\\visualizations\\2026\\11\\18\\01a1f070-051a-7ac3-911f-6f7ade05ca87\\workflow-2.10\\export\\UVRepair_v001"
+  },
+  "live-verification.json": {
+    "version": "2.10.0",
+    "object": "001",
+    "before_stretch": 99.99998569488868,
+    "after_stretch": 1.0000039742454592,
+    "transferred_masks": 2,
+    "original_geometry_uvs_pixels_preserved": true,
+    "library_and_selection_preserved": true,
+    "normal_falloff": false,
+    "backface_culling": false,
+    "paint_mode": "IMAGE",
+    "canvas": "TW | 001 t_mt00239_damaged_concrete mask | repaired UV",
+    "library_folder": "E:\\000EXTRACT\\SM_Concrete_07\\Materials\\Concrete_07\\MT00239-Damaged_Concrete\\"
+  },
+  "package": {
+    "path": "C:\\Users\\taavi\\.codex\\visualizations\\2026\\11\\18\\01a1f070-051a-7ac3-911f-6f7ade05ca87\\workflow-2.10\\texture_workshop-2.10.0.zip",
+    "files": 107,
+    "sha256": "0aa3d16c5eeb715734c79589fe64b46e565812d3b4cf22c67471c18ff3fa37a4",
+    "installed_bytes_match": true
+  }
+}

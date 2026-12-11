@@ -1,0 +1,23 @@
+{
+  "cell": {
+    "editorId": null,
+    "formId": 134219776,
+    "formIdHex": "0x08000800",
+    "formType": "CELL",
+    "interior": true,
+    "name": "UPT Asset Test Hall"
+  },
+  "currentScene": null,
+  "daysPassed": 1.4583333730697632,
+  "gameHour": 11.0,
+  "location": null,
+  "playerLoaded": true,
+  "position": {
+    "x": 300.0,
+    "y": -499.9999694824219,
+    "z": 0.0
+  },
+  "sceneActionActive": false,
+  "weather": null,
+  "worldspace": null
+}

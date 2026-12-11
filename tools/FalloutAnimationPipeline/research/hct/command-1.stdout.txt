@@ -1,0 +1,29 @@
+[ Processing All Configurations... ]
+    
+    ========== Started: Wed Oct 21 17:38:02 2026, Configuration: Default ==========
+    
+    [ Transform Scene Filter ]
+        [ Transform Scene ]
+            Processed all nodes in the scene.
+    [ Align Scene To Node Filter ]
+        Successfully aligned node: Root
+    [ Create Skeletons Filter ]
+        [0xabba89d9] Warning : Bone Root has no bind pose. All bones in the skeleton will use their first keyframe as their bind pose.
+        Root Node Name:Root
+        Num Bones: 92
+    [ Create Animations Filter ]
+        [0xabba876f] Warning : Couldn't open file: '␀' in CreateAnimation Filter
+        [0xabba99cd] Warning : Neither bone (transform) data nor float data specified was present.
+        [0xabba5233] Warning : No animations created by this filter
+    [ Spline Compression Filter ]
+        [0xabba7f11] Warning : There are no animations to compress by this filter
+        [0xabba7f11] Warning : Did you add the CreateAnimation filter before this SplineCompression filter?
+    [ Prune Types Filter ]
+        Removing hkxScene ("Scene Data")
+        Removing 1 skeletons.
+        Removing 0 mesh attachments.
+        Removing 0 skins.
+    [ Write to Platform Filter ]
+        Wrote layout for [AMD64 MSVC] to file [D:\SteamLibrary\steamapps\common\Fallout 4\Tools\FalloutAnimationPipeline\research\hct\vanilla95.hkx].
+    
+    ========== Finished in 00:00:00, 0 Errors, 6 Warnings ==========

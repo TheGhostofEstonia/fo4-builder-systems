@@ -1,0 +1,3994 @@
+[
+  {
+    "id": "50",
+    "proposal_id": 1,
+    "name": "Board-formed Concrete",
+    "files": [
+      {
+        "file": "50_board_formed_concrete_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "20e932dcfc95cb758dac50f4af4bf937a22591ccea9fa59090e78da8c721c664"
+      },
+      {
+        "file": "50_board_formed_concrete_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "e9ccfdc5ea6dcbc3c926ecd0c3d837471211e3f935c8ddac479464638429eaa9"
+      },
+      {
+        "file": "50_board_formed_concrete_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "07734c6017803ce4c275aa4252dc4719fa68d471a09711f44b35e9afe58cb745"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.996078431372549,
+      1.0
+    ],
+    "glow_coverage": null,
+    "numerical_map_method": {
+      "relief_recipe": "Local stone/aggregate crowns above narrow recesses; color hue does not determine height.",
+      "relief_range_m": 0.006,
+      "roughness_range": [
+        0.871999979019165,
+        0.9449999928474426
+      ],
+      "specular_strength_range": [
+        0.20000000298023224,
+        0.20000000298023224
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+    }
+  },
+  {
+    "id": "51",
+    "proposal_id": 2,
+    "name": "Ribbed Precast Concrete",
+    "files": [
+      {
+        "file": "51_ribbed_precast_concrete_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "26878358e5c5d913d328d7b22e348cfbd4c4fd8a1afc4c489f33df1604f46b94"
+      },
+      {
+        "file": "51_ribbed_precast_concrete_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "6e60af2590534cd052303ad5ab1ae4602dfed354958d6794ae4975b4d282459a"
+      },
+      {
+        "file": "51_ribbed_precast_concrete_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "72cb25d179bbbfce4b19389819e1d8ed73580cc86ef1f9420dea37a21dcee3c0"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.996078431372549,
+      1.0
+    ],
+    "glow_coverage": null,
+    "numerical_map_method": {
+      "relief_recipe": "Continuous column corrugation fitted to artwork: 11 cycles; shallow mineral micrograin.",
+      "relief_range_m": 0.035,
+      "roughness_range": [
+        0.8600000143051147,
+        0.8849999904632568
+      ],
+      "specular_strength_range": [
+        0.20000000298023224,
+        0.20000000298023224
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+    }
+  },
+  {
+    "id": "52",
+    "proposal_id": 3,
+    "name": "Exposed-rebar Concrete",
+    "files": [
+      {
+        "file": "52_exposed_rebar_concrete_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "3b6131397fcfc14c393fe2a002514254c6bbee0aa0b3af782be35e18d20274f1"
+      },
+      {
+        "file": "52_exposed_rebar_concrete_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "992d093f86959c8cb2260bcefaa237407715b109223c21304bc533e71ccdf44c"
+      },
+      {
+        "file": "52_exposed_rebar_concrete_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "9dfbe540606d8d3814f6c1a339d12d89828e7f1e96f472da01cfa248f26bc6e9"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.9882352941176471,
+      1.0
+    ],
+    "glow_coverage": null,
+    "numerical_map_method": {
+      "relief_recipe": "Broken concrete cavities with shallow reinforcement ridges; no alpha holes through concrete backing.",
+      "relief_range_m": 0.025,
+      "roughness_range": [
+        0.9100000262260437,
+        0.9350000023841858
+      ],
+      "specular_strength_range": [
+        0.20000000298023224,
+        0.4520884156227112
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+    }
+  },
+  {
+    "id": "53",
+    "proposal_id": 5,
+    "name": "Porous Cinder Block",
+    "files": [
+      {
+        "file": "53_porous_cinder_block_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "5c3ca5fc1c9ec5ca90ab573897c5ad3abfd7ce26a63c0fd7c1f030131599ac31"
+      },
+      {
+        "file": "53_porous_cinder_block_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "dbcd1e112ece20cb3ec4c9e24db7890f16ff916b611a9b0f4fc74cfcc1e1d115"
+      },
+      {
+        "file": "53_porous_cinder_block_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "3b96dee91790b66becbd031a38aad380fcb763f3fd56bd8f19e0f285c1a6e49a"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.996078431372549,
+      1.0
+    ],
+    "glow_coverage": null,
+    "numerical_map_method": {
+      "relief_recipe": "Pale mortar joints sit below dark porous cinder-block faces; block pores retain fine relief.",
+      "relief_range_m": 0.009,
+      "roughness_range": [
+        0.9319999814033508,
+        0.9900000095367432
+      ],
+      "specular_strength_range": [
+        0.20000000298023224,
+        0.20000000298023224
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+    }
+  },
+  {
+    "id": "54",
+    "proposal_id": 9,
+    "name": "Salt-glazed Sewer Ceramic",
+    "files": [
+      {
+        "file": "54_salt_glazed_sewer_ceramic_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "f2be94c1b5eb29594b03ab48ca5e9bbb03531d406f883f3e9f865cba30140821"
+      },
+      {
+        "file": "54_salt_glazed_sewer_ceramic_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "d617974ba0ee525305a592fa2305ef538eb75e9283880cd8b617c2bfd77b3dd2"
+      },
+      {
+        "file": "54_salt_glazed_sewer_ceramic_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "56900215a6f200fe7e1a8f9577ca3a6e7fc2772c00039f99b269e5b1950aaaa3"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.996078431372549,
+      1.0
+    ],
+    "glow_coverage": null,
+    "numerical_map_method": {
+      "relief_recipe": "Smooth intact glaze, rough exposed chips and fine recessed cracks; tile relief is an approximation.",
+      "relief_range_m": 0.001,
+      "roughness_range": [
+        0.2800000011920929,
+        0.6050000190734863
+      ],
+      "specular_strength_range": [
+        0.20000000298023224,
+        0.20000000298023224
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+    }
+  },
+  {
+    "id": "55",
+    "proposal_id": 18,
+    "name": "Ruptured Gypsum Wallboard",
+    "files": [
+      {
+        "file": "55_ruptured_gypsum_wallboard_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "e9309198672b4c5295e0330ed081d2aa3d053211cba03110425e451f13126263"
+      },
+      {
+        "file": "55_ruptured_gypsum_wallboard_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "40a68e3a1046828eae5e474dc135c77f8ae53dabb8c60edb3cf85bd7a6274387"
+      },
+      {
+        "file": "55_ruptured_gypsum_wallboard_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "cb770013eaa8a5a2fada9e056c156bf557d1366ae2e977246ff072ec9d208f6e"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.996078431372549,
+      1.0
+    ],
+    "glow_coverage": null,
+    "numerical_map_method": {
+      "relief_recipe": "Locally estimated fibers, checks and weave relief; dark stains are suppressed by local rather than absolute brightness.",
+      "relief_range_m": 0.006,
+      "roughness_range": [
+        0.9020000100135803,
+        0.9900000095367432
+      ],
+      "specular_strength_range": [
+        0.20000000298023224,
+        0.20000000298023224
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+    }
+  },
+  {
+    "id": "56",
+    "proposal_id": 21,
+    "name": "Weathered Galvanized Steel",
+    "files": [
+      {
+        "file": "56_weathered_galvanized_steel_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "8f43131a1bd7b448a5133621f566f2ec1da4435420a6b0d3d84d206183cdeb52"
+      },
+      {
+        "file": "56_weathered_galvanized_steel_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "b526c01dab843a5995c521f132694c064e12d308b3337de44c79ca19152411d9"
+      },
+      {
+        "file": "56_weathered_galvanized_steel_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "565af8c88590e7ac2d28bc743e704a4e9b6c1a0a324871559db045d469d45e11"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.996078431372549,
+      1.0
+    ],
+    "glow_coverage": null,
+    "numerical_map_method": {
+      "relief_recipe": "Conductive exposed regions use stronger specular; patina, rust and protective coatings are rougher dielectric layers.",
+      "relief_range_m": 0.0003,
+      "roughness_range": [
+        0.31674617528915405,
+        0.7415457963943481
+      ],
+      "specular_strength_range": [
+        0.25302523374557495,
+        0.7995991706848145
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+    }
+  },
+  {
+    "id": "57",
+    "proposal_id": 22,
+    "name": "Verdigris Copper",
+    "files": [
+      {
+        "file": "57_verdigris_copper_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "03fc1fdd60452fa700e4beae38f2784a308810d98f42f5b0a9cf9e3f9b7274a2"
+      },
+      {
+        "file": "57_verdigris_copper_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "e89d46710e93000d16bc1a0f63748f0a265bb59467fc32fdec2be471df53cbdf"
+      },
+      {
+        "file": "57_verdigris_copper_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "30ff0256999aae63552751f9e7fc89cb390817071a9ce86677ba8a3465a4ed66"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.984313725490196,
+      1.0
+    ],
+    "glow_coverage": null,
+    "numerical_map_method": {
+      "relief_recipe": "Conductive exposed regions use stronger specular; patina, rust and protective coatings are rougher dielectric layers.",
+      "relief_range_m": 0.0006,
+      "roughness_range": [
+        0.3595999777317047,
+        0.934999942779541
+      ],
+      "specular_strength_range": [
+        0.20000000298023224,
+        0.8500000238418579
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+    }
+  },
+  {
+    "id": "58",
+    "proposal_id": 23,
+    "name": "Tarnished Brass",
+    "files": [
+      {
+        "file": "58_tarnished_brass_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "6356032763e0e6517255b74b2179ed393499e7faa44663f978992b00160436a0"
+      },
+      {
+        "file": "58_tarnished_brass_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "7305087cbfc87e81015056d086d40f45b7be299626f57398d190894d18e663df"
+      },
+      {
+        "file": "58_tarnished_brass_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "0459036dae074527106b2b122e54d1ce5727e456a33a4dde75d5d68c94084388"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.996078431372549,
+      1.0
+    ],
+    "glow_coverage": null,
+    "numerical_map_method": {
+      "relief_recipe": "Conductive exposed regions use stronger specular; patina, rust and protective coatings are rougher dielectric layers.",
+      "relief_range_m": 0.0002,
+      "roughness_range": [
+        0.22940000891685486,
+        0.5206511616706848
+      ],
+      "specular_strength_range": [
+        0.22531290352344513,
+        0.8500000238418579
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+    }
+  },
+  {
+    "id": "59",
+    "proposal_id": 24,
+    "name": "Aged Architectural Bronze",
+    "files": [
+      {
+        "file": "59_aged_architectural_bronze_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "6c12bbacd8f9535224b12af8d909c5109a915d5f47436100b85f14d3cd190ca0"
+      },
+      {
+        "file": "59_aged_architectural_bronze_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "f045b8779e10e758bb80f0e8358d1e0228b689fa1d19abff20a99cd32106b1da"
+      },
+      {
+        "file": "59_aged_architectural_bronze_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "a51e51ee849f458f7176286070dab2beeec2199d09b0ea121e3d484cf978eccc"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.996078431372549,
+      1.0
+    ],
+    "glow_coverage": null,
+    "numerical_map_method": {
+      "relief_recipe": "Conductive exposed regions use stronger specular; patina, rust and protective coatings are rougher dielectric layers.",
+      "relief_range_m": 0.0005,
+      "roughness_range": [
+        0.3100000023841858,
+        0.75
+      ],
+      "specular_strength_range": [
+        0.20000000298023224,
+        0.8500000238418579
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+    }
+  },
+  {
+    "id": "60",
+    "proposal_id": 25,
+    "name": "Worn Tin-plated Steel",
+    "files": [
+      {
+        "file": "60_worn_tin_plated_steel_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "81e0015c2e3e5984e87b62fb6065ffe94c4f4e969e8bd742f9fa513db3d8ea83"
+      },
+      {
+        "file": "60_worn_tin_plated_steel_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "64d43073f3d93cd6e71a35fcb04789be11a28d74836afdcad9daf26f5fdc9836"
+      },
+      {
+        "file": "60_worn_tin_plated_steel_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "7a8252d06b16d9ac98df7de3e93b15ed527b30041e7ec45c5361b0d9b40054cf"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.996078431372549,
+      1.0
+    ],
+    "glow_coverage": null,
+    "numerical_map_method": {
+      "relief_recipe": "Conductive exposed regions use stronger specular; patina, rust and protective coatings are rougher dielectric layers.",
+      "relief_range_m": 0.0003,
+      "roughness_range": [
+        0.241799995303154,
+        0.7429628968238831
+      ],
+      "specular_strength_range": [
+        0.20000000298023224,
+        0.8500000238418579
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+    }
+  },
+  {
+    "id": "61",
+    "proposal_id": 26,
+    "name": "Rough Cast Iron",
+    "files": [
+      {
+        "file": "61_rough_cast_iron_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "e7315c75cc461c58830f8e7dde5c7f80ca96f3f7a7edac34e90a2acf6b57c67f"
+      },
+      {
+        "file": "61_rough_cast_iron_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "ed061f8fcb0c2b8bbab19f516c28aa4fabd06adcd97853eea6b1aa4d1d151c92"
+      },
+      {
+        "file": "61_rough_cast_iron_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "97a90b5e991a283762328bc6f4d8da36b97fbdc0695de5c5b492451cc5f1ac19"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.996078431372549,
+      1.0
+    ],
+    "glow_coverage": null,
+    "numerical_map_method": {
+      "relief_recipe": "Conductive exposed regions use stronger specular; patina, rust and protective coatings are rougher dielectric layers.",
+      "relief_range_m": 0.0012,
+      "roughness_range": [
+        0.45260000228881836,
+        0.8937113285064697
+      ],
+      "specular_strength_range": [
+        0.246738463640213,
+        0.8500000238418579
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+    }
+  },
+  {
+    "id": "62",
+    "proposal_id": 28,
+    "name": "Faded Anodized Aluminum",
+    "files": [
+      {
+        "file": "62_faded_anodized_aluminum_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "4e2f159a7829d7d0a1ecc833612172a80f5de1530943911ae23e63e86e079673"
+      },
+      {
+        "file": "62_faded_anodized_aluminum_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "d6b9ae9f6bd1ff75e06e99924003f0f573b470f37784ee39544c64c3b956a780"
+      },
+      {
+        "file": "62_faded_anodized_aluminum_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "8d0e2f0a6107627e1b615b7dc02f1967e94a91f279ed4d36af9d07429f0013a7"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.996078431372549,
+      1.0
+    ],
+    "glow_coverage": null,
+    "numerical_map_method": {
+      "relief_recipe": "Conductive exposed regions use stronger specular; patina, rust and protective coatings are rougher dielectric layers.",
+      "relief_range_m": 0.0003,
+      "roughness_range": [
+        0.3887999951839447,
+        0.5287337303161621
+      ],
+      "specular_strength_range": [
+        0.27335184812545776,
+        0.5250000357627869
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+    }
+  },
+  {
+    "id": "63",
+    "proposal_id": 29,
+    "name": "Stained Stainless Steel",
+    "files": [
+      {
+        "file": "63_stained_stainless_steel_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "7a5e5dcc9ce1fdb829ccd03f3920fd2295d10e95e5ce76fc3bfee28c3cb9852c"
+      },
+      {
+        "file": "63_stained_stainless_steel_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "d61fb96d81024766cb28a1077f7924aaa21798791a3d981177beb10eaa9b7d04"
+      },
+      {
+        "file": "63_stained_stainless_steel_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "14494cae20b4a1e90cf0ec5542f718dbaa69c14e7d177ace8470d265657463d4"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.996078431372549,
+      1.0
+    ],
+    "glow_coverage": null,
+    "numerical_map_method": {
+      "relief_recipe": "Conductive exposed regions use stronger specular; patina, rust and protective coatings are rougher dielectric layers.",
+      "relief_range_m": 0.00015,
+      "roughness_range": [
+        0.19839999079704285,
+        0.3421183228492737
+      ],
+      "specular_strength_range": [
+        0.4590202271938324,
+        0.8500000238418579
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+    }
+  },
+  {
+    "id": "64",
+    "proposal_id": 30,
+    "name": "Blistered Chrome Plating",
+    "files": [
+      {
+        "file": "64_blistered_chrome_plating_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "fd81801089b11d587e79e94b269ed7d9b5d54d29d5128516ef4e144b3775c883"
+      },
+      {
+        "file": "64_blistered_chrome_plating_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "2c9d26dda9b4d436df1273eadf9a9940b74f48f8416648318ce0ca9928bd397f"
+      },
+      {
+        "file": "64_blistered_chrome_plating_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "14441bc1a0e839f59a71e5fdd1697e0ef07c74d13186ce4810242371d11c52ae"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.996078431372549,
+      1.0
+    ],
+    "glow_coverage": null,
+    "numerical_map_method": {
+      "relief_recipe": "Conductive exposed regions use stronger specular; patina, rust and protective coatings are rougher dielectric layers.",
+      "relief_range_m": 0.001,
+      "roughness_range": [
+        0.1736000031232834,
+        0.6349999308586121
+      ],
+      "specular_strength_range": [
+        0.20000000298023224,
+        0.8500000238418579
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+    }
+  },
+  {
+    "id": "65",
+    "proposal_id": 32,
+    "name": "Phosphated Machinery Steel",
+    "files": [
+      {
+        "file": "65_phosphated_machinery_steel_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "d30da5b962a841bd3ad7249dbc755b0b30017c697270f762833d3a75938ba9e4"
+      },
+      {
+        "file": "65_phosphated_machinery_steel_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "c0b2816f5ebb69a34177e0695fad384feb41fb43e3310e8ef2976f6d263d338d"
+      },
+      {
+        "file": "65_phosphated_machinery_steel_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "4aca597347fc5bea2c2ee9d64f9792381e9dfaf60ff86187481fccea06b85dcc"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.996078431372549,
+      1.0
+    ],
+    "glow_coverage": null,
+    "numerical_map_method": {
+      "relief_recipe": "Conductive exposed regions use stronger specular; patina, rust and protective coatings are rougher dielectric layers.",
+      "relief_range_m": 0.0003,
+      "roughness_range": [
+        0.5650201439857483,
+        0.6250697374343872
+      ],
+      "specular_strength_range": [
+        0.2670615613460541,
+        0.37642914056777954
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+    }
+  },
+  {
+    "id": "66",
+    "proposal_id": 36,
+    "name": "Brazed Copper Fittings",
+    "files": [
+      {
+        "file": "66_brazed_copper_fittings_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "136121dedd09d39823ac8e279845a480a0aa8bb28a13e54311fb4b769c90cede"
+      },
+      {
+        "file": "66_brazed_copper_fittings_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "868950697a7b5829e4c7504024abd15fea75470de59fdbd439dda63400f276d1"
+      },
+      {
+        "file": "66_brazed_copper_fittings_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "2476d3630df05930c9ac0182ec19320e275b12518db2bef8e46e05debb2fcafe"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.996078431372549,
+      1.0
+    ],
+    "glow_coverage": null,
+    "numerical_map_method": {
+      "relief_recipe": "Conductive exposed regions use stronger specular; patina, rust and protective coatings are rougher dielectric layers.",
+      "relief_range_m": 0.008,
+      "roughness_range": [
+        0.28519999980926514,
+        0.6649999618530273
+      ],
+      "specular_strength_range": [
+        0.20000000298023224,
+        0.8500000238418579
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+    }
+  },
+  {
+    "id": "67",
+    "proposal_id": 37,
+    "name": "Aged Solder Joints",
+    "files": [
+      {
+        "file": "67_aged_solder_joints_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "b91ebd9997c43d110bdbf25d94253a9639a48516c13560f0af4725e4279424de"
+      },
+      {
+        "file": "67_aged_solder_joints_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "0b2d872aa778cf0a24da429e6e973fe02bf6f238d527e7ea27123919226481ea"
+      },
+      {
+        "file": "67_aged_solder_joints_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "ca891246c1db4ca1220919103e452ccd6c47121fe2d51522c82874bdec396742"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.996078431372549,
+      1.0
+    ],
+    "glow_coverage": null,
+    "numerical_map_method": {
+      "relief_recipe": "Conductive exposed regions use stronger specular; patina, rust and protective coatings are rougher dielectric layers.",
+      "relief_range_m": 0.003,
+      "roughness_range": [
+        0.33480000495910645,
+        0.8647773265838623
+      ],
+      "specular_strength_range": [
+        0.20000000298023224,
+        0.8500000238418579
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+    }
+  },
+  {
+    "id": "68",
+    "proposal_id": 43,
+    "name": "Peeling Factory Epoxy Floor",
+    "files": [
+      {
+        "file": "68_peeling_factory_epoxy_floor_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "0f76f039fd58ebfa3d08bac51b7d0971e979072cd0be5fe774b1019765d955c5"
+      },
+      {
+        "file": "68_peeling_factory_epoxy_floor_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "4bfacd00b76bcd49c9aa9f178251a789f2174a9bc40d54f48b321f6dd194dfcc"
+      },
+      {
+        "file": "68_peeling_factory_epoxy_floor_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "c91f775eed931306738484bfa6132d3fb6250857f11b7ce0f9ba8dcef7040a00"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.996078431372549,
+      1.0
+    ],
+    "glow_coverage": null,
+    "numerical_map_method": {
+      "relief_recipe": "Surviving epoxy or melamine is smoother and slightly above the exposed porous backing.",
+      "relief_range_m": 0.002,
+      "roughness_range": [
+        0.5,
+        0.8949999809265137
+      ],
+      "specular_strength_range": [
+        0.20000000298023224,
+        0.20000000298023224
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+    }
+  },
+  {
+    "id": "69",
+    "proposal_id": 45,
+    "name": "Neglected Parquet Flooring",
+    "files": [
+      {
+        "file": "69_neglected_parquet_flooring_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "c3000c5e34082c315daf5e3a7c144997e8d94bb9c8b660cb96e031744c3a57f9"
+      },
+      {
+        "file": "69_neglected_parquet_flooring_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "ceaf504ade6c16603e05ef7f670c9b3389a3ca6e6656e64e4f1f136373e2b80a"
+      },
+      {
+        "file": "69_neglected_parquet_flooring_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "cf009d926f0359e230f9aec694998974d41387275d1c6738f55c03f5b0214a22"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.996078431372549,
+      1.0
+    ],
+    "glow_coverage": null,
+    "numerical_map_method": {
+      "relief_recipe": "Locally estimated fibers, checks and weave relief; dark stains are suppressed by local rather than absolute brightness.",
+      "relief_range_m": 0.007,
+      "roughness_range": [
+        0.7019999623298645,
+        0.7949999570846558
+      ],
+      "specular_strength_range": [
+        0.20000000298023224,
+        0.20000000298023224
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+    }
+  },
+  {
+    "id": "70",
+    "proposal_id": 52,
+    "name": "Railway Ballast",
+    "files": [
+      {
+        "file": "70_railway_ballast_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "5aabb60f0b543d97f44b36b1a082c0cf29cb3c78810aa11dc897203d1228e212"
+      },
+      {
+        "file": "70_railway_ballast_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "a8aa8235cbbea29982470462772bb27b8473222f813ff6a630c3c4f5bfb75356"
+      },
+      {
+        "file": "70_railway_ballast_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "8c3e637396f69fb0824704599e0b4b1f1913803f400a30a274c2a08417650907"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.996078431372549,
+      1.0
+    ],
+    "glow_coverage": null,
+    "numerical_map_method": {
+      "relief_recipe": "Local stone/aggregate crowns above narrow recesses; color hue does not determine height.",
+      "relief_range_m": 0.024,
+      "roughness_range": [
+        0.9319999814033508,
+        0.9900000095367432
+      ],
+      "specular_strength_range": [
+        0.20000000298023224,
+        0.20000000298023224
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+    }
+  },
+  {
+    "id": "71",
+    "proposal_id": 54,
+    "name": "Tar-patched Road Repairs",
+    "files": [
+      {
+        "file": "71_tar_patched_road_repairs_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "d82305ac169408bb994e8b4caa42d3a8c824c620f350b708e593401e2ed111e4"
+      },
+      {
+        "file": "71_tar_patched_road_repairs_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "984c5202d87d6e70bd382e0229908a33ae642e311a0905d249f781ce4ac71ccb"
+      },
+      {
+        "file": "71_tar_patched_road_repairs_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "f188cf6c10a3df39b8dce6fd162155f0bf873a23c318c68249c468b9c485bd72"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.996078431372549,
+      1.0
+    ],
+    "glow_coverage": null,
+    "numerical_map_method": {
+      "relief_recipe": "Dark tar patches form thin raised repairs with lower roughness, not holes.",
+      "relief_range_m": 0.009,
+      "roughness_range": [
+        0.6759488582611084,
+        0.9226802587509155
+      ],
+      "specular_strength_range": [
+        0.20000000298023224,
+        0.20000000298023224
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+    }
+  },
+  {
+    "id": "72",
+    "proposal_id": 57,
+    "name": "Fiber-cement Roofing",
+    "files": [
+      {
+        "file": "72_fiber_cement_roofing_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "713bd80581f97556f4e8fd797b2f63665faec64d77f52626cda59bd89cf88340"
+      },
+      {
+        "file": "72_fiber_cement_roofing_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "fa508556a233f344d860721ce68fc02b38367a00ae6e13830ca3f771082a0377"
+      },
+      {
+        "file": "72_fiber_cement_roofing_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "0489a159ffe286a7f682f2efe45c644c75be9af65b4cb81881aeeaccf7138307"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.996078431372549,
+      1.0
+    ],
+    "glow_coverage": null,
+    "numerical_map_method": {
+      "relief_recipe": "Continuous column corrugation fitted to artwork: 11 cycles; shallow mineral micrograin.",
+      "relief_range_m": 0.028,
+      "roughness_range": [
+        0.9100000262260437,
+        0.9350000023841858
+      ],
+      "specular_strength_range": [
+        0.20000000298023224,
+        0.20000000298023224
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+    }
+  },
+  {
+    "id": "73",
+    "proposal_id": 58,
+    "name": "Broken Clay Roof Tiles",
+    "files": [
+      {
+        "file": "73_broken_clay_roof_tiles_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "eb7f05652d8fb4bacc1d9e13efabf3ea392c528296d255bca7299276c310e815"
+      },
+      {
+        "file": "73_broken_clay_roof_tiles_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "5604a857638badf87705169750fddc3317e61142f33cc792e00473f2729fd7bf"
+      },
+      {
+        "file": "73_broken_clay_roof_tiles_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "c2aa2c755bacc96b0784de6773baae9ca6266b7ed52eec59f6129c174158a5a2"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.996078431372549,
+      1.0
+    ],
+    "glow_coverage": null,
+    "numerical_map_method": {
+      "relief_recipe": "Smooth intact glaze, rough exposed chips and fine recessed cracks; tile relief is an approximation.",
+      "relief_range_m": 0.018,
+      "roughness_range": [
+        0.7799999713897705,
+        0.9900000095367432
+      ],
+      "specular_strength_range": [
+        0.20000000298023224,
+        0.20000000298023224
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+    }
+  },
+  {
+    "id": "74",
+    "proposal_id": 60,
+    "name": "Gravel-covered Flat Roofing",
+    "files": [
+      {
+        "file": "74_gravel_covered_flat_roofing_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "3225350a800f3ae8713590c1c5d1b775470a9407761de451429defb44d3a782c"
+      },
+      {
+        "file": "74_gravel_covered_flat_roofing_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "87aa5915750a1f02af4c51dca7285f7a8eee8585d6941c0c5df3cbc323676e23"
+      },
+      {
+        "file": "74_gravel_covered_flat_roofing_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "eb44ef7f1db05874911ec29fba79ad56f040313177bd94f2f330b5835c869148"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.996078431372549,
+      1.0
+    ],
+    "glow_coverage": null,
+    "numerical_map_method": {
+      "relief_recipe": "Local stone/aggregate crowns above narrow recesses; color hue does not determine height.",
+      "relief_range_m": 0.009,
+      "roughness_range": [
+        0.8819999694824219,
+        0.9549999833106995
+      ],
+      "specular_strength_range": [
+        0.20000000298023224,
+        0.20000000298023224
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+    }
+  },
+  {
+    "id": "75",
+    "proposal_id": 63,
+    "name": "Yellowed Polycarbonate",
+    "files": [
+      {
+        "file": "75_yellowed_polycarbonate_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "d67750df441a29dd31b86e1e13959408ce83bde65e2c3e69270a1b014ad82f8a"
+      },
+      {
+        "file": "75_yellowed_polycarbonate_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "30fa3e239bd903b7c403e3297397c287d91e4e2be58c499ba9d85593b415e82c"
+      },
+      {
+        "file": "75_yellowed_polycarbonate_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "3de2ec51fbc869edade305717ea7ca3d27297b660ea57b7c352bc279ba9fca1e"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.6980392156862745,
+      0.8901960784313725
+    ],
+    "glow_coverage": null,
+    "numerical_map_method": {
+      "relief_recipe": "Shallow glass imperfections; authoring opacity models transmission without claiming physical refraction. Lead cames stay opaque.",
+      "relief_range_m": 0.00035,
+      "roughness_range": [
+        0.30399999022483826,
+        0.5042033195495605
+      ],
+      "specular_strength_range": [
+        0.20000000298023224,
+        0.20000000298023224
+      ],
+      "opacity_range": [
+        0.699999988079071,
+        0.8757883310317993
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+    }
+  },
+  {
+    "id": "76",
+    "proposal_id": 65,
+    "name": "Weathered Fiberglass Panels",
+    "files": [
+      {
+        "file": "76_weathered_fiberglass_panels_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "6006eeaf8c8bba44983ee2ee58da1fd6b87f9a726e98c9254ccfe370d7bf4e45"
+      },
+      {
+        "file": "76_weathered_fiberglass_panels_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "6e8627332bc53d5117382a8720217e315d2a4cc65d903516063829ece03a72cd"
+      },
+      {
+        "file": "76_weathered_fiberglass_panels_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "afbec3fb03edd283b4d6c06fe3689c005244ca4f2c80f0d72c690b215f80a33e"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.996078431372549,
+      1.0
+    ],
+    "glow_coverage": null,
+    "numerical_map_method": {
+      "relief_recipe": "Locally estimated fibers, checks and weave relief; dark stains are suppressed by local rather than absolute brightness.",
+      "relief_range_m": 0.0007,
+      "roughness_range": [
+        0.6819999814033508,
+        0.7749999761581421
+      ],
+      "specular_strength_range": [
+        0.20000000298023224,
+        0.20000000298023224
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+    }
+  },
+  {
+    "id": "77",
+    "proposal_id": 71,
+    "name": "Worn Conveyor-belt Rubber",
+    "files": [
+      {
+        "file": "77_worn_conveyor_belt_rubber_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "5d206c61285fe6b4aa6b10d52d37b1acdd623da981164399f8dd1192d925e678"
+      },
+      {
+        "file": "77_worn_conveyor_belt_rubber_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "1ebee8c14ea002b3575ffae2e296cb38316e8f77af78ba31a407e9ee21be3ceb"
+      },
+      {
+        "file": "77_worn_conveyor_belt_rubber_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "4a431f3e42e63792f48f99dc51d9edf20b000988455cfbbf461996362e9fe6c5"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.996078431372549,
+      1.0
+    ],
+    "glow_coverage": null,
+    "numerical_map_method": {
+      "relief_recipe": "Locally estimated fibers, checks and weave relief; dark stains are suppressed by local rather than absolute brightness.",
+      "relief_range_m": 0.001,
+      "roughness_range": [
+        0.8119999766349792,
+        0.9049999713897705
+      ],
+      "specular_strength_range": [
+        0.20000000298023224,
+        0.20000000298023224
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+    }
+  },
+  {
+    "id": "78",
+    "proposal_id": 75,
+    "name": "Spiral-reinforced Hydraulic Hose",
+    "files": [
+      {
+        "file": "78_spiral_reinforced_hydraulic_hose_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "abb6e2cadf15ca4fc637af6a87b203837b291e512ec30673f0afbe639bb710fd"
+      },
+      {
+        "file": "78_spiral_reinforced_hydraulic_hose_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "1a914c2df258ccaef709177913293fa21a625616b5a3b4dec67613596ade8f05"
+      },
+      {
+        "file": "78_spiral_reinforced_hydraulic_hose_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "cf54d164d675108a43a702e527328192d25ae1a77d59d9c005e013565f5c2b09"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.996078431372549,
+      1.0
+    ],
+    "glow_coverage": null,
+    "numerical_map_method": {
+      "relief_recipe": "Locally estimated fibers, checks and weave relief; dark stains are suppressed by local rather than absolute brightness.",
+      "relief_range_m": 0.004,
+      "roughness_range": [
+        0.7619999647140503,
+        0.8499367833137512
+      ],
+      "specular_strength_range": [
+        0.20000000298023224,
+        0.20000000298023224
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+    }
+  },
+  {
+    "id": "79",
+    "proposal_id": 80,
+    "name": "Battered Polyethylene Crates",
+    "files": [
+      {
+        "file": "79_battered_polyethylene_crates_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "1a43b526fa553df004e7ca34c4c86dcbacaa174d1040332c0a1122b8cd00f55f"
+      },
+      {
+        "file": "79_battered_polyethylene_crates_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "8ed63ac4c98bd35ab41783d657797fae4d0e5ca23e908e1dc1f1c7ec2576e772"
+      },
+      {
+        "file": "79_battered_polyethylene_crates_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "cb9a3827440012562e86faa2c917381864fab14b097ee65dbc987e6d3f9bd3e2"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.996078431372549,
+      1.0
+    ],
+    "glow_coverage": null,
+    "numerical_map_method": {
+      "relief_recipe": "Locally estimated fibers, checks and weave relief; dark stains are suppressed by local rather than absolute brightness.",
+      "relief_range_m": 0.002,
+      "roughness_range": [
+        0.722000002861023,
+        0.8143212199211121
+      ],
+      "specular_strength_range": [
+        0.20000000298023224,
+        0.20000000298023224
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+    }
+  },
+  {
+    "id": "80",
+    "proposal_id": 81,
+    "name": "Delaminated Plywood",
+    "files": [
+      {
+        "file": "80_delaminated_plywood_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "be97ebc24f332568c80fb699010772cdb7e1ecd2d887dd018947a4f052f3184c"
+      },
+      {
+        "file": "80_delaminated_plywood_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "9c8234559a67310a839c2abf57819754ee1f9c8c7e2c596abd126666bc0f0be1"
+      },
+      {
+        "file": "80_delaminated_plywood_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "550e28cc14e27c4206f63d256309bbaccf05be6c5d24a3b3161b4f90bda859bc"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.996078431372549,
+      1.0
+    ],
+    "glow_coverage": null,
+    "numerical_map_method": {
+      "relief_recipe": "Locally estimated fibers, checks and weave relief; dark stains are suppressed by local rather than absolute brightness.",
+      "relief_range_m": 0.009,
+      "roughness_range": [
+        0.871999979019165,
+        0.9649999737739563
+      ],
+      "specular_strength_range": [
+        0.20000000298023224,
+        0.20000000298023224
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+    }
+  },
+  {
+    "id": "81",
+    "proposal_id": 86,
+    "name": "Charred Oak",
+    "files": [
+      {
+        "file": "81_charred_oak_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "4d3fd34fffb38f0a546050e572115164f8b2faed7a55a8c6ab5e772bcc0abe05"
+      },
+      {
+        "file": "81_charred_oak_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "9385fca4d7d7780984397ce88f72da855c691959b0f04da6f6ab51152aaf340b"
+      },
+      {
+        "file": "81_charred_oak_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "4aba262d7be9d3d9710bfd0c8029a2ff1a203692690adba1ea32ac8da6fa7516"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.996078431372549,
+      1.0
+    ],
+    "glow_coverage": null,
+    "numerical_map_method": {
+      "relief_recipe": "Locally estimated fibers, checks and weave relief; dark stains are suppressed by local rather than absolute brightness.",
+      "relief_range_m": 0.006,
+      "roughness_range": [
+        0.9419999718666077,
+        0.9900000095367432
+      ],
+      "specular_strength_range": [
+        0.20000000298023224,
+        0.20000000298023224
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+    }
+  },
+  {
+    "id": "82",
+    "proposal_id": 87,
+    "name": "Rotten Fiberboard",
+    "files": [
+      {
+        "file": "82_rotten_fiberboard_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "479b1af7b09ca79690d01670af4d44ef6217d8552cff4353f4b268bdeebb0c09"
+      },
+      {
+        "file": "82_rotten_fiberboard_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "e3bbe72ffa5020ceae6f6ff7807239039ed8c00ac418ed3c3a705e2c8fa8d48a"
+      },
+      {
+        "file": "82_rotten_fiberboard_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "0ac3bc9888018d574c2c588b3101f7320a861f2bfeaf87d48fd532207c61c9eb"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.996078431372549,
+      1.0
+    ],
+    "glow_coverage": null,
+    "numerical_map_method": {
+      "relief_recipe": "Locally estimated fibers, checks and weave relief; dark stains are suppressed by local rather than absolute brightness.",
+      "relief_range_m": 0.004,
+      "roughness_range": [
+        0.9319999814033508,
+        0.9900000095367432
+      ],
+      "specular_strength_range": [
+        0.20000000298023224,
+        0.20000000298023224
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+    }
+  },
+  {
+    "id": "83",
+    "proposal_id": 94,
+    "name": "Burlap Storage Sacks",
+    "files": [
+      {
+        "file": "83_burlap_storage_sacks_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "24f6e5f8917bfdf6696685d56fff987bea379f2f557c82cf0b461f2c53ca57cf"
+      },
+      {
+        "file": "83_burlap_storage_sacks_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "ee1db2913044247f1539f544d1ce53a8558f0fb5a90d23d1604063b754457d30"
+      },
+      {
+        "file": "83_burlap_storage_sacks_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "011d3ef83fa00ea2136f9649b70a927e5b965f4630985211521e52d1dd0246f1"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.984313725490196,
+      1.0
+    ],
+    "glow_coverage": null,
+    "numerical_map_method": {
+      "relief_recipe": "Locally estimated fibers, checks and weave relief; dark stains are suppressed by local rather than absolute brightness.",
+      "relief_range_m": 0.0015,
+      "roughness_range": [
+        0.9319999814033508,
+        0.9900000095367432
+      ],
+      "specular_strength_range": [
+        0.20000000298023224,
+        0.20000000298023224
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+    }
+  },
+  {
+    "id": "84",
+    "proposal_id": 98,
+    "name": "Water-warped Cardboard",
+    "files": [
+      {
+        "file": "84_water_warped_cardboard_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "db0bea8c79662ba336bcf3cdf393b3de2235b494c26492788d48f52cbe7e29ae"
+      },
+      {
+        "file": "84_water_warped_cardboard_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "359b84bd242dea73213013d9bb9f2ee34bcb14c5f93996ef26b12e42bca05f73"
+      },
+      {
+        "file": "84_water_warped_cardboard_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "76c5b257ad27674e749fd0ceacaed397245195f31cece6c457b7957a98d00ac1"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.996078431372549,
+      1.0
+    ],
+    "glow_coverage": null,
+    "numerical_map_method": {
+      "relief_recipe": "Locally estimated fibers, checks and weave relief; dark stains are suppressed by local rather than absolute brightness.",
+      "relief_range_m": 0.006,
+      "roughness_range": [
+        0.9020000100135803,
+        0.9900000095367432
+      ],
+      "specular_strength_range": [
+        0.20000000298023224,
+        0.20000000298023224
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+    }
+  },
+  {
+    "id": "85",
+    "proposal_id": 103,
+    "name": "Iron-rich Sandstone",
+    "files": [
+      {
+        "file": "85_iron_rich_sandstone_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "713b96eb5caa99b15c66002c7380d87838edb1eec48cc55efed30aa25ddd9a3e"
+      },
+      {
+        "file": "85_iron_rich_sandstone_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "444837622dcc22fdd5858e833edd4be904ec80e87787c19cd609691cf844febc"
+      },
+      {
+        "file": "85_iron_rich_sandstone_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "8262f003bb3a93939d4a677b90dbd3cd99795f632f42bafaa1ed5501420b8a5f"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.996078431372549,
+      1.0
+    ],
+    "glow_coverage": null,
+    "numerical_map_method": {
+      "relief_recipe": "Local stone/aggregate crowns above narrow recesses; color hue does not determine height.",
+      "relief_range_m": 0.006,
+      "roughness_range": [
+        0.921999990940094,
+        0.9900000095367432
+      ],
+      "specular_strength_range": [
+        0.20000000298023224,
+        0.20000000298023224
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+    }
+  },
+  {
+    "id": "86",
+    "proposal_id": 106,
+    "name": "Eroded Chalk",
+    "files": [
+      {
+        "file": "86_eroded_chalk_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "545c90630ee0a553f06128818343adc34ebd0e55a05be0638ecad920550adcf8"
+      },
+      {
+        "file": "86_eroded_chalk_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "df43e8d695eba9b650adaea1472e2ff8783f8ace9bc6e2e607359dc35f170e2c"
+      },
+      {
+        "file": "86_eroded_chalk_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "0383e64336cc202de16032aec929d2e5378718df5721180730bc55e644311e73"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.996078431372549,
+      1.0
+    ],
+    "glow_coverage": null,
+    "numerical_map_method": {
+      "relief_recipe": "Local stone/aggregate crowns above narrow recesses; color hue does not determine height.",
+      "relief_range_m": 0.006,
+      "roughness_range": [
+        0.9519999623298645,
+        0.9900000095367432
+      ],
+      "specular_strength_range": [
+        0.20000000298023224,
+        0.20000000298023224
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+    }
+  },
+  {
+    "id": "87",
+    "proposal_id": 112,
+    "name": "River-pebble Sediment",
+    "files": [
+      {
+        "file": "87_river_pebble_sediment_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "852b7b774694880a859d446850a0f54324909f05890d4643751911304edd7d05"
+      },
+      {
+        "file": "87_river_pebble_sediment_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "69cc828bd14f08d38060e77cdd3253cde680a926b25f7df9583cb54a2db40452"
+      },
+      {
+        "file": "87_river_pebble_sediment_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "4a7a9d01fe80a1426d3cf3e1d9da8d2c7d7d562d13789e5f05a2b90b80bb1678"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.996078431372549,
+      1.0
+    ],
+    "glow_coverage": null,
+    "numerical_map_method": {
+      "relief_recipe": "Local stone/aggregate crowns above narrow recesses; color hue does not determine height.",
+      "relief_range_m": 0.018,
+      "roughness_range": [
+        0.7919999957084656,
+        0.8650000095367432
+      ],
+      "specular_strength_range": [
+        0.20000000298023224,
+        0.20000000298023224
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+    }
+  },
+  {
+    "id": "88",
+    "proposal_id": 116,
+    "name": "Fungal Timber Growth",
+    "files": [
+      {
+        "file": "88_fungal_timber_growth_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "a4f8d039155fa4934144d0ff32880769477f844fcadc2c2c82df32d6e09b61c9"
+      },
+      {
+        "file": "88_fungal_timber_growth_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "5e74097db9c4da67f8953038ce8dc047ad013cddcb3332d040492adfb5715be7"
+      },
+      {
+        "file": "88_fungal_timber_growth_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "511c555201e40d36cd28b00394b3c63de75dd6ddaf3787ead3991fad417a84a0"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.996078431372549,
+      1.0
+    ],
+    "glow_coverage": null,
+    "numerical_map_method": {
+      "relief_recipe": "Locally estimated fibers, checks and weave relief; dark stains are suppressed by local rather than absolute brightness.",
+      "relief_range_m": 0.009,
+      "roughness_range": [
+        0.8819999694824219,
+        0.9749999642372131
+      ],
+      "specular_strength_range": [
+        0.20000000298023224,
+        0.20000000298023224
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+    }
+  },
+  {
+    "id": "89",
+    "proposal_id": 121,
+    "name": "Nicotine and Tar Film",
+    "files": [
+      {
+        "file": "89_nicotine_tar_film_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "a0a0c19962ed5262d38b98dbc131c97bff311dbf440cda707f70eeab88174297"
+      },
+      {
+        "file": "89_nicotine_tar_film_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "ffbf729d96a84f26ed76a622bd83284ffa9e5227b7098d234a144f141c023703"
+      },
+      {
+        "file": "89_nicotine_tar_film_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "18d41284879bb41123d851371b7d50c4c4a6868c2898e78373a4cc070122157a"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.996078431372549,
+      1.0
+    ],
+    "glow_coverage": null,
+    "numerical_map_method": {
+      "relief_recipe": "Pigment remains almost flat; only thin residue and substrate microtexture affect normals.",
+      "relief_range_m": 0.0001,
+      "roughness_range": [
+        0.3500000238418579,
+        0.4853035509586334
+      ],
+      "specular_strength_range": [
+        0.20000000298023224,
+        0.20000000298023224
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+    }
+  },
+  {
+    "id": "90",
+    "proposal_id": 124,
+    "name": "Calcium Drip Trails",
+    "files": [
+      {
+        "file": "90_calcium_drip_trails_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "30b891415cf90c84d31922cb930d67b60ac51b5e8bb718be0f172b67a84a6213"
+      },
+      {
+        "file": "90_calcium_drip_trails_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "c96ad2af1e275630888697784e8858d61486b021d197b7e5ac7322a7d845c655"
+      },
+      {
+        "file": "90_calcium_drip_trails_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "bab3e04b1384ed6b93ab41dde7a8ec0fd70b963d93df513059c1e799d49fc3aa"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.996078431372549,
+      1.0
+    ],
+    "glow_coverage": null,
+    "numerical_map_method": {
+      "relief_recipe": "Pigment remains almost flat; only thin residue and substrate microtexture affect normals.",
+      "relief_range_m": 0.0006,
+      "roughness_range": [
+        0.8299999833106995,
+        0.9699999690055847
+      ],
+      "specular_strength_range": [
+        0.20000000298023224,
+        0.20000000298023224
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+    }
+  },
+  {
+    "id": "91",
+    "proposal_id": 125,
+    "name": "Dried Blood Staining",
+    "files": [
+      {
+        "file": "91_dried_blood_staining_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "538808b412d825a3cdc48acbb8cbc8b89822ea6c9e115674d1766efda0e58f10"
+      },
+      {
+        "file": "91_dried_blood_staining_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "c5269da9a52c3c6cbba9df18a815b9c044bd0cde79bfb4bc474f2ad731488c38"
+      },
+      {
+        "file": "91_dried_blood_staining_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "9a16b6cb3ba52b923ffff645fbc9b9cc485199048f1b7dc50fcc5e4fc0d80109"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.996078431372549,
+      1.0
+    ],
+    "glow_coverage": null,
+    "numerical_map_method": {
+      "relief_recipe": "Pigment remains almost flat; only thin residue and substrate microtexture affect normals.",
+      "relief_range_m": 0.0001,
+      "roughness_range": [
+        0.6909860968589783,
+        0.9350000023841858
+      ],
+      "specular_strength_range": [
+        0.20000000298023224,
+        0.20000000298023224
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+    }
+  },
+  {
+    "id": "92",
+    "proposal_id": 127,
+    "name": "Acid-etched Damage",
+    "files": [
+      {
+        "file": "92_acid_etched_damage_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "2f6bb511251b98417a106b9499762f490b4a7b70dc3c8ac774e14d0f35b9ba46"
+      },
+      {
+        "file": "92_acid_etched_damage_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "cc075ce211ea7468cec9cbf1cec59783e933325f098a58be3f375ecd6142510e"
+      },
+      {
+        "file": "92_acid_etched_damage_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "16f491f619af5c0ad99403062d21915dbbeb0282e2c53134cdff3e217fea48ed"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.996078431372549,
+      1.0
+    ],
+    "glow_coverage": null,
+    "numerical_map_method": {
+      "relief_recipe": "Conductive exposed regions use stronger specular; patina, rust and protective coatings are rougher dielectric layers.",
+      "relief_range_m": 0.0006,
+      "roughness_range": [
+        0.623699963092804,
+        0.9363107681274414
+      ],
+      "specular_strength_range": [
+        0.27139225602149963,
+        0.5250000357627869
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+    }
+  },
+  {
+    "id": "93",
+    "proposal_id": 129,
+    "name": "Copper-runoff Staining",
+    "files": [
+      {
+        "file": "93_copper_runoff_staining_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "fb6b5e5903b5d7a15434173b3c6207355bb94674aa5d06e5715ce797a8fbb3f9"
+      },
+      {
+        "file": "93_copper_runoff_staining_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "7c909685dbaa5d510e463d80735343a1f1f0a323c2c58882e0e93a0c5e1e7ac5"
+      },
+      {
+        "file": "93_copper_runoff_staining_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "a9f986ca9c379a2aa92efd193983e7e89103d9c6da79a5956d1f486720157aac"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.996078431372549,
+      1.0
+    ],
+    "glow_coverage": null,
+    "numerical_map_method": {
+      "relief_recipe": "Pigment remains almost flat; only thin residue and substrate microtexture affect normals.",
+      "relief_range_m": 0.00015,
+      "roughness_range": [
+        0.8999999761581421,
+        0.9249999523162842
+      ],
+      "specular_strength_range": [
+        0.20000000298023224,
+        0.20000000298023224
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+    }
+  },
+  {
+    "id": "94",
+    "proposal_id": 131,
+    "name": "Fine Ash Deposition",
+    "files": [
+      {
+        "file": "94_fine_ash_deposition_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "51847770aca696e2532e931c683419d7e61924066733883dfdaf3de1af93067d"
+      },
+      {
+        "file": "94_fine_ash_deposition_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "8fed24e5abf773046ec3d80dcc07a6fd488a8c6b7614e5d5327a6e29ad2fbca0"
+      },
+      {
+        "file": "94_fine_ash_deposition_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "d5ad668c3ef75f5291058731668deab56f6edf47c5a3fc6be44aa7f4a4f9f938"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.996078431372549,
+      1.0
+    ],
+    "glow_coverage": null,
+    "numerical_map_method": {
+      "relief_recipe": "Pigment remains almost flat; only thin residue and substrate microtexture affect normals.",
+      "relief_range_m": 0.0004,
+      "roughness_range": [
+        0.75,
+        0.9800000190734863
+      ],
+      "specular_strength_range": [
+        0.20000000298023224,
+        0.20000000298023224
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+    }
+  },
+  {
+    "id": "95",
+    "proposal_id": 135,
+    "name": "Adhesive Label Ghosts",
+    "files": [
+      {
+        "file": "95_adhesive_label_ghosts_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "a46d2d3c1574bb4c758f9312c4e90c489da71e8053281cbebc0d72ae65c5fec2"
+      },
+      {
+        "file": "95_adhesive_label_ghosts_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "6c3f36163b376b118c94e59218a2d29a89998457378b2d65b29aed0747e4996a"
+      },
+      {
+        "file": "95_adhesive_label_ghosts_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "9d565f48100d78896652d0fe73f94aa5951da6042aa061eb37cf1e27a4df0518"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.996078431372549,
+      1.0
+    ],
+    "glow_coverage": null,
+    "numerical_map_method": {
+      "relief_recipe": "Pigment remains almost flat; only thin residue and substrate microtexture affect normals.",
+      "relief_range_m": 0.0001,
+      "roughness_range": [
+        0.47635042667388916,
+        0.7249999642372131
+      ],
+      "specular_strength_range": [
+        0.20000000298023224,
+        0.20000000298023224
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+    }
+  },
+  {
+    "id": "96",
+    "proposal_id": 144,
+    "name": "Ceramic Vacuum-tube Sockets",
+    "files": [
+      {
+        "file": "96_ceramic_vacuum_tube_sockets_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "44b7245c16b97780fb25d4b015bbf49965f8dbc2bafd528b831342864fcb7f0d"
+      },
+      {
+        "file": "96_ceramic_vacuum_tube_sockets_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "06aae5b29e9c62d0f3861e7404ceecd7ac491cda117cc3a82aec5e36869e6859"
+      },
+      {
+        "file": "96_ceramic_vacuum_tube_sockets_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "59396f7d0b04bc8e3c373c773ba2c0a2e06bec8ffb1a71c2b0bf204e91329b59"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.996078431372549,
+      1.0
+    ],
+    "glow_coverage": null,
+    "numerical_map_method": {
+      "relief_recipe": "Pale ceramic socket rims above recessed contact holes; metallic contacts have stronger specular.",
+      "relief_range_m": 0.007,
+      "roughness_range": [
+        0.30000001192092896,
+        0.7749999761581421
+      ],
+      "specular_strength_range": [
+        0.20000000298023224,
+        0.75
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+    }
+  },
+  {
+    "id": "97",
+    "proposal_id": 152,
+    "name": "Glass-fiber Wire Insulation",
+    "files": [
+      {
+        "file": "97_glass_fiber_wire_insulation_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "67b657773e703a539b84ced9d4813bc957906fb9723b504a23d2c05395a25ddc"
+      },
+      {
+        "file": "97_glass_fiber_wire_insulation_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "e1a42ae58944c2f08ebcd1d780f49f46fc83557c0471a6d8696367c38f50ebb1"
+      },
+      {
+        "file": "97_glass_fiber_wire_insulation_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "e07a8b76d88eebe6f78fb82a430a65b7e3ec0f4e82a875a9638667b359a59212"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.996078431372549,
+      1.0
+    ],
+    "glow_coverage": null,
+    "numerical_map_method": {
+      "relief_recipe": "Locally estimated fibers, checks and weave relief; dark stains are suppressed by local rather than absolute brightness.",
+      "relief_range_m": 0.0013,
+      "roughness_range": [
+        0.8919999599456787,
+        0.98499995470047
+      ],
+      "specular_strength_range": [
+        0.20000000298023224,
+        0.20000000298023224
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+    }
+  },
+  {
+    "id": "98",
+    "proposal_id": 151,
+    "name": "Braided Cable Shielding",
+    "files": [
+      {
+        "file": "98_braided_cable_shielding_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "7a872072d420050f062dfcde213bc3cd2716a7aa605f25bb65d4088abfa8476b"
+      },
+      {
+        "file": "98_braided_cable_shielding_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "ffa1b3d7f3699f33e2ac3d6eea7ec9462bd8b04168969a2b2589c348003d48c6"
+      },
+      {
+        "file": "98_braided_cable_shielding_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "27a8d01ba01caa790da0f6acf445e0f67a22b17d9736c1246c1a2c58ab21adb7"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.996078431372549,
+      1.0
+    ],
+    "glow_coverage": null,
+    "numerical_map_method": {
+      "relief_recipe": "Conductive exposed regions use stronger specular; patina, rust and protective coatings are rougher dielectric layers.",
+      "relief_range_m": 0.0014,
+      "roughness_range": [
+        0.24800001084804535,
+        0.7507182359695435
+      ],
+      "specular_strength_range": [
+        0.20000000298023224,
+        0.8500000238418579
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+    }
+  },
+  {
+    "id": "99",
+    "proposal_id": 161,
+    "name": "Amber Bottle Glass",
+    "files": [
+      {
+        "file": "99_amber_bottle_glass_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "ac3a4c05f1d02b7a494e2fd8c400c56f70f95940de929b885ab3e937a1db6a3c"
+      },
+      {
+        "file": "99_amber_bottle_glass_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "d2a751f90cef911c3101cb0544221d789bc22400f487ebacaae2d9c8f4b49025"
+      },
+      {
+        "file": "99_amber_bottle_glass_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "1fe62004eca017fb0cae1d2c0a1254d21b0a4d2532b65b204acb63b021c44812"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.4745098039215686,
+      0.5607843137254902
+    ],
+    "glow_coverage": null,
+    "numerical_map_method": {
+      "relief_recipe": "Shallow glass imperfections; authoring opacity models transmission without claiming physical refraction. Lead cames stay opaque.",
+      "relief_range_m": 0.00015,
+      "roughness_range": [
+        0.15399999916553497,
+        0.23580898344516754
+      ],
+      "specular_strength_range": [
+        0.20000000298023224,
+        0.20000000298023224
+      ],
+      "opacity_range": [
+        0.47999998927116394,
+        0.5598136782646179
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+    }
+  },
+  {
+    "id": "100",
+    "proposal_id": 166,
+    "name": "Leaded Decorative Glass",
+    "files": [
+      {
+        "file": "100_leaded_decorative_glass_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "8f96b6ecb06c7a73746ba15911e088984243b2a60793df5829f1d37a3a6c06d5"
+      },
+      {
+        "file": "100_leaded_decorative_glass_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "85f698d9a56145aca051f233e536031c584878dfc3fc5fb5ec258f80f5117869"
+      },
+      {
+        "file": "100_leaded_decorative_glass_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "1c01be43efcf64d72ee86c5c0e141b309d1c0daf6350c0f0e930113873ff67dc"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.4745098039215686,
+      1.0
+    ],
+    "glow_coverage": null,
+    "numerical_map_method": {
+      "relief_recipe": "Shallow glass imperfections; authoring opacity models transmission without claiming physical refraction. Lead cames stay opaque.",
+      "relief_range_m": 0.002,
+      "roughness_range": [
+        0.23999999463558197,
+        0.7649999856948853
+      ],
+      "specular_strength_range": [
+        0.20000000298023224,
+        0.6499999761581421
+      ],
+      "opacity_range": [
+        0.47999998927116394,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+    }
+  },
+  {
+    "id": "101",
+    "proposal_id": 173,
+    "name": "Milk-glass Lamp Diffusers",
+    "files": [
+      {
+        "file": "101_milk_glass_lamp_diffusers_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "ffdf2f0c6b5a511d0d1ef87602d15153793d58c70887c55405ee18d9635f0dd7"
+      },
+      {
+        "file": "101_milk_glass_lamp_diffusers_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "e45635e34ec7b7e7e0ff74fde66cbbe3ef3a21d35fca993a84bf353ea474cc83"
+      },
+      {
+        "file": "101_milk_glass_lamp_diffusers_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "d81008ec499deb227adbfb742eb6a58f68bcbb08887711b0a350962ffe19c936"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.996078431372549,
+      1.0
+    ],
+    "glow_coverage": null,
+    "numerical_map_method": {
+      "relief_recipe": "Shallow glass imperfections; authoring opacity models transmission without claiming physical refraction. Lead cames stay opaque.",
+      "relief_range_m": 0.0006,
+      "roughness_range": [
+        0.28531792759895325,
+        0.42608386278152466
+      ],
+      "specular_strength_range": [
+        0.20000000298023224,
+        0.20000000298023224
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+    }
+  },
+  {
+    "id": "102",
+    "proposal_id": 174,
+    "name": "Green CRT Phosphor",
+    "files": [
+      {
+        "file": "102_green_crt_phosphor_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "8525a3b9dbd7b82131af8c4790a5e8ec53057ef5dbaa51b00220e43f7a087342"
+      },
+      {
+        "file": "102_green_crt_phosphor_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "c7fe6008b6a1bfb794ec4608caa4cf4e0ec9ab8f68d83b816572020dad09adee"
+      },
+      {
+        "file": "102_green_crt_phosphor_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "f5cc6fce848fd72d743f4e28e6d5ca290e0e764051cf75e5c237735e03f73808"
+      },
+      {
+        "file": "102_green_crt_phosphor_g.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "6793f0a7715a0416c3d579cfe34e84265eedc37cac6992e8a6a040c6a83b79d4"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.996078431372549,
+      1.0
+    ],
+    "glow_coverage": 0.4566972255706787,
+    "numerical_map_method": {
+      "relief_recipe": "Only colored active phosphor/tube/panel/segments emit; dark housing and inactive traces remain unlit. No bloom baked into glow.",
+      "relief_range_m": 3e-05,
+      "roughness_range": [
+        0.20000000298023224,
+        0.22500000894069672
+      ],
+      "specular_strength_range": [
+        0.20000000298023224,
+        0.20000000298023224
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking.",
+      "emissive_coverage": 0.45648980140686035
+    }
+  },
+  {
+    "id": "103",
+    "proposal_id": 176,
+    "name": "Aged Red Neon Tubing",
+    "files": [
+      {
+        "file": "103_aged_red_neon_tubing_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "f61d8b22c5ed57bb22f47fd65133b8bb3fedccea9b36d11d9b64d7fb00d3d0f5"
+      },
+      {
+        "file": "103_aged_red_neon_tubing_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "d9e0976b0f0db72e29f944d217646cdee52a628572fbddaea375d6cb2d2eaeb8"
+      },
+      {
+        "file": "103_aged_red_neon_tubing_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "3933500998c7d1046f79a092d2ccb65b21573216ce139443aafad4f20be18fe4"
+      },
+      {
+        "file": "103_aged_red_neon_tubing_g.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "8674c615c2d84ea4d301834fa2ff4619c8ae928504b2e66a56d81b2e6bae3c73"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.984313725490196,
+      1.0
+    ],
+    "glow_coverage": 0.23768019676208496,
+    "numerical_map_method": {
+      "relief_recipe": "Only colored active phosphor/tube/panel/segments emit; dark housing and inactive traces remain unlit. No bloom baked into glow.",
+      "relief_range_m": 0.006,
+      "roughness_range": [
+        0.2800000011920929,
+        0.3050000071525574
+      ],
+      "specular_strength_range": [
+        0.20000000298023224,
+        0.20000000298023224
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking.",
+      "emissive_coverage": 0.23756861686706543
+    }
+  },
+  {
+    "id": "104",
+    "proposal_id": 177,
+    "name": "Cyan Electroluminescent Panels",
+    "files": [
+      {
+        "file": "104_cyan_electroluminescent_panels_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "6a0a18101986ec2cb930e7301167dbb3e649b39de6ca8be77935bde31348b821"
+      },
+      {
+        "file": "104_cyan_electroluminescent_panels_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "7b8f8faa6a5d7038e6280eb28d69be315ca16c90ef3575409135e16a51c38bf2"
+      },
+      {
+        "file": "104_cyan_electroluminescent_panels_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "fa60e01949ec007875a9dcfc7b5412a66d611f71d66ff38ca37b75abf9933a8d"
+      },
+      {
+        "file": "104_cyan_electroluminescent_panels_g.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "579c4da4bfd2576be2668c456453e9d79bf5ebce46506490e34555e861ca13b2"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.984313725490196,
+      1.0
+    ],
+    "glow_coverage": 0.9981679916381836,
+    "numerical_map_method": {
+      "relief_recipe": "Only colored active phosphor/tube/panel/segments emit; dark housing and inactive traces remain unlit. No bloom baked into glow.",
+      "relief_range_m": 0.00015,
+      "roughness_range": [
+        0.3799999952316284,
+        0.4050000011920929
+      ],
+      "specular_strength_range": [
+        0.20000000298023224,
+        0.20000000298023224
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking.",
+      "emissive_coverage": 0.9981546401977539
+    }
+  },
+  {
+    "id": "105",
+    "proposal_id": 178,
+    "name": "Orange Segmented Plasma Displays",
+    "files": [
+      {
+        "file": "105_orange_segmented_plasma_displays_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "aa56aa064806f20a530ecc12858a01e9d5b6a23476063ceb94713573dff5d2c1"
+      },
+      {
+        "file": "105_orange_segmented_plasma_displays_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "e05abc6dce381fe632ce83ad5c4d6b3edfd0d90175bdf5c6ef13841497b9d5a4"
+      },
+      {
+        "file": "105_orange_segmented_plasma_displays_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "dae97852bade7e97ca6c5ef8ad7ddbda12b45bec7d538a9c08f95eea6bd37980"
+      },
+      {
+        "file": "105_orange_segmented_plasma_displays_g.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "ec1f66c0a2b4f632adaa007b75846e61d84971ac29f716c880b9cec88c4dd9de"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.984313725490196,
+      1.0
+    ],
+    "glow_coverage": 0.11589717864990234,
+    "numerical_map_method": {
+      "relief_recipe": "Only colored active phosphor/tube/panel/segments emit; dark housing and inactive traces remain unlit. No bloom baked into glow.",
+      "relief_range_m": 0.00015,
+      "roughness_range": [
+        0.23999999463558197,
+        0.26499998569488525
+      ],
+      "specular_strength_range": [
+        0.20000000298023224,
+        0.20000000298023224
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking.",
+      "emissive_coverage": 0.11592626571655273
+    }
+  },
+  {
+    "id": "106",
+    "proposal_id": 184,
+    "name": "Chipped Melamine Countertops",
+    "files": [
+      {
+        "file": "106_chipped_melamine_countertops_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "824db31851f7b60b37dbfd9e467d419f7fa8ccf8db0fb762bf74644e8828827f"
+      },
+      {
+        "file": "106_chipped_melamine_countertops_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "cce1052949dff1d11f141b57626dfea93aa8bfc687ec543dfd00742ffd196b96"
+      },
+      {
+        "file": "106_chipped_melamine_countertops_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "6bb39e9178311cf1a6f731b96e942f9639b50fee0463674c33558724179ee239"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.996078431372549,
+      1.0
+    ],
+    "glow_coverage": null,
+    "numerical_map_method": {
+      "relief_recipe": "Surviving epoxy or melamine is smoother and slightly above the exposed porous backing.",
+      "relief_range_m": 0.0015,
+      "roughness_range": [
+        0.4300000071525574,
+        0.8949999809265137
+      ],
+      "specular_strength_range": [
+        0.20000000298023224,
+        0.20000000298023224
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+    }
+  },
+  {
+    "id": "107",
+    "proposal_id": 189,
+    "name": "Weathered Hemp Rope",
+    "files": [
+      {
+        "file": "107_weathered_hemp_rope_d.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 99,
+        "bytes": 5592580,
+        "sha256": "d646a586356a6324070e359c8c29a9a00349d3bdd244dd9b627c2ce49c5d7e78"
+      },
+      {
+        "file": "107_weathered_hemp_rope_n.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "b8ee652cc6451bc457b03ceec61720b324c4ae7d6b1be095a3e8a234728fabbb"
+      },
+      {
+        "file": "107_weathered_hemp_rope_s.dds",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mips": 12,
+        "dxgi_format": 83,
+        "bytes": 5592580,
+        "sha256": "bffc729ac7151e81c57d097b107ced3d5c3b389e4b56fca4ed26c7f9194bdf28"
+      }
+    ],
+    "source_native_size": [
+      1254,
+      1254
+    ],
+    "basecolor_resampled": true,
+    "alpha_range": [
+      0.996078431372549,
+      1.0
+    ],
+    "glow_coverage": null,
+    "numerical_map_method": {
+      "relief_recipe": "Locally estimated fibers, checks and weave relief; dark stains are suppressed by local rather than absolute brightness.",
+      "relief_range_m": 0.003,
+      "roughness_range": [
+        0.921999990940094,
+        0.9900000095367432
+      ],
+      "specular_strength_range": [
+        0.20000000298023224,
+        0.20000000298023224
+      ],
+      "opacity_range": [
+        1.0,
+        1.0
+      ],
+      "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+      "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+    }
+  }
+]

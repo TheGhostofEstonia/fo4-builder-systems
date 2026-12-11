@@ -1,0 +1,23 @@
+{
+  "id": "45",
+  "slug": "45_tally_marks",
+  "prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Hand-drawn groups of five chalk tally strokes, four near-vertical strokes crossed diagonally by fifth, on worn dark concrete; dusty broken chalk coverage and irregular human pressure. Palette: #C8BFA1,#575D50,#8C8B72. Opaque full-coverage material; no transparent background. The distinctive damage or graphic is readable within the material, with ordinary matching substrate reaching image edges. ",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1f9a8-66ad-75c0-8519-1fdcc17837bc\\exec-2b2279d8-b5ab-4c08-b0c7-e95cbad400c6.png",
+  "saved_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials49\\artwork\\45.png",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "engine": "built-in image_gen.imagegen",
+  "native_artwork_unchanged": true,
+  "mode": "RGB",
+  "alpha_range": null,
+  "transparent_background_requested": false,
+  "review": "Accepted: irregular chalk tally groups on worn concrete, dusty broken strokes and muted palette; no emissive or deep carved relief.",
+  "delivery_resolution": [
+    2048,
+    2048
+  ],
+  "resampling_required": true,
+  "sha256": "ff2c7272fba3235451827ef9a6388e0e46284b468e7aa5b9ad522ca0da8bebac"
+}

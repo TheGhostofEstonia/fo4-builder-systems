@@ -1,0 +1,80 @@
+{
+  "id": "18",
+  "slug": "GAZ51_18_Road_Dust",
+  "family": "ground",
+  "roughness_base": 0.97,
+  "relief_amplitude_m": 0.0008,
+  "physical_tile_size_m": 0.4,
+  "use": "Lower body, tires and wheel arches",
+  "subject": "Dry gray-brown road dust and silt accumulated on a hard surface, fine compacted mineral grain with subtle dusty patches and a few small fine grit particles, no rocks or large cracked mud plates, muted natural warm gray brown.",
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "delivered_dimensions": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "prompt": "Use case: photorealistic-natural. Asset: one seamless square 2048x2048 basecolor texture for painting a vintage GAZ truck. Dry gray-brown road dust and silt accumulated on a hard surface, fine compacted mineral grain with subtle dusty patches and a few small fine grit particles, no rocks or large cracked mud plates, muted natural warm gray brown. Straight-on orthographic close surface scan, fills every edge, even flat neutral diffuse illumination, no directional shadows, no reflections or baked highlights, no perspective. No objects, truck shape, hardware, bolts, text, watermarks, borders or collage. Physically plausible detailed surface. Seamlessly repeatable edges. Color map only.",
+  "map_method": {
+    "method": "Material-aware artistic estimates, not measured PBR or photogrammetry.",
+    "normal_convention": "DirectX tangent normals: X right, Y down; BC5 RG with positive reconstructed Z.",
+    "height_range_m": [
+      -0.00018384403665550053,
+      5.026831058785319e-05
+    ],
+    "normal_min_z": 0.9465250968933105,
+    "roughness_range": [
+      0.9700000286102295,
+      0.9700000286102295
+    ],
+    "specular_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ]
+  },
+  "runtime_files": [
+    {
+      "file": "gaz51_18_road_dust_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "2e0dbfd0a2092d7617baaf052ebd707e0be98bcedbd4a103078e33bb585073a3"
+    },
+    {
+      "file": "gaz51_18_road_dust_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "dc9f7cb172694b7e2c2271311f76dcac3a0aa5efeeab0e945f515f90acea76e6"
+    },
+    {
+      "file": "gaz51_18_road_dust_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "c0ca51002562021a49a25af02700127a24e056425191535d0575b3c26236420d"
+    }
+  ]
+}

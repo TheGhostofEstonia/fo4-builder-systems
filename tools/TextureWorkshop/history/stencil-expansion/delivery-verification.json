@@ -1,0 +1,27 @@
+{
+  "version": "2.3.0",
+  "installed_stencils": 19,
+  "addon_sha256": {
+    "atlas.py": "7ffa3f55e247bc5194c87af08263c1c674eb119053fd2f2c150cce8f3336673f",
+    "atlas_ui.py": "2d8d922cdd9b8b25eb0542aff354048445958315f09025ce250074d2f08e8d86",
+    "attributes.py": "08a85882a1834139f5872b469daac26bf03ffe174cec4c0a4b418f69a52c1e88",
+    "blending.py": "7a04fb990bb195051783d17c1d582d6d8eaa89ff8588c5c92eba442222eaf386",
+    "core.py": "11893da7ccacbaf6eb0d4084d5fcaba0a5d82c1fdad1e572961c79ae39a4983f",
+    "image_io.py": "000aedcf8f6a11304ff0ee9d7e8a443fdc730e96506e094d7bd5f5214cfa8112",
+    "library.py": "ebde98ab0b5a0818f360a27939f2e5ca88d05cfee9cbac85565ef796252cb331",
+    "material_paint.py": "8d5cfabb6cb40c8ac27ccd8676c925607666ba62518c96f1f9b26391644b1ff4",
+    "stencils.py": "69dd0491aedda30048197f9e32f56fd6f09a24d198ff85bb3a737066ec9d6846",
+    "ui.py": "ac4d0ab8af1f12e3dc3f87582990ba4913688ed9bd7909d4272ec5c24841413a",
+    "__init__.py": "5b52a9f9c75bd28505bce194292af0acdca04b56b544b26b9f6aa38a37c20b6c"
+  },
+  "packages": {
+    "material-stencils-19.zip": {
+      "bytes": 1343972,
+      "sha256": "47c457e17c23cc8bfa4a07b8912bbbda1ddfb0fb75af4ea9f041c5ff4fef3725"
+    },
+    "texture_workshop-2.3.0.zip": {
+      "bytes": 9141324,
+      "sha256": "45360e4bb449f7d22c8c75bf9cc74afc1bf2fc9f7871079d3b6f3171c81af948"
+    }
+  }
+}

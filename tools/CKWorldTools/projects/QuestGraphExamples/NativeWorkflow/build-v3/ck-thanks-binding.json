@@ -1,0 +1,22 @@
+{
+  "speaker": "CKWTElise",
+  "activation": 1,
+  "end_enabled": 1,
+  "end_stage": "100",
+  "conditions": [
+    [
+      "S",
+      "GetIsID",
+      "Actor: 'CKWTElise'",
+      "==",
+      "1.00"
+    ],
+    [
+      "S",
+      "GetStage",
+      "Quest: 'CKWTNativeWorkflow'",
+      "==",
+      "40.00"
+    ]
+  ]
+}

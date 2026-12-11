@@ -1,0 +1,760 @@
+[
+  {
+    "pocket": "Shrine Bend",
+    "center": [
+      -247.8,
+      280.0,
+      -40.7
+    ],
+    "bankSide": "east",
+    "shorelineDistanceM": 0.9,
+    "acrossChannelDistanceM": 0.89,
+    "shorelineRecessM": 0.137,
+    "camera": [
+      -172,
+      166,
+      -41,
+      326,
+      38
+    ],
+    "throughCurrent": {
+      "node": "West04 petal 01",
+      "ref": 12547,
+      "landing": [
+        -454.425,
+        37.591,
+        -40.7
+      ]
+    },
+    "tracks": [
+      {
+        "node": "West04 petal 08",
+        "ref": 12547,
+        "mode": "loop",
+        "touchSec": 2.311,
+        "periodSec": 26.609,
+        "orbitStartSec": 5.561,
+        "orbitEndSec": 19.913,
+        "pocket": "Shrine Bend",
+        "center": [
+          -247.8,
+          282.17,
+          -40.7
+        ],
+        "axes": [
+          17.745,
+          21.649
+        ],
+        "approachSec": 3.25,
+        "orbitSec": 14.352,
+        "lapSec": 10.4,
+        "measuredTurns": 1.354,
+        "rotation": "clockwise",
+        "exit": [
+          -315.0,
+          358.4
+        ],
+        "minDepthM": 0.264
+      },
+      {
+        "node": "West04 petal 09",
+        "ref": 12547,
+        "mode": "loop",
+        "touchSec": 24.03,
+        "periodSec": 29.129,
+        "orbitStartSec": 27.51,
+        "orbitEndSec": 14.779,
+        "pocket": "Shrine Bend",
+        "center": [
+          -247.052,
+          279.937,
+          -40.7
+        ],
+        "axes": [
+          20.339,
+          25.728
+        ],
+        "approachSec": 3.48,
+        "orbitSec": 16.398,
+        "lapSec": 11.08,
+        "measuredTurns": 1.473,
+        "rotation": "clockwise",
+        "exit": [
+          -321.3,
+          365.4
+        ],
+        "minDepthM": 0.244
+      },
+      {
+        "node": "West04 petal 10",
+        "ref": 12547,
+        "mode": "loop",
+        "touchSec": 17.364,
+        "periodSec": 31.385,
+        "orbitStartSec": 21.074,
+        "orbitEndSec": 8.27,
+        "pocket": "Shrine Bend",
+        "center": [
+          -249.152,
+          277.834,
+          -40.7
+        ],
+        "axes": [
+          22.932,
+          30.041
+        ],
+        "approachSec": 3.71,
+        "orbitSec": 18.581,
+        "lapSec": 11.76,
+        "measuredTurns": 1.551,
+        "rotation": "clockwise",
+        "exit": [
+          -327.6,
+          372.4
+        ],
+        "minDepthM": 0.242
+      },
+      {
+        "node": "West04 petal 11",
+        "ref": 12547,
+        "mode": "loop",
+        "touchSec": 10.028,
+        "periodSec": 34.141,
+        "orbitStartSec": 13.968,
+        "orbitEndSec": 0.726,
+        "pocket": "Shrine Bend",
+        "center": [
+          -246.103,
+          280.19,
+          -40.7
+        ],
+        "axes": [
+          25.526,
+          34.587
+        ],
+        "approachSec": 3.94,
+        "orbitSec": 20.899,
+        "lapSec": 12.44,
+        "measuredTurns": 1.646,
+        "rotation": "clockwise",
+        "exit": [
+          -333.9,
+          379.4
+        ],
+        "minDepthM": 0.206
+      }
+    ]
+  },
+  {
+    "pocket": "Cherry Bank",
+    "center": [
+      550.9,
+      -450.1,
+      -40.7
+    ],
+    "bankSide": "west",
+    "shorelineDistanceM": 0.64,
+    "acrossChannelDistanceM": 0.707,
+    "shorelineRecessM": 0.09,
+    "camera": [
+      585,
+      -365,
+      -57,
+      206,
+      39
+    ],
+    "throughCurrent": {
+      "node": "East04 petal 01",
+      "ref": 12553,
+      "landing": [
+        757.915,
+        -242.796,
+        -40.7
+      ]
+    },
+    "tracks": [
+      {
+        "node": "East04 petal 08",
+        "ref": 12553,
+        "mode": "loop",
+        "touchSec": 2.066,
+        "periodSec": 26.349,
+        "orbitStartSec": 5.316,
+        "orbitEndSec": 19.668,
+        "pocket": "Cherry Bank",
+        "center": [
+          550.9,
+          -447.93,
+          -40.7
+        ],
+        "axes": [
+          13.195,
+          16.098
+        ],
+        "approachSec": 3.25,
+        "orbitSec": 14.352,
+        "lapSec": 10.4,
+        "measuredTurns": 1.354,
+        "rotation": "counterclockwise",
+        "exit": [
+          611.1,
+          -371.7
+        ],
+        "minDepthM": 0.258
+      },
+      {
+        "node": "East04 petal 09",
+        "ref": 12553,
+        "mode": "loop",
+        "touchSec": 24.272,
+        "periodSec": 29.273,
+        "orbitStartSec": 27.752,
+        "orbitEndSec": 14.877,
+        "pocket": "Cherry Bank",
+        "center": [
+          551.648,
+          -450.163,
+          -40.7
+        ],
+        "axes": [
+          15.123,
+          19.131
+        ],
+        "approachSec": 3.48,
+        "orbitSec": 16.398,
+        "lapSec": 11.08,
+        "measuredTurns": 1.473,
+        "rotation": "counterclockwise",
+        "exit": [
+          617.4,
+          -364.7
+        ],
+        "minDepthM": 0.253
+      },
+      {
+        "node": "East04 petal 10",
+        "ref": 12553,
+        "mode": "loop",
+        "touchSec": 17.28,
+        "periodSec": 31.327,
+        "orbitStartSec": 20.99,
+        "orbitEndSec": 8.244,
+        "pocket": "Cherry Bank",
+        "center": [
+          549.548,
+          -452.266,
+          -40.7
+        ],
+        "axes": [
+          17.052,
+          22.338
+        ],
+        "approachSec": 3.71,
+        "orbitSec": 18.581,
+        "lapSec": 11.76,
+        "measuredTurns": 1.551,
+        "rotation": "counterclockwise",
+        "exit": [
+          623.7,
+          -357.7
+        ],
+        "minDepthM": 0.225
+      },
+      {
+        "node": "East04 petal 11",
+        "ref": 12553,
+        "mode": "loop",
+        "touchSec": 10.44,
+        "periodSec": 34.486,
+        "orbitStartSec": 14.38,
+        "orbitEndSec": 0.793,
+        "pocket": "Cherry Bank",
+        "center": [
+          552.597,
+          -449.91,
+          -40.7
+        ],
+        "axes": [
+          18.98,
+          25.719
+        ],
+        "approachSec": 3.94,
+        "orbitSec": 20.899,
+        "lapSec": 12.44,
+        "measuredTurns": 1.646,
+        "rotation": "counterclockwise",
+        "exit": [
+          630.0,
+          -350.7
+        ],
+        "minDepthM": 0.224
+      },
+      {
+        "node": "GustEastReach petal 02",
+        "ref": 12672,
+        "mode": "gust",
+        "touchSec": 5.372,
+        "periodSec": 22,
+        "orbitStartSec": 7.822,
+        "orbitEndSec": 16.754,
+        "pocket": "Cherry Bank",
+        "center": [
+          550.9,
+          -447.93,
+          -40.7
+        ],
+        "axes": [
+          13.195,
+          16.098
+        ],
+        "approachSec": 2.45,
+        "orbitSec": 8.932,
+        "lapSec": 8.757,
+        "measuredTurns": 0.993,
+        "rotation": "counterclockwise",
+        "exit": [
+          611.1,
+          -371.7
+        ],
+        "minDepthM": 0.258
+      },
+      {
+        "node": "GustEastReach petal 04",
+        "ref": 12672,
+        "mode": "gust",
+        "touchSec": 5.924,
+        "periodSec": 22,
+        "orbitStartSec": 8.474,
+        "orbitEndSec": 19.139,
+        "pocket": "Cherry Bank",
+        "center": [
+          551.648,
+          -450.163,
+          -40.7
+        ],
+        "axes": [
+          15.123,
+          19.131
+        ],
+        "approachSec": 2.55,
+        "orbitSec": 10.665,
+        "lapSec": 9.996,
+        "measuredTurns": 1.044,
+        "rotation": "counterclockwise",
+        "exit": [
+          617.4,
+          -364.7
+        ],
+        "minDepthM": 0.254
+      },
+      {
+        "node": "GustEastReach petal 08",
+        "ref": 12672,
+        "mode": "gust",
+        "touchSec": 6.843,
+        "periodSec": 22,
+        "orbitStartSec": 9.493,
+        "orbitEndSec": 17.272,
+        "pocket": "Cherry Bank",
+        "center": [
+          549.548,
+          -452.266,
+          -40.7
+        ],
+        "axes": [
+          17.052,
+          22.338
+        ],
+        "approachSec": 2.65,
+        "orbitSec": 7.779,
+        "lapSec": 6.983,
+        "measuredTurns": 1.038,
+        "rotation": "counterclockwise",
+        "exit": [
+          623.7,
+          -357.7
+        ],
+        "minDepthM": 0.226
+      }
+    ]
+  },
+  {
+    "pocket": "Fork Mouth",
+    "center": [
+      -681.1,
+      1001.0,
+      -40.7
+    ],
+    "bankSide": "west",
+    "shorelineDistanceM": 0.8,
+    "acrossChannelDistanceM": 2.239,
+    "shorelineRecessM": 2.355,
+    "camera": [
+      -775,
+      930,
+      -47,
+      53,
+      39
+    ],
+    "throughCurrent": {
+      "node": "West05 petal 01",
+      "ref": 12548,
+      "landing": [
+        -506.985,
+        1031.737,
+        -40.7
+      ]
+    },
+    "tracks": [
+      {
+        "node": "West05 petal 08",
+        "ref": 12548,
+        "mode": "loop",
+        "touchSec": 2.442,
+        "periodSec": 26.749,
+        "orbitStartSec": 5.692,
+        "orbitEndSec": 20.044,
+        "pocket": "Fork Mouth",
+        "center": [
+          -681.1,
+          1003.17,
+          -40.7
+        ],
+        "axes": [
+          17.29,
+          21.094
+        ],
+        "approachSec": 3.25,
+        "orbitSec": 14.352,
+        "lapSec": 10.4,
+        "measuredTurns": 1.354,
+        "rotation": "counterclockwise",
+        "exit": [
+          -614.6,
+          1079.4
+        ],
+        "minDepthM": 0.249
+      },
+      {
+        "node": "West05 petal 09",
+        "ref": 12548,
+        "mode": "loop",
+        "touchSec": 24.498,
+        "periodSec": 29.406,
+        "orbitStartSec": 27.978,
+        "orbitEndSec": 14.97,
+        "pocket": "Fork Mouth",
+        "center": [
+          -680.352,
+          1000.937,
+          -40.7
+        ],
+        "axes": [
+          19.817,
+          25.069
+        ],
+        "approachSec": 3.48,
+        "orbitSec": 16.398,
+        "lapSec": 11.08,
+        "measuredTurns": 1.473,
+        "rotation": "counterclockwise",
+        "exit": [
+          -608.3,
+          1086.4
+        ],
+        "minDepthM": 0.288
+      },
+      {
+        "node": "West05 petal 10",
+        "ref": 12548,
+        "mode": "loop",
+        "touchSec": 18.406,
+        "periodSec": 32.109,
+        "orbitStartSec": 22.116,
+        "orbitEndSec": 8.588,
+        "pocket": "Fork Mouth",
+        "center": [
+          -682.452,
+          998.834,
+          -40.7
+        ],
+        "axes": [
+          22.344,
+          29.271
+        ],
+        "approachSec": 3.71,
+        "orbitSec": 18.581,
+        "lapSec": 11.76,
+        "measuredTurns": 1.551,
+        "rotation": "counterclockwise",
+        "exit": [
+          -602.0,
+          1093.4
+        ],
+        "minDepthM": 0.307
+      },
+      {
+        "node": "West05 petal 11",
+        "ref": 12548,
+        "mode": "loop",
+        "touchSec": 10.381,
+        "periodSec": 34.437,
+        "orbitStartSec": 14.321,
+        "orbitEndSec": 0.783,
+        "pocket": "Fork Mouth",
+        "center": [
+          -679.403,
+          1001.19,
+          -40.7
+        ],
+        "axes": [
+          24.871,
+          33.7
+        ],
+        "approachSec": 3.94,
+        "orbitSec": 20.899,
+        "lapSec": 12.44,
+        "measuredTurns": 1.646,
+        "rotation": "counterclockwise",
+        "exit": [
+          -595.7,
+          1100.4
+        ],
+        "minDepthM": 0.358
+      }
+    ]
+  },
+  {
+    "pocket": "Entry Bend",
+    "center": [
+      -885.5,
+      -1879.5,
+      -40.7
+    ],
+    "bankSide": "west",
+    "shorelineDistanceM": 0.8,
+    "acrossChannelDistanceM": 0.815,
+    "shorelineRecessM": 0.078,
+    "camera": [
+      -948,
+      -1966,
+      -48,
+      42,
+      38
+    ],
+    "throughCurrent": {
+      "node": "West02 petal 01",
+      "ref": 12545,
+      "landing": [
+        -821.001,
+        -1748.079,
+        -40.7
+      ]
+    },
+    "tracks": [
+      {
+        "node": "West02 petal 13",
+        "ref": 12545,
+        "mode": "loop",
+        "touchSec": 2.624,
+        "periodSec": 26.943,
+        "orbitStartSec": 5.874,
+        "orbitEndSec": 20.226,
+        "pocket": "Entry Bend",
+        "center": [
+          -885.5,
+          -1877.33,
+          -40.7
+        ],
+        "axes": [
+          13.65,
+          16.653
+        ],
+        "approachSec": 3.25,
+        "orbitSec": 14.352,
+        "lapSec": 10.4,
+        "measuredTurns": 1.354,
+        "rotation": "counterclockwise",
+        "exit": [
+          -824.6,
+          -1801.1
+        ],
+        "minDepthM": 0.475
+      },
+      {
+        "node": "West02 petal 14",
+        "ref": 12545,
+        "mode": "loop",
+        "touchSec": 24.764,
+        "periodSec": 29.564,
+        "orbitStartSec": 28.244,
+        "orbitEndSec": 15.078,
+        "pocket": "Entry Bend",
+        "center": [
+          -884.752,
+          -1879.563,
+          -40.7
+        ],
+        "axes": [
+          15.645,
+          19.791
+        ],
+        "approachSec": 3.48,
+        "orbitSec": 16.398,
+        "lapSec": 11.08,
+        "measuredTurns": 1.473,
+        "rotation": "counterclockwise",
+        "exit": [
+          -818.3,
+          -1794.1
+        ],
+        "minDepthM": 0.455
+      },
+      {
+        "node": "West02 petal 15",
+        "ref": 12545,
+        "mode": "loop",
+        "touchSec": 17.583,
+        "periodSec": 31.537,
+        "orbitStartSec": 21.293,
+        "orbitEndSec": 8.337,
+        "pocket": "Entry Bend",
+        "center": [
+          -886.852,
+          -1881.666,
+          -40.7
+        ],
+        "axes": [
+          17.64,
+          23.108
+        ],
+        "approachSec": 3.71,
+        "orbitSec": 18.581,
+        "lapSec": 11.76,
+        "measuredTurns": 1.551,
+        "rotation": "counterclockwise",
+        "exit": [
+          -812.0,
+          -1787.1
+        ],
+        "minDepthM": 0.404
+      },
+      {
+        "node": "West02 petal 16",
+        "ref": 12545,
+        "mode": "loop",
+        "touchSec": 9.894,
+        "periodSec": 34.028,
+        "orbitStartSec": 13.834,
+        "orbitEndSec": 0.705,
+        "pocket": "Entry Bend",
+        "center": [
+          -883.803,
+          -1879.31,
+          -40.7
+        ],
+        "axes": [
+          19.635,
+          26.605
+        ],
+        "approachSec": 3.94,
+        "orbitSec": 20.899,
+        "lapSec": 12.44,
+        "measuredTurns": 1.646,
+        "rotation": "counterclockwise",
+        "exit": [
+          -805.7,
+          -1780.1
+        ],
+        "minDepthM": 0.42
+      },
+      {
+        "node": "GustWestEntry petal 02",
+        "ref": 12674,
+        "mode": "gust",
+        "touchSec": 5.165,
+        "periodSec": 22,
+        "orbitStartSec": 7.615,
+        "orbitEndSec": 18.064,
+        "pocket": "Entry Bend",
+        "center": [
+          -885.5,
+          -1877.33,
+          -40.7
+        ],
+        "axes": [
+          13.65,
+          16.653
+        ],
+        "approachSec": 2.45,
+        "orbitSec": 10.449,
+        "lapSec": 10.244,
+        "measuredTurns": 0.991,
+        "rotation": "counterclockwise",
+        "exit": [
+          -824.6,
+          -1801.1
+        ],
+        "minDepthM": 0.475
+      },
+      {
+        "node": "GustWestEntry petal 04",
+        "ref": 12674,
+        "mode": "gust",
+        "touchSec": 6.104,
+        "periodSec": 22,
+        "orbitStartSec": 8.654,
+        "orbitEndSec": 17.649,
+        "pocket": "Entry Bend",
+        "center": [
+          -884.752,
+          -1879.563,
+          -40.7
+        ],
+        "axes": [
+          15.645,
+          19.791
+        ],
+        "approachSec": 2.55,
+        "orbitSec": 8.995,
+        "lapSec": 8.43,
+        "measuredTurns": 1.032,
+        "rotation": "counterclockwise",
+        "exit": [
+          -818.3,
+          -1794.1
+        ],
+        "minDepthM": 0.455
+      },
+      {
+        "node": "GustWestEntry petal 08",
+        "ref": 12674,
+        "mode": "gust",
+        "touchSec": 7.052,
+        "periodSec": 22,
+        "orbitStartSec": 9.702,
+        "orbitEndSec": 16.901,
+        "pocket": "Entry Bend",
+        "center": [
+          -886.852,
+          -1881.666,
+          -40.7
+        ],
+        "axes": [
+          17.64,
+          23.108
+        ],
+        "approachSec": 2.65,
+        "orbitSec": 7.199,
+        "lapSec": 6.462,
+        "measuredTurns": 1.032,
+        "rotation": "counterclockwise",
+        "exit": [
+          -812.0,
+          -1787.1
+        ],
+        "minDepthM": 0.404
+      }
+    ]
+  }
+]

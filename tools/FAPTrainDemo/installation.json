@@ -1,0 +1,64 @@
+{
+  "files": [
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\FAPTrainDemo.esp",
+      "sha256": "e3a42614b5dc81c997371ba38fcde94429ec0e60b178eb9d994f3554b3d90e56",
+      "previous_backup": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FAPTrainDemo\\backups\\20261029-033230-fbe6fc\\0-FAPTrainDemo.esp"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\FAPTrainDemo\\CircularTrack.nif",
+      "sha256": "85a53db9607914c694e46240c2b8824b146c9b2b31170ff4b0ce9ca91b16f124",
+      "previous_backup": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FAPTrainDemo\\backups\\20261029-033230-fbe6fc\\1-CircularTrack.nif"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\FAPTrainDemo\\RestartControl.nif",
+      "sha256": "ac1d0d9df1c37ade3e70ccf1d8fc17245d81665f4812e556bcbc2f672cbb7392",
+      "previous_backup": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FAPTrainDemo\\backups\\20261029-033230-fbe6fc\\2-RestartControl.nif"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\FAPTrainDemo\\Station.nif",
+      "sha256": "89628e1af33acd263be37c9d6a01676a0b98a23202c52a8ef84e891021c01802",
+      "previous_backup": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FAPTrainDemo\\backups\\20261029-033230-fbe6fc\\3-Station.nif"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\FAPTrainDemo\\Train.nif",
+      "sha256": "a4bb8ace91532e5a96461e78263c43f40c9b2feca2a683fce6ad106c8726d7b9",
+      "previous_backup": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FAPTrainDemo\\backups\\20261029-033230-fbe6fc\\4-Train.nif"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\FAPTrainDemo\\TrainCar.nif",
+      "sha256": "6c120e63ec25ddf3c3cdfdb5158119f9da629d21b89766eb5a38ed2f8f478b2a",
+      "previous_backup": null
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\FAPTrainDemo\\TrainRouteDemo.nif",
+      "sha256": "f72842d96c5c7f9eaabf0e36938f50fd8be8f32dea97f938b50bbf9a3645a576",
+      "previous_backup": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FAPTrainDemo\\backups\\20261029-033230-fbe6fc\\6-TrainRouteDemo.nif"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Scripts\\FAPTrainController.pex",
+      "sha256": "d7dfddc1f353e83e425703711d57982f401fb65da9a84a6f78737b0c4d81c988",
+      "previous_backup": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FAPTrainDemo\\backups\\20261029-033230-fbe6fc\\7-FAPTrainController.pex"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Scripts\\Source\\User\\FAPTrainController.psc",
+      "sha256": "3c55dfa0415298ab72715cb348f2f563f80e73fe4a80fb6c65b8b1437cfda25a",
+      "previous_backup": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FAPTrainDemo\\backups\\20261029-033230-fbe6fc\\8-FAPTrainController.psc"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Scripts\\FAPTrainSwitch.pex",
+      "sha256": "723b20d1f057f37e2a098936fb1923ab4c069b1c838829257bf7a09199b92e6e",
+      "previous_backup": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FAPTrainDemo\\backups\\20261029-033230-fbe6fc\\9-FAPTrainSwitch.pex"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Scripts\\Source\\User\\FAPTrainSwitch.psc",
+      "sha256": "647343461ff948e6482c762705718009de443f1727a7f4dbc99c5334d854dfb7",
+      "previous_backup": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FAPTrainDemo\\backups\\20261029-033230-fbe6fc\\10-FAPTrainSwitch.psc"
+    }
+  ],
+  "backup": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FAPTrainDemo\\backups\\20261029-033230-fbe6fc",
+  "coc": "coc FAPtraintest",
+  "lab_master_preserved": true,
+  "runtime_playback_verified": false,
+  "validation_file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FAPTrainDemo\\validation.json"
+}

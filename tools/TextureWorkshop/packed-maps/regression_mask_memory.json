@@ -1,0 +1,97 @@
+[
+  {
+    "test": "addon version 2.14+",
+    "pass": true,
+    "detail": "(2, 16, 0)"
+  },
+  {
+    "test": "paint uv prepared",
+    "pass": true,
+    "detail": "TW Paint UV"
+  },
+  {
+    "test": "auto resolution scales with texel size",
+    "pass": true,
+    "detail": "(1024, 256)"
+  },
+  {
+    "test": "optimize reports memory saving",
+    "pass": true,
+    "detail": "{'images': 4, 'before_mb': 16.0, 'after_mb': 4.0703125, 'flat': 2, 'unseen': 0, 'detail': 1, 'kept': 1, 'bypassed': 1, 'shared': 0}"
+  },
+  {
+    "test": "smooth mask reduced",
+    "pass": true,
+    "detail": "(128, 128)"
+  },
+  {
+    "test": "smooth mask within tolerance",
+    "pass": true,
+    "detail": "0.8125180006027222"
+  },
+  {
+    "test": "flat mask is tiny constant",
+    "pass": true,
+    "detail": "(32, 32)"
+  },
+  {
+    "test": "empty layer bypassed",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "test": "noise mask kept at full size",
+    "pass": true,
+    "detail": "(1024, 1024)"
+  },
+  {
+    "test": "backups stored",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "test": "paint resume restores exact pixels",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "test": "paint size of optimized mask is full",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "test": "restore re-enables bypassed layer",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "test": "optimize without backups",
+    "pass": true,
+    "detail": "{'images': 4, 'before_mb': 12.00390625, 'after_mb': 4.0703125, 'flat': 1, 'unseen': 0, 'detail': 1, 'kept': 2, 'bypassed': 1, 'shared': 0}"
+  },
+  {
+    "test": "resampled restore returns to full size",
+    "pass": true,
+    "detail": "(1024, 1024)"
+  },
+  {
+    "test": "slot coverage is partial",
+    "pass": true,
+    "detail": "0.05093669891357422"
+  },
+  {
+    "test": "noise outside its faces is ignored",
+    "pass": true,
+    "detail": "(32, 32)"
+  },
+  {
+    "test": "identical masks shared",
+    "pass": true,
+    "detail": "{'images': 7, 'before_mb': 12.26171875, 'after_mb': 8.07421875, 'flat': 0, 'unseen': 0, 'detail': 1, 'kept': 6, 'bypassed': 0, 'shared': 1}"
+  },
+  {
+    "test": "painting un-shares a mask",
+    "pass": true,
+    "detail": ""
+  }
+]

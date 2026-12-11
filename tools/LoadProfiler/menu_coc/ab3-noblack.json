@@ -1,0 +1,83 @@
+{
+ "label": "ab3-noblack",
+ "changes": [
+  "Data/F4SE/Plugins/HighFPSPhysicsFix.ini:Main:DisableBlackLoadingScreens=true"
+ ],
+ "runs": [
+  {
+   "run": 1,
+   "cell": "sanctuaryext",
+   "launched": "18:37:14",
+   "data_ready_s": 28.2,
+   "command_at_s": 37.29,
+   "coc_to_ingame_s": 5.42,
+   "ce_lines": [
+    "#1 startup: 24.88 s, 0 frames shown, 0 skipped, 0.00 s inside Present, fast task wait on, texture inflate 1 MB in 0.00 s (0 MB by workers), LZ4 archive data 0 MB in 0.00 s, read 1827 MB (0 MB read ahead), string cache off, absent-string filter 1578511 walks skipped (24661 checked, 0 wrong), lines 1339925 from buffer / 3225 by byte, link checks 53432 indexed / 0 walked, form list removals 1115 (48894788 entries compared), shader cache 9 hits / 0 compiled, INI reads 7251 cached / 0 by Windows, 7251 file checks, passes off",
+    "#2 loading_screen: 4.71 s, 18 frames shown, 0 skipped, 0.02 s inside Present, fast task wait on, texture inflate 988 MB in 0.31 s (900 MB by workers), LZ4 archive data 48 MB in 0.01 s, read 1782 MB (606 MB read ahead), string cache off, absent-string filter 17642 walks skipped (275 checked, 0 wrong), lines 0 from buffer / 64 by byte, link checks 162 indexed / 0 walked, form list removals 561 (3782823 entries compared), shader cache 0 hits / 0 compiled, INI reads 0 cached / 0 by Windows, 0 file checks, passes off",
+    "#2 after load: 766 frames in 10.0 s, longest frame 96 ms, shader cache 13 hits / 0 compiled"
+   ],
+   "loading_screen_s": 4.71,
+   "read_mb": 1782,
+   "ce_startup_s": 24.88,
+   "after_longest_frame_ms": 96,
+   "dialogs": [
+    {
+     "title": "F4SE Plugin Loader (0.7.9)",
+     "text": "A mod you have installed contains a DLL plugin that has failed to load correctly. If a new version of Fallout was just released, the plugin needs to be updated. Please check the mod's webpage for updates. This is not a problem with F4SE.\n\nHHS.dll: disabled, incompatible with current version of the game\n\nContinuing to load may result in lost save data or other undesired behavior.\nExit game? (yes highly suggested)",
+     "answered": "No"
+    }
+   ],
+   "missing_saves": []
+  },
+  {
+   "run": 1,
+   "cell": "sanctuaryext",
+   "launched": "18:39:08",
+   "data_ready_s": 27.89,
+   "command_at_s": 36.97,
+   "coc_to_ingame_s": 5.42,
+   "ce_lines": [
+    "#1 startup: 24.50 s, 0 frames shown, 0 skipped, 0.00 s inside Present, fast task wait on, texture inflate 1 MB in 0.00 s (0 MB by workers), LZ4 archive data 0 MB in 0.00 s, read 1826 MB (0 MB read ahead), string cache off, absent-string filter 1578855 walks skipped (24667 checked, 0 wrong), lines 1339925 from buffer / 3225 by byte, link checks 53432 indexed / 0 walked, form list removals 1115 (48894788 entries compared), shader cache 9 hits / 0 compiled, INI reads 7251 cached / 0 by Windows, 7251 file checks, passes off",
+    "#2 loading_screen: 4.70 s, 18 frames shown, 0 skipped, 0.03 s inside Present, fast task wait on, texture inflate 952 MB in 0.32 s (874 MB by workers), LZ4 archive data 48 MB in 0.02 s, read 1774 MB (578 MB read ahead), string cache off, absent-string filter 17601 walks skipped (273 checked, 0 wrong), lines 0 from buffer / 64 by byte, link checks 162 indexed / 0 walked, form list removals 562 (3789566 entries compared), shader cache 0 hits / 0 compiled, INI reads 0 cached / 0 by Windows, 0 file checks, passes off",
+    "#2 after load: 777 frames in 10.0 s, longest frame 115 ms, shader cache 13 hits / 0 compiled"
+   ],
+   "loading_screen_s": 4.7,
+   "read_mb": 1774,
+   "ce_startup_s": 24.5,
+   "after_longest_frame_ms": 115,
+   "dialogs": [
+    {
+     "title": "F4SE Plugin Loader (0.7.9)",
+     "text": "A mod you have installed contains a DLL plugin that has failed to load correctly. If a new version of Fallout was just released, the plugin needs to be updated. Please check the mod's webpage for updates. This is not a problem with F4SE.\n\nHHS.dll: disabled, incompatible with current version of the game\n\nContinuing to load may result in lost save data or other undesired behavior.\nExit game? (yes highly suggested)",
+     "answered": "No"
+    }
+   ],
+   "missing_saves": []
+  },
+  {
+   "run": 1,
+   "cell": "sanctuaryext",
+   "launched": "18:41:03",
+   "data_ready_s": 28.3,
+   "command_at_s": 37.39,
+   "coc_to_ingame_s": 5.47,
+   "ce_lines": [
+    "#1 startup: 24.90 s, 0 frames shown, 0 skipped, 0.00 s inside Present, fast task wait on, texture inflate 1 MB in 0.00 s (0 MB by workers), LZ4 archive data 0 MB in 0.00 s, read 1826 MB (0 MB read ahead), string cache off, absent-string filter 1578507 walks skipped (24660 checked, 0 wrong), lines 1339925 from buffer / 3225 by byte, link checks 53432 indexed / 0 walked, form list removals 1115 (48894788 entries compared), shader cache 9 hits / 0 compiled, INI reads 7251 cached / 0 by Windows, 7251 file checks, passes off",
+    "#2 loading_screen: 4.75 s, 18 frames shown, 0 skipped, 0.03 s inside Present, fast task wait on, texture inflate 976 MB in 0.33 s (874 MB by workers), LZ4 archive data 48 MB in 0.02 s, read 1787 MB (704 MB read ahead), string cache off, absent-string filter 17604 walks skipped (274 checked, 0 wrong), lines 0 from buffer / 64 by byte, link checks 161 indexed / 0 walked, form list removals 562 (3789566 entries compared), shader cache 0 hits / 0 compiled, INI reads 0 cached / 0 by Windows, 0 file checks, passes off",
+    "#2 after load: 789 frames in 10.0 s, longest frame 121 ms, shader cache 13 hits / 0 compiled"
+   ],
+   "loading_screen_s": 4.75,
+   "read_mb": 1787,
+   "ce_startup_s": 24.9,
+   "after_longest_frame_ms": 121,
+   "dialogs": [
+    {
+     "title": "F4SE Plugin Loader (0.7.9)",
+     "text": "A mod you have installed contains a DLL plugin that has failed to load correctly. If a new version of Fallout was just released, the plugin needs to be updated. Please check the mod's webpage for updates. This is not a problem with F4SE.\n\nHHS.dll: disabled, incompatible with current version of the game\n\nContinuing to load may result in lost save data or other undesired behavior.\nExit game? (yes highly suggested)",
+     "answered": "No"
+    }
+   ],
+   "missing_saves": []
+  }
+ ]
+}

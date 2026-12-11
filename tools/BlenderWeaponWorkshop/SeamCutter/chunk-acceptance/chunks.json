@@ -1,0 +1,114 @@
+{
+  "instance": "184804-01DD8499965ACEEE",
+  "start": {
+    "Copper": 0,
+    "Lead": 0,
+    "Aluminum": 0
+  },
+  "physics-FF000F61": {
+    "travelXY": 55.42,
+    "floorRebound": 2.43,
+    "restZ": 7.29,
+    "sleepVerified": true
+  },
+  "landed-Copper": {
+    "id": "FF000F61",
+    "ore": "Copper",
+    "position": {
+      "x": 336.6152648925781,
+      "y": -896.4129638671875,
+      "z": 7.289138317108154
+    }
+  },
+  "physics-FF000F62": {
+    "travelXY": 76.98,
+    "floorRebound": 6.52,
+    "restZ": 4.57,
+    "sleepVerified": true
+  },
+  "landed-Lead": {
+    "id": "FF000F62",
+    "ore": "Lead",
+    "position": {
+      "x": 42.92597198486328,
+      "y": -868.4088745117188,
+      "z": 4.567243576049805
+    }
+  },
+  "physics-FF000F6C": {
+    "travelXY": 79.25,
+    "floorRebound": 3.59,
+    "restZ": 7.76,
+    "sleepVerified": true
+  },
+  "landed-Aluminum": {
+    "id": "FF000F6C",
+    "ore": "Aluminum",
+    "position": {
+      "x": -211.5250244140625,
+      "y": -894.905517578125,
+      "z": 7.754998683929443
+    }
+  },
+  "after-mining": {
+    "Copper": 0,
+    "Lead": 0,
+    "Aluminum": 0
+  },
+  "took-Copper": {
+    "Copper": 1,
+    "Lead": 0,
+    "Aluminum": 0
+  },
+  "before-save": {
+    "FF000F62": {
+      "ore": "Lead",
+      "position": {
+        "x": 42.92597198486328,
+        "y": -868.4088745117188,
+        "z": 4.567243576049805
+      }
+    },
+    "FF000F6C": {
+      "ore": "Aluminum",
+      "position": {
+        "x": -211.5250244140625,
+        "y": -894.905517578125,
+        "z": 7.754998683929443
+      }
+    }
+  },
+  "took-Lead": {
+    "Copper": 1,
+    "Lead": 1,
+    "Aluminum": 0
+  },
+  "after-reload": {
+    "FF000F62": {
+      "ore": "Lead",
+      "position": {
+        "x": 42.90813446044922,
+        "y": -868.399658203125,
+        "z": 4.569796562194824
+      }
+    },
+    "FF000F6C": {
+      "ore": "Aluminum",
+      "position": {
+        "x": -211.50738525390625,
+        "y": -894.9273681640625,
+        "z": 7.74215030670166
+      }
+    }
+  },
+  "took-Aluminum": {
+    "Copper": 1,
+    "Lead": 1,
+    "Aluminum": 1
+  },
+  "final": {
+    "Copper": 1,
+    "Lead": 1,
+    "Aluminum": 1
+  }
+}

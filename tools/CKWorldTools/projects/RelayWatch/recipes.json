@@ -1,0 +1,82 @@
+[
+  {
+    "kind": "defense",
+    "pattern": {
+      "id": "RelayWatch",
+      "controller_alias": 0,
+      "protected_aliases": [
+        1
+      ],
+      "enemy_aliases": [
+        2
+      ],
+      "requires_stage": 10,
+      "stage": 100,
+      "fail_stage": 150,
+      "seconds": 18
+    },
+    "actors": [
+      {
+        "editor_id": "UPTRWMechanic",
+        "name": "Relay mechanic",
+        "alias": 1,
+        "local_id": 2064,
+        "base": 202810,
+        "anchor": 310906,
+        "offset": [
+          -365,
+          -135,
+          4
+        ],
+        "friendly": true
+      },
+      {
+        "editor_id": "UPTRWRaider",
+        "name": "Relay scavenger",
+        "alias": 2,
+        "local_id": 2068,
+        "base": 202810,
+        "anchor": 310906,
+        "offset": [
+          490,
+          470,
+          4
+        ],
+        "friendly": false
+      }
+    ],
+    "stages": [
+      {
+        "index": 10,
+        "log": "Hold the road while the mechanic brings the relay online.",
+        "code": "SetObjectiveCompleted(5)\nSetObjectiveDisplayed(10)"
+      },
+      {
+        "index": 100,
+        "log": "The carrier tone returned. The mechanic finished the repair.",
+        "code": "SetObjectiveCompleted(10)\nCompleteQuest()",
+        "complete": true
+      },
+      {
+        "index": 150,
+        "log": "The repair crew lost its mechanic.",
+        "code": "SetObjectiveFailed(10)\nDebug.MessageBox(\"The mechanic's handset clicks once. The repair stops. No carrier tone returns.\")\nSetStage(200)"
+      },
+      {
+        "index": 200,
+        "log": "The mechanic died. The relay fell silent.",
+        "code": "Stop()",
+        "fail": true
+      }
+    ],
+    "objectives": [
+      {
+        "index": 10,
+        "text": "Keep the relay mechanic alive through the repair",
+        "targets": [
+          1
+        ]
+      }
+    ]
+  }
+]

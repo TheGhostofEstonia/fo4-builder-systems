@@ -1,0 +1,82 @@
+{
+  "id": "54",
+  "proposal_id": 9,
+  "slug": "54_salt_glazed_sewer_ceramic",
+  "material_key": "salt_glazed_sewer_ceramic",
+  "material_name": "Salt-glazed Sewer Ceramic",
+  "family": "ceramic",
+  "roughness_base": 0.28,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 0.6,
+  "relief_amplitude_m": 0.001,
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Smooth intact glaze, rough exposed chips and fine recessed cracks; tile relief is an approximation.",
+    "relief_range_m": 0.001,
+    "roughness_range": [
+      0.2800000011920929,
+      0.6050000190734863
+    ],
+    "specular_strength_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+  },
+  "runtime_files": [
+    {
+      "file": "54_salt_glazed_sewer_ceramic_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "f2be94c1b5eb29594b03ab48ca5e9bbb03531d406f883f3e9f865cba30140821"
+    },
+    {
+      "file": "54_salt_glazed_sewer_ceramic_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "d617974ba0ee525305a592fa2305ef538eb75e9283880cd8b617c2bfd77b3dd2"
+    },
+    {
+      "file": "54_salt_glazed_sewer_ceramic_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "56900215a6f200fe7e1a8f9577ca3a6e7fc2772c00039f99b269e5b1950aaaa3"
+    }
+  ],
+  "source_sha256": "20d9ed6864c291de31941ebf8ea008ccc1a47aafa622b50438f6f668fcfa3868",
+  "prompt": "Use case: photorealistic-natural. Original 2048x2048 square game-material BASE COLOR scan: salt-glazed sewer ceramic, the unwrapped flat surface of old brown vitreous stoneware pipes. Continuous edge-to-edge surface, rich muted umber and ochre glaze mottling, tiny orange-peel firing texture, shallow crazing, chalky pale mineral deposits and thin dull sediment traces. No whole pipe or fittings visible, no background, just the flattened ceramic material. Hyperrealistic physically plausible mid-century industrial retrofuturistic decay inspired by Fallout 1. Orthographic, evenly flat neutral diffuse illumination; no baked glossy reflections, no bright white highlights, no directional shadows, perspective, border, text or collage. Seamlessly repeatable and highly detailed."
+}

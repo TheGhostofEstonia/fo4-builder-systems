@@ -1,0 +1,11 @@
+{
+  "manifest": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\mesh_paint_demo\\builds\\20261028-153318-86b005\\manifest.json",
+  "files": {
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\CKWorldTools\\MeshPaint\\CKWMeshPaintDemo\\CKWMeshPaintDemo_d.dds": "9634bf925ee96cf5550c0ed2bb9196d40a0792fe97050096e0dbb14cede69b3f",
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\CKWorldTools\\MeshPaint\\CKWMeshPaintDemo\\CKWMeshPaintDemo_n.dds": "d3ac7824a9deff762274c96169f05bdd13578488edd64cdabe9f279caf3b15b3",
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\CKWorldTools\\MeshPaint\\CKWMeshPaintDemo\\CKWMeshPaintDemo_s.dds": "a519687309cbbd6526811220d782d8b5a91d34acdc9f762d6680c545991bbe50",
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\CKWorldTools\\MeshPaint\\CKWMeshPaintDemo.nif": "5b587e89e76efd93bda840520c5d587502730e83fcbae318450868f29a5180ab",
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Materials\\CKWorldTools\\MeshPaint\\CKWMeshPaintDemo.bgsm": "54aa17cc2b505dc8833ca92a5cc4693a773b111c52ea8f92a3cbba69e0c0abd0",
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\CKWMeshPaintDemo.esp": "d74cbe01fa986a9c2a7ed5f0246b08bf20aed9efe12e2517d8b8bdcc1e2811f7"
+  }
+}

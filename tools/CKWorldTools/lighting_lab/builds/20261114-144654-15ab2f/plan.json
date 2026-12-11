@@ -1,0 +1,1291 @@
+{
+  "schema": 1,
+  "id": "CKWLightingLab",
+  "game": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4",
+  "files": {
+    "CKWLightingLab.esp": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\lighting_lab\\builds\\20261114-144654-15ab2f\\Data\\CKWLightingLab.esp",
+      "sha256": "15e680f608f10f6586028c4e503cc96203bff4bac48f6621296a63b5a72adb5d",
+      "size": 8453
+    },
+    "Textures/CKWorldTools/CKWLightingLab/Alpha_d.DDS": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\lighting_lab\\builds\\20261114-144654-15ab2f\\Data\\Textures\\CKWorldTools\\CKWLightingLab\\Alpha_d.DDS",
+      "sha256": "5e5f3b460ac03a5f7d1f866d7f4f974d76d5c2175282f6e8e2d7e3a0cb9b2c58",
+      "size": 5636
+    },
+    "Textures/CKWorldTools/CKWLightingLab/Alpha_n.DDS": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\lighting_lab\\builds\\20261114-144654-15ab2f\\Data\\Textures\\CKWorldTools\\CKWLightingLab\\Alpha_n.DDS",
+      "sha256": "9dbc7054a9232ea7df2767dcfce1f3868d1eca31d3a2008048b1dfd6e4469904",
+      "size": 5636
+    },
+    "Textures/CKWorldTools/CKWLightingLab/Alpha_s.DDS": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\lighting_lab\\builds\\20261114-144654-15ab2f\\Data\\Textures\\CKWorldTools\\CKWLightingLab\\Alpha_s.DDS",
+      "sha256": "67484d1c728d578f6a3e746b7c7d16dbca2f2fc077b4590bf9e1e4d77f8c75ae",
+      "size": 5636
+    },
+    "Textures/CKWorldTools/CKWLightingLab/Emissive_d.DDS": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\lighting_lab\\builds\\20261114-144654-15ab2f\\Data\\Textures\\CKWorldTools\\CKWLightingLab\\Emissive_d.DDS",
+      "sha256": "c963fc1fd338f76535060c852f25cf9d3c2846348e5f3acd70cb6975424b2dc6",
+      "size": 5636
+    },
+    "Textures/CKWorldTools/CKWLightingLab/Emissive_n.DDS": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\lighting_lab\\builds\\20261114-144654-15ab2f\\Data\\Textures\\CKWorldTools\\CKWLightingLab\\Emissive_n.DDS",
+      "sha256": "9dbc7054a9232ea7df2767dcfce1f3868d1eca31d3a2008048b1dfd6e4469904",
+      "size": 5636
+    },
+    "Textures/CKWorldTools/CKWLightingLab/Emissive_s.DDS": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\lighting_lab\\builds\\20261114-144654-15ab2f\\Data\\Textures\\CKWorldTools\\CKWLightingLab\\Emissive_s.DDS",
+      "sha256": "67484d1c728d578f6a3e746b7c7d16dbca2f2fc077b4590bf9e1e4d77f8c75ae",
+      "size": 5636
+    },
+    "Textures/CKWorldTools/CKWLightingLab/Gloss_d.DDS": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\lighting_lab\\builds\\20261114-144654-15ab2f\\Data\\Textures\\CKWorldTools\\CKWLightingLab\\Gloss_d.DDS",
+      "sha256": "c963fc1fd338f76535060c852f25cf9d3c2846348e5f3acd70cb6975424b2dc6",
+      "size": 5636
+    },
+    "Textures/CKWorldTools/CKWLightingLab/Gloss_n.DDS": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\lighting_lab\\builds\\20261114-144654-15ab2f\\Data\\Textures\\CKWorldTools\\CKWLightingLab\\Gloss_n.DDS",
+      "sha256": "9dbc7054a9232ea7df2767dcfce1f3868d1eca31d3a2008048b1dfd6e4469904",
+      "size": 5636
+    },
+    "Textures/CKWorldTools/CKWLightingLab/Gloss_s.DDS": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\lighting_lab\\builds\\20261114-144654-15ab2f\\Data\\Textures\\CKWorldTools\\CKWLightingLab\\Gloss_s.DDS",
+      "sha256": "6c53b6f80c72f8f190ebbd3e2d25b37f37ad0c16e744434230b1fdfad46e3150",
+      "size": 5636
+    },
+    "Textures/CKWorldTools/CKWLightingLab/Matte_d.DDS": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\lighting_lab\\builds\\20261114-144654-15ab2f\\Data\\Textures\\CKWorldTools\\CKWLightingLab\\Matte_d.DDS",
+      "sha256": "c963fc1fd338f76535060c852f25cf9d3c2846348e5f3acd70cb6975424b2dc6",
+      "size": 5636
+    },
+    "Textures/CKWorldTools/CKWLightingLab/Matte_n.DDS": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\lighting_lab\\builds\\20261114-144654-15ab2f\\Data\\Textures\\CKWorldTools\\CKWLightingLab\\Matte_n.DDS",
+      "sha256": "9dbc7054a9232ea7df2767dcfce1f3868d1eca31d3a2008048b1dfd6e4469904",
+      "size": 5636
+    },
+    "Textures/CKWorldTools/CKWLightingLab/Matte_s.DDS": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\lighting_lab\\builds\\20261114-144654-15ab2f\\Data\\Textures\\CKWorldTools\\CKWLightingLab\\Matte_s.DDS",
+      "sha256": "67484d1c728d578f6a3e746b7c7d16dbca2f2fc077b4590bf9e1e4d77f8c75ae",
+      "size": 5636
+    },
+    "Textures/CKWorldTools/CKWLightingLab/Normal_d.DDS": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\lighting_lab\\builds\\20261114-144654-15ab2f\\Data\\Textures\\CKWorldTools\\CKWLightingLab\\Normal_d.DDS",
+      "sha256": "c963fc1fd338f76535060c852f25cf9d3c2846348e5f3acd70cb6975424b2dc6",
+      "size": 5636
+    },
+    "Textures/CKWorldTools/CKWLightingLab/Normal_n.DDS": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\lighting_lab\\builds\\20261114-144654-15ab2f\\Data\\Textures\\CKWorldTools\\CKWLightingLab\\Normal_n.DDS",
+      "sha256": "a0ec7590ad64948f613a84f205f609f8dc243630a646514470cdb70c154bd48f",
+      "size": 5636
+    },
+    "Textures/CKWorldTools/CKWLightingLab/Normal_s.DDS": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\lighting_lab\\builds\\20261114-144654-15ab2f\\Data\\Textures\\CKWorldTools\\CKWLightingLab\\Normal_s.DDS",
+      "sha256": "67484d1c728d578f6a3e746b7c7d16dbca2f2fc077b4590bf9e1e4d77f8c75ae",
+      "size": 5636
+    },
+    "Meshes/CKWorldTools/CKWLightingLab/Alpha.nif": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\lighting_lab\\builds\\20261114-144654-15ab2f\\Data\\Meshes\\CKWorldTools\\CKWLightingLab\\Alpha.nif",
+      "sha256": "06d6c1fab40bcffc9f8b9c41721a3a3e1969dc5ea21f7fcf695e17bd7e3cf7e0",
+      "size": 897
+    },
+    "Meshes/CKWorldTools/CKWLightingLab/Emissive.nif": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\lighting_lab\\builds\\20261114-144654-15ab2f\\Data\\Meshes\\CKWorldTools\\CKWLightingLab\\Emissive.nif",
+      "sha256": "14ffed2f5422c7c6334c2208fb736da9411e5ec9c8a6a28e35aa327544acc255",
+      "size": 912
+    },
+    "Meshes/CKWorldTools/CKWLightingLab/Gloss.nif": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\lighting_lab\\builds\\20261114-144654-15ab2f\\Data\\Meshes\\CKWorldTools\\CKWLightingLab\\Gloss.nif",
+      "sha256": "46784af48358a388da61644ddb24bab2ab3680a88b81ecbee891bbb4cffe5ab5",
+      "size": 897
+    },
+    "Meshes/CKWorldTools/CKWLightingLab/Matte.nif": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\lighting_lab\\builds\\20261114-144654-15ab2f\\Data\\Meshes\\CKWorldTools\\CKWLightingLab\\Matte.nif",
+      "sha256": "58f102768363b95d503b6ddb9748be258f89d5cdfaf89e8dc1e9e6e309721bb6",
+      "size": 897
+    },
+    "Meshes/CKWorldTools/CKWLightingLab/Normal.nif": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\lighting_lab\\builds\\20261114-144654-15ab2f\\Data\\Meshes\\CKWorldTools\\CKWLightingLab\\Normal.nif",
+      "sha256": "e6d0b79e04037bb0cd2cfee344a747efe6eb761c561779fa09561cb417c4a8b1",
+      "size": 902
+    },
+    "Materials/CKWorldTools/CKWLightingLab/Alpha.bgsm": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\lighting_lab\\builds\\20261114-144654-15ab2f\\Data\\Materials\\CKWorldTools\\CKWLightingLab\\Alpha.bgsm",
+      "sha256": "80ff4a0983eb514effe7d5783f04268e2f5c13e86bbdfc1d5016ee2591f51e0e",
+      "size": 346
+    },
+    "Materials/CKWorldTools/CKWLightingLab/Emissive.bgsm": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\lighting_lab\\builds\\20261114-144654-15ab2f\\Data\\Materials\\CKWorldTools\\CKWLightingLab\\Emissive.bgsm",
+      "sha256": "8779e06464c2da40d4dad3fa7ca0f831458d35fb56febc271333a4c23da388e6",
+      "size": 367
+    },
+    "Materials/CKWorldTools/CKWLightingLab/Gloss.bgsm": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\lighting_lab\\builds\\20261114-144654-15ab2f\\Data\\Materials\\CKWorldTools\\CKWLightingLab\\Gloss.bgsm",
+      "sha256": "dabbc6ee8e07d7bd513c2094b26b101c786639064288ec06d8a50be649ae7341",
+      "size": 346
+    },
+    "Materials/CKWorldTools/CKWLightingLab/Matte.bgsm": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\lighting_lab\\builds\\20261114-144654-15ab2f\\Data\\Materials\\CKWorldTools\\CKWLightingLab\\Matte.bgsm",
+      "sha256": "ca3602a6414815d70151ea5e3c1ebc6ddc7dc963575b5501ac7600aaeb41fc4d",
+      "size": 346
+    },
+    "Materials/CKWorldTools/CKWLightingLab/Normal.bgsm": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\lighting_lab\\builds\\20261114-144654-15ab2f\\Data\\Materials\\CKWorldTools\\CKWLightingLab\\Normal.bgsm",
+      "sha256": "c0f2d25322e92118b372ada274bad13235105dd2622678badfb70fb1eada395b",
+      "size": 349
+    }
+  },
+  "master": {
+    "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Fallout4.esm",
+    "sha256": "a3fa1e66d75f80f33f864bf471d25b27f48c1cdbb97acb55c4df83b64ccee1d9",
+    "size": 330776576
+  },
+  "build": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\lighting_lab\\builds\\20261114-144654-15ab2f",
+  "placements": [
+    {
+      "id": "01000801",
+      "base": "00000032",
+      "tag": "Arrival",
+      "position": [
+        0,
+        -650,
+        16
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "01000802",
+      "base": "000491C5",
+      "tag": "Floor1",
+      "position": [
+        -768,
+        -768,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "01000803",
+      "base": "000491C5",
+      "tag": "Ceiling2",
+      "position": [
+        -768,
+        -768,
+        360
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "01000804",
+      "base": "000491C5",
+      "tag": "Floor3",
+      "position": [
+        -768,
+        -256,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "01000805",
+      "base": "000491C5",
+      "tag": "Ceiling4",
+      "position": [
+        -768,
+        -256,
+        360
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "01000806",
+      "base": "000491C5",
+      "tag": "Floor5",
+      "position": [
+        -768,
+        256,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "01000807",
+      "base": "000491C5",
+      "tag": "Ceiling6",
+      "position": [
+        -768,
+        256,
+        360
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "01000808",
+      "base": "000491C5",
+      "tag": "Floor7",
+      "position": [
+        -768,
+        768,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "01000809",
+      "base": "000491C5",
+      "tag": "Ceiling8",
+      "position": [
+        -768,
+        768,
+        360
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "0100080A",
+      "base": "000491C5",
+      "tag": "Floor9",
+      "position": [
+        -256,
+        -768,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "0100080B",
+      "base": "000491C5",
+      "tag": "Ceiling10",
+      "position": [
+        -256,
+        -768,
+        360
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "0100080C",
+      "base": "000491C5",
+      "tag": "Floor11",
+      "position": [
+        -256,
+        -256,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "0100080D",
+      "base": "000491C5",
+      "tag": "Ceiling12",
+      "position": [
+        -256,
+        -256,
+        360
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "0100080E",
+      "base": "000491C5",
+      "tag": "Floor13",
+      "position": [
+        -256,
+        256,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "0100080F",
+      "base": "000491C5",
+      "tag": "Ceiling14",
+      "position": [
+        -256,
+        256,
+        360
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "01000810",
+      "base": "000491C5",
+      "tag": "Floor15",
+      "position": [
+        -256,
+        768,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "01000811",
+      "base": "000491C5",
+      "tag": "Ceiling16",
+      "position": [
+        -256,
+        768,
+        360
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "01000812",
+      "base": "000491C5",
+      "tag": "Floor17",
+      "position": [
+        256,
+        -768,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "01000813",
+      "base": "000491C5",
+      "tag": "Ceiling18",
+      "position": [
+        256,
+        -768,
+        360
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "01000814",
+      "base": "000491C5",
+      "tag": "Floor19",
+      "position": [
+        256,
+        -256,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "01000815",
+      "base": "000491C5",
+      "tag": "Ceiling20",
+      "position": [
+        256,
+        -256,
+        360
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "01000816",
+      "base": "000491C5",
+      "tag": "Floor21",
+      "position": [
+        256,
+        256,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "01000817",
+      "base": "000491C5",
+      "tag": "Ceiling22",
+      "position": [
+        256,
+        256,
+        360
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "01000818",
+      "base": "000491C5",
+      "tag": "Floor23",
+      "position": [
+        256,
+        768,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "01000819",
+      "base": "000491C5",
+      "tag": "Ceiling24",
+      "position": [
+        256,
+        768,
+        360
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "0100081A",
+      "base": "000491C5",
+      "tag": "Floor25",
+      "position": [
+        768,
+        -768,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "0100081B",
+      "base": "000491C5",
+      "tag": "Ceiling26",
+      "position": [
+        768,
+        -768,
+        360
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "0100081C",
+      "base": "000491C5",
+      "tag": "Floor27",
+      "position": [
+        768,
+        -256,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "0100081D",
+      "base": "000491C5",
+      "tag": "Ceiling28",
+      "position": [
+        768,
+        -256,
+        360
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "0100081E",
+      "base": "000491C5",
+      "tag": "Floor29",
+      "position": [
+        768,
+        256,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "0100081F",
+      "base": "000491C5",
+      "tag": "Ceiling30",
+      "position": [
+        768,
+        256,
+        360
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "01000820",
+      "base": "000491C5",
+      "tag": "Floor31",
+      "position": [
+        768,
+        768,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "01000821",
+      "base": "000491C5",
+      "tag": "Ceiling32",
+      "position": [
+        768,
+        768,
+        360
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "01000822",
+      "base": "0004A5C1",
+      "tag": "North33",
+      "position": [
+        -896,
+        928,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "01000823",
+      "base": "0004A5C1",
+      "tag": "South34",
+      "position": [
+        -896,
+        -928,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        3.141592653589793
+      ]
+    },
+    {
+      "id": "01000824",
+      "base": "0004A5C1",
+      "tag": "East35",
+      "position": [
+        928,
+        -896,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        -1.5707963267948966
+      ]
+    },
+    {
+      "id": "01000825",
+      "base": "0004A5C1",
+      "tag": "West36",
+      "position": [
+        -928,
+        -896,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        1.5707963267948966
+      ]
+    },
+    {
+      "id": "01000826",
+      "base": "0004A5C1",
+      "tag": "North37",
+      "position": [
+        -640,
+        928,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "01000827",
+      "base": "0004A5C1",
+      "tag": "South38",
+      "position": [
+        -640,
+        -928,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        3.141592653589793
+      ]
+    },
+    {
+      "id": "01000828",
+      "base": "0004A5C1",
+      "tag": "East39",
+      "position": [
+        928,
+        -640,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        -1.5707963267948966
+      ]
+    },
+    {
+      "id": "01000829",
+      "base": "0004A5C1",
+      "tag": "West40",
+      "position": [
+        -928,
+        -640,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        1.5707963267948966
+      ]
+    },
+    {
+      "id": "0100082A",
+      "base": "0004A5C1",
+      "tag": "North41",
+      "position": [
+        -384,
+        928,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "0100082B",
+      "base": "0004A5C1",
+      "tag": "South42",
+      "position": [
+        -384,
+        -928,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        3.141592653589793
+      ]
+    },
+    {
+      "id": "0100082C",
+      "base": "0004A5C1",
+      "tag": "East43",
+      "position": [
+        928,
+        -384,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        -1.5707963267948966
+      ]
+    },
+    {
+      "id": "0100082D",
+      "base": "0004A5C1",
+      "tag": "West44",
+      "position": [
+        -928,
+        -384,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        1.5707963267948966
+      ]
+    },
+    {
+      "id": "0100082E",
+      "base": "0004A5C1",
+      "tag": "North45",
+      "position": [
+        -128,
+        928,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "0100082F",
+      "base": "0004A5C1",
+      "tag": "South46",
+      "position": [
+        -128,
+        -928,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        3.141592653589793
+      ]
+    },
+    {
+      "id": "01000830",
+      "base": "0004A5C1",
+      "tag": "East47",
+      "position": [
+        928,
+        -128,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        -1.5707963267948966
+      ]
+    },
+    {
+      "id": "01000831",
+      "base": "0004A5C1",
+      "tag": "West48",
+      "position": [
+        -928,
+        -128,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        1.5707963267948966
+      ]
+    },
+    {
+      "id": "01000832",
+      "base": "0004A5C1",
+      "tag": "North49",
+      "position": [
+        128,
+        928,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "01000833",
+      "base": "0004A5C1",
+      "tag": "South50",
+      "position": [
+        128,
+        -928,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        3.141592653589793
+      ]
+    },
+    {
+      "id": "01000834",
+      "base": "0004A5C1",
+      "tag": "East51",
+      "position": [
+        928,
+        128,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        -1.5707963267948966
+      ]
+    },
+    {
+      "id": "01000835",
+      "base": "0004A5C1",
+      "tag": "West52",
+      "position": [
+        -928,
+        128,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        1.5707963267948966
+      ]
+    },
+    {
+      "id": "01000836",
+      "base": "0004A5C1",
+      "tag": "North53",
+      "position": [
+        384,
+        928,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "01000837",
+      "base": "0004A5C1",
+      "tag": "South54",
+      "position": [
+        384,
+        -928,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        3.141592653589793
+      ]
+    },
+    {
+      "id": "01000838",
+      "base": "0004A5C1",
+      "tag": "East55",
+      "position": [
+        928,
+        384,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        -1.5707963267948966
+      ]
+    },
+    {
+      "id": "01000839",
+      "base": "0004A5C1",
+      "tag": "West56",
+      "position": [
+        -928,
+        384,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        1.5707963267948966
+      ]
+    },
+    {
+      "id": "0100083A",
+      "base": "0004A5C1",
+      "tag": "North57",
+      "position": [
+        640,
+        928,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "0100083B",
+      "base": "0004A5C1",
+      "tag": "South58",
+      "position": [
+        640,
+        -928,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        3.141592653589793
+      ]
+    },
+    {
+      "id": "0100083C",
+      "base": "0004A5C1",
+      "tag": "East59",
+      "position": [
+        928,
+        640,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        -1.5707963267948966
+      ]
+    },
+    {
+      "id": "0100083D",
+      "base": "0004A5C1",
+      "tag": "West60",
+      "position": [
+        -928,
+        640,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        1.5707963267948966
+      ]
+    },
+    {
+      "id": "0100083E",
+      "base": "0004A5C1",
+      "tag": "North61",
+      "position": [
+        896,
+        928,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "0100083F",
+      "base": "0004A5C1",
+      "tag": "South62",
+      "position": [
+        896,
+        -928,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        3.141592653589793
+      ]
+    },
+    {
+      "id": "01000840",
+      "base": "0004A5C1",
+      "tag": "East63",
+      "position": [
+        928,
+        896,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        -1.5707963267948966
+      ]
+    },
+    {
+      "id": "01000841",
+      "base": "0004A5C1",
+      "tag": "West64",
+      "position": [
+        -928,
+        896,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        1.5707963267948966
+      ]
+    },
+    {
+      "id": "01000843",
+      "base": "01000842",
+      "tag": "LightRef0",
+      "position": [
+        -500,
+        100,
+        230
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "01000845",
+      "base": "01000844",
+      "tag": "LightRef1",
+      "position": [
+        0,
+        100,
+        230
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "01000847",
+      "base": "01000846",
+      "tag": "LightRef2",
+      "position": [
+        500,
+        100,
+        230
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "01000849",
+      "base": "01000848",
+      "tag": "MattePanel",
+      "position": [
+        -400,
+        450,
+        40
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "0100084B",
+      "base": "0100084A",
+      "tag": "GlossPanel",
+      "position": [
+        -200,
+        450,
+        40
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "0100084D",
+      "base": "0100084C",
+      "tag": "NormalPanel",
+      "position": [
+        0,
+        450,
+        40
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "0100084F",
+      "base": "0100084E",
+      "tag": "EmissivePanel",
+      "position": [
+        200,
+        450,
+        40
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "01000851",
+      "base": "01000850",
+      "tag": "AlphaPanel",
+      "position": [
+        400,
+        450,
+        40
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "views": {
+    "wide": [
+      0,
+      -650,
+      20,
+      0,
+      0
+    ],
+    "materials": [
+      0,
+      50,
+      20,
+      0,
+      0
+    ],
+    "shadow": [
+      -350,
+      -100,
+      20,
+      0,
+      35
+    ]
+  },
+  "commands": {
+    "CKWLightingLab-enter.txt": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\lighting_lab\\builds\\20261114-144654-15ab2f\\CKWLightingLab-enter.txt",
+      "sha256": "eed07114edf6da7827dddced586e80cd49dc55ef4efc8f7fb4b49d5f50417d6c",
+      "size": 150
+    },
+    "CKWLightingLab-materials.txt": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\lighting_lab\\builds\\20261114-144654-15ab2f\\CKWLightingLab-materials.txt",
+      "sha256": "ea7302a1ddd1f92674297d5a508e0c0403360cefb63b8ef524f99de405366dfb",
+      "size": 112
+    },
+    "CKWLightingLab-shadow.txt": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\lighting_lab\\builds\\20261114-144654-15ab2f\\CKWLightingLab-shadow.txt",
+      "sha256": "e419f90d49834ea91b00c5a75e37ee43d268d89dedb558625ae4d35c6013914d",
+      "size": 118
+    },
+    "CKWLightingLab-wide.txt": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\lighting_lab\\builds\\20261114-144654-15ab2f\\CKWLightingLab-wide.txt",
+      "sha256": "5a370c955f1cf957652952f6b590ff6d9e37908400570b967f01a69e19f80467",
+      "size": 114
+    }
+  },
+  "validation": "Record and subrecord readback passed; runtime observation is separate",
+  "limits": [
+    "No navmesh or PreVis; this small test cell is excluded from PreVis.",
+    "Panel order left to right: matte, gloss, normal detail, emissive, alpha test.",
+    "The test is not a representative full-world performance benchmark."
+  ]
+}

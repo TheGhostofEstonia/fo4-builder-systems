@@ -1,0 +1,14 @@
+{
+  "ok": true,
+  "version": [
+    2,
+    11,
+    0
+  ],
+  "scene_object_image_data_preserved": true,
+  "file": "C:\\Users\\taavi\\Documents\\Untit1led.blend",
+  "writer": {
+    "writer": "PyNifly",
+    "module": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\io_scene_nifly\\pyn\\pynifly.py"
+  }
+}

@@ -1,0 +1,10 @@
+Modeller: FBX [Blender (stable FBX IO)]
+Bones: 305
+'-noTakes' option set, only exporting first animation.
+Converting nodes for [FO4Export-HU.005|Action]...
+Output path: D:/SteamLibrary/steamapps/common/Fallout 4/Tools/FalloutAnimationPipeline/research/hct/extended
+-------------------------------------------------------------------------------
+Saved tag file: extended128.hkt
+Number of frames: 249
+Scene length: 10.38
+Root node name: FO4Export-HU.005|Action

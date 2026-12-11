@@ -1,0 +1,82 @@
+{
+  "id": "83",
+  "proposal_id": 94,
+  "slug": "83_burlap_storage_sacks",
+  "material_key": "burlap_storage_sacks",
+  "material_name": "Burlap Storage Sacks",
+  "family": "textile",
+  "roughness_base": 0.94,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 0.45,
+  "relief_amplitude_m": 0.0015,
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Locally estimated fibers, checks and weave relief; dark stains are suppressed by local rather than absolute brightness.",
+    "relief_range_m": 0.0015,
+    "roughness_range": [
+      0.9319999814033508,
+      0.9900000095367432
+    ],
+    "specular_strength_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+  },
+  "runtime_files": [
+    {
+      "file": "83_burlap_storage_sacks_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "24f6e5f8917bfdf6696685d56fff987bea379f2f557c82cf0b461f2c53ca57cf"
+    },
+    {
+      "file": "83_burlap_storage_sacks_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "ee1db2913044247f1539f544d1ce53a8558f0fb5a90d23d1604063b754457d30"
+    },
+    {
+      "file": "83_burlap_storage_sacks_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "011d3ef83fa00ea2136f9649b70a927e5b965f4630985211521e52d1dd0246f1"
+    }
+  ],
+  "source_sha256": "169fc311e588a91cf62cae0714f6ba66ca818e79c6867aeff57daf14108008ac",
+  "prompt": "Use case: photorealistic-natural. Asset: original 2048x2048 seamless game-material BASE COLOR texture. Subject: aged burlap storage sack cloth laid absolutely flat, coarse regular plain weave of tan jute fibers, tiny fuzzy strands, dark dust in weave intersections, subtle water discoloration and areas rubbed thinner. Natural gray-beige brown color, no labels or printed symbols, no seam, no large folds, no sacks as objects. Fullframe opaque backed material surface, orthographic macro scan with many small warp and weft intersections. Grounded hyperrealistic post-apocalyptic industrial material inspired by Fallout 1. Perfectly flat diffuse neutral lighting, no directional shadows, highlights, perspective, frame or watermark. Opposite edges tile seamlessly."
+}

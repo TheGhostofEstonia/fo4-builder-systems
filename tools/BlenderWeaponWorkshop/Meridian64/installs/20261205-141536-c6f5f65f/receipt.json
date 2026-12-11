@@ -1,0 +1,60 @@
+{
+  "label": "Meridian 64",
+  "state": "installed",
+  "files": [
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\Amber_n.DDS",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\Meridian64\\installs\\20261205-141536-c6f5f65f\\0.before",
+      "before_sha256": "cbfb4c396f46eedfcf627bae874189f13c2ee9314d02f1ad37d74c08ec8c4f3e",
+      "after_sha256": "115ba3ebb6c34668afe894d174ab1a3accf6799ac89a3802699a2652519c85c0"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\Bakelite_n.DDS",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\Meridian64\\installs\\20261205-141536-c6f5f65f\\1.before",
+      "before_sha256": "0b667613206b14e5fe96224aafe3c94467c45b13c9aecc2ee8b0878b2d4b2b39",
+      "after_sha256": "9614e3b7158b0cbbde30f91baa32307c041dea74234c666ca1494ed1fce8268f"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\Casting_n.DDS",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\Meridian64\\installs\\20261205-141536-c6f5f65f\\2.before",
+      "before_sha256": "5ce47cf016b277a5d43a47bb8806d5b6766c263ba7eb47385d16f41fc042b044",
+      "after_sha256": "6f445a7d7ccde73a80a275eb4054142f46358c41396a4e0e2da0d94122f1c512"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\Ivory_n.DDS",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\Meridian64\\installs\\20261205-141536-c6f5f65f\\3.before",
+      "before_sha256": "2e0cdeb263a5ddce84249dded6474b2358bb3e8e06473cb1968c1083b6a1979d",
+      "after_sha256": "39c799b34c4d3129200dd184bb5c2e8caff489468421af9eeb23a7b07e81728a"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\Lagoon_n.DDS",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\Meridian64\\installs\\20261205-141536-c6f5f65f\\4.before",
+      "before_sha256": "30fae848258073e13e4cdc6f2e2f1cd235cbf93a49a357ed513b277ed4deb898",
+      "after_sha256": "f39036f7d6c04d60113c3129b63006079ed3bee577fb930287ededc6fcff25f3"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\SatinNickel_n.DDS",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\Meridian64\\installs\\20261205-141536-c6f5f65f\\5.before",
+      "before_sha256": "0d77418c72fe61755faadf0458318852a92e7047378e26dc7d107ba7fd7f6da3",
+      "after_sha256": "65e67a4f96ed1ca8b9b7dafb90c1a264097ac6731008f1188fb8178723f7bc45"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\weapons\\Meridian64\\SatinNickel_s.DDS",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\Meridian64\\installs\\20261205-141536-c6f5f65f\\6.before",
+      "before_sha256": "e333080d40f7d70561befeb5cbbcb10de2d2bbe7cf7fff0b806f39b2761ea6ac",
+      "after_sha256": "3bfe8c2e3a446c6597458f7e418bca09fa554b4a59288b9b106b133c794121fc"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\weapons\\Meridian64\\Meridian64.nif",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\Meridian64\\installs\\20261205-141536-c6f5f65f\\7.before",
+      "before_sha256": "161c38ff81f5abac6c83ea7a1ee62ce02e2e2775a50e47dae152aa21a8b3d22e",
+      "after_sha256": "e3a15e9845d3910408c91008d04618bdc351f5a510aa7138a625e51c568346e3"
+    },
+    {
+      "path": "C:\\Users\\taavi\\AppData\\Local\\Fallout4\\loadorder.txt",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\Meridian64\\installs\\20261205-141536-c6f5f65f\\8.before",
+      "before_sha256": "c227da8b5ef2cdfbf237520a73e4350b07259816bf36269bc1f47dd2a446ce3b",
+      "after_sha256": "6f1890bf1c9979c757e3031553307d2a61d35a33885e8f341d42e8fb2109dc4c"
+    }
+  ]
+}

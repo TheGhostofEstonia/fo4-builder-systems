@@ -1,0 +1,194 @@
+=== PAGE 1 ===
+This informations originally was post on nexus mods By user OpheliaNeoma  But 
+I create this Low quality pdf  if original post was taken down  from any reason or 
+nexus Was shut down  Just as a backup.
+_______________________________________________________________________________________
+This is a list of the properties in OMODs (Object Modifications), what they do, and how to use them in xEdit 
+and the CK.
+Properties have a type, and in the CK the type is shown as a letter prefix in the property name.
+CK Users: There are many properties that have nonstandard type prefixes, those are usually treated as one of 
+the standard types.
+b = Boolean/Bool. Should be SET. Can only be TRUE or FALSE. In the CK, the Value checkbox is empty for 
+FALSE and checked for TRUE.
+f = Float. Positive and negative numbers
+i = Integer. Positive and negative numbers, can use decimals ONLY if MUL+ADD.
+Any OMOD can have any effects. It does NOT matter what attach point slot or mesh is. A magazine can add 
+damage, a stock can add a rechamber. It does not matter. They all can do the same.
+xEdit users: You need to manually set the Type in the Value Type field. Some properties need to be specific 
+types depending on how they are used.
+Op (CK) / Function Type (xEdit):
+ADD: Adds to a value, or adds to an array. Keywords, and any numerical property can use these. Numerical 
+ADD properties can be negative, which subtracts that number instead.
+MUL+ADD: Multiplies the BASE value by this number, then adds it. Essentially a percentage change. 1 = 
+100%, 0.5 = 50%, and so on. Can use negative values to subtract the percentage instead.
+SET: Forces the property to whatever you have chosen. Used for values and formIDs.
+REM: Removes this property. Useful for keywords.
+AND: Boolean only. Untested.
+OR: Boolean only. Untested.
+xEdit users: Beware the dangers of FormID,INT and FormID,FLOAT! Use FormID,INT in most cases.
+WEAPON PROPERTIES:
+bAlternateRumble:
+bAutomatic: TRUE: to use automatic weapon animations.
+bBoltAction: TRUE: to rechamber every round.
+bCantDrop:
+bChargingAttack:
+bChargingReload:
+bDisableShells: TRUE: Disables the shell in the current ammo record from ejecting.
+bEffectOnDeath:
+bFixedRange:
+bHasScope: TRUE: Uses fullscreen scope overlay instead of standard aim.
+bHoldInputToPower:
+bIgnoreResist:
+bMinorCrime:
+bNonHostile:
+bNonPlayable: TRUE: Makes it invisible in the inventory and cannot be manually equipped or unequipped via 
+pip boy.
+bNPCsUseAmmo: TRUE: NPCs will consume ammo for this weapon.
+bPlayerOnly: TRUE: NPCs cannot equip this.
+bRepeatableSingleFire: TRUE: Hold down fire to keep shooting. Unrelated to Automatic animations. Working 
+example: Combat Shotgun automatic receivers.
+cAccuracyBonus: Additional VATS Hit chance %.
+eHitBehavior: use SET only. Determines if hits can explode, dismember, both, or none.
+elSoundLevel: use SET only. The loudness of attacks. Working example: Melee usually use Silent, 
+suppressors usually use Quiet.
+eoZoomData: use SET only. The fullscreen scope overlay texture to use.
+esStaggerValue: use SET only. The amount of stagger on hit.
+ewType: use SET only. The equip type of the weapon.
+fAimModelBaseStability: The multiplier of sway when using a fullscreen scope.
+fAimModelConeDecreasePerSec: The amount of degrees per second the spread returns to MinConeDegrees.
+fAimModelConeIncreasePerShot: The amount of degrees each shot adds to the spread.
+fAimModelConeIronSightsMultiplier: When aiming, spread is multiplied by this value.
+fAimModelConeSneakMultiplier: When crouched, spread is multiplied by this value.
+fAimModelMaxConeDegrees: The maximum possible spread. Working example: When moving, or when firing 
+for a long time.
+fAimModelMinConeDegrees: The minimum possible spread.
+fAimModelRecoilArcDeg: 
+fAimModelRecoilArcRotateDeg: 
+fAimModelRecoilDiminishSightsMult: When aiming, the DiminishSpringForce is multiplied by this value.
+fAimModelRecoilDiminishSpringForce: This value determines how aggressive the camera tries to reset after 
+recoil. If this value is SET to 0, there will be no 
+recoil correction.
+fAimModelRecoilHipMult: When firing from the hip (Not aiming down sights / scoped), MinDeg and MaxDeg 
+are multiplied by this value.
+fAimModelRecoilMaxDegPerShot: The maximum possible degrees for recoil each shot. Recoil will be 
+randomized between MaxDeg and MinDeg.
+fAimModelRecoilMinDegPerShot: The minimum possible degrees for recoil each shot.
+fAttackActionPointCost: The amount of action points used per shot.
+fAttackDelaySec: When bAutomatic is FALSE, this value is the time between shots.
+fColorRemappingIndex: Used with Material Swaps. Modifies the Up/Down row of pixels used.
+fCriticalChargeBonus: The amount of "charge" your VATS critical meter gains per hit.
+fCriticalDamageMult: When making a critical hit, either in VATS or while using something that enables non-vats
+crits, the damage is multiplied by this value.
+fFireSeconds: 
+fFullPowerSeconds: The amount of time to wait before firing to deal full damage. Working example: Laser 
+Sniper Barrels.
+fMaxRange: The distance in game units that your projectile's damage finishes transitioning to 
+OutOfRangeDamageMult.
+fMinPowerPerShot: If fired before FullPowerSeconds, damage is multiplied by this value. Working example: 
+Laser Sniper Barrel.
+fMinRange: The distance in game units that your projectile's damage starts to transition to 
+OutOfRangeDamageMult.
+fOutOfRangeDamageMult: When you hit something further than your MaxRange, the damage is multiplied by 
+this value.
+fReach: For Melee: The distance your hits connect.
+fReloadSpeed: The speed the reload animation plays.
+fSecondaryDamage: Bash damage (For guns)
+fSightedTransitionSeconds: Modifies the time taken to aim down sights.
+fSoundLevelMult: 
+fSpeed: Modifies the SPEED value in the weapon record.
+fUnused:
+fWeight: Modifies the inventory weight of the item.
+fZoomDataCameraOffsetX: Offsets the viewmodel while aiming. Positive is LEFT, Negative is RIGHT. 
+Recommended to use ADD only and in small amounts.
+fZoomDataCameraOffsetY:Offsets the viewmodel while aiming. Positive is TOWARD CAMERA, Negative is 
+AWAY FROM CAMERA. Recommended to use ADD only and in small amounts.
+fZoomDataCameraOffsetZ: Offsets the viewmodel while aiming. Positive is DOWN, Negative is UP. 
+Recommended to use ADD only and in small amounts.
+fZoomDataFOVMult:  When aiming, the field of view is multiplied by this value.
+iAmmoCapacity: The amount of ammo that can be loaded into the gun on a fresh reload.
+iRank:
+iValue: Modifies the caps value.
+paAimModel: Use SET only. Changes which AimModel to use.
+peEnchantments: Don't use SET. Adds or removes an Enchantment.
+pgZoomDataImageSpace: Use SET only. Adds an ImageSpace effect while you aim. Working example: Recon
+scopes, night vision scopes.
+piBashImpactDataSet: Use SET only. Determines the decals applied to the world when you bash.
+piImpactDataSet: Use SET only. Determines the decals applied to the world when attacking.
+pkKeywords: Don't use SET. Adds or removes Keywords to the item.
+plCritEffect: Changes the Spell used on critical hits.
+pmBlockMaterial: 
+pnNPCAmmoList: Use SET only. Changes the LeveledList used for NPCs to pull ammo from when this OMOD
+is applied to their weapon.
+poAmmo: Use SET only. Changes the ammo used by this weapon.
+ppOverrideProjectile: Use SET only. Changes the projectile and muzzle flash.
+psAttackFailSound: Use SET only. Changes the sound played when empty (for guns) or missing (for melee).
+psAttackLoop: Legacy property. Untested. Use Keywords to change gun sounds, excluding the 
+AttackFailSound.
+psAttackSound: Legacy property. Untested. Use Keywords to change gun sounds, excluding the 
+AttackFailSound.
+psAttackSound2D: Legacy property. Untested. Use Keywords to change gun sounds, excluding the 
+AttackFailSound.
+psEquipSound: Legacy property. Untested. Use Keywords to change gun sounds, excluding the 
+AttackFailSound.
+psFastEquipSound: Legacy property. Untested. Use Keywords to change gun sounds, excluding the 
+AttackFailSound.
+psIdleSound: Untested. Likely used for looping idle audio on weapons like the Shishkebab or ripper.
+psUnEquipSound: Legacy property. Untested. Use Keywords to change gun sounds, excluding the 
+AttackFailSound.
+ptEquipSlot: Use SET only. Determines which "slot" the item is equipped into.
+pwMaterialSwaps: Don't use SET. Adds or removes a MaterialSwap entry. Used to change or modify textures. 
+Working example: Creation Club weapon and armor skins.
+pzZoomData: Use SET only. Determins the ZoomData used.
+uAimModelDecreaseDelayMS: After firing, there's a delay before the AimModelCone/Spread starts to return to 
+its minimum.
+uAimModelRecoilShotsForRunaway:
+uNumProjectiles: The amount of projectiles per shot. Working example: Shotguns, Two-Shot legendary effect. 
+Total damage is split evenly between each projectile.
+vaActorVaules: Modifies the selected Actor Value of the actor that has this equipped.
+vdDamageTypeValues: Modifies special damage values. Use this to change Energy, Cryo, Fire, Electric, 
+Poison, or Rad damage. Physical doesn't seem to be used. Note that this is completely independent of the 
+AttackDamage in the weapon entries, and if the base weapon does not have any DamageTypeValue entries, 
+you need to use ADD unless you know exactly what you're doing.
+BONUS SECTION:
+Here are some fun things I've discovered from mucking about with these values:
+By default, most weapons have fOutOfRangeDamageMult set to 0.5, meaning that if you hit something further 
+than your MaxRange, then you will be doing 50% of your Damage. However, if fOutOfRangeDamageMult is 
+set to a value above 1.0, you can actually have your damage increase with range!
+When it comes to spread, you have fAimModelMinConeDegrees and fAimModelMaxConeDegrees - but they 
+don't have to adhere to their namesake. MinCone is what the spread will be when you're not firing and 
+standing completely still, and your MaxCone is when you've either fired enough rounds before it starts to reset,
+or if you're moving. You can set your MinCone to a number higher than your MaxCone, and when you're 
+moving, it will actually be smaller spread - couple this with fAimModelConeIncreasePerShot 
+and fAimModelConeDecreasePerSec set to negative numbers, and you'll have your spread decrease with 
+each shot and return to the wider spread over time, if you've ever played Borderlands you might be familiar 
+with Hyperion guns doing just this! I have a personal edit of the Assault Rifle ("Machine Gun" we all know and 
+love) to use an aim model like this to let it benefit from sustained fire like a true LMG.  
+_______________________________________________________________________________________
+Extra post by user neptEuropean for additional information who may be useful.
+_______________________________________________________________________________________
+Very useful! Here are a few more
+bCantDrop - does what it says, the item can't be dropped. But if it's a throwable you can still throw it, go 
+figure. 
+bChargingAttack: - believe this is melee, not to do with charging up a weapon
+bChargingReload: - repeatable load. Example: laser musket
+bHoldInputToPower: - examples: JunkJet, gauss rifle I think, those laser sniper barrels you mentioned
+bNonHostile: - in theory the attack will not aggro the target, but I have not been able to get that to work
+bNonPlayable - this is called Playable on the WEAP form so it has the opposite sense here
+bNPCsUseAmmo: - excludes your current compantion (but not dismissed companions). Example: FatMan
+bRepeatableSingleFire: Railway Rifle "auto" is another example
+fFireSeconds: I suspect this is for turrets and other NPCs that fire limited bursts?
+fFullPowerSeconds - used with bHoldInputToPower, above
+fReloadSpeed  - this is a multiplier not a set value
+fSecondaryDamage - a multiplier, not a set value
+fSpeed - how this works 'is complicated' as it depends on animations, auto or not, etc. For a regular semi 
+auto weapon it is a straight multiplier to the amount of shots per second. But there are many edge cases. I 
+personally do not understand why/how it is applied to auto weapons
+iRank: - this is something to do with how prestigious/rare the weapon is. may be used by NPC system and/or 
+leveled lists. It's often ignored and not always present. 
+uNumProjectiles - for DR/ER penetration purposes the total (undivided) DMG is used. Maybe unrealistic but if
+not multi projectile weapons would be weak
+vdDamageTypeValues - working examples: all energy weapons, radiation weapons, etc. I guess 'physical' is 
+the same as the base damage of the WEAP
+By the way, damage types other than base damage miss out on various multipliers, due to internal engine 
+mechanics that can't be fixed, which is why non-base damage weapons are generally weaker, particularly 
+noticeable as you are acquire perk ranks and weapon mods. 

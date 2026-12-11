@@ -1,0 +1,110 @@
+[
+ {
+  "file": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\FalloutExport\\0001_v001\\baked_mesh.blend",
+  "images": [
+   {
+    "name": "TW | 0001_d.dds",
+    "packed": false,
+    "path": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\FalloutExport\\0001_v001\\Data\\Textures\\000UPT\\0001\\0001_d.DDS",
+    "size": [
+     1024,
+     1024
+    ],
+    "loaded": true
+   },
+   {
+    "name": "TW | 0001_n.dds",
+    "packed": false,
+    "path": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\FalloutExport\\0001_v001\\Data\\Textures\\000UPT\\0001\\0001_n.DDS",
+    "size": [
+     1024,
+     1024
+    ],
+    "loaded": true
+   },
+   {
+    "name": "TW | 0001_s.dds",
+    "packed": false,
+    "path": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\FalloutExport\\0001_v001\\Data\\Textures\\000UPT\\0001\\0001_s.DDS",
+    "size": [
+     1024,
+     1024
+    ],
+    "loaded": true
+   }
+  ],
+  "all_loaded": true
+ },
+ {
+  "file": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\LoggingTrailer\\FalloutExport\\0103_v004\\baked_mesh.blend",
+  "images": [
+   {
+    "name": "TW | 0103_d.dds",
+    "packed": false,
+    "path": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\LoggingTrailer\\FalloutExport\\0103_v004\\Data\\Textures\\000UPT\\0103\\0103_d.DDS",
+    "size": [
+     4096,
+     4096
+    ],
+    "loaded": true
+   },
+   {
+    "name": "TW | 0103_n.dds",
+    "packed": false,
+    "path": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\LoggingTrailer\\FalloutExport\\0103_v004\\Data\\Textures\\000UPT\\0103\\0103_n.DDS",
+    "size": [
+     4096,
+     4096
+    ],
+    "loaded": true
+   },
+   {
+    "name": "TW | 0103_s.dds",
+    "packed": false,
+    "path": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\LoggingTrailer\\FalloutExport\\0103_v004\\Data\\Textures\\000UPT\\0103\\0103_s.DDS",
+    "size": [
+     4096,
+     4096
+    ],
+    "loaded": true
+   }
+  ],
+  "all_loaded": true
+ },
+ {
+  "file": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\FuelTanker\\FalloutExport\\0128_v002\\baked_mesh.blend",
+  "images": [
+   {
+    "name": "TW | 0128_d.dds.001",
+    "packed": false,
+    "path": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\FuelTanker\\FalloutExport\\0128_v002\\Data\\Textures\\000UPT\\0128\\0128_d.DDS",
+    "size": [
+     2048,
+     2048
+    ],
+    "loaded": true
+   },
+   {
+    "name": "TW | 0128_n.dds",
+    "packed": false,
+    "path": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\FuelTanker\\FalloutExport\\0128_v002\\Data\\Textures\\000UPT\\0128\\0128_n.DDS",
+    "size": [
+     2048,
+     2048
+    ],
+    "loaded": true
+   },
+   {
+    "name": "TW | 0128_s.dds",
+    "packed": false,
+    "path": "E:\\000UEProjects\\Truck_PostApocalyptic_2026-11-28\\FuelTanker\\FalloutExport\\0128_v002\\Data\\Textures\\000UPT\\0128\\0128_s.DDS",
+    "size": [
+     2048,
+     2048
+    ],
+    "loaded": true
+   }
+  ],
+  "all_loaded": true
+ }
+]

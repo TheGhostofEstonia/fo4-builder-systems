@@ -1,0 +1,59 @@
+{
+  "id": "CKWBlendDemo",
+  "terrain_mode": "mesh",
+  "project": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWBlendDemo\\project.json",
+  "project_sha256": "85e5943df888b6a56864a74e713ac7e0384ed897bddf8190d5653ae65d4fd8d7",
+  "plugin": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWBlendDemo\\staging\\20261026-232041-6ae9f4\\CKWBlendDemo.esp",
+  "plugin_sha256": "b00a6b642de2e49ffe838d9f1666be02ee1ebe5890007c1eee68dbd8a1b3d939",
+  "files": {
+    "Meshes/CKWorldTools/CKWBlendDemo/Section_m1_m1.nif": {
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWBlendDemo\\builds\\20261026-232039-db6dcc\\geometry\\Data\\Meshes\\CKWorldTools\\CKWBlendDemo\\Section_m1_m1.nif",
+      "sha256": "73455e363afb725221bfb069d4a762578817b612f05c916168113b17bb88dbfe"
+    },
+    "Meshes/CKWorldTools/CKWBlendDemo/Section_m1_0.nif": {
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWBlendDemo\\builds\\20261026-232039-db6dcc\\geometry\\Data\\Meshes\\CKWorldTools\\CKWBlendDemo\\Section_m1_0.nif",
+      "sha256": "ee611fbdaf3d74fb362494429793b5c2aadc72efe387eff9bad77062f5fbe898"
+    },
+    "Meshes/CKWorldTools/CKWBlendDemo/Section_m1_1.nif": {
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWBlendDemo\\builds\\20261026-232039-db6dcc\\geometry\\Data\\Meshes\\CKWorldTools\\CKWBlendDemo\\Section_m1_1.nif",
+      "sha256": "0a331e5b140cb40e415725b751384d9ee90f78f85647b55e042dc0c592600b78"
+    },
+    "Meshes/CKWorldTools/CKWBlendDemo/Section_0_m1.nif": {
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWBlendDemo\\builds\\20261026-232039-db6dcc\\geometry\\Data\\Meshes\\CKWorldTools\\CKWBlendDemo\\Section_0_m1.nif",
+      "sha256": "89e3d9e6151540921d90c4bf91696785d54e49c5ce2a92ed953d44c7ea1afef5"
+    },
+    "Meshes/CKWorldTools/CKWBlendDemo/Section_0_0.nif": {
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWBlendDemo\\builds\\20261026-232039-db6dcc\\geometry\\Data\\Meshes\\CKWorldTools\\CKWBlendDemo\\Section_0_0.nif",
+      "sha256": "1899c219f6566fb80426cb5e09f2d277219ea8094dc447395b455266cac77f46"
+    },
+    "Meshes/CKWorldTools/CKWBlendDemo/Section_0_1.nif": {
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWBlendDemo\\builds\\20261026-232039-db6dcc\\geometry\\Data\\Meshes\\CKWorldTools\\CKWBlendDemo\\Section_0_1.nif",
+      "sha256": "ed1e2a042f2ae67c330059e1b578e0bc335b4b829d2afd6a53cd2b8a0b2842d1"
+    },
+    "Meshes/CKWorldTools/CKWBlendDemo/Section_1_m1.nif": {
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWBlendDemo\\builds\\20261026-232039-db6dcc\\geometry\\Data\\Meshes\\CKWorldTools\\CKWBlendDemo\\Section_1_m1.nif",
+      "sha256": "56f7fbf787fd89895e32a194224e71178ce9acf47dad719ed16aac6fc8c4a76e"
+    },
+    "Meshes/CKWorldTools/CKWBlendDemo/Section_1_0.nif": {
+      "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWBlendDemo\\builds\\20261026-232039-db6dcc\\geometry\\Data\\Meshes\\CKWorldTools\\CKWBlendDemo\\Section_1_0.nif",
+      "sha256": "0275d861b14ce86f05cef193e48427c3e092093271cce3ff8d81c1b5223f7cd6"
+    }
+  },
+  "world_form_id": "01000800",
+  "cells": 1,
+  "records": 8,
+  "command": "Place the STAT sections in the selected existing worldspace using placements.json",
+  "gameplay_verified": false,
+  "navmesh_generated": false,
+  "placement": "palette",
+  "inputs": {
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWBlendDemo\\builds\\20261026-232039-db6dcc\\resolved-recipe.json": "f58e4f02bcc3d1da37603c417e4a171a2e298f1af60e0aff0453b625eadbaf79",
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWBlendDemo\\builds\\20261026-232039-db6dcc\\landscape-target.png": "275ef41a337d83c0fc162fb692ee15c144cc96608d5c7ffe1bf6d5d0810a335b",
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\CKWHeightDemo.esp": "74251f6e8a5206d4c8d33797b710bee61408998227f11d40b9d14d2d97681e08"
+  },
+  "placements": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWBlendDemo\\staging\\20261026-232041-6ae9f4\\placements.json",
+  "plan": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWBlendDemo\\staging\\20261026-232041-6ae9f4\\plan.json",
+  "build_directory": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWBlendDemo\\builds\\20261026-232039-db6dcc",
+  "manifest": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWBlendDemo\\builds\\20261026-232039-db6dcc\\geometry\\terrain-manifest.json",
+  "source_blend": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\projects\\CKWBlendDemo\\builds\\20261026-232039-db6dcc\\geometry\\Terrain.blend"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "42",
+  "slug": "42_biohazard",
+  "prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. One large accurate threefold biohazard warning symbol in faded burnt orange on dirty cream enamel steel; distressed printed paint with small chips and hairline scratches; no letters. Palette: #AD673C,#CDC09C,#524E3C. Opaque full-coverage material; no transparent background. The distinctive damage or graphic is readable within the material, with ordinary matching substrate reaching image edges. ",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1f9a8-66ad-75c0-8519-1fdcc17837bc\\exec-761d9e60-7b95-4916-b5d6-dcf74ffc1788.png",
+  "saved_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials49\\artwork\\42.png",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "engine": "built-in image_gen.imagegen",
+  "native_artwork_unchanged": true,
+  "mode": "RGB",
+  "alpha_range": null,
+  "transparent_background_requested": false,
+  "review": "Recognizable distressed threefold biohazard-style warning on enamel, flat illumination. Generated emblem is an artistic variant, not standards-certified safety signage.",
+  "delivery_resolution": [
+    2048,
+    2048
+  ],
+  "resampling_required": true,
+  "sha256": "aea998d035aa8c5f75e13fa68896f20f2ff5f65d58628cf6d4f3c28aae67ce3b"
+}

@@ -1,0 +1,114 @@
+{
+  "instance": "372344-01DD84D3601FEA20",
+  "cell": "0x07000800",
+  "visit": 1,
+  "mode": [
+    "natural"
+  ],
+  "runtimeVersion": "1.2.1",
+  "installedDllSHA256": "9fe9d726c71cb5883f96c3e12f2c9d687505a11764823564a2e73009dfe0d44a",
+  "installedEspSHA256": "05735d676a273ddb6bf747bfb829b7d7e59a768e87977ed51379f82e78af2b63",
+  "evidence": "wind-driver-samples.csv",
+  "evidenceSHA256": "1c064042d5a04ca160e16396accb2ca5e4d391f866b7377e01d69a7d4b7125d6",
+  "activeSeconds": [
+    0.0,
+    94.9899
+  ],
+  "uptimeMs": [
+    83148062,
+    83243125
+  ],
+  "sampledHz": 4.576,
+  "expectedRegistration": {
+    "cherries": 16,
+    "currents": 16,
+    "gustReaches": 4,
+    "plants": 691,
+    "sprucePivots": 465,
+    "grassPivots": 99,
+    "flowerPivots": 437
+  },
+  "observedRegistration": {
+    "cherries": [
+      16
+    ],
+    "currents": [
+      16
+    ],
+    "gustReaches": [
+      4
+    ],
+    "plants": [
+      691
+    ],
+    "sprucePivots": [
+      465
+    ],
+    "grassPivots": [
+      99
+    ],
+    "flowerPivots": [
+      437
+    ]
+  },
+  "northernPlantsByType": {
+    "spruce": 155,
+    "flower": 437,
+    "grass": 99
+  },
+  "events": [
+    {
+      "event": 1,
+      "firstObservedSeconds": 7.16557,
+      "peakEnvelope": 0.999056,
+      "firstObservedBurstSeconds": 8.27364,
+      "calmAfterPeak": true
+    },
+    {
+      "event": 2,
+      "firstObservedSeconds": 42.16,
+      "peakEnvelope": 0.999978,
+      "firstObservedBurstSeconds": 43.2233,
+      "calmAfterPeak": true
+    },
+    {
+      "event": 3,
+      "firstObservedSeconds": 84.1545,
+      "peakEnvelope": 0.999997,
+      "firstObservedBurstSeconds": 85.2437,
+      "calmAfterPeak": true
+    }
+  ],
+  "onsetIntervalsSeconds": [
+    34.994,
+    41.995
+  ],
+  "expectedIntervalsSeconds": [
+    35,
+    42
+  ],
+  "peakClipTimeErrorSeconds": 0.0,
+  "burstInstancePhases": [
+    9.92
+  ],
+  "nativeUpdateMicroseconds": {
+    "samples": 436,
+    "median": 1127.5,
+    "p95": 2002.2,
+    "p99": 2264.6,
+    "max": 2404
+  },
+  "afterFirstSecondMicroseconds": {
+    "samples": 432,
+    "median": 1127.5,
+    "p95": 1987.7,
+    "p99": 2265.6,
+    "max": 2404
+  },
+  "rootsUpdatedPerSample": [
+    32,
+    727
+  ],
+  "scope": "Sampled game-thread scenery CPU through scene graph update and probe counting. Excludes GPU, frame time, logging I/O and other systems.",
+  "passed": true
+}

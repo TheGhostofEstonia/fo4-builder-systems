@@ -1,0 +1,82 @@
+{
+  "id": "72",
+  "proposal_id": 57,
+  "slug": "72_fiber_cement_roofing",
+  "material_key": "fiber_cement_roofing",
+  "material_name": "Fiber-cement Roofing",
+  "family": "ribbed",
+  "roughness_base": 0.91,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 1.2,
+  "relief_amplitude_m": 0.028,
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Continuous column corrugation fitted to artwork: 11 cycles; shallow mineral micrograin.",
+    "relief_range_m": 0.028,
+    "roughness_range": [
+      0.9100000262260437,
+      0.9350000023841858
+    ],
+    "specular_strength_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking."
+  },
+  "runtime_files": [
+    {
+      "file": "72_fiber_cement_roofing_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "713bd80581f97556f4e8fd797b2f63665faec64d77f52626cda59bd89cf88340"
+    },
+    {
+      "file": "72_fiber_cement_roofing_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "fa508556a233f344d860721ce68fc02b38367a00ae6e13830ca3f771082a0377"
+    },
+    {
+      "file": "72_fiber_cement_roofing_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "0489a159ffe286a7f682f2efe45c644c75be9af65b4cb81881aeeaccf7138307"
+    }
+  ],
+  "source_sha256": "a471329a1ab13d41cbc5e12bd3502b28b981826efb38c9fbe982c13b4ed98cf7",
+  "prompt": "Use case: photorealistic-natural. Asset type: original 2048x2048 seamless game-material BASE COLOR texture. Fullframe weathered fiber-cement roofing: evenly spaced vertical corrugated ribs with chalky gray cement, faint fibrous inclusions, dusty ocher staining, thin longitudinal erosion and small lichen flecks. Old industrial shelter material, hyperrealistic muted grounded Fallout 1 retrofuturism. Flat orthographic surface scan with ribs extending straight from top to bottom; frame filled entirely, no roof skyline, bolts, objects or perspective. Color only, uniform flat neutral illumination, no cast shadows or highlights; ribs recognizable through subtle weathering and joint traces, not dramatic lighting. Opposite edges tile; no captions, labels, border or watermark."
+}

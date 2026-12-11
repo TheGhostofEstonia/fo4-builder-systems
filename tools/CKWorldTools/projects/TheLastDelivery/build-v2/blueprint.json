@@ -1,0 +1,521 @@
+{
+  "schema": 1,
+  "plugin": "UPTLastDelivery.esp",
+  "masters": [
+    "Fallout4.esm"
+  ],
+  "quest": {
+    "editor_id": "UPTLastDelivery",
+    "title": "The Last Delivery",
+    "priority": 75,
+    "type": 7,
+    "start_game_enabled": false,
+    "run_once": true
+  },
+  "aliases": [
+    {
+      "id": 0,
+      "name": "Player",
+      "optional": false,
+      "fill": {
+        "kind": "reference",
+        "form": 20
+      }
+    }
+  ],
+  "actors": [
+    {
+      "editor_id": "UPTLDIvo",
+      "name": "Ivo Reed",
+      "local_id": 2064,
+      "alias": 1,
+      "base": 202810,
+      "anchor": 310906,
+      "offset": [
+        0,
+        384,
+        8
+      ],
+      "friendly": true
+    },
+    {
+      "editor_id": "UPTLDWard",
+      "name": "Gatekeeper Ward",
+      "local_id": 2068,
+      "alias": 2,
+      "base": 202810,
+      "anchor": 310906,
+      "offset": [
+        45,
+        -12,
+        4
+      ],
+      "friendly": true
+    }
+  ],
+  "props": [
+    {
+      "local_id": 2176,
+      "editor_id": "UPTLDTruck",
+      "type": "STAT",
+      "model": "000UPT\\GAZ51\\GAZ51_Complete.nif",
+      "bounds": [
+        -93,
+        -198,
+        0,
+        93,
+        232,
+        152
+      ],
+      "placements": [
+        {
+          "local_id": 2177,
+          "editor_id": "UPTLDTruckRef",
+          "anchor": 310906,
+          "offset": [
+            -188,
+            190,
+            5
+          ],
+          "yaw": 0
+        }
+      ]
+    },
+    {
+      "local_id": 2178,
+      "editor_id": "UPTLDManifest",
+      "type": "ACTI",
+      "model": "Props\\Clipboard.nif",
+      "bounds": [
+        -6,
+        -10,
+        -1,
+        6,
+        10,
+        2
+      ],
+      "placements": [
+        {
+          "local_id": 2179,
+          "editor_id": "UPTLDManifestRef",
+          "anchor": 310906,
+          "offset": [
+            -188,
+            306,
+            89
+          ],
+          "yaw": 14,
+          "alias": 3
+        }
+      ],
+      "name": "Read the signed manifest",
+      "start_stage": 10
+    },
+    {
+      "local_id": 2180,
+      "editor_id": "UPTLDGateBoard",
+      "type": "ACTI",
+      "model": "SetDressing\\Construction\\Sawhorse01.nif",
+      "bounds": [
+        -60,
+        -12,
+        0,
+        60,
+        12,
+        48
+      ],
+      "placements": [
+        {
+          "local_id": 2181,
+          "editor_id": "UPTLDGateRef",
+          "anchor": 310906,
+          "offset": [
+            90,
+            22,
+            0
+          ],
+          "yaw": 25,
+          "alias": 4
+        }
+      ],
+      "name": "Read the clinic delivery notice",
+      "start_stage": 5
+    },
+    {
+      "local_id": 2182,
+      "editor_id": "UPTLDCrate",
+      "type": "MISC",
+      "model": "SetDressing\\Suitcase\\Suitcase01.nif",
+      "bounds": [
+        -18,
+        -9,
+        0,
+        18,
+        9,
+        24
+      ],
+      "placements": [],
+      "name": "Sealed clinic medicine case"
+    },
+    {
+      "local_id": 2183,
+      "editor_id": "UPTLDGroundCase",
+      "type": "STAT",
+      "model": "SetDressing\\Suitcase\\Suitcase01.nif",
+      "bounds": [
+        -18,
+        -9,
+        0,
+        18,
+        9,
+        24
+      ],
+      "placements": [
+        {
+          "local_id": 2184,
+          "editor_id": "UPTLDCaseRef",
+          "anchor": 310906,
+          "offset": [
+            30,
+            390,
+            5
+          ],
+          "yaw": 30,
+          "alias": 5
+        }
+      ]
+    },
+    {
+      "local_id": 2185,
+      "editor_id": "UPTLDGlass",
+      "type": "STAT",
+      "model": "SetDressing\\FoodAndFoodWare\\BowlGlassEmptyBroken.nif",
+      "bounds": [
+        -5,
+        -5,
+        0,
+        5,
+        5,
+        5
+      ],
+      "placements": [
+        {
+          "local_id": 2186,
+          "editor_id": "UPTLDGlassA",
+          "anchor": 310906,
+          "offset": [
+            -102,
+            360,
+            4
+          ],
+          "yaw": 33
+        },
+        {
+          "local_id": 2187,
+          "editor_id": "UPTLDGlassB",
+          "anchor": 310906,
+          "offset": [
+            -66,
+            368,
+            5
+          ],
+          "yaw": 95
+        },
+        {
+          "local_id": 2188,
+          "editor_id": "UPTLDGlassC",
+          "anchor": 310906,
+          "offset": [
+            -30,
+            375,
+            5
+          ],
+          "yaw": 166
+        }
+      ]
+    },
+    {
+      "local_id": 2189,
+      "editor_id": "UPTLDKeys",
+      "type": "KEYM",
+      "model": "Props\\Key_Chain01.nif",
+      "bounds": [
+        -3,
+        -2,
+        -1,
+        3,
+        2,
+        1
+      ],
+      "placements": [],
+      "name": "GAZ-51 ignition keys"
+    },
+    {
+      "local_id": 2190,
+      "editor_id": "UPTLDCarbon",
+      "type": "MISC",
+      "model": "Props\\Clipboard.nif",
+      "bounds": [
+        -6,
+        -10,
+        -1,
+        6,
+        10,
+        2
+      ],
+      "placements": [],
+      "name": "Ivo's signed carbon copy"
+    }
+  ],
+  "properties": [
+    {
+      "name": "Driver",
+      "type": "ReferenceAlias",
+      "alias": 1
+    },
+    {
+      "name": "Keeper",
+      "type": "ReferenceAlias",
+      "alias": 2
+    },
+    {
+      "name": "GroundCase",
+      "type": "ObjectReference",
+      "form": 16779400
+    },
+    {
+      "name": "CaseItem",
+      "type": "Form",
+      "form": 16779398
+    },
+    {
+      "name": "TruckKeys",
+      "type": "Form",
+      "form": 16779405
+    },
+    {
+      "name": "Carbon",
+      "type": "Form",
+      "form": 16779406
+    }
+  ],
+  "stages": [
+    {
+      "index": 5,
+      "log": "The clinic is still waiting for its medicine.",
+      "code": "SetObjectiveDisplayed(5)\nSetActive()\nDebug.MessageBox(\"CLINIC RECEIVING: One case short. Find the blue truck. Bring me the driver's copy, even if the bed is empty. - Ward\")"
+    },
+    {
+      "index": 10,
+      "log": "Ivo signed for a complete delivery. The cargo bed is empty. A line of broken glass leads away from the truck.",
+      "code": "If IsObjectiveDisplayed(5)\n    SetObjectiveCompleted(5)\nEndIf\nDriver.GetActorRef().SetEssential(true)\nKeeper.GetActorRef().SetEssential(true)\nDriver.GetActorRef().AddItem(TruckKeys, 1, true)\nGame.GetPlayer().AddItem(Carbon, 1, true)\nSetObjectiveDisplayed(10)\nSetActive()\nDebug.MessageBox(\"Clinic run 17. Six bundles loaded. Six received. Ivo Reed signed BOTH lines. A glass seal has snapped beneath the carbon sheet; more pieces lead off the tailgate.\")"
+    },
+    {
+      "index": 30,
+      "log": "I took the remaining medicine and the carbon copy. Ward will see what Ivo signed.",
+      "code": "SetObjectiveCompleted(10)\nGroundCase.Disable()\nGame.GetPlayer().AddItem(CaseItem, 1, false)"
+    },
+    {
+      "index": 35,
+      "log": "Ward is at the receiving gate.",
+      "code": "SetObjectiveDisplayed(35)"
+    },
+    {
+      "index": 40,
+      "log": "Ivo agreed to carry the remaining medicine into town and tell Ward himself.",
+      "code": "SetObjectiveCompleted(10)\nGroundCase.Disable()\nDriver.GetActorRef().AddItem(CaseItem, 1, true)\nSetObjectiveDisplayed(40)"
+    },
+    {
+      "index": 44,
+      "log": "Ivo set the case down to rest; he asked me to clear the way and meet him at the gate.",
+      "code": "Driver.GetActorRef().MoveTo(Keeper.GetReference(), -60.0, 0.0, 0.0)\nSetStage(45)"
+    },
+    {
+      "index": 45,
+      "log": "Ivo reached the receiving gate with the last case.",
+      "code": "Actor ivo = Driver.GetActorRef()\nivo.SetRestrained(true)\nivo.MoveTo(Keeper.GetReference(), -65.0, 22.0, 0.0)\nSetObjectiveCompleted(40)\nSetObjectiveDisplayed(45)"
+    },
+    {
+      "index": 60,
+      "log": "Ward accepted the medicine and filed the signed manifest. The night shift has until dawn to settle the keys.",
+      "code": "SetObjectiveCompleted(35)\nGame.GetPlayer().RemoveItem(Carbon, 1, true, Keeper.GetReference())\nDebug.Notification(\"Ward files the carbon. 'He signed for six. I'll tell the clinic myself.'\")\nSetObjectiveDisplayed(65)\nfloat now = Utility.GetCurrentGameTime()\nfloat sunrise = Math.Floor(now) + 0.25\nIf sunrise <= now\n    sunrise += 1.0\nEndIf\nWhile Utility.GetCurrentGameTime() < sunrise\n    Utility.Wait(3.0)\nEndWhile\nSetStage(80)"
+    },
+    {
+      "index": 65,
+      "log": "Ward counted the case in front of Ivo. He admitted selling the missing bundles and signed his name again.",
+      "code": "Driver.GetActorRef().RemoveItem(CaseItem, 1, true, Keeper.GetReference())\nGame.GetPlayer().RemoveItem(Carbon, 1, true, Keeper.GetReference())\nSetObjectiveCompleted(45)\nSetObjectiveDisplayed(65)\nfloat now = Utility.GetCurrentGameTime()\nfloat sunrise = Math.Floor(now) + 0.25\nIf sunrise <= now\n    sunrise += 1.0\nEndIf\nWhile Utility.GetCurrentGameTime() < sunrise\n    Utility.Wait(3.0)\nEndWhile\nSetStage(85)"
+    },
+    {
+      "index": 80,
+      "log": "At dawn Ward took responsibility for the medicine route.",
+      "code": "Driver.GetActorRef().RemoveItem(TruckKeys, 1, true, Keeper.GetReference())\nSetObjectiveCompleted(65)\nSetObjectiveDisplayed(80)"
+    },
+    {
+      "index": 85,
+      "log": "At dawn Ivo reported to the gate for his next run.",
+      "code": "Driver.GetActorRef().MoveTo(Keeper.GetReference(), -65.0, 22.0, 0.0)\nSetObjectiveCompleted(65)\nSetObjectiveDisplayed(85)"
+    },
+    {
+      "index": 100,
+      "log": "Ward keeps the keys. From now on a second person signs every delivery.",
+      "code": "SetObjectiveCompleted(80)\nCompleteQuest()",
+      "complete": true
+    },
+    {
+      "index": 110,
+      "log": "Ivo keeps the keys. He drives the route under Ward's count and starts paying back the missing stock.",
+      "code": "Driver.GetActorRef().SetRestrained(false)\nSetObjectiveCompleted(85)\nCompleteQuest()",
+      "complete": true
+    }
+  ],
+  "objectives": [
+    {
+      "index": 5,
+      "text": "Find the signed manifest in the blue GAZ-51's empty bed",
+      "targets": [
+        3
+      ]
+    },
+    {
+      "index": 10,
+      "text": "Follow the broken glass and speak to the driver",
+      "targets": [
+        1
+      ]
+    },
+    {
+      "index": 35,
+      "text": "Give Ward the case and signed manifest at the clinic gate",
+      "targets": [
+        2
+      ]
+    },
+    {
+      "index": 40,
+      "text": "Walk with Ivo while he carries the medicine to the gate",
+      "targets": [
+        1
+      ]
+    },
+    {
+      "index": 45,
+      "text": "Hear Ivo give his account to Gatekeeper Ward",
+      "targets": [
+        2
+      ]
+    },
+    {
+      "index": 65,
+      "text": "Return to the clinic gate after the next dawn",
+      "targets": [
+        4
+      ]
+    },
+    {
+      "index": 80,
+      "text": "Ask Ward who holds the truck keys",
+      "targets": [
+        2
+      ]
+    },
+    {
+      "index": 85,
+      "text": "Ask Ivo about his next delivery",
+      "targets": [
+        1
+      ]
+    }
+  ],
+  "conversations": [
+    {
+      "id": "Ivo",
+      "alias": 1,
+      "nodes": [
+        {
+          "local_id": 2304,
+          "requires_stage": 10,
+          "title": "Ivo Reed",
+          "text": "Ivo has wrapped his cut hand in a delivery slip. “I sold two bundles three weeks ago. I signed for six so the clinic wouldn't send anyone after me. I nearly had the money to buy them back. Then the axle went.” He pushes the last case toward you. “What do I tell Ward?”",
+          "choices": [
+            {
+              "text": "Give me the case. Ward gets the signed manifest.",
+              "stage": 30
+            },
+            {
+              "text": "Pick it up. You can tell Ward yourself.",
+              "stage": 40
+            }
+          ]
+        },
+        {
+          "local_id": 2305,
+          "requires_stage": 85,
+          "title": "First run of the morning",
+          "text": "Ivo turns the truck keys over in his palm. “Ward counted out my first load herself. She'll count it again when I get back.” He opens his book to a clean page. This time there are two lines for signatures.",
+          "choices": [
+            {
+              "text": "Sign as witness.",
+              "stage": 110
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Ward",
+      "alias": 2,
+      "nodes": [
+        {
+          "local_id": 2306,
+          "requires_stage": 45,
+          "title": "The receiving gate",
+          "text": "Ivo puts the case between his boots. “Four bundles left. I sold the other two.” Ward cuts the seal and counts in silence. “Four,” she says. “The clinic gets all four. Now write down what you just told me.”",
+          "choices": [
+            {
+              "text": "Witness the handover.",
+              "stage": 65
+            }
+          ]
+        },
+        {
+          "local_id": 2307,
+          "requires_stage": 80,
+          "title": "First run of the morning",
+          "text": "Ward has threaded the GAZ keys through her belt. Ivo's name is still on the roster, under unloading. “He'll work off the shortage,” she says. “But he doesn't sign his own receipts anymore.”",
+          "choices": [
+            {
+              "text": "Countersign the clinic ledger.",
+              "stage": 100
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "escorts": [
+    {
+      "id": "WalkHome",
+      "alias": 1,
+      "destination": 310906,
+      "requires_stage": 40,
+      "stage": 45,
+      "fail_stage": 44,
+      "timeout_seconds": 150,
+      "arrival_distance": 110,
+      "speed": 0.5
+    }
+  ],
+  "deliveries": [
+    {
+      "id": "ClinicStock",
+      "player_alias": 0,
+      "recipient_alias": 2,
+      "item": 16779398,
+      "count": 1,
+      "requires_stage": 30,
+      "ready_stage": 35,
+      "stage": 60
+    }
+  ],
+  "instructions": "A small receiving gate on the Sanctuary road. Start by activating the gate notice or the manifest on the truck bed. Ward receives the last case on both routes. A physical ignition key records the final custodian."
+}

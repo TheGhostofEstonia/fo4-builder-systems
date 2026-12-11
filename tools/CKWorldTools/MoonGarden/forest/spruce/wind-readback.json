@@ -1,0 +1,162 @@
+[
+  {
+    "id": "NorwaySpruceAWind",
+    "nifSHA256": "1084a2e0019ccdd028155a5123794385b43e6a2be866f64f0b0085d6337cf0e0",
+    "staticReferenceSHA256": "1235346cdbbd60096703f9a35f7ed2f93f7986f711680d02a86b2c87f3697e85",
+    "havokPayloadSHA256": "5cfd4d78dd014b65b88962963b14ee6337172354d898bea05b002a28a66072cf",
+    "geometry": {
+      "materials\\MoonGarden\\Forest\\PiceaBark.bgsm": {
+        "triangles": 34565,
+        "packedTriangleSHA256": "50aad4c9ae529c31b1e49f364f9d0378a86f62119812ca3fe0631959caeaa785"
+      },
+      "materials\\MoonGarden\\Forest\\PiceaNeedles.bgsm": {
+        "triangles": 27340,
+        "packedTriangleSHA256": "b92e0dfe85eb1e9e7fb4d8e63674b12946f3cfecd2cd2e071ea3b106ec349921"
+      }
+    },
+    "fixedTrunk": "Trunk_Wood",
+    "drawShapes": 7,
+    "pivots": {
+      "WindSpruceLower": [
+        0.8879,
+        3.9077,
+        284.7498
+      ],
+      "WindSpruceMiddle": [
+        6.3189,
+        -1.1882,
+        598.4584
+      ],
+      "WindSpruceUpper": [
+        14.2364,
+        -1.372,
+        903.7501
+      ]
+    },
+    "needleWitness": {
+      "WindSpruceLower": {
+        "node": "WindSpruceLower_Needles",
+        "vertex": 286,
+        "meshPoint": [
+          -251.41132,
+          -169.89978,
+          -0.25919
+        ],
+        "armLengthUnits": 418.4424
+      },
+      "WindSpruceMiddle": {
+        "node": "WindSpruceMiddle_Needles",
+        "vertex": 262,
+        "meshPoint": [
+          -131.3268,
+          -161.30536,
+          402.56158
+        ],
+        "armLengthUnits": 288.0268
+      },
+      "WindSpruceUpper": {
+        "node": "WindSpruceUpper_Needles",
+        "vertex": 1361,
+        "meshPoint": [
+          -60.85867,
+          -5.69728,
+          763.06866
+        ],
+        "armLengthUnits": 159.5282
+      }
+    },
+    "sweptBounds": [
+      -360,
+      -298,
+      -68,
+      317,
+      316,
+      1060
+    ],
+    "degreesInVerifiedEnvelope": {
+      "WindSpruceLower": 3.0,
+      "WindSpruceMiddle": 4.5,
+      "WindSpruceUpper": 6.0
+    }
+  },
+  {
+    "id": "NorwaySpruceBWind",
+    "nifSHA256": "820070a850825fb13e34b0b6f6b4edea2708b1bef0948a909cb1ac245c6eb528",
+    "staticReferenceSHA256": "3b0bcf7cee4cb8549b47884120d2d4e75ab18318a50461ad4817fb6763c7ca4e",
+    "havokPayloadSHA256": "7345c03e87350d53f0c3d5866f506385adea46ab74ed5462e223b97c403930b3",
+    "geometry": {
+      "materials\\MoonGarden\\Forest\\PiceaBark.bgsm": {
+        "triangles": 19792,
+        "packedTriangleSHA256": "32a39cb795f33d186ccef9d037767a82d4dddf7493314750d926ca547972e63c"
+      },
+      "materials\\MoonGarden\\Forest\\PiceaNeedles.bgsm": {
+        "triangles": 17568,
+        "packedTriangleSHA256": "3c41fd5b97bb4ffdda150faef0df35d97585b4285363c3f94cd960ed14fc7091"
+      }
+    },
+    "fixedTrunk": "Trunk_Wood",
+    "drawShapes": 7,
+    "pivots": {
+      "WindSpruceLower": [
+        -2.8695,
+        2.9112,
+        278.7535
+      ],
+      "WindSpruceMiddle": [
+        -7.4125,
+        -3.3227,
+        494.6332
+      ],
+      "WindSpruceUpper": [
+        -15.7167,
+        -6.0753,
+        717.517
+      ]
+    },
+    "needleWitness": {
+      "WindSpruceLower": {
+        "node": "WindSpruceLower_Needles",
+        "vertex": 946,
+        "meshPoint": [
+          -73.71935,
+          200.4982,
+          122.63359
+        ],
+        "armLengthUnits": 261.5985
+      },
+      "WindSpruceMiddle": {
+        "node": "WindSpruceMiddle_Needles",
+        "vertex": 538,
+        "meshPoint": [
+          97.39903,
+          -107.55087,
+          302.96185
+        ],
+        "armLengthUnits": 242.0472
+      },
+      "WindSpruceUpper": {
+        "node": "WindSpruceUpper_Needles",
+        "vertex": 5831,
+        "meshPoint": [
+          -24.49165,
+          -13.24747,
+          854.39966
+        ],
+        "armLengthUnits": 137.351
+      }
+    },
+    "sweptBounds": [
+      -228,
+      -223,
+      -16,
+      225,
+      254,
+      871
+    ],
+    "degreesInVerifiedEnvelope": {
+      "WindSpruceLower": 3.0,
+      "WindSpruceMiddle": 4.5,
+      "WindSpruceUpper": 6.0
+    }
+  }
+]

@@ -1,0 +1,141 @@
+{
+  "id": "01",
+  "stencil_file": "01_concrete_spall.png",
+  "stencil_name": "Concrete spall",
+  "material_key": "concrete_spall",
+  "material_name": "Spalled Shelter Concrete",
+  "substrate": "aged aggregate concrete",
+  "palette": [
+    "#77746A",
+    "#B6AC92",
+    "#484A43"
+  ],
+  "description": "Brittle cement skin with irregular shallow spalls revealing angular quartz and dark basalt aggregate; dusty beige fines lodged around broken edges; no rebar.",
+  "resolution": [
+    2048,
+    2048
+  ],
+  "texture_span_m": 0.65,
+  "suggested_relief_range_m": 0.009,
+  "source_stencil_relief_m": -0.008,
+  "orientation": "Free rotation",
+  "surface_mode": "opaque",
+  "alpha_mode": "OPAQUE",
+  "alpha_threshold": 0,
+  "two_sided": false,
+  "tiling_intent": "repeatable surface; verify edges before claiming seamless",
+  "roughness_base": 0.91,
+  "roughness_range": [
+    0.74,
+    0.99
+  ],
+  "specular_base": 0.04,
+  "specular_range": [
+    0.018,
+    0.064
+  ],
+  "emittance_multiplier": 0,
+  "maps": {
+    "basecolor": {
+      "encoding": "sRGB RGB; add linear alpha for cutout",
+      "dds": "BC7_UNORM_SRGB",
+      "runtime_slot": "diffuse"
+    },
+    "normal_dx": {
+      "encoding": "linear tangent-space DirectX; +Y down",
+      "dds": "BC5_UNORM",
+      "runtime_slot": "normal"
+    },
+    "smoothspec": {
+      "encoding": "linear R=scalar specular; G=1-roughness; B unused",
+      "dds": "BC5_UNORM",
+      "runtime_slot": "smoothspec"
+    },
+    "height": {
+      "encoding": "linear normalized grayscale, preferably 16-bit PNG",
+      "role": "authoring only; not assigned to generic runtime displacement"
+    },
+    "roughness": {
+      "encoding": "linear grayscale PNG",
+      "role": "authoring; converted into smoothspec G"
+    },
+    "specular": {
+      "encoding": "linear grayscale PNG",
+      "role": "authoring; packed into smoothspec R"
+    }
+  },
+  "map_design_notes": "Separate material regions where possible. Height follows physical relief, never image brightness alone. Normal uses relief and physical span; tune subtly. Specular/roughness follow substrate and weathering, not just global grayscale. All numeric settings are artistic starting points, not measured BRDF values.",
+  "image_prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Brittle cement skin with irregular shallow spalls revealing angular quartz and dark basalt aggregate; dusty beige fines lodged around broken edges; no rebar. Palette: #77746A,#B6AC92,#484A43. Opaque full-coverage material; no transparent background. Arrange surface features to repeat naturally at all image boundaries; no central focal object. ",
+  "slug": "01_concrete_spall",
+  "opacity_mode": "OPAQUE",
+  "prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Brittle cement skin with irregular shallow spalls revealing angular quartz and dark basalt aggregate; dusty beige fines lodged around broken edges; no rebar. Palette: #77746A,#B6AC92,#484A43. Opaque full-coverage material; no transparent background. Arrange surface features to repeat naturally at all image boundaries; no central focal object. ",
+  "base_roughness": 0.91,
+  "base_specular": 0.04,
+  "relief_amplitude_m": 0.009,
+  "physical_tile_size_m": 0.65,
+  "family": "mineral",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Fine aggregate relief and locally detected recessed pores; restrained depth.",
+    "height_min_m": -0.0026976505760103464,
+    "height_max_m": 0.00017926492728292942,
+    "slope_scale": 1.0,
+    "normal_min_z": 0.3283701539039612,
+    "roughness_range": [
+      0.9050000309944153,
+      0.9500000476837158
+    ],
+    "specular_range": [
+      0.19999998807907104,
+      0.19999998807907104
+    ],
+    "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+    "alpha_coverage_at_128": 1.0,
+    "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+  },
+  "runtime_files": [
+    {
+      "file": "01_concrete_spall_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "728cdbd29f641e8447d892cec49d5c9b0eb8188da15a85c8873034a42dd77e35"
+    },
+    {
+      "file": "01_concrete_spall_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "7372cc1a850d82fb3976193de1d693705e6303cc13a6c395dc8719fe3ad821c2"
+    },
+    {
+      "file": "01_concrete_spall_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "cf11391c4cdf1f644caeb31770a3f40e363b4ebc1763b09f3dade22d8c933c6e"
+    }
+  ],
+  "source_sha256": "c2577918859ce75ead4dfefab2478b3ae4766017f3e2339665d2620d8f4a8f84"
+}

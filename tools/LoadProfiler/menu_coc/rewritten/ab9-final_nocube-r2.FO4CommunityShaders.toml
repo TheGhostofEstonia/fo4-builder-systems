@@ -1,0 +1,487 @@
+# FO4 Community Shaders settings. Uncomment a line to change it; the in-game menu writes this file.
+
+[logging]
+# Global log level: trace, debug, info, warn, error, critical, or off.
+# level = 'info'
+# Write periodic telemetry to the log.
+# telemetry = false
+# Interval between telemetry log entries in seconds.
+# telemetry_interval_seconds = 5
+# Suggested telemetry dump binding; the host's saved override takes precedence.
+# dump_hotkey = 'Ctrl+F12'
+
+[logging.channels]
+
+[shader_ownership]
+# Use custom shaders; disabling this effectively disables all features.
+# enable_shaders = true
+
+[shader_ownership.targets]
+# Off binds the game's shader for that type, including feature changes to it.
+# deferred_prepass = true
+# utility = true
+# particle = true
+# effect = true
+# blood_splatter = true
+# distant_tree = true
+# imagespace = true
+# bssky = true
+# bswater = true
+# bslighting = true
+# bsdf_light = true
+# bsdf_composite = true
+# df_tiled_lighting = true
+
+[shader_cache]
+# Play while shaders compile instead of holding Continue, Load, and New Game until they finish; shaders not yet compiled render as stock. (restart required)
+# background_compilation = false
+# Maximum disk shader cache size in MiB. (restart required)
+# max_size_mb = 4096
+
+[diagnostics]
+# Name engine passes and draws in GPU captures (RenderDoc, Nsight); adds CPU cost. (restart required)
+# frame_annotations = false
+
+[menu]
+# Feature owning the selected fullscreen debug view.
+# debug_view_feature = ''
+# Selected fullscreen debug view; empty disables it.
+# debug_view = ''
+
+[menu.debug_view_previews]
+
+[preset]
+# Identity of the selected preset.
+# active = ''
+# Apply the selected preset when the game starts. (restart required)
+# auto_load_on_boot = false
+
+[features.ScreenSpaceGI]
+# Load this feature on game startup. (restart required)
+# load = false
+# Apply this feature's effect; takes effect live.
+# enabled = true
+
+[features.ScreenSpaceGI.settings]
+# Enable indirect lighting.
+# EnableGI = true
+# Enable experimental unblurred specular indirect lighting.
+# EnableExperimentalSpecularGI = false
+# Enable Fallout 4's built-in SSAO.
+# EnableVanillaSSAO = false
+# How many directions the samples take.
+# NumSlices = 4
+# How many samples are taken in one direction.
+# NumSteps = 8
+# Indirect lighting resolution: 0 full, 1 half, 2 quarter.
+# ResolutionMode = 1
+# Minimum screen-space effect radius as a proportion of display width.
+# MinScreenRadius = 0.01
+# Ambient occlusion radius in game units.
+# AORadius = 256.0
+# Indirect lighting radius in game units.
+# GIRadius = 256.0
+# Occluder thickness in game units; affects AO only.
+# Thickness = 32.0
+# Effect fade start/end distances in game units.
+# DepthFadeRange = [40000.0, 50000.0]
+# Indirect lighting saturation.
+# GISaturation = 0.8
+# Brightens or dims further radiance samples.
+# GIDistanceCompensation = 0.0
+# Ambient occlusion power.
+# AOPower = 4.0
+# Indirect lighting source brightness.
+# GIStrength = 1.0
+# Enable temporal denoising.
+# EnableTemporalDenoiser = true
+# Enable the indirect lighting blur.
+# EnableBlur = true
+# Movement disocclusion threshold for temporal history.
+# DepthDisocclusion = 0.1
+# Normal disocclusion threshold for temporal history.
+# NormalDisocclusion = 0.1
+# Maximum accumulated temporal frames.
+# MaxAccumFrames = 16
+# Blur radius in pixels.
+# BlurRadius = 2.0
+# Blur geometry weight.
+# DistanceNormalisation = 2.0
+
+[features.SubsurfaceScattering]
+# Load this feature on game startup. (restart required)
+# load = false
+# Apply this feature's effect; takes effect live.
+# enabled = true
+
+[features.SubsurfaceScattering.settings]
+# Enable Fallout 4's character light.
+# EnableCharacterLighting = false
+# Scale of the character light's rim and fill.
+# CharacterLightingStrength = 1.0
+# Scattering method: 0 separable, 1 Burley.
+# SSMode = 1
+# Separable albedo handling: 0 pre-scatter, 1 post-scatter, 2 pre and post.
+# ScatterMode = 2
+# Base profile blur radius.
+# BaseProfileBlurRadius = 1.0
+# Base profile blur radius relative to depth.
+# BaseProfileThickness = 1.0
+# Base profile scattering strength per channel.
+# BaseProfileStrength = [0.48, 0.41, 0.28]
+# Base profile falloff per channel.
+# BaseProfileFalloff = [0.56, 0.56, 0.56]
+# Human profile blur radius.
+# HumanProfileBlurRadius = 1.0
+# Human profile blur radius relative to depth.
+# HumanProfileThickness = 1.0
+# Human profile scattering strength per channel.
+# HumanProfileStrength = [0.48, 0.41, 0.28]
+# Human profile falloff per channel.
+# HumanProfileFalloff = [1.0, 0.37, 0.3]
+# Burley samples per pixel.
+# BurleySamples = 16
+# Base profile Burley mean free path color and distance.
+# MeanFreePathBase = [0.56, 0.56, 0.56, 2.67]
+# Human profile Burley mean free path color and distance.
+# MeanFreePathHuman = [1.0, 0.37, 0.3, 2.67]
+
+[features.Skylighting]
+# Load this feature on game startup. (restart required)
+load = true
+# Apply this feature's effect; takes effect live.
+# enabled = true
+
+[features.Skylighting.settings]
+# Max Zenith Angle
+# MaxZenith = 1.5707963
+# Diffuse Min Visibility
+# MinDiffuseVisibility = 0.1
+# Specular Min Visibility
+# MinSpecularVisibility = 0.1
+# Batch Occluder Draws
+# BatchOccluders = true
+
+[features.LightLimitFix]
+# Load this feature on game startup. (restart required)
+load = true
+
+[features.LightLimitFix.settings]
+# Derive Unauthored Lights (restart required)
+# derive_unauthored_lights = false
+
+[features.DynamicCubemaps]
+# Load this feature on game startup. (restart required)
+load = true
+# Apply this feature's effect; takes effect live.
+enabled = false
+
+[features.DynamicCubemaps.settings]
+# Enable all screen-space reflections, including water.
+enabled_ssr = true
+# Blend from authored material cubemaps to dynamic reflections on environment-mapped surfaces.
+material_reflections = 0.0
+# Draw LOD land, objects and trees into the engine reflection cube that far water blends toward.
+engine_cube_lod = true
+# Engine reflection cube face size in texels; FO4 object LOD needs 1024 or more to stay stable. (restart required)
+# engine_cube_size = '1024'
+
+[features.ImageBasedLighting]
+# Load this feature on game startup. (restart required)
+# load = false
+# Apply this feature's effect; takes effect live.
+# enabled = false
+
+[features.ImageBasedLighting.settings]
+# Env IBL Scale
+# EnvIBLScale = 1.0
+# Sky IBL Scale
+# SkyIBLScale = 1.0
+# Env IBL Saturation
+# EnvIBLSaturation = 1.0
+# Sky IBL Saturation
+# SkyIBLSaturation = 1.0
+# DALC Amount
+# DALCAmount = 1.0
+# DALC Mode
+# DALCMode = 2
+# Fog Mix
+# FogAmount = 0.0
+# Preserve Fog Luminance
+# PreserveFogLuminance = false
+# Disable in loading screens
+# DisableInLoadingScreen = true
+# Authored interior probes only (restart required)
+# authored_interior_only = false
+
+[features.ImageBasedLighting.weather]
+
+[features.WaterEffects]
+# Load this feature on game startup. (restart required)
+# load = false
+# Apply this feature's effect; takes effect live.
+# enabled = true
+
+[features.UnifiedWater]
+# Load this feature on game startup. (restart required)
+# load = false
+# Apply this feature's effect; takes effect live.
+# enabled = true
+
+[features.ScreenSpaceShadows]
+# Load this feature on game startup. (restart required)
+load = true
+# Apply this feature's effect; takes effect live.
+# enabled = true
+
+[features.ScreenSpaceShadows.settings]
+# Assumed thickness of surfaces for shadow detection.
+# SurfaceThickness = 0.02
+# Depth threshold for edge detection during bilinear interpolation.
+# BilinearThreshold = 0.02
+# Contrast boost for the shadow transition.
+# ShadowContrast = 1.0
+# Resolution-adaptive shadow ray sample-count multiplier.
+# SampleCount = 1
+
+[features.TerrainShadows]
+# Load this feature on game startup. (restart required)
+# load = false
+# Apply this feature's effect; takes effect live.
+# enabled = true
+
+[features.SkySync]
+# Load this feature on game startup. (restart required)
+# load = false
+# Apply this feature's effect; takes effect live.
+# enabled = true
+
+[features.SkySync.settings]
+# Use alternate sun path
+# UseAlternateSunPath = false
+# Moon light source
+# MoonLightSource = 0
+# Sun path
+# SunPath = 0
+# Custom angle
+# CustomAngle = -35.0
+# Min Shadow Elevation
+# MinShadowElevation = 7.0
+# Shadow Transition Duration
+# ShadowTransitionDuration = 300.0
+# Dim Sunlight Under Horizon
+# DimSunlightUnderHorizon = true
+# Fade Volumetric Lighting
+# DimVolumetricLighting = true
+# Moonlight Fade Duration
+# HorizonFadeHours = 0.7
+# Horizon Fade Elevation
+# HorizonFadeElevation = 7.0
+# Effective Horizon
+# HorizonElevation = -1.0
+# New Moon Intensity
+# NewMoonIntensity = 0.05
+# Crescent Intensity
+# CrescentMoonIntensity = 0.25
+# Full Moon Intensity
+# FullMoonIntensity = 1.0
+# Disabled Worldspaces
+# DisabledWorldspaces = []
+
+[features.VolumetricShadows]
+# Load this feature on game startup. (restart required)
+# load = false
+# Apply this feature's effect; takes effect live.
+# enabled = true
+
+[features.CloudShadows]
+# Load this feature on game startup. (restart required)
+# load = false
+# Apply this feature's effect; takes effect live.
+# enabled = true
+
+[features.CloudShadows.settings]
+# Opacity
+# Opacity = 0.5
+
+[features.LODBlending]
+# Load this feature on game startup. (restart required)
+# load = false
+# Apply this feature's effect; takes effect live.
+# enabled = true
+
+[features.LODBlending.settings]
+# LOD Terrain Brightness
+# LODTerrainBrightness = 1.0
+# LOD Object Brightness
+# LODObjectBrightness = 1.0
+# LOD Terrain Gamma
+# LODTerrainGamma = 1.0
+# LOD Object Gamma
+# LODObjectGamma = 1.0
+# Disable Terrain Vertex Colors
+# DisableTerrainVertexColors = false
+
+[features.TerrainVariation]
+# Load this feature on game startup. (restart required)
+# load = false
+# Apply this feature's effect; takes effect live.
+# enabled = true
+
+[features.TerrainVariation.settings]
+# Apply to LOD Terrain
+# enableLODTerrainTilingFix = true
+# Enable Mesh Support
+# enableMeshSupport = true
+
+[features.TerrainBlending]
+# Load this feature on game startup. (restart required)
+# load = false
+# Apply this feature's effect; takes effect live.
+# enabled = true
+
+[features.ExtendedMaterials]
+# Load this feature on game startup. (restart required)
+# load = false
+# Apply this feature's effect; takes effect live.
+# enabled = true
+
+[features.ExtendedMaterials.settings]
+# Enable Parallax
+# EnableParallax = true
+# Enable Terrain Parallax
+# EnableTerrain = true
+# Enable Terrain Height Blending
+# EnableHeightBlending = true
+# Enable Shadows
+# EnableShadows = true
+# Enable Parallax Warping Fix
+# EnableParallaxWarpingFix = true
+
+[features.MotionVectorFixes]
+# Load this feature on game startup. (restart required)
+# load = false
+# Apply this feature's effect; takes effect live.
+# enabled = true
+
+[features.Upscaling]
+# Load this feature on game startup. (restart required)
+load = false
+
+[features.Upscaling.settings]
+# Method: 0 Off, 1 TAA, 2 FSR 3, 3 DLSS, 4 FSR 4; admitted providers switch at a frame boundary.
+# upscale_method = 3
+# Quality: 0 Native AA, 1 Quality, 2 Balanced, 3 Performance, 4 Ultra Performance.
+# quality_mode = 1
+# Streamline logging: 0 Off, 1 Default, 2 Verbose. (restart required)
+# streamline_log_level = 0
+# DLSS preset: 0 Default, 1 J, 2 K, 3 L, 4 M.
+# preset_dlss = 0
+# FSR sharpening strength.
+# sharpness_fsr = 0.0
+# Enable DLSS sharpening.
+# sharpness_enabled_dlss = false
+# DLSS sharpening strength.
+# sharpness_dlss = 0.0
+# Latency reduction: 0 Off, 1 On, 2 On + Boost; Boost is NVIDIA Reflex only.
+# latency_reduction = 1
+# Enable the latency backend's frame rate limit.
+# latency_fps_limit_enabled = false
+# Latency backend frame rate limit in FPS.
+# latency_fps_limit = 60.0
+# Let NVIDIA Reflex optimize pacing from PCL markers.
+# latency_use_markers = false
+
+[features.FrameGeneration]
+# Load this feature on game startup. (restart required)
+load = false
+
+[features.FrameGeneration.settings]
+# Method: 0 Off, 1 FSR 3, 2 DLSS, 3 FSR 4; admitted providers switch at a frame boundary.
+# frame_generation_method = 1
+# Allow generated frames in pause, main, loading, and Pip-Boy menus.
+# frame_generation_allow_in_menus = false
+# DLSS-G mode: 0 fixed multiplier, 1 dynamic MFG.
+# dlssg_mode = 0
+# Fixed multiplier including the real frame; requests above the runtime maximum are rejected.
+# dlssg_fixed_multiplier = 2
+# Dynamic MFG target FPS; 0 selects the SDK display target, and VSync overrides custom targets.
+# dlssg_dynamic_target_fps = 0.0
+# Keep a bounded in-memory phase trace for failure logs.
+# detailed_diagnostics = false
+
+[features.PerformanceOverlay]
+# Load this feature on game startup. (restart required)
+load = true
+
+[features.PerformanceOverlay.settings]
+# Show in Overlay
+# ShowInOverlay = true
+# Show Draw Calls
+# ShowDrawCalls = true
+# Show CS Render Passes
+# ShowCSPasses = true
+# Show VRAM Usage
+# ShowVRAM = true
+# Show FPS Counter
+# ShowFPS = true
+# Show Pre-FG Frametime Graph
+# ShowPreFGFrameTimeGraph = true
+# Show Post-FG Frametime Graph
+# ShowPostFGFrameTimeGraph = true
+# FPS Smoothing
+# UpdateInterval = 0.5
+# Frame History Size
+# FrameHistorySize = 600
+# Text Size
+# TextSize = 1.0
+# Background Opacity
+# BackgroundOpacity = 0.5
+# Show Border
+# ShowBorder = true
+# Suggested overlay toggle binding; the host's saved override takes precedence.
+# toggle_hotkey = 'F10'
+
+[features.RenderDoc]
+# Load this feature on game startup. (restart required)
+load = false
+
+[features.RenderDoc.settings]
+# Path to renderdoc.dll; empty uses the registered RenderDoc installation, then %ProgramFiles%\RenderDoc\renderdoc.dll. (restart required)
+dll_path = 'C:\Users\taavi\Tools\RenderDoc_1.47_64\renderdoc.dll'
+# Capture folder; empty uses captures beside the F4SE log, with environment variables expanded.
+capture_folder = 'D:\SteamLibrary\steamapps\common\Fallout 4\Tools\CKWorldTools\lighting_lab\runs\renderdoc-captures'
+# Consecutive frames per capture; 1 uses a normal capture, higher counts use multi-frame capture.
+# 'Capture Frame Count' = 1
+# Capture API: engine_d3d11 or temporal_d3d12.
+# capture_target = 'engine_d3d11'
+# Suggested capture binding; the host's saved override takes precedence.
+# capture_hotkey = 'F11'
+# Alternate capture binding using the same configured frame count; the host's saved override takes precedence.
+# multi_capture_hotkey = 'Shift+F11'
+
+[features.RemoteControl]
+# Load this feature on game startup. (restart required)
+load = true
+# Apply this feature's effect; takes effect live.
+# enabled = true
+
+[features.CSEditor]
+# Load this feature on game startup. (restart required)
+load = true
+
+[features.SurfaceInspection]
+# Load this feature on game startup. (restart required)
+load = true
+# Apply this feature's effect; takes effect live.
+enabled = true
+
+[features.VisibilityPresets]
+# Load this feature on game startup. (restart required)
+load = true
+# Apply this feature's effect; takes effect live.
+enabled = true
+
+[features.VisibilityPresets.settings]
+# Validation only: probe or enforce_test. Production acceptance is incomplete. (restart required)
+mode = 'enforce_test'

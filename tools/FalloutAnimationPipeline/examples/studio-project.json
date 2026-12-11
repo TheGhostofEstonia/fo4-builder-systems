@@ -1,0 +1,19 @@
+{
+  "source": "HandWave.fbx",
+  "output": "../exports/StudioHandWave.hkx",
+  "profile": "human_third",
+  "motion": "in_place",
+  "retarget": true,
+  "overwrite": true,
+  "loop": true,
+  "preview": true,
+  "preview_body": "male",
+  "npc": {
+    "source_plugin": "../../../Data/FAPAnimationLab.esp",
+    "form_id": "01000801",
+    "identifier": "StudioHandWave",
+    "repeat": true,
+    "gap": 1,
+    "delay": 2
+  }
+}

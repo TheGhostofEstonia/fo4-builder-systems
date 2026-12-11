@@ -1,0 +1,47 @@
+{
+  "id": "42",
+  "variant": "42_v2",
+  "slug": "42_biohazard",
+  "prompt": "Use case: precise-object-edit. Edit the supplied square worn biohazard enamel texture. Make exactly one small local correction: remove the solid burnt-orange circular disk at the very center of the biohazard symbol and replace that disk with the same unpainted dirty cream enamel texture as its immediately surrounding circular cream gap. The center must be a cream circular negative space, as in a biohazard mark, not an orange filled disk. Preserve every surrounding orange horn and arc, their geometry and position, the warm cream surface, all existing scratches, rust, cracks, chips, muted colors, flat illumination, and square composition. Do not change any other part of the image; do not add a new ring, text, lighting, glow, border, or transparency. Keep fully opaque base-color material artwork. Retain the fine worn enamel grain through the corrected cream circle.",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1f9a8-66ad-75c0-8519-1fdcc17837bc\\exec-ae71e94e-cacb-4a40-bdb9-8963663acdc9.png",
+  "saved_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials49\\artwork\\42_v2.png",
+  "input_image": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials49\\artwork\\42_v1.png",
+  "engine": "built-in image_gen.imagegen",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "native_artwork_unchanged": true,
+  "delivery_resolution": [
+    2048,
+    2048
+  ],
+  "resampling_required": true,
+  "mode": "RGB",
+  "transparent_background_requested": false,
+  "review": "Targeted center correction succeeded: orange center disk replaced by cream negative-space circle. Surrounding orange horns/arcs, distress and surface identity retained; slight global color/detail drift from generative edit.",
+  "sha256": "14641be6092ed28fa8e48322a02eec9fb518001c4543267202243975e4350f39",
+  "original_generation": {
+    "id": "42",
+    "slug": "42_biohazard",
+    "prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. One large accurate threefold biohazard warning symbol in faded burnt orange on dirty cream enamel steel; distressed printed paint with small chips and hairline scratches; no letters. Palette: #AD673C,#CDC09C,#524E3C. Opaque full-coverage material; no transparent background. The distinctive damage or graphic is readable within the material, with ordinary matching substrate reaching image edges. ",
+    "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1f9a8-66ad-75c0-8519-1fdcc17837bc\\exec-761d9e60-7b95-4916-b5d6-dcf74ffc1788.png",
+    "saved_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials49\\artwork\\42.png",
+    "native_dimensions": [
+      1254,
+      1254
+    ],
+    "engine": "built-in image_gen.imagegen",
+    "native_artwork_unchanged": true,
+    "mode": "RGB",
+    "alpha_range": null,
+    "transparent_background_requested": false,
+    "review": "Recognizable distressed threefold biohazard-style warning on enamel, flat illumination. Generated emblem is an artistic variant, not standards-certified safety signage.",
+    "delivery_resolution": [
+      2048,
+      2048
+    ],
+    "resampling_required": true,
+    "sha256": "aea998d035aa8c5f75e13fa68896f20f2ff5f65d58628cf6d4f3c28aae67ce3b"
+  }
+}

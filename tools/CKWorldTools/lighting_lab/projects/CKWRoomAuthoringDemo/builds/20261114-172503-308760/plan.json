@@ -1,0 +1,785 @@
+{
+  "schema": 1,
+  "id": "CKWRoomAuthoringDemo",
+  "build": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\lighting_lab\\projects\\CKWRoomAuthoringDemo\\builds\\20261114-172503-308760",
+  "game": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4",
+  "source": {
+    "path": "C:\\Users\\taavi\\source\\fo4-roadmap-work\\authoring-demo.json",
+    "sha256": "222a99a1c7f5c41ffd1ef495d0f7eae0edb0e037f41a426b732b540a3a1be2c7",
+    "size": 882
+  },
+  "master": {
+    "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Fallout4.esm",
+    "sha256": "a3fa1e66d75f80f33f864bf471d25b27f48c1cdbb97acb55c4df83b64ccee1d9",
+    "size": 330776576
+  },
+  "files": {
+    "CKWRoomAuthoringDemo.esp": "2f8ca8a2358febbabd3acfcd74a9c4821611a5b59d12b3acdbd115315130b1af",
+    "Scripts/CKWRoomAuthoringDemoFixtureSwitch.pex": "d58dc1e6da94b32cf2ceee99f1195779d875beb7d171806f87a6497cb28c5276",
+    "Scripts/CKWRoomAuthoringDemoLightCue.pex": "d415755ec7805d5de4c8ebf20892cbfb9f9c8e6219db876de362c2b6243455f0",
+    "Scripts/Source/User/CKWRoomAuthoringDemoFixtureSwitch.psc": "d9897950172ea20b4a00b5d9515c4f2e4b9a1b01ba25eb27f6b6e63971fca6da",
+    "Scripts/Source/User/CKWRoomAuthoringDemoLightCue.psc": "30da8b888b3d220dedaf3dd164cdc44655524ebdc3386b2fa812efd62c4cb1b6",
+    "Meshes/CKWorldTools/LightingProjects/CKWRoomAuthoringDemo/Fill.nif": "badd1714e3b1d5f6e990cf22e0321d8b7f80517315144cec0c597282891b0542",
+    "Meshes/CKWorldTools/LightingProjects/CKWRoomAuthoringDemo/Key.nif": "6e3557a0c1a2bc8a1a7ead2fa9dbcc4aa7e7de804787d3fefb7beae7f7c946fb",
+    "Materials/CKWorldTools/LightingProjects/CKWRoomAuthoringDemo/Fill.bgsm": "9601248f2c91dd36d665964f0212e9b0e31ee01027f4d6a919dd04d364435a86",
+    "Materials/CKWorldTools/LightingProjects/CKWRoomAuthoringDemo/Key.bgsm": "a853f4e0324fafbbd4e98fe8af2b36811f33924c2977434c63420945921b216d"
+  },
+  "external_dependencies": {
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\CKWorldTools\\CKWLightingLab\\Matte.nif": "042a017719a88ba28aea54e0790398161c4d5e4f3df234a2ea8cafc99d36024a",
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\CKWorldTools\\CKWLightingLab\\Emissive.nif": "e70ca995dfd9e9779111182ece6cce93fcfbe930abd308215ff8ba19897b5574",
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\CKWorldTools\\CKWLightingLab\\Matte_d.dds": "c963fc1fd338f76535060c852f25cf9d3c2846348e5f3acd70cb6975424b2dc6",
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\CKWorldTools\\CKWLightingLab\\Matte_n.dds": "9dbc7054a9232ea7df2767dcfce1f3868d1eca31d3a2008048b1dfd6e4469904",
+    "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Textures\\CKWorldTools\\CKWLightingLab\\Matte_s.dds": "67484d1c728d578f6a3e746b7c7d16dbca2f2fc077b4590bf9e1e4d77f8c75ae"
+  },
+  "placements": [
+    {
+      "id": "01000801",
+      "base": "00000032",
+      "tag": "Arrival",
+      "position": [
+        0,
+        -650,
+        16
+      ]
+    },
+    {
+      "id": "01000802",
+      "base": "000491C5",
+      "tag": "Floor1",
+      "position": [
+        -768,
+        -768,
+        0
+      ]
+    },
+    {
+      "id": "01000803",
+      "base": "000491C5",
+      "tag": "Ceiling2",
+      "position": [
+        -768,
+        -768,
+        224
+      ]
+    },
+    {
+      "id": "01000804",
+      "base": "000491C5",
+      "tag": "Floor3",
+      "position": [
+        -768,
+        -256,
+        0
+      ]
+    },
+    {
+      "id": "01000805",
+      "base": "000491C5",
+      "tag": "Ceiling4",
+      "position": [
+        -768,
+        -256,
+        224
+      ]
+    },
+    {
+      "id": "01000806",
+      "base": "000491C5",
+      "tag": "Floor5",
+      "position": [
+        -768,
+        256,
+        0
+      ]
+    },
+    {
+      "id": "01000807",
+      "base": "000491C5",
+      "tag": "Ceiling6",
+      "position": [
+        -768,
+        256,
+        224
+      ]
+    },
+    {
+      "id": "01000808",
+      "base": "000491C5",
+      "tag": "Floor7",
+      "position": [
+        -768,
+        768,
+        0
+      ]
+    },
+    {
+      "id": "01000809",
+      "base": "000491C5",
+      "tag": "Ceiling8",
+      "position": [
+        -768,
+        768,
+        224
+      ]
+    },
+    {
+      "id": "0100080A",
+      "base": "000491C5",
+      "tag": "Floor9",
+      "position": [
+        -256,
+        -768,
+        0
+      ]
+    },
+    {
+      "id": "0100080B",
+      "base": "000491C5",
+      "tag": "Ceiling10",
+      "position": [
+        -256,
+        -768,
+        224
+      ]
+    },
+    {
+      "id": "0100080C",
+      "base": "000491C5",
+      "tag": "Floor11",
+      "position": [
+        -256,
+        -256,
+        0
+      ]
+    },
+    {
+      "id": "0100080D",
+      "base": "000491C5",
+      "tag": "Ceiling12",
+      "position": [
+        -256,
+        -256,
+        224
+      ]
+    },
+    {
+      "id": "0100080E",
+      "base": "000491C5",
+      "tag": "Floor13",
+      "position": [
+        -256,
+        256,
+        0
+      ]
+    },
+    {
+      "id": "0100080F",
+      "base": "000491C5",
+      "tag": "Ceiling14",
+      "position": [
+        -256,
+        256,
+        224
+      ]
+    },
+    {
+      "id": "01000810",
+      "base": "000491C5",
+      "tag": "Floor15",
+      "position": [
+        -256,
+        768,
+        0
+      ]
+    },
+    {
+      "id": "01000811",
+      "base": "000491C5",
+      "tag": "Ceiling16",
+      "position": [
+        -256,
+        768,
+        224
+      ]
+    },
+    {
+      "id": "01000812",
+      "base": "000491C5",
+      "tag": "Floor17",
+      "position": [
+        256,
+        -768,
+        0
+      ]
+    },
+    {
+      "id": "01000813",
+      "base": "000491C5",
+      "tag": "Ceiling18",
+      "position": [
+        256,
+        -768,
+        224
+      ]
+    },
+    {
+      "id": "01000814",
+      "base": "000491C5",
+      "tag": "Floor19",
+      "position": [
+        256,
+        -256,
+        0
+      ]
+    },
+    {
+      "id": "01000815",
+      "base": "000491C5",
+      "tag": "Ceiling20",
+      "position": [
+        256,
+        -256,
+        224
+      ]
+    },
+    {
+      "id": "01000816",
+      "base": "000491C5",
+      "tag": "Floor21",
+      "position": [
+        256,
+        256,
+        0
+      ]
+    },
+    {
+      "id": "01000817",
+      "base": "000491C5",
+      "tag": "Ceiling22",
+      "position": [
+        256,
+        256,
+        224
+      ]
+    },
+    {
+      "id": "01000818",
+      "base": "000491C5",
+      "tag": "Floor23",
+      "position": [
+        256,
+        768,
+        0
+      ]
+    },
+    {
+      "id": "01000819",
+      "base": "000491C5",
+      "tag": "Ceiling24",
+      "position": [
+        256,
+        768,
+        224
+      ]
+    },
+    {
+      "id": "0100081A",
+      "base": "000491C5",
+      "tag": "Floor25",
+      "position": [
+        768,
+        -768,
+        0
+      ]
+    },
+    {
+      "id": "0100081B",
+      "base": "000491C5",
+      "tag": "Ceiling26",
+      "position": [
+        768,
+        -768,
+        224
+      ]
+    },
+    {
+      "id": "0100081C",
+      "base": "000491C5",
+      "tag": "Floor27",
+      "position": [
+        768,
+        -256,
+        0
+      ]
+    },
+    {
+      "id": "0100081D",
+      "base": "000491C5",
+      "tag": "Ceiling28",
+      "position": [
+        768,
+        -256,
+        224
+      ]
+    },
+    {
+      "id": "0100081E",
+      "base": "000491C5",
+      "tag": "Floor29",
+      "position": [
+        768,
+        256,
+        0
+      ]
+    },
+    {
+      "id": "0100081F",
+      "base": "000491C5",
+      "tag": "Ceiling30",
+      "position": [
+        768,
+        256,
+        224
+      ]
+    },
+    {
+      "id": "01000820",
+      "base": "000491C5",
+      "tag": "Floor31",
+      "position": [
+        768,
+        768,
+        0
+      ]
+    },
+    {
+      "id": "01000821",
+      "base": "000491C5",
+      "tag": "Ceiling32",
+      "position": [
+        768,
+        768,
+        224
+      ]
+    },
+    {
+      "id": "01000822",
+      "base": "0004A5C1",
+      "tag": "N33",
+      "position": [
+        -896,
+        928,
+        0
+      ]
+    },
+    {
+      "id": "01000823",
+      "base": "0004A5C1",
+      "tag": "S34",
+      "position": [
+        -896,
+        -928,
+        0
+      ]
+    },
+    {
+      "id": "01000824",
+      "base": "0004A5C1",
+      "tag": "E35",
+      "position": [
+        928,
+        -896,
+        0
+      ]
+    },
+    {
+      "id": "01000825",
+      "base": "0004A5C1",
+      "tag": "W36",
+      "position": [
+        -928,
+        -896,
+        0
+      ]
+    },
+    {
+      "id": "01000826",
+      "base": "0004A5C1",
+      "tag": "N37",
+      "position": [
+        -640,
+        928,
+        0
+      ]
+    },
+    {
+      "id": "01000827",
+      "base": "0004A5C1",
+      "tag": "S38",
+      "position": [
+        -640,
+        -928,
+        0
+      ]
+    },
+    {
+      "id": "01000828",
+      "base": "0004A5C1",
+      "tag": "E39",
+      "position": [
+        928,
+        -640,
+        0
+      ]
+    },
+    {
+      "id": "01000829",
+      "base": "0004A5C1",
+      "tag": "W40",
+      "position": [
+        -928,
+        -640,
+        0
+      ]
+    },
+    {
+      "id": "0100082A",
+      "base": "0004A5C1",
+      "tag": "N41",
+      "position": [
+        -384,
+        928,
+        0
+      ]
+    },
+    {
+      "id": "0100082B",
+      "base": "0004A5C1",
+      "tag": "S42",
+      "position": [
+        -384,
+        -928,
+        0
+      ]
+    },
+    {
+      "id": "0100082C",
+      "base": "0004A5C1",
+      "tag": "E43",
+      "position": [
+        928,
+        -384,
+        0
+      ]
+    },
+    {
+      "id": "0100082D",
+      "base": "0004A5C1",
+      "tag": "W44",
+      "position": [
+        -928,
+        -384,
+        0
+      ]
+    },
+    {
+      "id": "0100082E",
+      "base": "0004A5C1",
+      "tag": "N45",
+      "position": [
+        -128,
+        928,
+        0
+      ]
+    },
+    {
+      "id": "0100082F",
+      "base": "0004A5C1",
+      "tag": "S46",
+      "position": [
+        -128,
+        -928,
+        0
+      ]
+    },
+    {
+      "id": "01000830",
+      "base": "0004A5C1",
+      "tag": "E47",
+      "position": [
+        928,
+        -128,
+        0
+      ]
+    },
+    {
+      "id": "01000831",
+      "base": "0004A5C1",
+      "tag": "W48",
+      "position": [
+        -928,
+        -128,
+        0
+      ]
+    },
+    {
+      "id": "01000832",
+      "base": "0004A5C1",
+      "tag": "N49",
+      "position": [
+        128,
+        928,
+        0
+      ]
+    },
+    {
+      "id": "01000833",
+      "base": "0004A5C1",
+      "tag": "S50",
+      "position": [
+        128,
+        -928,
+        0
+      ]
+    },
+    {
+      "id": "01000834",
+      "base": "0004A5C1",
+      "tag": "E51",
+      "position": [
+        928,
+        128,
+        0
+      ]
+    },
+    {
+      "id": "01000835",
+      "base": "0004A5C1",
+      "tag": "W52",
+      "position": [
+        -928,
+        128,
+        0
+      ]
+    },
+    {
+      "id": "01000836",
+      "base": "0004A5C1",
+      "tag": "N53",
+      "position": [
+        384,
+        928,
+        0
+      ]
+    },
+    {
+      "id": "01000837",
+      "base": "0004A5C1",
+      "tag": "S54",
+      "position": [
+        384,
+        -928,
+        0
+      ]
+    },
+    {
+      "id": "01000838",
+      "base": "0004A5C1",
+      "tag": "E55",
+      "position": [
+        928,
+        384,
+        0
+      ]
+    },
+    {
+      "id": "01000839",
+      "base": "0004A5C1",
+      "tag": "W56",
+      "position": [
+        -928,
+        384,
+        0
+      ]
+    },
+    {
+      "id": "0100083A",
+      "base": "0004A5C1",
+      "tag": "N57",
+      "position": [
+        640,
+        928,
+        0
+      ]
+    },
+    {
+      "id": "0100083B",
+      "base": "0004A5C1",
+      "tag": "S58",
+      "position": [
+        640,
+        -928,
+        0
+      ]
+    },
+    {
+      "id": "0100083C",
+      "base": "0004A5C1",
+      "tag": "E59",
+      "position": [
+        928,
+        640,
+        0
+      ]
+    },
+    {
+      "id": "0100083D",
+      "base": "0004A5C1",
+      "tag": "W60",
+      "position": [
+        -928,
+        640,
+        0
+      ]
+    },
+    {
+      "id": "0100083E",
+      "base": "0004A5C1",
+      "tag": "N61",
+      "position": [
+        896,
+        928,
+        0
+      ]
+    },
+    {
+      "id": "0100083F",
+      "base": "0004A5C1",
+      "tag": "S62",
+      "position": [
+        896,
+        -928,
+        0
+      ]
+    },
+    {
+      "id": "01000840",
+      "base": "0004A5C1",
+      "tag": "E63",
+      "position": [
+        928,
+        896,
+        0
+      ]
+    },
+    {
+      "id": "01000841",
+      "base": "0004A5C1",
+      "tag": "W64",
+      "position": [
+        -928,
+        896,
+        0
+      ]
+    },
+    {
+      "id": "01000845",
+      "base": "01000842",
+      "tag": "KeyLightRef",
+      "position": [
+        0,
+        100,
+        170
+      ]
+    },
+    {
+      "id": "01000846",
+      "base": "01000843",
+      "tag": "KeyEmitterRef",
+      "position": [
+        0,
+        135,
+        20
+      ]
+    },
+    {
+      "id": "01000847",
+      "base": "01000844",
+      "tag": "KeyHousingRef",
+      "position": [
+        0,
+        136,
+        20
+      ]
+    },
+    {
+      "id": "01000849",
+      "base": "01000848",
+      "tag": "KeySwitchRef",
+      "position": [
+        120,
+        130,
+        20
+      ]
+    },
+    {
+      "id": "0100084D",
+      "base": "0100084A",
+      "tag": "FillLightRef",
+      "position": [
+        -500,
+        100,
+        170
+      ]
+    },
+    {
+      "id": "0100084E",
+      "base": "0100084B",
+      "tag": "FillEmitterRef",
+      "position": [
+        -500,
+        135,
+        20
+      ]
+    },
+    {
+      "id": "0100084F",
+      "base": "0100084C",
+      "tag": "FillHousingRef",
+      "position": [
+        -500,
+        136,
+        20
+      ]
+    },
+    {
+      "id": "01000851",
+      "base": "01000850",
+      "tag": "FillSwitchRef",
+      "position": [
+        -380,
+        130,
+        20
+      ]
+    },
+    {
+      "id": "01000853",
+      "base": "01000852",
+      "tag": "CueControllerRef",
+      "position": [
+        0,
+        -300,
+        20
+      ]
+    }
+  ],
+  "coc": "coc CKWRoomAuthoringDemo",
+  "native_record_readback": true,
+  "papyrus_compiled": true,
+  "gameplay_verified": false,
+  "limits": [
+    "Small diagnostic room; no PreVis or navmesh.",
+    "Standalone project undo is separate from native CK document undo.",
+    "Emission and companion lights share authored RGB; exposure/physical brightness still need art calibration."
+  ]
+}

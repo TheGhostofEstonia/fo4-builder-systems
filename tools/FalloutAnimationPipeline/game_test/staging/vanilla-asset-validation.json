@@ -1,0 +1,15 @@
+{
+  "needed": [
+    "meshes/actors/character/behaviors/raiderrootbehavior.hkx",
+    "meshes/interiors/vault/floors/vltfloorbig01.nif",
+    "meshes/interiors/vault/smroomresidence/vltrmreswallfree01.nif",
+    "meshes/markercocheading.nif"
+  ],
+  "found": {
+    "meshes/actors/character/behaviors/raiderrootbehavior.hkx": "Data\\Fallout4 - Animations.ba2",
+    "meshes/markercocheading.nif": "Data\\Fallout4 - Meshes.ba2",
+    "meshes/interiors/vault/floors/vltfloorbig01.nif": "Data\\Fallout4 - Meshes.ba2",
+    "meshes/interiors/vault/smroomresidence/vltrmreswallfree01.nif": "Data\\Fallout4 - Meshes.ba2"
+  },
+  "missing": []
+}

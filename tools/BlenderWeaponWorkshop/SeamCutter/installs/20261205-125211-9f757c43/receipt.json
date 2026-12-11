@@ -1,0 +1,24 @@
+{
+  "label": "M-7 Seam Cutter",
+  "state": "installed",
+  "files": [
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\UPTW_M7SeamCutter.esp",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\SeamCutter\\installs\\20261205-125211-9f757c43\\0.before",
+      "before_sha256": "d51a06bd03c770d6f49b97b0a11b67f5534039ca2de141f2b3a8d7a1fe055381",
+      "after_sha256": "4878d930e5c7f4bab20fda5b8b92c34c4a9d823c643c280bf2bee59a7f0ad6cf"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\weapons\\M7SeamCutter\\CutterBronzeJacket.nif",
+      "before": null,
+      "before_sha256": null,
+      "after_sha256": "0fc8374b423d69931892763200e4d3b86fc85e2d23d885c8225c933c3e74dccd"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\F4SE\\Plugins\\M7SeamCutter.dll",
+      "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderWeaponWorkshop\\SeamCutter\\installs\\20261205-125211-9f757c43\\2.before",
+      "before_sha256": "5952cd61576322288ac8417aafe80207edb6bc028d42a9efafceeeef1feda08e",
+      "after_sha256": "345443310ad536e0ab88430a62bf98a6400c1464d11906a5a612653045d42419"
+    }
+  ]
+}

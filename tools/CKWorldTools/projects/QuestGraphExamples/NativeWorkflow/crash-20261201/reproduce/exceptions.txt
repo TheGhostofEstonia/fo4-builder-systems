@@ -1,0 +1,436 @@
+====================================================================================================
+2026-12-01 13:52:13.641  thread 82100  first chance  code C0000005 ACCESS_VIOLATION  flags 0
+at Fallout4.exe+10F4B87
+  read address FFFFFFFFFFFFFFFF
+  rax 000001C0833621D0  rcx 000001C682F25390  rdx 00000089D3C0EB00  rbx 0000000000000000
+  rsp 00000089D3C0E470  rbp 00000089D3C0E5A0  rsi 00000089D3C0EB78  rdi 000001C48399F290
+  r8  0000000082F25385  r9  00000089D3C0F050  r10 0000000000000000  r11 00000089D3C0EB20
+  r12 000001CC810E99E4  r13 0000025973E393D0  r14 0000000000000000  r15 00000089D3C0F050
+  rip 00007FF68FE54B87
+registers that point into modules:
+bytes at rip-16: 06 76 08 a8 01 75 04 32 db eb 02 b3 01 48 8b 01 ff 50 08 f6 db 8b c8 48 8b 5c 24 20 1b c0 83 e0 0a 03 c1 48 83 c4 28 c3 cc 48 83 79 30 00 0f 95
+stack walk (leaf first):
+   0 Fallout4.exe+10F4B87
+   1 Fallout4.exe+214B2F3
+   2 Fallout4.exe+214B1D7
+   3 Fallout4.exe+2141A9D
+   4 Fallout4.exe+2118608
+   5 Fallout4.exe+10EA65C
+   6 Fallout4.exe+10EB7FC
+   7 Fallout4.exe+D91449
+   8 Fallout4.exe+D573BD
+   9 Fallout4.exe+C3B005
+  10 Fallout4.exe+168932A
+  11 Fallout4.exe+168983B
+  12 Fallout4.exe+1687D49
+  13 Fallout4.exe+166536D
+  14 KERNEL32.DLL+2DDA7  BaseThreadInitThunk+0x17
+  15 ntdll.dll+C9C5C  RtlUserThreadStart+0x2C
+stack scan (module addresses on the stack, rsp upward, first 96):
+  [rsp+0028] Fallout4.exe+214B2F3
+  [rsp+0048] Fallout4.exe+3E5DAA0
+  [rsp+0078] Fallout4.exe+2140F8E
+  [rsp+0088] Fallout4.exe+20EB061
+  [rsp+0098] Fallout4.exe+3E5DAA0
+  [rsp+00A8] Fallout4.exe+167D4BD
+  [rsp+00B8] Fallout4.exe+214C595
+  [rsp+00C8] Fallout4.exe+20FADBA
+  [rsp+00D8] Fallout4.exe+20EB061
+  [rsp+00F8] Addictol.dll+1106BA  Addictol::detail::BSStringPool__Entry__Release+0xA  [D:\a\Addictol\Addictol\source\Addictol\Source\Modules\AdModuleStringPoolRelease.cpp:20]
+  [rsp+0108] Fallout4.exe+214C63C
+  [rsp+0138] Addictol.dll+20BD5F  voltek::memory_manager::memory_manager::alloc+0x42F  [D:\a\Addictol\Addictol\source\Depends\vmm\source\vmmmain.cpp:274]
+  [rsp+0188] Fallout4.exe+214C469
+  [rsp+01C8] Addictol.dll+16BD22  Addictol::ProxyHeap<Addictol::Heaps::Voltek>::malloc+0x22  [D:\a\Addictol\Addictol\source\Addictol\Include\Memory\AdAllocator.h:77]
+  [rsp+01E8] Fallout4.exe+213A1B8
+  [rsp+01F8] Fallout4.exe+3E5DAA0
+  [rsp+0208] Addictol.dll+168E76  Addictol::MemoryManager<Addictol::ProxyHeap<Addictol::Heaps::Voltek> >::Alloc+0x46  [D:\a\Addictol\Addictol\source\Addictol\Source\Modules\AdModuleMemoryManager.cpp:217]
+  [rsp+0238] Fallout4.exe+20EB061
+  [rsp+0268] Fallout4.exe+20ED0FF
+  [rsp+0288] Fallout4.exe+20FADBA
+  [rsp+02C8] Fallout4.exe+214C469
+  [rsp+02F8] Fallout4.exe+20F8CDA
+  [rsp+0320] Fallout4.exe+24796A0
+  [rsp+0368] Fallout4.exe+167D4BD
+  [rsp+0378] Fallout4.exe+20FABA9
+  [rsp+0388] Fallout4.exe+10F4B8A
+  [rsp+03B8] Addictol.dll+1106BA  Addictol::detail::BSStringPool__Entry__Release+0xA  [D:\a\Addictol\Addictol\source\Addictol\Source\Modules\AdModuleStringPoolRelease.cpp:20]
+  [rsp+03E8] Fallout4.exe+2125528
+  [rsp+04A8] Fallout4.exe+10F4B8A
+  [rsp+04B8] Fallout4.exe+20ECC74
+  [rsp+04C8] Fallout4.exe+167D4BD
+  [rsp+04D8] Fallout4.exe+20EB061
+  [rsp+04E8] Fallout4.exe+20ED190
+  [rsp+0508] Fallout4.exe+20ED0FF
+  [rsp+0528] Fallout4.exe+20EABD0
+  [rsp+0538] Fallout4.exe+20EDE31
+  [rsp+0568] Fallout4.exe+214AF29
+  [rsp+0598] Fallout4.exe+10F4B8A
+  [rsp+05B8] Fallout4.exe+2151FEA
+  [rsp+05C8] Fallout4.exe+20ECBF6
+  [rsp+05F8] Fallout4.exe+2142791
+  [rsp+0638] Fallout4.exe+10F4B8A
+  [rsp+0668] Fallout4.exe+20ECBF6
+  [rsp+06C8] Fallout4.exe+214B1D7
+  [rsp+0728] Fallout4.exe+2127C13
+  [rsp+0758] Fallout4.exe+2126741
+  [rsp+0788] Addictol.dll+20BD5F  voltek::memory_manager::memory_manager::alloc+0x42F  [D:\a\Addictol\Addictol\source\Depends\vmm\source\vmmmain.cpp:274]
+  [rsp+07C8] Fallout4.exe+C566A3
+  [rsp+0808] Fallout4.exe+2108EB8
+  [rsp+0818] Addictol.dll+16BD22  Addictol::ProxyHeap<Addictol::Heaps::Voltek>::malloc+0x22  [D:\a\Addictol\Addictol\source\Addictol\Include\Memory\AdAllocator.h:77]
+  [rsp+0838] Fallout4.exe+20ED066
+  [rsp+0868] Fallout4.exe+20EDE31
+  [rsp+0898] Fallout4.exe+167D4BD
+  [rsp+08B8] Addictol.dll+1106BA  Addictol::detail::BSStringPool__Entry__Release+0xA  [D:\a\Addictol\Addictol\source\Addictol\Source\Modules\AdModuleStringPoolRelease.cpp:20]
+  [rsp+08C8] Fallout4.exe+167D4BD
+  [rsp+08E8] Addictol.dll+1106BA  Addictol::detail::BSStringPool__Entry__Release+0xA  [D:\a\Addictol\Addictol\source\Addictol\Source\Modules\AdModuleStringPoolRelease.cpp:20]
+  [rsp+0918] Addictol.dll+1106BA  Addictol::detail::BSStringPool__Entry__Release+0xA  [D:\a\Addictol\Addictol\source\Addictol\Source\Modules\AdModuleStringPoolRelease.cpp:20]
+  [rsp+0948] Fallout4.exe+167C3DC
+  [rsp+0958] Fallout4.exe+167D4BD
+  [rsp+0978] Fallout4.exe+214AED4
+  [rsp+09A8] Addictol.dll+1106BA  Addictol::detail::BSStringPool__Entry__Release+0xA  [D:\a\Addictol\Addictol\source\Addictol\Source\Modules\AdModuleStringPoolRelease.cpp:20]
+  [rsp+09C8] Fallout4.exe+2151FEA
+  [rsp+09D8] Fallout4.exe+20ECBCF
+  [rsp+0A08] Fallout4.exe+214503F
+  [rsp+0A78] Fallout4.exe+213C85D
+  [rsp+0AA8] Fallout4.exe+2123FDD
+  [rsp+0AB8] Fallout4.exe+20ECC74
+  [rsp+0AE8] Fallout4.exe+20ED190
+  [rsp+0AF8] Fallout4.exe+328FEC8
+  [rsp+0B08] Fallout4.exe+2151FEA
+  [rsp+0B48] Fallout4.exe+2141A9D
+  [rsp+0BB8] Fallout4.exe+C737B4
+  [rsp+0BF8] Addictol.dll+20BD5F  voltek::memory_manager::memory_manager::alloc+0x42F  [D:\a\Addictol\Addictol\source\Depends\vmm\source\vmmmain.cpp:274]
+  [rsp+0C38] Fallout4.exe+109D88B
+  [rsp+0C58] Fallout4.exe+24677F0
+  [rsp+0C80] Fallout4.exe+32DDAB0
+  [rsp+0C88] Addictol.dll+16BB62  Addictol::ProxyHeap<Addictol::Heaps::Voltek>::aligned_malloc+0x22  [D:\a\Addictol\Addictol\source\Addictol\Include\Memory\AdAllocator.h:82]
+  [rsp+0CA8] f4se_1_11_240.dll+235DA
+  [rsp+0CB0] f4se_1_11_240.dll+D1C00  F4SECore_Version+0xBDA8
+  [rsp+0CB8] Fallout4.exe+32DDAB0
+  [rsp+0CC8] Addictol.dll+16D015  Addictol::ScrapHeap<Addictol::ProxyHeap<Addictol::Heaps::Voltek> >::Allocate+0x15  [D:\a\Addictol\Addictol\source\Addictol\Source\Modules\AdModuleMemoryManager.cpp:156]
+  [rsp+0CD8] Fallout4.exe+32E61F8
+  [rsp+0CF8] Fallout4.exe+1659F85
+  [rsp+0D10] Fallout4.exe+32DDAB0
+  [rsp+0D28] Fallout4.exe+2131769
+  [rsp+0D38] Fallout4.exe+32E61E0
+  [rsp+0D40] Fallout4.exe+32E61F8
+  [rsp+0D48] Fallout4.exe+20ECC74
+  [rsp+0D98] Fallout4.exe+2118608
+  [rsp+0E10] Fallout4.exe+32E61F8
+  [rsp+0E18] Fallout4.exe+10EA65C
+  [rsp+0E20] Fallout4.exe+32DE0B8
+  [rsp+0E28] Fallout4.exe+32DDAB0
+  [rsp+0E30] Fallout4.exe+32E61E0
+  [rsp+0E48] Fallout4.exe+119BB6E
+  [rsp+0EC8] Fallout4.exe+10EB7FC
+====================================================================================================
+2026-12-01 13:52:13.737  thread 82100  SECOND chance  code C0000005 ACCESS_VIOLATION  flags 0
+at Fallout4.exe+10F4B87
+  read address FFFFFFFFFFFFFFFF
+  rax 000001C0833621D0  rcx 000001C682F25390  rdx 00000089D3C0EB00  rbx 0000000000000000
+  rsp 00000089D3C0E470  rbp 00000089D3C0E5A0  rsi 00000089D3C0EB78  rdi 000001C48399F290
+  r8  0000000082F25385  r9  00000089D3C0F050  r10 0000000000000000  r11 00000089D3C0EB20
+  r12 000001CC810E99E4  r13 0000025973E393D0  r14 0000000000000000  r15 00000089D3C0F050
+  rip 00007FF68FE54B87
+registers that point into modules:
+bytes at rip-16: 06 76 08 a8 01 75 04 32 db eb 02 b3 01 48 8b 01 ff 50 08 f6 db 8b c8 48 8b 5c 24 20 1b c0 83 e0 0a 03 c1 48 83 c4 28 c3 cc 48 83 79 30 00 0f 95
+stack walk (leaf first):
+   0 Fallout4.exe+10F4B87
+   1 Fallout4.exe+214B2F3
+   2 Fallout4.exe+214B1D7
+   3 Fallout4.exe+2141A9D
+   4 Fallout4.exe+2118608
+   5 Fallout4.exe+10EA65C
+   6 Fallout4.exe+10EB7FC
+   7 Fallout4.exe+D91449
+   8 Fallout4.exe+D573BD
+   9 Fallout4.exe+C3B005
+  10 Fallout4.exe+168932A
+  11 Fallout4.exe+168983B
+  12 Fallout4.exe+1687D49
+  13 Fallout4.exe+166536D
+  14 KERNEL32.DLL+2DDA7  BaseThreadInitThunk+0x17
+  15 ntdll.dll+C9C5C  RtlUserThreadStart+0x2C
+stack scan (module addresses on the stack, rsp upward, first 96):
+  [rsp+0028] Fallout4.exe+214B2F3
+  [rsp+0048] Fallout4.exe+3E5DAA0
+  [rsp+0078] Fallout4.exe+2140F8E
+  [rsp+0088] Fallout4.exe+20EB061
+  [rsp+0098] Fallout4.exe+3E5DAA0
+  [rsp+00A8] Fallout4.exe+167D4BD
+  [rsp+00B8] Fallout4.exe+214C595
+  [rsp+00C8] Fallout4.exe+20FADBA
+  [rsp+00D8] Fallout4.exe+20EB061
+  [rsp+00F8] Addictol.dll+1106BA  Addictol::detail::BSStringPool__Entry__Release+0xA  [D:\a\Addictol\Addictol\source\Addictol\Source\Modules\AdModuleStringPoolRelease.cpp:20]
+  [rsp+0108] Fallout4.exe+214C63C
+  [rsp+0138] Addictol.dll+20BD5F  voltek::memory_manager::memory_manager::alloc+0x42F  [D:\a\Addictol\Addictol\source\Depends\vmm\source\vmmmain.cpp:274]
+  [rsp+0188] Fallout4.exe+214C469
+  [rsp+01C8] Addictol.dll+16BD22  Addictol::ProxyHeap<Addictol::Heaps::Voltek>::malloc+0x22  [D:\a\Addictol\Addictol\source\Addictol\Include\Memory\AdAllocator.h:77]
+  [rsp+01E8] Fallout4.exe+213A1B8
+  [rsp+01F8] Fallout4.exe+3E5DAA0
+  [rsp+0208] Addictol.dll+168E76  Addictol::MemoryManager<Addictol::ProxyHeap<Addictol::Heaps::Voltek> >::Alloc+0x46  [D:\a\Addictol\Addictol\source\Addictol\Source\Modules\AdModuleMemoryManager.cpp:217]
+  [rsp+0238] Fallout4.exe+20EB061
+  [rsp+0268] Fallout4.exe+20ED0FF
+  [rsp+0288] Fallout4.exe+20FADBA
+  [rsp+02C8] Fallout4.exe+214C469
+  [rsp+02F8] Fallout4.exe+20F8CDA
+  [rsp+0320] Fallout4.exe+24796A0
+  [rsp+0368] Fallout4.exe+167D4BD
+  [rsp+0378] Fallout4.exe+20FABA9
+  [rsp+0388] Fallout4.exe+10F4B8A
+  [rsp+03B8] Addictol.dll+1106BA  Addictol::detail::BSStringPool__Entry__Release+0xA  [D:\a\Addictol\Addictol\source\Addictol\Source\Modules\AdModuleStringPoolRelease.cpp:20]
+  [rsp+03E8] Fallout4.exe+2125528
+  [rsp+04A8] Fallout4.exe+10F4B8A
+  [rsp+04B8] Fallout4.exe+20ECC74
+  [rsp+04C8] Fallout4.exe+167D4BD
+  [rsp+04D8] Fallout4.exe+20EB061
+  [rsp+04E8] Fallout4.exe+20ED190
+  [rsp+0508] Fallout4.exe+20ED0FF
+  [rsp+0528] Fallout4.exe+20EABD0
+  [rsp+0538] Fallout4.exe+20EDE31
+  [rsp+0568] Fallout4.exe+214AF29
+  [rsp+0598] Fallout4.exe+10F4B8A
+  [rsp+05B8] Fallout4.exe+2151FEA
+  [rsp+05C8] Fallout4.exe+20ECBF6
+  [rsp+05F8] Fallout4.exe+2142791
+  [rsp+0638] Fallout4.exe+10F4B8A
+  [rsp+0668] Fallout4.exe+20ECBF6
+  [rsp+06C8] Fallout4.exe+214B1D7
+  [rsp+0728] Fallout4.exe+2127C13
+  [rsp+0758] Fallout4.exe+2126741
+  [rsp+0788] Addictol.dll+20BD5F  voltek::memory_manager::memory_manager::alloc+0x42F  [D:\a\Addictol\Addictol\source\Depends\vmm\source\vmmmain.cpp:274]
+  [rsp+07C8] Fallout4.exe+C566A3
+  [rsp+0808] Fallout4.exe+2108EB8
+  [rsp+0818] Addictol.dll+16BD22  Addictol::ProxyHeap<Addictol::Heaps::Voltek>::malloc+0x22  [D:\a\Addictol\Addictol\source\Addictol\Include\Memory\AdAllocator.h:77]
+  [rsp+0838] Fallout4.exe+20ED066
+  [rsp+0868] Fallout4.exe+20EDE31
+  [rsp+0898] Fallout4.exe+167D4BD
+  [rsp+08B8] Addictol.dll+1106BA  Addictol::detail::BSStringPool__Entry__Release+0xA  [D:\a\Addictol\Addictol\source\Addictol\Source\Modules\AdModuleStringPoolRelease.cpp:20]
+  [rsp+08C8] Fallout4.exe+167D4BD
+  [rsp+08E8] Addictol.dll+1106BA  Addictol::detail::BSStringPool__Entry__Release+0xA  [D:\a\Addictol\Addictol\source\Addictol\Source\Modules\AdModuleStringPoolRelease.cpp:20]
+  [rsp+0918] Addictol.dll+1106BA  Addictol::detail::BSStringPool__Entry__Release+0xA  [D:\a\Addictol\Addictol\source\Addictol\Source\Modules\AdModuleStringPoolRelease.cpp:20]
+  [rsp+0948] Fallout4.exe+167C3DC
+  [rsp+0958] Fallout4.exe+167D4BD
+  [rsp+0978] Fallout4.exe+214AED4
+  [rsp+09A8] Addictol.dll+1106BA  Addictol::detail::BSStringPool__Entry__Release+0xA  [D:\a\Addictol\Addictol\source\Addictol\Source\Modules\AdModuleStringPoolRelease.cpp:20]
+  [rsp+09C8] Fallout4.exe+2151FEA
+  [rsp+09D8] Fallout4.exe+20ECBCF
+  [rsp+0A08] Fallout4.exe+214503F
+  [rsp+0A78] Fallout4.exe+213C85D
+  [rsp+0AA8] Fallout4.exe+2123FDD
+  [rsp+0AB8] Fallout4.exe+20ECC74
+  [rsp+0AE8] Fallout4.exe+20ED190
+  [rsp+0AF8] Fallout4.exe+328FEC8
+  [rsp+0B08] Fallout4.exe+2151FEA
+  [rsp+0B48] Fallout4.exe+2141A9D
+  [rsp+0BB8] Fallout4.exe+C737B4
+  [rsp+0BF8] Addictol.dll+20BD5F  voltek::memory_manager::memory_manager::alloc+0x42F  [D:\a\Addictol\Addictol\source\Depends\vmm\source\vmmmain.cpp:274]
+  [rsp+0C38] Fallout4.exe+109D88B
+  [rsp+0C58] Fallout4.exe+24677F0
+  [rsp+0C80] Fallout4.exe+32DDAB0
+  [rsp+0C88] Addictol.dll+16BB62  Addictol::ProxyHeap<Addictol::Heaps::Voltek>::aligned_malloc+0x22  [D:\a\Addictol\Addictol\source\Addictol\Include\Memory\AdAllocator.h:82]
+  [rsp+0CA8] f4se_1_11_240.dll+235DA
+  [rsp+0CB0] f4se_1_11_240.dll+D1C00  F4SECore_Version+0xBDA8
+  [rsp+0CB8] Fallout4.exe+32DDAB0
+  [rsp+0CC8] Addictol.dll+16D015  Addictol::ScrapHeap<Addictol::ProxyHeap<Addictol::Heaps::Voltek> >::Allocate+0x15  [D:\a\Addictol\Addictol\source\Addictol\Source\Modules\AdModuleMemoryManager.cpp:156]
+  [rsp+0CD8] Fallout4.exe+32E61F8
+  [rsp+0CF8] Fallout4.exe+1659F85
+  [rsp+0D10] Fallout4.exe+32DDAB0
+  [rsp+0D28] Fallout4.exe+2131769
+  [rsp+0D38] Fallout4.exe+32E61E0
+  [rsp+0D40] Fallout4.exe+32E61F8
+  [rsp+0D48] Fallout4.exe+20ECC74
+  [rsp+0D98] Fallout4.exe+2118608
+  [rsp+0E10] Fallout4.exe+32E61F8
+  [rsp+0E18] Fallout4.exe+10EA65C
+  [rsp+0E20] Fallout4.exe+32DE0B8
+  [rsp+0E28] Fallout4.exe+32DDAB0
+  [rsp+0E30] Fallout4.exe+32E61E0
+  [rsp+0E48] Fallout4.exe+119BB6E
+  [rsp+0EC8] Fallout4.exe+10EB7FC
+modules:
+  0000000000400000 0001E000 C:\WINDOWS\SYSTEM32\XINPUT1_3.dll
+  000000006F630000 00009000 C:\WINDOWS\system32\x3daudio1_7.dll
+  00000258EA000000 00083000 C:\WINDOWS\System32\wintrust.dll
+  00007FF68ED60000 0425A000 D:\SteamLibrary\steamapps\common\Fallout 4\Fallout4.exe
+  00007FF8F1350000 09E42000 D:\SteamLibrary\steamapps\common\Fallout 4\Data\F4SE\Plugins\Upscaling\Streamline\nvngx_dlssnr.dll
+  00007FF8FB1A0000 02131000 C:\WINDOWS\system32\DriverStore\FileRepository\nvlt.inf_amd64_f3b9de25efb01929\nvcuda64.dll
+  00007FF8FD2E0000 03855000 D:\SteamLibrary\steamapps\common\Fallout 4\Data\F4SE\Plugins\Upscaling\Streamline\nvngx_dlss.dll
+  00007FF900B40000 05835000 C:\WINDOWS\System32\DriverStore\FileRepository\nvlt.inf_amd64_f3b9de25efb01929\nvwgf2umx.dll
+  00007FF907E40000 003FC000 C:\WINDOWS\SYSTEM32\nvcuda.dll
+  00007FF908240000 000DF000 C:\WINDOWS\SYSTEM32\D3DSCache.dll
+  00007FF908370000 0008B000 C:\WINDOWS\SYSTEM32\XAudio2_7.dll
+  00007FF908400000 00097000 C:\WINDOWS\System32\DriverStore\FileRepository\nvlt.inf_amd64_f3b9de25efb01929\nvdxgdmal64.dll
+  00007FF9084A0000 00351000 C:\WINDOWS\SYSTEM32\D3D12Core.dll
+  00007FF908800000 0005F000 D:\SteamLibrary\steamapps\common\Fallout 4\Data\F4SE\Plugins\Upscaling\Streamline\sl.reflex.dll
+  00007FF908860000 0011B000 D:\SteamLibrary\steamapps\common\Fallout 4\Data\F4SE\Plugins\Upscaling\Streamline\sl.nis.dll
+  00007FF9089F0000 0009C000 D:\SteamLibrary\steamapps\common\Fallout 4\Data\F4SE\Plugins\Upscaling\Streamline\sl.dlss_g.dll
+  00007FF908A90000 00737000 D:\SteamLibrary\steamapps\common\Fallout 4\Data\F4SE\Plugins\Upscaling\Streamline\nvngx_dlssg.dll
+  00007FF9091D0000 00176000 C:\WINDOWS\System32\DriverStore\FileRepository\nvlt.inf_amd64_f3b9de25efb01929\_nvngx.dll
+  00007FF909350000 00069000 D:\SteamLibrary\steamapps\common\Fallout 4\Data\F4SE\Plugins\Upscaling\Streamline\sl.dlss.dll
+  00007FF909480000 000E2000 D:\SteamLibrary\steamapps\common\Fallout 4\Data\F4SE\Plugins\Upscaling\Streamline\sl.common.dll
+  00007FF909930000 001B7000 C:\WINDOWS\System32\DriverStore\FileRepository\nvlt.inf_amd64_f3b9de25efb01929\nvppex.dll
+  00007FF90A080000 000DE000 C:\WINDOWS\System32\DriverStore\FileRepository\nvlt.inf_amd64_f3b9de25efb01929\NvMemMapStoragex.dll
+  00007FF90A160000 000C4000 C:\WINDOWS\System32\DriverStore\FileRepository\nvlt.inf_amd64_f3b9de25efb01929\nvldumdx.dll
+  00007FF90A230000 001D3000 C:\Program Files (x86)\Steam\gameoverlayrenderer64.dll
+  00007FF90A410000 00198000 D:\SteamLibrary\steamapps\common\Fallout 4\Data\F4SE\Plugins\Upscaling.dll
+  00007FF90A5B0000 001B7000 D:\SteamLibrary\steamapps\common\Fallout 4\Data\F4SE\Plugins\Silhouette.dll
+  00007FF90A770000 001A2000 D:\SteamLibrary\steamapps\common\Fallout 4\Data\F4SE\Plugins\RobCo_Patcher.dll
+  00007FF90A920000 001A7000 D:\SteamLibrary\steamapps\common\Fallout 4\Data\F4SE\Plugins\po3_SpellPerkItemDistributorF4.dll
+  00007FF90AAD0000 001D1000 D:\SteamLibrary\steamapps\common\Fallout 4\Data\F4SE\Plugins\NMN_DeformableTerrain.dll
+  00007FF90ACB0000 00B4D000 D:\SteamLibrary\steamapps\common\Fallout 4\Data\F4SE\Plugins\Hydra.dll
+  00007FF90B800000 006D6000 D:\SteamLibrary\steamapps\common\Fallout 4\Data\F4SE\Plugins\DearModdingUI.dll
+  00007FF90BEE0000 00602000 D:\SteamLibrary\steamapps\common\Fallout 4\Data\F4SE\Plugins\Addictol.dll
+  00007FF92B690000 004B1000 D:\SteamLibrary\steamapps\common\Fallout 4\Data\F4SE\Plugins\FO4CommunityShaders.dll
+  00007FF92C6B0000 00058000 D:\SteamLibrary\steamapps\common\Fallout 4\Data\F4SE\Plugins\Upscaling\Streamline\sl.pcl.dll
+  00007FF9310B0000 000A2000 D:\SteamLibrary\steamapps\common\Fallout 4\Data\F4SE\Plugins\Upscaling\Streamline\sl.interposer.dll
+  00007FF931160000 001B4000 D:\SteamLibrary\steamapps\common\Fallout 4\Data\F4SE\Plugins\HighFPSPhysicsFix.dll
+  00007FF931320000 00154000 D:\SteamLibrary\steamapps\common\Fallout 4\Data\F4SE\Plugins\FullBodyFirstPerson.dll
+  00007FF931480000 0015E000 D:\SteamLibrary\steamapps\common\Fallout 4\Data\F4SE\Plugins\FO4CloudShadows.dll
+  00007FF932C40000 00359000 D:\SteamLibrary\steamapps\common\Fallout 4\Data\F4SE\Plugins\F4SEMenuFramework.dll
+  00007FF932FA0000 0013B000 D:\SteamLibrary\steamapps\common\Fallout 4\Data\F4SE\Plugins\CommonwealthBallisticsRD.dll
+  00007FF9330E0000 0012A000 D:\SteamLibrary\steamapps\common\Fallout 4\Data\F4SE\Plugins\CERemake.dll
+  00007FF93D870000 03D94000 C:\WINDOWS\System32\DriverStore\FileRepository\nvlt.inf_amd64_f3b9de25efb01929\nvgpucomp64.dll
+  00007FF94A1F0000 00066000 D:\SteamLibrary\steamapps\common\Fallout 4\Data\F4SE\Plugins\XDI.dll
+  00007FF94A260000 0008D000 D:\SteamLibrary\steamapps\common\Fallout 4\Data\F4SE\Plugins\mcm.dll
+  00007FF94AAB0000 00043000 D:\SteamLibrary\steamapps\common\Fallout 4\Data\F4SE\Plugins\wsfw_identifier.dll
+  00007FF952A20000 000D3000 D:\SteamLibrary\steamapps\common\Fallout 4\Data\F4SE\Plugins\BakaFramework.dll
+  00007FF952B00000 00103000 D:\SteamLibrary\steamapps\common\Fallout 4\Data\F4SE\Plugins\AcousticOcclusionRD.dll
+  00007FF952C10000 00122000 D:\SteamLibrary\steamapps\common\Fallout 4\Data\F4SE\Plugins\f4ee.dll
+  00007FF952DF0000 000DF000 D:\SteamLibrary\steamapps\common\Fallout 4\f4se_1_11_240.dll
+  00007FF952ED0000 000D4000 D:\SteamLibrary\steamapps\common\Fallout 4\MSVCR110.dll
+  00007FF954140000 0001C000 C:\WINDOWS\SYSTEM32\xinput1_4.dll
+  00007FF957890000 0009E000 D:\SteamLibrary\steamapps\common\Fallout 4\Data\F4SE\Plugins\F4z-Ro-D'oh.dll
+  00007FF9590A0000 000A7000 D:\SteamLibrary\steamapps\common\Fallout 4\MSVCP110.dll
+  00007FF959680000 0007C000 D:\SteamLibrary\steamapps\common\Fallout 4\Data\F4SE\Plugins\PRKF.dll
+  00007FF959950000 0004E000 D:\SteamLibrary\steamapps\common\Fallout 4\Data\F4SE\Plugins\AmmoRemover.dll
+  00007FF9599A0000 0011C000 D:\SteamLibrary\steamapps\common\Fallout 4\CKPE.dll
+  00007FF959AC0000 00145000 D:\SteamLibrary\steamapps\common\Fallout 4\flexRelease_x64.dll
+  00007FF959F40000 000B6000 C:\WINDOWS\SYSTEM32\ResampleDmo.DLL
+  00007FF95A000000 00094000 C:\WINDOWS\SYSTEM32\DSOUND.DLL
+  00007FF960660000 0008C000 D:\SteamLibrary\steamapps\common\Fallout 4\GFSDK_SSAO_D3D11.win64.dll
+  00007FF9607A0000 019ED000 C:\Program Files (x86)\Steam\steamclient64.dll
+  00007FF9621B0000 0000E000 C:\WINDOWS\SYSTEM32\msdmo.dll
+  00007FF970F20000 0030C000 C:\Program Files (x86)\Steam\tier0_s64.dll
+  00007FF9738D0000 00083000 C:\Program Files (x86)\Steam\vstdlib_s64.dll
+  00007FF9792A0000 0005D000 D:\SteamLibrary\steamapps\common\Fallout 4\cudart64_75.dll
+  00007FF97C370000 00048000 C:\WINDOWS\system32\ncryptsslp.dll
+  00007FF9805A0000 00040000 D:\SteamLibrary\steamapps\common\Fallout 4\Data\F4SE\Plugins\FallrimPriority.dll
+  00007FF98E9E0000 0005A000 D:\SteamLibrary\steamapps\common\Fallout 4\GFSDK_GodraysLib.x64.dll
+  00007FF98EA40000 0005D000 D:\SteamLibrary\steamapps\common\Fallout 4\flexExtRelease_x64.dll
+  00007FF98EAA0000 0008B000 D:\SteamLibrary\steamapps\common\Fallout 4\bink2w64.dll
+  00007FF98EB30000 0007D000 D:\SteamLibrary\steamapps\common\Fallout 4\X3DAudio1_7.dll
+  00007FF98F590000 00067000 D:\SteamLibrary\steamapps\common\Fallout 4\WINHTTP.dll
+  00007FF98F600000 0004C000 D:\SteamLibrary\steamapps\common\Fallout 4\steam_api64.dll
+  00007FF992040000 00023000 C:\WINDOWS\SYSTEM32\d3d12.dll
+  00007FF9BE1C0000 00010000 D:\SteamLibrary\steamapps\common\Fallout 4\nvToolsExt64_1.dll
+  00007FF9BEA10000 000D6000 C:\WINDOWS\SYSTEM32\webio.dll
+  00007FF9C0320000 00016000 C:\Windows\System32\threadpoolwinrt.dll
+  00007FF9C3EF0000 001EA000 C:\WINDOWS\SYSTEM32\inputhost.dll
+  00007FF9C4880000 00146000 C:\WINDOWS\SYSTEM32\textinputframework.dll
+  00007FF9C8A40000 00031000 C:\WINDOWS\SYSTEM32\winmmbase.dll
+  00007FF9CA2F0000 00420000 C:\WINDOWS\SYSTEM32\UIAutomationCore.DLL
+  00007FF9CCB10000 0015B000 C:\Windows\System32\Windows.UI.dll
+  00007FF9D26F0000 001B4000 C:\WINDOWS\SYSTEM32\AUDIOSES.DLL
+  00007FF9D43F0000 00035000 C:\WINDOWS\SYSTEM32\amdihk64.dll
+  00007FF9D4430000 01F6D000 C:\WINDOWS\System32\DriverStore\FileRepository\u0392165.inf_amd64_b08c9bd79510e493\B391835\atidxx64.dll
+  00007FF9D63A0000 03514000 C:\WINDOWS\System32\DriverStore\FileRepository\u0392165.inf_amd64_b08c9bd79510e493\B391835\amdxx64.dll
+  00007FF9D98C0000 001BB000 C:\WINDOWS\System32\DriverStore\FileRepository\u0392165.inf_amd64_b08c9bd79510e493\B391835\aticfx64.dll
+  00007FF9D9F50000 002ED000 C:\WINDOWS\SYSTEM32\CoreUIComponents.dll
+  00007FF9DA4D0000 00016000 C:\WINDOWS\SYSTEM32\DEVRTL.dll
+  00007FF9DA850000 00016000 C:\WINDOWS\SYSTEM32\MSVCP140_ATOMIC_WAIT.dll
+  00007FF9DA8A0000 00075000 C:\WINDOWS\SYSTEM32\OLEACC.dll
+  00007FF9DA9E0000 00291000 C:\WINDOWS\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.26100.9818_none_3e071914e3359bdd\COMCTL32.dll
+  00007FF9DAC80000 001E7000 C:\WINDOWS\WinSxS\amd64_microsoft.windows.gdiplus_6595b64144ccf1df_1.1.26100.9974_none_6ef868b23dc24782\gdiplus.dll
+  00007FF9DDDC0000 00586000 C:\WINDOWS\SYSTEM32\nvapi64.dll
+  00007FF9DEB50000 00363000 C:\WINDOWS\System32\DriverStore\FileRepository\nvlt.inf_amd64_f3b9de25efb01929\Display.NvContainer\NvMessageBus.dll
+  00007FF9DF6E0000 00036000 C:\WINDOWS\SYSTEM32\WINMM.dll
+  00007FF9DF720000 0001F000 C:\WINDOWS\SYSTEM32\SPINF.dll
+  00007FF9DF970000 0001A000 C:\WINDOWS\SYSTEM32\NETAPI32.dll
+  00007FF9DFEA0000 0024C000 C:\WINDOWS\SYSTEM32\dbghelp.dll
+  00007FF9E0BB0000 0017B000 C:\WINDOWS\SYSTEM32\drvstore.dll
+  00007FF9E0D30000 0003B000 C:\WINDOWS\SYSTEM32\cryptnet.dll
+  00007FF9E2EE0000 0009A000 C:\WINDOWS\System32\MMDevApi.dll
+  00007FF9E3300000 00008000 C:\WINDOWS\SYSTEM32\MSIMG32.dll
+  00007FF9E3410000 0000B000 C:\WINDOWS\SYSTEM32\VERSION.dll
+  00007FF9E3440000 0000B000 C:\WINDOWS\SYSTEM32\avrt.dll
+  00007FF9E36C0000 0000B000 C:\Windows\System32\rasadhlp.dll
+  00007FF9E39C0000 0000C000 C:\WINDOWS\SYSTEM32\VCRUNTIME140_1.dll
+  00007FF9E39D0000 0002C000 C:\WINDOWS\SYSTEM32\VCRUNTIME140.dll
+  00007FF9E3A00000 0009D000 C:\WINDOWS\SYSTEM32\MSVCP140.dll
+  00007FF9E41F0000 00123000 C:\Windows\System32\WINHTTP.DLL
+  00007FF9E4BE0000 00025000 C:\WINDOWS\SYSTEM32\dhcpcsvc.DLL
+  00007FF9E4D60000 00086000 C:\WINDOWS\System32\fwpuclnt.dll
+  00007FF9E5010000 0016A000 C:\WINDOWS\SYSTEM32\wintypes.dll
+  00007FF9E54C0000 0005F000 C:\WINDOWS\SYSTEM32\directxdatabasehelper.dll
+  00007FF9E5D80000 0003B000 C:\WINDOWS\SYSTEM32\dbgcore.DLL
+  00007FF9E6780000 0001A000 C:\WINDOWS\SYSTEM32\Microsoft.Internal.WarpPal.dll
+  00007FF9E67A0000 0047F000 C:\WINDOWS\SYSTEM32\d3dcompiler_47.dll
+  00007FF9E6E80000 0025F000 C:\WINDOWS\SYSTEM32\d3d11.dll
+  00007FF9E79F0000 00234000 C:\WINDOWS\SYSTEM32\dcomp.dll
+  00007FF9E80C0000 0012D000 C:\WINDOWS\SYSTEM32\CoreMessaging.dll
+  00007FF9E84F0000 0009F000 C:\WINDOWS\SYSTEM32\apphelp.dll
+  00007FF9E85A0000 0000D000 C:\WINDOWS\SYSTEM32\Secur32.dll
+  00007FF9E8CF0000 000AA000 C:\WINDOWS\system32\uxtheme.dll
+  00007FF9E8DF0000 00143000 C:\WINDOWS\SYSTEM32\dxgi.dll
+  00007FF9E8F60000 0002E000 C:\WINDOWS\SYSTEM32\dwmapi.dll
+  00007FF9E8FB0000 0000E000 C:\WINDOWS\SYSTEM32\WINNSI.DLL
+  00007FF9E9030000 0004A000 C:\WINDOWS\SYSTEM32\dxcore.dll
+  00007FF9E93C0000 00014000 C:\WINDOWS\SYSTEM32\resourcepolicyclient.dll
+  00007FF9E9710000 008C0000 C:\WINDOWS\SYSTEM32\windows.storage.dll
+  00007FF9EA330000 0000D000 C:\WINDOWS\SYSTEM32\NETUTILS.DLL
+  00007FF9EA350000 0001B000 C:\WINDOWS\SYSTEM32\SAMCLI.DLL
+  00007FF9EA400000 00033000 C:\WINDOWS\SYSTEM32\IPHLPAPI.DLL
+  00007FF9EA4A0000 0014C000 C:\WINDOWS\SYSTEM32\DNSAPI.dll
+  00007FF9EA7D0000 00015000 C:\WINDOWS\SYSTEM32\UMPDC.dll
+  00007FF9EA7F0000 0005E000 C:\WINDOWS\SYSTEM32\powrprof.dll
+  00007FF9EA8E0000 000CB000 C:\WINDOWS\system32\schannel.DLL
+  00007FF9EAA10000 00039000 C:\WINDOWS\system32\rsaenh.dll
+  00007FF9EAAB0000 0001B000 C:\WINDOWS\SYSTEM32\kernel.appcore.dll
+  00007FF9EABE0000 00036000 C:\WINDOWS\SYSTEM32\ntmarta.dll
+  00007FF9EAD70000 0004A000 C:\WINDOWS\SYSTEM32\SSPICLI.DLL
+  00007FF9EAE50000 0000D000 C:\WINDOWS\SYSTEM32\DSPARSE.dll
+  00007FF9EB070000 0006B000 C:\WINDOWS\SYSTEM32\MSWSOCK.dll
+  00007FF9EB0E0000 00025000 C:\WINDOWS\SYSTEM32\gpapi.dll
+  00007FF9EB110000 00034000 C:\WINDOWS\SYSTEM32\USERENV.dll
+  00007FF9EB360000 0001B000 C:\WINDOWS\SYSTEM32\cryptsp.dll
+  00007FF9EB380000 0000C000 C:\WINDOWS\SYSTEM32\CRYPTBASE.DLL
+  00007FF9EB3E0000 00013000 C:\WINDOWS\SYSTEM32\msasn1.dll
+  00007FF9EB460000 00070000 C:\WINDOWS\SYSTEM32\wldp.dll
+  00007FF9EB560000 0003F000 C:\WINDOWS\SYSTEM32\NTASN1.dll
+  00007FF9EB5B0000 00030000 C:\WINDOWS\SYSTEM32\ncrypt.dll
+  00007FF9EB920000 0002F000 C:\WINDOWS\SYSTEM32\devobj.dll
+  00007FF9EB960000 00052000 C:\WINDOWS\SYSTEM32\cfgmgr32.DLL
+  00007FF9EB9E0000 0000A000 C:\WINDOWS\SYSTEM32\DPAPI.DLL
+  00007FF9EBBD0000 0002A000 C:\WINDOWS\SYSTEM32\bcrypt.dll
+  00007FF9EBC00000 00029000 C:\WINDOWS\SYSTEM32\profapi.dll
+  00007FF9EBDB0000 00027000 C:\WINDOWS\System32\win32u.dll
+  00007FF9EBE70000 0017E000 C:\WINDOWS\System32\CRYPT32.dll
+  00007FF9EC000000 00129000 C:\WINDOWS\System32\gdi32full.dll
+  00007FF9EC130000 00409000 C:\WINDOWS\System32\KERNELBASE.dll
+  00007FF9EC540000 000A3000 C:\WINDOWS\System32\msvcp_win.dll
+  00007FF9EC5F0000 000AC000 C:\WINDOWS\System32\bcryptprimitives.dll
+  00007FF9EC6B0000 0014C000 C:\WINDOWS\System32\ucrtbase.dll
+  00007FF9ECAB0000 000A8000 C:\WINDOWS\System32\sechost.dll
+  00007FF9ECB60000 00118000 C:\WINDOWS\System32\RPCRT4.dll
+  00007FF9ECCD0000 000A9000 C:\WINDOWS\System32\msvcrt.dll
+  00007FF9ECD80000 003A5000 C:\WINDOWS\System32\combase.dll
+  00007FF9ED230000 0015C000 C:\WINDOWS\System32\MSCTF.dll
+  00007FF9ED3A0000 000DA000 C:\WINDOWS\System32\OLEAUT32.dll
+  00007FF9ED480000 00031000 C:\WINDOWS\System32\IMM32.DLL
+  00007FF9ED4C0000 00199000 C:\WINDOWS\System32\ole32.dll
+  00007FF9ED660000 000CB000 C:\WINDOWS\System32\KERNEL32.DLL
+  00007FF9ED730000 00008000 C:\WINDOWS\System32\PSAPI.DLL
+  00007FF9ED740000 001DE000 C:\WINDOWS\System32\USER32.dll
+  00007FF9ED930000 0000A000 C:\WINDOWS\System32\NSI.dll
+  00007FF9ED940000 000AF000 C:\WINDOWS\System32\clbcatq.dll
+  00007FF9EDA00000 000BC000 C:\WINDOWS\System32\ADVAPI32.dll
+  00007FF9EDAD0000 007B0000 C:\WINDOWS\System32\SHELL32.dll
+  00007FF9EE300000 000F8000 C:\WINDOWS\System32\SHCORE.dll
+  00007FF9EE400000 00068000 C:\WINDOWS\System32\SHLWAPI.dll
+  00007FF9EE470000 00072000 C:\WINDOWS\System32\WLDAP32.dll
+  00007FF9EE590000 00020000 C:\WINDOWS\System32\imagehlp.dll
+  00007FF9EE5C0000 0002B000 C:\WINDOWS\System32\GDI32.dll
+  00007FF9EE5F0000 00080000 C:\WINDOWS\System32\WS2_32.dll
+  00007FF9EE680000 00487000 C:\WINDOWS\System32\SETUPAPI.dll
+  00007FF9EEB50000 0026C000 C:\WINDOWS\SYSTEM32\ntdll.dll

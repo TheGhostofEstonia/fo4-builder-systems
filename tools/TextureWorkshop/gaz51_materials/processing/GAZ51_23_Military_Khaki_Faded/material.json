@@ -1,0 +1,80 @@
+{
+  "id": "23",
+  "slug": "GAZ51_23_Military_Khaki_Faded",
+  "family": "coated_metal",
+  "roughness_base": 0.82,
+  "relief_amplitude_m": 0.0002,
+  "physical_tile_size_m": 0.5,
+  "use": "Khaki repaint matching the worn flatbed reference",
+  "subject": "Weathered khaki olive tan vehicle paint #8a8360, faded broad irregular dusty patches and fine scratches, tiny dark brown rust freckles. Mostly intact warm subdued khaki enamel.",
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "delivered_dimensions": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "prompt": "Use case: photorealistic-natural. Asset: one seamless square 2048x2048 BASE COLOR texture for painting an old military GAZ-51 truck. Weathered khaki olive tan vehicle paint #8a8360, faded broad irregular dusty patches and fine scratches, tiny dark brown rust freckles. Mostly intact warm subdued khaki enamel. Straight-on orthographic close surface scan filling every edge, even flat neutral diffuse illumination. No directional shadows, reflections or baked highlights. No perspective, truck shape, hardware, bolts, panel seams, text, markings, watermarks, borders or collage. Physically plausible fine surface detail with restrained wear. Seamlessly repeatable edges. Color map only.",
+  "map_method": {
+    "method": "Material-aware artistic estimates, not measured PBR or photogrammetry.",
+    "normal_convention": "DirectX tangent normals: X right, Y down; BC5 RG with positive reconstructed Z.",
+    "height_range_m": [
+      -2.090406087518204e-05,
+      1.8329590147914132e-06
+    ],
+    "normal_min_z": 0.9996590614318848,
+    "roughness_range": [
+      0.8199999928474426,
+      0.8199999928474426
+    ],
+    "specular_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ]
+  },
+  "runtime_files": [
+    {
+      "file": "gaz51_23_military_khaki_faded_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "da13bce9103df9568fc80e7769cca089cf33dc7dce9f1f58a3b3a1169a1aa274"
+    },
+    {
+      "file": "gaz51_23_military_khaki_faded_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "86a65d3ba250dd8659dc9648230f5f74abfdf80c3e4e83309df6bf83e029f352"
+    },
+    {
+      "file": "gaz51_23_military_khaki_faded_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "f246701fe4096f22b2466c37be9dac65386ceaa5cd5855b390836757e8aaf34e"
+    }
+  ]
+}

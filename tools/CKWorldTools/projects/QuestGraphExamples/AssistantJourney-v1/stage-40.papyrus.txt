@@ -1,0 +1,4 @@
+; Quest-context fragment for CKWTAssistantJourney. Review and compile in CK.
+; Requires Scene Property DepartureScene Auto
+SetObjectiveCompleted(50, true)
+DepartureScene.Start()

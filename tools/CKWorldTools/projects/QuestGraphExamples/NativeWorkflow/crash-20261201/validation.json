@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "date": "2026-12-01",
+  "automated": {
+    "native_tests": 23,
+    "contact_tests": 5,
+    "encounter_tests": 5,
+    "passed": 33,
+    "scripts_compiled": 6,
+    "castfix_esp_identical_to_v3": true
+  },
+  "live": {
+    "original_failure_captured": true,
+    "castfix_exact_reproduction": {
+      "result": "passed",
+      "reported_by": "user",
+      "date": "2026-12-01",
+      "sequence": [
+        "coc QASmoke",
+        "setstage CKWTNativeWorkflow 10",
+        "coc SanctuaryExt"
+      ],
+      "note": "User confirmed Sanctuary loads without crashing and game was closed."
+    },
+    "v4_already_in_sanctuary": "installed; not yet tested in game",
+    "kill_progression_and_reward": "not retested after fix"
+  },
+  "diagnosis": "DIAGNOSIS.txt",
+  "publication": {
+    "bundle": "build-v4",
+    "receipt": "install-history/20261201-141309-dfe16640/receipt.json",
+    "native_readback_passed": true,
+    "installed_assets_hash_verified": 13,
+    "load_order_changed": false
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "model": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\research\\support-startup-20261113\\AirportFloor01.nif",
+  "model_sha256": "149713b4c8c9532152fbf395d5d4b0f538ab1bd3e1607e102ba2511e143f9b4c",
+  "external_assets": {
+    "Materials/Architecture/Airport/AirportFloor01.BGSM": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Fallout4 - Materials.ba2",
+    "textures/architecture/airport/AirportFloor01_n.dds": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Fallout4 - Textures4.ba2",
+    "textures/architecture/airport/AirportFloor01_s.dds": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Fallout4 - Textures4.ba2"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "phase": "before",
+  "object": "Cube",
+  "faces": 12,
+  "modifiers": [
+    [
+      "Bevel",
+      "BEVEL"
+    ]
+  ],
+  "success": false,
+  "error": "This mesh contains warped faces that cannot unwrap without stretching. Triangulate the warped faces, then retry.",
+  "source_unchanged": true,
+  "temporary_data_cleaned": true
+}

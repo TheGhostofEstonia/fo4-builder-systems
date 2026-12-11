@@ -1,0 +1,226 @@
+
+Dump of file CreationKit.exe
+
+File Type: EXECUTABLE IMAGE
+
+  00000001405370D3: 33 D2              xor         edx,edx
+  00000001405370D5: 49 8B CC           mov         rcx,r12
+  00000001405370D8: E8 30 90 AE FF     call        000000014002010D
+  00000001405370DD: 84 C0              test        al,al
+  00000001405370DF: 75 08              jne         00000001405370E9
+  00000001405370E1: C7 44 24 48 00 00  mov         dword ptr [rsp+48h],0
+                    00 00
+  00000001405370E9: BA 01 00 00 00     mov         edx,1
+  00000001405370EE: 49 8B CC           mov         rcx,r12
+  00000001405370F1: E8 17 90 AE FF     call        000000014002010D
+  00000001405370F6: 84 C0              test        al,al
+  00000001405370F8: 75 08              jne         0000000140537102
+  00000001405370FA: C7 44 24 4C 00 00  mov         dword ptr [rsp+4Ch],0
+                    00 00
+  0000000140537102: BA 02 00 00 00     mov         edx,2
+  0000000140537107: 49 8B CC           mov         rcx,r12
+  000000014053710A: E8 FE 8F AE FF     call        000000014002010D
+  000000014053710F: 84 C0              test        al,al
+  0000000140537111: 75 08              jne         000000014053711B
+  0000000140537113: C7 44 24 50 00 00  mov         dword ptr [rsp+50h],0
+                    00 00
+  000000014053711B: 48 8B 0D 26 00 7E  mov         rcx,qword ptr [0000000143D17148h]
+                    03
+  0000000140537122: 48 85 C9           test        rcx,rcx
+  0000000140537125: 75 1F              jne         0000000140537146
+  0000000140537127: 4C 8D 05 BA 8A A5  lea         r8,[0000000142F8FBE8h] ; float=9.1193e+11
+                    02
+  000000014053712E: BA 87 00 00 00     mov         edx,87h
+  0000000140537133: 48 8D 0D E6 8A A5  lea         rcx,[0000000142F8FC20h] ; float=1.01562e+21
+                    02
+  000000014053713A: E8 A0 FF B2 FF     call        00000001400670DF
+  000000014053713F: 48 8B 0D 02 00 7E  mov         rcx,qword ptr [0000000143D17148h]
+                    03
+  0000000140537146: 45 33 FF           xor         r15d,r15d
+  0000000140537149: 48 8D 44 24 48     lea         rax,[rsp+48h]
+  000000014053714E: 4C 89 7C 24 38     mov         qword ptr [rsp+38h],r15
+  0000000140537153: 4C 8D 4C 24 58     lea         r9,[rsp+58h]
+  0000000140537158: 4C 89 7C 24 30     mov         qword ptr [rsp+30h],r15
+  000000014053715D: 48 8D 55 D0        lea         rdx,[rbp-30h]
+  0000000140537161: 44 88 7C 24 28     mov         byte ptr [rsp+28h],r15b
+  0000000140537166: 4D 8B C4           mov         r8,r12
+  0000000140537169: 48 89 44 24 20     mov         qword ptr [rsp+20h],rax
+  000000014053716E: E8 E9 AD B4 FF     call        0000000140081F5C
+  0000000140537173: 4C 8B B5 88 01 00  mov         r14,qword ptr [rbp+0000000000000188h]
+                    00
+  000000014053717A: 49 8B D6           mov         rdx,r14
+  000000014053717D: 8B 08              mov         ecx,dword ptr [rax]
+  000000014053717F: 41 89 0E           mov         dword ptr [r14],ecx
+  0000000140537182: 48 8D 4D E0        lea         rcx,[rbp-20h]
+  0000000140537186: E8 EE D2 B3 FF     call        0000000140074479
+  000000014053718B: 48 8B 5D E0        mov         rbx,qword ptr [rbp-20h]
+  000000014053718F: B2 01              mov         dl,1
+  0000000140537191: 48 8B CB           mov         rcx,rbx
+  0000000140537194: 48 8B 03           mov         rax,qword ptr [rbx]
+  0000000140537197: FF 90 A0 01 00 00  call        qword ptr [rax+00000000000001A0h]
+  000000014053719D: 48 8B 0D 6C 90 7F  mov         rcx,qword ptr [0000000143D30210h]
+                    03
+  00000001405371A4: 48 85 C9           test        rcx,rcx
+  00000001405371A7: 75 1F              jne         00000001405371C8
+  00000001405371A9: 4C 8D 05 38 8A A5  lea         r8,[0000000142F8FBE8h] ; float=9.1193e+11
+                    02
+  00000001405371B0: BA 87 00 00 00     mov         edx,87h
+  00000001405371B5: 48 8D 0D 64 8A A5  lea         rcx,[0000000142F8FC20h] ; float=1.01562e+21
+                    02
+  00000001405371BC: E8 1E FF B2 FF     call        00000001400670DF
+  00000001405371C1: 48 8B 0D 48 90 7F  mov         rcx,qword ptr [0000000143D30210h]
+                    03
+  00000001405371C8: 48 8B BB 10 01 00  mov         rdi,qword ptr [rbx+0000000000000110h]
+                    00
+  00000001405371CF: E8 E2 F1 AC FF     call        00000001400063B6
+  00000001405371D4: 48 8B D0           mov         rdx,rax
+  00000001405371D7: 48 8B CF           mov         rcx,rdi
+  00000001405371DA: E8 AB 54 AD FF     call        000000014000C68A
+  00000001405371DF: 44 0F 2E 15 CD 4C  ucomiss     xmm10,dword ptr [0000000142F8BEB4h] ; float=1
+                    A5 02
+  00000001405371E7: 74 5D              je          0000000140537246
+  00000001405371E9: 41 0F 28 CA        movaps      xmm1,xmm10
+  00000001405371ED: 48 8B CB           mov         rcx,rbx
+  00000001405371F0: E8 15 50 AF FF     call        000000014002C20A
+  00000001405371F5: 48 8B 03           mov         rax,qword ptr [rbx]
+  00000001405371F8: 48 8B CB           mov         rcx,rbx
+  00000001405371FB: FF 90 58 05 00 00  call        qword ptr [rax+0000000000000558h]
+  0000000140537201: 48 85 C0           test        rax,rax
+  0000000140537204: 74 34              je          000000014053723A
+  0000000140537206: 48 8B 03           mov         rax,qword ptr [rbx]
+  0000000140537209: 41 B0 01           mov         r8b,1
+  000000014053720C: 33 D2              xor         edx,edx
+  000000014053720E: 48 8B CB           mov         rcx,rbx
+  0000000140537211: FF 90 38 05 00 00  call        qword ptr [rax+0000000000000538h]
+  0000000140537217: 4C 8B 83 C8 00 00  mov         r8,qword ptr [rbx+00000000000000C8h]
+                    00
+  000000014053721E: 45 33 C9           xor         r9d,r9d
+  0000000140537221: 48 8B 0D 48 CA 7F  mov         rcx,qword ptr [0000000143D33C70h]
+                    03
+  0000000140537228: 48 8B D3           mov         rdx,rbx
+  000000014053722B: 4C 89 7C 24 28     mov         qword ptr [rsp+28h],r15
+  0000000140537230: 44 88 7C 24 20     mov         byte ptr [rsp+20h],r15b
+  0000000140537235: E8 76 C7 B4 FF     call        00000001400839B0
+  000000014053723A: 48 8B 0D C7 CA 7F  mov         rcx,qword ptr [0000000143D33D08h]
+                    03
+  0000000140537241: E8 F1 D7 B3 FF     call        0000000140074A37
+  0000000140537246: F7 43 38 FF 03 00  test        dword ptr [rbx+38h],3FFh
+                    00
+  000000014053724D: 77 18              ja          0000000140537267
+  000000014053724F: 4C 8D 05 AA 51 A5  lea         r8,[0000000142F8C400h] ; float=2.30959e+20
+                    02
+  0000000140537256: BA 55 00 00 00     mov         edx,55h
+  000000014053725B: 48 8D 0D DE 50 A5  lea         rcx,[0000000142F8C340h] ; float=1.01562e+21
+                    02
+  0000000140537262: E8 78 FE B2 FF     call        00000001400670DF
+  0000000140537267: F0 0F C1 73 38     lock xadd   dword ptr [rbx+38h],esi
+  000000014053726C: FF CE              dec         esi
+  000000014053726E: F7 C6 FF 03 00 00  test        esi,3FFh
+  0000000140537274: 0F 85 74 01 00 00  jne         00000001405373EE
+  000000014053727A: 48 8B 43 30        mov         rax,qword ptr [rbx+30h]
+  000000014053727E: 48 8D 4B 30        lea         rcx,[rbx+30h]
+  0000000140537282: FF 50 08           call        qword ptr [rax+8]
+  0000000140537285: E9 64 01 00 00     jmp         00000001405373EE
+  000000014053728A: 4C 8B 75 E8        mov         r14,qword ptr [rbp-18h]
+  000000014053728E: 4D 85 F6           test        r14,r14
+  0000000140537291: 0F 84 50 01 00 00  je          00000001405373E7
+  0000000140537297: 48 8B 05 6A CA 7F  mov         rax,qword ptr [0000000143D33D08h]
+                    03
+  000000014053729E: 48 8B 88 A8 00 00  mov         rcx,qword ptr [rax+00000000000000A8h]
+                    00
+  00000001405372A5: 48 8B 71 18        mov         rsi,qword ptr [rcx+18h]
+  00000001405372A9: 48 8B C6           mov         rax,rsi
+  00000001405372AC: 48 85 F6           test        rsi,rsi
+  00000001405372AF: 75 04              jne         00000001405372B5
+  00000001405372B1: 48 8B 41 10        mov         rax,qword ptr [rcx+10h]
+  00000001405372B5: 48 85 C0           test        rax,rax
+  00000001405372B8: 74 37              je          00000001405372F1
+  00000001405372BA: 48 85 F6           test        rsi,rsi
+  00000001405372BD: 75 04              jne         00000001405372C3
+  00000001405372BF: 48 8B 71 10        mov         rsi,qword ptr [rcx+10h]
+  00000001405372C3: 48 8D 15 6E 71 A8  lea         rdx,[0000000142FBE438h] ; float=6.80008e+22
+                    02
+  00000001405372CA: 83 CF 04           or          edi,4
+  00000001405372CD: 48 8D 4D F0        lea         rcx,[rbp-10h]
+  00000001405372D1: E8 47 89 B2 FF     call        000000014005FC1D
+  00000001405372D6: 48 8B 16           mov         rdx,qword ptr [rsi]
+  00000001405372D9: 48 8B CE           mov         rcx,rsi
+  00000001405372DC: 48 8B D8           mov         rbx,rax
+  00000001405372DF: FF 92 38 02 00 00  call        qword ptr [rdx+0000000000000238h]
+  00000001405372E5: 48 8B 0B           mov         rcx,qword ptr [rbx]
+  00000001405372E8: 48 39 08           cmp         qword ptr [rax],rcx
+  00000001405372EB: 75 04              jne         00000001405372F1
+  00000001405372ED: B3 01              mov         bl,1
+  00000001405372EF: EB 02              jmp         00000001405372F3
+  00000001405372F1: 32 DB              xor         bl,bl
+  00000001405372F3: 40 F6 C7 04        test        dil,4
+  00000001405372F7: 74 09              je          0000000140537302
+  00000001405372F9: 48 8D 4D F0        lea         rcx,[rbp-10h]
+  00000001405372FD: E8 21 E7 B2 FF     call        0000000140065A23
+  0000000140537302: 84 DB              test        bl,bl
+  0000000140537304: 0F 84 DD 00 00 00  je          00000001405373E7
+  000000014053730A: 48 8B 05 F7 C9 7F  mov         rax,qword ptr [0000000143D33D08h]
+                    03
+  0000000140537311: 48 8B 88 A8 00 00  mov         rcx,qword ptr [rax+00000000000000A8h]
+                    00
+  0000000140537318: 48 8B 59 18        mov         rbx,qword ptr [rcx+18h]
+  000000014053731C: 48 85 DB           test        rbx,rbx
+  000000014053731F: 75 04              jne         0000000140537325
+  0000000140537321: 48 8B 59 10        mov         rbx,qword ptr [rcx+10h]
+  0000000140537325: 48 8B 4B 08        mov         rcx,qword ptr [rbx+8]
+  0000000140537329: B2 01              mov         dl,1
+  000000014053732B: E8 4A 30 AE FF     call        000000014001A37A
+  0000000140537330: 48 8B 03           mov         rax,qword ptr [rbx]
+  0000000140537333: 48 8B CB           mov         rcx,rbx
+  0000000140537336: FF 90 70 01 00 00  call        qword ptr [rax+0000000000000170h]
+  000000014053733C: E8 FE 06 B3 FF     call        0000000140067A3F
+  0000000140537341: B9 8C 00 00 00     mov         ecx,8Ch
+  0000000140537346: E8 41 7E B2 FF     call        000000014005F18C
+  000000014053734B: 48 8B C8           mov         rcx,rax
+  000000014053734E: 48 8B D8           mov         rbx,rax
+  0000000140537351: 48 8B 10           mov         rdx,qword ptr [rax]
+  0000000140537354: FF 92 C8 02 00 00  call        qword ptr [rdx+00000000000002C8h]
+  000000014053735A: 4C 8B 03           mov         r8,qword ptr [rbx]
+  000000014053735D: B2 01              mov         dl,1
+  000000014053735F: 48 8B CB           mov         rcx,rbx
+  0000000140537362: 41 FF 90 A0 01 00  call        qword ptr [r8+00000000000001A0h]
+                    00
+  0000000140537369: 49 8B 16           mov         rdx,qword ptr [r14]
+  000000014053736C: 49 8B CE           mov         rcx,r14
+  000000014053736F: FF 92 38 02 00 00  call        qword ptr [rdx+0000000000000238h]
+  0000000140537375: 48 8D 4B 28        lea         rcx,[rbx+28h]
+  0000000140537379: 45 33 C0           xor         r8d,r8d
+  000000014053737C: 48 8B D0           mov         rdx,rax
+  000000014053737F: E8 83 66 B3 FF     call        000000014006DA07
+  0000000140537384: F3 0F 10 5C 24 50  movss       xmm3,dword ptr [rsp+50h]
+  000000014053738A: 48 8D 8D A0 00 00  lea         rcx,[rbp+00000000000000A0h]
+                    00
+  0000000140537391: F3 0F 10 54 24 4C  movss       xmm2,dword ptr [rsp+4Ch]
+  0000000140537397: F3 0F 10 4C 24 48  movss       xmm1,dword ptr [rsp+48h]
+  000000014053739D: E8 C8 68 AD FF     call        000000014000DC6A
+  00000001405373A2: 48 8B 05 5F C9 7F  mov         rax,qword ptr [0000000143D33D08h]
+                    03
+  00000001405373A9: 48 8B 98 F8 00 00  mov         rbx,qword ptr [rax+00000000000000F8h]
+                    00
+  00000001405373B0: E8 87 4C B1 FF     call        000000014004C03C
+  00000001405373B5: 48 8B C8           mov         rcx,rax
+  00000001405373B8: E8 F9 EF AC FF     call        00000001400063B6
+  00000001405373BD: 48 89 44 24 30     mov         qword ptr [rsp+30h],rax
+  00000001405373C2: 4C 8D 8D A0 00 00  lea         r9,[rbp+00000000000000A0h]
+                    00
+  00000001405373C9: C6 44 24 28 01     mov         byte ptr [rsp+28h],1
+  00000001405373CE: 4C 8D 44 24 58     lea         r8,[rsp+58h]
+  00000001405373D3: 48 8B D3           mov         rdx,rbx
+  00000001405373D6: 48 C7 44 24 20 00  mov         qword ptr [rsp+20h],0
+                    00 00 00
+  00000001405373DF: 49 8B CE           mov         rcx,r14
+  00000001405373E2: E8 5C 99 B2 FF     call        0000000140060D43
+  00000001405373E7: 4C 8B B5 88 01 00  mov         r14,qword ptr [rbp+0000000000000188h]
+                    00
+  00000001405373EE: 44 0F 28 94 24 F0  movaps      xmm10,xmmword ptr [rsp+00000000000001F0h]
+                    01 00 00
+  00000001405373F7: 48
+
+  Summary
+
+     2F50000 .text

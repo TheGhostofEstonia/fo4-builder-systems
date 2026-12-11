@@ -1,0 +1,141 @@
+{
+  "id": "39",
+  "stencil_file": "39_tire_tread.png",
+  "stencil_name": "Tire tread impression",
+  "material_key": "tire_tread",
+  "material_name": "Truck Tread in Mud",
+  "substrate": "compacted sandy mud",
+  "palette": [
+    "#796A4E",
+    "#A0926B",
+    "#4B4D38"
+  ],
+  "description": "Repeating broad heavy truck tire tread impressions through compact sandy mud, crisp central recessed tread and softened granular edges, a little damp dark soil in deep grooves.",
+  "resolution": [
+    2048,
+    2048
+  ],
+  "texture_span_m": 0.8,
+  "suggested_relief_range_m": 0.003,
+  "source_stencil_relief_m": -0.0015,
+  "orientation": "Align with the surface direction; disable random rotation",
+  "surface_mode": "opaque",
+  "alpha_mode": "OPAQUE",
+  "alpha_threshold": 0,
+  "two_sided": false,
+  "tiling_intent": "repeatable surface; verify edges before claiming seamless",
+  "roughness_base": 0.88,
+  "roughness_range": [
+    0.71,
+    0.96
+  ],
+  "specular_base": 0.035,
+  "specular_range": [
+    0.016,
+    0.056
+  ],
+  "emittance_multiplier": 0,
+  "maps": {
+    "basecolor": {
+      "encoding": "sRGB RGB; add linear alpha for cutout",
+      "dds": "BC7_UNORM_SRGB",
+      "runtime_slot": "diffuse"
+    },
+    "normal_dx": {
+      "encoding": "linear tangent-space DirectX; +Y down",
+      "dds": "BC5_UNORM",
+      "runtime_slot": "normal"
+    },
+    "smoothspec": {
+      "encoding": "linear R=scalar specular; G=1-roughness; B unused",
+      "dds": "BC5_UNORM",
+      "runtime_slot": "smoothspec"
+    },
+    "height": {
+      "encoding": "linear normalized grayscale, preferably 16-bit PNG",
+      "role": "authoring only; not assigned to generic runtime displacement"
+    },
+    "roughness": {
+      "encoding": "linear grayscale PNG",
+      "role": "authoring; converted into smoothspec G"
+    },
+    "specular": {
+      "encoding": "linear grayscale PNG",
+      "role": "authoring; packed into smoothspec R"
+    }
+  },
+  "map_design_notes": "Separate material regions where possible. Height follows physical relief, never image brightness alone. Normal uses relief and physical span; tune subtly. Specular/roughness follow substrate and weathering, not just global grayscale. All numeric settings are artistic starting points, not measured BRDF values.",
+  "image_prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Repeating broad heavy truck tire tread impressions through compact sandy mud, crisp central recessed tread and softened granular edges, a little damp dark soil in deep grooves. Palette: #796A4E,#A0926B,#4B4D38. Opaque full-coverage material; no transparent background. Arrange surface features to repeat naturally at all image boundaries; no central focal object. ",
+  "slug": "39_tire_tread",
+  "opacity_mode": "OPAQUE",
+  "prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Repeating broad heavy truck tire tread impressions through compact sandy mud, crisp central recessed tread and softened granular edges, a little damp dark soil in deep grooves. Palette: #796A4E,#A0926B,#4B4D38. Opaque full-coverage material; no transparent background. Arrange surface features to repeat naturally at all image boundaries; no central focal object. ",
+  "base_roughness": 0.88,
+  "base_specular": 0.035,
+  "relief_amplitude_m": 0.003,
+  "physical_tile_size_m": 0.8,
+  "family": "ground",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Joint or impression recesses selected by local contrast; granular surface detail.",
+    "height_min_m": -0.002282266039401293,
+    "height_max_m": 0.00010769918299047276,
+    "slope_scale": 1.0,
+    "normal_min_z": 0.6618788242340088,
+    "roughness_range": [
+      0.8008144497871399,
+      0.9068726897239685
+    ],
+    "specular_range": [
+      0.17499999701976776,
+      0.17499999701976776
+    ],
+    "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+    "alpha_coverage_at_128": 1.0,
+    "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+  },
+  "runtime_files": [
+    {
+      "file": "39_tire_tread_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "ad54f9e0864f152952e2251ae2d87e4cfc0f5e30478ee0eb9d8bed4667d91fac"
+    },
+    {
+      "file": "39_tire_tread_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "629e4ac74e21595243ab411b84d1596f3c89c36798f3f3654d723a641a53ff61"
+    },
+    {
+      "file": "39_tire_tread_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "3fc78fcec713cf0bb0344f855a063e766fd67ceee0805b44a8cbb8fc4fafbaad"
+    }
+  ],
+  "source_sha256": "2dbd3bfa8558c2679aa4a9e124e61140620c5374de89ee2d7c18d966265a0f33"
+}

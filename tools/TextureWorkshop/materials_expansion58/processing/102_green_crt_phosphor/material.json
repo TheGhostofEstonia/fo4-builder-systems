@@ -1,0 +1,94 @@
+{
+  "id": "102",
+  "proposal_id": 174,
+  "slug": "102_green_crt_phosphor",
+  "material_key": "green_crt_phosphor",
+  "material_name": "Green CRT Phosphor",
+  "family": "display",
+  "roughness_base": 0.2,
+  "specular_base": 0.04,
+  "physical_tile_size_m": 0.45,
+  "relief_amplitude_m": 3e-05,
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 1.2,
+  "map_design_notes": "Material-aware estimates from generated imagery, not measured scans or a geometry bake. Height affects tangent normals only; silhouettes require geometry.",
+  "tiling": "Repeating composition requested; not guaranteed mathematically seamless.",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Only colored active phosphor/tube/panel/segments emit; dark housing and inactive traces remain unlit. No bloom baked into glow.",
+    "relief_range_m": 3e-05,
+    "roughness_range": [
+      0.20000000298023224,
+      0.22500000894069672
+    ],
+    "specular_strength_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ],
+    "normal_convention": "DirectX RG: -dH/dx and -dH/d(image-row), Z reconstructed positive",
+    "method": "Material-aware authored estimates, not measured PBR, photogrammetry or high-poly baking.",
+    "emissive_coverage": 0.45648980140686035
+  },
+  "runtime_files": [
+    {
+      "file": "102_green_crt_phosphor_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "8525a3b9dbd7b82131af8c4790a5e8ec53057ef5dbaa51b00220e43f7a087342"
+    },
+    {
+      "file": "102_green_crt_phosphor_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "c7fe6008b6a1bfb794ec4608caa4cf4e0ec9ab8f68d83b816572020dad09adee"
+    },
+    {
+      "file": "102_green_crt_phosphor_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "f5cc6fce848fd72d743f4e28e6d5ca290e0e764051cf75e5c237735e03f73808"
+    },
+    {
+      "file": "102_green_crt_phosphor_g.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "6793f0a7715a0416c3d579cfe34e84265eedc37cac6992e8a6a040c6a83b79d4"
+    }
+  ],
+  "source_sha256": "dd23d51686dc73aeb715e8c94a74a2ddda2f513493dae9467f9525b7792e24c1",
+  "prompt": "Use case: photorealistic-natural. Original 2048x2048 square seamless material texture for an old GREEN CRT PHOSPHOR display face, full-frame flat unwrapped phosphor coating behind dark glass. Dense delicate horizontal green scanlines and fine phosphor grain, uneven green aging with faint diffuse rectangular burn-in ghost zones but no legible lettering, worn tiny dark dead-phosphor specks. Mid-dark desaturated bottle-green inactive surface with distinctly brighter mint-green thin active scanlines. Grounded retrofuturistic Fallout 1-inspired industrial terminal material, hyperrealistic electronic microstructure. Front orthographic plane, uniform exposure across image, no screen bezel, no screen curvature, vignette, perspective, text, symbols, logos, objects, reflections, highlights or shadows. Emissive-color information only, NO bloom or light cast around pixels; luminous cores should be crisp and separate from darker inactive glass. Seamless continuous pattern."
+}

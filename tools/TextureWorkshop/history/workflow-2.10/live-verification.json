@@ -1,0 +1,14 @@
+{
+  "version": "2.10.0",
+  "object": "001",
+  "before_stretch": 99.99998569488868,
+  "after_stretch": 1.0000039742454592,
+  "transferred_masks": 2,
+  "original_geometry_uvs_pixels_preserved": true,
+  "library_and_selection_preserved": true,
+  "normal_falloff": false,
+  "backface_culling": false,
+  "paint_mode": "IMAGE",
+  "canvas": "TW | 001 t_mt00239_damaged_concrete mask | repaired UV",
+  "library_folder": "E:\\000EXTRACT\\SM_Concrete_07\\Materials\\Concrete_07\\MT00239-Damaged_Concrete\\"
+}

@@ -1,0 +1,80 @@
+{
+  "id": "6",
+  "slug": "GAZ51_06_Worn_Steel",
+  "family": "metal",
+  "roughness_base": 0.49,
+  "relief_amplitude_m": 0.0002,
+  "physical_tile_size_m": 0.4,
+  "use": "Wheel rims, steps, handles, fasteners",
+  "subject": "Dull gunmetal steel with irregular fine abrasions, scuffed brighter gray steel, scattered tiny brown oxidation specks, subdued dense metal grain, no directional brushed pattern.",
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "delivered_dimensions": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "prompt": "Use case: photorealistic-natural. Asset: one seamless square 2048x2048 basecolor texture for painting a vintage GAZ truck. Dull gunmetal steel with irregular fine abrasions, scuffed brighter gray steel, scattered tiny brown oxidation specks, subdued dense metal grain, no directional brushed pattern. Straight-on orthographic close surface scan, fills every edge, even flat neutral diffuse illumination, no directional shadows, no reflections or baked highlights, no perspective. No objects, truck shape, hardware, bolts, text, watermarks, borders or collage. Physically plausible detailed surface. Seamlessly repeatable edges. Color map only.",
+  "map_method": {
+    "method": "Material-aware artistic estimates, not measured PBR or photogrammetry.",
+    "normal_convention": "DirectX tangent normals: X right, Y down; BC5 RG with positive reconstructed Z.",
+    "height_range_m": [
+      -3.735685095307417e-05,
+      4.908513801638037e-06
+    ],
+    "normal_min_z": 0.9978998899459839,
+    "roughness_range": [
+      0.49000000953674316,
+      0.8248758912086487
+    ],
+    "specular_range": [
+      0.20000000298023224,
+      0.7849999666213989
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ]
+  },
+  "runtime_files": [
+    {
+      "file": "gaz51_06_worn_steel_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "73fb413d06aa1e81aae6b30815d01b58305e0316762d0afe27e11290b8df80df"
+    },
+    {
+      "file": "gaz51_06_worn_steel_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "112cbbe4b166b7aa4d69a74c5e3359ea58ea0d32639d228d8c057da94afea538"
+    },
+    {
+      "file": "gaz51_06_worn_steel_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "9a4ae44a339c82a359909c3c6014478813e6e6a8236bcd5f8cf4753fc4e133bf"
+    }
+  ]
+}

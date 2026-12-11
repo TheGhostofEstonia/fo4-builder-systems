@@ -1,0 +1,188 @@
+{
+  "id": "FAPDirectControl",
+  "state": "validated",
+  "config": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\examples\\behavior-direct-control.json",
+  "config_sha256": "6d0bf264da6ca2e0e489acb5e8eff12bc8ee8599813990e8df8e84f328a83762",
+  "work": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\behavior-projects\\FAPDirectControl\\builds\\20261022-134920-64526dfb",
+  "bundle": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\behavior-projects\\FAPDirectControl\\builds\\20261022-134920-64526dfb\\Data\\Meshes\\Actors\\FAPDirectControl",
+  "profile": "human_third",
+  "entry_mode": "direct",
+  "events": [
+    "FAP_Idle",
+    "FAP_Wave",
+    "FAP_Dance",
+    "FAP_Entered_Idle",
+    "FAP_Clip_Idle",
+    "FAP_Entered_Wave",
+    "FAP_Clip_Wave",
+    "_FAP_FINISHED_Wave",
+    "FAP_Entered_Dance",
+    "FAP_Clip_Dance"
+  ],
+  "states": [
+    {
+      "name": "Idle",
+      "animation": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\exports\\SubgraphNeutral.hkx",
+      "event": "FAP_Idle",
+      "loop": true,
+      "entered_event": "FAP_Entered_Idle",
+      "motion": "in_place",
+      "clip_event": "FAP_Clip_Idle",
+      "filename": "Animations\\Idle.hkx",
+      "duration": 1.0,
+      "source_sha256": "35ecc98f4e4614b734273089a99bead010483667befce0e4b0feb216e413bede"
+    },
+    {
+      "name": "Wave",
+      "animation": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\exports\\HandWave.hkx",
+      "event": "FAP_Wave",
+      "loop": false,
+      "return_to": "Idle",
+      "entered_event": "FAP_Entered_Wave",
+      "motion": "in_place",
+      "clip_event": "FAP_Clip_Wave",
+      "filename": "Animations\\Wave.hkx",
+      "duration": 4.0,
+      "source_sha256": "1cd9eccb55711056f98663d70085c82bceae3786403582a16ab8e33b028b8e70"
+    },
+    {
+      "name": "Dance",
+      "animation": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\exports\\FAPDance.hkx",
+      "event": "FAP_Dance",
+      "loop": true,
+      "entered_event": "FAP_Entered_Dance",
+      "motion": "in_place",
+      "clip_event": "FAP_Clip_Dance",
+      "filename": "Animations\\Dance.hkx",
+      "duration": 8.0,
+      "source_sha256": "ddf9243b9d50e3dcb518fb4ed92b64120af8e29808db3790c357da83049a01e8"
+    }
+  ],
+  "variables": {
+    "bGraphDriven": false,
+    "bAnimationDriven": false,
+    "bAllowRotation": false,
+    "bEquipOk": true,
+    "IsAttackReady": false,
+    "Speed": 0.0,
+    "SpeedSmoothed": 0.0,
+    "TurnDeltaSmoothed": 0.0,
+    "iState": 0,
+    "weaponSpeedMult": 1.0
+  },
+  "gameplay_verified": false,
+  "ck_verified": false,
+  "files": {
+    "Meshes\\Actors\\FAPDirectControl\\FAPDirectControlProject.hkx": "93f21de06cfd3c2c9e485127a4cf09b3c144706d5fbc9039d498eac2bffd8dda",
+    "Meshes\\Actors\\FAPDirectControl\\Animations\\Dance.hkx": "f6b3834526216f22cbb5533c9c238b094718eb84a6f581974a35b976bf445580",
+    "Meshes\\Actors\\FAPDirectControl\\Animations\\Idle.hkx": "46e80b0e3b0f8d68ed4ac9b6b12ca4b3ff0218cd2e1e97dd5ed906435910b212",
+    "Meshes\\Actors\\FAPDirectControl\\Animations\\Wave.hkx": "d60f632d6a0f6d45862ffb324784dd624455da4b2b0574f4420efc7738a78219",
+    "Meshes\\Actors\\FAPDirectControl\\Behaviors\\FAPDirectControlCore.hkx": "f5a1bbe5c7d1580e173cac0ad90f36e4084ea9d3f028da44019a63d162f16c5d",
+    "Meshes\\Actors\\FAPDirectControl\\Behaviors\\FAPDirectControlRoot.hkx": "5fb7ce419086d73778b260886abe7a60cd4581a4f5833986e03325ae557ec8c5",
+    "Meshes\\Actors\\FAPDirectControl\\CharacterAssets\\Skeleton.hkx": "ffd2a5d68c47cf998e505bae2af117ccf641fb7107182f0f28ebcedc65f60d96",
+    "Meshes\\Actors\\FAPDirectControl\\Characters\\FAPDirectControlCharacter.hkx": "a0a95370dce6a9a5609e549a45997f993d6beb7f658278099b6f894a65c60b78"
+  },
+  "packed": {
+    "Behaviors\\FAPDirectControlCore.hkx": {
+      "bytes": 6000,
+      "sha256": "f5a1bbe5c7d1580e173cac0ad90f36e4084ea9d3f028da44019a63d162f16c5d",
+      "pointer_size": 8,
+      "version": "hk_2014.1.0-r1",
+      "objects": 19,
+      "classes": {
+        "hkRootLevelContainer": 1,
+        "hkbBehaviorGraphStringData": 1,
+        "hkbVariableValueSet": 1,
+        "hkbBehaviorGraphData": 1,
+        "hkbBlendingTransitionEffect": 1,
+        "hkbClipGenerator": 3,
+        "hkbStateMachineEventPropertyArray": 3,
+        "hkbStateMachineStateInfo": 3,
+        "hkbClipTriggerArray": 1,
+        "hkbStateMachineTransitionInfoArray": 2,
+        "hkbStateMachine": 1,
+        "hkbBehaviorGraph": 1
+      },
+      "readback_xml": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\behavior-projects\\FAPDirectControl\\builds\\20261022-134920-64526dfb\\readback\\FAPDirectControlCore\\FAPDirectControlCore.xml",
+      "semantic_roundtrip": true
+    },
+    "Behaviors\\FAPDirectControlRoot.hkx": {
+      "bytes": 6000,
+      "sha256": "5fb7ce419086d73778b260886abe7a60cd4581a4f5833986e03325ae557ec8c5",
+      "pointer_size": 8,
+      "version": "hk_2014.1.0-r1",
+      "objects": 19,
+      "classes": {
+        "hkRootLevelContainer": 1,
+        "hkbBehaviorGraphStringData": 1,
+        "hkbVariableValueSet": 1,
+        "hkbBehaviorGraphData": 1,
+        "hkbBlendingTransitionEffect": 1,
+        "hkbClipGenerator": 3,
+        "hkbStateMachineEventPropertyArray": 3,
+        "hkbStateMachineStateInfo": 3,
+        "hkbClipTriggerArray": 1,
+        "hkbStateMachineTransitionInfoArray": 2,
+        "hkbStateMachine": 1,
+        "hkbBehaviorGraph": 1
+      },
+      "readback_xml": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\behavior-projects\\FAPDirectControl\\builds\\20261022-134920-64526dfb\\readback\\FAPDirectControlRoot\\FAPDirectControlRoot.xml",
+      "semantic_roundtrip": true
+    },
+    "Characters\\FAPDirectControlCharacter.hkx": {
+      "bytes": 1776,
+      "sha256": "a0a95370dce6a9a5609e549a45997f993d6beb7f658278099b6f894a65c60b78",
+      "pointer_size": 8,
+      "version": "hk_2014.1.0-r1",
+      "objects": 5,
+      "classes": {
+        "hkRootLevelContainer": 1,
+        "hkbMirroredSkeletonInfo": 1,
+        "hkbCharacterStringData": 1,
+        "hkbVariableValueSet": 1,
+        "hkbCharacterData": 1
+      },
+      "readback_xml": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\behavior-projects\\FAPDirectControl\\builds\\20261022-134920-64526dfb\\readback\\FAPDirectControlCharacter\\FAPDirectControlCharacter.xml",
+      "semantic_roundtrip": true
+    },
+    "FAPDirectControlProject.hkx": {
+      "bytes": 1120,
+      "sha256": "93f21de06cfd3c2c9e485127a4cf09b3c144706d5fbc9039d498eac2bffd8dda",
+      "pointer_size": 8,
+      "version": "hk_2014.1.0-r1",
+      "objects": 3,
+      "classes": {
+        "hkRootLevelContainer": 1,
+        "hkbProjectStringData": 1,
+        "hkbProjectData": 1
+      },
+      "readback_xml": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\behavior-projects\\FAPDirectControl\\builds\\20261022-134920-64526dfb\\readback\\FAPDirectControlProject\\FAPDirectControlProject.xml",
+      "semantic_roundtrip": true
+    }
+  },
+  "linkage": "Direct state-machine root, for comparison against native RACE subgraph selection. This mode does not use a subgraph.",
+  "tools": {
+    "java": {
+      "path": "C:\\Program Files\\Java\\jdk-24\\bin\\java.exe",
+      "sha256": "b0a2ece9efc743df1d01b316640bf6272fac378660193629cfa315e26b66bfa6"
+    },
+    "jar": {
+      "path": "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Files\\HKX Pack\\hkxpack-cli.jar",
+      "sha256": "36365a615d1635715e7c07a110f1dce051efc6bb0a6897cd5954462c358bc0c4"
+    },
+    "reader": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\BlenderAutoCollision\\reference\\pynifly-29.1.0\\io_scene_nifly\\hkx\\anim_fo4.py",
+      "sha256": "9b46fb0dfe48710f0333ec89a50019d79592063b40844d6175961d8065257d67"
+    }
+  },
+  "templates": {
+    "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\ExampleRootBehavior.xml": "30d8f5b5acedcae1b160b455ca3c6ccb63db140af45477df72288768e38b2d5a",
+    "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Seeker Mine\\Export\\Behaviors\\SeekerMineCoreBehavior.xml": "27331b1c41836763749c8ee3d83f56254af38ff97e71b914874e67ca8f31e507",
+    "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Samples\\Sample Behavior - Seeker Mine\\Export\\Characters\\SeekerMineCharacter.xml": "15425b36f1e56eff3cf319f08fa3de803d740d9121d208efcda13e8a630cfda5",
+    "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Files\\CharacterProject.xml": "f99f3982b1cf30f10a0f0f85bc148b18de1a38cf8433e82591954751b7274e17",
+    "C:\\Users\\taavi\\Downloads\\New Creatures Behavior and Implementation Tutorial-56676-1-00-1639800561\\New Creature Tutorial\\Files\\CharacterController.xml": "de86c41f703a11f346685e33bf5e85c69209bd61cdc8722f01e545f1b6eb321b"
+  },
+  "project_relative": "Actors\\FAPDirectControl\\FAPDirectControlProject.hkx",
+  "root_relative": "Actors\\FAPDirectControl\\Behaviors\\FAPDirectControlRoot.hkx",
+  "core_relative": "Actors\\FAPDirectControl\\Behaviors\\FAPDirectControlCore.hkx"
+}

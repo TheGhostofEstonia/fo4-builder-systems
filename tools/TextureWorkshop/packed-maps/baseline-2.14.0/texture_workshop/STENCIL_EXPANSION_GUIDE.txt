@@ -1,0 +1,51 @@
+20 material stencils: new stencil IDs 50-69; total installed library 69.
+
+Texture Lab > Material detail stencils. Activate Paint selected material first,
+select a thumbnail, then Use selected stencil. Use recommended stroke enables
+anchored stamps; click and drag out a stamp. Directional masks keep their orientation.
+White reveals the selected material; black protects the surface. These are coverage
+masks, not measured height maps. They do not replace the selected material color/maps.
+Use an emissive material for CRT, neon and display masks. The stencil does not
+change glow intensity. Relief suggestions are artistic starting points only.
+All new masks are native 2048x2048, with soft stamp falloff and a black 64px border.
+
+50: Ribbed rebar lattice | materials 52
+  Crossed reinforcing bars with short diagonal grip ribs and small corrosion breaks.
+51: Galvanized zinc spangles | materials 56,60,63
+  Unequal polygonal zinc crystals with fine directional facets; primarily color and roughness variation.
+52: Verdigris edge bloom | materials 57,59,66
+  Granular copper patina grows outward from narrow meandering edges and joints.
+53: Contact polish arcs | materials 58,59,63,65
+  Overlapping curved contact-wear bands reveal polished metal; shallow directional scuffs interrupt the arcs.
+54: Plating blister rims | materials 60,64
+  Raised plating bubbles break into irregular cap rims and nearby detached flakes.
+55: Brazed joint fillet | materials 66,67
+  A T-shaped capillary fillet with broad wetting shoulders and small solder or braze droplets.
+56: Laminate fiber tears | materials 55,80,84,106
+  Long brittle veneer or laminate tears end in fine directional paper and wood fibers.
+57: Herringbone parquet joints | materials 69
+  Interlocking perpendicular parquet strips form a coherent herringbone joint pattern.
+58: Tar patch perimeter | materials 71
+  A broken irregular asphalt-repair perimeter with scattered aggregate at its edge.
+59: Fiber-cement edge fray | materials 72,76
+  Fine reinforcing fibers hang from an uneven fractured sheet edge.
+60: Conveyor abrasion lanes | materials 77,78
+  Parallel conveyor contact lanes and small directional scuffs reveal worn rubber.
+61: Plastic stress whitening | materials 75,79
+  Fine branched stress-crazing follows a curved strain band; use color or roughness, not deep displacement.
+62: Burlap weave snags | materials 83,97
+  Over-under woven strands include broken thread ends and loose projecting fibers.
+63: Cardboard flute exposure | materials 84,87
+  Parallel cardboard core flutes are revealed within an irregular torn facing-paper window.
+64: Mycelium branch colonies | materials 82,88
+  Thin branching fungal hyphae spread from several local colonies over damp wood.
+65: Calcium drip deposits | materials 86,90
+  Gravity-aligned mineral trails taper between uneven calcium beads and accumulated drip tips.
+66: Glass bubble inclusions | materials 54,75,99,100,101
+  Small dispersed bubble rings and shallow scratches interrupt otherwise intact glass.
+67: CRT scanline fragments | materials 102,104
+  Horizontal phosphor scanline fragments include localized gaps and dead-pixel wear.
+68: Neon tube U-bend | materials 103
+  A clean rounded U-shaped tube track with limited phosphor wear; paint an emissive material for glow.
+69: Seven-segment display bars | materials 105
+  Seven beveled display bars form a single figure-eight module; use an emissive material and erase unwanted bars.

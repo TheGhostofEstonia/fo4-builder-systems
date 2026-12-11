@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "plugin": "CKWTPatternDelivery.esp",
+  "quest": "CKWTPatternDelivery",
+  "compiler_run": true,
+  "native_records_created": true,
+  "gameplay_verified": false,
+  "references": [
+    {
+      "master": "CKWTPatternDelivery.esp",
+      "local_id": "000811",
+      "signature": "ACHR"
+    },
+    {
+      "master": "Fallout4.esm",
+      "local_id": "000014",
+      "signature": "PLYR",
+      "editor_id": "PlayerRef",
+      "engine_singleton": true
+    },
+    {
+      "master": "Fallout4.esm",
+      "local_id": "023736",
+      "signature": "ALCH",
+      "editor_id": "Stimpak"
+    }
+  ],
+  "contacts": [
+    {
+      "actor": "CKWTPDeliveryCourier",
+      "npc": 16779280,
+      "reference": 16779281,
+      "base": 202810,
+      "anchor": "SanctuaryLocationCenterMarker",
+      "position": [
+        -81672.125,
+        87332.40625,
+        7695.283203125,
+        0.0,
+        -0.0,
+        2.650003671646118
+      ],
+      "respawn": false
+    }
+  ],
+  "events": [],
+  "kill_groups": [],
+  "rewards": [
+    {
+      "stage": 100,
+      "requires_stage": 20,
+      "caps": 50,
+      "xp": 25
+    }
+  ],
+  "patterns": {
+    "deliveries": [
+      {
+        "id": "Medicine",
+        "player_alias": 0,
+        "recipient_alias": 1,
+        "item": 145206,
+        "count": 3,
+        "requires_stage": 10,
+        "ready_stage": 20,
+        "stage": 100
+      }
+    ],
+    "escorts": [],
+    "defenses": [],
+    "conversations": []
+  },
+  "files": {
+    "Scripts/CKWT_CKWTPatternDelive_f3e01ca3_Q.pex": {
+      "source": "compiled/CKWT_CKWTPatternDelive_f3e01ca3_Q.pex",
+      "sha256": "f1c3effed47ae21602bf14b10085f4d1600d817f14d449b4b7635b29f29ae4c0"
+    },
+    "Scripts/Source/User/CKWT_CKWTPatternDelive_f3e01ca3_Q.psc": {
+      "source": "source/CKWT_CKWTPatternDelive_f3e01ca3_Q.psc",
+      "sha256": "f131c88ad4a4f3692813fd2d9e15845db8b2150ee01e9d6cdfec0ad9048715ab"
+    },
+    "Scripts/CKWT_CKWTPatternDelive_f3e01ca3_Ie523.pex": {
+      "source": "compiled/CKWT_CKWTPatternDelive_f3e01ca3_Ie523.pex",
+      "sha256": "1e760b5d1602eb64c8a3dbd83a1064ed0c3e1df23ee0ca726d2dc38cb9e05d11"
+    },
+    "Scripts/Source/User/CKWT_CKWTPatternDelive_f3e01ca3_Ie523.psc": {
+      "source": "source/CKWT_CKWTPatternDelive_f3e01ca3_Ie523.psc",
+      "sha256": "6ebb1cc9cedc53cf437aa47ddfb26eee9ee123ec16f27afa68f2710ff7be4736"
+    },
+    "Scripts/CKWT_CKWTPatternDelive_f3e01ca3_D0407.pex": {
+      "source": "compiled/CKWT_CKWTPatternDelive_f3e01ca3_D0407.pex",
+      "sha256": "8b6229d28384c6fd99ffdb9b7d9a6f05669bd21cd6b8811e490a44541cc11feb"
+    },
+    "Scripts/Source/User/CKWT_CKWTPatternDelive_f3e01ca3_D0407.psc": {
+      "source": "source/CKWT_CKWTPatternDelive_f3e01ca3_D0407.psc",
+      "sha256": "7de5a5d4950334f999b837b016629e5cee1cc182bb5dcf1dee412134fafc4968"
+    },
+    "CKWTPatternDelivery.esp": {
+      "source": "CKWTPatternDelivery.esp",
+      "sha256": "52a498ce04457364c7a8fb7c982f2789325cf0626f02667721f0448c2d9ebaf0"
+    }
+  },
+  "replace_installed": {
+    "Scripts/CKWT_CKWTPatternDelive_f3e01ca3_Q.pex": "56d973a487f4ed205a3e00beb4a3435b70c3422496b77cfc4bb32406dc1fefb5",
+    "Scripts/Source/User/CKWT_CKWTPatternDelive_f3e01ca3_Q.psc": "f131c88ad4a4f3692813fd2d9e15845db8b2150ee01e9d6cdfec0ad9048715ab",
+    "Scripts/CKWT_CKWTPatternDelive_f3e01ca3_Ie523.pex": "5fb97046f5d810dc41d1197b0ded7efc482ce15190be703b5e55cc1460768eee",
+    "Scripts/Source/User/CKWT_CKWTPatternDelive_f3e01ca3_Ie523.psc": "45bd4c180514756aae7fe2cd43583732e743027f637348752a11a5af707194c4",
+    "Scripts/CKWT_CKWTPatternDelive_f3e01ca3_D0407.pex": "72fe6eca872c97bb96fc99653a2926c1d2cebeabaa91ef26a4afb27c3c0ef386",
+    "Scripts/Source/User/CKWT_CKWTPatternDelive_f3e01ca3_D0407.psc": "7de5a5d4950334f999b837b016629e5cee1cc182bb5dcf1dee412134fafc4968",
+    "CKWTPatternDelivery.esp": "52a498ce04457364c7a8fb7c982f2789325cf0626f02667721f0448c2d9ebaf0"
+  }
+}

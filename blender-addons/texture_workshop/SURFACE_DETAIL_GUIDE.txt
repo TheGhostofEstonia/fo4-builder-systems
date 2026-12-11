@@ -1,0 +1,56 @@
+TEXTURE WORKSHOP 2.8 - SURFACE DETAIL AND UV QUALITY
+
+Open Texture Lab > Surface detail / wear. On an older layer, click Enable
+surface detail controls once. The upgrade preserves its painted coverage,
+colour, roughness and glow settings. All new channel amounts default to zero.
+
+1. Pick a painted layer with its Paint button.
+2. Choose Mottled, Pores, Brushed or Wash as a starting point.
+3. Adjust colour variation/wash, roughness variation/offset and micro relief
+   independently. Off resets those five amounts and keeps both masks.
+4. To limit the effect, click Paint detail mask and drag on the mesh.
+   A NEW detail mask starts black, so it initially removes the all-over detail
+   until you paint white. Erase detail mask paints black to remove that effect.
+5. Return to coverage painting to change where the material itself is present.
+6. Pack textures + save project, then bake the complete stack in Fallout 4 export.
+
+Grain produces mottling; Pores produces small cellular spots; Ridges produces
+bands. Scale changes frequency. Stretch changes each axis; Angle rotates the
+pattern around the UV plane. Seed changes the pattern. Distortion adds centered
+noise to its coordinates. Detail coordinates follow the material's source UV
+and Texture tiling; the painted detail mask follows the separate coverage UV.
+Existing overlapping coverage UVs repeat detail paint, just like coverage paint.
+
+Colour wash brightens (positive) or darkens (negative) the existing colour.
+It does not replace the source texture. Roughness offset can paint oily/wet
+patches or chalky/matte wear without changing colour. Pores defaults to roughness
+only. Micro relief is signed bump distance in Blender units: use very small
+values, or zero for no relief. It changes shading, not mesh geometry. These
+controls do not change emission; Glow / neon remains independently adjustable.
+The effect is always limited by the material layer's existing coverage.
+
+Each layer has one optional detail mask shared by its detail controls. Different
+control amounts are independent; this is not a separate paint image per channel.
+The mask uses the coverage image's resolution and is packed with the project.
+Shared materials and masks are copied before editing the current object.
+
+UV QUALITY REPORT
+Texture Lab > UV quality report > Inspect UV density and distortion.
+When a Workshop layer is active, inspect its coverage UV and actual mask size.
+Otherwise inspect the active UV at the Fallout export resolution.
+The report gives pixels per metre (when scene units are configured), or pixels
+per Blender unit, plus directional stretch, collapsed UVs and faces outside 0-1.
+It includes the object's world scale. It inspects the BASE mesh, not modifiers.
+It does not detect overlapping islands or automatically change UV coordinates.
+Reports are snapshots: run again after edits. Full face indices and values are
+in the Text Editor datablock 'TW UV audit'. Mirrored triangles are informational.
+Density alone is not a measure of UV occupancy or packing efficiency.
+
+EXPORT
+The existing full-stack baker includes these controls in diffuse, SmoothSpec
+and tangent-normal maps. It emits DDS/BGSM and a baked mesh copy as before.
+The mask is an authoring asset; the final game textures contain the result.
+Procedural preview cost grows with layer count; export flattens the stack.
+Fallout renderer parity still needs checking in the Creation Kit/game.
+
+See FALLOUT_EXPORT_GUIDE.txt for DDS channels, alpha, glow and special profiles.

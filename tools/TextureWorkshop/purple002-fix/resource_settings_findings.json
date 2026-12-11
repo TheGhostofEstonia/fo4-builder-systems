@@ -1,0 +1,23 @@
+{
+  "application": "NifSkope 2.0 Dev 11, Qt 6.10.1",
+  "settings_location": "HKCU\\Software\\NifTools\\NifSkope 2.0",
+  "storage": "Top-level Game Paths, Game Folders and Game Status are REG_BINARY Qt QVariant maps; they are not registry subkeys.",
+  "fallout4_enabled": true,
+  "fallout4_game_path": "D:/SteamLibrary/steamapps/common/Fallout 4/Data",
+  "fallout4_resource_folders": [
+    "D:/SteamLibrary/steamapps/common/Fallout 4/Data/Meshes/000SafeHavenMeshes",
+    "D:/SteamLibrary/steamapps/common/Fallout 4/Data/Textures/000SafeHavenTextures",
+    "D:/SteamLibrary/steamapps/common/Fallout 4/Data/Textures",
+    "D:/SteamLibrary/steamapps/common/Fallout 4/Data/Meshes",
+    "D:/SteamLibrary/steamapps/common/Fallout 4/Data"
+  ],
+  "settings_modified": false,
+  "asset_modified": false,
+  "source_observation": "GameManager loads these QVariant maps and caches resource file inventories in BA2File; get_file consults that cache. nifskope.ini is used for locale, not these game resource settings.",
+  "source_urls": [
+    "https://github.com/fo76utils/nifskope/blob/develop/src/gamemanager.cpp",
+    "https://github.com/fo76utils/nifskope/blob/develop/src/main.cpp"
+  ],
+  "parent_live_confirmation": "Root observed File > Close Resources (Alt+Q), then File > Reload (Alt+X), change the same002 window from magenta to the correct brown/moss textured render.",
+  "conclusion": "Stale NifSkope resource cache; exported NIF/BGSM/DDS and configured Fallout4 resource roots were valid."
+}

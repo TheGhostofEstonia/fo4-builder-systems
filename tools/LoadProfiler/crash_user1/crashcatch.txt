@@ -1,0 +1,13 @@
+23:52:13.631 found Fallout4.exe pid 188072
+23:52:40.881 attached
+23:52:40.931 first-chance C++ exception at KERNELBASE.dll+C569A  RaiseException+0x8A
+23:52:40.981 first-chance C++ exception at KERNELBASE.dll+C569A  RaiseException+0x8A
+23:52:40.983 first-chance C++ exception at KERNELBASE.dll+C569A  RaiseException+0x8A
+23:52:40.999 first-chance C++ exception at KERNELBASE.dll+C569A  RaiseException+0x8A
+23:52:41.003 first-chance C++ exception at KERNELBASE.dll+C569A  RaiseException+0x8A
+23:52:41.008 first-chance C++ exception at KERNELBASE.dll+C569A  RaiseException+0x8A
+23:52:41.017 first-chance C++ exception at KERNELBASE.dll+C569A  RaiseException+0x8A
+23:52:41.020 first-chance C++ exception at KERNELBASE.dll+C569A  RaiseException+0x8A
+23:52:41.025 first-chance C++ exception at KERNELBASE.dll+C569A  RaiseException+0x8A
+00:41:09.513 process exited, code 00000000
+00:41:09.514 exception counts: 406D1388=1, E06D7363=9

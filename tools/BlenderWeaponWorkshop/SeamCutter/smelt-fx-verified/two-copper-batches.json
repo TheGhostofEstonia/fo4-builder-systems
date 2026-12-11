@@ -1,0 +1,96 @@
+[
+  [
+    0.03,
+    {}
+  ],
+  [
+    1.17,
+    {
+      "M7SmeltCopper": "0xFF000FB0"
+    }
+  ],
+  [
+    1.26,
+    {
+      "M7SmeltCopper": "0xFF000FB0",
+      "M7SmeltHeat": "0xFF000F9F"
+    }
+  ],
+  [
+    2.11,
+    {
+      "M7SmeltCopper": "0xFF000FB0",
+      "M7SmeltHeat": "0xFF000F9F",
+      "M7SmeltSparks": "0xFF000F95"
+    }
+  ],
+  [
+    5.28,
+    {
+      "M7SmeltCopper": "0xFF000FB0",
+      "M7SmeltHeat": "0xFF000F9F",
+      "M7SmeltSparks": "0xFF000F95",
+      "M7SmeltPour": "0xFF000F96"
+    }
+  ],
+  [
+    9.36,
+    {
+      "M7SmeltCopper": "0xFF000FB0",
+      "M7SmeltPour": "0xFF000F96"
+    }
+  ],
+  [
+    9.44,
+    {
+      "M7SmeltCopper": "0xFF000FB0"
+    }
+  ],
+  [
+    10.1,
+    {
+      "M7SmeltCopper": "0xFF000F96"
+    }
+  ],
+  [
+    10.18,
+    {
+      "M7SmeltCopper": "0xFF000F96",
+      "M7SmeltHeat": "0xFF000FB0"
+    }
+  ],
+  [
+    11.06,
+    {
+      "M7SmeltCopper": "0xFF000F96",
+      "M7SmeltHeat": "0xFF000FB0",
+      "M7SmeltSparks": "0xFF000F9F"
+    }
+  ],
+  [
+    14.23,
+    {
+      "M7SmeltCopper": "0xFF000F96",
+      "M7SmeltHeat": "0xFF000FB0",
+      "M7SmeltSparks": "0xFF000F9F",
+      "M7SmeltPour": "0xFF000F95"
+    }
+  ],
+  [
+    18.31,
+    {
+      "M7SmeltCopper": "0xFF000F96",
+      "M7SmeltPour": "0xFF000F95"
+    }
+  ],
+  [
+    18.4,
+    {
+      "M7SmeltCopper": "0xFF000F96"
+    }
+  ],
+  [
+    19.12,
+    {}
+  ]
+]

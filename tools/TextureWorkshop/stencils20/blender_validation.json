@@ -1,0 +1,334 @@
+{
+  "status": "passed",
+  "stencils": [
+    {
+      "id": "50",
+      "name": "Ribbed rebar lattice",
+      "file": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\texture_workshop\\assets\\stencils\\50_rebar_rib_lattice.png",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "operator": "FINISHED",
+      "brush_settings_preserved": true,
+      "recommended_stroke": "ANCHORED",
+      "recommended_spacing": 18,
+      "directional": true,
+      "paint_canvas_unchanged": true,
+      "material_color_unchanged": true
+    },
+    {
+      "id": "51",
+      "name": "Galvanized zinc spangles",
+      "file": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\texture_workshop\\assets\\stencils\\51_galvanized_spangles.png",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "operator": "FINISHED",
+      "brush_settings_preserved": true,
+      "recommended_stroke": "ANCHORED",
+      "recommended_spacing": 18,
+      "directional": false,
+      "paint_canvas_unchanged": true,
+      "material_color_unchanged": true
+    },
+    {
+      "id": "52",
+      "name": "Verdigris edge bloom",
+      "file": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\texture_workshop\\assets\\stencils\\52_verdigris_edge_bloom.png",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "operator": "FINISHED",
+      "brush_settings_preserved": true,
+      "recommended_stroke": "ANCHORED",
+      "recommended_spacing": 18,
+      "directional": true,
+      "paint_canvas_unchanged": true,
+      "material_color_unchanged": true
+    },
+    {
+      "id": "53",
+      "name": "Contact polish arcs",
+      "file": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\texture_workshop\\assets\\stencils\\53_contact_polish_arcs.png",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "operator": "FINISHED",
+      "brush_settings_preserved": true,
+      "recommended_stroke": "ANCHORED",
+      "recommended_spacing": 18,
+      "directional": true,
+      "paint_canvas_unchanged": true,
+      "material_color_unchanged": true
+    },
+    {
+      "id": "54",
+      "name": "Plating blister rims",
+      "file": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\texture_workshop\\assets\\stencils\\54_plating_blisters.png",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "operator": "FINISHED",
+      "brush_settings_preserved": true,
+      "recommended_stroke": "ANCHORED",
+      "recommended_spacing": 18,
+      "directional": false,
+      "paint_canvas_unchanged": true,
+      "material_color_unchanged": true
+    },
+    {
+      "id": "55",
+      "name": "Brazed joint fillet",
+      "file": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\texture_workshop\\assets\\stencils\\55_brazed_joint_fillet.png",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "operator": "FINISHED",
+      "brush_settings_preserved": true,
+      "recommended_stroke": "ANCHORED",
+      "recommended_spacing": 18,
+      "directional": true,
+      "paint_canvas_unchanged": true,
+      "material_color_unchanged": true
+    },
+    {
+      "id": "56",
+      "name": "Laminate fiber tears",
+      "file": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\texture_workshop\\assets\\stencils\\56_laminate_fiber_tears.png",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "operator": "FINISHED",
+      "brush_settings_preserved": true,
+      "recommended_stroke": "ANCHORED",
+      "recommended_spacing": 18,
+      "directional": true,
+      "paint_canvas_unchanged": true,
+      "material_color_unchanged": true
+    },
+    {
+      "id": "57",
+      "name": "Herringbone parquet joints",
+      "file": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\texture_workshop\\assets\\stencils\\57_parquet_joint_pattern.png",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "operator": "FINISHED",
+      "brush_settings_preserved": true,
+      "recommended_stroke": "ANCHORED",
+      "recommended_spacing": 18,
+      "directional": true,
+      "paint_canvas_unchanged": true,
+      "material_color_unchanged": true
+    },
+    {
+      "id": "58",
+      "name": "Tar patch perimeter",
+      "file": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\texture_workshop\\assets\\stencils\\58_tar_patch_perimeter.png",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "operator": "FINISHED",
+      "brush_settings_preserved": true,
+      "recommended_stroke": "ANCHORED",
+      "recommended_spacing": 18,
+      "directional": false,
+      "paint_canvas_unchanged": true,
+      "material_color_unchanged": true
+    },
+    {
+      "id": "59",
+      "name": "Fiber-cement edge fray",
+      "file": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\texture_workshop\\assets\\stencils\\59_fiber_cement_edge_fray.png",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "operator": "FINISHED",
+      "brush_settings_preserved": true,
+      "recommended_stroke": "ANCHORED",
+      "recommended_spacing": 18,
+      "directional": true,
+      "paint_canvas_unchanged": true,
+      "material_color_unchanged": true
+    },
+    {
+      "id": "60",
+      "name": "Conveyor abrasion lanes",
+      "file": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\texture_workshop\\assets\\stencils\\60_conveyor_abrasion_lanes.png",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "operator": "FINISHED",
+      "brush_settings_preserved": true,
+      "recommended_stroke": "ANCHORED",
+      "recommended_spacing": 18,
+      "directional": true,
+      "paint_canvas_unchanged": true,
+      "material_color_unchanged": true
+    },
+    {
+      "id": "61",
+      "name": "Plastic stress whitening",
+      "file": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\texture_workshop\\assets\\stencils\\61_plastic_stress_whitening.png",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "operator": "FINISHED",
+      "brush_settings_preserved": true,
+      "recommended_stroke": "ANCHORED",
+      "recommended_spacing": 18,
+      "directional": true,
+      "paint_canvas_unchanged": true,
+      "material_color_unchanged": true
+    },
+    {
+      "id": "62",
+      "name": "Burlap weave snags",
+      "file": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\texture_workshop\\assets\\stencils\\62_burlap_weave_snags.png",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "operator": "FINISHED",
+      "brush_settings_preserved": true,
+      "recommended_stroke": "ANCHORED",
+      "recommended_spacing": 18,
+      "directional": true,
+      "paint_canvas_unchanged": true,
+      "material_color_unchanged": true
+    },
+    {
+      "id": "63",
+      "name": "Cardboard flute exposure",
+      "file": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\texture_workshop\\assets\\stencils\\63_cardboard_flute_exposure.png",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "operator": "FINISHED",
+      "brush_settings_preserved": true,
+      "recommended_stroke": "ANCHORED",
+      "recommended_spacing": 18,
+      "directional": true,
+      "paint_canvas_unchanged": true,
+      "material_color_unchanged": true
+    },
+    {
+      "id": "64",
+      "name": "Mycelium branch colonies",
+      "file": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\texture_workshop\\assets\\stencils\\64_mycelium_branch_colonies.png",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "operator": "FINISHED",
+      "brush_settings_preserved": true,
+      "recommended_stroke": "ANCHORED",
+      "recommended_spacing": 18,
+      "directional": false,
+      "paint_canvas_unchanged": true,
+      "material_color_unchanged": true
+    },
+    {
+      "id": "65",
+      "name": "Calcium drip deposits",
+      "file": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\texture_workshop\\assets\\stencils\\65_calcium_drip_deposits.png",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "operator": "FINISHED",
+      "brush_settings_preserved": true,
+      "recommended_stroke": "ANCHORED",
+      "recommended_spacing": 18,
+      "directional": true,
+      "paint_canvas_unchanged": true,
+      "material_color_unchanged": true
+    },
+    {
+      "id": "66",
+      "name": "Glass bubble inclusions",
+      "file": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\texture_workshop\\assets\\stencils\\66_glass_bubble_inclusions.png",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "operator": "FINISHED",
+      "brush_settings_preserved": true,
+      "recommended_stroke": "ANCHORED",
+      "recommended_spacing": 18,
+      "directional": false,
+      "paint_canvas_unchanged": true,
+      "material_color_unchanged": true
+    },
+    {
+      "id": "67",
+      "name": "CRT scanline fragments",
+      "file": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\texture_workshop\\assets\\stencils\\67_crt_scanline_fragments.png",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "operator": "FINISHED",
+      "brush_settings_preserved": true,
+      "recommended_stroke": "ANCHORED",
+      "recommended_spacing": 18,
+      "directional": true,
+      "paint_canvas_unchanged": true,
+      "material_color_unchanged": true
+    },
+    {
+      "id": "68",
+      "name": "Neon tube U-bend",
+      "file": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\texture_workshop\\assets\\stencils\\68_neon_tube_u_bend.png",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "operator": "FINISHED",
+      "brush_settings_preserved": true,
+      "recommended_stroke": "ANCHORED",
+      "recommended_spacing": 18,
+      "directional": true,
+      "paint_canvas_unchanged": true,
+      "material_color_unchanged": true
+    },
+    {
+      "id": "69",
+      "name": "Seven-segment display bars",
+      "file": "C:\\Users\\taavi\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\texture_workshop\\assets\\stencils\\69_seven_segment_bars.png",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "operator": "FINISHED",
+      "brush_settings_preserved": true,
+      "recommended_stroke": "ANCHORED",
+      "recommended_spacing": 18,
+      "directional": true,
+      "paint_canvas_unchanged": true,
+      "material_color_unchanged": true
+    }
+  ],
+  "blender_version": "5.2.4 LTS",
+  "addon_version": [
+    2,
+    12,
+    0
+  ],
+  "selector_count": 69,
+  "refresh_preserved_existing_selection": "07",
+  "limitations": "Headless selector and actual operator validation; no live viewport mouse stroke or game rendering claimed."
+}

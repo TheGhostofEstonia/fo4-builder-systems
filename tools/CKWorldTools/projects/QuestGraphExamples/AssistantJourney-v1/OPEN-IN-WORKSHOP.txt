@@ -1,0 +1,3 @@
+Open the matching named quest in Creation Kit, then Quest Workbench > Open visual graph > Open workspace.ckquest.
+Review native-checklist.txt; create/bind native records and compile in CK.
+These files are authoring drafts, not an ESP or installed scripts.

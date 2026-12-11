@@ -1,0 +1,163 @@
+{
+  "checks": [
+    {
+      "check": "export completed with NIF and collision",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "glow map exported (4 maps)",
+      "pass": true,
+      "detail": "{'diffuse': '000UPT/NoPackStack/NoPackStack_d.dds', 'normal': '000UPT/NoPackStack/NoPackStack_n.dds', 'smoothspec': '000UPT/NoPackStack/NoPackStack_s.dds', 'glow': '000UPT/NoPackStack/NoPackStack_g.dds'}"
+    },
+    {
+      "check": "no packed images in bundle blend",
+      "pass": true,
+      "detail": "[{'name': 'TW | NoPackStack_d.dds', 'packed': False, 'file': 'D:\\\\SteamLibrary\\\\steamapps\\\\common\\\\Fallout 4\\\\Tools\\\\TextureWorkshop\\\\bundle-no-pack\\\\integration-bundles\\\\NoPackStack_v001\\\\Data\\\\Textures\\\\000UPT\\\\NoPackStack\\\\NoPackStack_d.DDS', 'in_bundle': True, 'loaded': True, 'size': [1024, 1024]}, {'name': 'TW | NoPackStack_n.dds', 'packed': False, 'file': 'D:\\\\SteamLibrary\\\\steamapps\\\\common\\\\Fallout 4\\\\Tools\\\\TextureWorkshop\\\\bundle-no-pack\\\\integration-bundles\\\\NoPackStack_v001\\\\Data\\\\Textures\\\\000UPT\\\\NoPackStack\\\\NoPackStack_n.DDS', 'in_bundle': True, 'loaded': True, 'size': [1024, 1024]}, {'name': 'TW | NoPackStack_s.dds', 'packed': False, 'file': 'D:\\\\SteamLibrary\\\\steamapps\\\\common\\\\Fallout 4\\\\Tools\\\\TextureWorkshop\\\\bundle-no-pack\\\\integration-bundles\\\\NoPackStack_v001\\\\Data\\\\Textures\\\\000UPT\\\\NoPackStack\\\\NoPackStack_s.DDS', 'in_bundle': True, 'loaded': True, 'size': [1024, 1024]}, {'name': 'TW | NoPackStack_g.dds', 'packed': False, 'file': 'D:\\\\SteamLibrary\\\\steamapps\\\\common\\\\Fallout 4\\\\Tools\\\\TextureWorkshop\\\\bundle-no-pack\\\\integration-bundles\\\\NoPackStack_v001\\\\Data\\\\Textures\\\\000UPT\\\\NoPackStack\\\\NoPackStack_g.DDS', 'in_bundle': True, 'loaded': True, 'size': [1024, 1024]}]"
+    },
+    {
+      "check": "all maps reference the bundle DDS",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "all maps load from the bundle",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "bundle blend under 1 MB (4 x 1K maps no longer packed)",
+      "pass": true,
+      "detail": "0.241"
+    },
+    {
+      "check": "no session images left on the vanished temp folder",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "load_baked_mesh preview loads every map",
+      "pass": true,
+      "detail": "[('TW | NoPackStack_d.dds.001', (1024, 1024)), ('TW | NoPackStack_n.dds.001', (1024, 1024)), ('TW | NoPackStack_s.dds.001', (1024, 1024)), ('TW | NoPackStack_g.dds.001', (1024, 1024))]"
+    },
+    {
+      "check": "relative references survive moving the bundle",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "high-to-low bundle has no packed maps",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "high-to-low maps load from the bundle",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "installed diffuse DDS is valid BC7 1K",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "full_stack": {
+    "mb": 0.241,
+    "images": [
+      {
+        "name": "TW | NoPackStack_d.dds",
+        "packed": false,
+        "file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\bundle-no-pack\\integration-bundles\\NoPackStack_v001\\Data\\Textures\\000UPT\\NoPackStack\\NoPackStack_d.DDS",
+        "in_bundle": true,
+        "loaded": true,
+        "size": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "TW | NoPackStack_n.dds",
+        "packed": false,
+        "file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\bundle-no-pack\\integration-bundles\\NoPackStack_v001\\Data\\Textures\\000UPT\\NoPackStack\\NoPackStack_n.DDS",
+        "in_bundle": true,
+        "loaded": true,
+        "size": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "TW | NoPackStack_s.dds",
+        "packed": false,
+        "file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\bundle-no-pack\\integration-bundles\\NoPackStack_v001\\Data\\Textures\\000UPT\\NoPackStack\\NoPackStack_s.DDS",
+        "in_bundle": true,
+        "loaded": true,
+        "size": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "TW | NoPackStack_g.dds",
+        "packed": false,
+        "file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\bundle-no-pack\\integration-bundles\\NoPackStack_v001\\Data\\Textures\\000UPT\\NoPackStack\\NoPackStack_g.DDS",
+        "in_bundle": true,
+        "loaded": true,
+        "size": [
+          1024,
+          1024
+        ]
+      }
+    ]
+  },
+  "high_to_low": {
+    "mb": 0.241,
+    "images": [
+      {
+        "name": "TW | NoPackHighLow_d.dds",
+        "packed": false,
+        "file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\bundle-no-pack\\integration-bundles\\NoPackHighLow_v001\\Data\\Textures\\000UPT\\NoPackHighLow\\NoPackHighLow_d.DDS",
+        "in_bundle": true,
+        "loaded": true,
+        "size": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "TW | NoPackHighLow_n.dds",
+        "packed": false,
+        "file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\bundle-no-pack\\integration-bundles\\NoPackHighLow_v001\\Data\\Textures\\000UPT\\NoPackHighLow\\NoPackHighLow_n.DDS",
+        "in_bundle": true,
+        "loaded": true,
+        "size": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "TW | NoPackHighLow_s.dds",
+        "packed": false,
+        "file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\bundle-no-pack\\integration-bundles\\NoPackHighLow_v001\\Data\\Textures\\000UPT\\NoPackHighLow\\NoPackHighLow_s.DDS",
+        "in_bundle": true,
+        "loaded": true,
+        "size": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "TW | NoPackHighLow_g.dds",
+        "packed": false,
+        "file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\bundle-no-pack\\integration-bundles\\NoPackHighLow_v001\\Data\\Textures\\000UPT\\NoPackHighLow\\NoPackHighLow_g.DDS",
+        "in_bundle": true,
+        "loaded": true,
+        "size": [
+          1024,
+          1024
+        ]
+      }
+    ]
+  },
+  "ok": true
+}

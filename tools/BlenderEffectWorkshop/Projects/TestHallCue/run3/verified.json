@@ -1,0 +1,35 @@
+[
+  {
+    "press": 1,
+    "first": "IonFlash",
+    "second": "CinderAftershock",
+    "elapsed_seconds": 0.95,
+    "spawned": [
+      "FF000F57",
+      "FF000F58"
+    ],
+    "recording": "press1.webp"
+  },
+  {
+    "press": 2,
+    "first": "IonFlash",
+    "second": "CinderAftershock",
+    "elapsed_seconds": 0.905,
+    "spawned": [
+      "FF000F80",
+      "FF000F81"
+    ],
+    "recording": "press2.webp"
+  },
+  {
+    "press": 3,
+    "first": "IonFlash",
+    "second": "CinderAftershock",
+    "elapsed_seconds": 0.92,
+    "spawned": [
+      "FF000F84",
+      "FF000F85"
+    ],
+    "recording": "press3.webp"
+  }
+]

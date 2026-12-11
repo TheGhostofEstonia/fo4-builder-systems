@@ -1,0 +1,12 @@
+{
+  "id": "76",
+  "prompt": "Use case: photorealistic-natural. Asset: 2048x2048 seamless game-material BASE COLOR texture. Subject: weathered fiberglass reinforced resin panel, faded muted industrial pale sage-gray gelcoat partially eroded to yellowed resin and fine exposed glass fibers; randomly oriented fine white fiber bundles, shallow hairline cracks and small dirty areas. Original hyperrealistic abandoned retrofuturistic mid-century industrial material inspired by Fallout 1. Continuous flat surface fills the whole square, no panel frame or fasteners. Orthographic straight-on material scan, equal detail across frame, perfectly flat neutral diffuse illumination, no reflective highlights, directional shadows, ambient-occlusion shading, perspective, border, lettering or watermark. Seamless opposite edges.",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1fe4d-dd85-79e0-8c07-8d55d483f507\\exec-efedb381-1c54-4894-82be-2c5c48760294.png",
+  "engine": "built-in image_gen",
+  "review": "Visually inspected for material identity, flat fullframe composition and plausible microstructure. Artwork is not a measured scan.",
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "saved_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials_expansion58\\artwork\\76.png"
+}

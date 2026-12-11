@@ -1,0 +1,13 @@
+{
+  "id": "23",
+  "slug": "23_blast_soot",
+  "prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. A soft irregular radial blast-soot fan over warm gray concrete, denser carbon at origin with broken wispy tapering edges; fine ash speckles and exposed substrate. Palette: #858170,#3A3B33,#B1A68C. Opaque full-coverage material; no transparent background. The distinctive damage or graphic is readable within the material, with ordinary matching substrate reaching image edges. ",
+  "opacity_mode": "OPAQUE",
+  "source_path": "C:\\Users\\taavi\\.codex\\generated_images\\01a1f9aa-6303-7d91-8683-5e961b9d16ff\\exec-b6cd4e0e-b7da-4285-a0ed-0da40bc16281.png",
+  "output_hint": "Generated images are saved to C:\\Users\\taavi\\.codex\\generated_images\\01a1f9aa-6303-7d91-8683-5e961b9d16ff as C:\\Users\\taavi\\.codex\\generated_images\\01a1f9aa-6303-7d91-8683-5e961b9d16ff\\exec-b6cd4e0e-b7da-4285-a0ed-0da40bc16281.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+  "generator": "built-in image_gen",
+  "visual_review": "Radial charcoal soot fan over aged concrete matches blast residue intent.",
+  "output_path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\TextureWorkshop\\materials49\\artwork\\23.png",
+  "width": 1254,
+  "height": 1254
+}

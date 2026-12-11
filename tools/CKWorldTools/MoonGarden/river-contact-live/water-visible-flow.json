@@ -1,0 +1,40 @@
+{
+  "West": {
+    "samples": 1284,
+    "skippedLowCoherence": 305,
+    "frameWidth": 720,
+    "frameLagSeconds": 0.125,
+    "medianDownstreamPixels": 5.97,
+    "medianDownstreamMetresPerSecondApprox": 0.254,
+    "downstreamByAtLeastOnePixelFraction": 0.72,
+    "upstreamByAtLeastOnePixelFraction": 0.123,
+    "stationaryWithinOnePixelFraction": 0.122,
+    "downstream72PercentileMetresPerSecondApprox": 0.357,
+    "normalizedCorrelationMedian": 0.841,
+    "regionFraction": [
+      0.1,
+      0.52,
+      0.86,
+      0.81
+    ]
+  },
+  "East": {
+    "samples": 1185,
+    "skippedLowCoherence": 78,
+    "frameWidth": 720,
+    "frameLagSeconds": 0.125,
+    "medianDownstreamPixels": 1.819,
+    "medianDownstreamMetresPerSecondApprox": 0.166,
+    "downstreamByAtLeastOnePixelFraction": 0.703,
+    "upstreamByAtLeastOnePixelFraction": 0.068,
+    "stationaryWithinOnePixelFraction": 0.155,
+    "downstream72PercentileMetresPerSecondApprox": 0.277,
+    "normalizedCorrelationMedian": 0.921,
+    "regionFraction": [
+      0.05,
+      0.12,
+      0.5,
+      0.8
+    ]
+  }
+}

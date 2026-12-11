@@ -1,0 +1,395 @@
+{
+  "route": {
+    "kind": "loop",
+    "length_m": 868.4955572522039,
+    "cycle_seconds": 220.36666666666667,
+    "fps": 30,
+    "trains": 1,
+    "stations": [
+      "Depot Road",
+      "Market",
+      "Old Mill"
+    ],
+    "front_m": 6.000000435965402,
+    "rear_m": 32.00000217982701,
+    "consist_length_m": 38.00000261579241,
+    "extents_from": "cars"
+  },
+  "summary": {
+    "error": 0,
+    "warning": 0,
+    "info": 12
+  },
+  "spad_count": 0,
+  "spads": [],
+  "headway": null,
+  "signals": [
+    {
+      "name": "FAPSignal01",
+      "number": 1,
+      "at_m": 136.7000004359654,
+      "direction": "forward",
+      "block_m": [
+        136.7000004359654,
+        313.1000004359654
+      ],
+      "red_fraction": 0.35183784601421875,
+      "longest_red_s": 62.53333333333333,
+      "always_red": false,
+      "never_red": false,
+      "red_intervals_s": [
+        [
+          0.0,
+          15.0
+        ],
+        [
+          23.166666666666668,
+          85.7
+        ],
+        [
+          220.36666666666667,
+          220.4
+        ]
+      ]
+    },
+    {
+      "name": "FAPSignal02",
+      "number": 2,
+      "at_m": 313.1000004359654,
+      "direction": "forward",
+      "block_m": [
+        313.1000004359654,
+        632.4000004359654
+      ],
+      "red_fraction": 0.4831341703221903,
+      "longest_red_s": 91.46666666666667,
+      "always_red": false,
+      "never_red": false,
+      "red_intervals_s": [
+        [
+          54.6,
+          69.6
+        ],
+        [
+          77.76666666666667,
+          169.23333333333332
+        ]
+      ]
+    },
+    {
+      "name": "FAPSignal03",
+      "number": 3,
+      "at_m": 632.4000004359654,
+      "direction": "forward",
+      "block_m": [
+        632.4000004359654,
+        1005.1955576881693
+      ],
+      "red_fraction": 0.4667977613069127,
+      "longest_red_s": 87.86666666666666,
+      "always_red": false,
+      "never_red": false,
+      "red_intervals_s": [
+        [
+          0.0,
+          29.3
+        ],
+        [
+          138.63333333333333,
+          153.63333333333333
+        ],
+        [
+          161.8,
+          220.4
+        ]
+      ]
+    }
+  ],
+  "crossings": [
+    {
+      "name": "FAPCrossing01",
+      "at_m": 418.5,
+      "warning_s": 15.0,
+      "road_width_m": 6.0,
+      "flashers": true,
+      "flash_hz": 1.0,
+      "approaches": [
+        {
+          "train": 1,
+          "arrive_s": 97.4,
+          "clear_s": 102.23333333333333,
+          "booms_down": true,
+          "down_before_arrival_s": 11.033333333333333,
+          "approach_speed_m_s": 9.96437716676485,
+          "max_speed_m_s": 10.791668124110947
+        }
+      ],
+      "station_gaps": [
+        {
+          "station": "Depot Road",
+          "gap_m": 283.7999995640346
+        },
+        {
+          "station": "Market",
+          "gap_m": 107.3999995640346
+        },
+        {
+          "station": "Old Mill",
+          "gap_m": 167.89999782017298
+        }
+      ],
+      "lowered_intervals_s": [
+        [
+          82.4,
+          105.23333333333333
+        ]
+      ]
+    },
+    {
+      "name": "FAPCrossing02",
+      "at_m": 772.8,
+      "warning_s": 15.0,
+      "road_width_m": 6.0,
+      "flashers": true,
+      "flash_hz": 1.0,
+      "approaches": [
+        {
+          "train": 1,
+          "arrive_s": 184.83333333333334,
+          "clear_s": 188.63333333333333,
+          "booms_down": true,
+          "down_before_arrival_s": 11.033333333333333,
+          "approach_speed_m_s": 11.998092586631733,
+          "max_speed_m_s": 11.998092586632975
+        }
+      ],
+      "station_gaps": [
+        {
+          "station": "Depot Road",
+          "gap_m": 186.39555507237696
+        },
+        {
+          "station": "Market",
+          "gap_m": 362.79555507237706
+        },
+        {
+          "station": "Old Mill",
+          "gap_m": 142.3999995640346
+        }
+      ],
+      "lowered_intervals_s": [
+        [
+          169.83333333333334,
+          191.63333333333333
+        ]
+      ]
+    }
+  ],
+  "platforms": [
+    {
+      "station": "Depot Road",
+      "index": 0,
+      "side": "left",
+      "platform_m": [
+        91.69999346051898,
+        133.69999607631138
+      ],
+      "length_m": 42.00000261579241,
+      "cars_outside": [],
+      "from_manifest": true,
+      "height_m": 1.1
+    },
+    {
+      "station": "Market",
+      "index": 1,
+      "side": "left",
+      "platform_m": [
+        268.099993460519,
+        310.09999607631136
+      ],
+      "length_m": 42.00000261579241,
+      "cars_outside": [],
+      "from_manifest": true,
+      "height_m": 1.1
+    },
+    {
+      "station": "Old Mill",
+      "index": 2,
+      "side": "left",
+      "platform_m": [
+        587.3999934605189,
+        629.3999960763114
+      ],
+      "length_m": 42.00000261579241,
+      "cars_outside": [],
+      "from_manifest": true,
+      "height_m": 1.1
+    }
+  ],
+  "dwell": [
+    {
+      "station": "Depot Road",
+      "dwell_s": 20.0,
+      "doors": "left",
+      "needed_s": 6.4,
+      "slack_s": 13.6
+    },
+    {
+      "station": "Market",
+      "dwell_s": 20.0,
+      "doors": "left",
+      "needed_s": 6.4,
+      "slack_s": 13.6
+    },
+    {
+      "station": "Old Mill",
+      "dwell_s": 20.0,
+      "doors": "left",
+      "needed_s": 6.4,
+      "slack_s": 13.6
+    }
+  ],
+  "schedule": null,
+  "route_report": {
+    "route_type": "loop",
+    "length_m": 868.4955572522039,
+    "cycle_seconds": 220.36666666666667,
+    "max_speed_m_s": 11.998092586632975,
+    "max_accel_m_s2": 0.9999461713046021,
+    "max_uncompensated_lateral_m_s2": 0.8077431554273611,
+    "min_curve_radius_m": 19.804547767610114,
+    "max_grade_percent": 0.0,
+    "max_bank_deg": 0.0
+  },
+  "legs": [
+    {
+      "leg": 0,
+      "from": "Depot Road",
+      "to": "Market",
+      "length_m": 176.40000000000003,
+      "seconds": 34.6,
+      "peak_m_s": 10.87415362015436,
+      "binding": [
+        "curve"
+      ]
+    },
+    {
+      "leg": 1,
+      "from": "Market",
+      "to": "Old Mill",
+      "length_m": 319.29999999999995,
+      "seconds": 64.03333333333333,
+      "peak_m_s": 10.791668124110947,
+      "binding": [
+        "curve"
+      ]
+    },
+    {
+      "leg": 2,
+      "from": "Old Mill",
+      "to": "Depot Road",
+      "length_m": 372.7955572522039,
+      "seconds": 61.733333333333334,
+      "peak_m_s": 11.998092586632975,
+      "binding": [
+        "curve",
+        "speed"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "severity": "info",
+      "code": "SIGNAL_UTILISATION",
+      "message": "FAPSignal01 red 35% of the cycle, longest 62.5 s.",
+      "location": {
+        "m": 136.7000004359654
+      }
+    },
+    {
+      "severity": "info",
+      "code": "SIGNAL_UTILISATION",
+      "message": "FAPSignal02 red 48% of the cycle, longest 91.5 s.",
+      "location": {
+        "m": 313.1000004359654
+      }
+    },
+    {
+      "severity": "info",
+      "code": "SIGNAL_UTILISATION",
+      "message": "FAPSignal03 red 47% of the cycle, longest 87.9 s.",
+      "location": {
+        "m": 632.4000004359654
+      }
+    },
+    {
+      "severity": "info",
+      "code": "PLATFORM_DOORS_OK",
+      "message": "Depot Road (left): every car with left doors stands within the 42.0 m platform (checked by car bounds).",
+      "location": {
+        "m": 125.7,
+        "station": "Depot Road"
+      }
+    },
+    {
+      "severity": "info",
+      "code": "PLATFORM_DOORS_OK",
+      "message": "Market (left): every car with left doors stands within the 42.0 m platform (checked by car bounds).",
+      "location": {
+        "m": 302.1,
+        "station": "Market"
+      }
+    },
+    {
+      "severity": "info",
+      "code": "PLATFORM_DOORS_OK",
+      "message": "Old Mill (left): every car with left doors stands within the 42.0 m platform (checked by car bounds).",
+      "location": {
+        "m": 621.4,
+        "station": "Old Mill"
+      }
+    },
+    {
+      "severity": "info",
+      "code": "PLATFORM_HEIGHT_UNVERIFIED",
+      "message": "Platform height against the door sill is unverified: the manifest has no door sill height (cars[].door_sill_m).",
+      "location": {}
+    },
+    {
+      "severity": "info",
+      "code": "CROSSING_APPROACH",
+      "message": "FAPCrossing01: train 1 arrives 11.0 s after booms are down, max 10.8 m/s on the road.",
+      "location": {
+        "m": 418.5,
+        "s": 97.4
+      }
+    },
+    {
+      "severity": "info",
+      "code": "CROSSING_APPROACH",
+      "message": "FAPCrossing02: train 1 arrives 11.0 s after booms are down, max 12.0 m/s on the road.",
+      "location": {
+        "m": 772.8,
+        "s": 184.83333333333334
+      }
+    },
+    {
+      "severity": "info",
+      "code": "LEG_PEAK_SPEED",
+      "message": "Depot Road -> Market: peak 10.9 m/s over 176.4 m in 34.6 s (binding: curve).",
+      "location": {}
+    },
+    {
+      "severity": "info",
+      "code": "LEG_PEAK_SPEED",
+      "message": "Market -> Old Mill: peak 10.8 m/s over 319.3 m in 64.0 s (binding: curve).",
+      "location": {}
+    },
+    {
+      "severity": "info",
+      "code": "LEG_PEAK_SPEED",
+      "message": "Old Mill -> Depot Road: peak 12.0 m/s over 372.8 m in 61.7 s (binding: curve, speed).",
+      "location": {}
+    }
+  ]
+}

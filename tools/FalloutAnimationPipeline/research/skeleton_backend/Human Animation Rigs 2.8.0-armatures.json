@@ -1,0 +1,3229 @@
+[
+  {
+    "name": "HUM1",
+    "bones": 206,
+    "roots": [
+      "Root",
+      "Hand_Fixed_R",
+      "Foot_Fixed_L",
+      "Foot_Fixed_R",
+      "Hand_Fixed_L",
+      "Panel",
+      "Driver Weapon P.001"
+    ],
+    "custom": {
+      "yp_decal": "<bpy id prop: owner=\"OBHUM1\", name=\"yp_decal\", address=0x0000023F6C1338A0>"
+    },
+    "matrix_world": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "hierarchy": [
+      {
+        "name": "Root",
+        "parent": null,
+        "use_deform": true
+      },
+      {
+        "name": "COM",
+        "parent": "Root",
+        "use_deform": true
+      },
+      {
+        "name": "Pelvis",
+        "parent": "COM",
+        "use_deform": true
+      },
+      {
+        "name": "LLeg_Thigh",
+        "parent": "Pelvis",
+        "use_deform": true
+      },
+      {
+        "name": "LLeg_Calf",
+        "parent": "LLeg_Thigh",
+        "use_deform": true
+      },
+      {
+        "name": "LLeg_Calf_skin",
+        "parent": "LLeg_Calf",
+        "use_deform": true
+      },
+      {
+        "name": "LLeg_Calf_Low_skin",
+        "parent": "LLeg_Calf",
+        "use_deform": true
+      },
+      {
+        "name": "LLeg_Foot",
+        "parent": "LLeg_Calf",
+        "use_deform": true
+      },
+      {
+        "name": "LLeg_Toe1",
+        "parent": "LLeg_Foot",
+        "use_deform": true
+      },
+      {
+        "name": "Toe_Snap_Target_L",
+        "parent": "LLeg_Foot",
+        "use_deform": false
+      },
+      {
+        "name": "LLeg_Thigh_skin",
+        "parent": "LLeg_Thigh",
+        "use_deform": true
+      },
+      {
+        "name": "LLeg_Thigh_Low_skin",
+        "parent": "LLeg_Thigh",
+        "use_deform": true
+      },
+      {
+        "name": "LLeg_Thigh_Fat_skin",
+        "parent": "LLeg_Thigh",
+        "use_deform": true
+      },
+      {
+        "name": "Knee_Snap_Target_L",
+        "parent": "LLeg_Thigh",
+        "use_deform": false
+      },
+      {
+        "name": "RLeg_Thigh",
+        "parent": "Pelvis",
+        "use_deform": true
+      },
+      {
+        "name": "RLeg_Calf",
+        "parent": "RLeg_Thigh",
+        "use_deform": true
+      },
+      {
+        "name": "RLeg_Calf_skin",
+        "parent": "RLeg_Calf",
+        "use_deform": true
+      },
+      {
+        "name": "RLeg_Calf_Low_skin",
+        "parent": "RLeg_Calf",
+        "use_deform": true
+      },
+      {
+        "name": "RLeg_Foot",
+        "parent": "RLeg_Calf",
+        "use_deform": true
+      },
+      {
+        "name": "RLeg_Toe1",
+        "parent": "RLeg_Foot",
+        "use_deform": true
+      },
+      {
+        "name": "Toe_Snap_Target_R",
+        "parent": "RLeg_Foot",
+        "use_deform": false
+      },
+      {
+        "name": "RLeg_Thigh_skin",
+        "parent": "RLeg_Thigh",
+        "use_deform": true
+      },
+      {
+        "name": "RLeg_Thigh_Low_skin",
+        "parent": "RLeg_Thigh",
+        "use_deform": true
+      },
+      {
+        "name": "RLeg_Thigh_Fat_skin",
+        "parent": "RLeg_Thigh",
+        "use_deform": true
+      },
+      {
+        "name": "Knee_Snap_Target_R",
+        "parent": "RLeg_Thigh",
+        "use_deform": false
+      },
+      {
+        "name": "Pelvis_skin",
+        "parent": "Pelvis",
+        "use_deform": true
+      },
+      {
+        "name": "RButtFat_skin",
+        "parent": "Pelvis",
+        "use_deform": true
+      },
+      {
+        "name": "LButtFat_skin",
+        "parent": "Pelvis",
+        "use_deform": true
+      },
+      {
+        "name": "Pelvis_Rear_skin",
+        "parent": "Pelvis",
+        "use_deform": true
+      },
+      {
+        "name": "LLeg_Thigh_P",
+        "parent": "Pelvis",
+        "use_deform": false
+      },
+      {
+        "name": "LLeg_Calf_P",
+        "parent": "LLeg_Thigh_P",
+        "use_deform": false
+      },
+      {
+        "name": "RLeg_Thigh_P",
+        "parent": "Pelvis",
+        "use_deform": false
+      },
+      {
+        "name": "RLeg_Calf_P",
+        "parent": "RLeg_Thigh_P",
+        "use_deform": false
+      },
+      {
+        "name": "Toe_Controller_L",
+        "parent": "COM",
+        "use_deform": false
+      },
+      {
+        "name": "Toe_Pivot_L",
+        "parent": "COM",
+        "use_deform": false
+      },
+      {
+        "name": "Foot_Controller_L",
+        "parent": "Toe_Pivot_L",
+        "use_deform": false
+      },
+      {
+        "name": "SPINE1",
+        "parent": "COM",
+        "use_deform": true
+      },
+      {
+        "name": "SPINE2",
+        "parent": "SPINE1",
+        "use_deform": true
+      },
+      {
+        "name": "Chest",
+        "parent": "SPINE2",
+        "use_deform": true
+      },
+      {
+        "name": "Neck",
+        "parent": "Chest",
+        "use_deform": true
+      },
+      {
+        "name": "HEAD",
+        "parent": "Neck",
+        "use_deform": true
+      },
+      {
+        "name": "Head_skin",
+        "parent": "HEAD",
+        "use_deform": true
+      },
+      {
+        "name": "Face_skin",
+        "parent": "HEAD",
+        "use_deform": true
+      },
+      {
+        "name": "Neck_skin",
+        "parent": "Neck",
+        "use_deform": true
+      },
+      {
+        "name": "Neck1_skin",
+        "parent": "Neck",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_Collarbone",
+        "parent": "Chest",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_UpperArm",
+        "parent": "LArm_Collarbone",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_UpperTwist1",
+        "parent": "LArm_UpperArm",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_UpperTwist2",
+        "parent": "LArm_UpperTwist1",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_UpperTwist2_skin",
+        "parent": "LArm_UpperTwist2",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_UpperFat_skin",
+        "parent": "LArm_UpperTwist2",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_UpperTwist1_skin",
+        "parent": "LArm_UpperTwist1",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_UpperArm_skin",
+        "parent": "LArm_UpperArm",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_ForeArm1",
+        "parent": "LArm_UpperArm",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_ForeArm1_skin",
+        "parent": "LArm_ForeArm1",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_ForeArm2",
+        "parent": "LArm_ForeArm1",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_ForeArm2_skin",
+        "parent": "LArm_ForeArm2",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_ForeArm3",
+        "parent": "LArm_ForeArm2",
+        "use_deform": true
+      },
+      {
+        "name": "PipboyBone",
+        "parent": "LArm_ForeArm3",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_ForeArm3_skin",
+        "parent": "LArm_ForeArm3",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_Hand",
+        "parent": "LArm_ForeArm3",
+        "use_deform": true
+      },
+      {
+        "name": "WeaponLeft",
+        "parent": "LArm_Hand",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_Finger11",
+        "parent": "LArm_Hand",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_Finger12",
+        "parent": "LArm_Finger11",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_Finger13",
+        "parent": "LArm_Finger12",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_Finger21",
+        "parent": "LArm_Hand",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_Finger22",
+        "parent": "LArm_Finger21",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_Finger23",
+        "parent": "LArm_Finger22",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_Finger31",
+        "parent": "LArm_Hand",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_Finger32",
+        "parent": "LArm_Finger31",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_Finger33",
+        "parent": "LArm_Finger32",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_Finger41",
+        "parent": "LArm_Hand",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_Finger42",
+        "parent": "LArm_Finger41",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_Finger43",
+        "parent": "LArm_Finger42",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_Finger51",
+        "parent": "LArm_Hand",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_Finger52",
+        "parent": "LArm_Finger51",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_Finger53",
+        "parent": "LArm_Finger52",
+        "use_deform": true
+      },
+      {
+        "name": "AnimObjectL1",
+        "parent": "LArm_Hand",
+        "use_deform": true
+      },
+      {
+        "name": "AnimObjectL2",
+        "parent": "LArm_Hand",
+        "use_deform": true
+      },
+      {
+        "name": "AnimObjectL3",
+        "parent": "LArm_Hand",
+        "use_deform": true
+      },
+      {
+        "name": "Arm_Snap_Target_L",
+        "parent": "LArm_UpperArm",
+        "use_deform": false
+      },
+      {
+        "name": "LArm_Collarbone_skin",
+        "parent": "LArm_Collarbone",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_ShoulderFat_skin",
+        "parent": "LArm_Collarbone",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_UpperArm_P",
+        "parent": "LArm_Collarbone",
+        "use_deform": false
+      },
+      {
+        "name": "LArm_ForeArm_P",
+        "parent": "LArm_UpperArm_P",
+        "use_deform": false
+      },
+      {
+        "name": "Arm_Twist_L",
+        "parent": "LArm_ForeArm_P",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_Collarbone",
+        "parent": "Chest",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_UpperArm",
+        "parent": "RArm_Collarbone",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_ForeArm1",
+        "parent": "RArm_UpperArm",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_ForeArm2",
+        "parent": "RArm_ForeArm1",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_ForeArm3",
+        "parent": "RArm_ForeArm2",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_Hand",
+        "parent": "RArm_ForeArm3",
+        "use_deform": true
+      },
+      {
+        "name": "WEAPON",
+        "parent": "RArm_Hand",
+        "use_deform": true
+      },
+      {
+        "name": "WeaponBolt",
+        "parent": "WEAPON",
+        "use_deform": true
+      },
+      {
+        "name": "Target Bolt L",
+        "parent": "WeaponBolt",
+        "use_deform": true
+      },
+      {
+        "name": "WeaponExtra1",
+        "parent": "WEAPON",
+        "use_deform": true
+      },
+      {
+        "name": "Target Exta1",
+        "parent": "WeaponExtra1",
+        "use_deform": true
+      },
+      {
+        "name": "WeaponExtra2",
+        "parent": "WEAPON",
+        "use_deform": true
+      },
+      {
+        "name": "WeaponExtra3",
+        "parent": "WEAPON",
+        "use_deform": true
+      },
+      {
+        "name": "WeaponMagazine",
+        "parent": "WEAPON",
+        "use_deform": true
+      },
+      {
+        "name": "WeaponMagazineChild1",
+        "parent": "WeaponMagazine",
+        "use_deform": true
+      },
+      {
+        "name": "WeaponMagazineChild2",
+        "parent": "WeaponMagazine",
+        "use_deform": true
+      },
+      {
+        "name": "WeaponMagazineChild3",
+        "parent": "WeaponMagazine",
+        "use_deform": true
+      },
+      {
+        "name": "WeaponMagazineChild4",
+        "parent": "WeaponMagazine",
+        "use_deform": true
+      },
+      {
+        "name": "WeaponMagazineChild5",
+        "parent": "WeaponMagazine",
+        "use_deform": true
+      },
+      {
+        "name": "Target Magazine",
+        "parent": "WeaponMagazine",
+        "use_deform": true
+      },
+      {
+        "name": "WeaponOptics1",
+        "parent": "WEAPON",
+        "use_deform": true
+      },
+      {
+        "name": "WeaponOptics2",
+        "parent": "WEAPON",
+        "use_deform": true
+      },
+      {
+        "name": "WeaponTrigger",
+        "parent": "WEAPON",
+        "use_deform": true
+      },
+      {
+        "name": "WeaponIKTargetL",
+        "parent": "WEAPON",
+        "use_deform": true
+      },
+      {
+        "name": "WeaponIKTargetR",
+        "parent": "WEAPON",
+        "use_deform": true
+      },
+      {
+        "name": "WeaponIKTargetLMirror",
+        "parent": "WEAPON",
+        "use_deform": true
+      },
+      {
+        "name": "WeaponIKTargetRMirror",
+        "parent": "WEAPON",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_Finger11",
+        "parent": "RArm_Hand",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_Finger12",
+        "parent": "RArm_Finger11",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_Finger13",
+        "parent": "RArm_Finger12",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_Finger21",
+        "parent": "RArm_Hand",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_Finger22",
+        "parent": "RArm_Finger21",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_Finger23",
+        "parent": "RArm_Finger22",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_Finger31",
+        "parent": "RArm_Hand",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_Finger32",
+        "parent": "RArm_Finger31",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_Finger33",
+        "parent": "RArm_Finger32",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_Finger41",
+        "parent": "RArm_Hand",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_Finger42",
+        "parent": "RArm_Finger41",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_Finger43",
+        "parent": "RArm_Finger42",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_Finger51",
+        "parent": "RArm_Hand",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_Finger52",
+        "parent": "RArm_Finger51",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_Finger53",
+        "parent": "RArm_Finger52",
+        "use_deform": true
+      },
+      {
+        "name": "AnimObjectR1",
+        "parent": "RArm_Hand",
+        "use_deform": true
+      },
+      {
+        "name": "AnimObjectR2",
+        "parent": "RArm_Hand",
+        "use_deform": true
+      },
+      {
+        "name": "AnimObjectR3",
+        "parent": "RArm_Hand",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_ForeArm3_skin",
+        "parent": "RArm_ForeArm3",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_ForeArm2_skin",
+        "parent": "RArm_ForeArm2",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_ForeArm1_skin",
+        "parent": "RArm_ForeArm1",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_UpperTwist1",
+        "parent": "RArm_UpperArm",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_UpperTwist2",
+        "parent": "RArm_UpperTwist1",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_UpperTwist2_skin",
+        "parent": "RArm_UpperTwist2",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_UpperFat_skin",
+        "parent": "RArm_UpperTwist2",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_UpperTwist1_skin",
+        "parent": "RArm_UpperTwist1",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_UpperArm_skin",
+        "parent": "RArm_UpperArm",
+        "use_deform": true
+      },
+      {
+        "name": "Arm_Snap_Target_R",
+        "parent": "RArm_UpperArm",
+        "use_deform": false
+      },
+      {
+        "name": "RArm_Collarbone_skin",
+        "parent": "RArm_Collarbone",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_ShoulderFat_skin",
+        "parent": "RArm_Collarbone",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_UpperArm_P",
+        "parent": "RArm_Collarbone",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_ForeArm_P",
+        "parent": "RArm_UpperArm_P",
+        "use_deform": true
+      },
+      {
+        "name": "Arm_Twist_R",
+        "parent": "RArm_ForeArm_P",
+        "use_deform": true
+      },
+      {
+        "name": "Hand_Controller_R",
+        "parent": "Chest",
+        "use_deform": true
+      },
+      {
+        "name": "L_RibHelper",
+        "parent": "Chest",
+        "use_deform": true
+      },
+      {
+        "name": "R_RibHelper",
+        "parent": "Chest",
+        "use_deform": true
+      },
+      {
+        "name": "Chest_skin",
+        "parent": "Chest",
+        "use_deform": true
+      },
+      {
+        "name": "LBreast_skin",
+        "parent": "Chest",
+        "use_deform": true
+      },
+      {
+        "name": "RBreast_skin",
+        "parent": "Chest",
+        "use_deform": true
+      },
+      {
+        "name": "Chest_Rear_Skin",
+        "parent": "Chest",
+        "use_deform": true
+      },
+      {
+        "name": "Chest_Upper_skin",
+        "parent": "Chest",
+        "use_deform": true
+      },
+      {
+        "name": "Neck_Low_skin",
+        "parent": "Chest",
+        "use_deform": true
+      },
+      {
+        "name": "Hand_Controller_L",
+        "parent": "Chest",
+        "use_deform": false
+      },
+      {
+        "name": "Arm_Target_L",
+        "parent": "Chest",
+        "use_deform": true
+      },
+      {
+        "name": "Arm_Target_R",
+        "parent": "Chest",
+        "use_deform": true
+      },
+      {
+        "name": "Spine2_skin",
+        "parent": "SPINE2",
+        "use_deform": true
+      },
+      {
+        "name": "UpperBelly_skin",
+        "parent": "SPINE2",
+        "use_deform": true
+      },
+      {
+        "name": "Spine2_Rear_skin",
+        "parent": "SPINE2",
+        "use_deform": true
+      },
+      {
+        "name": "Spine1_skin",
+        "parent": "SPINE1",
+        "use_deform": true
+      },
+      {
+        "name": "Belly_skin",
+        "parent": "SPINE1",
+        "use_deform": true
+      },
+      {
+        "name": "Spine1_Rear_skin",
+        "parent": "SPINE1",
+        "use_deform": true
+      },
+      {
+        "name": "Spine_Handle",
+        "parent": "COM",
+        "use_deform": true
+      },
+      {
+        "name": "Knee_Target_L",
+        "parent": "COM",
+        "use_deform": false
+      },
+      {
+        "name": "Toe_Controller_R",
+        "parent": "COM",
+        "use_deform": false
+      },
+      {
+        "name": "Toe_Pivot_R",
+        "parent": "COM",
+        "use_deform": false
+      },
+      {
+        "name": "Foot_Controller_R",
+        "parent": "Toe_Pivot_R",
+        "use_deform": false
+      },
+      {
+        "name": "Knee_Target_R",
+        "parent": "COM",
+        "use_deform": false
+      },
+      {
+        "name": "Camera",
+        "parent": "Root",
+        "use_deform": true
+      },
+      {
+        "name": "Camera Control",
+        "parent": "Root",
+        "use_deform": true
+      },
+      {
+        "name": "AnimObjectA",
+        "parent": "Root",
+        "use_deform": true
+      },
+      {
+        "name": "AnimObjectB",
+        "parent": "Root",
+        "use_deform": true
+      },
+      {
+        "name": "CamTargetParent",
+        "parent": "Root",
+        "use_deform": true
+      },
+      {
+        "name": "CamTarget",
+        "parent": "CamTargetParent",
+        "use_deform": true
+      },
+      {
+        "name": "WeaponParent",
+        "parent": "Root",
+        "use_deform": true
+      },
+      {
+        "name": "Target WP L",
+        "parent": "WeaponParent",
+        "use_deform": true
+      },
+      {
+        "name": "Target WP R",
+        "parent": "WeaponParent",
+        "use_deform": true
+      },
+      {
+        "name": "Bolt Parent",
+        "parent": "WeaponParent",
+        "use_deform": true
+      },
+      {
+        "name": "Target Bolt R",
+        "parent": "Bolt Parent",
+        "use_deform": true
+      },
+      {
+        "name": "Hand_Fixed_R",
+        "parent": null,
+        "use_deform": true
+      },
+      {
+        "name": "Foot_Fixed_L",
+        "parent": null,
+        "use_deform": false
+      },
+      {
+        "name": "Foot_Fixed_R",
+        "parent": null,
+        "use_deform": false
+      },
+      {
+        "name": "Hand_Fixed_L",
+        "parent": null,
+        "use_deform": false
+      },
+      {
+        "name": "Panel",
+        "parent": null,
+        "use_deform": true
+      },
+      {
+        "name": "IK FK All",
+        "parent": "Panel",
+        "use_deform": false
+      },
+      {
+        "name": "IK FK Arm Left",
+        "parent": "Panel",
+        "use_deform": false
+      },
+      {
+        "name": "IK FK Leg Left",
+        "parent": "Panel",
+        "use_deform": false
+      },
+      {
+        "name": "IK FK Hand Left",
+        "parent": "Panel",
+        "use_deform": false
+      },
+      {
+        "name": "Stretch",
+        "parent": "Panel",
+        "use_deform": false
+      },
+      {
+        "name": "IK FK Arm Right",
+        "parent": "Panel",
+        "use_deform": false
+      },
+      {
+        "name": "IK FK Leg Right",
+        "parent": "Panel",
+        "use_deform": false
+      },
+      {
+        "name": "IK FK Hand Right",
+        "parent": "Panel",
+        "use_deform": false
+      },
+      {
+        "name": "Feet Fixed Driver",
+        "parent": "Panel",
+        "use_deform": false
+      },
+      {
+        "name": "Hands Fixed Driver",
+        "parent": "Panel",
+        "use_deform": false
+      },
+      {
+        "name": "Spine Driver",
+        "parent": "Panel",
+        "use_deform": false
+      },
+      {
+        "name": "Pipboy Driver",
+        "parent": "Panel",
+        "use_deform": false
+      },
+      {
+        "name": "Driver Weapon P.001",
+        "parent": null,
+        "use_deform": false
+      },
+      {
+        "name": "Driver Weapon P",
+        "parent": "Driver Weapon P.001",
+        "use_deform": false
+      },
+      {
+        "name": "Driver RHand weapon",
+        "parent": "Driver Weapon P.001",
+        "use_deform": false
+      },
+      {
+        "name": "Driver LHand Weapon",
+        "parent": "Driver Weapon P.001",
+        "use_deform": false
+      },
+      {
+        "name": "Driver LHand Mag",
+        "parent": "Driver Weapon P.001",
+        "use_deform": false
+      },
+      {
+        "name": "Driver LHand Bolt",
+        "parent": "Driver Weapon P.001",
+        "use_deform": false
+      },
+      {
+        "name": "Driver LHand Extra1",
+        "parent": "Driver Weapon P.001",
+        "use_deform": false
+      },
+      {
+        "name": "Driver RHand Bolt",
+        "parent": "Driver Weapon P.001",
+        "use_deform": false
+      }
+    ]
+  },
+  {
+    "name": "HUM3",
+    "bones": 207,
+    "roots": [
+      "Root",
+      "Hand_Fixed_R",
+      "Foot_Fixed_L",
+      "Foot_Fixed_R",
+      "Hand_Fixed_L",
+      "Panel",
+      "Weapon Driver Panel"
+    ],
+    "custom": {
+      "cycles": "<bpy id prop: owner=\"OBHUM3\", name=\"cycles\", address=0x0000023F6C01F360>",
+      "yp": "<bpy id prop: owner=\"OBHUM3\", name=\"yp\", address=0x0000023F6C01F2A0>",
+      "booleans": "<bpy id prop: owner=\"OBHUM3\", name=\"booleans\", address=0x0000023F6C01F1E0>",
+      "yp_decal": "<bpy id prop: owner=\"OBHUM3\", name=\"yp_decal\", address=0x0000023F6C01F120>",
+      "yp_vdm": "<bpy id prop: owner=\"OBHUM3\", name=\"yp_vdm\", address=0x0000023F6C01F060>",
+      "UnwrellaObjProps": "<bpy id prop: owner=\"OBHUM3\", name=\"UnwrellaObjProps\", address=0x0000023F6C01EFA0>"
+    },
+    "matrix_world": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "hierarchy": [
+      {
+        "name": "Root",
+        "parent": null,
+        "use_deform": true
+      },
+      {
+        "name": "COM",
+        "parent": "Root",
+        "use_deform": true
+      },
+      {
+        "name": "Pelvis",
+        "parent": "COM",
+        "use_deform": true
+      },
+      {
+        "name": "LLeg_Thigh",
+        "parent": "Pelvis",
+        "use_deform": true
+      },
+      {
+        "name": "LLeg_Calf",
+        "parent": "LLeg_Thigh",
+        "use_deform": true
+      },
+      {
+        "name": "LLeg_Calf_skin",
+        "parent": "LLeg_Calf",
+        "use_deform": true
+      },
+      {
+        "name": "LLeg_Calf_Low_skin",
+        "parent": "LLeg_Calf",
+        "use_deform": true
+      },
+      {
+        "name": "LLeg_Foot",
+        "parent": "LLeg_Calf",
+        "use_deform": true
+      },
+      {
+        "name": "LLeg_Toe1",
+        "parent": "LLeg_Foot",
+        "use_deform": true
+      },
+      {
+        "name": "Toe_Snap_Target_L",
+        "parent": "LLeg_Foot",
+        "use_deform": false
+      },
+      {
+        "name": "LLeg_Thigh_skin",
+        "parent": "LLeg_Thigh",
+        "use_deform": true
+      },
+      {
+        "name": "LLeg_Thigh_Low_skin",
+        "parent": "LLeg_Thigh",
+        "use_deform": true
+      },
+      {
+        "name": "LLeg_Thigh_Fat_skin",
+        "parent": "LLeg_Thigh",
+        "use_deform": true
+      },
+      {
+        "name": "Knee_Snap_Target_L",
+        "parent": "LLeg_Thigh",
+        "use_deform": false
+      },
+      {
+        "name": "RLeg_Thigh",
+        "parent": "Pelvis",
+        "use_deform": true
+      },
+      {
+        "name": "RLeg_Calf",
+        "parent": "RLeg_Thigh",
+        "use_deform": true
+      },
+      {
+        "name": "RLeg_Calf_skin",
+        "parent": "RLeg_Calf",
+        "use_deform": true
+      },
+      {
+        "name": "RLeg_Calf_Low_skin",
+        "parent": "RLeg_Calf",
+        "use_deform": true
+      },
+      {
+        "name": "RLeg_Foot",
+        "parent": "RLeg_Calf",
+        "use_deform": true
+      },
+      {
+        "name": "RLeg_Toe1",
+        "parent": "RLeg_Foot",
+        "use_deform": true
+      },
+      {
+        "name": "Toe_Snap_Target_R",
+        "parent": "RLeg_Foot",
+        "use_deform": false
+      },
+      {
+        "name": "RLeg_Thigh_skin",
+        "parent": "RLeg_Thigh",
+        "use_deform": true
+      },
+      {
+        "name": "RLeg_Thigh_Low_skin",
+        "parent": "RLeg_Thigh",
+        "use_deform": true
+      },
+      {
+        "name": "RLeg_Thigh_Fat_skin",
+        "parent": "RLeg_Thigh",
+        "use_deform": true
+      },
+      {
+        "name": "Knee_Snap_Target_R",
+        "parent": "RLeg_Thigh",
+        "use_deform": false
+      },
+      {
+        "name": "Pelvis_skin",
+        "parent": "Pelvis",
+        "use_deform": true
+      },
+      {
+        "name": "RButtFat_skin",
+        "parent": "Pelvis",
+        "use_deform": true
+      },
+      {
+        "name": "LButtFat_skin",
+        "parent": "Pelvis",
+        "use_deform": true
+      },
+      {
+        "name": "Pelvis_Rear_skin",
+        "parent": "Pelvis",
+        "use_deform": true
+      },
+      {
+        "name": "LLeg_Thigh_P",
+        "parent": "Pelvis",
+        "use_deform": false
+      },
+      {
+        "name": "LLeg_Calf_P",
+        "parent": "LLeg_Thigh_P",
+        "use_deform": false
+      },
+      {
+        "name": "RLeg_Thigh_P",
+        "parent": "Pelvis",
+        "use_deform": false
+      },
+      {
+        "name": "RLeg_Calf_P",
+        "parent": "RLeg_Thigh_P",
+        "use_deform": false
+      },
+      {
+        "name": "Toe_Controller_L",
+        "parent": "COM",
+        "use_deform": false
+      },
+      {
+        "name": "Toe_Pivot_L",
+        "parent": "COM",
+        "use_deform": false
+      },
+      {
+        "name": "Foot_Controller_L",
+        "parent": "Toe_Pivot_L",
+        "use_deform": false
+      },
+      {
+        "name": "SPINE1",
+        "parent": "COM",
+        "use_deform": true
+      },
+      {
+        "name": "SPINE2",
+        "parent": "SPINE1",
+        "use_deform": true
+      },
+      {
+        "name": "Chest",
+        "parent": "SPINE2",
+        "use_deform": true
+      },
+      {
+        "name": "Neck",
+        "parent": "Chest",
+        "use_deform": true
+      },
+      {
+        "name": "HEAD",
+        "parent": "Neck",
+        "use_deform": true
+      },
+      {
+        "name": "Head_skin",
+        "parent": "HEAD",
+        "use_deform": true
+      },
+      {
+        "name": "Face_skin",
+        "parent": "HEAD",
+        "use_deform": true
+      },
+      {
+        "name": "Neck_skin",
+        "parent": "Neck",
+        "use_deform": true
+      },
+      {
+        "name": "Neck1_skin",
+        "parent": "Neck",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_Collarbone",
+        "parent": "Chest",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_UpperArm",
+        "parent": "LArm_Collarbone",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_UpperTwist1",
+        "parent": "LArm_UpperArm",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_UpperTwist2",
+        "parent": "LArm_UpperTwist1",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_UpperTwist2_skin",
+        "parent": "LArm_UpperTwist2",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_UpperFat_skin",
+        "parent": "LArm_UpperTwist2",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_UpperTwist1_skin",
+        "parent": "LArm_UpperTwist1",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_UpperArm_skin",
+        "parent": "LArm_UpperArm",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_ForeArm1",
+        "parent": "LArm_UpperArm",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_ForeArm1_skin",
+        "parent": "LArm_ForeArm1",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_ForeArm2",
+        "parent": "LArm_ForeArm1",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_ForeArm2_skin",
+        "parent": "LArm_ForeArm2",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_ForeArm3",
+        "parent": "LArm_ForeArm2",
+        "use_deform": true
+      },
+      {
+        "name": "PipboyBone",
+        "parent": "LArm_ForeArm3",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_ForeArm3_skin",
+        "parent": "LArm_ForeArm3",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_Hand",
+        "parent": "LArm_ForeArm3",
+        "use_deform": true
+      },
+      {
+        "name": "WeaponLeft",
+        "parent": "LArm_Hand",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_Finger11",
+        "parent": "LArm_Hand",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_Finger12",
+        "parent": "LArm_Finger11",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_Finger13",
+        "parent": "LArm_Finger12",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_Finger21",
+        "parent": "LArm_Hand",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_Finger22",
+        "parent": "LArm_Finger21",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_Finger23",
+        "parent": "LArm_Finger22",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_Finger31",
+        "parent": "LArm_Hand",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_Finger32",
+        "parent": "LArm_Finger31",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_Finger33",
+        "parent": "LArm_Finger32",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_Finger41",
+        "parent": "LArm_Hand",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_Finger42",
+        "parent": "LArm_Finger41",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_Finger43",
+        "parent": "LArm_Finger42",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_Finger51",
+        "parent": "LArm_Hand",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_Finger52",
+        "parent": "LArm_Finger51",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_Finger53",
+        "parent": "LArm_Finger52",
+        "use_deform": true
+      },
+      {
+        "name": "AnimObjectL1",
+        "parent": "LArm_Hand",
+        "use_deform": true
+      },
+      {
+        "name": "AnimObjectL2",
+        "parent": "LArm_Hand",
+        "use_deform": true
+      },
+      {
+        "name": "AnimObjectL3",
+        "parent": "LArm_Hand",
+        "use_deform": true
+      },
+      {
+        "name": "Arm_Snap_Target_L",
+        "parent": "LArm_UpperArm",
+        "use_deform": false
+      },
+      {
+        "name": "LArm_Collarbone_skin",
+        "parent": "LArm_Collarbone",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_ShoulderFat_skin",
+        "parent": "LArm_Collarbone",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_UpperArm_P",
+        "parent": "LArm_Collarbone",
+        "use_deform": false
+      },
+      {
+        "name": "LArm_ForeArm_P",
+        "parent": "LArm_UpperArm_P",
+        "use_deform": false
+      },
+      {
+        "name": "Arm_Twist_L",
+        "parent": "LArm_ForeArm_P",
+        "use_deform": false
+      },
+      {
+        "name": "RArm_Collarbone",
+        "parent": "Chest",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_UpperArm",
+        "parent": "RArm_Collarbone",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_ForeArm1",
+        "parent": "RArm_UpperArm",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_ForeArm2",
+        "parent": "RArm_ForeArm1",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_ForeArm3",
+        "parent": "RArm_ForeArm2",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_Hand",
+        "parent": "RArm_ForeArm3",
+        "use_deform": true
+      },
+      {
+        "name": "WEAPON",
+        "parent": "RArm_Hand",
+        "use_deform": true
+      },
+      {
+        "name": "WeaponBolt",
+        "parent": "WEAPON",
+        "use_deform": true
+      },
+      {
+        "name": "Target Bolt L",
+        "parent": "WeaponBolt",
+        "use_deform": false
+      },
+      {
+        "name": "WeaponExtra1",
+        "parent": "WEAPON",
+        "use_deform": true
+      },
+      {
+        "name": "Target Exta1",
+        "parent": "WeaponExtra1",
+        "use_deform": false
+      },
+      {
+        "name": "WeaponExtra2",
+        "parent": "WEAPON",
+        "use_deform": true
+      },
+      {
+        "name": "WeaponExtra3",
+        "parent": "WEAPON",
+        "use_deform": true
+      },
+      {
+        "name": "WeaponMagazine",
+        "parent": "WEAPON",
+        "use_deform": true
+      },
+      {
+        "name": "WeaponMagazineChild1",
+        "parent": "WeaponMagazine",
+        "use_deform": true
+      },
+      {
+        "name": "WeaponMagazineChild2",
+        "parent": "WeaponMagazine",
+        "use_deform": true
+      },
+      {
+        "name": "WeaponMagazineChild3",
+        "parent": "WeaponMagazine",
+        "use_deform": true
+      },
+      {
+        "name": "WeaponMagazineChild4",
+        "parent": "WeaponMagazine",
+        "use_deform": true
+      },
+      {
+        "name": "WeaponMagazineChild5",
+        "parent": "WeaponMagazine",
+        "use_deform": true
+      },
+      {
+        "name": "Target Magazine",
+        "parent": "WeaponMagazine",
+        "use_deform": false
+      },
+      {
+        "name": "WeaponOptics1",
+        "parent": "WEAPON",
+        "use_deform": true
+      },
+      {
+        "name": "WeaponOptics2",
+        "parent": "WEAPON",
+        "use_deform": true
+      },
+      {
+        "name": "WeaponTrigger",
+        "parent": "WEAPON",
+        "use_deform": true
+      },
+      {
+        "name": "WeaponIKTargetL",
+        "parent": "WEAPON",
+        "use_deform": false
+      },
+      {
+        "name": "WeaponIKTargetR",
+        "parent": "WEAPON",
+        "use_deform": true
+      },
+      {
+        "name": "WeaponIKTargetLMirror",
+        "parent": "WEAPON",
+        "use_deform": true
+      },
+      {
+        "name": "WeaponIKTargetRMirror",
+        "parent": "WEAPON",
+        "use_deform": true
+      },
+      {
+        "name": "Target WP L",
+        "parent": "WEAPON",
+        "use_deform": true
+      },
+      {
+        "name": "WEAPON.001",
+        "parent": "WEAPON",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_Finger11",
+        "parent": "RArm_Hand",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_Finger12",
+        "parent": "RArm_Finger11",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_Finger13",
+        "parent": "RArm_Finger12",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_Finger21",
+        "parent": "RArm_Hand",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_Finger22",
+        "parent": "RArm_Finger21",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_Finger23",
+        "parent": "RArm_Finger22",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_Finger31",
+        "parent": "RArm_Hand",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_Finger32",
+        "parent": "RArm_Finger31",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_Finger33",
+        "parent": "RArm_Finger32",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_Finger41",
+        "parent": "RArm_Hand",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_Finger42",
+        "parent": "RArm_Finger41",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_Finger43",
+        "parent": "RArm_Finger42",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_Finger51",
+        "parent": "RArm_Hand",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_Finger52",
+        "parent": "RArm_Finger51",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_Finger53",
+        "parent": "RArm_Finger52",
+        "use_deform": true
+      },
+      {
+        "name": "AnimObjectR1",
+        "parent": "RArm_Hand",
+        "use_deform": true
+      },
+      {
+        "name": "AnimObjectR2",
+        "parent": "RArm_Hand",
+        "use_deform": true
+      },
+      {
+        "name": "AnimObjectR3",
+        "parent": "RArm_Hand",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_ForeArm3_skin",
+        "parent": "RArm_ForeArm3",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_ForeArm2_skin",
+        "parent": "RArm_ForeArm2",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_ForeArm1_skin",
+        "parent": "RArm_ForeArm1",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_UpperTwist1",
+        "parent": "RArm_UpperArm",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_UpperTwist2",
+        "parent": "RArm_UpperTwist1",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_UpperTwist2_skin",
+        "parent": "RArm_UpperTwist2",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_UpperFat_skin",
+        "parent": "RArm_UpperTwist2",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_UpperTwist1_skin",
+        "parent": "RArm_UpperTwist1",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_UpperArm_skin",
+        "parent": "RArm_UpperArm",
+        "use_deform": true
+      },
+      {
+        "name": "Arm_Snap_Target_R",
+        "parent": "RArm_UpperArm",
+        "use_deform": false
+      },
+      {
+        "name": "RArm_Collarbone_skin",
+        "parent": "RArm_Collarbone",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_ShoulderFat_skin",
+        "parent": "RArm_Collarbone",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_UpperArm_P",
+        "parent": "RArm_Collarbone",
+        "use_deform": false
+      },
+      {
+        "name": "RArm_ForeArm_P",
+        "parent": "RArm_UpperArm_P",
+        "use_deform": false
+      },
+      {
+        "name": "Arm_Twist_R",
+        "parent": "RArm_ForeArm_P",
+        "use_deform": false
+      },
+      {
+        "name": "Hand_Controller_R",
+        "parent": "Chest",
+        "use_deform": false
+      },
+      {
+        "name": "L_RibHelper",
+        "parent": "Chest",
+        "use_deform": true
+      },
+      {
+        "name": "R_RibHelper",
+        "parent": "Chest",
+        "use_deform": true
+      },
+      {
+        "name": "Chest_skin",
+        "parent": "Chest",
+        "use_deform": true
+      },
+      {
+        "name": "LBreast_skin",
+        "parent": "Chest",
+        "use_deform": true
+      },
+      {
+        "name": "RBreast_skin",
+        "parent": "Chest",
+        "use_deform": true
+      },
+      {
+        "name": "Chest_Rear_Skin",
+        "parent": "Chest",
+        "use_deform": true
+      },
+      {
+        "name": "Chest_Upper_skin",
+        "parent": "Chest",
+        "use_deform": true
+      },
+      {
+        "name": "Neck_Low_skin",
+        "parent": "Chest",
+        "use_deform": true
+      },
+      {
+        "name": "Hand_Controller_L",
+        "parent": "Chest",
+        "use_deform": false
+      },
+      {
+        "name": "Arm_Target_L",
+        "parent": "Chest",
+        "use_deform": false
+      },
+      {
+        "name": "Arm_Target_R",
+        "parent": "Chest",
+        "use_deform": false
+      },
+      {
+        "name": "Spine2_skin",
+        "parent": "SPINE2",
+        "use_deform": true
+      },
+      {
+        "name": "UpperBelly_skin",
+        "parent": "SPINE2",
+        "use_deform": true
+      },
+      {
+        "name": "Spine2_Rear_skin",
+        "parent": "SPINE2",
+        "use_deform": true
+      },
+      {
+        "name": "Spine1_skin",
+        "parent": "SPINE1",
+        "use_deform": true
+      },
+      {
+        "name": "Belly_skin",
+        "parent": "SPINE1",
+        "use_deform": true
+      },
+      {
+        "name": "Spine1_Rear_skin",
+        "parent": "SPINE1",
+        "use_deform": true
+      },
+      {
+        "name": "Spine_Handle",
+        "parent": "COM",
+        "use_deform": true
+      },
+      {
+        "name": "Knee_Target_L",
+        "parent": "COM",
+        "use_deform": false
+      },
+      {
+        "name": "Toe_Controller_R",
+        "parent": "COM",
+        "use_deform": false
+      },
+      {
+        "name": "Toe_Pivot_R",
+        "parent": "COM",
+        "use_deform": false
+      },
+      {
+        "name": "Foot_Controller_R",
+        "parent": "Toe_Pivot_R",
+        "use_deform": false
+      },
+      {
+        "name": "Knee_Target_R",
+        "parent": "COM",
+        "use_deform": false
+      },
+      {
+        "name": "Camera",
+        "parent": "Root",
+        "use_deform": false
+      },
+      {
+        "name": "Camera Control",
+        "parent": "Root",
+        "use_deform": true
+      },
+      {
+        "name": "AnimObjectA",
+        "parent": "Root",
+        "use_deform": true
+      },
+      {
+        "name": "AnimObjectB",
+        "parent": "Root",
+        "use_deform": true
+      },
+      {
+        "name": "CamTargetParent",
+        "parent": "Root",
+        "use_deform": false
+      },
+      {
+        "name": "CamTarget",
+        "parent": "CamTargetParent",
+        "use_deform": false
+      },
+      {
+        "name": "WeaponParent",
+        "parent": "Root",
+        "use_deform": true
+      },
+      {
+        "name": "Target WP R",
+        "parent": "WeaponParent",
+        "use_deform": false
+      },
+      {
+        "name": "Bolt Parent",
+        "parent": "WeaponParent",
+        "use_deform": false
+      },
+      {
+        "name": "Target Bolt R",
+        "parent": "Bolt Parent",
+        "use_deform": false
+      },
+      {
+        "name": "Hand_Fixed_R",
+        "parent": null,
+        "use_deform": true
+      },
+      {
+        "name": "Foot_Fixed_L",
+        "parent": null,
+        "use_deform": false
+      },
+      {
+        "name": "Foot_Fixed_R",
+        "parent": null,
+        "use_deform": false
+      },
+      {
+        "name": "Hand_Fixed_L",
+        "parent": null,
+        "use_deform": false
+      },
+      {
+        "name": "Panel",
+        "parent": null,
+        "use_deform": true
+      },
+      {
+        "name": "IK FK All",
+        "parent": "Panel",
+        "use_deform": false
+      },
+      {
+        "name": "IK FK Arm Left",
+        "parent": "Panel",
+        "use_deform": false
+      },
+      {
+        "name": "IK FK Leg Left",
+        "parent": "Panel",
+        "use_deform": false
+      },
+      {
+        "name": "IK FK Hand Left",
+        "parent": "Panel",
+        "use_deform": false
+      },
+      {
+        "name": "Stretch",
+        "parent": "Panel",
+        "use_deform": false
+      },
+      {
+        "name": "IK FK Arm Right",
+        "parent": "Panel",
+        "use_deform": false
+      },
+      {
+        "name": "IK FK Leg Right",
+        "parent": "Panel",
+        "use_deform": false
+      },
+      {
+        "name": "IK FK Hand Right",
+        "parent": "Panel",
+        "use_deform": false
+      },
+      {
+        "name": "Feet Fixed Driver",
+        "parent": "Panel",
+        "use_deform": false
+      },
+      {
+        "name": "Hands Fixed Driver",
+        "parent": "Panel",
+        "use_deform": false
+      },
+      {
+        "name": "Spine Driver",
+        "parent": "Panel",
+        "use_deform": false
+      },
+      {
+        "name": "Pipboy Driver",
+        "parent": "Panel",
+        "use_deform": false
+      },
+      {
+        "name": "Weapon Driver Panel",
+        "parent": null,
+        "use_deform": false
+      },
+      {
+        "name": "Driver Weapon P",
+        "parent": "Weapon Driver Panel",
+        "use_deform": false
+      },
+      {
+        "name": "Driver RHand weapon",
+        "parent": "Weapon Driver Panel",
+        "use_deform": false
+      },
+      {
+        "name": "Driver LHand Weapon",
+        "parent": "Weapon Driver Panel",
+        "use_deform": false
+      },
+      {
+        "name": "Driver LHand Mag",
+        "parent": "Weapon Driver Panel",
+        "use_deform": false
+      },
+      {
+        "name": "Driver LHand Bolt",
+        "parent": "Weapon Driver Panel",
+        "use_deform": false
+      },
+      {
+        "name": "Driver LHand Extra1",
+        "parent": "Weapon Driver Panel",
+        "use_deform": false
+      },
+      {
+        "name": "Driver RHand Bolt",
+        "parent": "Weapon Driver Panel",
+        "use_deform": false
+      }
+    ]
+  },
+  {
+    "name": "HUM3_2",
+    "bones": 205,
+    "roots": [
+      "Root",
+      "Hand_Fixed_R",
+      "Foot_Fixed_L",
+      "Foot_Fixed_R",
+      "Hand_Fixed_L",
+      "Panel",
+      "Weapon Driver Panel"
+    ],
+    "custom": {
+      "cycles": "<bpy id prop: owner=\"OBHUM3_2\", name=\"cycles\", address=0x0000023F6CF4C960>"
+    },
+    "matrix_world": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "hierarchy": [
+      {
+        "name": "Root",
+        "parent": null,
+        "use_deform": true
+      },
+      {
+        "name": "COM",
+        "parent": "Root",
+        "use_deform": true
+      },
+      {
+        "name": "Pelvis",
+        "parent": "COM",
+        "use_deform": true
+      },
+      {
+        "name": "LLeg_Thigh",
+        "parent": "Pelvis",
+        "use_deform": true
+      },
+      {
+        "name": "LLeg_Calf",
+        "parent": "LLeg_Thigh",
+        "use_deform": true
+      },
+      {
+        "name": "LLeg_Calf_skin",
+        "parent": "LLeg_Calf",
+        "use_deform": true
+      },
+      {
+        "name": "LLeg_Calf_Low_skin",
+        "parent": "LLeg_Calf",
+        "use_deform": true
+      },
+      {
+        "name": "LLeg_Foot",
+        "parent": "LLeg_Calf",
+        "use_deform": true
+      },
+      {
+        "name": "LLeg_Toe1",
+        "parent": "LLeg_Foot",
+        "use_deform": true
+      },
+      {
+        "name": "Toe_Snap_Target_L",
+        "parent": "LLeg_Foot",
+        "use_deform": false
+      },
+      {
+        "name": "LLeg_Thigh_skin",
+        "parent": "LLeg_Thigh",
+        "use_deform": true
+      },
+      {
+        "name": "LLeg_Thigh_Low_skin",
+        "parent": "LLeg_Thigh",
+        "use_deform": true
+      },
+      {
+        "name": "LLeg_Thigh_Fat_skin",
+        "parent": "LLeg_Thigh",
+        "use_deform": true
+      },
+      {
+        "name": "Knee_Snap_Target_L",
+        "parent": "LLeg_Thigh",
+        "use_deform": false
+      },
+      {
+        "name": "RLeg_Thigh",
+        "parent": "Pelvis",
+        "use_deform": true
+      },
+      {
+        "name": "RLeg_Calf",
+        "parent": "RLeg_Thigh",
+        "use_deform": true
+      },
+      {
+        "name": "RLeg_Calf_skin",
+        "parent": "RLeg_Calf",
+        "use_deform": true
+      },
+      {
+        "name": "RLeg_Calf_Low_skin",
+        "parent": "RLeg_Calf",
+        "use_deform": true
+      },
+      {
+        "name": "RLeg_Foot",
+        "parent": "RLeg_Calf",
+        "use_deform": true
+      },
+      {
+        "name": "RLeg_Toe1",
+        "parent": "RLeg_Foot",
+        "use_deform": true
+      },
+      {
+        "name": "Toe_Snap_Target_R",
+        "parent": "RLeg_Foot",
+        "use_deform": false
+      },
+      {
+        "name": "RLeg_Thigh_skin",
+        "parent": "RLeg_Thigh",
+        "use_deform": true
+      },
+      {
+        "name": "RLeg_Thigh_Low_skin",
+        "parent": "RLeg_Thigh",
+        "use_deform": true
+      },
+      {
+        "name": "RLeg_Thigh_Fat_skin",
+        "parent": "RLeg_Thigh",
+        "use_deform": true
+      },
+      {
+        "name": "Knee_Snap_Target_R",
+        "parent": "RLeg_Thigh",
+        "use_deform": false
+      },
+      {
+        "name": "Pelvis_skin",
+        "parent": "Pelvis",
+        "use_deform": true
+      },
+      {
+        "name": "RButtFat_skin",
+        "parent": "Pelvis",
+        "use_deform": true
+      },
+      {
+        "name": "LButtFat_skin",
+        "parent": "Pelvis",
+        "use_deform": true
+      },
+      {
+        "name": "Pelvis_Rear_skin",
+        "parent": "Pelvis",
+        "use_deform": true
+      },
+      {
+        "name": "LLeg_Thigh_P",
+        "parent": "Pelvis",
+        "use_deform": false
+      },
+      {
+        "name": "LLeg_Calf_P",
+        "parent": "LLeg_Thigh_P",
+        "use_deform": false
+      },
+      {
+        "name": "RLeg_Thigh_P",
+        "parent": "Pelvis",
+        "use_deform": false
+      },
+      {
+        "name": "RLeg_Calf_P",
+        "parent": "RLeg_Thigh_P",
+        "use_deform": false
+      },
+      {
+        "name": "Toe_Controller_L",
+        "parent": "COM",
+        "use_deform": false
+      },
+      {
+        "name": "Toe_Pivot_L",
+        "parent": "COM",
+        "use_deform": false
+      },
+      {
+        "name": "Foot_Controller_L",
+        "parent": "Toe_Pivot_L",
+        "use_deform": false
+      },
+      {
+        "name": "SPINE1",
+        "parent": "COM",
+        "use_deform": true
+      },
+      {
+        "name": "SPINE2",
+        "parent": "SPINE1",
+        "use_deform": true
+      },
+      {
+        "name": "Chest",
+        "parent": "SPINE2",
+        "use_deform": true
+      },
+      {
+        "name": "Neck",
+        "parent": "Chest",
+        "use_deform": true
+      },
+      {
+        "name": "HEAD",
+        "parent": "Neck",
+        "use_deform": true
+      },
+      {
+        "name": "Head_skin",
+        "parent": "HEAD",
+        "use_deform": true
+      },
+      {
+        "name": "Face_skin",
+        "parent": "HEAD",
+        "use_deform": true
+      },
+      {
+        "name": "Neck_skin",
+        "parent": "Neck",
+        "use_deform": true
+      },
+      {
+        "name": "Neck1_skin",
+        "parent": "Neck",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_Collarbone",
+        "parent": "Chest",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_UpperArm",
+        "parent": "LArm_Collarbone",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_UpperTwist1",
+        "parent": "LArm_UpperArm",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_UpperTwist2",
+        "parent": "LArm_UpperTwist1",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_UpperTwist2_skin",
+        "parent": "LArm_UpperTwist2",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_UpperFat_skin",
+        "parent": "LArm_UpperTwist2",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_UpperTwist1_skin",
+        "parent": "LArm_UpperTwist1",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_UpperArm_skin",
+        "parent": "LArm_UpperArm",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_ForeArm1",
+        "parent": "LArm_UpperArm",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_ForeArm1_skin",
+        "parent": "LArm_ForeArm1",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_ForeArm2",
+        "parent": "LArm_ForeArm1",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_ForeArm2_skin",
+        "parent": "LArm_ForeArm2",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_ForeArm3",
+        "parent": "LArm_ForeArm2",
+        "use_deform": true
+      },
+      {
+        "name": "PipboyBone",
+        "parent": "LArm_ForeArm3",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_ForeArm3_skin",
+        "parent": "LArm_ForeArm3",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_Hand",
+        "parent": "LArm_ForeArm3",
+        "use_deform": true
+      },
+      {
+        "name": "WeaponLeft",
+        "parent": "LArm_Hand",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_Finger11",
+        "parent": "LArm_Hand",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_Finger12",
+        "parent": "LArm_Finger11",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_Finger13",
+        "parent": "LArm_Finger12",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_Finger21",
+        "parent": "LArm_Hand",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_Finger22",
+        "parent": "LArm_Finger21",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_Finger23",
+        "parent": "LArm_Finger22",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_Finger31",
+        "parent": "LArm_Hand",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_Finger32",
+        "parent": "LArm_Finger31",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_Finger33",
+        "parent": "LArm_Finger32",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_Finger41",
+        "parent": "LArm_Hand",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_Finger42",
+        "parent": "LArm_Finger41",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_Finger43",
+        "parent": "LArm_Finger42",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_Finger51",
+        "parent": "LArm_Hand",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_Finger52",
+        "parent": "LArm_Finger51",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_Finger53",
+        "parent": "LArm_Finger52",
+        "use_deform": true
+      },
+      {
+        "name": "AnimObjectL1",
+        "parent": "LArm_Hand",
+        "use_deform": true
+      },
+      {
+        "name": "AnimObjectL2",
+        "parent": "LArm_Hand",
+        "use_deform": true
+      },
+      {
+        "name": "AnimObjectL3",
+        "parent": "LArm_Hand",
+        "use_deform": true
+      },
+      {
+        "name": "Arm_Snap_Target_L",
+        "parent": "LArm_UpperArm",
+        "use_deform": false
+      },
+      {
+        "name": "LArm_Collarbone_skin",
+        "parent": "LArm_Collarbone",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_ShoulderFat_skin",
+        "parent": "LArm_Collarbone",
+        "use_deform": true
+      },
+      {
+        "name": "LArm_UpperArm_P",
+        "parent": "LArm_Collarbone",
+        "use_deform": false
+      },
+      {
+        "name": "LArm_ForeArm_P",
+        "parent": "LArm_UpperArm_P",
+        "use_deform": false
+      },
+      {
+        "name": "Arm_Twist_L",
+        "parent": "LArm_ForeArm_P",
+        "use_deform": false
+      },
+      {
+        "name": "RArm_Collarbone",
+        "parent": "Chest",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_UpperArm",
+        "parent": "RArm_Collarbone",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_ForeArm1",
+        "parent": "RArm_UpperArm",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_ForeArm2",
+        "parent": "RArm_ForeArm1",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_ForeArm3",
+        "parent": "RArm_ForeArm2",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_Hand",
+        "parent": "RArm_ForeArm3",
+        "use_deform": true
+      },
+      {
+        "name": "WEAPON",
+        "parent": "RArm_Hand",
+        "use_deform": true
+      },
+      {
+        "name": "WeaponBolt",
+        "parent": "WEAPON",
+        "use_deform": true
+      },
+      {
+        "name": "Target Bolt L",
+        "parent": "WeaponBolt",
+        "use_deform": false
+      },
+      {
+        "name": "WeaponExtra1",
+        "parent": "WEAPON",
+        "use_deform": true
+      },
+      {
+        "name": "Target Exta1",
+        "parent": "WeaponExtra1",
+        "use_deform": false
+      },
+      {
+        "name": "WeaponExtra2",
+        "parent": "WEAPON",
+        "use_deform": true
+      },
+      {
+        "name": "WeaponExtra3",
+        "parent": "WEAPON",
+        "use_deform": true
+      },
+      {
+        "name": "WeaponMagazine",
+        "parent": "WEAPON",
+        "use_deform": true
+      },
+      {
+        "name": "WeaponMagazineChild1",
+        "parent": "WeaponMagazine",
+        "use_deform": true
+      },
+      {
+        "name": "WeaponMagazineChild2",
+        "parent": "WeaponMagazine",
+        "use_deform": true
+      },
+      {
+        "name": "WeaponMagazineChild3",
+        "parent": "WeaponMagazine",
+        "use_deform": true
+      },
+      {
+        "name": "WeaponMagazineChild4",
+        "parent": "WeaponMagazine",
+        "use_deform": true
+      },
+      {
+        "name": "WeaponMagazineChild5",
+        "parent": "WeaponMagazine",
+        "use_deform": true
+      },
+      {
+        "name": "Target Magazine",
+        "parent": "WeaponMagazine",
+        "use_deform": false
+      },
+      {
+        "name": "WeaponOptics1",
+        "parent": "WEAPON",
+        "use_deform": true
+      },
+      {
+        "name": "WeaponOptics2",
+        "parent": "WEAPON",
+        "use_deform": true
+      },
+      {
+        "name": "WeaponTrigger",
+        "parent": "WEAPON",
+        "use_deform": true
+      },
+      {
+        "name": "WeaponIKTargetL",
+        "parent": "WEAPON",
+        "use_deform": false
+      },
+      {
+        "name": "WeaponIKTargetR",
+        "parent": "WEAPON",
+        "use_deform": true
+      },
+      {
+        "name": "WeaponIKTargetLMirror",
+        "parent": "WEAPON",
+        "use_deform": true
+      },
+      {
+        "name": "WeaponIKTargetRMirror",
+        "parent": "WEAPON",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_Finger11",
+        "parent": "RArm_Hand",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_Finger12",
+        "parent": "RArm_Finger11",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_Finger13",
+        "parent": "RArm_Finger12",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_Finger21",
+        "parent": "RArm_Hand",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_Finger22",
+        "parent": "RArm_Finger21",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_Finger23",
+        "parent": "RArm_Finger22",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_Finger31",
+        "parent": "RArm_Hand",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_Finger32",
+        "parent": "RArm_Finger31",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_Finger33",
+        "parent": "RArm_Finger32",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_Finger41",
+        "parent": "RArm_Hand",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_Finger42",
+        "parent": "RArm_Finger41",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_Finger43",
+        "parent": "RArm_Finger42",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_Finger51",
+        "parent": "RArm_Hand",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_Finger52",
+        "parent": "RArm_Finger51",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_Finger53",
+        "parent": "RArm_Finger52",
+        "use_deform": true
+      },
+      {
+        "name": "AnimObjectR1",
+        "parent": "RArm_Hand",
+        "use_deform": true
+      },
+      {
+        "name": "AnimObjectR2",
+        "parent": "RArm_Hand",
+        "use_deform": true
+      },
+      {
+        "name": "AnimObjectR3",
+        "parent": "RArm_Hand",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_ForeArm3_skin",
+        "parent": "RArm_ForeArm3",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_ForeArm2_skin",
+        "parent": "RArm_ForeArm2",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_ForeArm1_skin",
+        "parent": "RArm_ForeArm1",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_UpperTwist1",
+        "parent": "RArm_UpperArm",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_UpperTwist2",
+        "parent": "RArm_UpperTwist1",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_UpperTwist2_skin",
+        "parent": "RArm_UpperTwist2",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_UpperFat_skin",
+        "parent": "RArm_UpperTwist2",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_UpperTwist1_skin",
+        "parent": "RArm_UpperTwist1",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_UpperArm_skin",
+        "parent": "RArm_UpperArm",
+        "use_deform": true
+      },
+      {
+        "name": "Arm_Snap_Target_R",
+        "parent": "RArm_UpperArm",
+        "use_deform": false
+      },
+      {
+        "name": "RArm_Collarbone_skin",
+        "parent": "RArm_Collarbone",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_ShoulderFat_skin",
+        "parent": "RArm_Collarbone",
+        "use_deform": true
+      },
+      {
+        "name": "RArm_UpperArm_P",
+        "parent": "RArm_Collarbone",
+        "use_deform": false
+      },
+      {
+        "name": "RArm_ForeArm_P",
+        "parent": "RArm_UpperArm_P",
+        "use_deform": false
+      },
+      {
+        "name": "Arm_Twist_R",
+        "parent": "RArm_ForeArm_P",
+        "use_deform": false
+      },
+      {
+        "name": "Hand_Controller_R",
+        "parent": "Chest",
+        "use_deform": false
+      },
+      {
+        "name": "L_RibHelper",
+        "parent": "Chest",
+        "use_deform": true
+      },
+      {
+        "name": "R_RibHelper",
+        "parent": "Chest",
+        "use_deform": true
+      },
+      {
+        "name": "Chest_skin",
+        "parent": "Chest",
+        "use_deform": true
+      },
+      {
+        "name": "LBreast_skin",
+        "parent": "Chest",
+        "use_deform": true
+      },
+      {
+        "name": "RBreast_skin",
+        "parent": "Chest",
+        "use_deform": true
+      },
+      {
+        "name": "Chest_Rear_Skin",
+        "parent": "Chest",
+        "use_deform": true
+      },
+      {
+        "name": "Chest_Upper_skin",
+        "parent": "Chest",
+        "use_deform": true
+      },
+      {
+        "name": "Neck_Low_skin",
+        "parent": "Chest",
+        "use_deform": true
+      },
+      {
+        "name": "Hand_Controller_L",
+        "parent": "Chest",
+        "use_deform": false
+      },
+      {
+        "name": "Arm_Target_L",
+        "parent": "Chest",
+        "use_deform": false
+      },
+      {
+        "name": "Arm_Target_R",
+        "parent": "Chest",
+        "use_deform": false
+      },
+      {
+        "name": "Spine2_skin",
+        "parent": "SPINE2",
+        "use_deform": true
+      },
+      {
+        "name": "UpperBelly_skin",
+        "parent": "SPINE2",
+        "use_deform": true
+      },
+      {
+        "name": "Spine2_Rear_skin",
+        "parent": "SPINE2",
+        "use_deform": true
+      },
+      {
+        "name": "Spine1_skin",
+        "parent": "SPINE1",
+        "use_deform": true
+      },
+      {
+        "name": "Belly_skin",
+        "parent": "SPINE1",
+        "use_deform": true
+      },
+      {
+        "name": "Spine1_Rear_skin",
+        "parent": "SPINE1",
+        "use_deform": true
+      },
+      {
+        "name": "Spine_Handle",
+        "parent": "COM",
+        "use_deform": true
+      },
+      {
+        "name": "Knee_Target_L",
+        "parent": "COM",
+        "use_deform": false
+      },
+      {
+        "name": "Toe_Controller_R",
+        "parent": "COM",
+        "use_deform": false
+      },
+      {
+        "name": "Toe_Pivot_R",
+        "parent": "COM",
+        "use_deform": false
+      },
+      {
+        "name": "Foot_Controller_R",
+        "parent": "Toe_Pivot_R",
+        "use_deform": false
+      },
+      {
+        "name": "Knee_Target_R",
+        "parent": "COM",
+        "use_deform": false
+      },
+      {
+        "name": "Camera",
+        "parent": "Root",
+        "use_deform": false
+      },
+      {
+        "name": "Camera Control",
+        "parent": "Root",
+        "use_deform": true
+      },
+      {
+        "name": "AnimObjectA",
+        "parent": "Root",
+        "use_deform": true
+      },
+      {
+        "name": "AnimObjectB",
+        "parent": "Root",
+        "use_deform": true
+      },
+      {
+        "name": "CamTargetParent",
+        "parent": "Root",
+        "use_deform": false
+      },
+      {
+        "name": "CamTarget",
+        "parent": "CamTargetParent",
+        "use_deform": false
+      },
+      {
+        "name": "WeaponParent",
+        "parent": "Root",
+        "use_deform": true
+      },
+      {
+        "name": "Target WP L",
+        "parent": "WeaponParent",
+        "use_deform": true
+      },
+      {
+        "name": "Target WP R",
+        "parent": "WeaponParent",
+        "use_deform": false
+      },
+      {
+        "name": "Bolt Parent",
+        "parent": "WeaponParent",
+        "use_deform": false
+      },
+      {
+        "name": "Target Bolt R",
+        "parent": "Bolt Parent",
+        "use_deform": false
+      },
+      {
+        "name": "Hand_Fixed_R",
+        "parent": null,
+        "use_deform": true
+      },
+      {
+        "name": "Foot_Fixed_L",
+        "parent": null,
+        "use_deform": false
+      },
+      {
+        "name": "Foot_Fixed_R",
+        "parent": null,
+        "use_deform": false
+      },
+      {
+        "name": "Hand_Fixed_L",
+        "parent": null,
+        "use_deform": false
+      },
+      {
+        "name": "Panel",
+        "parent": null,
+        "use_deform": true
+      },
+      {
+        "name": "IK FK All",
+        "parent": "Panel",
+        "use_deform": false
+      },
+      {
+        "name": "IK FK Arm Left",
+        "parent": "Panel",
+        "use_deform": false
+      },
+      {
+        "name": "IK FK Leg Left",
+        "parent": "Panel",
+        "use_deform": false
+      },
+      {
+        "name": "IK FK Hand Left",
+        "parent": "Panel",
+        "use_deform": false
+      },
+      {
+        "name": "Stretch",
+        "parent": "Panel",
+        "use_deform": false
+      },
+      {
+        "name": "IK FK Arm Right",
+        "parent": "Panel",
+        "use_deform": false
+      },
+      {
+        "name": "IK FK Leg Right",
+        "parent": "Panel",
+        "use_deform": false
+      },
+      {
+        "name": "IK FK Hand Right",
+        "parent": "Panel",
+        "use_deform": false
+      },
+      {
+        "name": "Feet Fixed Driver",
+        "parent": "Panel",
+        "use_deform": false
+      },
+      {
+        "name": "Hands Fixed Driver",
+        "parent": "Panel",
+        "use_deform": false
+      },
+      {
+        "name": "Spine Driver",
+        "parent": "Panel",
+        "use_deform": false
+      },
+      {
+        "name": "Weapon Driver Panel",
+        "parent": null,
+        "use_deform": false
+      },
+      {
+        "name": "Driver Weapon P",
+        "parent": "Weapon Driver Panel",
+        "use_deform": false
+      },
+      {
+        "name": "Driver RHand weapon",
+        "parent": "Weapon Driver Panel",
+        "use_deform": false
+      },
+      {
+        "name": "Driver LHand Weapon",
+        "parent": "Weapon Driver Panel",
+        "use_deform": false
+      },
+      {
+        "name": "Driver LHand Mag",
+        "parent": "Weapon Driver Panel",
+        "use_deform": false
+      },
+      {
+        "name": "Driver LHand Bolt",
+        "parent": "Weapon Driver Panel",
+        "use_deform": false
+      },
+      {
+        "name": "Driver LHand Extra1",
+        "parent": "Weapon Driver Panel",
+        "use_deform": false
+      },
+      {
+        "name": "Driver RHand Bolt",
+        "parent": "Weapon Driver Panel",
+        "use_deform": false
+      }
+    ]
+  }
+]

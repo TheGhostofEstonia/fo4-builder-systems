@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='utf-8'?>
+<hkpackfile classversion="11" contentsversion="hk_2014.1.0-r1">
+  <hksection name="__data__">
+    <hkobject name="#0000" class="hkRootLevelContainer" signature="0x2772c11e">
+      <hkparam name="namedVariants" numelements="1">
+        <hkobject>
+          <hkparam name="name">hkbCharacterData</hkparam>
+          <hkparam name="className">hkbCharacterData</hkparam>
+          <hkparam name="variant">#0004</hkparam>
+        </hkobject>
+      </hkparam>
+    </hkobject>
+    <hkobject name="#0001" class="hkbMirroredSkeletonInfo" signature="0x9f13052e">
+      <hkparam name="mirrorAxis">(0.000000 1.000000 0.000000 0.000000)</hkparam>
+      <hkparam name="bonePairMap" numelements="95">0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94</hkparam>
+      <hkparam name="partitionPairMap" numelements="0" />
+    </hkobject>
+    <hkobject name="#0002" class="hkbCharacterStringData" signature="0xb9d8a52">
+      <hkparam name="skinNames" numelements="0" />
+      <hkparam name="boneAttachmentNames" numelements="0" />
+      <hkparam name="animationBundleNameData" numelements="1">
+        <hkobject>
+          <hkparam name="bundleName" />
+          <hkparam name="assetNames" numelements="3">
+            <hkcstring>Animations\Idle.hkx</hkcstring>
+            <hkcstring>Animations\Wave.hkx</hkcstring>
+            <hkcstring>Animations\Dance.hkx</hkcstring>
+          </hkparam>
+        </hkobject>
+      </hkparam>
+      <hkparam name="animationBundleFilenameData" numelements="0" />
+      <hkparam name="characterPropertyNames" numelements="0" />
+      <hkparam name="retargetingSkeletonMapperFilenames" numelements="0" />
+      <hkparam name="lodNames" numelements="0" />
+      <hkparam name="mirroredSyncPointSubstringsA" numelements="0" />
+      <hkparam name="mirroredSyncPointSubstringsB" numelements="0" />
+      <hkparam name="name">FAPSubgraphDemoCharacter</hkparam>
+      <hkparam name="rigName">CharacterAssets\Skeleton.hkx</hkparam>
+      <hkparam name="ragdollName" />
+      <hkparam name="behaviorFilename">Behaviors\FAPSubgraphDemoRoot.hkx</hkparam>
+      <hkparam name="luaScriptOnCharacterActivated" />
+      <hkparam name="luaScriptOnCharacterDeactivated" />
+      <hkparam name="luaFiles" numelements="0" />
+    </hkobject>
+    <hkobject name="#0003" class="hkbVariableValueSet" signature="0xeb5f7e25">
+      <hkparam name="wordVariableValues" numelements="0" />
+      <hkparam name="quadVariableValues" numelements="0" />
+      <hkparam name="variantVariableValues" numelements="0" />
+    </hkobject>
+    <hkobject name="#0004" class="hkbCharacterData" signature="0xfec46c1f">
+      <hkparam name="characterControllerSetup">
+        <hkobject class="hkbCharacterControllerSetup" name="characterControllerSetup" signature="0xaf5f7339">
+          <hkparam name="rigidBodySetup">
+            <hkobject class="hkbRigidBodySetup" name="rigidBodySetup" signature="0x3b082f95">
+              <hkparam name="collisionFilterInfo">1</hkparam>
+              <hkparam name="type">255</hkparam>
+              <hkparam name="shapeSetup">
+                <hkobject class="hkbShapeSetup" name="shapeSetup" signature="0xd7ff86be">
+                  <hkparam name="capsuleHeight">0.8</hkparam>
+                  <hkparam name="capsuleRadius">0.1</hkparam>
+                  <hkparam name="fileName" />
+                  <hkparam name="type">CAPSULE</hkparam>
+                </hkobject>
+              </hkparam>
+            </hkobject>
+          </hkparam>
+          <hkparam name="controllerCinfo">null</hkparam>
+        </hkobject>
+      </hkparam>
+      <hkparam name="modelUpMS">(0 0 1 0)</hkparam>
+      <hkparam name="modelForwardMS">(0 1 0 0)</hkparam>
+      <hkparam name="modelRightMS">(1 0 0 0)</hkparam>
+      <hkparam name="characterPropertyInfos" numelements="0" />
+      <hkparam name="numBonesPerLod" numelements="0" />
+      <hkparam name="characterPropertyValues">#0003</hkparam>
+      <hkparam name="footIkDriverInfo">null</hkparam>
+      <hkparam name="handIkDriverInfo">null</hkparam>
+      <hkparam name="aiControlDriverInfo">null</hkparam>
+      <hkparam name="stringData">#0002</hkparam>
+      <hkparam name="mirroredSkeletonInfo">#0001</hkparam>
+      <hkparam name="boneAttachmentBoneIndices" numelements="0" />
+      <hkparam name="boneAttachmentTransforms" numelements="0" />
+      <hkparam name="scale">1</hkparam>
+    </hkobject>
+  </hksection>
+</hkpackfile>

@@ -1,0 +1,689 @@
+[
+  {
+    "material": "01_concrete_spall",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false
+  },
+  {
+    "material": "02_asphalt_fissures",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false
+  },
+  {
+    "material": "03_plaster_peeling",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": true
+  },
+  {
+    "material": "04_brick_mortar",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": true
+  },
+  {
+    "material": "05_stone_chips",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false
+  },
+  {
+    "material": "06_limestone_pits",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false
+  },
+  {
+    "material": "07_slate_lamina",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false
+  },
+  {
+    "material": "08_wood_splits",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false
+  },
+  {
+    "material": "09_endgrain_checks",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false
+  },
+  {
+    "material": "10_rust_pitting",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false
+  },
+  {
+    "material": "11_metal_scratches",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": true
+  },
+  {
+    "material": "12_hammered_dents",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false
+  },
+  {
+    "material": "13_chipped_paint",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false
+  },
+  {
+    "material": "14_ceramic_crazing",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false
+  },
+  {
+    "material": "15_rubber_cracks",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false
+  },
+  {
+    "material": "16_leather_creases",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false
+  },
+  {
+    "material": "17_fabric_fray",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false
+  },
+  {
+    "material": "18_soil_clods",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false
+  },
+  {
+    "material": "19_moss_colonies",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false
+  },
+  {
+    "material": "20_bullet_impact",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": true
+  },
+  {
+    "material": "21_pellet_impacts",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false
+  },
+  {
+    "material": "22_shrapnel_gouges",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false
+  },
+  {
+    "material": "23_blast_soot",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false
+  },
+  {
+    "material": "24_fire_licks",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false
+  },
+  {
+    "material": "25_rust_runoff",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false
+  },
+  {
+    "material": "26_rain_streaks",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false
+  },
+  {
+    "material": "27_oil_pool",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": true
+  },
+  {
+    "material": "28_damp_tidelines",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false
+  },
+  {
+    "material": "29_salt_dendrites",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false
+  },
+  {
+    "material": "30_flaked_corrosion",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false
+  },
+  {
+    "material": "31_torn_sheet",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 25,
+    "rendered": true
+  },
+  {
+    "material": "32_patch_weld",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false
+  },
+  {
+    "material": "33_rivet_grid",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false
+  },
+  {
+    "material": "34_weld_bead",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false
+  },
+  {
+    "material": "35_chain_mesh",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 25,
+    "rendered": true
+  },
+  {
+    "material": "36_frayed_cables",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false
+  },
+  {
+    "material": "37_metal_corrugation",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false
+  },
+  {
+    "material": "38_wind_sand",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false
+  },
+  {
+    "material": "39_tire_tread",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false
+  },
+  {
+    "material": "40_boot_tread",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false
+  },
+  {
+    "material": "41_hazard_stripes",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false
+  },
+  {
+    "material": "42_biohazard",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false
+  },
+  {
+    "material": "43_radiation",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false
+  },
+  {
+    "material": "44_wayfinding_arrows",
+    "maps": [
+      "color",
+      "emissive",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 24,
+    "rendered": true
+  },
+  {
+    "material": "45_tally_marks",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false
+  },
+  {
+    "material": "46_diamond_tread",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": true
+  },
+  {
+    "material": "47_repair_tape",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false
+  },
+  {
+    "material": "48_broken_pavers",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false
+  },
+  {
+    "material": "49_root_intrusion",
+    "maps": [
+      "color",
+      "normal_dx",
+      "smoothspec"
+    ],
+    "image_size": [
+      2048,
+      2048
+    ],
+    "material_nodes": 23,
+    "rendered": false
+  }
+]

@@ -1,0 +1,69 @@
+
+Dump of file CreationKit.exe
+
+File Type: EXECUTABLE IMAGE
+
+  0000000140BEB2F0: 48 85 C9           test        rcx,rcx
+  0000000140BEB2F3: 0F 84 CD 00 00 00  je          0000000140BEB3C6
+  0000000140BEB2F9: 53                 push        rbx
+  0000000140BEB2FA: 48 83 EC 30        sub         rsp,30h
+  0000000140BEB2FE: 0F 29 74 24 20     movaps      xmmword ptr [rsp+20h],xmm6
+  0000000140BEB303: 48 8B D9           mov         rbx,rcx
+  0000000140BEB306: 0F 28 F1           movaps      xmm6,xmm1
+  0000000140BEB309: E8 FC 0E 44 FF     call        000000014002C20A
+  0000000140BEB30E: 48 8B 03           mov         rax,qword ptr [rbx]
+  0000000140BEB311: B2 01              mov         dl,1
+  0000000140BEB313: 48 8B CB           mov         rcx,rbx
+  0000000140BEB316: FF 90 A0 01 00 00  call        qword ptr [rax+00000000000001A0h]
+  0000000140BEB31C: 48 8B 43 58        mov         rax,qword ptr [rbx+58h]
+  0000000140BEB320: 48 8D 54 24 40     lea         rdx,[rsp+40h]
+  0000000140BEB325: 48 8D 4B 58        lea         rcx,[rbx+58h]
+  0000000140BEB329: 48 C7 44 24 40 00  mov         qword ptr [rsp+40h],0
+                    00 00 00
+  0000000140BEB332: FF 50 20           call        qword ptr [rax+20h]
+  0000000140BEB335: 84 C0              test        al,al
+  0000000140BEB337: 74 3F              je          0000000140BEB378
+  0000000140BEB339: 0F 28 D6           movaps      xmm2,xmm6
+  0000000140BEB33C: 48 8D 15 65 05 16  lea         rdx,[0000000143D4B8A8h]
+                    03
+  0000000140BEB343: 48 8D 4B 58        lea         rcx,[rbx+58h]
+  0000000140BEB347: E8 EC DE 45 FF     call        0000000140049238
+  0000000140BEB34C: 48 8B 4C 24 40     mov         rcx,qword ptr [rsp+40h]
+  0000000140BEB351: 48 85 C9           test        rcx,rcx
+  0000000140BEB354: 75 1D              jne         0000000140BEB373
+  0000000140BEB356: 4C 8D 05 73 48 3A  lea         r8,[0000000142F8FBD0h] ; float=1.14344e+27
+                    02
+  0000000140BEB35D: BA 07 01 00 00     mov         edx,107h
+  0000000140BEB362: 48 8D 0D C7 2D 3A  lea         rcx,[0000000142F8E130h] ; float=1.01562e+21
+                    02
+  0000000140BEB369: E8 71 BD 47 FF     call        00000001400670DF
+  0000000140BEB36E: 48 8B 4C 24 40     mov         rcx,qword ptr [rsp+40h]
+  0000000140BEB373: E8 BA 55 48 FF     call        0000000140070932
+  0000000140BEB378: 48 8B 5C 24 40     mov         rbx,qword ptr [rsp+40h]
+  0000000140BEB37D: 48 85 DB           test        rbx,rbx
+  0000000140BEB380: 74 3A              je          0000000140BEB3BC
+  0000000140BEB382: 83 7B 08 00        cmp         dword ptr [rbx+8],0
+  0000000140BEB386: 77 18              ja          0000000140BEB3A0
+  0000000140BEB388: 4C 8D 05 91 2D 3A  lea         r8,[0000000142F8E120h] ; float=1.93445e-19
+                    02
+  0000000140BEB38F: BA 43 02 00 00     mov         edx,243h
+  0000000140BEB394: 48 8D 0D 95 2D 3A  lea         rcx,[0000000142F8E130h] ; float=1.01562e+21
+                    02
+  0000000140BEB39B: E8 3F BD 47 FF     call        00000001400670DF
+  0000000140BEB3A0: B8 FF FF FF FF     mov         eax,0FFFFFFFFh
+  0000000140BEB3A5: F0 0F C1 43 08     lock xadd   dword ptr [rbx+8],eax
+  0000000140BEB3AA: 83 F8 01           cmp         eax,1
+  0000000140BEB3AD: 75 0D              jne         0000000140BEB3BC
+  0000000140BEB3AF: 48 8B 03           mov         rax,qword ptr [rbx]
+  0000000140BEB3B2: BA 01 00 00 00     mov         edx,1
+  0000000140BEB3B7: 48 8B CB           mov         rcx,rbx
+  0000000140BEB3BA: FF 10              call        qword ptr [rax]
+  0000000140BEB3BC: 0F 28 74 24 20     movaps      xmm6,xmmword ptr [rsp+20h]
+  0000000140BEB3C1: 48 83 C4 30        add         rsp,30h
+  0000000140BEB3C5: 5B                 pop         rbx
+  0000000140BEB3C6: C3                 ret
+  0000000140BEB3C7: CC                 int         3
+
+  Summary
+
+     2F50000 .text

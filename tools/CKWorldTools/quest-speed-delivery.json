@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "revision": "quest-authoring-speed-20261201",
+  "updated_utc": "2026-12-01T09:17:04.3566875Z",
+  "installed": true,
+  "bridge": {
+    "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\CKPEPlugins\\CKWorldTools.dll",
+    "sha256": "e2a1c81ff2f29d929865457e3c4f0d9e5736148df7163250295f3f000b2812f3"
+  },
+  "launcher": {
+    "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\CKWorldTools.exe",
+    "sha256": "2498240c7e65373111957fc31fbffced43b9b840931e6092e3ab8dee485b9e81"
+  },
+  "features": [
+    "Task-list sequence builder with explicit numbering and optional quest endings",
+    "Reviewed independent reusable blocks with collision-free indices and token-aware binding prefixes",
+    "Outline elseif chains and explicit next-stage planning links",
+    "Graph block clipboard paste and journey example routed through reviewed instancing",
+    "Recovery restores original document indices and bindings"
+  ],
+  "verification": {
+    "full_native_build_and_regression_suite": "passed",
+    "new_quest_sources_compile_with_warnings_as_errors": true,
+    "buildout_checks": 396,
+    "sequence_checks": 91,
+    "block_instancing_checks": 123,
+    "graph_ui_checks": 318,
+    "graph_ui_checks_with_visual_previews": 371,
+    "installed_bethesda_generated_fragment_compilations": 9,
+    "dialogs_visually_inspected": true,
+    "installed_binary_hashes_match_build": true,
+    "native_ck_authoring_save_reopen_tested": false,
+    "gameplay_tested": false
+  },
+  "known_limits": [
+    "Native stages/objectives/aliases/scenes and property assignments still use CK editors",
+    "Raw numeric source references and ambiguous token ownership need manual review",
+    "Large binding-heavy block previews can pause the synchronous UI"
+  ],
+  "block_preview_measurements": {
+    "nodes301_properties200_seconds": 0.233,
+    "nodes1501_properties1000_seconds": 7.649,
+    "scope": "Single optimized local observation; not an end-to-end authoring benchmark"
+  },
+  "build_log": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\native\\build\\quest-speed-20261201\\full-build.log",
+  "compiler_manifest": "C:\\Users\\taavi\\.codex\\visualizations\\2026\\12\\01\\quest-speed-compiler-20261201\\quest-speed-compiler-runs.tsv",
+  "preview_directory": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\native\\build\\quest-speed-20261201",
+  "source_backup": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\native\\backups\\quest-speed-20261201",
+  "rollback_receipt": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\install-history\\20261201-111638-b16d59f0\\receipt.json",
+  "source_files": [
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\native\\quest_graph_ui.h",
+      "sha256": "210a17b1fa53ac2def68773048fb821e2ad826de5d048b1952cfec2ba1c85745"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\native\\quest_graph_builders_ui.h",
+      "sha256": "280a102fdf1166885087fe97f655ca57ecb6dc0bb2ec1a4722a8d866e799a695"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\native\\quest_graph_buildout.h",
+      "sha256": "22c05e94d5de5058cc36ef433ae6f0cdb98fc7ea3a9214b619d24654d5acc75e"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\native\\quest_graph_sequence.h",
+      "sha256": "dbcb9836a6d2d5337aae251fb2e9f9df697374497b85bed6294b374207b1d5c2"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\native\\quest_graph_blocks.h",
+      "sha256": "0dea99ccfafb5fe51e5e48aa37501ec107dadb5278294192dffb996c39bc24fa"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\native\\test_quest_graph_ui.cpp",
+      "sha256": "ca20ba1385d048628660a0c85902cad08ee1123c6b82f537faa15df91f3ed707"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\native\\test_quest_graph_buildout.cpp",
+      "sha256": "f76f6ed9215bb0d258a8127f05c7221e7dc50299ac5dd5b2d14e49b473619487"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\native\\test_quest_graph_sequence.cpp",
+      "sha256": "3d83525e2027c132df745b10c8eef89bd5ca5bc400090af6f6cad33348fb5f8e"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\native\\test_quest_graph_blocks.cpp",
+      "sha256": "c54c7c2df936e099b4d0831377d5f2abcb0ea91db06f68570c8683351150674e"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\native\\test_quest_speed_compiler.cpp",
+      "sha256": "868d52e6a6bbebce378cd3b886bf382f153861e1c99adad306a943ee96076e67"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\native\\build.ps1",
+      "sha256": "e5dce4fe721895df8734a0ae6a310228abcfa7ab7c8536d3640d1cc661569fc5"
+    }
+  ]
+}

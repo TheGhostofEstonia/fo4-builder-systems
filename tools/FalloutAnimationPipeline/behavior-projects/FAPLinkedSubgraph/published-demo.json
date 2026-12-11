@@ -1,0 +1,150 @@
+{
+  "transaction": {
+    "receipt": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\install-history\\20261022-182721-9d861c00\\receipt.json",
+    "label": "Publish subgraph test FAPLinkedSubgraph",
+    "state": "installed",
+    "files": [
+      {
+        "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\AnimTextData\\AnimationFileData\\6025882633984302444.txt",
+        "before": null,
+        "before_sha256": null,
+        "after_sha256": "8cfe7dfb8d651a8f0dc365fdae132cf6868a91c58952054292745aa4d080e4dd"
+      },
+      {
+        "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\AnimTextData\\AnimationOffsets\\2412643286.txt",
+        "before": null,
+        "before_sha256": null,
+        "after_sha256": "376b00bff2b05f0e51bdc1adcf0c6799929a3f7fd5d7f0a10436e50bbb544f04"
+      },
+      {
+        "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\AnimTextData\\AnimationOffsets\\6025882633984302444.txt",
+        "before": null,
+        "before_sha256": null,
+        "after_sha256": "4c4c4cc40080c53ef474b3e40c8df13b3ac70133135c69b6d6ec2f1e885ab9bd"
+      },
+      {
+        "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\AnimTextData\\AnimEventInfo\\1087659372.txt",
+        "before": null,
+        "before_sha256": null,
+        "after_sha256": "195879a007bd1a76e476e5a617c80e15cb2a14d86b33beddd84f511dac961b78"
+      },
+      {
+        "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\AnimTextData\\AnimEventInfo\\302891950.txt",
+        "before": null,
+        "before_sha256": null,
+        "after_sha256": "2cbb7f485f9d5bbf2d2255c9e0d0f36d00e3118d59744a5587fb74a78a378995"
+      },
+      {
+        "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\AnimTextData\\ClipGeneratorData\\1087659372.txt",
+        "before": null,
+        "before_sha256": null,
+        "after_sha256": "bf6df7ed0b2a753a889e325316aa62d582d08e5efdfd4a02652bf898483436d1"
+      },
+      {
+        "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\AnimTextData\\ClipGeneratorData\\302891950.txt",
+        "before": null,
+        "before_sha256": null,
+        "after_sha256": "ff93a2835f05cd487c4a45a2240a76140bc5962373fbf167eb11d6b7cdf473c7"
+      },
+      {
+        "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\AnimTextData\\SyncAnimData\\ResolvedSyncAnimDataFAPLinkedSubgraphTest.txt",
+        "before": null,
+        "before_sha256": null,
+        "after_sha256": "e7ada1e4547b937e36de355a5001b1373f4fd169a4a60a7b56838e329aef2935"
+      },
+      {
+        "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\actors\\FAPLinkedSubgraph\\FAPLinkedSubgraphProject.hkx",
+        "before": null,
+        "before_sha256": null,
+        "after_sha256": "6ea6425f1c3d1e4b082fe0c85d3b5813be5c77baca766046ef4505fe6d41ab68"
+      },
+      {
+        "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\actors\\FAPLinkedSubgraph\\Animations\\Dance.hkx",
+        "before": null,
+        "before_sha256": null,
+        "after_sha256": "ddf9243b9d50e3dcb518fb4ed92b64120af8e29808db3790c357da83049a01e8"
+      },
+      {
+        "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\actors\\FAPLinkedSubgraph\\Animations\\Idle.hkx",
+        "before": null,
+        "before_sha256": null,
+        "after_sha256": "876980384d635df4467d4b2f43f2dca8979cb5f69ef1e91694fbfb118c66f158"
+      },
+      {
+        "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\actors\\FAPLinkedSubgraph\\Animations\\Wave.hkx",
+        "before": null,
+        "before_sha256": null,
+        "after_sha256": "1cd9eccb55711056f98663d70085c82bceae3786403582a16ab8e33b028b8e70"
+      },
+      {
+        "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\actors\\FAPLinkedSubgraph\\Behaviors\\FAPLinkedSubgraphCore.hkx",
+        "before": null,
+        "before_sha256": null,
+        "after_sha256": "4680bf025fdaabb8cb1ad060ec2b477f368743199b5406b29275fcf27fc5ed5a"
+      },
+      {
+        "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\actors\\FAPLinkedSubgraph\\Behaviors\\FAPLinkedSubgraphRoot.hkx",
+        "before": null,
+        "before_sha256": null,
+        "after_sha256": "bbda28be7cc1ce784bb172de2dda4667fa8a884df9a8e156de2d3027d881f52d"
+      },
+      {
+        "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\actors\\FAPLinkedSubgraph\\CharacterAssets\\Skeleton.hkx",
+        "before": null,
+        "before_sha256": null,
+        "after_sha256": "ffd2a5d68c47cf998e505bae2af117ccf641fb7107182f0f28ebcedc65f60d96"
+      },
+      {
+        "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\actors\\FAPLinkedSubgraph\\Characters\\FAPLinkedSubgraphCharacter.hkx",
+        "before": null,
+        "before_sha256": null,
+        "after_sha256": "b82951c75d7a5ddcef948346989fd49c26340dd894f2e94234a3df75a86d789c"
+      },
+      {
+        "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\FAPLinkedSubgraphTest.esp",
+        "before": null,
+        "before_sha256": null,
+        "after_sha256": "954ffd1ac7681517167e121b6518ec23ccc49400dbbe00d6dd0a9cec3054d930"
+      },
+      {
+        "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Scripts\\FAPBehaviorProbe.pex",
+        "before": null,
+        "before_sha256": null,
+        "after_sha256": "f56179516d9039f34f313b5e794b6ccf856e2bff3379b02491a7030aaef52b82"
+      },
+      {
+        "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Scripts\\Source\\User\\FAPBehaviorProbe.psc",
+        "before": null,
+        "before_sha256": null,
+        "after_sha256": "9e9f10f13cdda1c691e0b8ced4c029ba34e81fd6c862ba3c84769d821f866046"
+      },
+      {
+        "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Data\\Meshes\\AnimTextData\\AnimationOffsets\\PersistantSubgraphInfoAndOffsetData.txt",
+        "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\install-history\\20261022-182721-9d861c00\\19.before",
+        "before_sha256": "f9612bd7a1b95b047d7b622c33001ecc201137ab312f703c40a86ae3b895f897",
+        "after_sha256": "ac770361e4fe7a749c765900dc6e41d0c6aae4699604a651cf9852ed11f3384c"
+      },
+      {
+        "path": "C:\\Users\\taavi\\AppData\\Local\\Fallout4\\Plugins.txt",
+        "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\install-history\\20261022-182721-9d861c00\\20.before",
+        "before_sha256": "ba4bbd956f76317542ace16e609176f435fdc914547d3a43e10c530ef0f6bcfc",
+        "after_sha256": "d36c6bd555233b309fc81927a33f3d2f8129f5b14589acbd85a808bbc1a2a601"
+      },
+      {
+        "path": "C:\\Users\\taavi\\AppData\\Local\\Fallout4\\loadorder.txt",
+        "before": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\install-history\\20261022-182721-9d861c00\\21.before",
+        "before_sha256": "4649baee57992270e242f7ebb6a36c8ee5b0ad5cfb4f54dc799149842d2d3a39",
+        "after_sha256": "9121ed7ea4b1e6cf3c399007e8441c7a183b70023fd806a052dcbd27a25b030e"
+      },
+      {
+        "path": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\behavior-installs\\FAPLinkedSubgraph-test.json",
+        "before": null,
+        "before_sha256": null,
+        "after_sha256": "3e5d4f5e649387f37c68c82714e427a76a33b96a647e8603edffa56aaf60ac50"
+      }
+    ]
+  },
+  "coc": "coc FAPAnimationLab",
+  "actor": "Subgraph Test Actor",
+  "gameplay_verified": false
+}

@@ -1,0 +1,180 @@
+{
+  "materials": [
+    {
+      "material": "GAZ51_20_Military_Olive_Intact",
+      "maps": [
+        "color",
+        "normal_dx",
+        "smoothspec"
+      ],
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "nodes": 23,
+      "alpha_range": [
+        0.9960784912109375,
+        1.0
+      ]
+    },
+    {
+      "material": "GAZ51_21_Military_Olive_Chalked",
+      "maps": [
+        "color",
+        "normal_dx",
+        "smoothspec"
+      ],
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "nodes": 23,
+      "alpha_range": [
+        0.9960784912109375,
+        1.0
+      ]
+    },
+    {
+      "material": "GAZ51_22_Military_Olive_Chipped",
+      "maps": [
+        "color",
+        "normal_dx",
+        "smoothspec"
+      ],
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "nodes": 23,
+      "alpha_range": [
+        0.9960784912109375,
+        1.0
+      ]
+    },
+    {
+      "material": "GAZ51_23_Military_Khaki_Faded",
+      "maps": [
+        "color",
+        "normal_dx",
+        "smoothspec"
+      ],
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "nodes": 23,
+      "alpha_range": [
+        0.9960784912109375,
+        1.0
+      ]
+    },
+    {
+      "material": "GAZ51_24_Military_Sage_Peeling",
+      "maps": [
+        "color",
+        "normal_dx",
+        "smoothspec"
+      ],
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "nodes": 23,
+      "alpha_range": [
+        0.9960784912109375,
+        1.0
+      ]
+    },
+    {
+      "material": "GAZ51_25_Military_Red_Oxide_Primer",
+      "maps": [
+        "color",
+        "normal_dx",
+        "smoothspec"
+      ],
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "nodes": 23,
+      "alpha_range": [
+        0.9960784912109375,
+        1.0
+      ]
+    },
+    {
+      "material": "GAZ51_26_Military_Olive_Canvas",
+      "maps": [
+        "color",
+        "normal_dx",
+        "smoothspec"
+      ],
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "nodes": 23,
+      "alpha_range": [
+        0.9960784912109375,
+        1.0
+      ]
+    },
+    {
+      "material": "GAZ51_27_Military_Bleached_Canvas",
+      "maps": [
+        "color",
+        "normal_dx",
+        "smoothspec"
+      ],
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "nodes": 23,
+      "alpha_range": [
+        0.9960784912109375,
+        1.0
+      ]
+    },
+    {
+      "material": "GAZ51_28_Military_Green_Bed_Wood",
+      "maps": [
+        "color",
+        "normal_dx",
+        "smoothspec"
+      ],
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "nodes": 23,
+      "alpha_range": [
+        0.9960784912109375,
+        1.0
+      ]
+    },
+    {
+      "material": "GAZ51_29_Military_Shelter_Red",
+      "maps": [
+        "color",
+        "normal_dx",
+        "smoothspec"
+      ],
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "nodes": 23,
+      "alpha_range": [
+        0.9960784912109375,
+        1.0
+      ]
+    }
+  ],
+  "paint_switch": {
+    "distinct_layer_keys": true,
+    "distinct_masks": true,
+    "source_maps_match": true
+  },
+  "runtime_game_verified": false
+}

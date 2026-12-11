@@ -1,0 +1,80 @@
+{
+  "id": "28",
+  "slug": "GAZ51_28_Military_Green_Bed_Wood",
+  "family": "wood",
+  "roughness_base": 0.86,
+  "relief_amplitude_m": 0.0012,
+  "physical_tile_size_m": 0.7,
+  "use": "Military cargo-bed timber and shelter trim",
+  "subject": "Old timber covered in dull dark olive green paint #4c5c46, horizontal long wood fibers visible through coating, irregular worn strips showing weathered gray brown wood, fine checks. About 70 percent paint. Continuous wood surface, no plank joints or fasteners.",
+  "opacity_mode": "OPAQUE",
+  "two_sided": false,
+  "emittance_multiplier": 0,
+  "native_dimensions": [
+    1254,
+    1254
+  ],
+  "delivered_dimensions": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "prompt": "Use case: photorealistic-natural. Asset: one seamless square 2048x2048 BASE COLOR texture for painting an old military GAZ-51 truck. Old timber covered in dull dark olive green paint #4c5c46, horizontal long wood fibers visible through coating, irregular worn strips showing weathered gray brown wood, fine checks. About 70 percent paint. Continuous wood surface, no plank joints or fasteners. Straight-on orthographic close surface scan filling every edge, even flat neutral diffuse illumination. No directional shadows, reflections or baked highlights. No perspective, truck shape, hardware, bolts, panel seams, text, markings, watermarks, borders or collage. Physically plausible fine surface detail with restrained wear. Seamlessly repeatable edges. Color map only.",
+  "map_method": {
+    "method": "Material-aware artistic estimates, not measured PBR or photogrammetry.",
+    "normal_convention": "DirectX tangent normals: X right, Y down; BC5 RG with positive reconstructed Z.",
+    "height_range_m": [
+      -0.0007159639499150217,
+      0.00012343320122454315
+    ],
+    "normal_min_z": 0.8315750360488892,
+    "roughness_range": [
+      0.8600000143051147,
+      0.9100000262260437
+    ],
+    "specular_range": [
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "opacity_range": [
+      1.0,
+      1.0
+    ]
+  },
+  "runtime_files": [
+    {
+      "file": "gaz51_28_military_green_bed_wood_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "baa139672987546619a8343948202b2933693552b3a8319e19c2688798c1f9bd"
+    },
+    {
+      "file": "gaz51_28_military_green_bed_wood_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "f70d2a3482d7005b00a765c30ba5d368ab750084292b0ac373dc8eec00a3e811"
+    },
+    {
+      "file": "gaz51_28_military_green_bed_wood_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "507b8ee6c54f874d82d300a5c5ca616f7a635f238b560a8b31811f8029b557ae"
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "id": "11",
+  "stencil_file": "11_metal_scratches.png",
+  "stencil_name": "Brushed metal scratches",
+  "material_key": "metal_scratches",
+  "material_name": "Scored Machine Steel",
+  "substrate": "brushed bare steel with grime",
+  "palette": [
+    "#7B7E72",
+    "#ADB0A2",
+    "#454A43"
+  ],
+  "description": "Fine consistently vertical brushing and hairline gouges in dull steel, intermittent deeper scratches, grime lodged in grooves and tiny oxidized inclusions; no white specular streaks.",
+  "resolution": [
+    2048,
+    2048
+  ],
+  "texture_span_m": 0.25,
+  "suggested_relief_range_m": 0.0003,
+  "source_stencil_relief_m": -0.00015,
+  "orientation": "Align brushing direction; disable random rotation",
+  "surface_mode": "opaque",
+  "alpha_mode": "OPAQUE",
+  "alpha_threshold": 0,
+  "two_sided": false,
+  "tiling_intent": "repeatable surface; verify edges before claiming seamless",
+  "roughness_base": 0.38,
+  "roughness_range": [
+    0.21,
+    0.46
+  ],
+  "specular_base": 0.55,
+  "specular_range": [
+    0.248,
+    0.85
+  ],
+  "emittance_multiplier": 0,
+  "maps": {
+    "basecolor": {
+      "encoding": "sRGB RGB; add linear alpha for cutout",
+      "dds": "BC7_UNORM_SRGB",
+      "runtime_slot": "diffuse"
+    },
+    "normal_dx": {
+      "encoding": "linear tangent-space DirectX; +Y down",
+      "dds": "BC5_UNORM",
+      "runtime_slot": "normal"
+    },
+    "smoothspec": {
+      "encoding": "linear R=scalar specular; G=1-roughness; B unused",
+      "dds": "BC5_UNORM",
+      "runtime_slot": "smoothspec"
+    },
+    "height": {
+      "encoding": "linear normalized grayscale, preferably 16-bit PNG",
+      "role": "authoring only; not assigned to generic runtime displacement"
+    },
+    "roughness": {
+      "encoding": "linear grayscale PNG",
+      "role": "authoring; converted into smoothspec G"
+    },
+    "specular": {
+      "encoding": "linear grayscale PNG",
+      "role": "authoring; packed into smoothspec R"
+    }
+  },
+  "map_design_notes": "Separate material regions where possible. Height follows physical relief, never image brightness alone. Normal uses relief and physical span; tune subtly. Specular/roughness follow substrate and weathering, not just global grayscale. All numeric settings are artistic starting points, not measured BRDF values. Fine directional normal scratches; roughness 0.25-0.5 with dirty scratches near 0.7. Brushing is geometry, not bright painted stripes.",
+  "image_prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Fine consistently vertical brushing and hairline gouges in dull steel, intermittent deeper scratches, grime lodged in grooves and tiny oxidized inclusions; no white specular streaks. Palette: #7B7E72,#ADB0A2,#454A43. Opaque full-coverage material; no transparent background. Arrange surface features to repeat naturally at all image boundaries; no central focal object. ",
+  "slug": "11_metal_scratches",
+  "opacity_mode": "OPAQUE",
+  "prompt": "Create an original hyperrealistic physically plausible game-material BASE COLOR texture, inspired by the grounded late-industrial retrofuturism and muted earthy palette of Fallout 1, not a copied game asset. Square 2048 by 2048 pixels. Orthographic straight-on planar material scan; surface fills the entire image. Diffuse color only under perfectly even flat neutral illumination. Preserve rich microstructure and believable nonuniform aging. No directional lighting, cast shadows, ambient-occlusion shading, baked specular highlights, vignette, camera perspective, border, caption, logo or UI. No stylized illustration. Fine consistently vertical brushing and hairline gouges in dull steel, intermittent deeper scratches, grime lodged in grooves and tiny oxidized inclusions; no white specular streaks. Palette: #7B7E72,#ADB0A2,#454A43. Opaque full-coverage material; no transparent background. Arrange surface features to repeat naturally at all image boundaries; no central focal object. ",
+  "base_roughness": 0.38,
+  "base_specular": 0.55,
+  "relief_amplitude_m": 0.0003,
+  "physical_tile_size_m": 0.25,
+  "family": "metal",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "delivered_size": [
+    2048,
+    2048
+  ],
+  "basecolor_resampled": true,
+  "generator": "built-in image_gen",
+  "numerical_map_method": {
+    "relief_recipe": "Narrow scratches/craze lines are recessed; intact surface stays smooth.",
+    "height_min_m": -0.00023268059885594994,
+    "height_max_m": 4.6188069973140955e-06,
+    "slope_scale": 1.0,
+    "normal_min_z": 0.8611956238746643,
+    "roughness_range": [
+      0.2800000011920929,
+      0.6297194957733154
+    ],
+    "specular_range": [
+      0.19999998807907104,
+      0.8999999761581421
+    ],
+    "specular_policy": "Scalar lobe strength, not raw F0; dielectric baseline .2, exposed metal capped .9.",
+    "alpha_coverage_at_128": 1.0,
+    "interpretation": "Material-aware artistic estimates from albedo, not measured scans or geometry bakes."
+  },
+  "runtime_files": [
+    {
+      "file": "11_metal_scratches_d.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 99,
+      "bytes": 5592580,
+      "sha256": "39eed88f6d2d7860e9234138708b20e09062d32dcf7d91acd1db7cb4c84ec4de"
+    },
+    {
+      "file": "11_metal_scratches_n.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "cdbf77988d4174da062578bc9c4b344eba46ed295e0fa8f169d8d28274f952a9"
+    },
+    {
+      "file": "11_metal_scratches_s.dds",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "dxgi_format": 83,
+      "bytes": 5592580,
+      "sha256": "3140962612f5e7898f20538b4b39a72f13bc81c47eba09bc98c349f551079609"
+    }
+  ],
+  "source_sha256": "d2c5ee636f46445329da440b9f4cecaaddaf246d8215694533f8bf69a1e08ea6"
+}

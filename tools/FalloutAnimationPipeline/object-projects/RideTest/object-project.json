@@ -1,0 +1,20 @@
+{
+  "source": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\object-projects\\RideTest\\RideFlatcar.blend",
+  "output": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\FalloutAnimationPipeline\\object-projects\\RideTest\\build",
+  "body": ["deck", "rail_left", "rail_right"],
+  "wheels": ["wheel1", "wheel2", "wheel3", "wheel4"],
+  "collision": ["deck", "rail_left", "rail_right"],
+  "route_type": "shuttle",
+  "path_m": [[0, -40, 0], [0, 40, 0]],
+  "stations_m": [8, 72],
+  "station_dwell_s": [15, 15],
+  "station_doors": ["none", "none"],
+  "speed_m_s": 3,
+  "max_accel_m_s2": 0.5,
+  "wheel_radius_m": 0.1,
+  "wheel_axis": "X",
+  "units_per_meter": 70,
+  "source_units_per_meter": 1,
+  "reduce_keys": true,
+  "moving_collision": true
+}

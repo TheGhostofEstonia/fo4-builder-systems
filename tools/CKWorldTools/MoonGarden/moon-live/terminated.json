@@ -1,0 +1,174 @@
+{
+  "launcher_pid": 278864,
+  "pid": null,
+  "state": "exited",
+  "unattributed_game_pids": [],
+  "process_handoffs": [
+    {
+      "pid": null,
+      "state": "waiting-for-game",
+      "unattributed_pids": []
+    },
+    {
+      "pid": 271828,
+      "state": "running",
+      "unattributed_pids": []
+    },
+    {
+      "pid": null,
+      "state": "waiting-for-handoff",
+      "unattributed_pids": []
+    },
+    {
+      "pid": null,
+      "state": "exited",
+      "unattributed_pids": []
+    }
+  ],
+  "owned_processes": [
+    {
+      "pid": 278864,
+      "parent_pid": null,
+      "created_filetime": 134409551953113753,
+      "executable": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\f4se_loader.exe",
+      "game": false,
+      "exit_code": 0
+    },
+    {
+      "pid": 271828,
+      "parent_pid": 278864,
+      "created_filetime": 134409551954184105,
+      "executable": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Fallout4.exe",
+      "game": true,
+      "exit_code": 3221225477
+    },
+    {
+      "pid": 279640,
+      "parent_pid": 271828,
+      "created_filetime": 134409552030073427,
+      "executable": "C:\\Windows\\System32\\DriverStore\\FileRepository\\nvlt.inf_amd64_f3b9de25efb01929\\nvngx_update.exe",
+      "game": false,
+      "exit_code": 0
+    },
+    {
+      "pid": 279848,
+      "parent_pid": 271828,
+      "created_filetime": 134409552030164502,
+      "executable": "C:\\Windows\\System32\\DriverStore\\FileRepository\\nvlt.inf_amd64_f3b9de25efb01929\\nvngx_update.exe",
+      "game": false,
+      "exit_code": 0
+    },
+    {
+      "pid": 279740,
+      "parent_pid": 279640,
+      "created_filetime": 134409552030376308,
+      "executable": "C:\\Windows\\System32\\conhost.exe",
+      "game": false,
+      "exit_code": 0
+    },
+    {
+      "pid": 279872,
+      "parent_pid": 279848,
+      "created_filetime": 134409552030701204,
+      "executable": "C:\\Windows\\System32\\conhost.exe",
+      "game": false,
+      "exit_code": 0
+    },
+    {
+      "pid": 279608,
+      "parent_pid": 271828,
+      "created_filetime": 134409552034526115,
+      "executable": "C:\\Windows\\System32\\DriverStore\\FileRepository\\nvlt.inf_amd64_f3b9de25efb01929\\nvngx_update.exe",
+      "game": false,
+      "exit_code": 0
+    },
+    {
+      "pid": 280260,
+      "parent_pid": 279608,
+      "created_filetime": 134409552034768055,
+      "executable": "C:\\Windows\\System32\\conhost.exe",
+      "game": false,
+      "exit_code": 0
+    },
+    {
+      "pid": 280352,
+      "parent_pid": 271828,
+      "created_filetime": 134409552034847632,
+      "executable": "C:\\Windows\\System32\\DriverStore\\FileRepository\\nvlt.inf_amd64_f3b9de25efb01929\\nvngx_update.exe",
+      "game": false,
+      "exit_code": 0
+    },
+    {
+      "pid": 276720,
+      "parent_pid": 271828,
+      "created_filetime": 134409552034948374,
+      "executable": "C:\\Windows\\System32\\DriverStore\\FileRepository\\nvlt.inf_amd64_f3b9de25efb01929\\nvngx_update.exe",
+      "game": false,
+      "exit_code": 0
+    },
+    {
+      "pid": 279984,
+      "parent_pid": 271828,
+      "created_filetime": 134409552035052633,
+      "executable": "C:\\Windows\\System32\\DriverStore\\FileRepository\\nvlt.inf_amd64_f3b9de25efb01929\\nvngx_update.exe",
+      "game": false,
+      "exit_code": 0
+    },
+    {
+      "pid": 279744,
+      "parent_pid": 280352,
+      "created_filetime": 134409552035092521,
+      "executable": "C:\\Windows\\System32\\conhost.exe",
+      "game": false,
+      "exit_code": 0
+    },
+    {
+      "pid": 279896,
+      "parent_pid": 271828,
+      "created_filetime": 134409552035141990,
+      "executable": "C:\\Windows\\System32\\DriverStore\\FileRepository\\nvlt.inf_amd64_f3b9de25efb01929\\nvngx_update.exe",
+      "game": false,
+      "exit_code": 0
+    },
+    {
+      "pid": 280524,
+      "parent_pid": 279984,
+      "created_filetime": 134409552035430163,
+      "executable": "C:\\Windows\\System32\\conhost.exe",
+      "game": false,
+      "exit_code": 0
+    },
+    {
+      "pid": 280416,
+      "parent_pid": 279896,
+      "created_filetime": 134409552035577750,
+      "executable": "C:\\Windows\\System32\\conhost.exe",
+      "game": false,
+      "exit_code": 0
+    },
+    {
+      "pid": 279628,
+      "parent_pid": 276720,
+      "created_filetime": 134409552035926890,
+      "executable": "C:\\Windows\\System32\\conhost.exe",
+      "game": false,
+      "exit_code": 0
+    },
+    {
+      "pid": 280412,
+      "parent_pid": 271828,
+      "created_filetime": 134409552038934254,
+      "executable": "C:\\Windows\\System32\\DriverStore\\FileRepository\\nvlt.inf_amd64_f3b9de25efb01929\\nvngx_update.exe",
+      "game": false,
+      "exit_code": 0
+    },
+    {
+      "pid": 280468,
+      "parent_pid": 280412,
+      "created_filetime": 134409552039171207,
+      "executable": "C:\\Windows\\System32\\conhost.exe",
+      "game": false,
+      "exit_code": 0
+    }
+  ]
+}

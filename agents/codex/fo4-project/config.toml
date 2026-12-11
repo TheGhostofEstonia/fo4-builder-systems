@@ -1,0 +1,4 @@
+[mcp_servers.ck_editor]
+command = 'C:\Python314\python.exe'
+args = ['D:\SteamLibrary\steamapps\common\Fallout 4\Tools\CKWorldTools\editor_mcp.py']
+tool_timeout_sec = 75

@@ -1,0 +1,203 @@
+{
+  "size": 4096,
+  "stages": [
+    {
+      "stage": "scan folder",
+      "seconds": 0.025,
+      "error": null,
+      "top": [
+        "1 0.000 0.000 0.025 0.025 library.py:44(discover)",
+        "5 0.000 0.000 0.005 0.001 library.py:18(classify)",
+        "6 0.000 0.000 0.001 0.000 library.py:52(<genexpr>)",
+        "5 0.000 0.000 0.000 0.000 library.py:52(<lambda>)",
+        "4 0.000 0.000 0.000 0.000 library.py:64(<genexpr>)"
+      ]
+    },
+    {
+      "stage": "load 4K texture set",
+      "seconds": 0.402,
+      "error": null,
+      "top": [
+        "1 0.000 0.000 0.402 0.402 core.py:68(load_maps)",
+        "4 0.009 0.002 0.401 0.100 core.py:31(read_image)",
+        "8 0.390 0.049 0.390 0.049 core.py:23(image_size)",
+        "4 0.000 0.000 0.001 0.000 image_io.py:18(readable_path)"
+      ]
+    },
+    {
+      "stage": "reload cached texture set",
+      "seconds": 0.001,
+      "error": null,
+      "top": [
+        "1 0.000 0.000 0.001 0.001 core.py:68(load_maps)",
+        "4 0.000 0.000 0.001 0.000 core.py:31(read_image)",
+        "4 0.000 0.000 0.000 0.000 core.py:23(image_size)"
+      ]
+    },
+    {
+      "stage": "build PBR material",
+      "seconds": 0.004,
+      "error": null,
+      "top": [
+        "1 0.001 0.001 0.004 0.004 core.py:252(pbr_material)",
+        "1 0.001 0.001 0.004 0.004 core.py:213(pbr_nodes)",
+        "24 0.002 0.000 0.002 0.000 core.py:158(make_node)",
+        "1 0.000 0.000 0.002 0.002 core.py:180(directx_normal)",
+        "13 0.001 0.000 0.002 0.000 core.py:182(math)",
+        "1 0.000 0.000 0.000 0.000 core.py:201(channel_sockets)",
+        "1 0.000 0.000 0.000 0.000 core.py:203(<lambda>)"
+      ]
+    },
+    {
+      "stage": "coverage AUTO on opaque 4K",
+      "seconds": 0.07,
+      "error": "ValueError: This image has no detected transparency. Choose Dark pixels or Light pixels for coverage, or supply an Opacity file.",
+      "top": [
+        "1 0.006 0.006 0.069 0.069 core.py:93(coverage_mode)",
+        "1 0.000 0.000 0.045 0.045 core.py:81(pixels)",
+        "2 0.000 0.000 0.000 0.000 core.py:23(image_size)"
+      ]
+    },
+    {
+      "stage": "coverage AUTO on alpha 4K",
+      "seconds": 0.071,
+      "error": null,
+      "top": [
+        "1 0.007 0.007 0.070 0.070 core.py:93(coverage_mode)",
+        "1 0.000 0.000 0.046 0.046 core.py:81(pixels)",
+        "2 0.000 0.000 0.000 0.000 core.py:23(image_size)"
+      ]
+    },
+    {
+      "stage": "stencil DARK from 4K",
+      "seconds": 0.276,
+      "error": null,
+      "top": [
+        "1 0.121 0.121 0.273 0.273 core.py:108(make_stencil)",
+        "1 0.053 0.053 0.053 0.053 core.py:87(resize)",
+        "1 0.000 0.000 0.046 0.046 core.py:81(pixels)",
+        "1 0.000 0.000 0.000 0.000 core.py:93(coverage_mode)",
+        "3 0.000 0.000 0.000 0.000 core.py:23(image_size)"
+      ]
+    },
+    {
+      "stage": "stencil ALPHA from 4K",
+      "seconds": 0.234,
+      "error": null,
+      "top": [
+        "1 0.111 0.111 0.230 0.230 core.py:108(make_stencil)",
+        "1 0.054 0.054 0.054 0.054 core.py:87(resize)",
+        "1 0.000 0.000 0.045 0.045 core.py:81(pixels)",
+        "1 0.000 0.000 0.000 0.000 core.py:93(coverage_mode)",
+        "3 0.000 0.000 0.000 0.000 core.py:23(image_size)"
+      ]
+    },
+    {
+      "stage": "prepare paint UV (25k faces)",
+      "seconds": 0.172,
+      "error": null,
+      "top": [
+        "1 0.000 0.000 0.172 0.172 paint_uv.py:232(prepare_for_paint)",
+        "1 0.000 0.000 0.172 0.172 paint_uv.py:138(prepare)",
+        "1 0.047 0.047 0.146 0.146 paint_uv.py:39(layout)",
+        "1 0.011 0.011 0.058 0.058 uv_audit.py:8(measure)",
+        "5 0.000 0.000 0.019 0.004 uv_audit.py:16(read)",
+        "1 0.001 0.001 0.014 0.014 paint_uv.py:17(signature)",
+        "1 0.000 0.000 0.008 0.008 paint_uv.py:29(uv_hash)",
+        "1 0.000 0.000 0.000 0.000 mask_memory.py:395(restore_object)"
+      ]
+    },
+    {
+      "stage": "paint layer 2K canvas",
+      "seconds": 0.166,
+      "error": null,
+      "top": [
+        "1 0.000 0.000 0.166 0.166 material_paint.py:197(prepare)",
+        "1 0.107 0.107 0.143 0.143 material_paint.py:222(add_layer)",
+        "1 0.006 0.006 0.036 0.036 material_paint.py:39(surface_group)",
+        "1 0.004 0.004 0.024 0.024 surface_detail.py:7(build)",
+        "1 0.000 0.000 0.021 0.021 paint_uv.py:232(prepare_for_paint)",
+        "1 0.000 0.000 0.021 0.021 paint_uv.py:138(prepare)",
+        "1 0.000 0.000 0.012 0.012 paint_uv.py:17(signature)",
+        "81 0.012 0.000 0.012 0.000 core.py:158(make_node)"
+      ]
+    },
+    {
+      "stage": "update painted layer",
+      "seconds": 0.058,
+      "error": null,
+      "top": [
+        "1 0.000 0.000 0.058 0.058 material_paint.py:197(prepare)",
+        "1 0.001 0.001 0.036 0.036 material_paint.py:157(replace_surface)",
+        "1 0.005 0.005 0.034 0.034 material_paint.py:39(surface_group)",
+        "1 0.004 0.004 0.024 0.024 surface_detail.py:7(build)",
+        "1 0.000 0.000 0.020 0.020 paint_uv.py:232(prepare_for_paint)",
+        "1 0.000 0.000 0.020 0.020 paint_uv.py:138(prepare)",
+        "1 0.000 0.000 0.012 0.012 paint_uv.py:17(signature)",
+        "73 0.011 0.000 0.011 0.000 core.py:158(make_node)"
+      ]
+    },
+    {
+      "stage": "optimise masks",
+      "seconds": 1.015,
+      "error": null,
+      "top": [
+        "1 0.002 0.002 1.015 1.015 mask_memory.py:448(optimize)",
+        "1 0.154 0.154 0.516 0.516 mask_memory.py:263(plan)",
+        "1 0.001 0.001 0.355 0.355 mask_memory.py:168(seen)",
+        "1 0.000 0.000 0.353 0.353 mask_memory.py:152(slot_map)",
+        "1 0.003 0.003 0.353 0.353 mask_memory.py:70(_slot_map)",
+        "1 0.228 0.228 0.326 0.326 mask_memory.py:95(_rasterize_large)",
+        "4 0.144 0.036 0.145 0.036 mask_memory.py:224(bilinear_up)",
+        "1 0.002 0.002 0.116 0.116 mask_memory.py:332(apply)"
+      ]
+    },
+    {
+      "stage": "UV audit",
+      "seconds": 0.05,
+      "error": null,
+      "top": [
+        "1 0.012 0.012 0.050 0.050 uv_audit.py:8(measure)",
+        "5 0.000 0.000 0.018 0.004 uv_audit.py:16(read)"
+      ]
+    },
+    {
+      "stage": "vertex blend overlay",
+      "seconds": 0.03,
+      "error": null,
+      "top": [
+        "1 0.002 0.002 0.030 0.030 blending.py:38(build)",
+        "1 0.025 0.025 0.025 0.025 blending.py:25(mask_setup)",
+        "20 0.002 0.000 0.002 0.000 core.py:158(make_node)",
+        "19 0.000 0.000 0.002 0.000 blending.py:62(node)",
+        "1 0.000 0.000 0.001 0.001 core.py:163(mask_transition)",
+        "6 0.001 0.000 0.001 0.000 core.py:165(math)",
+        "1 0.000 0.000 0.000 0.000 blending.py:102(math)",
+        "1 0.000 0.000 0.000 0.000 blending.py:179(update_controls)"
+      ]
+    },
+    {
+      "stage": "pack workshop images",
+      "seconds": 0.0,
+      "error": null,
+      "top": [
+        "1 0.000 0.000 0.000 0.000 core.py:416(pack_workshop_images)"
+      ]
+    },
+    {
+      "stage": "pack workshop images again",
+      "seconds": 0.0,
+      "error": null,
+      "top": [
+        "1 0.000 0.000 0.000 0.000 core.py:416(pack_workshop_images)"
+      ]
+    }
+  ],
+  "version": [
+    2,
+    15,
+    0
+  ],
+  "module": "D:\\SteamLibrary/steamapps/common/Fallout 4/Tools/TextureWorkshop/perf-2.15/original-2.15.0\\texture_workshop\\__init__.py",
+  "total_seconds": 2.574
+}

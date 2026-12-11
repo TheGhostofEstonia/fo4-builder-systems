@@ -1,0 +1,41 @@
+{
+  "completed_utc": "2026-11-18T21:48:19.7534457Z",
+  "source": "E:\\000UEProjects\\EXTRACT\\Content",
+  "library_folder": "E:\\000EXTRACT",
+  "native_dds_count": 229,
+  "native_dds_bytes": 19400434788.0,
+  "surface_textures_validated": 227,
+  "environment_source_images": 2,
+  "material_reference_records": 134,
+  "material_shader_graphs_baked": false,
+  "unreadable_source_packages": 51,
+  "export_failures": 0,
+  "blender_failures": 0,
+  "checks": [
+    "persistent_library_folder",
+    "all_surface_dds_decoded",
+    "dimensions_retained",
+    "16bit_data_float_readback",
+    "painter_channel_bindings",
+    "registered_load_operator",
+    "normal_convention",
+    "missing_file_preserves_layer"
+  ],
+  "validation_report": "E:\\000EXTRACT\\blender-validation.json",
+  "export_report": "E:\\000EXTRACT\\unreal-export.json",
+  "unreadable_report": "E:\\000EXTRACT\\unreadable-packages.txt",
+  "source_files": [
+    {
+      "file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\mesh_paint_demo\\ck_mesh_paint\\__init__.py",
+      "sha256": "96777ed2cf7b8fc7607c60ad2c9b45a325b0ff6617e140f41137344300768772"
+    },
+    {
+      "file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\mesh_paint_demo\\ck_mesh_paint\\library.py",
+      "sha256": "5c87a5ad8ced63d120dcb9243da8a6a23cf868b96e8b02628ab6be3beaec6142"
+    },
+    {
+      "file": "D:\\SteamLibrary\\steamapps\\common\\Fallout 4\\Tools\\CKWorldTools\\mesh_paint_demo\\library-settings.json",
+      "sha256": "a4cd22d8e23d3818130b39001b34e2e51320db7e455c8009de87b40c9496f9a8"
+    }
+  ]
+}
